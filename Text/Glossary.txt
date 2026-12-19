@@ -1,7 +1,7 @@
 80% Rule:
 A restrictive purchasing mandate enforced by the Student Council requiring all registered campus clubs to spend a minimum of 80% of their allocated budget through official, school-sanctioned vendors (primarily Takos).
-While framed by the Treasury as a quality control and auditing measure, it functions as a financial moat that artificially inflates student costs,
-restricts open-market purchasing power, and channels kickbacks directly into off-book accounts.
+While framed by the Treasury as a quality control and auditing measure, critics argue it artificially inflates student costs
+and restricts clubs from taking advantage of open-market pricing.
 
 Asougi:
 Takafuji’s primary student-run news, media, and broadcasting network.
@@ -26,7 +26,7 @@ Saving the CRC’s budget line and preserving its members' home on campus is the
 Chisato:
 Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket.
 Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign.
-While her fierce passion keeps the team grounded, her vulnerability makes her a prime target for rival political sabotage.  
+While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.
 
 FinAid:
 Short for Financial Aid, referring to the student demographic in Takafuji receiving subsidized tuition and welfare support.
@@ -35,8 +35,8 @@ Their welfare status becomes a major ideological battleground every election cyc
 
 General Affairs:
 One of Takafuji's Big Three, led by the populist candidate Tatsumi Moheiji.
-Controlling campus logistics, maintenance oversight, and student work programs, General Affairs functions as a well-oiled, highly corrupt political machine.
-Beneath its friendly, populist public facade, the department relies heavily on backroom wheeling, voter poaching, off-book funding pipelines, and exploiting FinAid student labor to maintain its grasp on power.
+Controlling campus logistics, maintenance oversight, and student work programs, General Affairs wields formidable organizational reach.
+Beneath its friendly, populist public facade, critics accuse the department of relying on backroom wheeling, voter poaching, and heavy-handed use of FinAid work programs to maintain its grasp on power.
 
 Isara:
 Aomi Isara is a quiet, timid FinAid student who becomes a central figure in the campaign's push for social reform.
@@ -45,19 +45,18 @@ Her personal family struggles and constant fear of further FinAid abuse highligh
 
 Hazuki:
 Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC.
-Despite her position as an educator, she carries significant personal friction and lingering family baggage, often resorting to heavy drinking to cope with her emotional burdens.
-Her late-night antics and strained relationship with her half-sister Satsuki may create volatile personal and administrative crises.
+Despite her position as an educator, she carries lingering personal baggage and often resorts to heavy drinking to cope with her burdens.
+Her late-night antics and complicated history with the academy's administration occasionally create awkward situations for the club.
 
 Katagiri:
-The Katagiri Faction is a rogue faction within Security.
-Operating from the shadows, they maintain an off-book financial pipeline tied to General Affairs and relies on covert surveillance network tactics.
-While publicly portrayed as an internal disciplinary issue, their covert interference in campus affairs—
-including unauthorized candidate operations and off-campus intimidation—presents a volatile wildcard during the presidential election cycle.
+The Katagiri Faction is a hardline rogue faction within Security.
+Rumored to operate independently of President Mouri's direct oversight, whispers of their unauthorized involvement in campus politics
+make them a volatile wildcard during the presidential election cycle.
 
 Michiru:
 Morishita Michiru is a quiet, cat-like first-year student who joins the CRC right as election season begins.
 Taciturn, aloof, and rarely displaying emotion, she mostly keeps to herself while observing the club's chaotic daily activities.
-Despite her unassuming appearance and quiet demeanor, her presence attracts unexpected scrutiny from Security, hinting at hidden connections and covert operations moving beneath Takafuji's surface.
+Despite her unassuming appearance and quiet demeanor, she has an uncanny habit of showing up in unexpected places around campus.
 
 Mifuyu:
 Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC.
@@ -132,9 +131,7 @@ Security remains a formidable power broker capable of secretly offering infrastr
 
 Shinonome:
 The prominent, influential family name shared by two key figures in Takafuji Academy: Head Treasurer Satsuki and faculty advisor Hazuki.
-The family name carries deep weight within the school's administrative history.
-Beneath their public administrative roles, a complex web of personal friction, unspoken distance, and past baggage exists between the two sisters,
-creating a delicate personal dynamic that intersects with campus politics
+The family name carries deep weight within the school's administrative history, though the two rarely speak publicly about their personal relationship.
 
 Student Council:
 The highest governing administrative body representing north of 6,000 students within Takafuji.

@@ -52,6 +52,49 @@ campaignTrail_temp.temp_election_list = [
 
 campaignTrail_temp.credits = "@Frittutisna"
 
+campaignTrail_temp.difficulty_level_json = [
+    {
+        "model": "campaign_trail.difficulty_level",
+        "pk": 1,
+        "fields": {
+            "name": "Very Easy",
+            "multiplier": 1.15
+        }
+    },
+    {
+        "model": "campaign_trail.difficulty_level",
+        "pk": 2,
+        "fields": {
+            "name": "Easy",
+            "multiplier": 1.05
+        }
+    },
+    {
+        "model": "campaign_trail.difficulty_level",
+        "pk": 3,
+        "fields": {
+            "name": "Medium",
+            "multiplier": 0.97
+        }
+    },
+    {
+        "model": "campaign_trail.difficulty_level",
+        "pk": 4,
+        "fields": {
+            "name": "Hard",
+            "multiplier": 0.92
+        }
+    },
+    {
+        "model": "campaign_trail.difficulty_level",
+        "pk": 5,
+        "fields": {
+            "name": "Very Hard",
+            "multiplier": 0.86
+        }
+    }
+]
+
 campaignTrail_temp.candidate_json = [
     {
         "model": "campaign_trail.candidate",
@@ -319,26 +362,29 @@ document.body.background = "https://file.garden/agPr6wzKlhVH5W33/Background.png"
 document.head.innerHTML += `<style>
 #results_container { color: #000000; }
 .inner_window_w_desc { background-color: #ffffff !important; }
-/* Fix long advisor feedback overflowing OK button and hide 'Don't give me advice' */
+/* Clean flow layout for Advisor Feedback so OK sits directly below text/photo without horizontal scroll */
 .overlay_window {
     height: auto !important;
-    max-height: 82vh !important;
+    max-height: 84vh !important;
     overflow-y: auto !important;
-    display: flex !important;
-    flex-direction: column !important;
+    overflow-x: hidden !important;
     padding-bottom: 14px !important;
 }
 .overlay_window_content {
     height: auto !important;
     max-height: none !important;
-    overflow-y: visible !important;
-    padding-bottom: 10px !important;
+    overflow: visible !important;
+}
+.overlay_window_content::after {
+    content: "";
+    display: table;
+    clear: both;
 }
 .overlay_buttons {
     position: static !important;
+    clear: both !important;
     margin-top: 10px !important;
-    padding-top: 8px !important;
-    flex-shrink: 0 !important;
+    padding-top: 6px !important;
 }
 #no_feedback_button,
 #no_advisor_button {
@@ -353,5 +399,33 @@ $(document).off("click.takafujiSkipRM").on("click.takafujiSkipRM", "#candidate_i
 $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_selection_id_back", function () {
     setTimeout(function () { $("#running_mate_id_back").click(); }, 0);
 });
+
+// Customize Game Mode selection to a single Two-Round Runoff option with mechanics explanation
+(function initTakafujiGameMode() {
+    function patchGameMode() {
+        const sel = document.getElementById("game_type_id");
+        if (!sel || sel.dataset.takafujiPatched) return;
+        sel.innerHTML = '<option value="1" selected>Two-Round Runoff (Takafuji Charter)</option>';
+        sel.value = "1";
+        sel.dataset.takafujiPatched = "1";
+        const desc = document.getElementById("game_type_description") ||
+                     document.getElementById("opponent_selection_description_window");
+        if (desc) {
+            desc.innerHTML =
+                "<h4>Two-Round Runoff (Takafuji Academy Charter)</h4>" +
+                "<p>The Takafuji Student Council Presidential Election is contested across two rounds representing all 6,000 students across 18 campus precincts:</p>" +
+                "<ul>" +
+                "<li><strong>Round 1 — The Primary:</strong> Over 100 candidates compete during the campus festival. Candidates must clear the <strong>10% popular vote threshold</strong> to advance.</li>" +
+                "<li><strong>Round 2 — The Runoff:</strong> Advancing contenders face off in formal debates and rallies, with the Presidency decided by campus-wide popular vote across all 18 precincts.</li>" +
+                "</ul>";
+        }
+    }
+    if (typeof MutationObserver !== "undefined") {
+        const obs = new MutationObserver(patchGameMode);
+        const gw = document.getElementById("game_window") || document.body;
+        if (gw && gw.nodeType === 1) obs.observe(gw, { childList: true, subtree: true });
+    }
+    patchGameMode();
+})();
 
 //#endcode

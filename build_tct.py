@@ -667,66 +667,60 @@ def build_initial_slots(default_q_ids, bank, player_pk):
 # ---------------------------------------------------------------------------
 
 SHARED_UI_JS = r"""
-// ==================== TAKAFUJI UI, USMAP, & GLOSSARY TOOLTIPS ====================
+// ==================== TAKAFUJI UI, CUSTOM 18-PRECINCT USMAP, & FLOATING TOOLTIPS ====================
 (function initTakafujiUI() {
-    // 1) Inject CSS for Glossary tooltips + feedback overlay layout
+    // 1) Inject CSS for Glossary triggers, floating downward tooltip portal, and clean Advisor Feedback layout
     if (typeof document !== "undefined" && document.head && !document.getElementById("takafuji_ui_css")) {
         const st = document.createElement("style");
         st.id = "takafuji_ui_css";
         st.textContent = `
 .mytooltip {
-    position: relative;
     display: inline;
     border-bottom: 1.5px dotted #006464;
     color: #004d4d;
     cursor: help;
     font-weight: 600;
 }
-.mytooltip .tooltiptext {
-    visibility: hidden;
-    opacity: 0;
-    width: 280px;
+#takafuji_floating_tooltip {
+    position: fixed;
+    z-index: 999999;
+    max-width: 320px;
     background-color: #162a2a;
     color: #f4fafa;
     text-align: left;
+    font-family: sans-serif;
     font-weight: normal;
-    font-size: 12px;
-    line-height: 1.4;
+    font-size: 13px;
+    line-height: 1.45;
     border-radius: 6px;
-    border: 1px solid #4aa3a3;
-    padding: 8px 10px;
-    position: absolute;
-    z-index: 9999;
-    bottom: 125%;
-    left: 50%;
-    transform: translateX(-50%);
-    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
-    transition: opacity 0.15s ease;
+    border: 1.5px solid #4aa3a3;
+    padding: 9px 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.4);
     pointer-events: none;
-}
-.mytooltip:hover .tooltiptext {
-    visibility: visible;
-    opacity: 1;
+    display: none;
 }
 .overlay_window {
     height: auto !important;
-    max-height: 82vh !important;
+    max-height: 84vh !important;
     overflow-y: auto !important;
-    display: flex !important;
-    flex-direction: column !important;
+    overflow-x: hidden !important;
     padding-bottom: 14px !important;
 }
 .overlay_window_content {
     height: auto !important;
     max-height: none !important;
-    overflow-y: visible !important;
-    padding-bottom: 10px !important;
+    overflow: visible !important;
+}
+.overlay_window_content::after {
+    content: "";
+    display: table;
+    clear: both;
 }
 .overlay_buttons {
     position: static !important;
+    clear: both !important;
     margin-top: 10px !important;
-    padding-top: 8px !important;
-    flex-shrink: 0 !important;
+    padding-top: 6px !important;
 }
 #no_feedback_button,
 #no_advisor_button {
@@ -736,77 +730,221 @@ SHARED_UI_JS = r"""
         document.head.appendChild(st);
     }
 
-    // 2) Patch jquery.usmap so BOTH Campaign Visit Map and Election Day Map render our 18 Campus Precincts
-    function drawCampusLabels(container) {
-        if (!container || typeof document === "undefined") return;
-        const svg = container.querySelector("svg");
-        if (!svg) return;
-        // Ensure viewBox matches our 930x590 campus layout
-        if (!svg.getAttribute("viewBox")) {
-            svg.setAttribute("viewBox", "0 0 930 590");
+    // 2) Floating tooltip portal on document.body (opens DOWNWARD, never clipped, never causes horizontal scroll)
+    function getTooltipPortal() {
+        if (typeof document === "undefined" || !document.body) return null;
+        let box = document.getElementById("takafuji_floating_tooltip");
+        if (!box) {
+            box = document.createElement("div");
+            box.id = "takafuji_floating_tooltip";
+            document.body.appendChild(box);
         }
-        const old = svg.querySelector("g.takafuji-labels");
-        if (old) old.remove();
-        const ns = "http://www.w3.org/2000/svg";
-        const g = document.createElementNS(ns, "g");
-        g.setAttribute("class", "takafuji-labels");
-        g.setAttribute("pointer-events", "none");
-        for (const lbl of TAKAFUJI_MAP_LABELS) {
-            const t1 = document.createElementNS(ns, "text");
-            t1.setAttribute("x", String(lbl.cx));
-            t1.setAttribute("y", String(lbl.cy - 4));
-            t1.setAttribute("text-anchor", "middle");
-            t1.setAttribute("font-family", "sans-serif");
-            t1.setAttribute("font-size", "11");
-            t1.setAttribute("font-weight", "bold");
-            t1.setAttribute("fill", "#111111");
-            t1.textContent = lbl.name;
-            g.appendChild(t1);
+        return box;
+    }
 
-            const t2 = document.createElementNS(ns, "text");
-            t2.setAttribute("x", String(lbl.cx));
-            t2.setAttribute("y", String(lbl.cy + 12));
-            t2.setAttribute("text-anchor", "middle");
-            t2.setAttribute("font-family", "sans-serif");
-            t2.setAttribute("font-size", "10");
-            t2.setAttribute("fill", "#222222");
-            t2.textContent = lbl.students + " voters (" + lbl.abbr + ")";
-            g.appendChild(t2);
+    if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
+        document._takafujiTooltipBound = true;
+        document.addEventListener("mouseover", function (ev) {
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip") : null;
+            if (!target) return;
+            const text = target.getAttribute("data-tip");
+            const box = getTooltipPortal();
+            if (!text || !box) return;
+            box.textContent = text;
+            box.style.display = "block";
+            const rect = target.getBoundingClientRect();
+            const bw = box.offsetWidth || 300;
+            const bh = box.offsetHeight || 80;
+            // Open DOWNWARD by default; flip above only if it would overflow bottom of viewport
+            let top = rect.bottom + 8;
+            if (top + bh > window.innerHeight - 12 && rect.top - bh - 8 > 12) {
+                top = rect.top - bh - 8;
+            }
+            let left = rect.left + rect.width / 2 - bw / 2;
+            left = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
+            box.style.top = Math.round(top) + "px";
+            box.style.left = Math.round(left) + "px";
+        });
+        document.addEventListener("mouseout", function (ev) {
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip") : null;
+            if (!target) return;
+            const box = document.getElementById("takafuji_floating_tooltip");
+            if (box) box.style.display = "none";
+        });
+    }
+
+    // 3) Full self-contained 18-Precinct Takafuji SVG Map replacement for $.fn.usmap
+    //    Eliminates default US states completely; works for BOTH Campaign Visits and Election Day!
+    function renderTakafujiMap(container, opts) {
+        if (!container || typeof document === "undefined") return;
+        const cfg = Object.assign({
+            stateStyles: { fill: "#C9C9C9", stroke: "#1f3b3b" },
+            stateHoverStyles: { fill: "#ffe299" },
+            stateSpecificStyles: {},
+            stateSpecificHoverStyles: {}
+        }, opts || {});
+        container._takafujiMapOpts = cfg;
+        container.innerHTML = "";
+
+        const ns = "http://www.w3.org/2000/svg";
+        const svg = document.createElementNS(ns, "svg");
+        svg.setAttribute("viewBox", "0 0 930 575");
+        svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
+        svg.style.width = "100%";
+        svg.style.height = "100%";
+        svg.style.display = "block";
+        svg.style.userSelect = "none";
+
+        const bg = document.createElementNS(ns, "rect");
+        bg.setAttribute("x", "0");
+        bg.setAttribute("y", "0");
+        bg.setAttribute("width", "930");
+        bg.setAttribute("height", "575");
+        bg.setAttribute("rx", "10");
+        bg.setAttribute("fill", "#eef3f2");
+        svg.appendChild(bg);
+
+        const title = document.createElementNS(ns, "text");
+        title.setAttribute("x", "465");
+        title.setAttribute("y", "20");
+        title.setAttribute("text-anchor", "middle");
+        title.setAttribute("font-family", "sans-serif");
+        title.setAttribute("font-size", "15");
+        title.setAttribute("font-weight", "bold");
+        title.setAttribute("fill", "#004d4d");
+        title.textContent = "TAKAFUJI ACADEMY — 18 CAMPUS PRECINCTS (6,000 STUDENTS)";
+        svg.appendChild(title);
+
+        const pathMap = {};
+        for (const lbl of TAKAFUJI_MAP_LABELS) {
+            const abbr = lbl.abbr;
+            const d = TAKAFUJI_STATE_SHAPES[abbr];
+            if (!d) continue;
+
+            const baseFill = (cfg.stateSpecificStyles[abbr] && cfg.stateSpecificStyles[abbr].fill) ||
+                             (cfg.stateStyles && cfg.stateStyles.fill) || "#C9C9C9";
+            const hoverFill = (cfg.stateSpecificHoverStyles[abbr] && cfg.stateSpecificHoverStyles[abbr].fill) ||
+                              (cfg.stateHoverStyles && cfg.stateHoverStyles.fill) || "#ffe299";
+
+            const path = document.createElementNS(ns, "path");
+            path.setAttribute("id", abbr);
+            path.setAttribute("d", d);
+            path.setAttribute("fill", baseFill);
+            path.setAttribute("stroke", "#1f3b3b");
+            path.setAttribute("stroke-width", "2.5");
+            path.style.cursor = "pointer";
+            path.style.transition = "filter 0.12s ease";
+
+            path.addEventListener("mouseenter", function (ev) {
+                path.setAttribute("fill", hoverFill);
+                path.setAttribute("stroke", "#000000");
+                path.setAttribute("stroke-width", "3.5");
+                if (typeof cfg.mouseover === "function") {
+                    try { cfg.mouseover(ev, { name: abbr }); } catch (e) {}
+                }
+            });
+            path.addEventListener("mouseleave", function (ev) {
+                const curFill = (container._takafujiMapOpts.stateSpecificStyles[abbr] && container._takafujiMapOpts.stateSpecificStyles[abbr].fill) || baseFill;
+                path.setAttribute("fill", curFill);
+                path.setAttribute("stroke", "#1f3b3b");
+                path.setAttribute("stroke-width", "2.5");
+                if (typeof cfg.mouseout === "function") {
+                    try { cfg.mouseout(ev, { name: abbr }); } catch (e) {}
+                }
+            });
+            path.addEventListener("click", function (ev) {
+                if (typeof cfg.click === "function") {
+                    try { cfg.click(ev, { name: abbr }); } catch (e) {}
+                }
+            });
+            svg.appendChild(path);
+            pathMap[abbr] = path;
+
+            // High-contrast, large, readable precinct labels (pointer-events: none so clicks hit <path>)
+            const gTxt = document.createElementNS(ns, "g");
+            gTxt.setAttribute("pointer-events", "none");
+
+            const parts = lbl.name.split(" / ");
+            if (parts.length === 2 && lbl.name.length > 16) {
+                const l1 = document.createElementNS(ns, "text");
+                l1.setAttribute("x", String(lbl.cx));
+                l1.setAttribute("y", String(lbl.cy - 12));
+                l1.setAttribute("text-anchor", "middle");
+                l1.setAttribute("font-family", "sans-serif");
+                l1.setAttribute("font-size", "14");
+                l1.setAttribute("font-weight", "bold");
+                l1.setAttribute("fill", "#111111");
+                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.88);stroke-width:3.5px;stroke-linejoin:round;");
+                l1.textContent = parts[0];
+                gTxt.appendChild(l1);
+
+                const l2 = document.createElementNS(ns, "text");
+                l2.setAttribute("x", String(lbl.cx));
+                l2.setAttribute("y", String(lbl.cy + 5));
+                l2.setAttribute("text-anchor", "middle");
+                l2.setAttribute("font-family", "sans-serif");
+                l2.setAttribute("font-size", "13");
+                l2.setAttribute("font-weight", "bold");
+                l2.setAttribute("fill", "#111111");
+                l2.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.88);stroke-width:3.5px;stroke-linejoin:round;");
+                l2.textContent = "& " + parts[1];
+                gTxt.appendChild(l2);
+            } else {
+                const l1 = document.createElementNS(ns, "text");
+                l1.setAttribute("x", String(lbl.cx));
+                l1.setAttribute("y", String(lbl.cy - 4));
+                l1.setAttribute("text-anchor", "middle");
+                l1.setAttribute("font-family", "sans-serif");
+                l1.setAttribute("font-size", "14.5");
+                l1.setAttribute("font-weight", "bold");
+                l1.setAttribute("fill", "#111111");
+                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.88);stroke-width:3.5px;stroke-linejoin:round;");
+                l1.textContent = lbl.name;
+                gTxt.appendChild(l1);
+            }
+
+            const sub = document.createElementNS(ns, "text");
+            sub.setAttribute("x", String(lbl.cx));
+            sub.setAttribute("y", String(lbl.cy + 22));
+            sub.setAttribute("text-anchor", "middle");
+            sub.setAttribute("font-family", "sans-serif");
+            sub.setAttribute("font-size", "12.5");
+            sub.setAttribute("font-weight", "600");
+            sub.setAttribute("fill", "#1a2a2a");
+            sub.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.88);stroke-width:3px;stroke-linejoin:round;");
+            sub.textContent = lbl.students + " voters";
+            gTxt.appendChild(sub);
+
+            svg.appendChild(gTxt);
         }
-        svg.appendChild(g);
+        container._takafujiPathMap = pathMap;
+        container.appendChild(svg);
     }
 
     if (typeof $ !== "undefined" && $.fn) {
-        if ($.us && $.us.usmap && $.us.usmap.prototype && $.us.usmap.prototype.options) {
-            $.us.usmap.prototype.options.stateShapes = TAKAFUJI_STATE_SHAPES;
-            $.us.usmap.prototype.options.showLabels = false;
-            $.us.usmap.prototype.options.labelBackingStyles = {};
-            $.us.usmap.prototype.options.labelTextStyles = {};
-        }
-        if (typeof $.fn.usmap === "function" && !$.fn.usmap._takafujiPatched) {
-            const origUsmap = $.fn.usmap;
-            const wrapped = function (opts) {
-                if (opts && typeof opts === "object") {
-                    opts = Object.assign({}, opts, {
-                        stateShapes: TAKAFUJI_STATE_SHAPES,
-                        showLabels: false
-                    });
+        $.fn.usmap = function (arg1, arg2, arg3) {
+            return this.each(function () {
+                if (typeof arg1 === "string") {
+                    // Handle $.fn.usmap('trigger', abbr, eventName) or style updates
+                    if (arg1 === "trigger" && this._takafujiMapOpts && typeof this._takafujiMapOpts[arg3] === "function") {
+                        try { this._takafujiMapOpts[arg3]({}, { name: arg2 }); } catch (e) {}
+                    } else if (arg1 === "stateSpecificStyles" && arg2 && this._takafujiPathMap) {
+                        this._takafujiMapOpts.stateSpecificStyles = arg2;
+                        for (const abbr in arg2) {
+                            if (this._takafujiPathMap[abbr] && arg2[abbr].fill) {
+                                this._takafujiPathMap[abbr].setAttribute("fill", arg2[abbr].fill);
+                            }
+                        }
+                    }
+                    return;
                 }
-                const res = origUsmap.apply(this, arguments.length ? [opts] : arguments);
-                try {
-                    this.each(function () {
-                        const el = this;
-                        setTimeout(function () { drawCampusLabels(el); }, 0);
-                    });
-                } catch (e) {}
-                return res;
-            };
-            wrapped._takafujiPatched = true;
-            $.fn.usmap = wrapped;
-        }
+                renderTakafujiMap(this, arg1);
+            });
+        };
+        $.fn.usmap._takafujiPatched = true;
     }
 
-    // 3) Glossary Hover Tooltips + Hide 'Don't give me advice' button + Fallback Ending Injection
+    // 4) Glossary Hover Tooltips + Hide 'Don't give me advice' button
     const escapedTerms = (typeof tooltipList !== "undefined" ? tooltipList : [])
         .map(t => t.searchString.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
         .filter(Boolean);
@@ -821,7 +959,7 @@ SHARED_UI_JS = r"""
     function decorateTooltips(root) {
         if (!termRegex || !root || typeof document === "undefined" || !document.createTreeWalker) return;
         const targets = root.querySelectorAll
-            ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #results_container p")
+            ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description p")
             : [];
         targets.forEach(function (el) {
             if (el.dataset && el.dataset.takafujiTipped) return;
@@ -848,10 +986,7 @@ SHARED_UI_JS = r"""
                     const span = document.createElement("span");
                     span.className = "mytooltip";
                     span.textContent = m[0];
-                    const tip = document.createElement("span");
-                    tip.className = "tooltiptext";
-                    tip.textContent = termLookup[m[0].toLowerCase()] || "";
-                    span.appendChild(tip);
+                    span.setAttribute("data-tip", termLookup[m[0].toLowerCase()] || "");
                     frag.appendChild(span);
                     lastIdx = m.index + m[0].length;
                 }
@@ -885,10 +1020,10 @@ SHARED_UI_JS = r"""
                 if (!gw) return;
                 hideNoAdviceButtons(gw);
                 decorateTooltips(gw);
-                // Ensure custom ending renders if standard container is empty on results screen
-                const rc = document.getElementById("results_container");
-                if (rc && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {
-                    window.takafujiRenderEndingIfNeeded(rc);
+                // ONLY populate #final_results_description (never overwrite #results_container!)
+                const frd = document.getElementById("final_results_description");
+                if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {
+                    window.takafujiRenderEndingIfNeeded(frd);
                 }
             }, 30);
         });
@@ -1263,15 +1398,14 @@ campaignTrail_temp.ending_function = function (overall_results) {
 };
 
 if (typeof window !== "undefined") {
-    window.takafujiRenderEndingIfNeeded = function (rc) {
-        if (!rc || rc.dataset.takafujiEndingDone) return;
+    window.takafujiRenderEndingIfNeeded = function (frd) {
+        if (!frd || frd.dataset.takafujiEndingDone) return;
         const end = resolveYuukiEnding(campaignTrail_temp.final_overall_results || []);
         if (!end) return;
-        const desc = rc.querySelector(".inner_window_w_desc") || rc;
-        if (desc && desc.textContent.trim().length < 20) {
-            desc.innerHTML = end.html;
-            rc.dataset.takafujiEndingDone = "1";
+        if (frd.textContent.trim().length < 20) {
+            frd.innerHTML = end.html;
         }
+        frd.dataset.takafujiEndingDone = "1";
     };
 }
 
@@ -1522,15 +1656,14 @@ campaignTrail_temp.ending_function = function (overall_results) {
 };
 
 if (typeof window !== "undefined") {
-    window.takafujiRenderEndingIfNeeded = function (rc) {
-        if (!rc || rc.dataset.takafujiEndingDone) return;
+    window.takafujiRenderEndingIfNeeded = function (frd) {
+        if (!frd || frd.dataset.takafujiEndingDone) return;
         const end = resolveSatsukiEnding(campaignTrail_temp.final_overall_results || []);
         if (!end) return;
-        const desc = rc.querySelector(".inner_window_w_desc") || rc;
-        if (desc && desc.textContent.trim().length < 20) {
-            desc.innerHTML = end.html;
-            rc.dataset.takafujiEndingDone = "1";
+        if (frd.textContent.trim().length < 20) {
+            frd.innerHTML = end.html;
         }
+        frd.dataset.takafujiEndingDone = "1";
     };
 }
 
