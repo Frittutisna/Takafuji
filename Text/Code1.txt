@@ -30,13 +30,13 @@ campaignTrail_temp.election_json = [
         "fields": {
             "year": 2016,
             "display_year": "2010-Takafuji",
-            "summary": "The 2010 election pits entrenched political machines against administrative overhauls and grassroots revolts.\nThe winner holds executive authority over departmental allocations, club permits, vendor contracts, and student welfare policies.\nWith the incumbent Security-led administration heavily compromised in the wake of the Oosawa Scandal, the race has blown wide open:\n<ul>\n<li><strong>Yuuki</strong> must build a viable grassroots movement from scratch to save the CRC while surviving the fierce duopoly of the Big Three\n<li><strong>Satsuki</strong> must maintain fiscal authority while carefully softening her cold, technocratic image to avoid alienating moderate voters\n<li><strong>Moheiji</strong> must master the art of machine politics and populist rhetoric to assuage fears surrounding the Club Reform Plan\n</ul>",
+            "summary": "The 2010 Takafuji Academy Student Council Presidential Election pits entrenched political machines against administrative overhauls and grassroots revolts.\nThe winner holds executive authority over departmental allocations, club permits, vendor contracts, and student welfare policies for over 6,000 students.\nWith the incumbent Security-led administration heavily compromised in the wake of the Oosawa Scandal, the race has blown wide open:\n<ul>\n<li><strong>Oojima Yuuki</strong> must clear the 10% Primary threshold from scratch to save the CRC while surviving the fierce duopoly of the Big Three.</li>\n<li><strong>Shinonome Satsuki</strong> must maintain fiscal authority while carefully softening her cold, technocratic image to avoid alienating moderate voters.</li>\n</ul>",
             "image_url": "https://file.garden/agPr6wzKlhVH5W33/Election.png",
-            "winning_electoral_vote_number": 270,
+            "winning_electoral_vote_number": 301,
             "advisor_url": "https://file.garden/agPr6wzKlhVH5W33/Advisor.png",
-            "recommended_reading": "<ul>\n<li><a href=https://www.chicagotribune.com/opinion/editorials/ct-edit-chicago-tribune-biden-endorsement-20200925-lnyxsb5qvrftnjjmj3rnzj33jy-story.html>Our Case For Joe Biden</a></li>\n<li><a href=https://nationalinterest.org/feature/case-trump-166808>The Case For Trump</a></li>\n<li><a href=https://www.npr.org/2020/11/18/935730100/how-biden-won-ramping-up-the-base-and-expanding-margins-in-the-suburbs>How Biden Won: Ramping Up The Base And Expanding Margins In The Suburbs</a></li>\n<li><a href=https://www.prospectmagazine.co.uk/politics/donald-trump-joe-biden-us-election-almost-win-votes-concede>Why Did Trump Almost Win?</a></li>\n<li><a href=https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election>No Evidence For Voter Fraud: A Guide To Statistical Claims About The 2020 Election</a></li>\n</ul>",
+            "recommended_reading": "<ul>\n<li><em>Takafuji Academy Student Council Bylaws &amp; Election Charter (2010 Revised Ed.)</em></li>\n<li><em>Asougi Special Report: The Fallout of the Oosawa Scandal</em></li>\n<li><em>Treasury White Paper: The Club Reform Plan &amp; Fiscal Solvency</em></li>\n<li><em>Koi to Senkyo to Chocolate</em> (Sprite, 2010)</li>\n</ul>",
             "has_visits": 1,
-            "no_electoral_majority_image": "../static/images/2012-no-majority.jpg"
+            "no_electoral_majority_image": "https://file.garden/agPr6wzKlhVH5W33/Election.png"
         }
     }
 ]
@@ -109,10 +109,10 @@ campaignTrail_temp.candidate_json = [
             "party": "Populist",
             "state": "General Affairs",
             "priority": 1,
-            "description": "Head of General Affairs and recognizable across campus by the eccentric, unmoving mask he wears at all times, Tatsumi Moheiji—derisively dubbed \"That Guy\" by rivals—is a master of populist appeal and political strategy. Positioned as a charismatic champion of the average student, Moheiji offers a warm, accessible alternative to Satsuki's cold corporate austerity. His platform focuses on expanding departmental logistics, securing broad budget increases, and guaranteeing protection for all student organizations facing administrative disbandment. To close the polling gap against her, he can win by harnessing his powerful populist rhetoric: tapping into widespread student discontent, building a passionate broad-tent coalition of endangered club officers, and giving a voice to those left behind by Treasury freezes. At the same time, his deep operational reach as a member of the Big Three gives him access to a full spectrum of campaign tactics—whether that means running a clean, overwhelming grassroots campaign in the quad or quietly deploying backroom deals, press maneuvers, and off-book political leverage to outsmart the opposition.",
+            "description": "Head of General Affairs and recognizable across campus by the eccentric, unmoving mask he wears at all times, Tatsumi Moheiji—derisively dubbed \"That Guy\" by rivals—is a master of populist appeal and political strategy. Positioned as a charismatic champion of the average student, Moheiji offers a warm, accessible alternative to Satsuki's cold corporate austerity.",
             "color_hex": "#c83232",
             "secondary_color_hex": null,
-            "is_active": 1,
+            "is_active": 0,
             "image_url": "https://file.garden/agPr6wzKlhVH5W33/Moheiji.png",
             "electoral_victory_message": "",
             "electoral_loss_message": "",
@@ -133,7 +133,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Katagiri Faction",
             "priority": 1,
             "description": "",
-            "color_hex": "#000000",
+            "color_hex": "#4a3b5c",
             "secondary_color_hex": null,
             "is_active": 0,
             "image_url": "",
@@ -167,10 +167,104 @@ campaignTrail_temp.candidate_json = [
             "candidate_score": 1,
             "running_mate": false
         }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 2001,
+        "fields": {
+            "first_name": "Sumiyoshi",
+            "last_name": "Chisato",
+            "election": 20,
+            "party": "Independent",
+            "state": "CRC",
+            "priority": 1,
+            "description": "",
+            "color_hex": "#d4882a",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Advisor.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "Yuuki's devoted childhood friend, fiery manager of the CRC, and Campaign Manager for the Oojima ticket. Driven by a fierce, protective love for her club, Chisato acts as the emotional anchor and tireless organizer of the grassroots campaign—though her intense passion can also make her a target for rival political sabotage.",
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 2002,
+        "fields": {
+            "first_name": "Treasury",
+            "last_name": "Advisory Staff",
+            "election": 20,
+            "party": "Functional Groups",
+            "state": "Treasury",
+            "priority": 1,
+            "description": "",
+            "color_hex": "#326496",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Advisor.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "Satsuki's disciplined cadre of senior Treasury auditors, policy analysts, and campaign strategists. Armed with ironclad ledgers and formidable institutional reach, they keep the Shinonome machine running like clockwork—though their rigid traditionalism can clash sharply with Satsuki's personal life.",
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 2003,
+        "fields": {
+            "first_name": "General Affairs",
+            "last_name": "Lieutenants",
+            "election": 20,
+            "party": "Populist",
+            "state": "General Affairs",
+            "priority": 1,
+            "description": "",
+            "color_hex": "#c83232",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "Moheiji's well-oiled political machine of marshals, PR spinners, and backroom fixers.",
+            "candidate_score": 1,
+            "running_mate": true
+        }
     }
 ]
 
-campaignTrail_temp.running_mate_json = []
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 1,
+        "fields": {
+            "candidate": 1001,
+            "running_mate": 2001
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 2,
+        "fields": {
+            "candidate": 1002,
+            "running_mate": 2002
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 3,
+        "fields": {
+            "candidate": 1003,
+            "running_mate": 2003
+        }
+    }
+]
 
 campaignTrail_temp.opponents_default_json = [
     {
@@ -212,24 +306,16 @@ jet_data = {
 
 //#startcode
 
-
-corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white"><em>"It's Oo-JI-ma, not Ooshima!"—Ooshima Yuuki, whenever people mispronounce his name</em></font>\n            ';
-
+corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white"><em>"It\'s Oo-JI-ma, not Ooshima!"—Ooshima Yuuki, whenever people mispronounce his name</em></font>\n            ';
 
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#006464";
-
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#006464";
 
 document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
-
 $("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
-
 $(".container")[0].style.backgroundColor = "#FFFFFF";
-
 document.getElementById("header").src = "";
-
 document.body.background = "https://file.garden/agPr6wzKlhVH5W33/Background.png";
-
 document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#ffffff!important;}</style>";
 
 //#endcode

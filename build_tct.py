@@ -1,0 +1,1290 @@
+#!/usr/bin/env python3
+"""
+Takafuji Campaign Trail — Code 2 Generator
+Reads Text/Yuuki.txt, Text/Satsuki.txt, Text/Ending.txt, and Text/Glossary.txt
+and generates playable NCT / Campaign Trail Showcase Code 2 files:
+  - Text/Code2_Yuuki.txt
+  - Text/Code2_Satsuki.txt
+"""
+
+import json
+import os
+import re
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+TEXT_DIR = os.path.join(ROOT, "Text")
+
+# ---------------------------------------------------------------------------
+# 1. Shared Data: 5 Issue Axes & 18 Campus Precincts (Total = 6,000 students)
+# ---------------------------------------------------------------------------
+
+ISSUES = [
+    {
+        "pk": 501,
+        "key": "Clubs",
+        "name": "Club Policy",
+        "description": "Whether Takafuji Academy should preserve and expand all student clubs or enforce strict ROI-based audits and dissolutions.",
+        "stances": [
+            "Expand All Club Budgets",
+            "Protect Endangered Clubs",
+            "Moderate Club Protection",
+            "Balanced Oversight",
+            "Targeted Efficiency Audits",
+            "Strict Club Reform Plan",
+            "Full Austerity Purge",
+        ],
+    },
+    {
+        "pk": 502,
+        "key": "FinAid",
+        "name": "FinAid & Classism",
+        "description": "Whether to dismantle institutional classism and protect FinAid grants or convert non-performing grants into interest-bearing loans.",
+        "stances": [
+            "Abolish Forced Labor & Expand Grants",
+            "Strong Anti-Discrimination Reform",
+            "Protect Existing FinAid Grants",
+            "Pragmatic Oversight Review",
+            "Conditional Waivers & Accountability",
+            "Convert Non-Performing Grants to Loans",
+            "Full Loan Conversion & Strict Hierarchy",
+        ],
+    },
+    {
+        "pk": 503,
+        "key": "Gov",
+        "name": "Governance Style",
+        "description": "Grassroots Independent reform challenging the Big Three duopoly versus institutional order backed by Treasury, Security, or General Affairs.",
+        "stances": [
+            "Full Grassroots Anti-Establishment",
+            "Independent Outsider Reform",
+            "Cautious Reformer",
+            "Pragmatic Balance",
+            "Institutional Cooperation",
+            "Big Three Administrative Order",
+            "Unchecked Machine Authority",
+        ],
+    },
+    {
+        "pk": 504,
+        "key": "Econ",
+        "name": "Campus Economy",
+        "description": "Repealing the 80% Rule and opening vendor contracts to competitive bidding versus maintaining regulated vendor orthodoxy and strict ledgers.",
+        "stances": [
+            "Repeal 80% Rule & Triple Lock",
+            "Open Competitive Bidding",
+            "Flexible Purchasing Rules",
+            "Balanced Budget Realism",
+            "Fiscal Prudence",
+            "Preserve Regulated Vendor Contracts",
+            "Strict Orthodoxy & Treasury Control",
+        ],
+    },
+    {
+        "pk": 505,
+        "key": "Optics",
+        "name": "Campaign Optics",
+        "description": "Warm, personal grassroots sincerity versus polished, data-driven technocratic professionalism.",
+        "stances": [
+            "Raw Grassroots Heart",
+            "Personal & Relatable Appeal",
+            "Warm Underdog Sincerity",
+            "Balanced Statesmanship",
+            "Disciplined Professionalism",
+            "Formal Technocratic Poise",
+            "Cold Corporate Precision",
+        ],
+    },
+]
+
+ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
+
+# 18 Precincts summing to 6,000 students (600 EVs = 1 EV per 10 students)
+PRECINCTS = [
+    # (pk, abbr, name, students, Clubs, FinAid, Gov, Econ, Optics, weights, poll_close, svg_rect)
+    (101, "Y1", "1st-Year Wing",                 450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 40,  40, 200, 100)),
+    (102, "Y2", "2nd-Year Wing",                 450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (260,  40, 200, 100)),
+    (103, "Y3", "3rd-Year Wing",                 450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (480,  40, 200, 100)),
+    (104, "LB", "Library & Academic Wing",       350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (700,  40, 220, 100)),
+    (105, "AH", "Arts & Hobbies Wing",           350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 40, 165, 195, 115)),
+    (106, "CM", "Culture & Music Annex",         300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 40, 300, 195, 115)),
+    (107, "MH", "Main Hall & Courtyard",         400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (260, 165, 220, 115)),
+    (108, "CN", "Main Canteen",                  400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (260, 300, 220, 115)),
+    (109, "AF", "Athletic Field & Track",        350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (505, 165, 195, 115)),
+    (110, "GY", "Gymnasium & Martial Arts",      300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (505, 300, 195, 115)),
+    (111, "TR", "Treasury & Council Wing",       250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (725, 165, 195,  75)),
+    (112, "GA", "General Affairs & Maint.",      250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (725, 255, 195,  75)),
+    (113, "SC", "Security HQ & Gatehouse",       200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (725, 345, 195,  70)),
+    (114, "AS", "Asougi Media Center",           150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 40, 440, 160, 115)),
+    (115, "FA", "FinAid Office & Work-Study",    300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (220, 440, 165, 115)),
+    (116, "TK", "Takos & Shopping Arcade",       300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (405, 440, 165, 115)),
+    (117, "MS", "Campus Metro Station",          450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (590, 440, 165, 115)),
+    (118, "DM", "Dormitories (Boys' & Girls')",  300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (775, 440, 145, 115)),
+]
+
+assert sum(p[3] for p in PRECINCTS) == 6000, "Precinct students must sum to 6,000!"
+
+CANDIDATE_ISSUES = {
+    # cand_pk: (Clubs, FinAid, Gov, Econ, Optics)
+    1001: (-0.75, -0.30, -0.60, -0.30, -0.70),  # Yuuki
+    1002: ( 0.85,  0.80,  0.75,  0.85,  0.85),  # Satsuki
+    1003: (-0.60,  0.25,  0.40, -0.45, -0.20),  # Moheiji
+    1004: (-0.20, -0.10, -0.50,  0.10,  0.20),  # Ayame
+    1005: (-0.40, -0.10, -0.70, -0.20, -0.50),  # Other Independents
+}
+
+RUNNING_MATE_ISSUES = {
+    2001: (-0.90, -0.30, -0.70, -0.30, -0.80),  # Chisato
+    2002: ( 0.90,  0.80,  0.85,  0.90,  0.90),  # Treasury Advisory Staff
+    2003: (-0.50,  0.40,  0.60, -0.50, -0.10),  # GA Lieutenants
+}
+
+
+def build_campus_svg():
+    """Generates a clean, playable 18-precinct SVG campus map compatible with NCT/CTS."""
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" id="takafuji_map">',
+        '<rect width="960" height="580" fill="#eef3f2" rx="10"/>',
+        '<text x="480" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#004d4d">TAKAFUJI ACADEMY — 18 CAMPUS PRECINCTS (6,000 STUDENTS)</text>',
+    ]
+    for p in PRECINCTS:
+        abbr, name, students = p[1], p[2], p[3]
+        x, y, w, h = p[11]
+        # Path matching rectangle so NCT's SVG state-coloring logic targets <path id="ABBR">
+        d = f"M{x},{y} H{x+w} V{y+h} H{x} Z"
+        parts.append(
+            f'<path id="{abbr}" class="state" d="{d}" fill="#C9C9C9" stroke="#1f3b3b" stroke-width="2" />'
+        )
+        cx, cy = x + w // 2, y + h // 2
+        short_name = name.replace(" (Boys' & Girls')", "").replace(" & ", " / ")
+        parts.append(
+            f'<text x="{cx}" y="{cy - 4}" text-anchor="middle" pointer-events="none" font-family="sans-serif" font-size="11" font-weight="bold" fill="#111">{short_name}</text>'
+        )
+        parts.append(
+            f'<text x="{cx}" y="{cy + 13}" text-anchor="middle" pointer-events="none" font-family="sans-serif" font-size="10" fill="#333">{students} voters ({abbr})</text>'
+        )
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+# ---------------------------------------------------------------------------
+# 2. Parsers for Glossary.txt, Ending.txt, Yuuki.txt, and Satsuki.txt
+# ---------------------------------------------------------------------------
+
+def parse_glossary(filepath):
+    with open(filepath, "r", encoding="utf-8") as f:
+        lines = [l.rstrip("\r\n") for l in f]
+    entries = []
+    cur_term = None
+    cur_body = []
+    for line in lines:
+        if re.match(r"^[A-Za-z0-9%'\- ]+:$", line.strip()) and not line.startswith(" "):
+            if cur_term and cur_body:
+                entries.append({
+                    "searchString": cur_term,
+                    "explanationText": " ".join(cur_body).strip(),
+                })
+            cur_term = line.strip()[:-1]
+            cur_body = []
+        elif line.strip():
+            cur_body.append(line.strip())
+    if cur_term and cur_body:
+        entries.append({
+            "searchString": cur_term,
+            "explanationText": " ".join(cur_body).strip(),
+        })
+    return entries
+
+
+def parse_endings(filepath):
+    with open(filepath, "r", encoding="utf-8") as f:
+        lines = [l.rstrip("\r\n") for l in f]
+    endings = {}
+    cur_code = None
+    cur_title = None
+    cur_paras = []
+    cur_para = []
+    header_re = re.compile(r"^([A-Z0-9/]+):\s+(.+)$")
+
+    def flush():
+        if cur_code:
+            if cur_para:
+                cur_paras.append(" ".join(cur_para).strip())
+            html = f"<h3>{cur_title}</h3>" + "".join(f"<p>{p}</p>" for p in cur_paras if p)
+            # Support combined PB/PD header
+            if "/" in cur_code:
+                for sub in cur_code.split("/"):
+                    endings[sub.strip()] = {"title": cur_title, "html": html}
+            else:
+                endings[cur_code] = {"title": cur_title, "html": html}
+
+    for line in lines:
+        m = header_re.match(line.strip())
+        # Avoid matching "PB: (...)" or "PD: (...)" sub-paragraphs inside PB/PD
+        if m and not line.strip().startswith(("PB: (", "PD: (", "RuntimeError:", "Developer Note:")):
+            flush()
+            cur_code = m.group(1).strip()
+            cur_title = m.group(2).strip()
+            cur_paras = []
+            cur_para = []
+        elif not line.strip():
+            if cur_para:
+                cur_paras.append(" ".join(cur_para).strip())
+                cur_para = []
+        else:
+            cur_para.append(line.strip())
+    flush()
+    return endings
+
+
+def parse_effects_block(raw):
+    """Parses '{Clubs -= 2, Poll += 1, Route = A}' into a list of structured ops."""
+    inner = raw.strip()[1:-1].strip()
+    if not inner:
+        return []
+    ops = []
+    for part in inner.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        m = re.match(r"^([A-Za-z]+)\s*(\+=|-=|=|:)\s*(.+)$", part)
+        if not m:
+            continue
+        var, op, val = m.group(1), m.group(2), m.group(3).strip()
+        if op in ("+=", "-="):
+            num = int(val)
+            if op == "-=":
+                num = -num
+            ops.append({"var": var, "op": "add", "val": num})
+        elif op == "=":
+            try:
+                ops.append({"var": var, "op": "set", "val": int(val)})
+            except ValueError:
+                ops.append({"var": var, "op": "set", "val": val})
+        elif op == ":":
+            ops.append({"var": var, "op": "ending", "val": val})
+    return ops
+
+
+def parse_script(filepath):
+    """
+    Parses Yuuki.txt or Satsuki.txt into an ordered dict of question objects:
+    {
+      id: "Q01",
+      tag: "[Survey]",
+      prompt: "...",
+      variants: { ... },   # e.g. Lone Independent / Two Independents for Q18
+      choices: [
+        {
+          index: 1,
+          cond: "" or "Route = A, B" or "Still a member" or "Yuuki >= 3",
+          text: "...",
+          outcomes: [
+            { cond: "" or "[Poise >= 3]" or "[Fail]" or "(Route = C)", feedback: "...", effects: [...] }
+          ]
+        }
+      ]
+    }
+    """
+    with open(filepath, "r", encoding="utf-8") as f:
+        lines = [l.rstrip("\r\n") for l in f]
+
+    q_re = re.compile(r"^(Q[0-9A-Za-z\-()/]+)\.\s*(\[[^\]]*\])?\s*(.*)$")
+    c_re = re.compile(r"^\[([^\]]*)\]\s*(.*)$")
+
+    questions = {}
+    q_order = []
+    cur_q = None
+    cur_choice = None
+    cur_outcome = None
+    in_feedback = False
+
+    def close_outcome():
+        nonlocal cur_outcome, in_feedback
+        if cur_outcome is not None and cur_choice is not None:
+            cur_outcome["feedback"] = " ".join(cur_outcome["feedback_lines"]).strip()
+            if cur_outcome["feedback"].startswith("(") and cur_outcome["feedback"].endswith(")"):
+                cur_outcome["feedback"] = cur_outcome["feedback"][1:-1].strip()
+            del cur_outcome["feedback_lines"]
+            cur_choice["outcomes"].append(cur_outcome)
+        cur_outcome = None
+        in_feedback = False
+
+    def close_choice():
+        nonlocal cur_choice
+        close_outcome()
+        if cur_choice is not None and cur_q is not None:
+            cur_q["choices"].append(cur_choice)
+        cur_choice = None
+
+    def close_question():
+        nonlocal cur_q
+        close_choice()
+        if cur_q is not None:
+            cur_q["prompt"] = " ".join(cur_q["prompt_lines"]).strip()
+            del cur_q["prompt_lines"]
+            questions[cur_q["id"]] = cur_q
+            q_order.append(cur_q["id"])
+        cur_q = None
+
+    outcome_prefix_re = re.compile(
+        r"^(\[[^\]]+\]|\(Route\s*=\s*[A-Z]\)|\(Q30-1\)|Q14BCD-3|Q38E-[12]|Else)\s*:\s*(\(.*)$"
+    )
+
+    for raw_line in lines:
+        line = raw_line.strip()
+        if not line:
+            continue
+
+        # New question?
+        mq = q_re.match(line)
+        if mq and not in_feedback:
+            close_question()
+            cur_q = {
+                "id": mq.group(1).strip(),
+                "tag": (mq.group(2) or "").strip(),
+                "prompt_lines": [mq.group(3).strip()] if mq.group(3).strip() else [],
+                "choices": [],
+            }
+            continue
+
+        if cur_q is None:
+            continue
+
+        # Variable block for current outcome?
+        if line.startswith("{") and line.endswith("}"):
+            if cur_outcome is None and cur_choice is not None:
+                cur_outcome = {"cond": "", "feedback_lines": [], "effects": []}
+            if cur_outcome is not None:
+                cur_outcome["effects"].extend(parse_effects_block(line))
+                close_outcome()
+            continue
+
+        # New choice? (Only if not inside an unclosed feedback block, or if previous outcome ended)
+        mc = c_re.match(line)
+        if mc and not outcome_prefix_re.match(line) and not in_feedback:
+            close_choice()
+            cur_choice = {
+                "index": len(cur_q["choices"]) + 1,
+                "cond": mc.group(1).strip(),
+                "text": mc.group(2).strip(),
+                "outcomes": [],
+            }
+            continue
+
+        # Outcome start inside a choice?
+        if cur_choice is not None:
+            mo = outcome_prefix_re.match(line)
+            if mo:
+                close_outcome()
+                cond_str = mo.group(1).strip()
+                fb_start = mo.group(2).strip()
+                cur_outcome = {"cond": cond_str, "feedback_lines": [fb_start], "effects": []}
+                in_feedback = not fb_start.endswith(")")
+                continue
+            if line.startswith("(") and not in_feedback:
+                close_outcome()
+                cur_outcome = {"cond": "", "feedback_lines": [line], "effects": []}
+                in_feedback = not line.endswith(")")
+                continue
+            if cur_outcome is not None:
+                cur_outcome["feedback_lines"].append(line)
+                if line.endswith(")"):
+                    in_feedback = False
+                continue
+
+        # Otherwise it's part of the question prompt
+        if cur_choice is None:
+            cur_q["prompt_lines"].append(line)
+
+    close_question()
+    return q_order, questions
+
+
+# ---------------------------------------------------------------------------
+# 3. Shared TCT JSON Builders
+# ---------------------------------------------------------------------------
+
+def build_states_json():
+    out = []
+    for p in PRECINCTS:
+        pk, abbr, name, students, *_rest = p
+        poll_close = p[10]
+        out.append({
+            "model": "campaign_trail.state",
+            "pk": pk,
+            "fields": {
+                "name": name,
+                "abbr": abbr,
+                "electoral_votes": students // 10,
+                "popular_votes": students,
+                "poll_closing_time": poll_close,
+                "winner_take_all_flg": 0,
+                "election": 20,
+            },
+        })
+    return out
+
+
+def build_issues_json():
+    out = []
+    for iss in ISSUES:
+        fields = {
+            "name": iss["name"],
+            "description": iss["description"],
+            "election": 20,
+        }
+        for idx, st in enumerate(iss["stances"], start=1):
+            fields[f"stance_{idx}"] = st
+            fields[f"stance_desc_{idx}"] = ""
+        out.append({
+            "model": "campaign_trail.issue",
+            "pk": iss["pk"],
+            "fields": fields,
+        })
+    return out
+
+
+def build_state_issue_score_json():
+    out = []
+    pk = 1
+    for p in PRECINCTS:
+        state_pk = p[0]
+        scores = p[4:9]
+        weights = p[9]
+        for idx, iss in enumerate(ISSUES):
+            out.append({
+                "model": "campaign_trail.state_issue_score",
+                "pk": pk,
+                "fields": {
+                    "state": state_pk,
+                    "issue": iss["pk"],
+                    "state_score": scores[idx],
+                    "weight": weights[idx],
+                },
+            })
+            pk += 1
+    return out
+
+
+def build_candidate_issue_score_json():
+    out = []
+    pk = 1
+    for cand_pk, scores in CANDIDATE_ISSUES.items():
+        for idx, iss in enumerate(ISSUES):
+            out.append({
+                "model": "campaign_trail.candidate_issue_score",
+                "pk": pk,
+                "fields": {
+                    "candidate": cand_pk,
+                    "issue": iss["pk"],
+                    "issue_score": scores[idx],
+                },
+            })
+            pk += 1
+    return out
+
+
+def build_running_mate_issue_score_json():
+    out = []
+    pk = 1
+    for rm_pk, scores in RUNNING_MATE_ISSUES.items():
+        for idx, iss in enumerate(ISSUES):
+            out.append({
+                "model": "campaign_trail.running_mate_issue_score",
+                "pk": pk,
+                "fields": {
+                    "candidate": rm_pk,
+                    "issue": iss["pk"],
+                    "issue_score": scores[idx],
+                },
+            })
+            pk += 1
+    return out
+
+
+def build_candidate_state_multiplier_json(mode):
+    """
+    mode == 'yuuki': Primary start (Other Independents strong; Yuuki starts ~8% and must clear 10%)
+    mode == 'satsuki': Front-runner start (Satsuki strong, Moheiji & Yuuki competitive)
+    """
+    out = []
+    pk = 1
+    for p in PRECINCTS:
+        state_pk, abbr = p[0], p[1]
+        if mode == "yuuki":
+            base = {
+                1001: 0.42,  # Yuuki
+                1002: 0.96,  # Satsuki
+                1003: 0.86,  # Moheiji
+                1004: 0.42,  # Ayame
+                1005: 0.82,  # Other Independents (Primary field)
+            }
+            if abbr in ("AH", "Y2", "CM"):
+                base[1001] += 0.14
+            if abbr in ("TR", "LB", "Y3"):
+                base[1002] += 0.12
+            if abbr in ("GA", "AF"):
+                base[1003] += 0.12
+        else:
+            base = {
+                1001: 0.62,  # Yuuki
+                1002: 0.98,  # Satsuki
+                1003: 0.86,  # Moheiji
+                1004: 0.10,  # Ayame
+                1005: 0.15,  # Other Independents
+            }
+            if abbr in ("TR", "LB", "Y3"):
+                base[1002] += 0.10
+            if abbr in ("AH", "FA"):
+                base[1001] += 0.12
+            if abbr in ("GA", "AF"):
+                base[1003] += 0.10
+
+        for cand_pk, mult in base.items():
+            out.append({
+                "model": "campaign_trail.candidate_state_multiplier",
+                "pk": pk,
+                "fields": {
+                    "candidate": cand_pk,
+                    "state": state_pk,
+                    "state_multiplier": round(mult, 3),
+                },
+            })
+            pk += 1
+    return out
+
+
+def build_initial_slots(default_q_ids, bank, player_pk):
+    """
+    Builds initial questions_json, answers_json, answer_feedback_json,
+    answer_score_global_json, and answer_score_issue_json for the default path.
+    The CYOA runtime swaps in branched questions dynamically as the player plays.
+    """
+    questions_json = []
+    answers_json = []
+    feedback_json = []
+    score_global_json = []
+    score_issue_json = []
+
+    a_pk = 10001
+    fb_pk = 20001
+    sg_pk = 30001
+    si_pk = 40001
+
+    for slot_idx, qid in enumerate(default_q_ids):
+        q = bank[qid]
+        q_pk = 1001 + slot_idx
+        questions_json.append({
+            "model": "campaign_trail.question",
+            "pk": q_pk,
+            "fields": {
+                "priority": slot_idx,
+                "description": q["prompt"],
+                "likelihood": 1.0,
+            },
+        })
+        for ch in q["choices"]:
+            answers_json.append({
+                "model": "campaign_trail.answer",
+                "pk": a_pk,
+                "fields": {
+                    "question": q_pk,
+                    "description": ch["text"],
+                },
+            })
+            first_out = ch["outcomes"][0] if ch["outcomes"] else {"feedback": "", "effects": []}
+            feedback_json.append({
+                "model": "campaign_trail.answer_feedback",
+                "pk": fb_pk,
+                "fields": {
+                    "answer": a_pk,
+                    "candidate": player_pk,
+                    "answer_feedback": first_out["feedback"],
+                },
+            })
+            # Translate effects of default outcome into TCT score rows
+            for eff in first_out["effects"]:
+                v, op, val = eff["var"], eff["op"], eff["val"]
+                if op != "add":
+                    continue
+                if v == "Poll":
+                    score_global_json.append({
+                        "model": "campaign_trail.answer_score_global",
+                        "pk": sg_pk,
+                        "fields": {
+                            "answer": a_pk,
+                            "candidate": player_pk,
+                            "affected_candidate": player_pk,
+                            "global_multiplier": round(val * 0.008, 4),
+                        },
+                    })
+                    sg_pk += 1
+                elif v in ("MoheijiPoll", "SatsukiPoll", "YuukiPoll"):
+                    target = {"MoheijiPoll": 1003, "SatsukiPoll": 1002, "YuukiPoll": 1001}[v]
+                    score_global_json.append({
+                        "model": "campaign_trail.answer_score_global",
+                        "pk": sg_pk,
+                        "fields": {
+                            "answer": a_pk,
+                            "candidate": player_pk,
+                            "affected_candidate": target,
+                            "global_multiplier": round(val * 0.008, 4),
+                        },
+                    })
+                    sg_pk += 1
+                elif v in ISSUE_KEY_TO_PK:
+                    score_issue_json.append({
+                        "model": "campaign_trail.answer_score_issue",
+                        "pk": si_pk,
+                        "fields": {
+                            "answer": a_pk,
+                            "issue": ISSUE_KEY_TO_PK[v],
+                            "issue_score": max(-1.0, min(1.0, round(val * 0.25, 3))),
+                            "issue_importance": min(1.0, round(abs(val) * 0.2, 3)),
+                        },
+                    })
+                    si_pk += 1
+            a_pk += 1
+            fb_pk += 1
+
+    return questions_json, answers_json, feedback_json, score_global_json, score_issue_json
+
+
+# ---------------------------------------------------------------------------
+# 4. CYOA Runtime JavaScript Templates
+# ---------------------------------------------------------------------------
+
+YUUKI_CYOA_JS = r"""
+// ==================== TAKAFUJI CYOA ENGINE (YUUKI) ====================
+const takafujiState = {
+    Route: "B",
+    Eighty: 0,
+    Mouri: 0,
+    CRC: 0,
+    Chisato: 0,
+    Budget: 1,
+    Poise: 0,
+    Satsuki: 0,
+    flags: {},
+    currentQid: "Q01",
+    slot: 0,
+    primaryPassed: false,
+    ayamePassed: false,
+    forcedEnding: null,
+    nextAnswerPk: 50000,
+    nextFbPk: 60000,
+    nextSgPk: 70000,
+    nextSiPk: 80000
+};
+
+const ISSUE_KEY_TO_PK = { Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505 };
+
+function getYuukiPopularShare() {
+    try {
+        if (typeof campaignTrail_temp.final_overall_results !== "undefined" && campaignTrail_temp.final_overall_results) {
+            const row = campaignTrail_temp.final_overall_results.find(r => r.candidate === 1001);
+            if (row && row.popular_vote_percent != null) return row.popular_vote_percent;
+        }
+    } catch (e) {}
+    // Fallback estimate from state multipliers during mid-game
+    let ySum = 0, tSum = 0;
+    for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
+        if (m.fields.candidate === 1001) ySum += Math.max(0, m.fields.state_multiplier);
+        tSum += Math.max(0, m.fields.state_multiplier);
+    }
+    return tSum > 0 ? (ySum / tSum) * 100 : 12;
+}
+
+function adjustGlobal(candPk, delta) {
+    for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
+        if (m.fields.candidate === candPk) {
+            m.fields.state_multiplier = Math.max(0, +(m.fields.state_multiplier + delta).toFixed(4));
+        }
+    }
+}
+
+function zeroCandidate(candPk) {
+    for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
+        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.0001;
+    }
+}
+
+function choiceAllowed(cond) {
+    if (!cond) return true;
+    const c = cond.trim();
+    if (c === "Route = B") return takafujiState.Route === "B";
+    if (c === "Route = A") return takafujiState.Route === "A";
+    if (c === "Route = A, B") return takafujiState.Route === "A" || takafujiState.Route === "B";
+    if (c === "Still a member") return takafujiState.Chisato > -50 && takafujiState.CRC > -20;
+    if (c === "Q37E-1") return !!takafujiState.flags["Q37E-1"];
+    if (c === "Q37E-2") return !!takafujiState.flags["Q37E-2"];
+    if (c === "Q37E-3") return !!takafujiState.flags["Q37E-3"];
+    return true;
+}
+
+function resolveOutcome(choice) {
+    const outs = choice.outcomes || [];
+    if (outs.length <= 1) return outs[0] || { feedback: "", effects: [] };
+    for (const o of outs) {
+        const c = (o.cond || "").trim();
+        if (!c) return o;
+        if (c === "(Route = B)" && takafujiState.Route === "B") return o;
+        if (c === "(Route = C)" && takafujiState.Route === "C") return o;
+        if (c === "(Route = D)" && takafujiState.Route === "D") return o;
+        if (c === "(Q30-1)" && takafujiState.flags["Q30-1"]) return o;
+        if (c === "Q14BCD-3" && takafujiState.flags["Q14BCD-3"]) return o;
+        if (c === "Q38E-1" && takafujiState.flags["Q38E-1"]) return o;
+        if (c === "Q38E-2" && takafujiState.flags["Q38E-2"]) return o;
+        if (c === "[Mouri >= 1]" && takafujiState.Mouri >= 1) return o;
+        if (c === "[Mouri < 1]" && takafujiState.Mouri < 1) return o;
+        if (c === "[Poise >= 3]" && takafujiState.Poise >= 3) return o;
+        if (c === "[Poise 0..2]" && takafujiState.Poise >= 0 && takafujiState.Poise <= 2) return o;
+        if (c === "[Poise < 0]" && takafujiState.Poise < 0) return o;
+        if (c === "[Poise < 3]" && takafujiState.Poise < 3) return o;
+        // Stat-gated with RNG fallback (Q39 checks)
+        const mGate = c.match(/^\[(.+),\s*else\s*(\d+)%\]$/);
+        if (mGate) {
+            const expr = mGate[1];
+            const pct = parseInt(mGate[2], 10);
+            let pass = false;
+            if (expr.includes("Poise >= 3 or CRC >= 4")) pass = takafujiState.Poise >= 3 || takafujiState.CRC >= 4;
+            else if (expr.includes("Poise >= 1 or CRC >= 2")) pass = takafujiState.Poise >= 1 || takafujiState.CRC >= 2;
+            else if (expr.includes("Poise >= 4 or CRC >= 5")) pass = takafujiState.Poise >= 4 || takafujiState.CRC >= 5;
+            else if (expr.includes("Poise >= 2 or CRC >= 2")) pass = takafujiState.Poise >= 2 || takafujiState.CRC >= 2;
+            else if (expr === "Poise >= 2") pass = takafujiState.Poise >= 2;
+            else if (expr === "Poise >= 4") pass = takafujiState.Poise >= 4;
+            else if (expr === "Chisato >= 3") pass = takafujiState.Chisato >= 3;
+            else if (expr === "CRC >= 3") pass = takafujiState.CRC >= 3;
+            else if (expr === "CRC >= 5") pass = takafujiState.CRC >= 5;
+            if (pass || Math.random() * 100 < pct) return o;
+        }
+        // Pure RNG fallback (e.g. Q33-1BCD mock wedding)
+        const mPct = c.match(/^(\d+)%$/);
+        if (mPct && Math.random() * 100 < parseInt(mPct[1], 10)) return o;
+        if (c === "Else" || c === "[Fail]") return o;
+    }
+    return outs[outs.length - 1];
+}
+
+function applyEffects(effects) {
+    for (const eff of effects || []) {
+        const { var: v, op, val } = eff;
+        if (op === "ending") {
+            if (["Z1", "Z2", "Z3"].includes(val)) takafujiState.forcedEnding = val;
+            continue;
+        }
+        if (v === "Route") {
+            takafujiState.Route = val;
+        } else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v)) {
+            takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
+        } else if (v === "Poll") {
+            adjustGlobal(1001, val * 0.008);
+        } else if (v === "MoheijiPoll") {
+            adjustGlobal(1003, val * 0.008);
+        } else if (v === "SatsukiPoll") {
+            adjustGlobal(1002, val * 0.008);
+        }
+    }
+    // Mouri threshold: if Mouri trust collapses on Route A/B, Security pulls out -> Route C
+    if ((takafujiState.Route === "A" || takafujiState.Route === "B") && takafujiState.Mouri <= -4) {
+        takafujiState.Route = "C";
+        takafujiState.Budget = Math.min(takafujiState.Budget, 1);
+    }
+}
+
+function nextYuukiQuestionId(curQid, choiceIdx) {
+    const R = takafujiState.Route;
+    const F = takafujiState.flags;
+    if (curQid === "Q01") return "Q02";
+    if (curQid === "Q02") return "Q03";
+    if (curQid === "Q03") return "Q04";
+    if (curQid === "Q04") return "Q05";
+    if (curQid === "Q05") return "Q06";
+    if (curQid === "Q06") return "Q07";
+    if (curQid === "Q07") return "Q08";
+    if (curQid === "Q08") return R === "A" ? "Q09A" : (R === "B" ? "Q09B" : "Q09C");
+    if (curQid === "Q09A") return "Q10A";
+    if (curQid === "Q09B") return "Q09-2B";
+    if (curQid === "Q09-2B" || curQid === "Q09C") return "Q10BC";
+    if (curQid === "Q10A" || curQid === "Q10BC") return "Q11";
+    if (curQid === "Q11") return "Q12";
+    if (curQid === "Q12") return R === "A" ? "Q13A" : "Q13BCD";
+    if (curQid === "Q13A") return "Q14A";
+    if (curQid === "Q13BCD") return "Q14BCD";
+    if (curQid === "Q14A" || curQid === "Q14BCD") return "Q15";
+    if (curQid === "Q15") return getYuukiPopularShare() >= 5 ? "Q16" : "Q16-Alt";
+    if (curQid === "Q16" || curQid === "Q16-Alt") return "Q17";
+    if (curQid === "Q17") {
+        // Primary cutoff check (10% + small Budget bonus)
+        const share = getYuukiPopularShare() + (takafujiState.Budget >= 2 ? 1.5 : 0);
+        if (share < 10) {
+            takafujiState.forcedEnding = "P" + (["A", "B", "C", "D"].includes(R) ? R : "C");
+            return null;
+        }
+        takafujiState.primaryPassed = true;
+        zeroCandidate(1005); // Clear 100+ fringe Primary candidates for Runoff
+        adjustGlobal(1001, 0.32); // Runoff consolidation boost
+        return R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
+    }
+    if (curQid === "Q18A") return R === "C" ? "Q19C" : "Q19A";
+    if (curQid === "Q18BD") return "Q19BD";
+    if (curQid === "Q18C") return "Q19C";
+    if (curQid === "Q19A" || curQid === "Q19BD") {
+        if (R !== "C") zeroCandidate(1004); // Mouri disqualifies Ayame
+        return "Q20";
+    }
+    if (curQid === "Q19C") return "Q20";
+    if (curQid === "Q20") return "Q21";
+    if (curQid === "Q21") return "Q22";
+    if (curQid === "Q22") return choiceIdx === 3 ? "Q22-3" : "Q23";
+    if (curQid === "Q22-3") return "Q23";
+    if (curQid === "Q23") return "Q24";
+    if (curQid === "Q24") return "Q25";
+    if (curQid === "Q25") return "Q26";
+    if (curQid === "Q26") return "Q27";
+    if (curQid === "Q27") return "Q28";
+    if (curQid === "Q28") return "Q29";
+    if (curQid === "Q29") return "Q30";
+    if (curQid === "Q30") {
+        if (choiceIdx === 1) { F["Q30-1"] = true; return "Q30-1"; }
+        return R === "A" ? "Q31A" : "Q31BCD";
+    }
+    if (curQid === "Q30-1" || curQid === "Q31A" || curQid === "Q31BCD") return "Q32";
+    if (curQid === "Q32") return R === "A" ? "Q33A" : (R === "E" ? "Q33E" : "Q33BCD");
+    if (curQid === "Q33A" || curQid === "Q33-1BCD" || curQid === "Q33-3BCD") return "Q34ABCD";
+    if (curQid === "Q33E") return "Q34(-1ABCD/E)";
+    if (curQid === "Q33BCD") {
+        if (choiceIdx === 1 && choiceAllowed("Still a member")) return "Q33-1BCD";
+        if (choiceIdx === 3) return "Q33-3BCD";
+        return "Q34ABCD";
+    }
+    if (curQid === "Q34ABCD") {
+        if (choiceIdx === 1) return "Q34(-1ABCD/E)";
+        if (choiceIdx === 2) return "Q34-2ABCD";
+        return "Q34-3ABCD";
+    }
+    if (curQid === "Q34(-1ABCD/E)" || curQid === "Q34-2ABCD" || curQid === "Q34-3ABCD") return "Q35";
+    if (curQid === "Q35") {
+        if (R === "E") return "Q36E";
+        if (R !== "A" && takafujiState.Eighty > 0) return "Q36BCD-Alt";
+        return "Q36ABCD";
+    }
+    if (curQid === "Q36ABCD") return "Q37ABCD";
+    if (curQid === "Q36BCD-Alt") {
+        if (choiceIdx === 4) { F["Q36BCD-Alt-4"] = true; return "Q37ABCD"; }
+        return "Q37BCD-Alt";
+    }
+    if (curQid === "Q36E") return "Q37E";
+    if (curQid === "Q37ABCD" || curQid === "Q37BCD-Alt") return "Q38ABCD";
+    if (curQid === "Q37E") return choiceIdx === 3 ? "Q38E-Alt" : "Q38E";
+    if (curQid === "Q38ABCD") {
+        if (R === "A" || R === "D") return "Q39AD";
+        if (takafujiState.Eighty > 0 && !F["Q36BCD-Alt-4"] && !F["Q37BCD-Alt-4"]) return "Q39BC-Alt";
+        return "Q39(BC/E-Alt)";
+    }
+    if (curQid === "Q38E") return "Q39E";
+    if (curQid === "Q38E-Alt") return "Q39(BC/E-Alt)";
+    if (curQid === "Q39AD" || curQid === "Q39BC-Alt") return "Q40ABCD";
+    if (curQid === "Q39(BC/E-Alt)") return R === "E" ? "Q40E" : "Q40ABCD";
+    if (curQid === "Q39E") return "Q40E";
+    return null;
+}
+
+function injectQuestionIntoSlot(slotIdx, qid) {
+    const q = takafujiBank[qid];
+    if (!q) return;
+    if (!campaignTrail_temp.questions_json[slotIdx]) {
+        campaignTrail_temp.questions_json.push({
+            model: "campaign_trail.question",
+            pk: 1001 + slotIdx,
+            fields: { priority: slotIdx, description: q.prompt, likelihood: 1.0 }
+        });
+        campaignTrail_temp.global_parameter_json[0].fields.question_count = campaignTrail_temp.questions_json.length;
+    }
+    const qObj = campaignTrail_temp.questions_json[slotIdx];
+    const qPk = qObj.pk;
+    qObj.fields.description = q.prompt;
+    // Remove previous answers for this slot
+    campaignTrail_temp.answers_json = campaignTrail_temp.answers_json.filter(a => a.fields.question !== qPk);
+    const validChoices = q.choices.filter(ch => choiceAllowed(ch.cond));
+    for (const ch of validChoices) {
+        const aPk = takafujiState.nextAnswerPk++;
+        campaignTrail_temp.answers_json.push({
+            model: "campaign_trail.answer",
+            pk: aPk,
+            fields: { question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index }
+        });
+        const previewOut = resolveOutcome(ch);
+        campaignTrail_temp.answer_feedback_json.push({
+            model: "campaign_trail.answer_feedback",
+            pk: takafujiState.nextFbPk++,
+            fields: { answer: aPk, candidate: 1001, answer_feedback: previewOut.feedback }
+        });
+        for (const eff of previewOut.effects || []) {
+            if (eff.op === "add" && ISSUE_KEY_TO_PK[eff.var]) {
+                campaignTrail_temp.answer_score_issue_json.push({
+                    model: "campaign_trail.answer_score_issue",
+                    pk: takafujiState.nextSiPk++,
+                    fields: {
+                        answer: aPk,
+                        issue: ISSUE_KEY_TO_PK[eff.var],
+                        issue_score: Math.max(-1, Math.min(1, +(eff.val * 0.25).toFixed(3))),
+                        issue_importance: Math.min(1, +(Math.abs(eff.val) * 0.2).toFixed(3))
+                    }
+                });
+            }
+        }
+    }
+}
+
+cyoAdventure = function (a) {
+    const ansObj = campaignTrail_temp.answers_json.find(x => x.pk === a);
+    const q = takafujiBank[takafujiState.currentQid];
+    if (!q || !ansObj) return;
+    const choiceIdx = ansObj.fields._takafujiChoiceIndex ||
+        (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
+    const ch = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
+    // Track key flags
+    if (takafujiState.currentQid === "Q14BCD" && choiceIdx === 3) takafujiState.flags["Q14BCD-3"] = true;
+    if (takafujiState.currentQid === "Q37BCD-Alt" && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"] = true;
+    if (takafujiState.currentQid === "Q37E") takafujiState.flags["Q37E-" + choiceIdx] = true;
+    if (takafujiState.currentQid === "Q38E") takafujiState.flags["Q38E-" + choiceIdx] = true;
+
+    const outcome = resolveOutcome(ch);
+    applyEffects(outcome.effects);
+
+    // Update advisor feedback to match the exact resolved outcome
+    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => f.fields.answer === a);
+    if (fbRow && outcome.feedback) fbRow.fields.answer_feedback = outcome.feedback;
+
+    const nextQid = nextYuukiQuestionId(takafujiState.currentQid, choiceIdx);
+    takafujiState.slot += 1;
+
+    if (takafujiState.forcedEnding || !nextQid) {
+        // End game cleanly on early ending (PA-PD or Z1-Z3) or right after Q40
+        campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;
+        return;
+    }
+    if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) {
+        campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
+    }
+    takafujiState.currentQid = nextQid;
+    injectQuestionIntoSlot(takafujiState.slot, nextQid);
+};
+
+campaignTrail_temp.ending_function = function (overall_results) {
+    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {
+        return takafujiEndings[takafujiState.forcedEnding].html;
+    }
+    // Determine 1st / 2nd / 3rd place among main runoff candidates
+    const sorted = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const rank = sorted.findIndex(r => r.candidate === 1001) + 1;
+    const place = rank === 1 ? "1" : (rank === 2 ? "2" : "3");
+    const code = takafujiState.Route + place;
+    const ending = takafujiEndings[code] || takafujiEndings["XY"];
+    return ending ? ending.html : "<h3>Election Concluded</h3>";
+};
+"""
+
+SATSUKI_CYOA_JS = r"""
+// ==================== TAKAFUJI CYOA ENGINE (SATSUKI) ====================
+campaignTrail_temp.global_parameter_json[0].fields.question_count = 23;
+
+const takafujiState = {
+    Hazuki: 0,
+    Yuuki: 0,
+    Staff: 0,
+    Poise: 0,
+    flags: {},
+    currentQid: "Q01",
+    slot: 0,
+    forcedEnding: null,
+    nextAnswerPk: 50000,
+    nextFbPk: 60000,
+    nextSgPk: 70000,
+    nextSiPk: 80000
+};
+
+const ISSUE_KEY_TO_PK = { Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505 };
+
+function adjustGlobal(candPk, delta) {
+    for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
+        if (m.fields.candidate === candPk) {
+            m.fields.state_multiplier = Math.max(0, +(m.fields.state_multiplier + delta).toFixed(4));
+        }
+    }
+}
+
+function zeroCandidate(candPk) {
+    for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
+        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.0001;
+    }
+}
+
+function choiceAllowed(cond) {
+    if (!cond) return true;
+    const c = cond.trim();
+    if (c === "Yuuki >= 3") return takafujiState.Yuuki >= 3;
+    return true;
+}
+
+function resolveOutcome(choice) {
+    const outs = choice.outcomes || [];
+    if (outs.length <= 1) return outs[0] || { feedback: "", effects: [] };
+    for (const o of outs) {
+        const c = (o.cond || "").trim();
+        if (!c) return o;
+        if (c === "[Poise >= 2]" && takafujiState.Poise >= 2) return o;
+        if (c === "[Poise < 2]" && takafujiState.Poise < 2) return o;
+        if (c === "[Poise >= 4]" && takafujiState.Poise >= 4) return o;
+        if (c === "[Poise < 4]" && takafujiState.Poise < 4) return o;
+        if (c === "[Hazuki >= -1, else 50%]" && (takafujiState.Hazuki >= -1 || Math.random() < 0.5)) return o;
+        if (c === "[Fail, 50%]" && Math.random() < 0.5) return o;
+        if (c === "[Poise >= 3, else 50%]" && (takafujiState.Poise >= 3 || Math.random() < 0.5)) return o;
+        if (c === "[Fail]") return o;
+    }
+    return outs[outs.length - 1];
+}
+
+function applyEffects(effects) {
+    for (const eff of effects || []) {
+        const { var: v, op, val } = eff;
+        if (op === "ending") {
+            takafujiState.forcedEnding = val;
+            continue;
+        }
+        if (["Hazuki", "Yuuki", "Staff", "Poise"].includes(v)) {
+            takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
+        } else if (v === "Poll") {
+            adjustGlobal(1002, val * 0.008);
+        } else if (v === "MoheijiPoll") {
+            adjustGlobal(1003, val * 0.008);
+        } else if (v === "YuukiPoll") {
+            adjustGlobal(1001, val * 0.008);
+        }
+    }
+    if (takafujiState.Yuuki <= -50) {
+        zeroCandidate(1001);
+    }
+}
+
+function nextSatsukiQuestionId(curQid, choiceIdx) {
+    const F = takafujiState.flags;
+    const seq = ["Q01","Q02","Q03","Q04","Q05","Q06","Q07","Q08","Q09","Q10","Q11"];
+    const idx = seq.indexOf(curQid);
+    if (idx >= 0 && idx < seq.length - 1) {
+        if (curQid === "Q10") zeroCandidate(1005); // Primary complete
+        return seq[idx + 1];
+    }
+    if (curQid === "Q11") return choiceIdx === 1 ? "Q11-1" : "Q12";
+    if (curQid === "Q11-1") return "Q12";
+    if (curQid === "Q12") return "Q13";
+    if (curQid === "Q13") return "Q14";
+    if (curQid === "Q14") return "Q15";
+    if (curQid === "Q15") return "Q16";
+    if (curQid === "Q16") return "Q17";
+    if (curQid === "Q17") return takafujiState.Yuuki <= -50 ? "Q18-1" : "Q18";
+    if (curQid === "Q18") return choiceIdx === 1 ? "Q18-1" : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
+    if (curQid === "Q18-1") return takafujiState.Yuuki > -50 ? "Q18-1-A" : "Q19";
+    if (curQid === "Q18-2" || curQid === "Q18-3") return "Q19";
+    if (curQid === "Q18-1-A") {
+        if (choiceIdx === 3) { F["DateRevealed"] = true; return "Q18-1-A-3"; }
+        return "Q19";
+    }
+    if (curQid === "Q18-1-A-3") return choiceIdx === 1 ? "Q18-1-A-3-1" : "Q19";
+    if (curQid === "Q18-1-A-3-1") {
+        if (choiceIdx === 3) { takafujiState.forcedEnding = "SW"; return null; }
+        return "Q19";
+    }
+    if (curQid === "Q19") return "Q20";
+    if (curQid === "Q20") return "Q21";
+    if (curQid === "Q21") return takafujiState.Yuuki <= -50 ? "Q23" : "Q22";
+    if (curQid === "Q22") return "Q23";
+    return null;
+}
+
+function injectQuestionIntoSlot(slotIdx, qid) {
+    const q = takafujiBank[qid];
+    if (!q) return;
+    if (!campaignTrail_temp.questions_json[slotIdx]) {
+        campaignTrail_temp.questions_json.push({
+            model: "campaign_trail.question",
+            pk: 1001 + slotIdx,
+            fields: { priority: slotIdx, description: q.prompt, likelihood: 1.0 }
+        });
+        campaignTrail_temp.global_parameter_json[0].fields.question_count = campaignTrail_temp.questions_json.length;
+    }
+    const qObj = campaignTrail_temp.questions_json[slotIdx];
+    const qPk = qObj.pk;
+    qObj.fields.description = q.prompt;
+    campaignTrail_temp.answers_json = campaignTrail_temp.answers_json.filter(a => a.fields.question !== qPk);
+    const validChoices = q.choices.filter(ch => choiceAllowed(ch.cond));
+    for (const ch of validChoices) {
+        const aPk = takafujiState.nextAnswerPk++;
+        campaignTrail_temp.answers_json.push({
+            model: "campaign_trail.answer",
+            pk: aPk,
+            fields: { question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index }
+        });
+        const previewOut = resolveOutcome(ch);
+        campaignTrail_temp.answer_feedback_json.push({
+            model: "campaign_trail.answer_feedback",
+            pk: takafujiState.nextFbPk++,
+            fields: { answer: aPk, candidate: 1002, answer_feedback: previewOut.feedback }
+        });
+        for (const eff of previewOut.effects || []) {
+            if (eff.op === "add" && ISSUE_KEY_TO_PK[eff.var]) {
+                campaignTrail_temp.answer_score_issue_json.push({
+                    model: "campaign_trail.answer_score_issue",
+                    pk: takafujiState.nextSiPk++,
+                    fields: {
+                        answer: aPk,
+                        issue: ISSUE_KEY_TO_PK[eff.var],
+                        issue_score: Math.max(-1, Math.min(1, +(eff.val * 0.25).toFixed(3))),
+                        issue_importance: Math.min(1, +(Math.abs(eff.val) * 0.2).toFixed(3))
+                    }
+                });
+            }
+        }
+    }
+}
+
+cyoAdventure = function (a) {
+    const ansObj = campaignTrail_temp.answers_json.find(x => x.pk === a);
+    const q = takafujiBank[takafujiState.currentQid];
+    if (!q || !ansObj) return;
+    const choiceIdx = ansObj.fields._takafujiChoiceIndex ||
+        (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
+    const ch = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
+
+    const outcome = resolveOutcome(ch);
+    applyEffects(outcome.effects);
+
+    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => f.fields.answer === a);
+    if (fbRow && outcome.feedback) fbRow.fields.answer_feedback = outcome.feedback;
+
+    const nextQid = nextSatsukiQuestionId(takafujiState.currentQid, choiceIdx);
+    takafujiState.slot += 1;
+
+    if (takafujiState.forcedEnding || !nextQid) {
+        campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;
+        return;
+    }
+    if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) {
+        campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
+    }
+    takafujiState.currentQid = nextQid;
+    injectQuestionIntoSlot(takafujiState.slot, nextQid);
+};
+
+campaignTrail_temp.ending_function = function (overall_results) {
+    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {
+        return takafujiEndings[takafujiState.forcedEnding].html;
+    }
+    const sorted = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const winner = sorted[0] ? sorted[0].candidate : 1002;
+    let code = "XX";
+    if (winner === 1002) {
+        if (takafujiState.flags["DateRevealed"]) code = "S3";
+        else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) code = "S2";
+        else code = "S1";
+    } else if (winner === 1001) {
+        code = "S4";
+    } else {
+        code = "S5";
+    }
+    const ending = takafujiEndings[code] || takafujiEndings["XX"];
+    return ending ? ending.html : "<h3>Election Concluded</h3>";
+};
+"""
+
+
+def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js):
+    player_pk = 1001 if mode == "yuuki" else 1002
+    q_json, a_json, fb_json, sg_json, si_json = build_initial_slots(default_q_ids, bank, player_pk)
+
+    chunks = [
+        f"// Takafuji Campaign Trail — Code 2 ({mode.capitalize()})",
+        "// Auto-generated by build_tct.py from Text/ scripts",
+        "",
+        f"campaignTrail_temp.map_svg = {json.dumps(build_campus_svg(), ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.states_json = {json.dumps(build_states_json(), indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.issues_json = {json.dumps(build_issues_json(), indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.state_issue_score_json = {json.dumps(build_state_issue_score_json(), indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.candidate_issue_score_json = {json.dumps(build_candidate_issue_score_json(), indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.running_mate_issue_score_json = {json.dumps(build_running_mate_issue_score_json(), indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.candidate_state_multiplier_json = {json.dumps(build_candidate_state_multiplier_json(mode), indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.questions_json = {json.dumps(q_json, indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.answers_json = {json.dumps(a_json, indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.answer_feedback_json = {json.dumps(fb_json, indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.answer_score_global_json = {json.dumps(sg_json, indent=2, ensure_ascii=False)};",
+        "",
+        f"campaignTrail_temp.answer_score_issue_json = {json.dumps(si_json, indent=2, ensure_ascii=False)};",
+        "",
+        "campaignTrail_temp.answer_score_state_json = [];",
+        "",
+        f"tooltipList = {json.dumps(glossary, indent=2, ensure_ascii=False)};",
+        "",
+        f"const takafujiBank = {json.dumps(bank, ensure_ascii=False)};",
+        "",
+        f"const takafujiEndings = {json.dumps(endings, ensure_ascii=False)};",
+        "",
+        cyoa_js.strip(),
+        "",
+    ]
+
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(chunks))
+
+
+def main():
+    glossary = parse_glossary(os.path.join(TEXT_DIR, "Glossary.txt"))
+    endings = parse_endings(os.path.join(TEXT_DIR, "Ending.txt"))
+    y_order, y_bank = parse_script(os.path.join(TEXT_DIR, "Yuuki.txt"))
+    s_order, s_bank = parse_script(os.path.join(TEXT_DIR, "Satsuki.txt"))
+
+    # Default 40-slot skeleton for Yuuki (canonical Route B path; CYOA swaps dynamically)
+    yuuki_default = [
+        "Q01", "Q02", "Q03", "Q04", "Q05", "Q06", "Q07", "Q08",
+        "Q09B", "Q09-2B", "Q10BC", "Q11", "Q12", "Q13BCD", "Q14BCD", "Q15",
+        "Q16", "Q17", "Q18BD", "Q19BD", "Q20", "Q21", "Q22", "Q23",
+        "Q24", "Q25", "Q26", "Q27", "Q28", "Q29", "Q30", "Q31BCD",
+        "Q32", "Q33BCD", "Q34ABCD", "Q34(-1ABCD/E)", "Q35", "Q36ABCD", "Q37ABCD", "Q38ABCD",
+        "Q39(BC/E-Alt)", "Q40ABCD",
+    ]
+    # Keep exact 40 slots matching Code1 question_count (40); CYOA extends/trims dynamically if needed
+    yuuki_default_40 = yuuki_default[:40]
+
+    # Default 23-slot skeleton for Satsuki
+    satsuki_default = [
+        "Q01", "Q02", "Q03", "Q04", "Q05", "Q06", "Q07", "Q08",
+        "Q09", "Q10", "Q11", "Q12", "Q13", "Q14", "Q15", "Q16",
+        "Q17", "Q18", "Q18-1", "Q19", "Q20", "Q21", "Q22", "Q23",
+    ]
+
+    write_code2(
+        os.path.join(TEXT_DIR, "Code2_Yuuki.txt"),
+        "yuuki", y_bank, yuuki_default_40, endings, glossary, YUUKI_CYOA_JS
+    )
+    write_code2(
+        os.path.join(TEXT_DIR, "Code2_Satsuki.txt"),
+        "satsuki", s_bank, satsuki_default, endings, glossary, SATSUKI_CYOA_JS
+    )
+
+    print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings.")
+    print(f"Yuuki:   {len(y_bank)} questions -> Text/Code2_Yuuki.txt")
+    print(f"Satsuki: {len(s_bank)} questions -> Text/Code2_Satsuki.txt")
+
+
+if __name__ == "__main__":
+    main()
