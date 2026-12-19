@@ -487,25 +487,27 @@ def build_candidate_state_multiplier_json(mode):
                 1001: 0.16, # Yuuki                 (~5% start; clears 10% via strong Primary play)
                 1002: 2.12, # Satsuki               (~40% front-runner)
                 1003: 1.08, # Moheiji               (~35% runner-up)
-                1004: 0.23, # Ayame                 (~8% Katagiri spoiler)
+                1004: 0.19, # Ayame                 (~8% global; stronghold in Security HQ)
                 1005: 0.38  # Other Independents    (~12% 100+ fringe candidates)
             }
 
             if abbr in ("AH", "Y2", "CM")   : base[1001] += 0.06
             if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.22
             if abbr in ("GA", "AF")         : base[1003] += 0.15
+            if abbr == "SC"                 : base[1004]  = 4.20
         else:
             base = {
                 1001: 0.42, # Yuuki                 (~12-14% challenger)
                 1002: 2.05, # Satsuki               (~44% front-runner)
                 1003: 1.12, # Moheiji               (~36% main rival)
-                1004: 0.08, # Ayame                 (~3%)
+                1004: 0.06, # Ayame                 (~3% global; stronger in Security HQ)
                 1005: 0.14, # Other Independents    (~5%)
             }
 
             if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.18
             if abbr in ("AH", "FA")         : base[1001] += 0.10
             if abbr in ("GA", "AF")         : base[1003] += 0.12
+            if abbr == "SC"                 : base[1004]  = 1.40
 
         for cand_pk, mult in base.items():
             out.append({
@@ -669,24 +671,60 @@ SHARED_UI_JS = r"""
 }
 
 #no_feedback_button,
-#no_advisor_button                                      {display        : none      !important}
-#state_info p:not(.takafuji-keep),
-#state_result_data_summary p:not(.takafuji-keep)        {display        : none      !important}
+#no_advisor_button,
+.visit_text {display : none !important}
+
+#state_info                 p:not(.takafuji-keep),
+#state_result_data_summary  p:not(.takafuji-keep) {display: none !important}
+
 #game_window h3,
-#game_window h4                                         {text-transform : none      !important}
-#overall_result_container button:not(#resume_button),
-#state_result_container button:not(#resume_button),
-#overall_result button:not(#resume_button),
-#state_result button:not(#resume_button)                {display        : none      !important}
+#game_window h4 {text-transform: none !important}
+
+#overall_result_container   button:not(#resume_button),
+#state_result_container     button:not(#resume_button),
+#overall_result             button:not(#resume_button),
+#state_result               button:not(#resume_button) {display: none !important}
+
+#main_content_area:has(#map_container) {
+    display     : flex      !important;
+    align-items : stretch   !important;
+}
+
+#map_container {
+    background-color    : #ffffff   !important;
+    height              : auto      !important;
+    min-height          : 0         !important;
+}
+
+#menu_container {
+    background-color    : #ffffff   !important;
+    display             : flex      !important;
+    flex-direction      : column    !important;
+}
+
+#overall_result_container,
+#state_result_container,
+#overall_result,
+#state_info,
+#state_result_data_summary {
+    height              : auto      !important;
+    min-height          : 0         !important;
+    margin              : 0         !important;
+    background-color    : #ffffff   !important;
+    border              : none      !important;
+}
+
 #results_container,
 #final_results_description,
 #final_results_description h3,
-#final_results_description p                            {color          : #ffffff   !important}
-.person_image                                           {object-fit     : contain   !important}
+#final_results_description p {color: #ffffff !important}
+
+.person_image {object-fit: contain !important}
+
 #overall_result_ev,
 #ev_bar,
 #electoral_vote_bar,
-.ev_bar                                                 {display        : none      !important}
+.ev_bar {display: none !important}
 `;
 
         document.head.appendChild(st);
@@ -1132,7 +1170,7 @@ SHARED_UI_JS = r"""
             box.querySelectorAll("p, li").forEach(function (el) {
                 const txt = (el.textContent || "").trim();
 
-                if (/^(Electoral Votes|Popular Votes)\s*:/i.test(txt)) {
+                if (/^(Electoral Votes|Popular Votes)\s*:/i.test(txt) || /Click on a state to view more info|Use this map to click/i.test(txt)) {
                     if (el.style.display !== "none") el.style.display = "none";
                     el.classList.remove("takafuji-keep");
                 } else {
@@ -1153,6 +1191,12 @@ SHARED_UI_JS = r"""
                     if (el.tagName === "P" && !el.classList.contains("takafuji-keep")) el.classList.add("takafuji-keep");
                 }
             });
+        });
+
+        root.querySelectorAll("p, span, div").forEach(function (el) {
+            if (el.children.length > 0 && el.tagName === "DIV") return;
+            const txt = (el.textContent || "").trim();
+            if (/Click on a state to view more info|Use this map to click/i.test(txt)) {if (el.style.display !== "none") el.style.display = "none"}
         });
     }
 
@@ -1293,6 +1337,7 @@ SHARED_UI_JS = r"""
 
 YUUKI_CYOA_JS = r"""
 campaignTrail_temp.multiple_endings = true;
+if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {campaignTrail_temp.election_json[0].fields.has_visits = 0}
 
 const takafujiState = {
     Route           : "B",
@@ -1547,12 +1592,20 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     const R = takafujiState.Route;
     const F = takafujiState.flags;
 
-    if (curQid === "Q01")                               return "Q02";
-    if (curQid === "Q02")                               return "Q03";
-    if (curQid === "Q03")                               return "Q04";
-    if (curQid === "Q04")                               return "Q05";
-    if (curQid === "Q05")                               return "Q06";
-    if (curQid === "Q06")                               return "Q07";
+    if (curQid === "Q01") return "Q02";
+    if (curQid === "Q02") return "Q03";
+    if (curQid === "Q03") return "Q04";
+    if (curQid === "Q04") return "Q05";
+    if (curQid === "Q05") return "Q06";
+
+    if (curQid === "Q06") {
+        if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {
+            campaignTrail_temp.election_json[0].fields.has_visits = 1;
+        }
+
+        return "Q07";
+    }
+
     if (curQid === "Q07")                               return "Q08";
     if (curQid === "Q08")                               return R === "A"                            ? "Q09A"    : (R === "B" ? "Q09B" : "Q09C");
     if (curQid === "Q09A")                              return "Q10A";
@@ -1835,6 +1888,8 @@ syncCandidateEndingMessages();
 SATSUKI_CYOA_JS = r"""
 campaignTrail_temp.multiple_endings                                 = true;
 campaignTrail_temp.global_parameter_json[0].fields.question_count   = 24;
+
+if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {campaignTrail_temp.election_json[0].fields.has_visits = 1}
 
 const takafujiState = {
     Hazuki          : 0,

@@ -139,7 +139,7 @@ campaignTrail_temp.candidate_json = [{
         "description"                   : "Head of General Affairs and recognizable across campus by the eccentric, unmoving mask he wears at all times, Tatsumi Moheiji—derisively dubbed \"That Guy\" by rivals—is a master of populist appeal and political strategy. Positioned as a charismatic champion of the average student, Moheiji offers a warm, accessible alternative to Satsuki's cold corporate austerity.",
         "color_hex"                     : "#c83232",
         "secondary_color_hex"           : null,
-        "is_active"                     : 0,
+        "is_active"                     : 1,
         "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/Moheiji.webp",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
@@ -383,21 +383,70 @@ document.head.innerHTML                 +=  `<style>
 }
 
 #no_feedback_button, #no_advisor_button {display: none !important}
+
+#game_window:has(#running_mate_id_button) .inner_window_w_desc,
+#game_window:has(#running_mate_id_button) #running_mate_form,
+#game_window:has(#running_mate_id_button) #running_mate_description_window,
+#running_mate_id_button,
+#running_mate_id_back {
+    visibility  : hidden    !important;
+    opacity     : 0         !important;
+}
 </style>`;
 
-$(document).off("click.takafujiSkipRM").on("click.takafujiSkipRM", "#candidate_id_button",          function () {setTimeout(function () {$("#running_mate_id_button")   .click()}, 0)});
-$(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_selection_id_back",   function () {setTimeout(function () {$("#running_mate_id_back")     .click()}, 0)});
+var takafujiRmDir = "fwd";
+
+$(document).off("click.takafujiSkipRM").on("click.takafujiSkipRM", "#candidate_id_button", function (ev) {
+    const sel = document.getElementById("candidate_id");
+
+    if (sel && String(sel.value) === "1003") {
+        ev.preventDefault();
+        ev.stopImmediatePropagation();
+        return false;
+    }
+
+    takafujiRmDir = "fwd";
+    setTimeout(function () {const b = document.getElementById("running_mate_id_button"); if (b) b.click()}, 0);
+});
+
+$(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_selection_id_back", function () {
+    takafujiRmDir = "back";
+    setTimeout(function () {const b = document.getElementById("running_mate_id_back"); if (b) b.click()}, 0);
+});
 
 (function initTakafujiGameMode() {
+    function syncMoheijiContinue() {
+        const candSel = document.getElementById("candidate_id");
+        const candBtn = document.getElementById("candidate_id_button");
+
+        if (!candSel || !candBtn) return;
+
+        if (!candSel.dataset.takafujiMoheijiBound) {
+            candSel.dataset.takafujiMoheijiBound = "1";
+            candSel.addEventListener("change", syncMoheijiContinue);
+        }
+
+        const isMoheiji         = String(candSel.value) === "1003";
+        candBtn.style.display   = isMoheiji ? "none" : "";
+        candBtn.disabled        = isMoheiji;
+    }
+
     function patchSetupScreens() {
+        const rmBtn = document.getElementById(takafujiRmDir === "back" ? "running_mate_id_back" : "running_mate_id_button");
+
+        if (rmBtn && !rmBtn.dataset.takafujiClicked) {
+            rmBtn.dataset.takafujiClicked = "1";
+            rmBtn.click();
+            return;
+        }
+
+        syncMoheijiContinue();
         const candSum = document.getElementById("candidate_summary");
 
-        if (candSum) {
-            candSum.querySelectorAll("li, p").forEach(function (el) {
-                const txt = (el.textContent || "").trim();
-                if (/^(Name|Party|Home State)\s*:/i.test(txt)) el.style.display = "none";
-            });
-        }
+        if (candSum) candSum.querySelectorAll("li, p").forEach(function (el) {
+            const txt = (el.textContent || "").trim();
+            if (/^(Name|Party|Home State)\s*:/i.test(txt)) el.style.display = "none";
+        });
 
         const diffSel = document.getElementById("difficulty_level_id");
 
