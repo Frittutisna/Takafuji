@@ -41,24 +41,24 @@ ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
 
 # PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, Map Coordinates
 PRECINCTS = [
-    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 70,  50, 125,  76)),
-    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (245,  35, 125,  76)),
-    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (425,  50, 125,  76)),
-    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (620,  38, 120,  74)),
-    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 55, 185, 120,  76)),
-    (106, "CM", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 85, 305, 115,  74)),
-    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (270, 175, 140,  84)),
-    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (290, 300, 130,  78)),
-    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (485, 175, 145,  76)),
-    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (510, 295, 125,  76)),
-    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (765, 135, 115,  70)),
-    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (790, 235, 115,  70)),
-    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (760, 335, 110,  68)),
-    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 70, 440, 105,  68)),
-    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (225, 430, 120,  74)),
-    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (400, 445, 120,  74)),
-    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (575, 430, 135,  76)),
-    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (775, 445, 120,  74)),
+    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 40,  40, 152,  80)),
+    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (200,  40, 152,  80)),
+    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (360,  40, 152,  80)),
+    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (600,  40, 160,  80)),
+    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 40, 160, 152,  88)),
+    (106, "CM", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 40, 256, 152,  72)),
+    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (280, 160, 200,  96)),
+    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (280, 264, 160,  72)),
+    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (520, 160, 192,  80)),
+    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (560, 248, 152,  80)),
+    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (792, 120, 128,  64)),
+    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (792, 192, 128,  64)),
+    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (792, 264, 128,  56)),
+    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 40, 400, 112,  64)),
+    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (200, 400, 144,  72)),
+    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (352, 400, 144,  72)),
+    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (560, 400, 192,  88)),
+    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (792, 400, 128,  80)),
 ]
 
 assert sum(p[3] for p in PRECINCTS) == 6000, "[!] Precinct students must sum to 6,000"
@@ -668,8 +668,12 @@ SHARED_UI_JS = r"""
     padding-top         : 4px           !important;
 }
 
-#no_feedback_button,                #no_advisor_button                                  {display: none !important}
-#state_info p:not(.takafuji-keep),  #state_result_data_summary p:not(.takafuji-keep)    {display: none !important}
+#no_feedback_button,                #no_advisor_button                                                                      {display        : none      !important}
+#state_info p:not(.takafuji-keep),  #state_result_data_summary p:not(.takafuji-keep)                                        {display        : none      !important}
+#state_info h3, #state_result h3, #state_result_container h3, #state_result_data_summary h3, #overall_details_container h3  {text-transform : none      !important}
+#results_container, #final_results_description, #final_results_description h3, #final_results_description p                 {color          : #ffffff   !important}
+.person_image                                                                                                               {object-fit     : contain   !important}
+#overall_result_ev, #ev_bar, #electoral_vote_bar, .ev_bar                                                                   {display        : none      !important}
 `;
 
         document.head.appendChild(st);
@@ -899,7 +903,7 @@ SHARED_UI_JS = r"""
 
     function decorateTooltips(root) {
         if (!termRegex || !root || typeof document === "undefined" || !document.createTreeWalker) return;
-        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description p") : [];
+        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p") : [];
 
         targets.forEach(function (el) {
             if (el.dataset && el.dataset.takafujiTipped) return;
@@ -959,18 +963,120 @@ SHARED_UI_JS = r"""
 
     function hideStateSummaryEvPv(root) {
         if (!root || !root.querySelectorAll) return;
+        const headingBoxes = root.querySelectorAll("#state_info, #state_result, #state_result_container, #state_result_data_summary, #overall_details_container");
+
+        headingBoxes.forEach(function (box) {
+            box.querySelectorAll("h1, h2, h3, h4, strong, span, p, div").forEach(function (hd) {
+                if (hd.children.length > 0 && (hd.tagName === "DIV" || hd.tagName === "P")) return;
+                const t = (hd.textContent || "").trim();
+
+                if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
+                    hd.textContent          = "Estimated Support";
+                    hd.style.textTransform  = "none";
+                } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
+                    hd.textContent          = "Profile";
+                    hd.style.textTransform  = "none";
+                } else if (t === "Estimated Support" || t === "Profile") {
+                    if (hd.style.textTransform !== "none") hd.style.textTransform = "none";
+                }
+            });
+        });
+
         const boxes = root.querySelectorAll("#state_info, #state_result_data_summary");
 
         boxes.forEach(function (box) {
             box.querySelectorAll("p, li").forEach(function (el) {
                 const txt = (el.textContent || "").trim();
+
                 if (/^(Electoral Votes|Popular Votes)\s*:/i.test(txt)) {
-                    el.style.display = "none";
+                    if (el.style.display !== "none") el.style.display = "none";
                     el.classList.remove("takafuji-keep");
-                } else if (el.tagName === "P") {
-                    el.classList.add("takafuji-keep");
+                } else {
+                    for (let i = 0; i < el.childNodes.length; i++) {
+                        const child = el.childNodes[i];
+
+                        if (child.nodeType === 3 && /\s*(?:--|—|–)\s*/.test(child.nodeValue)) {
+                            const updated = child.nodeValue.replace(/\s*(?:--|—|–)\s*/, ": ");
+                            if (child.nodeValue !== updated) child.nodeValue = updated;
+                        }
+                    }
+
+                    if (el.tagName === "P" && !el.classList.contains("takafuji-keep")) el.classList.add("takafuji-keep");
                 }
             });
+        });
+    }
+
+    function polishTakafujiUI(root) {
+        if (!root || !root.querySelectorAll) return;
+
+        root.querySelectorAll("h1, h2, h3, h4, th, strong, .overall_result_header").forEach(function (el) {
+            const t = (el.textContent || "").trim();
+
+            if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
+                el.textContent          = "Estimated Support";
+                el.style.textTransform  = "none";
+            } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
+                el.textContent          = "Profile";
+                el.style.textTransform  = "none";
+            } else if (t === "Estimated Support" || t === "Profile") {
+                if (el.style.textTransform !== "none") el.style.textTransform = "none";
+            }
+        });
+
+        if (typeof document !== "undefined" && document.createTreeWalker) {
+            const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+            let node;
+
+            while ((node = walker.nextNode())) {
+                if (node.nodeValue && /Question\s+\d+\s+of\s+\d+/i.test(node.nodeValue)) {
+                    const nextVal = node.nodeValue.replace(/Question\s+(\d+)\s+of\s+\d+/gi, "Question $1");
+                    if (node.nodeValue !== nextVal) node.nodeValue = nextVal;
+                }
+            }
+        }
+
+        root.querySelectorAll("h1, h2, h3, h4, p, li, div").forEach(function (el) {
+            if (el.children.length > 0 && el.tagName === "DIV") return;
+            const txt = (el.textContent || "").trim();
+
+            if (/^(Projected\s+|Est\.?\s+|Total\s+)?Electoral\s+Votes?\b/i.test(txt) || /^\d+\s+to\s+win\b/i.test(txt) || /Electoral\s+Votes?\s*:/i.test(txt)) {
+                if (el.style.display !== "none") el.style.display = "none";
+
+                if (/^H[1-4]$/.test(el.tagName)) {
+                    const sib = el.nextElementSibling;
+
+                    if (sib && (sib.tagName === "UL" || sib.tagName === "P" || sib.tagName === "DIV") && !/Popular\s+Vote/i.test(sib.textContent || "")) {
+                        if (sib.style.display !== "none") sib.style.display = "none";
+                    }
+                }
+            }
+        });
+
+        root.querySelectorAll("table").forEach(function (tbl) {
+            const headerRow = tbl.querySelector("tr");
+            if (!headerRow) return;
+
+            const headers   = Array.from(headerRow.children);
+            const evCols    = [];
+
+            headers.forEach(function (th, idx) {if (/electoral\s*vote|^ev$/i.test((th.textContent || "").trim())) evCols.push(idx)});
+            if (!evCols.length) return;
+
+            tbl.querySelectorAll("tr").forEach(function (tr) {
+                evCols.forEach(function (idx) {
+                    if (tr.children[idx] && tr.children[idx].style.display !== "none") tr.children[idx].style.display = "none";
+                });
+            });
+        });
+
+        root.querySelectorAll(".person_image, #final_results_description img").forEach(function (img) {
+            const src = img.getAttribute("src") || "";
+
+            if (!src || src === "undefined" || src === "null" || (img.complete && img.naturalWidth === 0)) {
+                const fallback = (typeof campaignTrail_temp !== "undefined" && (campaignTrail_temp.image || campaignTrail_temp.candidate_image_url)) || "https://file.garden/agPr6wzKlhVH5W33/Election.png";
+                if (img.src !== fallback) img.src = fallback;
+            }
         });
     }
 
@@ -980,21 +1086,45 @@ SHARED_UI_JS = r"""
 
         nodes.forEach(function (el) {
             const txt = el.textContent || "";
+
             if (/You have chosen to visit (?!the ).+?\s*(?:--|—|–)\s*is this correct\?/i.test(txt)) {
-                el.textContent = txt.replace(/You have chosen to visit (?!the )(.+?)\s*(?:--|—|–)\s*is this correct\?/i, "You have chosen to visit the $1; is this correct?");
+                const updated = txt.replace(/You have chosen to visit (?!the )(.+?)\s*(?:--|—|–)\s*is this correct\?/i, "You have chosen to visit the $1; is this correct?");
+                if (el.textContent !== updated) el.textContent = updated;
             }
         });
     }
 
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
-        let ticking = false;
+        let ticking     = false;
+        const target    = document.getElementById("game_window") || document.body;
 
-        const obs = new MutationObserver(function () {
+        function runDomPatches() {
             const gw = document.getElementById("game_window") || document.body;
             if (!gw) return;
 
-            hideStateSummaryEvPv    (gw);
-            rewriteVisitConfirmText (gw);
+            obs.disconnect();
+
+            try {
+                hideStateSummaryEvPv    (gw);
+                hideNoAdviceButtons     (gw);
+                polishTakafujiUI        (gw);
+                rewriteVisitConfirmText (gw);
+                decorateTooltips        (gw);
+
+                const frd = document.getElementById("final_results_description");
+                if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
+            } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
+        }
+
+        const obs = new MutationObserver(function () {
+            const gw = document.getElementById("game_window") || document.body;
+
+            if (gw) {
+                obs.disconnect();
+
+                try     {hideStateSummaryEvPv(gw)}
+                finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
+            }
 
             if (typeof window !== "undefined" && typeof window.takafujiSyncCYOA === "function") {window.takafujiSyncCYOA()}
 
@@ -1003,17 +1133,10 @@ SHARED_UI_JS = r"""
 
             setTimeout(function () {
                 ticking = false;
-
-                hideNoAdviceButtons     (gw);
-                rewriteVisitConfirmText (gw);
-                decorateTooltips        (gw);
-
-                const frd = document.getElementById("final_results_description");
-                if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
+                runDomPatches();
             }, 30);
         });
 
-        const target = document.getElementById("game_window") || document.body;
         if (target && target.nodeType === 1) {obs.observe(target, {childList: true, subtree: true})}
     }
 })();
@@ -1532,7 +1655,11 @@ function resolveYuukiEnding(overall_results) {
 }
 
 endingPicker = function (out, totv, aa, quickstats) {
-    const end                   = resolveYuukiEnding(aa);
+    const end       = resolveYuukiEnding(aa);
+    const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
+
+    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [end.html];
 
@@ -1938,8 +2065,11 @@ function resolveSatsukiEnding(overall_results) {
 }
 
 endingPicker = function (out, totv, aa, quickstats) {
-    const end = resolveSatsukiEnding(aa);
+    const end       = resolveSatsukiEnding(aa);
+    const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
+    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [end.html];
 

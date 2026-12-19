@@ -6,24 +6,24 @@ campaignTrail_temp.candidate_last_name     = "Yuuki";
 campaignTrail_temp.running_mate_last_name  = "CRC";
 
 const TAKAFUJI_STATE_SHAPES = {
-    "Y1": "M80,50L185,50Q195,50 195,60L195,116Q195,126 185,126L80,126Q70,126 70,116L70,60Q70,50 80,50Z",
-    "Y2": "M255,35L360,35Q370,35 370,45L370,101Q370,111 360,111L255,111Q245,111 245,101L245,45Q245,35 255,35Z",
-    "Y3": "M435,50L540,50Q550,50 550,60L550,116Q550,126 540,126L435,126Q425,126 425,116L425,60Q425,50 435,50Z",
-    "LB": "M630,38L730,38Q740,38 740,48L740,102Q740,112 730,112L630,112Q620,112 620,102L620,48Q620,38 630,38Z",
-    "AH": "M65,185L165,185Q175,185 175,195L175,251Q175,261 165,261L65,261Q55,261 55,251L55,195Q55,185 65,185Z",
-    "CM": "M95,305L190,305Q200,305 200,315L200,369Q200,379 190,379L95,379Q85,379 85,369L85,315Q85,305 95,305Z",
-    "MH": "M280,175L400,175Q410,175 410,185L410,249Q410,259 400,259L280,259Q270,259 270,249L270,185Q270,175 280,175Z",
-    "CN": "M300,300L410,300Q420,300 420,310L420,368Q420,378 410,378L300,378Q290,378 290,368L290,310Q290,300 300,300Z",
-    "AF": "M495,175L620,175Q630,175 630,185L630,241Q630,251 620,251L495,251Q485,251 485,241L485,185Q485,175 495,175Z",
-    "GY": "M520,295L625,295Q635,295 635,305L635,361Q635,371 625,371L520,371Q510,371 510,361L510,305Q510,295 520,295Z",
-    "TR": "M775,135L870,135Q880,135 880,145L880,195Q880,205 870,205L775,205Q765,205 765,195L765,145Q765,135 775,135Z",
-    "GA": "M800,235L895,235Q905,235 905,245L905,295Q905,305 895,305L800,305Q790,305 790,295L790,245Q790,235 800,235Z",
-    "SC": "M770,335L860,335Q870,335 870,345L870,393Q870,403 860,403L770,403Q760,403 760,393L760,345Q760,335 770,335Z",
-    "AS": "M80,440L165,440Q175,440 175,450L175,498Q175,508 165,508L80,508Q70,508 70,498L70,450Q70,440 80,440Z",
-    "FA": "M235,430L335,430Q345,430 345,440L345,494Q345,504 335,504L235,504Q225,504 225,494L225,440Q225,430 235,430Z",
-    "TK": "M410,445L510,445Q520,445 520,455L520,509Q520,519 510,519L410,519Q400,519 400,509L400,455Q400,445 410,445Z",
-    "MS": "M585,430L700,430Q710,430 710,440L710,496Q710,506 700,506L585,506Q575,506 575,496L575,440Q575,430 585,430Z",
-    "DM": "M785,445L885,445Q895,445 895,455L895,509Q895,519 885,519L785,519Q775,519 775,509L775,455Q775,445 785,445Z"
+    "Y1": "M50,40L182,40Q192,40 192,50L192,110Q192,120 182,120L50,120Q40,120 40,110L40,50Q40,40 50,40Z",
+    "Y2": "M210,40L342,40Q352,40 352,50L352,110Q352,120 342,120L210,120Q200,120 200,110L200,50Q200,40 210,40Z",
+    "Y3": "M370,40L502,40Q512,40 512,50L512,110Q512,120 502,120L370,120Q360,120 360,110L360,50Q360,40 370,40Z",
+    "LB": "M610,40L750,40Q760,40 760,50L760,110Q760,120 750,120L610,120Q600,120 600,110L600,50Q600,40 610,40Z",
+    "AH": "M50,160L182,160Q192,160 192,170L192,238Q192,248 182,248L50,248Q40,248 40,238L40,170Q40,160 50,160Z",
+    "CM": "M50,256L182,256Q192,256 192,266L192,318Q192,328 182,328L50,328Q40,328 40,318L40,266Q40,256 50,256Z",
+    "MH": "M290,160L470,160Q480,160 480,170L480,246Q480,256 470,256L290,256Q280,256 280,246L280,170Q280,160 290,160Z",
+    "CN": "M290,264L430,264Q440,264 440,274L440,326Q440,336 430,336L290,336Q280,336 280,326L280,274Q280,264 290,264Z",
+    "AF": "M530,160L702,160Q712,160 712,170L712,230Q712,240 702,240L530,240Q520,240 520,230L520,170Q520,160 530,160Z",
+    "GY": "M570,248L702,248Q712,248 712,258L712,318Q712,328 702,328L570,328Q560,328 560,318L560,258Q560,248 570,248Z",
+    "TR": "M802,120L910,120Q920,120 920,130L920,174Q920,184 910,184L802,184Q792,184 792,174L792,130Q792,120 802,120Z",
+    "GA": "M802,192L910,192Q920,192 920,202L920,246Q920,256 910,256L802,256Q792,256 792,246L792,202Q792,192 802,192Z",
+    "SC": "M802,264L910,264Q920,264 920,274L920,310Q920,320 910,320L802,320Q792,320 792,310L792,274Q792,264 802,264Z",
+    "AS": "M50,400L142,400Q152,400 152,410L152,454Q152,464 142,464L50,464Q40,464 40,454L40,410Q40,400 50,400Z",
+    "FA": "M210,400L334,400Q344,400 344,410L344,462Q344,472 334,472L210,472Q200,472 200,462L200,410Q200,400 210,400Z",
+    "TK": "M362,400L486,400Q496,400 496,410L496,462Q496,472 486,472L362,472Q352,472 352,462L352,410Q352,400 362,400Z",
+    "MS": "M570,400L742,400Q752,400 752,410L752,478Q752,488 742,488L570,488Q560,488 560,478L560,410Q560,400 570,400Z",
+    "DM": "M802,400L910,400Q920,400 920,410L920,470Q920,480 910,480L802,480Q792,480 792,470L792,410Q792,400 802,400Z"
 };
 
 const TAKAFUJI_MAP_LABELS = [
@@ -31,199 +31,199 @@ const TAKAFUJI_MAP_LABELS = [
         "abbr": "Y1",
         "name": "1st-Year Wing",
         "students": 450,
-        "x": 70,
-        "y": 50,
-        "w": 125,
-        "h": 76,
-        "cx": 132,
-        "cy": 88
+        "x": 40,
+        "y": 40,
+        "w": 152,
+        "h": 80,
+        "cx": 116,
+        "cy": 80
     },
     {
         "abbr": "Y2",
         "name": "2nd-Year Wing",
         "students": 450,
-        "x": 245,
-        "y": 35,
-        "w": 125,
-        "h": 76,
-        "cx": 307,
-        "cy": 73
+        "x": 200,
+        "y": 40,
+        "w": 152,
+        "h": 80,
+        "cx": 276,
+        "cy": 80
     },
     {
         "abbr": "Y3",
         "name": "3rd-Year Wing",
         "students": 450,
-        "x": 425,
-        "y": 50,
-        "w": 125,
-        "h": 76,
-        "cx": 487,
-        "cy": 88
+        "x": 360,
+        "y": 40,
+        "w": 152,
+        "h": 80,
+        "cx": 436,
+        "cy": 80
     },
     {
         "abbr": "LB",
         "name": "Library",
         "students": 350,
-        "x": 620,
-        "y": 38,
-        "w": 120,
-        "h": 74,
+        "x": 600,
+        "y": 40,
+        "w": 160,
+        "h": 80,
         "cx": 680,
-        "cy": 75
+        "cy": 80
     },
     {
         "abbr": "AH",
         "name": "Arts and Hobbies Wing",
         "students": 350,
-        "x": 55,
-        "y": 185,
-        "w": 120,
-        "h": 76,
-        "cx": 115,
-        "cy": 223
+        "x": 40,
+        "y": 160,
+        "w": 152,
+        "h": 88,
+        "cx": 116,
+        "cy": 204
     },
     {
         "abbr": "CM",
         "name": "Cultural Annex",
         "students": 300,
-        "x": 85,
-        "y": 305,
-        "w": 115,
-        "h": 74,
-        "cx": 142,
-        "cy": 342
+        "x": 40,
+        "y": 256,
+        "w": 152,
+        "h": 72,
+        "cx": 116,
+        "cy": 292
     },
     {
         "abbr": "MH",
         "name": "Main Hall",
         "students": 400,
-        "x": 270,
-        "y": 175,
-        "w": 140,
-        "h": 84,
-        "cx": 340,
-        "cy": 217
+        "x": 280,
+        "y": 160,
+        "w": 200,
+        "h": 96,
+        "cx": 380,
+        "cy": 208
     },
     {
         "abbr": "CN",
         "name": "Main Canteen",
         "students": 400,
-        "x": 290,
-        "y": 300,
-        "w": 130,
-        "h": 78,
-        "cx": 355,
-        "cy": 339
+        "x": 280,
+        "y": 264,
+        "w": 160,
+        "h": 72,
+        "cx": 360,
+        "cy": 300
     },
     {
         "abbr": "AF",
         "name": "Athletic Field",
         "students": 350,
-        "x": 485,
-        "y": 175,
-        "w": 145,
-        "h": 76,
-        "cx": 557,
-        "cy": 213
+        "x": 520,
+        "y": 160,
+        "w": 192,
+        "h": 80,
+        "cx": 616,
+        "cy": 200
     },
     {
         "abbr": "GY",
         "name": "Gymnasium",
         "students": 300,
-        "x": 510,
-        "y": 295,
-        "w": 125,
-        "h": 76,
-        "cx": 572,
-        "cy": 333
+        "x": 560,
+        "y": 248,
+        "w": 152,
+        "h": 80,
+        "cx": 636,
+        "cy": 288
     },
     {
         "abbr": "TR",
         "name": "Treasury HQ",
         "students": 250,
-        "x": 765,
-        "y": 135,
-        "w": 115,
-        "h": 70,
-        "cx": 822,
-        "cy": 170
+        "x": 792,
+        "y": 120,
+        "w": 128,
+        "h": 64,
+        "cx": 856,
+        "cy": 152
     },
     {
         "abbr": "GA",
         "name": "General Affairs HQ",
         "students": 250,
-        "x": 790,
-        "y": 235,
-        "w": 115,
-        "h": 70,
-        "cx": 847,
-        "cy": 270
+        "x": 792,
+        "y": 192,
+        "w": 128,
+        "h": 64,
+        "cx": 856,
+        "cy": 224
     },
     {
         "abbr": "SC",
         "name": "Security HQ",
         "students": 200,
-        "x": 760,
-        "y": 335,
-        "w": 110,
-        "h": 68,
-        "cx": 815,
-        "cy": 369
+        "x": 792,
+        "y": 264,
+        "w": 128,
+        "h": 56,
+        "cx": 856,
+        "cy": 292
     },
     {
         "abbr": "AS",
         "name": "Asougi Office",
         "students": 150,
-        "x": 70,
-        "y": 440,
-        "w": 105,
-        "h": 68,
-        "cx": 122,
-        "cy": 474
+        "x": 40,
+        "y": 400,
+        "w": 112,
+        "h": 64,
+        "cx": 96,
+        "cy": 432
     },
     {
         "abbr": "FA",
         "name": "FinAid Office",
         "students": 300,
-        "x": 225,
-        "y": 430,
-        "w": 120,
-        "h": 74,
-        "cx": 285,
-        "cy": 467
+        "x": 200,
+        "y": 400,
+        "w": 144,
+        "h": 72,
+        "cx": 272,
+        "cy": 436
     },
     {
         "abbr": "TK",
         "name": "Takos",
         "students": 300,
-        "x": 400,
-        "y": 445,
-        "w": 120,
-        "h": 74,
-        "cx": 460,
-        "cy": 482
+        "x": 352,
+        "y": 400,
+        "w": 144,
+        "h": 72,
+        "cx": 424,
+        "cy": 436
     },
     {
         "abbr": "MS",
         "name": "Metro Station",
         "students": 450,
-        "x": 575,
-        "y": 430,
-        "w": 135,
-        "h": 76,
-        "cx": 642,
-        "cy": 468
+        "x": 560,
+        "y": 400,
+        "w": 192,
+        "h": 88,
+        "cx": 656,
+        "cy": 444
     },
     {
         "abbr": "DM",
         "name": "Dormitories",
         "students": 300,
-        "x": 775,
-        "y": 445,
-        "w": 120,
-        "h": 74,
-        "cx": 835,
-        "cy": 482
+        "x": 792,
+        "y": 400,
+        "w": 128,
+        "h": 80,
+        "cx": 856,
+        "cy": 440
     }
 ];
 
@@ -13848,8 +13848,12 @@ const takafujiEndings = {
     padding-top         : 4px           !important;
 }
 
-#no_feedback_button,                #no_advisor_button                                  {display: none !important}
-#state_info p:not(.takafuji-keep),  #state_result_data_summary p:not(.takafuji-keep)    {display: none !important}
+#no_feedback_button,                #no_advisor_button                                                                      {display        : none      !important}
+#state_info p:not(.takafuji-keep),  #state_result_data_summary p:not(.takafuji-keep)                                        {display        : none      !important}
+#state_info h3, #state_result h3, #state_result_container h3, #state_result_data_summary h3, #overall_details_container h3  {text-transform : none      !important}
+#results_container, #final_results_description, #final_results_description h3, #final_results_description p                 {color          : #ffffff   !important}
+.person_image                                                                                                               {object-fit     : contain   !important}
+#overall_result_ev, #ev_bar, #electoral_vote_bar, .ev_bar                                                                   {display        : none      !important}
 `;
 
         document.head.appendChild(st);
@@ -14079,7 +14083,7 @@ const takafujiEndings = {
 
     function decorateTooltips(root) {
         if (!termRegex || !root || typeof document === "undefined" || !document.createTreeWalker) return;
-        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description p") : [];
+        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p") : [];
 
         targets.forEach(function (el) {
             if (el.dataset && el.dataset.takafujiTipped) return;
@@ -14139,18 +14143,120 @@ const takafujiEndings = {
 
     function hideStateSummaryEvPv(root) {
         if (!root || !root.querySelectorAll) return;
+        const headingBoxes = root.querySelectorAll("#state_info, #state_result, #state_result_container, #state_result_data_summary, #overall_details_container");
+
+        headingBoxes.forEach(function (box) {
+            box.querySelectorAll("h1, h2, h3, h4, strong, span, p, div").forEach(function (hd) {
+                if (hd.children.length > 0 && (hd.tagName === "DIV" || hd.tagName === "P")) return;
+                const t = (hd.textContent || "").trim();
+
+                if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
+                    hd.textContent          = "Estimated Support";
+                    hd.style.textTransform  = "none";
+                } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
+                    hd.textContent          = "Profile";
+                    hd.style.textTransform  = "none";
+                } else if (t === "Estimated Support" || t === "Profile") {
+                    if (hd.style.textTransform !== "none") hd.style.textTransform = "none";
+                }
+            });
+        });
+
         const boxes = root.querySelectorAll("#state_info, #state_result_data_summary");
 
         boxes.forEach(function (box) {
             box.querySelectorAll("p, li").forEach(function (el) {
                 const txt = (el.textContent || "").trim();
+
                 if (/^(Electoral Votes|Popular Votes)\s*:/i.test(txt)) {
-                    el.style.display = "none";
+                    if (el.style.display !== "none") el.style.display = "none";
                     el.classList.remove("takafuji-keep");
-                } else if (el.tagName === "P") {
-                    el.classList.add("takafuji-keep");
+                } else {
+                    for (let i = 0; i < el.childNodes.length; i++) {
+                        const child = el.childNodes[i];
+
+                        if (child.nodeType === 3 && /\s*(?:--|—|–)\s*/.test(child.nodeValue)) {
+                            const updated = child.nodeValue.replace(/\s*(?:--|—|–)\s*/, ": ");
+                            if (child.nodeValue !== updated) child.nodeValue = updated;
+                        }
+                    }
+
+                    if (el.tagName === "P" && !el.classList.contains("takafuji-keep")) el.classList.add("takafuji-keep");
                 }
             });
+        });
+    }
+
+    function polishTakafujiUI(root) {
+        if (!root || !root.querySelectorAll) return;
+
+        root.querySelectorAll("h1, h2, h3, h4, th, strong, .overall_result_header").forEach(function (el) {
+            const t = (el.textContent || "").trim();
+
+            if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
+                el.textContent          = "Estimated Support";
+                el.style.textTransform  = "none";
+            } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
+                el.textContent          = "Profile";
+                el.style.textTransform  = "none";
+            } else if (t === "Estimated Support" || t === "Profile") {
+                if (el.style.textTransform !== "none") el.style.textTransform = "none";
+            }
+        });
+
+        if (typeof document !== "undefined" && document.createTreeWalker) {
+            const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+            let node;
+
+            while ((node = walker.nextNode())) {
+                if (node.nodeValue && /Question\s+\d+\s+of\s+\d+/i.test(node.nodeValue)) {
+                    const nextVal = node.nodeValue.replace(/Question\s+(\d+)\s+of\s+\d+/gi, "Question $1");
+                    if (node.nodeValue !== nextVal) node.nodeValue = nextVal;
+                }
+            }
+        }
+
+        root.querySelectorAll("h1, h2, h3, h4, p, li, div").forEach(function (el) {
+            if (el.children.length > 0 && el.tagName === "DIV") return;
+            const txt = (el.textContent || "").trim();
+
+            if (/^(Projected\s+|Est\.?\s+|Total\s+)?Electoral\s+Votes?\b/i.test(txt) || /^\d+\s+to\s+win\b/i.test(txt) || /Electoral\s+Votes?\s*:/i.test(txt)) {
+                if (el.style.display !== "none") el.style.display = "none";
+
+                if (/^H[1-4]$/.test(el.tagName)) {
+                    const sib = el.nextElementSibling;
+
+                    if (sib && (sib.tagName === "UL" || sib.tagName === "P" || sib.tagName === "DIV") && !/Popular\s+Vote/i.test(sib.textContent || "")) {
+                        if (sib.style.display !== "none") sib.style.display = "none";
+                    }
+                }
+            }
+        });
+
+        root.querySelectorAll("table").forEach(function (tbl) {
+            const headerRow = tbl.querySelector("tr");
+            if (!headerRow) return;
+
+            const headers   = Array.from(headerRow.children);
+            const evCols    = [];
+
+            headers.forEach(function (th, idx) {if (/electoral\s*vote|^ev$/i.test((th.textContent || "").trim())) evCols.push(idx)});
+            if (!evCols.length) return;
+
+            tbl.querySelectorAll("tr").forEach(function (tr) {
+                evCols.forEach(function (idx) {
+                    if (tr.children[idx] && tr.children[idx].style.display !== "none") tr.children[idx].style.display = "none";
+                });
+            });
+        });
+
+        root.querySelectorAll(".person_image, #final_results_description img").forEach(function (img) {
+            const src = img.getAttribute("src") || "";
+
+            if (!src || src === "undefined" || src === "null" || (img.complete && img.naturalWidth === 0)) {
+                const fallback = (typeof campaignTrail_temp !== "undefined" && (campaignTrail_temp.image || campaignTrail_temp.candidate_image_url)) || "https://file.garden/agPr6wzKlhVH5W33/Election.png";
+                if (img.src !== fallback) img.src = fallback;
+            }
         });
     }
 
@@ -14160,21 +14266,45 @@ const takafujiEndings = {
 
         nodes.forEach(function (el) {
             const txt = el.textContent || "";
+
             if (/You have chosen to visit (?!the ).+?\s*(?:--|—|–)\s*is this correct\?/i.test(txt)) {
-                el.textContent = txt.replace(/You have chosen to visit (?!the )(.+?)\s*(?:--|—|–)\s*is this correct\?/i, "You have chosen to visit the $1; is this correct?");
+                const updated = txt.replace(/You have chosen to visit (?!the )(.+?)\s*(?:--|—|–)\s*is this correct\?/i, "You have chosen to visit the $1; is this correct?");
+                if (el.textContent !== updated) el.textContent = updated;
             }
         });
     }
 
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
-        let ticking = false;
+        let ticking     = false;
+        const target    = document.getElementById("game_window") || document.body;
 
-        const obs = new MutationObserver(function () {
+        function runDomPatches() {
             const gw = document.getElementById("game_window") || document.body;
             if (!gw) return;
 
-            hideStateSummaryEvPv    (gw);
-            rewriteVisitConfirmText (gw);
+            obs.disconnect();
+
+            try {
+                hideStateSummaryEvPv    (gw);
+                hideNoAdviceButtons     (gw);
+                polishTakafujiUI        (gw);
+                rewriteVisitConfirmText (gw);
+                decorateTooltips        (gw);
+
+                const frd = document.getElementById("final_results_description");
+                if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
+            } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
+        }
+
+        const obs = new MutationObserver(function () {
+            const gw = document.getElementById("game_window") || document.body;
+
+            if (gw) {
+                obs.disconnect();
+
+                try     {hideStateSummaryEvPv(gw)}
+                finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
+            }
 
             if (typeof window !== "undefined" && typeof window.takafujiSyncCYOA === "function") {window.takafujiSyncCYOA()}
 
@@ -14183,17 +14313,10 @@ const takafujiEndings = {
 
             setTimeout(function () {
                 ticking = false;
-
-                hideNoAdviceButtons     (gw);
-                rewriteVisitConfirmText (gw);
-                decorateTooltips        (gw);
-
-                const frd = document.getElementById("final_results_description");
-                if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
+                runDomPatches();
             }, 30);
         });
 
-        const target = document.getElementById("game_window") || document.body;
         if (target && target.nodeType === 1) {obs.observe(target, {childList: true, subtree: true})}
     }
 })();
@@ -14710,7 +14833,11 @@ function resolveYuukiEnding(overall_results) {
 }
 
 endingPicker = function (out, totv, aa, quickstats) {
-    const end                   = resolveYuukiEnding(aa);
+    const end       = resolveYuukiEnding(aa);
+    const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
+
+    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [end.html];
 

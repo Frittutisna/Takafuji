@@ -300,7 +300,7 @@ jet_data = {
     "innerWindowColor"      : "#ffffff",
     "bannerImageUrl"        : "",
     "backgroundImageUrl"    : "https://file.garden/agPr6wzKlhVH5W33/Background.png",
-    "endingTextColor"       : "#000000",
+    "endingTextColor"       : "#FFFFFF",
     "customQuote"           : "\"It's Oo-JI-ma, not Ooshima!\"—Ooshima Yuuki, whenever people mispronounce his name",
     "gameTitle"             : "Takafuji Campaign Trail"
 }
@@ -320,8 +320,10 @@ $(".container")     [0].style.backgroundColor = "#FFFFFF";
 document.getElementById("header").src   =   "";
 document.body.background                =   "https://file.garden/agPr6wzKlhVH5W33/Background.png";
 document.head.innerHTML                 +=  `<style>
-#results_container      {color              : #000000}
-.inner_window_w_desc    {background-color   : #ffffff !important}
+
+#results_container, #final_results_description, #final_results_description h3, #final_results_description p {color              : #ffffff !important}
+.person_image                                                                                               {object-fit         : contain   !important}
+.inner_window_w_desc                                                                                        {background-color   : #ffffff !important}
 
 #candidate_image img, #running_mate_image img {
     width           : 100%      !important;
