@@ -1758,13 +1758,13 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js)
     usmap_shapes, usmap_labels                  = build_usmap_shapes()
 
     if mode == "yuuki": ticket_header = [
-        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/Yuuki.png";',
+        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/Yuuki.webp";',
         'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/Logo1.png";',
         'campaignTrail_temp.candidate_last_name     = "Yuuki";',
         'campaignTrail_temp.running_mate_last_name  = "CRC";',
     ]
     else: ticket_header = [
-        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/Satsuki.png";',
+        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/Satsuki.webp";',
         'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/Logo2.png";',
         'campaignTrail_temp.candidate_last_name     = "Satsuki";',
         'campaignTrail_temp.running_mate_last_name  = "Functional Groups";',
