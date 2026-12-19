@@ -99,32 +99,32 @@ ISSUES = [
 ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
 
 # 18 Precincts summing to 6,000 students (600 EVs = 1 EV per 10 students)
+# Coordinates fit cleanly inside jquery.usmap's 930x590 Raphael viewBox!
 PRECINCTS = [
-    # (pk, abbr, name, students, Clubs, FinAid, Gov, Econ, Optics, weights, poll_close, svg_rect)
-    (101, "Y1", "1st-Year Wing",                 450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 40,  40, 200, 100)),
-    (102, "Y2", "2nd-Year Wing",                 450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (260,  40, 200, 100)),
-    (103, "Y3", "3rd-Year Wing",                 450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (480,  40, 200, 100)),
-    (104, "LB", "Library & Academic Wing",       350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (700,  40, 220, 100)),
-    (105, "AH", "Arts & Hobbies Wing",           350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 40, 165, 195, 115)),
-    (106, "CM", "Culture & Music Annex",         300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 40, 300, 195, 115)),
-    (107, "MH", "Main Hall & Courtyard",         400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (260, 165, 220, 115)),
-    (108, "CN", "Main Canteen",                  400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (260, 300, 220, 115)),
-    (109, "AF", "Athletic Field & Track",        350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (505, 165, 195, 115)),
-    (110, "GY", "Gymnasium & Martial Arts",      300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (505, 300, 195, 115)),
-    (111, "TR", "Treasury & Council Wing",       250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (725, 165, 195,  75)),
-    (112, "GA", "General Affairs & Maint.",      250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (725, 255, 195,  75)),
-    (113, "SC", "Security HQ & Gatehouse",       200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (725, 345, 195,  70)),
-    (114, "AS", "Asougi Media Center",           150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 40, 440, 160, 115)),
-    (115, "FA", "FinAid Office & Work-Study",    300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (220, 440, 165, 115)),
-    (116, "TK", "Takos & Shopping Arcade",       300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (405, 440, 165, 115)),
-    (117, "MS", "Campus Metro Station",          450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (590, 440, 165, 115)),
-    (118, "DM", "Dormitories (Boys' & Girls')",  300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (775, 440, 145, 115)),
+    # (pk, abbr, name, students, Clubs, FinAid, Gov, Econ, Optics, weights, poll_close, rect_xywh)
+    (101, "Y1", "1st-Year Wing",                 450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 25,  30, 205, 110)),
+    (102, "Y2", "2nd-Year Wing",                 450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (245,  30, 205, 110)),
+    (103, "Y3", "3rd-Year Wing",                 450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (465,  30, 205, 110)),
+    (104, "LB", "Library & Academic Wing",       350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (685,  30, 220, 110)),
+    (105, "AH", "Arts & Hobbies Wing",           350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 25, 160, 195, 120)),
+    (106, "CM", "Culture & Music Annex",         300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 25, 295, 195, 120)),
+    (107, "MH", "Main Hall & Courtyard",         400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (235, 160, 225, 120)),
+    (108, "CN", "Main Canteen",                  400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (235, 295, 225, 120)),
+    (109, "AF", "Athletic Field & Track",        350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (475, 160, 200, 120)),
+    (110, "GY", "Gymnasium & Martial Arts",      300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (475, 295, 200, 120)),
+    (111, "TR", "Treasury & Council Wing",       250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (690, 160, 215,  78)),
+    (112, "GA", "General Affairs & Maint.",      250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (690, 250, 215,  78)),
+    (113, "SC", "Security HQ & Gatehouse",       200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (690, 340, 215,  75)),
+    (114, "AS", "Asougi Media Center",           150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 25, 435, 160, 120)),
+    (115, "FA", "FinAid Office & Work-Study",    300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (200, 435, 165, 120)),
+    (116, "TK", "Takos & Shopping Arcade",       300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (380, 435, 165, 120)),
+    (117, "MS", "Campus Metro Station",          450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (560, 435, 165, 120)),
+    (118, "DM", "Dormitories (Boys' & Girls')",  300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (740, 435, 165, 120)),
 ]
 
 assert sum(p[3] for p in PRECINCTS) == 6000, "Precinct students must sum to 6,000!"
 
 CANDIDATE_ISSUES = {
-    # cand_pk: (Clubs, FinAid, Gov, Econ, Optics)
     1001: (-0.75, -0.30, -0.60, -0.30, -0.70),  # Yuuki
     1002: ( 0.85,  0.80,  0.75,  0.85,  0.85),  # Satsuki
     1003: (-0.60,  0.25,  0.40, -0.45, -0.20),  # Moheiji
@@ -133,37 +133,29 @@ CANDIDATE_ISSUES = {
 }
 
 RUNNING_MATE_ISSUES = {
-    2001: (-0.90, -0.30, -0.70, -0.30, -0.80),  # Chisato
-    2002: ( 0.90,  0.80,  0.85,  0.90,  0.90),  # Treasury Advisory Staff
+    2001: (-0.90, -0.30, -0.70, -0.30, -0.80),  # CRC
+    2002: ( 0.90,  0.80,  0.85,  0.90,  0.90),  # Functional Groups
     2003: (-0.50,  0.40,  0.60, -0.50, -0.10),  # GA Lieutenants
 }
 
 
-def build_campus_svg():
-    """Generates a clean, playable 18-precinct SVG campus map compatible with NCT/CTS."""
-    parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" id="takafuji_map">',
-        '<rect width="960" height="580" fill="#eef3f2" rx="10"/>',
-        '<text x="480" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#004d4d">TAKAFUJI ACADEMY — 18 CAMPUS PRECINCTS (6,000 STUDENTS)</text>',
-    ]
+def build_usmap_shapes():
+    """Returns { ABBR: 'Mx,yLx2,yLx2,y2Lx,y2Z' } and label metadata for jquery.usmap."""
+    shapes = {}
+    labels = []
     for p in PRECINCTS:
         abbr, name, students = p[1], p[2], p[3]
         x, y, w, h = p[11]
-        # Path matching rectangle so NCT's SVG state-coloring logic targets <path id="ABBR">
-        d = f"M{x},{y} H{x+w} V{y+h} H{x} Z"
-        parts.append(
-            f'<path id="{abbr}" class="state" d="{d}" fill="#C9C9C9" stroke="#1f3b3b" stroke-width="2" />'
-        )
-        cx, cy = x + w // 2, y + h // 2
+        shapes[abbr] = f"M{x},{y}L{x+w},{y}L{x+w},{y+h}L{x},{y+h}Z"
         short_name = name.replace(" (Boys' & Girls')", "").replace(" & ", " / ")
-        parts.append(
-            f'<text x="{cx}" y="{cy - 4}" text-anchor="middle" pointer-events="none" font-family="sans-serif" font-size="11" font-weight="bold" fill="#111">{short_name}</text>'
-        )
-        parts.append(
-            f'<text x="{cx}" y="{cy + 13}" text-anchor="middle" pointer-events="none" font-family="sans-serif" font-size="10" fill="#333">{students} voters ({abbr})</text>'
-        )
-    parts.append("</svg>")
-    return "".join(parts)
+        labels.append({
+            "abbr": abbr,
+            "name": short_name,
+            "students": students,
+            "cx": x + w // 2,
+            "cy": y + h // 2,
+        })
+    return shapes, labels
 
 
 # ---------------------------------------------------------------------------
@@ -192,6 +184,8 @@ def parse_glossary(filepath):
             "searchString": cur_term,
             "explanationText": " ".join(cur_body).strip(),
         })
+    # Sort longest searchString first so multi-word terms match before sub-words
+    entries.sort(key=lambda e: -len(e["searchString"]))
     return entries
 
 
@@ -209,17 +203,30 @@ def parse_endings(filepath):
         if cur_code:
             if cur_para:
                 cur_paras.append(" ".join(cur_para).strip())
-            html = f"<h3>{cur_title}</h3>" + "".join(f"<p>{p}</p>" for p in cur_paras if p)
-            # Support combined PB/PD header
             if "/" in cur_code:
-                for sub in cur_code.split("/"):
-                    endings[sub.strip()] = {"title": cur_title, "html": html}
+                # Split PB/PD cleanly so PB only sees PB's closing and PD only sees PD's closing
+                subs = [s.strip() for s in cur_code.split("/")]
+                titles = [t.strip() for t in cur_title.split("/")]
+                for idx, sub in enumerate(subs):
+                    sub_title = titles[idx] if idx < len(titles) else cur_title
+                    filtered = []
+                    for p in cur_paras:
+                        if p.startswith("PB:"):
+                            if sub == "PB":
+                                filtered.append(p[3:].strip().lstrip("(").rstrip(")"))
+                        elif p.startswith("PD:"):
+                            if sub == "PD":
+                                filtered.append(p[3:].strip().lstrip("(").rstrip(")"))
+                        else:
+                            filtered.append(p)
+                    html = f"<h3>{sub_title}</h3>" + "".join(f"<p>{p}</p>" for p in filtered if p)
+                    endings[sub] = {"title": sub_title, "html": html}
             else:
+                html = f"<h3>{cur_title}</h3>" + "".join(f"<p>{p}</p>" for p in cur_paras if p)
                 endings[cur_code] = {"title": cur_title, "html": html}
 
     for line in lines:
         m = header_re.match(line.strip())
-        # Avoid matching "PB: (...)" or "PD: (...)" sub-paragraphs inside PB/PD
         if m and not line.strip().startswith(("PB: (", "PD: (", "RuntimeError:", "Developer Note:")):
             flush()
             cur_code = m.group(1).strip()
@@ -237,7 +244,6 @@ def parse_endings(filepath):
 
 
 def parse_effects_block(raw):
-    """Parses '{Clubs -= 2, Poll += 1, Route = A}' into a list of structured ops."""
     inner = raw.strip()[1:-1].strip()
     if not inner:
         return []
@@ -265,31 +271,51 @@ def parse_effects_block(raw):
     return ops
 
 
+def clean_q18_prompt(raw_prompt, ayame_passed=False):
+    """
+    Turns Q18A / Q18BD / Q18C conditional prompt markup
+    ('Common: ... Lone Independent: ... Two Independents: ... Common: ...')
+    into one clean, seamless prompt string with zero raw tags.
+    """
+    if "Lone Independent:" not in raw_prompt and "Two Independents:" not in raw_prompt:
+        return raw_prompt
+    # Split into tagged segments
+    pattern = re.compile(r"(Common:|Lone Independent:|Two Independents:)")
+    tokens = pattern.split(raw_prompt)
+    # tokens = [prefix_before_first_tag, tag1, text1, tag2, text2, ...]
+    out_parts = []
+    if tokens[0].strip():
+        out_parts.append(tokens[0].strip())
+    i = 1
+    while i + 1 < len(tokens):
+        tag = tokens[i].strip()
+        body = tokens[i + 1].strip()
+        # Strip wrapping parens used in Q18A
+        if body.startswith("(") and body.endswith(")"):
+            body = body[1:-1].strip()
+        if tag == "Common:":
+            out_parts.append(body)
+        elif tag == "Lone Independent:" and not ayame_passed:
+            out_parts.append(body)
+        elif tag == "Two Independents:" and ayame_passed:
+            out_parts.append(body)
+        i += 2
+    # Join cleanly without double ellipses
+    joined = " ".join(out_parts)
+    joined = re.sub(r"\.\.\.\s*\.\.\.", " ", joined)
+    joined = re.sub(r"\s+", " ", joined).strip()
+    return joined
+
+
 def parse_script(filepath):
-    """
-    Parses Yuuki.txt or Satsuki.txt into an ordered dict of question objects:
-    {
-      id: "Q01",
-      tag: "[Survey]",
-      prompt: "...",
-      variants: { ... },   # e.g. Lone Independent / Two Independents for Q18
-      choices: [
-        {
-          index: 1,
-          cond: "" or "Route = A, B" or "Still a member" or "Yuuki >= 3",
-          text: "...",
-          outcomes: [
-            { cond: "" or "[Poise >= 3]" or "[Fail]" or "(Route = C)", feedback: "...", effects: [...] }
-          ]
-        }
-      ]
-    }
-    """
     with open(filepath, "r", encoding="utf-8") as f:
         lines = [l.rstrip("\r\n") for l in f]
 
     q_re = re.compile(r"^(Q[0-9A-Za-z\-()/]+)\.\s*(\[[^\]]*\])?\s*(.*)$")
     c_re = re.compile(r"^\[([^\]]*)\]\s*(.*)$")
+    outcome_prefix_re = re.compile(
+        r"^(\[[^\]]+\]|\(Route\s*=\s*[A-Z]\)|\(Q30-1\)|Q14BCD-3|Q38E-[12]|Else)\s*:\s*(\(.*)$"
+    )
 
     questions = {}
     q_order = []
@@ -320,22 +346,22 @@ def parse_script(filepath):
         nonlocal cur_q
         close_choice()
         if cur_q is not None:
-            cur_q["prompt"] = " ".join(cur_q["prompt_lines"]).strip()
+            raw_prompt = " ".join(cur_q["prompt_lines"]).strip()
+            if "Lone Independent:" in raw_prompt or "Two Independents:" in raw_prompt:
+                cur_q["prompt"] = clean_q18_prompt(raw_prompt, ayame_passed=False)
+                cur_q["prompt_two_ind"] = clean_q18_prompt(raw_prompt, ayame_passed=True)
+            else:
+                cur_q["prompt"] = raw_prompt
             del cur_q["prompt_lines"]
             questions[cur_q["id"]] = cur_q
             q_order.append(cur_q["id"])
         cur_q = None
-
-    outcome_prefix_re = re.compile(
-        r"^(\[[^\]]+\]|\(Route\s*=\s*[A-Z]\)|\(Q30-1\)|Q14BCD-3|Q38E-[12]|Else)\s*:\s*(\(.*)$"
-    )
 
     for raw_line in lines:
         line = raw_line.strip()
         if not line:
             continue
 
-        # New question?
         mq = q_re.match(line)
         if mq and not in_feedback:
             close_question()
@@ -350,7 +376,6 @@ def parse_script(filepath):
         if cur_q is None:
             continue
 
-        # Variable block for current outcome?
         if line.startswith("{") and line.endswith("}"):
             if cur_outcome is None and cur_choice is not None:
                 cur_outcome = {"cond": "", "feedback_lines": [], "effects": []}
@@ -359,7 +384,6 @@ def parse_script(filepath):
                 close_outcome()
             continue
 
-        # New choice? (Only if not inside an unclosed feedback block, or if previous outcome ended)
         mc = c_re.match(line)
         if mc and not outcome_prefix_re.match(line) and not in_feedback:
             close_choice()
@@ -371,7 +395,6 @@ def parse_script(filepath):
             }
             continue
 
-        # Outcome start inside a choice?
         if cur_choice is not None:
             mo = outcome_prefix_re.match(line)
             if mo:
@@ -392,7 +415,6 @@ def parse_script(filepath):
                     in_feedback = False
                 continue
 
-        # Otherwise it's part of the question prompt
         if cur_choice is None:
             cur_q["prompt_lines"].append(line)
 
@@ -503,10 +525,6 @@ def build_running_mate_issue_score_json():
 
 
 def build_candidate_state_multiplier_json(mode):
-    """
-    mode == 'yuuki': Primary start (Other Independents strong; Yuuki starts ~8% and must clear 10%)
-    mode == 'satsuki': Front-runner start (Satsuki strong, Moheiji & Yuuki competitive)
-    """
     out = []
     pk = 1
     for p in PRECINCTS:
@@ -555,11 +573,6 @@ def build_candidate_state_multiplier_json(mode):
 
 
 def build_initial_slots(default_q_ids, bank, player_pk):
-    """
-    Builds initial questions_json, answers_json, answer_feedback_json,
-    answer_score_global_json, and answer_score_issue_json for the default path.
-    The CYOA runtime swaps in branched questions dynamically as the player plays.
-    """
     questions_json = []
     answers_json = []
     feedback_json = []
@@ -602,7 +615,6 @@ def build_initial_slots(default_q_ids, bank, player_pk):
                     "answer_feedback": first_out["feedback"],
                 },
             })
-            # Translate effects of default outcome into TCT score rows
             for eff in first_out["effects"]:
                 v, op, val = eff["var"], eff["op"], eff["val"]
                 if op != "add":
@@ -651,11 +663,251 @@ def build_initial_slots(default_q_ids, bank, player_pk):
 
 
 # ---------------------------------------------------------------------------
-# 4. CYOA Runtime JavaScript Templates
+# 4. Shared UI / Map / Tooltip / Ending Helper JS (Works in NCT & CTS)
+# ---------------------------------------------------------------------------
+
+SHARED_UI_JS = r"""
+// ==================== TAKAFUJI UI, USMAP, & GLOSSARY TOOLTIPS ====================
+(function initTakafujiUI() {
+    // 1) Inject CSS for Glossary tooltips + feedback overlay layout
+    if (typeof document !== "undefined" && document.head && !document.getElementById("takafuji_ui_css")) {
+        const st = document.createElement("style");
+        st.id = "takafuji_ui_css";
+        st.textContent = `
+.mytooltip {
+    position: relative;
+    display: inline;
+    border-bottom: 1.5px dotted #006464;
+    color: #004d4d;
+    cursor: help;
+    font-weight: 600;
+}
+.mytooltip .tooltiptext {
+    visibility: hidden;
+    opacity: 0;
+    width: 280px;
+    background-color: #162a2a;
+    color: #f4fafa;
+    text-align: left;
+    font-weight: normal;
+    font-size: 12px;
+    line-height: 1.4;
+    border-radius: 6px;
+    border: 1px solid #4aa3a3;
+    padding: 8px 10px;
+    position: absolute;
+    z-index: 9999;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    transition: opacity 0.15s ease;
+    pointer-events: none;
+}
+.mytooltip:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+}
+.overlay_window {
+    height: auto !important;
+    max-height: 82vh !important;
+    overflow-y: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding-bottom: 14px !important;
+}
+.overlay_window_content {
+    height: auto !important;
+    max-height: none !important;
+    overflow-y: visible !important;
+    padding-bottom: 10px !important;
+}
+.overlay_buttons {
+    position: static !important;
+    margin-top: 10px !important;
+    padding-top: 8px !important;
+    flex-shrink: 0 !important;
+}
+#no_feedback_button,
+#no_advisor_button {
+    display: none !important;
+}
+`;
+        document.head.appendChild(st);
+    }
+
+    // 2) Patch jquery.usmap so BOTH Campaign Visit Map and Election Day Map render our 18 Campus Precincts
+    function drawCampusLabels(container) {
+        if (!container || typeof document === "undefined") return;
+        const svg = container.querySelector("svg");
+        if (!svg) return;
+        // Ensure viewBox matches our 930x590 campus layout
+        if (!svg.getAttribute("viewBox")) {
+            svg.setAttribute("viewBox", "0 0 930 590");
+        }
+        const old = svg.querySelector("g.takafuji-labels");
+        if (old) old.remove();
+        const ns = "http://www.w3.org/2000/svg";
+        const g = document.createElementNS(ns, "g");
+        g.setAttribute("class", "takafuji-labels");
+        g.setAttribute("pointer-events", "none");
+        for (const lbl of TAKAFUJI_MAP_LABELS) {
+            const t1 = document.createElementNS(ns, "text");
+            t1.setAttribute("x", String(lbl.cx));
+            t1.setAttribute("y", String(lbl.cy - 4));
+            t1.setAttribute("text-anchor", "middle");
+            t1.setAttribute("font-family", "sans-serif");
+            t1.setAttribute("font-size", "11");
+            t1.setAttribute("font-weight", "bold");
+            t1.setAttribute("fill", "#111111");
+            t1.textContent = lbl.name;
+            g.appendChild(t1);
+
+            const t2 = document.createElementNS(ns, "text");
+            t2.setAttribute("x", String(lbl.cx));
+            t2.setAttribute("y", String(lbl.cy + 12));
+            t2.setAttribute("text-anchor", "middle");
+            t2.setAttribute("font-family", "sans-serif");
+            t2.setAttribute("font-size", "10");
+            t2.setAttribute("fill", "#222222");
+            t2.textContent = lbl.students + " voters (" + lbl.abbr + ")";
+            g.appendChild(t2);
+        }
+        svg.appendChild(g);
+    }
+
+    if (typeof $ !== "undefined" && $.fn) {
+        if ($.us && $.us.usmap && $.us.usmap.prototype && $.us.usmap.prototype.options) {
+            $.us.usmap.prototype.options.stateShapes = TAKAFUJI_STATE_SHAPES;
+            $.us.usmap.prototype.options.showLabels = false;
+            $.us.usmap.prototype.options.labelBackingStyles = {};
+            $.us.usmap.prototype.options.labelTextStyles = {};
+        }
+        if (typeof $.fn.usmap === "function" && !$.fn.usmap._takafujiPatched) {
+            const origUsmap = $.fn.usmap;
+            const wrapped = function (opts) {
+                if (opts && typeof opts === "object") {
+                    opts = Object.assign({}, opts, {
+                        stateShapes: TAKAFUJI_STATE_SHAPES,
+                        showLabels: false
+                    });
+                }
+                const res = origUsmap.apply(this, arguments.length ? [opts] : arguments);
+                try {
+                    this.each(function () {
+                        const el = this;
+                        setTimeout(function () { drawCampusLabels(el); }, 0);
+                    });
+                } catch (e) {}
+                return res;
+            };
+            wrapped._takafujiPatched = true;
+            $.fn.usmap = wrapped;
+        }
+    }
+
+    // 3) Glossary Hover Tooltips + Hide 'Don't give me advice' button + Fallback Ending Injection
+    const escapedTerms = (typeof tooltipList !== "undefined" ? tooltipList : [])
+        .map(t => t.searchString.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+        .filter(Boolean);
+    const termLookup = {};
+    for (const t of (typeof tooltipList !== "undefined" ? tooltipList : [])) {
+        termLookup[t.searchString.toLowerCase()] = t.explanationText;
+    }
+    const termRegex = escapedTerms.length
+        ? new RegExp("\\b(" + escapedTerms.join("|") + ")\\b", "g")
+        : null;
+
+    function decorateTooltips(root) {
+        if (!termRegex || !root || typeof document === "undefined" || !document.createTreeWalker) return;
+        const targets = root.querySelectorAll
+            ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #results_container p")
+            : [];
+        targets.forEach(function (el) {
+            if (el.dataset && el.dataset.takafujiTipped) return;
+            const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
+            const textNodes = [];
+            let node;
+            while ((node = walker.nextNode())) {
+                if (!node.parentElement) continue;
+                const tag = node.parentElement.tagName;
+                if (tag === "SCRIPT" || tag === "STYLE" || node.parentElement.closest(".mytooltip")) continue;
+                if (termRegex.test(node.nodeValue)) textNodes.push(node);
+                termRegex.lastIndex = 0;
+            }
+            for (const tn of textNodes) {
+                const frag = document.createDocumentFragment();
+                let lastIdx = 0;
+                const txt = tn.nodeValue;
+                termRegex.lastIndex = 0;
+                let m;
+                while ((m = termRegex.exec(txt)) !== null) {
+                    if (m.index > lastIdx) {
+                        frag.appendChild(document.createTextNode(txt.slice(lastIdx, m.index)));
+                    }
+                    const span = document.createElement("span");
+                    span.className = "mytooltip";
+                    span.textContent = m[0];
+                    const tip = document.createElement("span");
+                    tip.className = "tooltiptext";
+                    tip.textContent = termLookup[m[0].toLowerCase()] || "";
+                    span.appendChild(tip);
+                    frag.appendChild(span);
+                    lastIdx = m.index + m[0].length;
+                }
+                if (lastIdx < txt.length) {
+                    frag.appendChild(document.createTextNode(txt.slice(lastIdx)));
+                }
+                tn.parentNode.replaceChild(frag, tn);
+            }
+            if (el.dataset) el.dataset.takafujiTipped = "1";
+        });
+    }
+
+    function hideNoAdviceButtons(root) {
+        if (!root || !root.querySelectorAll) return;
+        root.querySelectorAll(".overlay_buttons button").forEach(function (btn) {
+            const txt = (btn.textContent || "").toLowerCase();
+            if (txt.includes("advice") || btn.id === "no_feedback_button" || btn.id === "no_advisor_button") {
+                btn.style.display = "none";
+            }
+        });
+    }
+
+    if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
+        let ticking = false;
+        const obs = new MutationObserver(function () {
+            if (ticking) return;
+            ticking = true;
+            setTimeout(function () {
+                ticking = false;
+                const gw = document.getElementById("game_window") || document.body;
+                if (!gw) return;
+                hideNoAdviceButtons(gw);
+                decorateTooltips(gw);
+                // Ensure custom ending renders if standard container is empty on results screen
+                const rc = document.getElementById("results_container");
+                if (rc && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {
+                    window.takafujiRenderEndingIfNeeded(rc);
+                }
+            }, 30);
+        });
+        const target = document.getElementById("game_window") || document.body;
+        if (target && target.nodeType === 1) {
+            obs.observe(target, { childList: true, subtree: true });
+        }
+    }
+})();
+"""
+
+# ---------------------------------------------------------------------------
+# 5. CYOA Runtime JavaScript Templates
 # ---------------------------------------------------------------------------
 
 YUUKI_CYOA_JS = r"""
 // ==================== TAKAFUJI CYOA ENGINE (YUUKI) ====================
+campaignTrail_temp.multiple_endings = true;
+
 const takafujiState = {
     Route: "B",
     Eighty: 0,
@@ -679,20 +931,19 @@ const takafujiState = {
 
 const ISSUE_KEY_TO_PK = { Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505 };
 
-function getYuukiPopularShare() {
+function getCandidatePopularShare(candPk) {
     try {
         if (typeof campaignTrail_temp.final_overall_results !== "undefined" && campaignTrail_temp.final_overall_results) {
-            const row = campaignTrail_temp.final_overall_results.find(r => r.candidate === 1001);
+            const row = campaignTrail_temp.final_overall_results.find(r => r.candidate === candPk);
             if (row && row.popular_vote_percent != null) return row.popular_vote_percent;
         }
     } catch (e) {}
-    // Fallback estimate from state multipliers during mid-game
-    let ySum = 0, tSum = 0;
+    let cSum = 0, tSum = 0;
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
-        if (m.fields.candidate === 1001) ySum += Math.max(0, m.fields.state_multiplier);
+        if (m.fields.candidate === candPk) cSum += Math.max(0, m.fields.state_multiplier);
         tSum += Math.max(0, m.fields.state_multiplier);
     }
-    return tSum > 0 ? (ySum / tSum) * 100 : 12;
+    return tSum > 0 ? (cSum / tSum) * 100 : 12;
 }
 
 function adjustGlobal(candPk, delta) {
@@ -707,6 +958,26 @@ function zeroCandidate(candPk) {
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
         if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.0001;
     }
+}
+
+function syncCandidateEndingMessages() {
+    const cands = campaignTrail_temp.candidate_json || [];
+    const yuuki = cands.find(c => c.pk === 1001);
+    if (!yuuki) return;
+    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {
+        const html = takafujiEndings[takafujiState.forcedEnding].html;
+        yuuki.fields.electoral_victory_message = html;
+        yuuki.fields.electoral_loss_message = html;
+        yuuki.fields.no_electoral_majority_message = html;
+        return;
+    }
+    const r = ["A", "B", "C", "D", "E"].includes(takafujiState.Route) ? takafujiState.Route : "B";
+    const e1 = (takafujiEndings[r + "1"] || takafujiEndings["XY"]).html;
+    const e2 = (takafujiEndings[r + "2"] || takafujiEndings["XY"]).html;
+    const e3 = (takafujiEndings[r + "3"] || takafujiEndings["XY"]).html;
+    yuuki.fields.electoral_victory_message = e1;
+    yuuki.fields.no_electoral_majority_message = e2;
+    yuuki.fields.electoral_loss_message = e3;
 }
 
 function choiceAllowed(cond) {
@@ -741,7 +1012,6 @@ function resolveOutcome(choice) {
         if (c === "[Poise 0..2]" && takafujiState.Poise >= 0 && takafujiState.Poise <= 2) return o;
         if (c === "[Poise < 0]" && takafujiState.Poise < 0) return o;
         if (c === "[Poise < 3]" && takafujiState.Poise < 3) return o;
-        // Stat-gated with RNG fallback (Q39 checks)
         const mGate = c.match(/^\[(.+),\s*else\s*(\d+)%\]$/);
         if (mGate) {
             const expr = mGate[1];
@@ -758,7 +1028,6 @@ function resolveOutcome(choice) {
             else if (expr === "CRC >= 5") pass = takafujiState.CRC >= 5;
             if (pass || Math.random() * 100 < pct) return o;
         }
-        // Pure RNG fallback (e.g. Q33-1BCD mock wedding)
         const mPct = c.match(/^(\d+)%$/);
         if (mPct && Math.random() * 100 < parseInt(mPct[1], 10)) return o;
         if (c === "Else" || c === "[Fail]") return o;
@@ -785,11 +1054,11 @@ function applyEffects(effects) {
             adjustGlobal(1002, val * 0.008);
         }
     }
-    // Mouri threshold: if Mouri trust collapses on Route A/B, Security pulls out -> Route C
     if ((takafujiState.Route === "A" || takafujiState.Route === "B") && takafujiState.Mouri <= -4) {
         takafujiState.Route = "C";
         takafujiState.Budget = Math.min(takafujiState.Budget, 1);
     }
+    syncCandidateEndingMessages();
 }
 
 function nextYuukiQuestionId(curQid, choiceIdx) {
@@ -812,25 +1081,26 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q13A") return "Q14A";
     if (curQid === "Q13BCD") return "Q14BCD";
     if (curQid === "Q14A" || curQid === "Q14BCD") return "Q15";
-    if (curQid === "Q15") return getYuukiPopularShare() >= 5 ? "Q16" : "Q16-Alt";
+    if (curQid === "Q15") return getCandidatePopularShare(1001) >= 5 ? "Q16" : "Q16-Alt";
     if (curQid === "Q16" || curQid === "Q16-Alt") return "Q17";
     if (curQid === "Q17") {
-        // Primary cutoff check (10% + small Budget bonus)
-        const share = getYuukiPopularShare() + (takafujiState.Budget >= 2 ? 1.5 : 0);
+        const share = getCandidatePopularShare(1001) + (takafujiState.Budget >= 2 ? 1.5 : 0);
         if (share < 10) {
             takafujiState.forcedEnding = "P" + (["A", "B", "C", "D"].includes(R) ? R : "C");
+            syncCandidateEndingMessages();
             return null;
         }
         takafujiState.primaryPassed = true;
-        zeroCandidate(1005); // Clear 100+ fringe Primary candidates for Runoff
-        adjustGlobal(1001, 0.32); // Runoff consolidation boost
+        takafujiState.ayamePassed = getCandidatePopularShare(1004) >= 10;
+        zeroCandidate(1005);
+        adjustGlobal(1001, 0.32);
         return R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     }
     if (curQid === "Q18A") return R === "C" ? "Q19C" : "Q19A";
     if (curQid === "Q18BD") return "Q19BD";
     if (curQid === "Q18C") return "Q19C";
     if (curQid === "Q19A" || curQid === "Q19BD") {
-        if (R !== "C") zeroCandidate(1004); // Mouri disqualifies Ayame
+        if (R !== "C") zeroCandidate(1004);
         return "Q20";
     }
     if (curQid === "Q19C") return "Q20";
@@ -893,18 +1163,18 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
 function injectQuestionIntoSlot(slotIdx, qid) {
     const q = takafujiBank[qid];
     if (!q) return;
+    const promptText = (takafujiState.ayamePassed && q.prompt_two_ind) ? q.prompt_two_ind : q.prompt;
     if (!campaignTrail_temp.questions_json[slotIdx]) {
         campaignTrail_temp.questions_json.push({
             model: "campaign_trail.question",
             pk: 1001 + slotIdx,
-            fields: { priority: slotIdx, description: q.prompt, likelihood: 1.0 }
+            fields: { priority: slotIdx, description: promptText, likelihood: 1.0 }
         });
         campaignTrail_temp.global_parameter_json[0].fields.question_count = campaignTrail_temp.questions_json.length;
     }
     const qObj = campaignTrail_temp.questions_json[slotIdx];
     const qPk = qObj.pk;
-    qObj.fields.description = q.prompt;
-    // Remove previous answers for this slot
+    qObj.fields.description = promptText;
     campaignTrail_temp.answers_json = campaignTrail_temp.answers_json.filter(a => a.fields.question !== qPk);
     const validChoices = q.choices.filter(ch => choiceAllowed(ch.cond));
     for (const ch of validChoices) {
@@ -944,7 +1214,6 @@ cyoAdventure = function (a) {
     const choiceIdx = ansObj.fields._takafujiChoiceIndex ||
         (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
-    // Track key flags
     if (takafujiState.currentQid === "Q14BCD" && choiceIdx === 3) takafujiState.flags["Q14BCD-3"] = true;
     if (takafujiState.currentQid === "Q37BCD-Alt" && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"] = true;
     if (takafujiState.currentQid === "Q37E") takafujiState.flags["Q37E-" + choiceIdx] = true;
@@ -953,7 +1222,6 @@ cyoAdventure = function (a) {
     const outcome = resolveOutcome(ch);
     applyEffects(outcome.effects);
 
-    // Update advisor feedback to match the exact resolved outcome
     const fbRow = campaignTrail_temp.answer_feedback_json.find(f => f.fields.answer === a);
     if (fbRow && outcome.feedback) fbRow.fields.answer_feedback = outcome.feedback;
 
@@ -961,7 +1229,7 @@ cyoAdventure = function (a) {
     takafujiState.slot += 1;
 
     if (takafujiState.forcedEnding || !nextQid) {
-        // End game cleanly on early ending (PA-PD or Z1-Z3) or right after Q40
+        syncCandidateEndingMessages();
         campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;
         return;
     }
@@ -972,23 +1240,48 @@ cyoAdventure = function (a) {
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
 };
 
-campaignTrail_temp.ending_function = function (overall_results) {
+function resolveYuukiEnding(overall_results) {
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {
-        return takafujiEndings[takafujiState.forcedEnding].html;
+        return takafujiEndings[takafujiState.forcedEnding];
     }
-    // Determine 1st / 2nd / 3rd place among main runoff candidates
     const sorted = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const rank = sorted.findIndex(r => r.candidate === 1001) + 1;
     const place = rank === 1 ? "1" : (rank === 2 ? "2" : "3");
     const code = takafujiState.Route + place;
-    const ending = takafujiEndings[code] || takafujiEndings["XY"];
-    return ending ? ending.html : "<h3>Election Concluded</h3>";
+    return takafujiEndings[code] || takafujiEndings["XY"];
+}
+
+endingPicker = function (out, totv, aa, quickstats) {
+    const end = resolveYuukiEnding(aa);
+    campaignTrail_temp.header = "<h3>" + end.title + "</h3>";
+    campaignTrail_temp.pages = [end.html];
+    return end.html;
 };
+
+campaignTrail_temp.ending_function = function (overall_results) {
+    return resolveYuukiEnding(overall_results).html;
+};
+
+if (typeof window !== "undefined") {
+    window.takafujiRenderEndingIfNeeded = function (rc) {
+        if (!rc || rc.dataset.takafujiEndingDone) return;
+        const end = resolveYuukiEnding(campaignTrail_temp.final_overall_results || []);
+        if (!end) return;
+        const desc = rc.querySelector(".inner_window_w_desc") || rc;
+        if (desc && desc.textContent.trim().length < 20) {
+            desc.innerHTML = end.html;
+            rc.dataset.takafujiEndingDone = "1";
+        }
+    };
+}
+
+syncCandidateEndingMessages();
 """
 
 SATSUKI_CYOA_JS = r"""
 // ==================== TAKAFUJI CYOA ENGINE (SATSUKI) ====================
-campaignTrail_temp.global_parameter_json[0].fields.question_count = 23;
+campaignTrail_temp.multiple_endings = true;
+campaignTrail_temp.global_parameter_json[0].fields.question_count = 24;
 
 const takafujiState = {
     Hazuki: 0,
@@ -1019,6 +1312,25 @@ function zeroCandidate(candPk) {
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
         if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.0001;
     }
+}
+
+function syncCandidateEndingMessages() {
+    const cands = campaignTrail_temp.candidate_json || [];
+    const satsuki = cands.find(c => c.pk === 1002);
+    if (!satsuki) return;
+    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {
+        const html = takafujiEndings[takafujiState.forcedEnding].html;
+        satsuki.fields.electoral_victory_message = html;
+        satsuki.fields.electoral_loss_message = html;
+        satsuki.fields.no_electoral_majority_message = html;
+        return;
+    }
+    let winCode = "S1";
+    if (takafujiState.flags["DateRevealed"]) winCode = "S3";
+    else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) winCode = "S2";
+    satsuki.fields.electoral_victory_message = (takafujiEndings[winCode] || takafujiEndings["XX"]).html;
+    satsuki.fields.no_electoral_majority_message = (takafujiEndings["S4"] || takafujiEndings["XX"]).html;
+    satsuki.fields.electoral_loss_message = (takafujiEndings["S5"] || takafujiEndings["XX"]).html;
 }
 
 function choiceAllowed(cond) {
@@ -1066,6 +1378,7 @@ function applyEffects(effects) {
     if (takafujiState.Yuuki <= -50) {
         zeroCandidate(1001);
     }
+    syncCandidateEndingMessages();
 }
 
 function nextSatsukiQuestionId(curQid, choiceIdx) {
@@ -1073,7 +1386,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     const seq = ["Q01","Q02","Q03","Q04","Q05","Q06","Q07","Q08","Q09","Q10","Q11"];
     const idx = seq.indexOf(curQid);
     if (idx >= 0 && idx < seq.length - 1) {
-        if (curQid === "Q10") zeroCandidate(1005); // Primary complete
+        if (curQid === "Q10") zeroCandidate(1005);
         return seq[idx + 1];
     }
     if (curQid === "Q11") return choiceIdx === 1 ? "Q11-1" : "Q12";
@@ -1093,7 +1406,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     }
     if (curQid === "Q18-1-A-3") return choiceIdx === 1 ? "Q18-1-A-3-1" : "Q19";
     if (curQid === "Q18-1-A-3-1") {
-        if (choiceIdx === 3) { takafujiState.forcedEnding = "SW"; return null; }
+        if (choiceIdx === 3) { takafujiState.forcedEnding = "SW"; syncCandidateEndingMessages(); return null; }
         return "Q19";
     }
     if (curQid === "Q19") return "Q20";
@@ -1167,6 +1480,7 @@ cyoAdventure = function (a) {
     takafujiState.slot += 1;
 
     if (takafujiState.forcedEnding || !nextQid) {
+        syncCandidateEndingMessages();
         campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;
         return;
     }
@@ -1177,9 +1491,9 @@ cyoAdventure = function (a) {
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
 };
 
-campaignTrail_temp.ending_function = function (overall_results) {
+function resolveSatsukiEnding(overall_results) {
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {
-        return takafujiEndings[takafujiState.forcedEnding].html;
+        return takafujiEndings[takafujiState.forcedEnding];
     }
     const sorted = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winner = sorted[0] ? sorted[0].candidate : 1002;
@@ -1193,21 +1507,65 @@ campaignTrail_temp.ending_function = function (overall_results) {
     } else {
         code = "S5";
     }
-    const ending = takafujiEndings[code] || takafujiEndings["XX"];
-    return ending ? ending.html : "<h3>Election Concluded</h3>";
+    return takafujiEndings[code] || takafujiEndings["XX"];
+}
+
+endingPicker = function (out, totv, aa, quickstats) {
+    const end = resolveSatsukiEnding(aa);
+    campaignTrail_temp.header = "<h3>" + end.title + "</h3>";
+    campaignTrail_temp.pages = [end.html];
+    return end.html;
 };
+
+campaignTrail_temp.ending_function = function (overall_results) {
+    return resolveSatsukiEnding(overall_results).html;
+};
+
+if (typeof window !== "undefined") {
+    window.takafujiRenderEndingIfNeeded = function (rc) {
+        if (!rc || rc.dataset.takafujiEndingDone) return;
+        const end = resolveSatsukiEnding(campaignTrail_temp.final_overall_results || []);
+        if (!end) return;
+        const desc = rc.querySelector(".inner_window_w_desc") || rc;
+        if (desc && desc.textContent.trim().length < 20) {
+            desc.innerHTML = end.html;
+            rc.dataset.takafujiEndingDone = "1";
+        }
+    };
+}
+
+syncCandidateEndingMessages();
 """
 
 
 def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js):
     player_pk = 1001 if mode == "yuuki" else 1002
     q_json, a_json, fb_json, sg_json, si_json = build_initial_slots(default_q_ids, bank, player_pk)
+    usmap_shapes, usmap_labels = build_usmap_shapes()
+
+    if mode == "yuuki":
+        ticket_header = [
+            'campaignTrail_temp.candidate_image_url = "https://file.garden/agPr6wzKlhVH5W33/Yuuki.png";',
+            'campaignTrail_temp.running_mate_image_url = "https://file.garden/agPr6wzKlhVH5W33/Logo1.png";',
+            'campaignTrail_temp.candidate_last_name = "Yuuki";',
+            'campaignTrail_temp.running_mate_last_name = "CRC";',
+        ]
+    else:
+        ticket_header = [
+            'campaignTrail_temp.candidate_image_url = "https://file.garden/agPr6wzKlhVH5W33/Satsuki.png";',
+            'campaignTrail_temp.running_mate_image_url = "https://file.garden/agPr6wzKlhVH5W33/Logo2.png";',
+            'campaignTrail_temp.candidate_last_name = "Satsuki";',
+            'campaignTrail_temp.running_mate_last_name = "Functional Groups";',
+        ]
 
     chunks = [
         f"// Takafuji Campaign Trail — Code 2 ({mode.capitalize()})",
         "// Auto-generated by build_tct.py from Text/ scripts",
         "",
-        f"campaignTrail_temp.map_svg = {json.dumps(build_campus_svg(), ensure_ascii=False)};",
+        *ticket_header,
+        "",
+        f"const TAKAFUJI_STATE_SHAPES = {json.dumps(usmap_shapes, ensure_ascii=False)};",
+        f"const TAKAFUJI_MAP_LABELS = {json.dumps(usmap_labels, ensure_ascii=False)};",
         "",
         f"campaignTrail_temp.states_json = {json.dumps(build_states_json(), indent=2, ensure_ascii=False)};",
         "",
@@ -1239,6 +1597,8 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js)
         "",
         f"const takafujiEndings = {json.dumps(endings, ensure_ascii=False)};",
         "",
+        SHARED_UI_JS.strip(),
+        "",
         cyoa_js.strip(),
         "",
     ]
@@ -1253,19 +1613,14 @@ def main():
     y_order, y_bank = parse_script(os.path.join(TEXT_DIR, "Yuuki.txt"))
     s_order, s_bank = parse_script(os.path.join(TEXT_DIR, "Satsuki.txt"))
 
-    # Default 40-slot skeleton for Yuuki (canonical Route B path; CYOA swaps dynamically)
     yuuki_default = [
         "Q01", "Q02", "Q03", "Q04", "Q05", "Q06", "Q07", "Q08",
         "Q09B", "Q09-2B", "Q10BC", "Q11", "Q12", "Q13BCD", "Q14BCD", "Q15",
         "Q16", "Q17", "Q18BD", "Q19BD", "Q20", "Q21", "Q22", "Q23",
         "Q24", "Q25", "Q26", "Q27", "Q28", "Q29", "Q30", "Q31BCD",
         "Q32", "Q33BCD", "Q34ABCD", "Q34(-1ABCD/E)", "Q35", "Q36ABCD", "Q37ABCD", "Q38ABCD",
-        "Q39(BC/E-Alt)", "Q40ABCD",
     ]
-    # Keep exact 40 slots matching Code1 question_count (40); CYOA extends/trims dynamically if needed
-    yuuki_default_40 = yuuki_default[:40]
 
-    # Default 23-slot skeleton for Satsuki
     satsuki_default = [
         "Q01", "Q02", "Q03", "Q04", "Q05", "Q06", "Q07", "Q08",
         "Q09", "Q10", "Q11", "Q12", "Q13", "Q14", "Q15", "Q16",
@@ -1274,12 +1629,18 @@ def main():
 
     write_code2(
         os.path.join(TEXT_DIR, "Code2_Yuuki.txt"),
-        "yuuki", y_bank, yuuki_default_40, endings, glossary, YUUKI_CYOA_JS
+        "yuuki", y_bank, yuuki_default, endings, glossary, YUUKI_CYOA_JS
     )
     write_code2(
         os.path.join(TEXT_DIR, "Code2_Satsuki.txt"),
         "satsuki", s_bank, satsuki_default, endings, glossary, SATSUKI_CYOA_JS
     )
+
+    # Sanity check Q18BD cleaned prompt
+    assert "Common:" not in y_bank["Q18BD"]["prompt"], "Q18BD still has Common:"
+    assert "Lone Independent:" not in y_bank["Q18BD"]["prompt"], "Q18BD still has Lone Independent:"
+    assert "Two Independents:" not in y_bank["Q18BD"]["prompt"], "Q18BD still has Two Independents:"
+    assert "Two Independents:" not in y_bank["Q18BD"]["prompt_two_ind"], "Q18BD two_ind still has Two Independents:"
 
     print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings.")
     print(f"Yuuki:   {len(y_bank)} questions -> Text/Code2_Yuuki.txt")

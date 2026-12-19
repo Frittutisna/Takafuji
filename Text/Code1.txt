@@ -172,8 +172,8 @@ campaignTrail_temp.candidate_json = [
         "model": "campaign_trail.candidate",
         "pk": 2001,
         "fields": {
-            "first_name": "Sumiyoshi",
-            "last_name": "Chisato",
+            "first_name": "",
+            "last_name": "CRC",
             "election": 20,
             "party": "Independent",
             "state": "CRC",
@@ -182,7 +182,7 @@ campaignTrail_temp.candidate_json = [
             "color_hex": "#d4882a",
             "secondary_color_hex": null,
             "is_active": 0,
-            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Advisor.png",
+            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Logo1.png",
             "electoral_victory_message": "",
             "electoral_loss_message": "",
             "no_electoral_majority_message": "",
@@ -195,8 +195,8 @@ campaignTrail_temp.candidate_json = [
         "model": "campaign_trail.candidate",
         "pk": 2002,
         "fields": {
-            "first_name": "Treasury",
-            "last_name": "Advisory Staff",
+            "first_name": "",
+            "last_name": "Functional Groups",
             "election": 20,
             "party": "Functional Groups",
             "state": "Treasury",
@@ -205,7 +205,7 @@ campaignTrail_temp.candidate_json = [
             "color_hex": "#326496",
             "secondary_color_hex": null,
             "is_active": 0,
-            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Advisor.png",
+            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Logo2.png",
             "electoral_victory_message": "",
             "electoral_loss_message": "",
             "no_electoral_majority_message": "",
@@ -316,6 +316,42 @@ $("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selected
 $(".container")[0].style.backgroundColor = "#FFFFFF";
 document.getElementById("header").src = "";
 document.body.background = "https://file.garden/agPr6wzKlhVH5W33/Background.png";
-document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#ffffff!important;}</style>";
+document.head.innerHTML += `<style>
+#results_container { color: #000000; }
+.inner_window_w_desc { background-color: #ffffff !important; }
+/* Fix long advisor feedback overflowing OK button and hide 'Don't give me advice' */
+.overlay_window {
+    height: auto !important;
+    max-height: 82vh !important;
+    overflow-y: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding-bottom: 14px !important;
+}
+.overlay_window_content {
+    height: auto !important;
+    max-height: none !important;
+    overflow-y: visible !important;
+    padding-bottom: 10px !important;
+}
+.overlay_buttons {
+    position: static !important;
+    margin-top: 10px !important;
+    padding-top: 8px !important;
+    flex-shrink: 0 !important;
+}
+#no_feedback_button,
+#no_advisor_button {
+    display: none !important;
+}
+</style>`;
+
+// Skip the Running Mate selection screen automatically
+$(document).off("click.takafujiSkipRM").on("click.takafujiSkipRM", "#candidate_id_button", function () {
+    setTimeout(function () { $("#running_mate_id_button").click(); }, 0);
+});
+$(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_selection_id_back", function () {
+    setTimeout(function () { $("#running_mate_id_back").click(); }, 0);
+});
 
 //#endcode
