@@ -28,12 +28,12 @@ campaignTrail_temp.election_json = [{
         "year"                          : 2016,
         "display_year"                  : "2010",
         "summary"                       : "The 2010 Takafuji Academy Student Council Presidential Election pits entrenched political machines against administrative overhauls and grassroots revolts.\nThe winner holds executive authority over departmental allocations, club permits, vendor contracts, and student welfare policies for over 6,000 students.\nWith the incumbent Security-led administration heavily compromised in the wake of the Oosawa Scandal, the race has blown wide open:\n<ul>\n<li><strong>Oojima Yuuki</strong> must clear the 10% Primary threshold if he wants a chance to save the CRC while surviving the fierce oligopoly of the Big Three.</li>\n<li><strong>Shinonome Satsuki</strong> must maintain fiscal authority while carefully softening her cold, technocratic image to avoid alienating moderate voters.</li>\n</ul>",
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/Election.png",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png",
         "winning_electoral_vote_number" : 3001,
-        "advisor_url"                   : "https://file.garden/agPr6wzKlhVH5W33/Advisor.png",
+        "advisor_url"                   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Advisor.png",
         "recommended_reading"           : "<ul>\n<li><em>Takafuji Academy Student Council Bylaws and Election Charter (2010 Edition)</em></li>\n<li><em>Asougi Special Report: The Fallout of the Oosawa Scandal</em></li>\n<li><em>Treasury White Paper: The Club Reform Plan and Fiscal Solvency</em></li>\n<li><em>Koi to Senkyo to Chocolate</em> (Sprite, 2010)</li>\n</ul>",
         "has_visits"                    : 1,
-        "no_electoral_majority_image"   : "https://file.garden/agPr6wzKlhVH5W33/Election.png"
+        "no_electoral_majority_image"   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png"
     }
 }]
 
@@ -96,7 +96,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#d4882a",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/Yuuki.webp",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Yuuki.webp",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -118,7 +118,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#326496",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/Satsuki.webp",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Satsuki.webp",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -140,7 +140,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#c83232",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/Moheiji.webp",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Moheiji.webp",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -206,7 +206,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#d4882a",
         "secondary_color_hex"           : null,
         "is_active"                     : 0,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/Logo1.png",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Yuuki.png",
         "electoral_victory_message"     : "",
         "electoral_loss_message         ": "",
         "no_electoral_majority_message" : "",
@@ -228,7 +228,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#326496",
         "secondary_color_hex"           : null,
         "is_active"                     : 0,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/Logo2.png",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Satsuki.png",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -299,7 +299,7 @@ jet_data = {
     "containerColor"        : "#FFFFFF",
     "innerWindowColor"      : "#ffffff",
     "bannerImageUrl"        : "",
-    "backgroundImageUrl"    : "https://file.garden/agPr6wzKlhVH5W33/Background.png",
+    "backgroundImageUrl"    : "https://file.garden/agPr6wzKlhVH5W33/TCT/Background.png",
     "endingTextColor"       : "#FFFFFF",
     "customQuote"           : "\"It's Oo-JI-ma, not Ooshima!\"—Ooshima Yuuki, whenever people mispronounce his name",
     "gameTitle"             : "Takafuji Campaign Trail"
@@ -318,7 +318,7 @@ $("#game_window")   [0].style.backgroundColor = nct_stuff.themes[nct_stuff.selec
 $(".container")     [0].style.backgroundColor = "#FFFFFF";
 
 document.getElementById("header").src   =   "";
-document.body.background                =   "https://file.garden/agPr6wzKlhVH5W33/Background.png";
+document.body.background                =   "https://file.garden/agPr6wzKlhVH5W33/TCT/Background.png";
 document.head.innerHTML                 +=  `<style>
 
 #results_container, #final_results_description, #final_results_description h3, #final_results_description p {color              : #ffffff !important}

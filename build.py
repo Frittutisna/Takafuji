@@ -1286,7 +1286,7 @@ SHARED_UI_JS = r"""
             const src = img.getAttribute("src") || "";
 
             if (!src || src === "undefined" || src === "null" || (img.complete && img.naturalWidth === 0)) {
-                const fallback = (typeof campaignTrail_temp !== "undefined" && (campaignTrail_temp.image || campaignTrail_temp.candidate_image_url)) || "https://file.garden/agPr6wzKlhVH5W33/Election.png";
+                const fallback = (typeof campaignTrail_temp !== "undefined" && (campaignTrail_temp.image || campaignTrail_temp.candidate_image_url)) || "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png";
                 if (img.src !== fallback) img.src = fallback;
             }
         });
@@ -1880,7 +1880,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
-    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/Election.png";
+    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [end.html];
 
@@ -2292,7 +2292,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
-    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/Election.png";
+    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [end.html];
 
@@ -2322,14 +2322,14 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js)
     usmap_shapes, usmap_labels                  = build_usmap_shapes()
 
     if mode == "yuuki": ticket_header = [
-        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/Yuuki.webp";',
-        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/Logo1.png";',
+        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Yuuki.webp";',
+        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Yuuki.png";',
         'campaignTrail_temp.candidate_last_name     = "Yuuki";',
         'campaignTrail_temp.running_mate_last_name  = "CRC";',
     ]
     else: ticket_header = [
-        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/Satsuki.webp";',
-        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/Logo2.png";',
+        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Satsuki.webp";',
+        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Yuuki.png";',
         'campaignTrail_temp.candidate_last_name     = "Satsuki";',
         'campaignTrail_temp.running_mate_last_name  = "Functional Groups";',
     ]
