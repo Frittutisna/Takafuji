@@ -41,24 +41,24 @@ ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
 
 # PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, Map Coordinates
 PRECINCTS = [
-    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 40,  40, 152,  80)),
-    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (200,  40, 152,  80)),
-    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (360,  40, 152,  80)),
-    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (600,  40, 160,  80)),
-    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 40, 160, 152,  88)),
-    (106, "CM", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 40, 256, 152,  72)),
-    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (280, 160, 200,  96)),
-    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (280, 264, 160,  72)),
-    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (520, 160, 192,  80)),
-    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (560, 248, 152,  80)),
-    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (792, 120, 128,  64)),
-    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (792, 192, 128,  64)),
-    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (792, 264, 128,  56)),
-    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 40, 400, 112,  64)),
-    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (200, 400, 144,  72)),
-    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (352, 400, 144,  72)),
-    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (560, 400, 192,  88)),
-    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (792, 400, 128,  80)),
+    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 62,  25, 152,  60)),
+    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (252,  25, 152,  60)),
+    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (442,  25, 152,  60)),
+    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (632,  25,  76, 330)),
+    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 62, 115, 152, 120)),
+    (106, "CM", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 62, 235, 152, 120)),
+    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (252, 115, 152, 240)),
+    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (442, 205, 152,  60)),
+    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, ( 62, 385, 342,  60)),
+    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (442, 295, 152,  60)),
+    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (442, 385, 152,  60)),
+    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (442, 475, 152,  60)),
+    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (632, 385,  76, 150)),
+    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 62, 475, 152,  60)),
+    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (252, 475, 152,  60)),
+    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (442, 115, 152,  60)),
+    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (746, 475, 152,  60)),
+    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (746,  25, 152, 420)),
 ]
 
 assert sum(p[3] for p in PRECINCTS) == 6000, "[!] Precinct students must sum to 6,000"
@@ -80,7 +80,7 @@ RUNNING_MATE_ISSUES = {
 def build_usmap_shapes():
     shapes  = {}
     labels  = []
-    r       = 10
+    r       = 3
 
     for p in PRECINCTS:
         abbr, name, students    = p[1], p[2], p[3]
@@ -668,12 +668,25 @@ SHARED_UI_JS = r"""
     padding-top         : 4px           !important;
 }
 
-#no_feedback_button,                #no_advisor_button                                                                      {display        : none      !important}
-#state_info p:not(.takafuji-keep),  #state_result_data_summary p:not(.takafuji-keep)                                        {display        : none      !important}
-#state_info h3, #state_result h3, #state_result_container h3, #state_result_data_summary h3, #overall_details_container h3  {text-transform : none      !important}
-#results_container, #final_results_description, #final_results_description h3, #final_results_description p                 {color          : #ffffff   !important}
-.person_image                                                                                                               {object-fit     : contain   !important}
-#overall_result_ev, #ev_bar, #electoral_vote_bar, .ev_bar                                                                   {display        : none      !important}
+#no_feedback_button,
+#no_advisor_button                                      {display        : none      !important}
+#state_info p:not(.takafuji-keep),
+#state_result_data_summary p:not(.takafuji-keep)        {display        : none      !important}
+#game_window h3,
+#game_window h4                                         {text-transform : none      !important}
+#overall_result_container button:not(#resume_button),
+#state_result_container button:not(#resume_button),
+#overall_result button:not(#resume_button),
+#state_result button:not(#resume_button)                {display        : none      !important}
+#results_container,
+#final_results_description,
+#final_results_description h3,
+#final_results_description p                            {color          : #ffffff   !important}
+.person_image                                           {object-fit     : contain   !important}
+#overall_result_ev,
+#ev_bar,
+#electoral_vote_bar,
+.ev_bar                                                 {display        : none      !important}
 `;
 
         document.head.appendChild(st);
@@ -814,6 +827,9 @@ SHARED_UI_JS = r"""
                 path.setAttribute("stroke-width",   "2.75");
 
                 if (typeof cfg.mouseover === "function") {try {cfg.mouseover(ev, {name: abbr})} catch (e) {}}
+
+                takafujiHoveredAbbr = abbr;
+                updateEstimatedSupportPanel(abbr);
             });
 
             path.addEventListener("mouseleave", function (ev) {
@@ -824,6 +840,9 @@ SHARED_UI_JS = r"""
                 path.setAttribute("stroke-width",   "1.75");
 
                 if (typeof cfg.mouseout === "function") {try {cfg.mouseout(ev, {name: abbr})} catch (e) {}}
+
+                takafujiHoveredAbbr = null;
+                updateEstimatedSupportPanel(null);
             });
 
             path.addEventListener("click", function (ev) {if (typeof cfg.click === "function") {try {cfg.click(ev, {name: abbr})} catch (e) {}}});
@@ -961,27 +980,152 @@ SHARED_UI_JS = r"""
         });
     }
 
+    let takafujiHoveredAbbr = null;
+
+    function computeSupportEntries(abbr) {
+        if (typeof campaignTrail_temp === "undefined") return [];
+
+        const states        = campaignTrail_temp.states_json                        || [];
+        const stateIssues   = campaignTrail_temp.state_issue_score_json             || [];
+        const candIssues    = campaignTrail_temp.candidate_issue_score_json         || [];
+        const rmIssues      = campaignTrail_temp.running_mate_issue_score_json      || [];
+        const mults         = campaignTrail_temp.candidate_state_multiplier_json    || [];
+        const candMeta      = campaignTrail_temp.candidate_json                     || [];
+        const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
+        const cands         = [1001, 1002, 1003, 1004, 1005];
+        const cIssMap       = {};
+
+        for (const c of cands) {
+            cIssMap[c] = {};
+            const rmPk = rmMap[c];
+
+            for (const row of candIssues) {
+                if (row.fields.candidate === c) {
+                    const iss   = row.fields.issue;
+                    let sc      = row.fields.issue_score;
+
+                    if (rmPk) {
+                        const rmRow = rmIssues.find(r => r.fields.candidate === rmPk && r.fields.issue === iss);
+                        if (rmRow) sc = (10 * sc + 3 * rmRow.fields.issue_score) / 13;
+                    }
+
+                    cIssMap[c][iss] = sc;
+                }
+            }
+        }
+
+        const targetStates  = abbr ? states.filter(s => s.fields.abbr === abbr) : states;
+        const votes         = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+        let totalVotes      = 0;
+
+        for (const st of targetStates) {
+            const stPk  = st.pk;
+            const pop   = st.fields.popular_votes || 1;
+            const sIss  = stateIssues.filter(r => r.fields.state === stPk);
+            const wSum  = sIss.reduce((acc, r) => acc + (r.fields.weight || 1), 0) || 1;
+            const raw   = {};
+            let rawSum  = 0;
+
+            for (const c of cands) {
+                const mRow  = mults.find(m => m.fields.candidate === c && m.fields.state === stPk);
+                const mVal  = mRow ? Math.max(0, mRow.fields.state_multiplier) : 0;
+
+                if (mVal <= 0) {raw[c] = 0; continue;}
+                let dist2 = 0;
+
+                for (const r of sIss) {
+                    const cSc   =   (cIssMap[c] && cIssMap[c][r.fields.issue] != null) ? cIssMap[c][r.fields.issue] : 0;
+                    const d     =   r.fields.state_issue_score - cSc;
+                    dist2       +=  (r.fields.weight || 1) * d * d;
+                }
+
+                const align =   Math.exp(-1.125 * (dist2 / wSum));
+                raw[c]      =   mVal * align;
+                rawSum      +=  raw[c];
+            }
+
+            if (rawSum > 0) {for (const c of cands) votes[c] += pop * (raw[c] / rawSum)}
+            totalVotes += pop;
+        }
+
+        const entries = [];
+
+        for (const c of cands) {
+            const pct = totalVotes > 0 ? Math.round((votes[c] / totalVotes) * 100) : 0;
+            if (pct <= 0) continue;
+
+            const meta  = candMeta.find(x => x.pk === c);
+            const name  = (meta && meta.fields && meta.fields.last_name) || String(c);
+            const color = (meta && meta.fields && meta.fields.color_hex) || "#666666";
+
+            entries.push({pk: c, name: name, color: color, pct: pct});
+        }
+
+        entries.sort((a, b) => b.pct - a.pct);
+        return entries;
+    }
+
+    function updateEstimatedSupportPanel(abbr) {
+        if (typeof document === "undefined") return;
+
+        const container = document.getElementById("overall_result") || document.getElementById("overall_result_container");
+        if (!container) return;
+
+        const entries = computeSupportEntries(abbr);
+        if (!entries.length) return;
+
+        let list = container.querySelector("ul");
+
+        if (!list) {
+            list = document.createElement("ul");
+            container.appendChild(list);
+        }
+
+        const html = entries.map(function (e) {return (
+            '<li><span style="color: ' + e.color + '; background-color: ' + e.color +
+            '; display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: middle;"></span>' +
+            e.name + ": " + e.pct + "%</li>"
+        )}).join("");
+
+        if (list.innerHTML !== html) list.innerHTML = html;
+    }
+
     function hideStateSummaryEvPv(root) {
         if (!root || !root.querySelectorAll) return;
-        const headingBoxes = root.querySelectorAll("#state_info, #state_result, #state_result_container, #state_result_data_summary, #overall_details_container");
 
-        headingBoxes.forEach(function (box) {
-            box.querySelectorAll("h1, h2, h3, h4, strong, span, p, div").forEach(function (hd) {
-                if (hd.children.length > 0 && (hd.tagName === "DIV" || hd.tagName === "P")) return;
-                const t = (hd.textContent || "").trim();
+        root.querySelectorAll("h1, h2, h3, h4").forEach(function (hd) {
+            const t = (hd.textContent || "").trim();
 
-                if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
-                    hd.textContent          = "Estimated Support";
-                    hd.style.textTransform  = "none";
-                } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
-                    hd.textContent          = "Profile";
-                    hd.style.textTransform  = "none";
-                } else if (t === "Estimated Support" || t === "Profile") {
-                    if (hd.style.textTransform !== "none") hd.style.textTransform = "none";
-                }
-            });
+            if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
+                hd.textContent          = "Estimated Support";
+                hd.style.textTransform  = "none";
+            } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
+                hd.textContent          = "Profile";
+                hd.style.textTransform  = "none";
+            } else if (t === "Estimated Support" || t === "Profile") {
+                if (hd.style.textTransform !== "none") hd.style.textTransform = "none";
+            }
         });
 
+        const supportBoxes = root.querySelectorAll("#overall_result_container, #state_result_container, #overall_result, #state_result, #state_result_data_summary, #overall_details_container");
+
+        supportBoxes.forEach(function (box) {
+            if (typeof document !== "undefined" && document.createTreeWalker) {
+                const tw = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, null, false);
+                let tn;
+
+                while ((tn = tw.nextNode())) {
+                    if (tn.parentElement && tn.parentElement.closest(".tooltiptext, .mytooltip")) continue;
+
+                    if (tn.nodeValue && /\s+-\s+\d+(?:\.\d+)?%/.test(tn.nodeValue)) {
+                        const updated = tn.nodeValue.replace(/\s+-\s+(\d+(?:\.\d+)?%)/g, ": $1");
+                        if (tn.nodeValue !== updated) tn.nodeValue = updated;
+                    }
+                }
+            }
+        });
+
+        if (document.getElementById("overall_result") || document.getElementById("overall_result_container")) {updateEstimatedSupportPanel(takafujiHoveredAbbr)}
         const boxes = root.querySelectorAll("#state_info, #state_result_data_summary");
 
         boxes.forEach(function (box) {
@@ -992,12 +1136,17 @@ SHARED_UI_JS = r"""
                     if (el.style.display !== "none") el.style.display = "none";
                     el.classList.remove("takafuji-keep");
                 } else {
-                    for (let i = 0; i < el.childNodes.length; i++) {
-                        const child = el.childNodes[i];
+                    if (typeof document !== "undefined" && document.createTreeWalker) {
+                        const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
+                        let tn;
 
-                        if (child.nodeType === 3 && /\s*(?:--|—|–)\s*/.test(child.nodeValue)) {
-                            const updated = child.nodeValue.replace(/\s*(?:--|—|–)\s*/, ": ");
-                            if (child.nodeValue !== updated) child.nodeValue = updated;
+                        while ((tn = tw.nextNode())) {
+                            if (tn.parentElement && tn.parentElement.closest(".tooltiptext, .mytooltip")) continue;
+
+                            if (tn.nodeValue && /\s*(?:--|—|–)\s*/.test(tn.nodeValue)) {
+                                const updated = tn.nodeValue.replace(/\s*(?:--|—|–)\s*/, ": ");
+                                if (tn.nodeValue !== updated) tn.nodeValue = updated;
+                            }
                         }
                     }
 

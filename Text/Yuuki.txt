@@ -15,7 +15,7 @@ Given this complete lack of accountability, do you believe his legacy's permanen
 (Her eyes light up with predatory glee, and she taps her pen enthusiastically against her clipboard as you speak.
 She aggressively checks off a box on her sheet, looking absolutely thrilled that you took her loaded framing and gave her the exact, blistering anti-establishment soundbite she's hoping to publish)
 {Poll += 1, Gov -= 1}
-[ ] He's deeply flawed, but demanding a resignation mere weeks before an election's just political theater
+[ ] He's deeply flawed, but demanding a resignation mere weeks before an election is just political theater
 (She pauses, her pen hovering over the clipboard in mild disappointment.
 While she eagerly jots down your criticism, her posture deflates slightly at your refusal to endorse a dramatic, immediate resignation.
 It's a pragmatic, neutral answer that denies her the chaotic, polarized narrative she desperately wants for her column)

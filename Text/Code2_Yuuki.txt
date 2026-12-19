@@ -6,24 +6,24 @@ campaignTrail_temp.candidate_last_name     = "Yuuki";
 campaignTrail_temp.running_mate_last_name  = "CRC";
 
 const TAKAFUJI_STATE_SHAPES = {
-    "Y1": "M50,40L182,40Q192,40 192,50L192,110Q192,120 182,120L50,120Q40,120 40,110L40,50Q40,40 50,40Z",
-    "Y2": "M210,40L342,40Q352,40 352,50L352,110Q352,120 342,120L210,120Q200,120 200,110L200,50Q200,40 210,40Z",
-    "Y3": "M370,40L502,40Q512,40 512,50L512,110Q512,120 502,120L370,120Q360,120 360,110L360,50Q360,40 370,40Z",
-    "LB": "M610,40L750,40Q760,40 760,50L760,110Q760,120 750,120L610,120Q600,120 600,110L600,50Q600,40 610,40Z",
-    "AH": "M50,160L182,160Q192,160 192,170L192,238Q192,248 182,248L50,248Q40,248 40,238L40,170Q40,160 50,160Z",
-    "CM": "M50,256L182,256Q192,256 192,266L192,318Q192,328 182,328L50,328Q40,328 40,318L40,266Q40,256 50,256Z",
-    "MH": "M290,160L470,160Q480,160 480,170L480,246Q480,256 470,256L290,256Q280,256 280,246L280,170Q280,160 290,160Z",
-    "CN": "M290,264L430,264Q440,264 440,274L440,326Q440,336 430,336L290,336Q280,336 280,326L280,274Q280,264 290,264Z",
-    "AF": "M530,160L702,160Q712,160 712,170L712,230Q712,240 702,240L530,240Q520,240 520,230L520,170Q520,160 530,160Z",
-    "GY": "M570,248L702,248Q712,248 712,258L712,318Q712,328 702,328L570,328Q560,328 560,318L560,258Q560,248 570,248Z",
-    "TR": "M802,120L910,120Q920,120 920,130L920,174Q920,184 910,184L802,184Q792,184 792,174L792,130Q792,120 802,120Z",
-    "GA": "M802,192L910,192Q920,192 920,202L920,246Q920,256 910,256L802,256Q792,256 792,246L792,202Q792,192 802,192Z",
-    "SC": "M802,264L910,264Q920,264 920,274L920,310Q920,320 910,320L802,320Q792,320 792,310L792,274Q792,264 802,264Z",
-    "AS": "M50,400L142,400Q152,400 152,410L152,454Q152,464 142,464L50,464Q40,464 40,454L40,410Q40,400 50,400Z",
-    "FA": "M210,400L334,400Q344,400 344,410L344,462Q344,472 334,472L210,472Q200,472 200,462L200,410Q200,400 210,400Z",
-    "TK": "M362,400L486,400Q496,400 496,410L496,462Q496,472 486,472L362,472Q352,472 352,462L352,410Q352,400 362,400Z",
-    "MS": "M570,400L742,400Q752,400 752,410L752,478Q752,488 742,488L570,488Q560,488 560,478L560,410Q560,400 570,400Z",
-    "DM": "M802,400L910,400Q920,400 920,410L920,470Q920,480 910,480L802,480Q792,480 792,470L792,410Q792,400 802,400Z"
+    "Y1": "M65,25L211,25Q214,25 214,28L214,82Q214,85 211,85L65,85Q62,85 62,82L62,28Q62,25 65,25Z",
+    "Y2": "M255,25L401,25Q404,25 404,28L404,82Q404,85 401,85L255,85Q252,85 252,82L252,28Q252,25 255,25Z",
+    "Y3": "M445,25L591,25Q594,25 594,28L594,82Q594,85 591,85L445,85Q442,85 442,82L442,28Q442,25 445,25Z",
+    "LB": "M635,25L705,25Q708,25 708,28L708,352Q708,355 705,355L635,355Q632,355 632,352L632,28Q632,25 635,25Z",
+    "AH": "M65,115L211,115Q214,115 214,118L214,232Q214,235 211,235L65,235Q62,235 62,232L62,118Q62,115 65,115Z",
+    "CM": "M65,235L211,235Q214,235 214,238L214,352Q214,355 211,355L65,355Q62,355 62,352L62,238Q62,235 65,235Z",
+    "MH": "M255,115L401,115Q404,115 404,118L404,352Q404,355 401,355L255,355Q252,355 252,352L252,118Q252,115 255,115Z",
+    "CN": "M445,205L591,205Q594,205 594,208L594,262Q594,265 591,265L445,265Q442,265 442,262L442,208Q442,205 445,205Z",
+    "AF": "M65,385L401,385Q404,385 404,388L404,442Q404,445 401,445L65,445Q62,445 62,442L62,388Q62,385 65,385Z",
+    "GY": "M445,295L591,295Q594,295 594,298L594,352Q594,355 591,355L445,355Q442,355 442,352L442,298Q442,295 445,295Z",
+    "TR": "M445,385L591,385Q594,385 594,388L594,442Q594,445 591,445L445,445Q442,445 442,442L442,388Q442,385 445,385Z",
+    "GA": "M445,475L591,475Q594,475 594,478L594,532Q594,535 591,535L445,535Q442,535 442,532L442,478Q442,475 445,475Z",
+    "SC": "M635,385L705,385Q708,385 708,388L708,532Q708,535 705,535L635,535Q632,535 632,532L632,388Q632,385 635,385Z",
+    "AS": "M65,475L211,475Q214,475 214,478L214,532Q214,535 211,535L65,535Q62,535 62,532L62,478Q62,475 65,475Z",
+    "FA": "M255,475L401,475Q404,475 404,478L404,532Q404,535 401,535L255,535Q252,535 252,532L252,478Q252,475 255,475Z",
+    "TK": "M445,115L591,115Q594,115 594,118L594,172Q594,175 591,175L445,175Q442,175 442,172L442,118Q442,115 445,115Z",
+    "MS": "M749,475L895,475Q898,475 898,478L898,532Q898,535 895,535L749,535Q746,535 746,532L746,478Q746,475 749,475Z",
+    "DM": "M749,25L895,25Q898,25 898,28L898,442Q898,445 895,445L749,445Q746,445 746,442L746,28Q746,25 749,25Z"
 };
 
 const TAKAFUJI_MAP_LABELS = [
@@ -31,199 +31,199 @@ const TAKAFUJI_MAP_LABELS = [
         "abbr": "Y1",
         "name": "1st-Year Wing",
         "students": 450,
-        "x": 40,
-        "y": 40,
+        "x": 62,
+        "y": 25,
         "w": 152,
-        "h": 80,
-        "cx": 116,
-        "cy": 80
+        "h": 60,
+        "cx": 138,
+        "cy": 55
     },
     {
         "abbr": "Y2",
         "name": "2nd-Year Wing",
         "students": 450,
-        "x": 200,
-        "y": 40,
+        "x": 252,
+        "y": 25,
         "w": 152,
-        "h": 80,
-        "cx": 276,
-        "cy": 80
+        "h": 60,
+        "cx": 328,
+        "cy": 55
     },
     {
         "abbr": "Y3",
         "name": "3rd-Year Wing",
         "students": 450,
-        "x": 360,
-        "y": 40,
+        "x": 442,
+        "y": 25,
         "w": 152,
-        "h": 80,
-        "cx": 436,
-        "cy": 80
+        "h": 60,
+        "cx": 518,
+        "cy": 55
     },
     {
         "abbr": "LB",
         "name": "Library",
         "students": 350,
-        "x": 600,
-        "y": 40,
-        "w": 160,
-        "h": 80,
-        "cx": 680,
-        "cy": 80
+        "x": 632,
+        "y": 25,
+        "w": 76,
+        "h": 330,
+        "cx": 670,
+        "cy": 190
     },
     {
         "abbr": "AH",
         "name": "Arts and Hobbies Wing",
         "students": 350,
-        "x": 40,
-        "y": 160,
+        "x": 62,
+        "y": 115,
         "w": 152,
-        "h": 88,
-        "cx": 116,
-        "cy": 204
+        "h": 120,
+        "cx": 138,
+        "cy": 175
     },
     {
         "abbr": "CM",
         "name": "Cultural Annex",
         "students": 300,
-        "x": 40,
-        "y": 256,
+        "x": 62,
+        "y": 235,
         "w": 152,
-        "h": 72,
-        "cx": 116,
-        "cy": 292
+        "h": 120,
+        "cx": 138,
+        "cy": 295
     },
     {
         "abbr": "MH",
         "name": "Main Hall",
         "students": 400,
-        "x": 280,
-        "y": 160,
-        "w": 200,
-        "h": 96,
-        "cx": 380,
-        "cy": 208
+        "x": 252,
+        "y": 115,
+        "w": 152,
+        "h": 240,
+        "cx": 328,
+        "cy": 235
     },
     {
         "abbr": "CN",
         "name": "Main Canteen",
         "students": 400,
-        "x": 280,
-        "y": 264,
-        "w": 160,
-        "h": 72,
-        "cx": 360,
-        "cy": 300
+        "x": 442,
+        "y": 205,
+        "w": 152,
+        "h": 60,
+        "cx": 518,
+        "cy": 235
     },
     {
         "abbr": "AF",
         "name": "Athletic Field",
         "students": 350,
-        "x": 520,
-        "y": 160,
-        "w": 192,
-        "h": 80,
-        "cx": 616,
-        "cy": 200
+        "x": 62,
+        "y": 385,
+        "w": 342,
+        "h": 60,
+        "cx": 233,
+        "cy": 415
     },
     {
         "abbr": "GY",
         "name": "Gymnasium",
         "students": 300,
-        "x": 560,
-        "y": 248,
+        "x": 442,
+        "y": 295,
         "w": 152,
-        "h": 80,
-        "cx": 636,
-        "cy": 288
+        "h": 60,
+        "cx": 518,
+        "cy": 325
     },
     {
         "abbr": "TR",
         "name": "Treasury HQ",
         "students": 250,
-        "x": 792,
-        "y": 120,
-        "w": 128,
-        "h": 64,
-        "cx": 856,
-        "cy": 152
+        "x": 442,
+        "y": 385,
+        "w": 152,
+        "h": 60,
+        "cx": 518,
+        "cy": 415
     },
     {
         "abbr": "GA",
         "name": "General Affairs HQ",
         "students": 250,
-        "x": 792,
-        "y": 192,
-        "w": 128,
-        "h": 64,
-        "cx": 856,
-        "cy": 224
+        "x": 442,
+        "y": 475,
+        "w": 152,
+        "h": 60,
+        "cx": 518,
+        "cy": 505
     },
     {
         "abbr": "SC",
         "name": "Security HQ",
         "students": 200,
-        "x": 792,
-        "y": 264,
-        "w": 128,
-        "h": 56,
-        "cx": 856,
-        "cy": 292
+        "x": 632,
+        "y": 385,
+        "w": 76,
+        "h": 150,
+        "cx": 670,
+        "cy": 460
     },
     {
         "abbr": "AS",
         "name": "Asougi Office",
         "students": 150,
-        "x": 40,
-        "y": 400,
-        "w": 112,
-        "h": 64,
-        "cx": 96,
-        "cy": 432
+        "x": 62,
+        "y": 475,
+        "w": 152,
+        "h": 60,
+        "cx": 138,
+        "cy": 505
     },
     {
         "abbr": "FA",
         "name": "FinAid Office",
         "students": 300,
-        "x": 200,
-        "y": 400,
-        "w": 144,
-        "h": 72,
-        "cx": 272,
-        "cy": 436
+        "x": 252,
+        "y": 475,
+        "w": 152,
+        "h": 60,
+        "cx": 328,
+        "cy": 505
     },
     {
         "abbr": "TK",
         "name": "Takos",
         "students": 300,
-        "x": 352,
-        "y": 400,
-        "w": 144,
-        "h": 72,
-        "cx": 424,
-        "cy": 436
+        "x": 442,
+        "y": 115,
+        "w": 152,
+        "h": 60,
+        "cx": 518,
+        "cy": 145
     },
     {
         "abbr": "MS",
         "name": "Metro Station",
         "students": 450,
-        "x": 560,
-        "y": 400,
-        "w": 192,
-        "h": 88,
-        "cx": 656,
-        "cy": 444
+        "x": 746,
+        "y": 475,
+        "w": 152,
+        "h": 60,
+        "cx": 822,
+        "cy": 505
     },
     {
         "abbr": "DM",
         "name": "Dormitories",
         "students": 300,
-        "x": 792,
-        "y": 400,
-        "w": 128,
-        "h": 80,
-        "cx": 856,
-        "cy": 440
+        "x": 746,
+        "y": 25,
+        "w": 152,
+        "h": 420,
+        "cx": 822,
+        "cy": 235
     }
 ];
 
@@ -3057,7 +3057,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10004,
         "fields": {
             "question": 1002,
-            "description": "He's deeply flawed, but demanding a resignation mere weeks before an election's just political theater"
+            "description": "He's deeply flawed, but demanding a resignation mere weeks before an election is just political theater"
         }
     },
     {
@@ -6905,7 +6905,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "He's deeply flawed, but demanding a resignation mere weeks before an election's just political theater",
+                "text": "He's deeply flawed, but demanding a resignation mere weeks before an election is just political theater",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13848,12 +13848,25 @@ const takafujiEndings = {
     padding-top         : 4px           !important;
 }
 
-#no_feedback_button,                #no_advisor_button                                                                      {display        : none      !important}
-#state_info p:not(.takafuji-keep),  #state_result_data_summary p:not(.takafuji-keep)                                        {display        : none      !important}
-#state_info h3, #state_result h3, #state_result_container h3, #state_result_data_summary h3, #overall_details_container h3  {text-transform : none      !important}
-#results_container, #final_results_description, #final_results_description h3, #final_results_description p                 {color          : #ffffff   !important}
-.person_image                                                                                                               {object-fit     : contain   !important}
-#overall_result_ev, #ev_bar, #electoral_vote_bar, .ev_bar                                                                   {display        : none      !important}
+#no_feedback_button,
+#no_advisor_button                                      {display        : none      !important}
+#state_info p:not(.takafuji-keep),
+#state_result_data_summary p:not(.takafuji-keep)        {display        : none      !important}
+#game_window h3,
+#game_window h4                                         {text-transform : none      !important}
+#overall_result_container button:not(#resume_button),
+#state_result_container button:not(#resume_button),
+#overall_result button:not(#resume_button),
+#state_result button:not(#resume_button)                {display        : none      !important}
+#results_container,
+#final_results_description,
+#final_results_description h3,
+#final_results_description p                            {color          : #ffffff   !important}
+.person_image                                           {object-fit     : contain   !important}
+#overall_result_ev,
+#ev_bar,
+#electoral_vote_bar,
+.ev_bar                                                 {display        : none      !important}
 `;
 
         document.head.appendChild(st);
@@ -13994,6 +14007,9 @@ const takafujiEndings = {
                 path.setAttribute("stroke-width",   "2.75");
 
                 if (typeof cfg.mouseover === "function") {try {cfg.mouseover(ev, {name: abbr})} catch (e) {}}
+
+                takafujiHoveredAbbr = abbr;
+                updateEstimatedSupportPanel(abbr);
             });
 
             path.addEventListener("mouseleave", function (ev) {
@@ -14004,6 +14020,9 @@ const takafujiEndings = {
                 path.setAttribute("stroke-width",   "1.75");
 
                 if (typeof cfg.mouseout === "function") {try {cfg.mouseout(ev, {name: abbr})} catch (e) {}}
+
+                takafujiHoveredAbbr = null;
+                updateEstimatedSupportPanel(null);
             });
 
             path.addEventListener("click", function (ev) {if (typeof cfg.click === "function") {try {cfg.click(ev, {name: abbr})} catch (e) {}}});
@@ -14141,27 +14160,152 @@ const takafujiEndings = {
         });
     }
 
+    let takafujiHoveredAbbr = null;
+
+    function computeSupportEntries(abbr) {
+        if (typeof campaignTrail_temp === "undefined") return [];
+
+        const states        = campaignTrail_temp.states_json                        || [];
+        const stateIssues   = campaignTrail_temp.state_issue_score_json             || [];
+        const candIssues    = campaignTrail_temp.candidate_issue_score_json         || [];
+        const rmIssues      = campaignTrail_temp.running_mate_issue_score_json      || [];
+        const mults         = campaignTrail_temp.candidate_state_multiplier_json    || [];
+        const candMeta      = campaignTrail_temp.candidate_json                     || [];
+        const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
+        const cands         = [1001, 1002, 1003, 1004, 1005];
+        const cIssMap       = {};
+
+        for (const c of cands) {
+            cIssMap[c] = {};
+            const rmPk = rmMap[c];
+
+            for (const row of candIssues) {
+                if (row.fields.candidate === c) {
+                    const iss   = row.fields.issue;
+                    let sc      = row.fields.issue_score;
+
+                    if (rmPk) {
+                        const rmRow = rmIssues.find(r => r.fields.candidate === rmPk && r.fields.issue === iss);
+                        if (rmRow) sc = (10 * sc + 3 * rmRow.fields.issue_score) / 13;
+                    }
+
+                    cIssMap[c][iss] = sc;
+                }
+            }
+        }
+
+        const targetStates  = abbr ? states.filter(s => s.fields.abbr === abbr) : states;
+        const votes         = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+        let totalVotes      = 0;
+
+        for (const st of targetStates) {
+            const stPk  = st.pk;
+            const pop   = st.fields.popular_votes || 1;
+            const sIss  = stateIssues.filter(r => r.fields.state === stPk);
+            const wSum  = sIss.reduce((acc, r) => acc + (r.fields.weight || 1), 0) || 1;
+            const raw   = {};
+            let rawSum  = 0;
+
+            for (const c of cands) {
+                const mRow  = mults.find(m => m.fields.candidate === c && m.fields.state === stPk);
+                const mVal  = mRow ? Math.max(0, mRow.fields.state_multiplier) : 0;
+
+                if (mVal <= 0) {raw[c] = 0; continue;}
+                let dist2 = 0;
+
+                for (const r of sIss) {
+                    const cSc   =   (cIssMap[c] && cIssMap[c][r.fields.issue] != null) ? cIssMap[c][r.fields.issue] : 0;
+                    const d     =   r.fields.state_issue_score - cSc;
+                    dist2       +=  (r.fields.weight || 1) * d * d;
+                }
+
+                const align =   Math.exp(-1.125 * (dist2 / wSum));
+                raw[c]      =   mVal * align;
+                rawSum      +=  raw[c];
+            }
+
+            if (rawSum > 0) {for (const c of cands) votes[c] += pop * (raw[c] / rawSum)}
+            totalVotes += pop;
+        }
+
+        const entries = [];
+
+        for (const c of cands) {
+            const pct = totalVotes > 0 ? Math.round((votes[c] / totalVotes) * 100) : 0;
+            if (pct <= 0) continue;
+
+            const meta  = candMeta.find(x => x.pk === c);
+            const name  = (meta && meta.fields && meta.fields.last_name) || String(c);
+            const color = (meta && meta.fields && meta.fields.color_hex) || "#666666";
+
+            entries.push({pk: c, name: name, color: color, pct: pct});
+        }
+
+        entries.sort((a, b) => b.pct - a.pct);
+        return entries;
+    }
+
+    function updateEstimatedSupportPanel(abbr) {
+        if (typeof document === "undefined") return;
+
+        const container = document.getElementById("overall_result") || document.getElementById("overall_result_container");
+        if (!container) return;
+
+        const entries = computeSupportEntries(abbr);
+        if (!entries.length) return;
+
+        let list = container.querySelector("ul");
+
+        if (!list) {
+            list = document.createElement("ul");
+            container.appendChild(list);
+        }
+
+        const html = entries.map(function (e) {return (
+            '<li><span style="color: ' + e.color + '; background-color: ' + e.color +
+            '; display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: middle;"></span>' +
+            e.name + ": " + e.pct + "%</li>"
+        )}).join("");
+
+        if (list.innerHTML !== html) list.innerHTML = html;
+    }
+
     function hideStateSummaryEvPv(root) {
         if (!root || !root.querySelectorAll) return;
-        const headingBoxes = root.querySelectorAll("#state_info, #state_result, #state_result_container, #state_result_data_summary, #overall_details_container");
 
-        headingBoxes.forEach(function (box) {
-            box.querySelectorAll("h1, h2, h3, h4, strong, span, p, div").forEach(function (hd) {
-                if (hd.children.length > 0 && (hd.tagName === "DIV" || hd.tagName === "P")) return;
-                const t = (hd.textContent || "").trim();
+        root.querySelectorAll("h1, h2, h3, h4").forEach(function (hd) {
+            const t = (hd.textContent || "").trim();
 
-                if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
-                    hd.textContent          = "Estimated Support";
-                    hd.style.textTransform  = "none";
-                } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
-                    hd.textContent          = "Profile";
-                    hd.style.textTransform  = "none";
-                } else if (t === "Estimated Support" || t === "Profile") {
-                    if (hd.style.textTransform !== "none") hd.style.textTransform = "none";
-                }
-            });
+            if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
+                hd.textContent          = "Estimated Support";
+                hd.style.textTransform  = "none";
+            } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
+                hd.textContent          = "Profile";
+                hd.style.textTransform  = "none";
+            } else if (t === "Estimated Support" || t === "Profile") {
+                if (hd.style.textTransform !== "none") hd.style.textTransform = "none";
+            }
         });
 
+        const supportBoxes = root.querySelectorAll("#overall_result_container, #state_result_container, #overall_result, #state_result, #state_result_data_summary, #overall_details_container");
+
+        supportBoxes.forEach(function (box) {
+            if (typeof document !== "undefined" && document.createTreeWalker) {
+                const tw = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, null, false);
+                let tn;
+
+                while ((tn = tw.nextNode())) {
+                    if (tn.parentElement && tn.parentElement.closest(".tooltiptext, .mytooltip")) continue;
+
+                    if (tn.nodeValue && /\s+-\s+\d+(?:\.\d+)?%/.test(tn.nodeValue)) {
+                        const updated = tn.nodeValue.replace(/\s+-\s+(\d+(?:\.\d+)?%)/g, ": $1");
+                        if (tn.nodeValue !== updated) tn.nodeValue = updated;
+                    }
+                }
+            }
+        });
+
+        if (document.getElementById("overall_result") || document.getElementById("overall_result_container")) {updateEstimatedSupportPanel(takafujiHoveredAbbr)}
         const boxes = root.querySelectorAll("#state_info, #state_result_data_summary");
 
         boxes.forEach(function (box) {
@@ -14172,12 +14316,17 @@ const takafujiEndings = {
                     if (el.style.display !== "none") el.style.display = "none";
                     el.classList.remove("takafuji-keep");
                 } else {
-                    for (let i = 0; i < el.childNodes.length; i++) {
-                        const child = el.childNodes[i];
+                    if (typeof document !== "undefined" && document.createTreeWalker) {
+                        const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
+                        let tn;
 
-                        if (child.nodeType === 3 && /\s*(?:--|—|–)\s*/.test(child.nodeValue)) {
-                            const updated = child.nodeValue.replace(/\s*(?:--|—|–)\s*/, ": ");
-                            if (child.nodeValue !== updated) child.nodeValue = updated;
+                        while ((tn = tw.nextNode())) {
+                            if (tn.parentElement && tn.parentElement.closest(".tooltiptext, .mytooltip")) continue;
+
+                            if (tn.nodeValue && /\s*(?:--|—|–)\s*/.test(tn.nodeValue)) {
+                                const updated = tn.nodeValue.replace(/\s*(?:--|—|–)\s*/, ": ");
+                                if (tn.nodeValue !== updated) tn.nodeValue = updated;
+                            }
                         }
                     }
 
