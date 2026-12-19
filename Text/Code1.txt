@@ -367,9 +367,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         const desc                  = document.getElementById("game_type_description") || document.getElementById("opponent_selection_description_window");
 
         if (desc) {desc.innerHTML =
-            "<h4>Two-Round Runoff</h4>"                                                                                                                                             +
-            "<p>The Takafuji Student Council Presidential Election is contested across two rounds representing all 6,000 students across 18 campus precincts:</p>"                  +
-            "<strong>Primary:</strong> Over 100 candidates compete during the campus festival. Candidates must clear the <strong>10%</strong> popular vote threshold to advance"    +
+            "The Takafuji Student Council Presidential Election is contested across two rounds:<br>" +
+            "<strong>Primary:</strong> Over 100 candidates compete during the campus festival. Candidates must clear the <strong>10%</strong> popular vote threshold to advance<br>" +
             "<strong>Runoff:</strong> Advancing contenders face off in formal debates and rallies, with the Presidency decided by campus-wide popular vote across all 18 precincts"
         }
     }
