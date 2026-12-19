@@ -405,8 +405,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
     function patchGameMode() {
         const sel = document.getElementById("game_type_id");
         if (!sel || sel.dataset.takafujiPatched) return;
-        sel.innerHTML = '<option value="1" selected>Two-Round Runoff (Takafuji Charter)</option>';
-        sel.value = "1";
+        sel.innerHTML = '<option value="2" selected>Two-Round Runoff — Popular Vote (Takafuji Charter)</option>';
+        sel.value = "2";
         sel.dataset.takafujiPatched = "1";
         const desc = document.getElementById("game_type_description") ||
                      document.getElementById("opponent_selection_description_window");

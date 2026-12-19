@@ -537,38 +537,42 @@ def build_running_mate_issue_score_json():
 
 
 def build_candidate_state_multiplier_json(mode):
+    """
+    Calibrated so Yuuki's Primary starts near:
+      Satsuki ~40%, Moheiji ~35%, Other Independents ~12%, Ayame ~8%, Yuuki ~5%
+    """
     out = []
     pk = 1
     for p in PRECINCTS:
         state_pk, abbr = p[0], p[1]
         if mode == "yuuki":
             base = {
-                1001: 0.42,  # Yuuki
-                1002: 0.96,  # Satsuki
-                1003: 0.86,  # Moheiji
-                1004: 0.42,  # Ayame
-                1005: 0.82,  # Other Independents (Primary field)
+                1001: 0.16,  # Yuuki (~5% start; clears 10% via strong Primary play)
+                1002: 2.12,  # Satsuki (~40% front-runner)
+                1003: 1.08,  # Moheiji (~35% runner-up)
+                1004: 0.23,  # Ayame (~8% Katagiri spoiler)
+                1005: 0.38,  # Other Independents (~12% 100+ fringe candidates)
             }
             if abbr in ("AH", "Y2", "CM"):
-                base[1001] += 0.14
+                base[1001] += 0.06
             if abbr in ("TR", "LB", "Y3"):
-                base[1002] += 0.12
+                base[1002] += 0.22
             if abbr in ("GA", "AF"):
-                base[1003] += 0.12
+                base[1003] += 0.15
         else:
             base = {
-                1001: 0.62,  # Yuuki
-                1002: 0.98,  # Satsuki
-                1003: 0.86,  # Moheiji
-                1004: 0.10,  # Ayame
-                1005: 0.15,  # Other Independents
+                1001: 0.42,  # Yuuki (~12-14% challenger)
+                1002: 2.05,  # Satsuki (~44% front-runner)
+                1003: 1.12,  # Moheiji (~36% main rival)
+                1004: 0.08,  # Ayame (~3%)
+                1005: 0.14,  # Other Independents (~5%)
             }
             if abbr in ("TR", "LB", "Y3"):
-                base[1002] += 0.10
+                base[1002] += 0.18
             if abbr in ("AH", "FA"):
-                base[1001] += 0.12
+                base[1001] += 0.10
             if abbr in ("GA", "AF"):
-                base[1003] += 0.10
+                base[1003] += 0.12
 
         for cand_pk, mult in base.items():
             out.append({
@@ -738,6 +742,11 @@ SHARED_UI_JS = r"""
 #no_advisor_button {
     display: none !important;
 }
+/* Smother Electoral/Popular Votes lines in State Summary before first paint (zero flicker) */
+#state_info p:not(.takafuji-keep),
+#state_result_data_summary p:not(.takafuji-keep) {
+    display: none !important;
+}
 `;
         document.head.appendChild(st);
     }
@@ -800,59 +809,33 @@ SHARED_UI_JS = r"""
 
         const ns = "http://www.w3.org/2000/svg";
         const svg = document.createElementNS(ns, "svg");
-        svg.setAttribute("viewBox", "0 0 930 585");
+        svg.setAttribute("viewBox", "0 0 930 570");
         svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
         svg.style.width = "100%";
         svg.style.height = "100%";
         svg.style.display = "block";
         svg.style.userSelect = "none";
 
-        // Defs: soft architectural drop shadow + subtle terrain gradients
-        const defs = document.createElementNS(ns, "defs");
-        defs.innerHTML = `
-            <linearGradient id="tfLawn" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#e3efe5"/>
-                <stop offset="100%" stop-color="#d2e4d6"/>
-            </linearGradient>
-            <linearGradient id="tfRiver" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#7ec4cf"/>
-                <stop offset="50%" stop-color="#65b2c4"/>
-                <stop offset="100%" stop-color="#7ec4cf"/>
-            </linearGradient>
-            <filter id="tfShadow" x="-6%" y="-6%" width="114%" height="118%">
-                <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#14332d" flood-opacity="0.22"/>
-            </filter>
-        `;
-        svg.appendChild(defs);
+        // Clean, minimalist abstract backdrop (no lawn, trees, or clutter)
+        const bg = document.createElementNS(ns, "rect");
+        bg.setAttribute("x", "0");
+        bg.setAttribute("y", "0");
+        bg.setAttribute("width", "930");
+        bg.setAttribute("height", "570");
+        bg.setAttribute("fill", "#ffffff");
+        svg.appendChild(bg);
 
-        // Campus grounds + decorative walkways, quad plaza, river, rail line, and district backdrops
-        const bgLayer = document.createElementNS(ns, "g");
-        bgLayer.innerHTML = `
-            <rect x="0" y="0" width="930" height="585" rx="12" fill="url(#tfLawn)" stroke="#7fa194" stroke-width="2"/>
-            <!-- South River & Lock Gate canal -->
-            <path d="M0,560 Q230,548 465,560 T930,556 L930,585 L0,585 Z" fill="url(#tfRiver)" opacity="0.85"/>
-            <!-- Main Campus Walkways / Promenade -->
-            <rect x="16" y="146" width="898" height="10" rx="5" fill="#f3efe6" opacity="0.9"/>
-            <rect x="16" y="420" width="898" height="11" rx="5" fill="#f3efe6" opacity="0.9"/>
-            <rect x="223" y="28" width="9" height="528" rx="4" fill="#f3efe6" opacity="0.85"/>
-            <rect x="462" y="28" width="9" height="400" rx="4" fill="#f3efe6" opacity="0.85"/>
-            <rect x="678" y="28" width="9" height="400" rx="4" fill="#f3efe6" opacity="0.85"/>
-            <!-- Metro rail track into Campus Metro Station -->
-            <line x1="560" y1="562" x2="725" y2="562" stroke="#4b5a5a" stroke-width="3" stroke-dasharray="8,5" opacity="0.7"/>
-            <!-- Decorative campus trees -->
-            <circle cx="14" cy="151" r="6" fill="#6aa37a" opacity="0.75"/>
-            <circle cx="916" cy="151" r="6" fill="#6aa37a" opacity="0.75"/>
-            <circle cx="227" cy="151" r="7" fill="#5e996f" opacity="0.8"/>
-            <circle cx="466" cy="151" r="7" fill="#5e996f" opacity="0.8"/>
-            <circle cx="682" cy="151" r="7" fill="#5e996f" opacity="0.8"/>
-            <circle cx="227" cy="425" r="7" fill="#5e996f" opacity="0.8"/>
-            <circle cx="466" cy="425" r="7" fill="#5e996f" opacity="0.8"/>
-            <circle cx="682" cy="425" r="7" fill="#5e996f" opacity="0.8"/>
-            <!-- Header Banner -->
-            <rect x="215" y="4" width="500" height="22" rx="11" fill="#004d4d"/>
-            <text x="465" y="19" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="0.8" fill="#f4fafa">TAKAFUJI ACADEMY — CAMPUS PRECINCT MAP</text>
-        `;
-        svg.appendChild(bgLayer);
+        const title = document.createElementNS(ns, "text");
+        title.setAttribute("x", "465");
+        title.setAttribute("y", "19");
+        title.setAttribute("text-anchor", "middle");
+        title.setAttribute("font-family", "sans-serif");
+        title.setAttribute("font-size", "13");
+        title.setAttribute("font-weight", "bold");
+        title.setAttribute("letter-spacing", "1");
+        title.setAttribute("fill", "#2c3e50");
+        title.textContent = "TAKAFUJI ACADEMY — CAMPUS PRECINCTS";
+        svg.appendChild(title);
 
         const pathMap = {};
         for (const lbl of TAKAFUJI_MAP_LABELS) {
@@ -861,7 +844,7 @@ SHARED_UI_JS = r"""
             if (!d) continue;
 
             const baseFill = (cfg.stateSpecificStyles[abbr] && cfg.stateSpecificStyles[abbr].fill) ||
-                             (cfg.stateStyles && cfg.stateStyles.fill) || "#C9C9C9";
+                             (cfg.stateStyles && cfg.stateStyles.fill) || "#d9dde0";
             const hoverFill = (cfg.stateSpecificHoverStyles[abbr] && cfg.stateSpecificHoverStyles[abbr].fill) ||
                               (cfg.stateHoverStyles && cfg.stateHoverStyles.fill) || "#ffe299";
 
@@ -869,16 +852,15 @@ SHARED_UI_JS = r"""
             path.setAttribute("id", abbr);
             path.setAttribute("d", d);
             path.setAttribute("fill", baseFill);
-            path.setAttribute("stroke", "#1b3b36");
-            path.setAttribute("stroke-width", "2");
-            path.setAttribute("filter", "url(#tfShadow)");
+            path.setAttribute("stroke", "#2c3e50");
+            path.setAttribute("stroke-width", "1.75");
             path.style.cursor = "pointer";
-            path.style.transition = "fill 0.14s ease, stroke-width 0.12s ease";
+            path.style.transition = "fill 0.12s ease";
 
             path.addEventListener("mouseenter", function (ev) {
                 path.setAttribute("fill", hoverFill);
-                path.setAttribute("stroke", "#0b1f1c");
-                path.setAttribute("stroke-width", "3.2");
+                path.setAttribute("stroke", "#000000");
+                path.setAttribute("stroke-width", "2.75");
                 if (typeof cfg.mouseover === "function") {
                     try { cfg.mouseover(ev, { name: abbr }); } catch (e) {}
                 }
@@ -886,8 +868,8 @@ SHARED_UI_JS = r"""
             path.addEventListener("mouseleave", function (ev) {
                 const curFill = (container._takafujiMapOpts.stateSpecificStyles[abbr] && container._takafujiMapOpts.stateSpecificStyles[abbr].fill) || baseFill;
                 path.setAttribute("fill", curFill);
-                path.setAttribute("stroke", "#1b3b36");
-                path.setAttribute("stroke-width", "2");
+                path.setAttribute("stroke", "#2c3e50");
+                path.setAttribute("stroke-width", "1.75");
                 if (typeof cfg.mouseout === "function") {
                     try { cfg.mouseout(ev, { name: abbr }); } catch (e) {}
                 }
@@ -900,36 +882,7 @@ SHARED_UI_JS = r"""
             svg.appendChild(path);
             pathMap[abbr] = path;
 
-            // Subtle decorative inner frame / track oval on Athletic Field
-            const deco = document.createElementNS(ns, "g");
-            deco.setAttribute("pointer-events", "none");
-            if (abbr === "AF") {
-                const oval = document.createElementNS(ns, "rect");
-                oval.setAttribute("x", String(lbl.x + 12));
-                oval.setAttribute("y", String(lbl.y + 10));
-                oval.setAttribute("width", String(lbl.w - 24));
-                oval.setAttribute("height", String(lbl.h - 20));
-                oval.setAttribute("rx", "42");
-                oval.setAttribute("fill", "none");
-                oval.setAttribute("stroke", "rgba(255,255,255,0.45)");
-                oval.setAttribute("stroke-width", "2");
-                oval.setAttribute("stroke-dasharray", "6,4");
-                deco.appendChild(oval);
-            } else {
-                const inset = document.createElementNS(ns, "rect");
-                inset.setAttribute("x", String(lbl.x + 5));
-                inset.setAttribute("y", String(lbl.y + 5));
-                inset.setAttribute("width", String(lbl.w - 10));
-                inset.setAttribute("height", String(lbl.h - 10));
-                inset.setAttribute("rx", "7");
-                inset.setAttribute("fill", "none");
-                inset.setAttribute("stroke", "rgba(255,255,255,0.38)");
-                inset.setAttribute("stroke-width", "1.2");
-                deco.appendChild(inset);
-            }
-            svg.appendChild(deco);
-
-            // High-contrast, large, readable precinct labels (pointer-events: none so clicks hit <path>)
+            // Clean, crisp abstract labels
             const gTxt = document.createElementNS(ns, "g");
             gTxt.setAttribute("pointer-events", "none");
 
@@ -938,13 +891,13 @@ SHARED_UI_JS = r"""
             if (parts.length === 2 && lbl.name.length > 16) {
                 const l1 = document.createElementNS(ns, "text");
                 l1.setAttribute("x", String(lbl.cx));
-                l1.setAttribute("y", String(lbl.cy - (compactHeight ? 9 : 13)));
+                l1.setAttribute("y", String(lbl.cy - (compactHeight ? 9 : 12)));
                 l1.setAttribute("text-anchor", "middle");
                 l1.setAttribute("font-family", "sans-serif");
                 l1.setAttribute("font-size", compactHeight ? "13" : "14");
                 l1.setAttribute("font-weight", "bold");
                 l1.setAttribute("fill", "#111111");
-                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.9);stroke-width:3.5px;stroke-linejoin:round;");
+                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.92);stroke-width:3.5px;stroke-linejoin:round;");
                 l1.textContent = parts[0];
                 gTxt.appendChild(l1);
 
@@ -956,7 +909,7 @@ SHARED_UI_JS = r"""
                 l2.setAttribute("font-size", compactHeight ? "12" : "13");
                 l2.setAttribute("font-weight", "bold");
                 l2.setAttribute("fill", "#111111");
-                l2.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.9);stroke-width:3.5px;stroke-linejoin:round;");
+                l2.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.92);stroke-width:3.5px;stroke-linejoin:round;");
                 l2.textContent = "& " + parts[1];
                 gTxt.appendChild(l2);
             } else {
@@ -968,30 +921,20 @@ SHARED_UI_JS = r"""
                 l1.setAttribute("font-size", compactHeight ? "13.5" : "14.5");
                 l1.setAttribute("font-weight", "bold");
                 l1.setAttribute("fill", "#111111");
-                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.9);stroke-width:3.5px;stroke-linejoin:round;");
+                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.92);stroke-width:3.5px;stroke-linejoin:round;");
                 l1.textContent = lbl.name;
                 gTxt.appendChild(l1);
             }
 
-            // Sleek voter count pill badge
-            const pillY = lbl.cy + (compactHeight ? 11 : 14);
-            const pill = document.createElementNS(ns, "rect");
-            pill.setAttribute("x", String(lbl.cx - 38));
-            pill.setAttribute("y", String(pillY));
-            pill.setAttribute("width", "76");
-            pill.setAttribute("height", "18");
-            pill.setAttribute("rx", "9");
-            pill.setAttribute("fill", "rgba(22,42,42,0.78)");
-            gTxt.appendChild(pill);
-
             const sub = document.createElementNS(ns, "text");
             sub.setAttribute("x", String(lbl.cx));
-            sub.setAttribute("y", String(pillY + 13));
+            sub.setAttribute("y", String(lbl.cy + (compactHeight ? 22 : 24)));
             sub.setAttribute("text-anchor", "middle");
             sub.setAttribute("font-family", "sans-serif");
-            sub.setAttribute("font-size", "11");
+            sub.setAttribute("font-size", "12");
             sub.setAttribute("font-weight", "600");
-            sub.setAttribute("fill", "#f4fafa");
+            sub.setAttribute("fill", "#2c3e50");
+            sub.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.92);stroke-width:3px;stroke-linejoin:round;");
             sub.textContent = lbl.students + " students";
             gTxt.appendChild(sub);
 
@@ -1091,12 +1034,15 @@ SHARED_UI_JS = r"""
 
     function hideStateSummaryEvPv(root) {
         if (!root || !root.querySelectorAll) return;
-        const boxes = root.querySelectorAll("#state_info, #state_result_data_summary, #overall_details_container");
+        const boxes = root.querySelectorAll("#state_info, #state_result_data_summary");
         boxes.forEach(function (box) {
             box.querySelectorAll("p, li").forEach(function (el) {
                 const txt = (el.textContent || "").trim();
                 if (/^(Electoral Votes|Popular Votes)\s*:/i.test(txt)) {
                     el.style.display = "none";
+                    el.classList.remove("takafuji-keep");
+                } else if (el.tagName === "P") {
+                    el.classList.add("takafuji-keep");
                 }
             });
         });
@@ -1105,16 +1051,16 @@ SHARED_UI_JS = r"""
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
         let ticking = false;
         const obs = new MutationObserver(function () {
+            const gw = document.getElementById("game_window") || document.body;
+            if (!gw) return;
+            // Run synchronously so non-EV/PV paragraphs appear immediately and EV/PV never peek
+            hideStateSummaryEvPv(gw);
             if (ticking) return;
             ticking = true;
             setTimeout(function () {
                 ticking = false;
-                const gw = document.getElementById("game_window") || document.body;
-                if (!gw) return;
                 hideNoAdviceButtons(gw);
-                hideStateSummaryEvPv(gw);
                 decorateTooltips(gw);
-                // ONLY populate #final_results_description if genuinely blank
                 const frd = document.getElementById("final_results_description");
                 if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {
                     window.takafujiRenderEndingIfNeeded(frd);
@@ -1276,11 +1222,11 @@ function applyEffects(effects) {
         } else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v)) {
             takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
         } else if (v === "Poll") {
-            adjustGlobal(1001, val * 0.008);
+            adjustGlobal(1001, val * 0.014);
         } else if (v === "MoheijiPoll") {
-            adjustGlobal(1003, val * 0.008);
+            adjustGlobal(1003, val * 0.014);
         } else if (v === "SatsukiPoll") {
-            adjustGlobal(1002, val * 0.008);
+            adjustGlobal(1002, val * 0.014);
         }
     }
     if ((takafujiState.Route === "A" || takafujiState.Route === "B") && takafujiState.Mouri <= -4) {
@@ -1322,7 +1268,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
         takafujiState.primaryPassed = true;
         takafujiState.ayamePassed = getCandidatePopularShare(1004) >= 10;
         zeroCandidate(1005);
-        adjustGlobal(1001, 0.32);
+        adjustGlobal(1001, 0.58);
         return R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     }
     if (curQid === "Q18A") return R === "C" ? "Q19C" : "Q19A";
