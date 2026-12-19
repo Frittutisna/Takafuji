@@ -309,27 +309,173 @@ jet_data = {
 
 corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white"><em>"It\'s Oo-JI-ma, not Ooshima!"—Ooshima Yuuki, whenever people mispronounce his name</em></font>\n            ';
 
-nct_stuff.themes[nct_stuff.selectedTheme].coloring_title    = "#006464";
-nct_stuff.themes[nct_stuff.selectedTheme].coloring_window   = "#006464";
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_title    = "#005959";
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_window   = "#004d4d";
 
 document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
 
 $("#game_window")   [0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
-$(".container")     [0].style.backgroundColor = "#FFFFFF";
+$(".container")     [0].style.backgroundColor = "#003838";
 
-document.getElementById("header").src   =   "";
-document.body.background                =   "https://file.garden/agPr6wzKlhVH5W33/TCT/Background.png";
-document.head.innerHTML                 +=  `<style>
+const takafujiHeaderEl = document.getElementById("header");
 
-#results_container, #final_results_description, #final_results_description h3, #final_results_description p {color              : #ffffff !important}
-.person_image                                                                                               {object-fit         : contain   !important}
-.inner_window_w_desc                                                                                        {background-color   : #ffffff !important}
+if (takafujiHeaderEl) {
+    takafujiHeaderEl.src            = jet_data.bannerImageUrl;
+    takafujiHeaderEl.style.display  = "block";
+}
+
+document.body.background    =   "https://file.garden/agPr6wzKlhVH5W33/TCT/Background.png";
+document.head.innerHTML     +=  `<style id="takafuji_code1_css">
+
+body {
+    background-image        : url("https://file.garden/agPr6wzKlhVH5W33/TCT/Background.png")    !important;
+    background-position     : center                                                            !important;
+    background-size         : cover                                                             !important;
+    background-attachment   : fixed                                                             !important;
+    font-family             : "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif    !important;
+}
+
+p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif}
+
+.container {
+    background      : linear-gradient(180deg, #004747 0%, #002e2e 100%) !important;
+    border          : none !important;
+    border-left     : 2px solid rgba(255, 255, 255, 0.22) !important;
+    border-right    : 2px solid rgba(255, 255, 255, 0.22) !important;
+    box-shadow      : 0 0 28px rgba(0, 0, 0, 0.55) !important;
+    padding         : 0 !important;
+}
+
+#header {
+    display         : block !important;
+    width           : 100% !important;
+    max-width       : 100% !important;
+    height          : auto !important;
+    object-fit      : cover !important;
+    border-bottom   : 2px solid rgba(255, 255, 255, 0.25) !important;
+}
+
+.content_single, .footer {
+    border-top  : 1px solid rgba(255, 255, 255, 0.18) !important;
+    padding     : 0.4em 0.75em 1em !important;
+}
+
+.container #site_credits p, .container #site_credits a, #credits {
+    color       : #d7f2f2 !important;
+    text-shadow : 0 1px 2px rgba(0, 0, 0, 0.65);
+}
+
+#game_window {
+    background      : linear-gradient(180deg, #005b5b 0%, #003e3e 100%) !important;
+    border          : 1px solid rgba(255, 255, 255, 0.28) !important;
+    border-radius   : 6px !important;
+    box-shadow      : 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+    margin          : 0.6em auto !important;
+    overflow        : hidden;
+}
+
+.game_header {
+    background      : linear-gradient(to bottom, #007777 0%, #005757 55%, #004141 100%) !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.28) !important;
+    box-shadow      : inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 2px 6px rgba(0, 0, 0, 0.3) !important;
+    padding         : 6px 12px !important;
+}
+
+.game_header h2 {
+    color           : #ffffff !important;
+    letter-spacing  : 0.3px;
+    text-shadow     : 0 1px 3px rgba(0, 0, 0, 0.55);
+    margin          : 2px 0 3px !important;
+}
+
+#wittyquote {
+    color       : #dcf4f4 !important;
+    font-size   : 13.5px !important;
+    opacity     : 0.92;
+}
+
+#inner_window_1, #inner_window_2, #inner_window_3, #inner_window_4, .inner_window_w_desc {
+    background      : linear-gradient(180deg, #ffffff 0%, #f2f8f8 100%) !important;
+    border          : 1px solid rgba(0, 100, 100, 0.32) !important;
+    border-radius   : 6px !important;
+    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.22) !important;
+    color           : #142828 !important;
+}
+
+.inner_window_w_desc h3, #inner_window_1 h3, #inner_window_2 h3, #inner_window_3 h3, #inner_window_4 h3 {
+    background      : linear-gradient(to bottom, #e6f4f4, #d2eaea) !important;
+    color           : #0b3a3a !important;
+    border-bottom   : 1px solid #a9cfcf !important;
+    border-radius   : 5px 5px 0 0 !important;
+    padding         : 6px 12px !important;
+    margin-top      : 0 !important;
+    text-transform  : none !important;
+}
+
+#election_description_window, .person_description_window, .description_window_small {
+    border          : 1px solid #b8d6d6 !important;
+    border-radius   : 6px !important;
+    background      : #ffffff !important;
+    box-shadow      : inset 0 1px 3px rgba(0, 60, 60, 0.06) !important;
+}
+
+#election_description_window {
+    display     : flex          !important;
+    align-items : center        !important;
+    height      : auto          !important;
+    padding     : 10px 12px     !important;
+    gap         : 14px          !important;
+}
+
+#election_image {
+    display         : flex      !important;
+    flex-flow       : column    !important;
+    justify-content : center    !important;
+    margin          : 0         !important;
+    flex            : 0 0 auto  !important;
+}
+
+#election_image img {
+    border          : 2px solid #006464 !important;
+    border-radius   : 5px !important;
+    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.18) !important;
+    object-fit      : cover !important;
+}
+
+#election_summary {
+    display     : flex      !important;
+    flex-flow   : column    !important;
+    margin      : 0         !important;
+    padding     : 4px 6px   !important;
+    text-align  : left      !important;
+    line-height : 1.48      !important;
+}
+
+#election_summary ul {
+    margin  : 6px 0 0 18px  !important;
+    padding : 0             !important;
+}
+
+#election_summary li {margin-bottom: 4px !important}
+
+.campaign_trail_start_emphasis {
+    background      : linear-gradient(to bottom, #f4fafa, #e5f2f2) !important;
+    border          : 1px solid #b4d4d4 !important;
+    border-radius   : 5px !important;
+    padding         : 6px 10px !important;
+}
 
 #candidate_image img, #running_mate_image img {
     width           : 100%      !important;
     height          : 100%      !important;
     object-fit      : contain   !important;
     object-position : center    !important;
+    border-radius   : 4px       !important;
+}
+
+.person_image {
+    object-fit      : contain   !important;
+    border-radius   : 4px       !important;
 }
 
 #candidate_summary ul {display: none !important}
@@ -339,27 +485,105 @@ document.head.innerHTML                 +=  `<style>
     min-height  : 0     !important;
 }
 
-#opponent_selection_description_window      {padding    : 10px 14px !important}
-#opponent_selection_description_window p    {margin     : 0         !important}
+#opponent_selection_description_window {
+    padding     : 12px 16px !important;
+    line-height : 1.5       !important;
+}
 
-.overlay_window {
-    height          : auto          !important;
-    min-height      : 0             !important;
-    max-height      : 84vh          !important;
-    overflow-y      : auto          !important;
-    overflow-x      : hidden        !important;
-    padding-bottom  : 14px          !important;
-    justify-content : flex-start    !important;
+#opponent_selection_description_window p {margin: 0 !important}
+
+#game_window button, .overlay_window button, #map_footer button {
+    background      : linear-gradient(to bottom, #ffffff 0%, #e7f0f0 100%) !important;
+    border          : 1px solid #7aa6a6 !important;
+    border-radius   : 5px !important;
+    color           : #0d2b2b !important;
+    cursor          : pointer !important;
+    font-weight     : normal !important;
+    font-size       : 13.5px !important;
+    padding         : 5px 14px !important;
+    box-shadow      : 0 1px 2px rgba(0, 0, 0, 0.12) !important;
+    transition      : background 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease !important;
+    text-transform  : none !important;
+}
+
+#game_window button strong, .overlay_window button strong, #answer_select_button, #answer_select_button strong {font-weight: normal !important}
+
+#game_window button:hover, .overlay_window button:hover, #map_footer button:hover {
+    background      : linear-gradient(to bottom, #ffffff 0%, #d4e8e8 100%) !important;
+    border-color    : #006464 !important;
+    box-shadow      : 0 2px 5px rgba(0, 64, 64, 0.22) !important;
+}
+
+#game_window button:active, .overlay_window button:active, #map_footer button:active {background: linear-gradient(to bottom, #dcecec 0%, #edf6f6 100%) !important}
+
+#game_window button:disabled {
+    opacity : 0.5           !important;
+    cursor  : not-allowed   !important;
+}
+
+#game_window select, #election_id, #candidate_id, #running_mate_id, #game_type_id, #difficulty_level_id {
+    background      : linear-gradient(to bottom, #ffffff, #edf5f5) !important;
+    border          : 1px solid #7aa6a6 !important;
+    border-radius   : 4px !important;
+    color           : #0d2b2b !important;
+    padding         : 4px 8px !important;
+    margin-left     : 4px !important;
+}
+
+@keyframes takafujiFadeIn {
+    0% {
+        opacity     : 0;
+        transform   : scale(0.95);
+    }
+
+    100% {
+        opacity     : 1;
+        transform   : scale(1);
+    }
+}
+
+.overlay_window, #visit_window {
+    animation       : takafujiFadeIn 0.2s ease-out forwards;
+    background      : linear-gradient(180deg, #ffffff 0%, #f3f9f9 100%) !important;
+    border          : 2px solid #006464 !important;
+    border-radius   : 7px !important;
+    box-shadow      : 0 10px 30px rgba(0, 0, 0, 0.42) !important;
+    height          : auto !important;
+    min-height      : 0 !important;
+    max-height      : 84vh !important;
+    overflow-y      : auto !important;
+    overflow-x      : hidden !important;
+    padding-bottom  : 14px !important;
+    justify-content : flex-start !important;
+}
+
+.overlay_window h3, #visit_window h3 {
+    background      : linear-gradient(to bottom, #007373, #005555) !important;
+    color           : #ffffff !important;
+    border-bottom   : 1px solid #003e3e !important;
+    padding         : 7px 14px !important;
+    margin          : 0 0 10px 0 !important;
+    font-size       : 16px !important;
+    font-weight     : 600 !important;
+    text-transform  : none !important;
+}
+
+.overlay_window img {
+    border          : 2px solid #006464 !important;
+    border-radius   : 5px !important;
+    box-shadow      : 0 2px 8px rgba(0, 0, 0, 0.18) !important;
 }
 
 .overlay_window_content {
-    height          : auto      !important;
-    min-height      : 0         !important;
-    max-height      : none      !important;
-    overflow        : visible   !important;
-    flex            : 0 0 auto  !important;
-    margin-bottom   : 0         !important;
-    padding-bottom  : 0         !important;
+    height          : auto !important;
+    min-height      : 0 !important;
+    max-height      : none !important;
+    overflow        : visible !important;
+    flex            : 0 0 auto !important;
+    margin-bottom   : 0 !important;
+    padding         : 4px 14px 0 !important;
+    line-height     : 1.5 !important;
+    color           : #152b2b !important;
 }
 
 .overlay_window_content p:last-child {margin-bottom: 0 !important}
@@ -371,24 +595,27 @@ document.head.innerHTML                 +=  `<style>
 }
 
 .overlay_buttons {
-    position    : static    !important;
-    top         : auto      !important;
-    bottom      : auto      !important;
-    clear       : both      !important;
-    flex        : 0 0 auto  !important;
-    height      : auto      !important;
-    min-height  : 0         !important;
-    margin-top  : 10px      !important;
-    padding-top : 4px       !important;
+    position        : static    !important;
+    top             : auto      !important;
+    bottom          : auto      !important;
+    clear           : both      !important;
+    flex            : 0 0 auto  !important;
+    height          : auto      !important;
+    min-height      : 0         !important;
+    margin-top      : 12px      !important;
+    padding-top     : 4px       !important;
+    display         : flex      !important;
+    justify-content : center    !important;
+    gap             : 10px      !important;
 }
 
-#no_feedback_button, #no_advisor_button {display: none !important}
+.overlay_buttons #no_feedback_button, .overlay_buttons #no_advisor_button                                   {display    : none !important}
+#results_container, #final_results_description, #final_results_description h3, #final_results_description p {color      : #ffffff !important}
 
 #game_window:has(#running_mate_id_button) .inner_window_w_desc,
 #game_window:has(#running_mate_id_button) #running_mate_form,
 #game_window:has(#running_mate_id_button) #running_mate_description_window,
-#running_mate_id_button,
-#running_mate_id_back {
+#running_mate_id_button, #running_mate_id_back {
     visibility  : hidden    !important;
     opacity     : 0         !important;
 }
@@ -446,7 +673,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             if (/^CONTINUE$/i.test((btn.textContent || "").trim()) && btn.textContent.trim() !== "Next") {
                 btn.textContent         = "Next";
                 btn.style.textTransform = "none";
-            }
+                btn.style.fontWeight    = "normal";
+            } else if ((btn.textContent || "").trim() === "Next" && btn.style.fontWeight !== "normal") btn.style.fontWeight = "normal";
         });
 
         const candSum = document.getElementById("candidate_summary");

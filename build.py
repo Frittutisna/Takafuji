@@ -45,8 +45,8 @@ PRECINCTS = [
     (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (252,  25, 152,  60)),
     (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (442,  25, 152,  60)),
     (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (632,  25,  76, 330)),
-    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 62, 115, 152, 120)),
-    (106, "CM", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 62, 235, 152, 120)),
+    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 62, 115, 152,  60)),
+    (106, "CA", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 62, 295, 152,  60)),
     (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (252, 115, 152, 240)),
     (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (442, 205, 152,  60)),
     (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, ( 62, 385, 342,  60)),
@@ -484,29 +484,31 @@ def build_candidate_state_multiplier_json(mode):
 
         if mode == "yuuki":
             base = {
-                1001: 0.16, # Yuuki                 (~5% start; clears 10% via strong Primary play)
-                1002: 2.12, # Satsuki               (~40% front-runner)
-                1003: 1.08, # Moheiji               (~35% runner-up)
-                1004: 0.19, # Ayame                 (~8% global; stronghold in Security HQ)
-                1005: 0.38  # Other Independents    (~12% 100+ fringe candidates)
+                1001: 0.16, # Yuuki                 (~5%)
+                1002: 2.12, # Satsuki               (~40%)
+                1003: 0.92, # Moheiji               (~31-32%)
+                1004: 0.19, # Ayame                 (~8%)
+                1005: 0.38  # Other Independents    (~12%)
             }
 
-            if abbr in ("AH", "Y2", "CM")   : base[1001] += 0.06
+            if abbr in ("AH", "Y2", "CA")   : base[1001] += 0.06
             if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.22
-            if abbr in ("GA", "AF")         : base[1003] += 0.15
+            if abbr == "AF"                 : base[1003] += 0.10
+            if abbr == "GA"                 : base[1003]  = 2.60
             if abbr == "SC"                 : base[1004]  = 4.20
         else:
             base = {
-                1001: 0.42, # Yuuki                 (~12-14% challenger)
-                1002: 2.05, # Satsuki               (~44% front-runner)
-                1003: 1.12, # Moheiji               (~36% main rival)
-                1004: 0.06, # Ayame                 (~3% global; stronger in Security HQ)
+                1001: 0.42, # Yuuki                 (~12-14%)
+                1002: 2.05, # Satsuki               (~44%)
+                1003: 0.95, # Moheiji               (~34-35%)
+                1004: 0.06, # Ayame                 (~3%)
                 1005: 0.14, # Other Independents    (~5%)
             }
 
             if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.18
             if abbr in ("AH", "FA")         : base[1001] += 0.10
-            if abbr in ("GA", "AF")         : base[1003] += 0.12
+            if abbr == "AF"                 : base[1003] += 0.10
+            if abbr == "GA"                 : base[1003]  = 2.75
             if abbr == "SC"                 : base[1004]  = 1.40
 
         for cand_pk, mult in base.items():
@@ -602,83 +604,214 @@ SHARED_UI_JS = r"""
         st.id           = "takafuji_ui_css";
         st.textContent  = `
 .mytooltip {
-    display             : inline;
-    border-bottom       : 1.5px dotted #006464;
-    color               : #004d4d;
-    cursor              : help;
-    font-weight         : 600;
+    display         : inline;
+    border-bottom   : 1.5px dotted #006464;
+    color           : #004d4d;
+    cursor          : help;
+    font-weight     : 600;
 }
 
 #takafuji_floating_tooltip {
     position            : fixed;
     z-index             : 999999;
     max-width           : 320px;
-    background-color    : #162a2a;
+    background-color    : #122828;
     color               : #f4fafa;
     text-align          : left;
-    font-family         : sans-serif;
+    font-family         : "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight         : normal;
     font-size           : 13px;
     line-height         : 1.45;
     border-radius       : 6px;
     border              : 1.5px solid #4aa3a3;
     padding             : 9px 12px;
-    box-shadow          : 0 6px 18px rgba(0,0,0,0.4);
+    box-shadow          : 0 6px 18px rgba(0, 0, 0, 0.42);
     pointer-events      : none;
     display             : none;
 }
 
+.inner_window_question {
+    background      : linear-gradient(180deg, #ffffff 0%, #f4fafa 100%) !important;
+    border          : 1px solid rgba(0, 100, 100, 0.38)                 !important;
+    border-radius   : 6px                                               !important;
+    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.22)                    !important;
+    padding         : 10px 14px 12px                                    !important;
+    color           : #132626                                           !important;
+}
+
+.inner_window_question h3 {
+    background      : linear-gradient(to bottom, #e8f5f5, #d5ebeb)  !important;
+    border          : 1px solid #a6cece                             !important;
+    border-radius   : 5px                                           !important;
+    color           : #0b3636                                       !important;
+    font-size       : 1.06em                                        !important;
+    font-weight     : 600                                           !important;
+    line-height     : 1.42                                          !important;
+    margin          : 0 0 10px 0                                    !important;
+    padding         : 8px 12px                                      !important;
+    text-transform  : none                                          !important;
+}
+
+#question_form br {display: none !important}
+
+#question_form form {
+    display                 : grid      !important;
+    grid-template-columns   : auto 1fr  !important;
+    align-items             : start     !important;
+    row-gap                 : 2px       !important;
+    max-width               : 100%      !important;
+    text-align              : left      !important;
+}
+
+#question_form input[type="radio"] {
+    grid-column     : 1                 !important;
+    margin          : 5px 10px 0 4px    !important;
+    cursor          : pointer           !important;
+    accent-color    : #006464           !important;
+}
+
+#question_form input[type="radio"] + label {
+    grid-column     : 2                                                     !important;
+    display         : block                                                 !important;
+    padding         : 5px 8px                                               !important;
+    margin          : 0                                                     !important;
+    font-size       : 14px                                                  !important;
+    font-weight     : 400                                                   !important;
+    line-height     : 1.38                                                  !important;
+    color           : #142828                                               !important;
+    border-bottom   : 1px dashed #c7dddd                                    !important;
+    border-radius   : 4px                                                   !important;
+    cursor          : pointer                                               !important;
+    transition      : background-color 0.14s ease, border-color 0.14s ease  !important;
+}
+
+#question_form form > input[type="radio"]:last-of-type + label  {border-bottom      : none      !important}
+#question_form input[type="radio"] + label:hover                {background-color   : #eef7f7   !important}
+
+#question_form input[type="radio"]:checked + label {
+    background-color    : #dff0f0 !important;
+    border-bottom-color : #006464 !important;
+    color               : #062b2b !important;
+}
+
+.inner_window_question p:has(#answer_select_button), .inner_window_question p:last-of-type:has(button) {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    gap             : 10px          !important;
+    margin          : 10px auto 2px !important;
+}
+
+#answer_select_button, #answer_select_button strong, #view_electoral_map, #game_window button, #game_window button strong {
+    font-weight     : normal    !important;
+    text-transform  : none      !important;
+}
+
+#answer_select_button, #view_electoral_map {margin: 0 !important}
+
+img#candidate_pic, img#running_mate_pic {
+    border          : 2px solid rgba(255, 255, 255, 0.6)    !important;
+    border-radius   : 6px                                   !important;
+    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.35)        !important;
+    background      : rgba(255, 255, 255, 0.08)             !important;
+    object-fit      : contain                               !important;
+}
+
+.inner_window_sign_display {
+    background      : transparent   !important;
+    border          : none          !important;
+    box-shadow      : none          !important;
+    display         : flex          !important;
+    flex-direction  : column        !important;
+    align-items     : center        !important;
+    justify-content : center        !important;
+    gap             : 6px           !important;
+}
+
+#progress_bar {
+    background      : linear-gradient(to bottom, #003b3b, #002929)  !important;
+    border          : 1px solid rgba(255, 255, 255, 0.25)           !important;
+    border-radius   : 5px                                           !important;
+    color           : #ffffff                                       !important;
+    padding         : 5px 14px                                      !important;
+    box-shadow      : 0 2px 6px rgba(0, 0, 0, 0.3)                  !important;
+}
+
+#progress_bar h3 {
+    color           : #ffffff   !important;
+    font-size       : 14px      !important;
+    font-weight     : 600       !important;
+    margin          : 0         !important;
+    text-transform  : none      !important;
+}
+
+#campaign_sign {
+    background-position : center        !important;
+    background-size     : contain       !important;
+    background-repeat   : no-repeat     !important;
+    background-color    : transparent   !important;
+    border              : none          !important;
+    box-shadow          : none          !important;
+    height              : 92px          !important;
+    width               : 100%          !important;
+    min-width           : 180px         !important;
+    margin              : 2px auto 0    !important;
+}
+
+#campaign_sign p {
+    color       : transparent   !important;
+    visibility  : hidden        !important;
+    margin      : 0             !important;
+    line-height : 0             !important;
+    font-size   : 0             !important;
+}
+
 .overlay_window {
-    height              : auto          !important;
-    min-height          : 0             !important;
-    max-height          : 84vh          !important;
-    overflow-y          : auto          !important;
-    overflow-x          : hidden        !important;
-    padding-bottom      : 14px          !important;
-    justify-content     : flex-start    !important;
+    height          : auto          !important;
+    min-height      : 0             !important;
+    max-height      : 84vh          !important;
+    overflow-y      : auto          !important;
+    overflow-x      : hidden        !important;
+    padding-bottom  : 14px          !important;
+    justify-content : flex-start    !important;
 }
 
 .overlay_window_content {
-    height              : auto          !important;
-    min-height          : 0             !important;
-    max-height          : none          !important;
-    overflow            : visible       !important;
-    flex                : 0 0 auto      !important;
-    margin-bottom       : 0             !important;
-    padding-bottom      : 0             !important;
+    height          : auto      !important;
+    min-height      : 0         !important;
+    max-height      : none      !important;
+    overflow        : visible   !important;
+    flex            : 0 0 auto  !important;
+    margin-bottom   : 0         !important;
+    padding-bottom  : 0         !important;
 }
 
-.overlay_window_content p:last-child {
-    margin-bottom       : 0             !important;
-}
+.overlay_window_content p:last-child {margin-bottom: 0 !important}
 
 .overlay_window_content::after {
-    content             : "";
-    display             : table;
-    clear               : both;
+    content : "";
+    display : table;
+    clear   : both;
 }
 
 .overlay_buttons {
-    position            : static        !important;
-    top                 : auto          !important;
-    bottom              : auto          !important;
-    clear               : both          !important;
-    flex                : 0 0 auto      !important;
-    height              : auto          !important;
-    min-height          : 0             !important;
-    margin-top          : 10px          !important;
-    padding-top         : 4px           !important;
+    position        : static    !important;
+    top             : auto      !important;
+    bottom          : auto      !important;
+    clear           : both      !important;
+    flex            : 0 0 auto  !important;
+    height          : auto      !important;
+    min-height      : 0         !important;
+    margin-top      : 10px      !important;
+    padding-top     : 4px       !important;
+    display         : flex      !important;
+    justify-content : center    !important;
+    gap             : 10px      !important;
 }
 
-#no_feedback_button,
-#no_advisor_button,
-.visit_text {display : none !important}
-
-#state_info                 p:not(.takafuji-keep),
-#state_result_data_summary  p:not(.takafuji-keep) {display: none !important}
-
-#game_window h3,
-#game_window h4 {text-transform: none !important}
+.overlay_buttons #no_feedback_button, .overlay_buttons #no_advisor_button, .visit_text  {display        : none !important}
+#state_info p:not(.takafuji-keep), #state_result_data_summary p:not(.takafuji-keep)     {display        : none !important}
+#game_window h3, #game_window h4                                                        {text-transform : none !important}
 
 #overall_result_container   button:not(#resume_button),
 #state_result_container     button:not(#resume_button),
@@ -686,45 +819,98 @@ SHARED_UI_JS = r"""
 #state_result               button:not(#resume_button) {display: none !important}
 
 #main_content_area:has(#map_container):not([style*="display: none"]) {
-    display     : flex      !important;
-    align-items : stretch   !important;
+    display     : flex          !important;
+    align-items : stretch       !important;
+    gap         : 10px          !important;
+    padding     : 8px 10px      !important;
+    box-sizing  : border-box    !important;
 }
 
 #map_container {
-    background-color    : #ffffff   !important;
-    height              : auto      !important;
-    min-height          : 0         !important;
+    background-color    : #ffffff                               !important;
+    border              : 1px solid rgba(255, 255, 255, 0.35)   !important;
+    border-radius       : 6px                                   !important;
+    box-shadow          : 0 4px 14px rgba(0, 0, 0, 0.28)        !important;
+    height              : auto                                  !important;
+    min-height          : 0                                     !important;
 }
 
 #menu_container {
-    background-color    : #ffffff   !important;
-    display             : flex      !important;
-    flex-direction      : column    !important;
+    background          : transparent   !important;
+    background-color    : transparent   !important;
+    border              : none          !important;
+    box-shadow          : none          !important;
+    display             : flex          !important;
+    flex-direction      : column        !important;
+    gap                 : 10px          !important;
+    padding             : 4px 6px       !important;
+    color               : #ffffff       !important;
 }
 
-#overall_result_container,
-#state_result_container,
-#overall_result,
-#state_info,
-#state_result_data_summary {
-    height              : auto      !important;
-    min-height          : 0         !important;
-    margin              : 0         !important;
-    background-color    : #ffffff   !important;
-    border              : none      !important;
+#overall_result_container, #state_result_container, #overall_result, #state_result, #state_info, #state_result_data_summary {
+    height              : auto          !important;
+    min-height          : 0             !important;
+    margin              : 0             !important;
+    padding             : 2px 4px       !important;
+    background          : transparent   !important;
+    background-color    : transparent   !important;
+    border              : none          !important;
+    box-shadow          : none          !important;
+    color               : #ffffff       !important;
+    text-shadow         : 0 1px 2px rgba(0, 0, 0, 0.65);
 }
 
-#results_container,
-#final_results_description,
-#final_results_description h3,
-#final_results_description p {color: #ffffff !important}
+#overall_result > h3, #overall_result_container > h3, #state_info > h3, #state_result_container > h3, #state_result > h3 {display: none !important}
 
-.person_image {object-fit: contain !important}
+#overall_result ul {
+    list-style  : none  !important;
+    padding     : 0     !important;
+    margin      : 0     !important;
+    text-align  : left  !important;
+}
 
-#overall_result_ev,
-#ev_bar,
-#electoral_vote_bar,
-.ev_bar {display: none !important}
+#overall_result li {
+    color       : #ffffff   !important;
+    font-size   : 13.5px    !important;
+    line-height : 1.55      !important;
+    padding     : 1px 0     !important;
+}
+
+#state_info p.takafuji-keep, #state_result_data_summary p.takafuji-keep {
+    color       : #ffffff       !important;
+    font-weight : 600           !important;
+    font-size   : 14px          !important;
+    margin      : 4px 0 4px 0   !important;
+    text-align  : left          !important;
+}
+
+#state_info ul, #state_result_data_summary ul {
+    list-style  : none      !important;
+    padding     : 0         !important;
+    margin      : 2px 0 0 0 !important;
+    text-align  : left      !important;
+}
+
+#state_info li, #state_result_data_summary li {
+    color       : #e4f5f5   !important;
+    font-size   : 13px      !important;
+    line-height : 1.48      !important;
+    padding     : 1px 0     !important;
+}
+
+#map_footer {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+    gap             : 10px          !important;
+    padding         : 8px 10px 10px !important;
+    margin          : 0             !important;
+}
+
+#results_container, #final_results_description, #final_results_description h3, #final_results_description p {color      : #ffffff   !important}
+.person_image                                                                                               {object-fit : contain   !important}
+#overall_result_ev, #ev_bar, #electoral_vote_bar, .ev_bar                                                   {display    : none      !important}
 `;
 
         document.head.appendChild(st);
@@ -920,9 +1106,48 @@ SHARED_UI_JS = r"""
             textMap[abbr] = [l1, sub];
         }
 
+        const starGroup = document.createElementNS(ns, "g");
+        starGroup.setAttribute("pointer-events", "none");
+
+        const starRect = document.createElementNS(ns, "rect");
+
+        starRect.setAttribute("x",              "62");
+        starRect.setAttribute("y",              "205");
+        starRect.setAttribute("width",          "152");
+        starRect.setAttribute("height",         "60");
+        starRect.setAttribute("rx",             "3");
+        starRect.setAttribute("ry",             "3");
+        starRect.setAttribute("fill",           "#111111");
+        starRect.setAttribute("stroke",         "#2c3e50");
+        starRect.setAttribute("stroke-width",   "1.75");
+
+        starGroup.appendChild(starRect);
+
+        const starCx    = 138;
+        const starCy    = 235;
+        const outerR    = 18;
+        const innerR    = 7.4;
+        const starPts   = [];
+
+        for (let i = 0; i < 10; i++) {
+            const rad = (i % 2 === 0) ? outerR : innerR;
+            const ang = -Math.PI / 2 + i * (Math.PI / 5);
+
+            starPts.push((starCx + rad * Math.cos(ang)).toFixed(2) + "," + (starCy + rad * Math.sin(ang)).toFixed(2));
+        }
+
+        const starPoly = document.createElementNS(ns, "polygon");
+
+        starPoly.setAttribute("points", starPts.join(" "));
+        starPoly.setAttribute("fill",   "#ffffff");
+
+        starGroup   .appendChild(starPoly);
+        svg         .appendChild(starGroup);
+
         container._takafujiPathMap      = pathMap;
         container._takafujiTextMap      = textMap;
         container._takafujiApplyFill    = applyTileFill;
+
         container.appendChild(svg);
     }
 
@@ -1121,11 +1346,39 @@ SHARED_UI_JS = r"""
 
         const html = entries.map(function (e) {return (
             '<li><span style="color: ' + e.color + '; background-color: ' + e.color +
-            '; display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: middle;"></span>' +
+            '; display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: middle; border: 1px solid rgba(255,255,255,0.45); border-radius: 2px;"></span>' +
             e.name + ": " + e.pct + "%</li>"
         )}).join("");
 
         if (list.innerHTML !== html) list.innerHTML = html;
+    }
+
+    function syncCampaignBanner() {
+        if (typeof document === "undefined") return;
+
+        const sign = document.getElementById("campaign_sign");
+        if (!sign) return;
+
+        const isSatsuki = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.candidate_last_name === "Satsuki");
+
+        if (isSatsuki) {
+            const wantBg = 'url("https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Satsuki.png")';
+
+            if (sign.style.display          !== "")     sign.style.display          = "";
+            if (sign.style.backgroundImage  !== wantBg) sign.style.backgroundImage  = wantBg;
+        } else {
+            const passed = (typeof takafujiState !== "undefined" && !!takafujiState.primaryPassed);
+
+            if (passed) {
+                const wantBg = 'url("https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Yuuki.png")';
+
+                if (sign.style.display          !== "")     sign.style.display          = "";
+                if (sign.style.backgroundImage  !== wantBg) sign.style.backgroundImage  = wantBg;
+            } else {
+                if (sign.style.display          !== "none") sign.style.display          = "none";
+                if (sign.style.backgroundImage  !== "none") sign.style.backgroundImage  = "none";
+            }
+        }
     }
 
     function hideStateSummaryEvPv(root) {
@@ -1137,6 +1390,9 @@ SHARED_UI_JS = r"""
             if (/^CONTINUE$/i.test(t) && t !== "Next") {
                 btn.textContent         = "Next";
                 btn.style.textTransform = "none";
+                btn.style.fontWeight    = "normal";
+            } else if (t === "Next") {
+                if (btn.style.fontWeight !== "normal") btn.style.fontWeight = "normal";
             } else if (btn.id === "view_electoral_map" || /^Latest Polls\/Electoral Map$|^View Electoral Map$/i.test(t)) {
                 if (t !== "Map") {
                     btn.textContent         = "Map";
@@ -1147,21 +1403,30 @@ SHARED_UI_JS = r"""
                 const wantDisplay   = visitsEnabled ? "" : "none";
 
                 if (btn.style.display !== wantDisplay) btn.style.display = wantDisplay;
+            } else if (/margin\s+colou?ring\s+gradient/i.test(t)) {
+                if (btn.style.display !== "none") btn.style.display = "none";
+            } else if (/^Back to the game$/i.test(t)) {
+                btn.textContent         = "Back";
+                btn.style.textTransform = "none";
+            } else if (/^Disable\s+advisor\s+feedback$/i.test(t)) {
+                btn.textContent         = "Disable Feedback";
+                btn.style.textTransform = "none";
+            } else if (/^Enable\s+advisor\s+feedback$/i.test(t)) {
+                btn.textContent         = "Enable Feedback";
+                btn.style.textTransform = "none";
             }
         });
 
+        const nextBtn = document.getElementById("answer_select_button");
+
+        if (nextBtn && nextBtn.parentElement) {
+            const parent = nextBtn.parentElement;
+            Array.from(parent.childNodes).forEach(function (n) {if (n.nodeType === 3 && /^[\s\u00a0]*$/.test(n.nodeValue || "")) parent.removeChild(n)});
+        }
+
         root.querySelectorAll("h1, h2, h3, h4").forEach(function (hd) {
             const t = (hd.textContent || "").trim();
-
-            if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
-                hd.textContent          = "Estimated Support";
-                hd.style.textTransform  = "none";
-            } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
-                hd.textContent          = "Profile";
-                hd.style.textTransform  = "none";
-            } else if (t === "Estimated Support" || t === "Profile") {
-                if (hd.style.textTransform !== "none") hd.style.textTransform = "none";
-            }
+            if (/^(ESTIMATED SUPPORT|STATE SUMMARY|PROFILE)$/i.test(t)) {if (hd.style.display !== "none") hd.style.display = "none"}
         });
 
         const supportBoxes = root.querySelectorAll("#overall_result_container, #state_result_container, #overall_result, #state_result, #state_result_data_summary, #overall_details_container");
@@ -1217,6 +1482,8 @@ SHARED_UI_JS = r"""
             const txt = (el.textContent || "").trim();
             if (/Click on a state to view more info|Use this map to click/i.test(txt)) {if (el.style.display !== "none") el.style.display = "none"}
         });
+
+        syncCampaignBanner();
     }
 
     function polishTakafujiUI(root) {
@@ -1224,16 +1491,7 @@ SHARED_UI_JS = r"""
 
         root.querySelectorAll("h1, h2, h3, h4, th, strong, .overall_result_header").forEach(function (el) {
             const t = (el.textContent || "").trim();
-
-            if (/^ESTIMATED SUPPORT$/i.test(t) && t !== "Estimated Support") {
-                el.textContent          = "Estimated Support";
-                el.style.textTransform  = "none";
-            } else if (/^STATE SUMMARY$/i.test(t) && t !== "Profile") {
-                el.textContent          = "Profile";
-                el.style.textTransform  = "none";
-            } else if (t === "Estimated Support" || t === "Profile") {
-                if (el.style.textTransform !== "none") el.style.textTransform = "none";
-            }
+            if (/^(ESTIMATED SUPPORT|STATE SUMMARY|PROFILE)$/i.test(t)) {if (el.style.display !== "none") el.style.display = "none"}
         });
 
         if (typeof document !== "undefined" && document.createTreeWalker) {
@@ -1290,6 +1548,8 @@ SHARED_UI_JS = r"""
                 if (img.src !== fallback) img.src = fallback;
             }
         });
+
+        syncCampaignBanner();
     }
 
     function rewriteVisitConfirmText(root) {
@@ -2329,7 +2589,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js)
     ]
     else: ticket_header = [
         'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Satsuki.webp";',
-        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Yuuki.png";',
+        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Satsuki.png";',
         'campaignTrail_temp.candidate_last_name     = "Satsuki";',
         'campaignTrail_temp.running_mate_last_name  = "Functional Groups";',
     ]
