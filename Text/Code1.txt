@@ -325,10 +325,10 @@ document.head.innerHTML                 +=  `<style>
 
 .overlay_window {
     height          : auto      !important;
-    max-height      : 84vh      !important;
+    max-height      : none      !important;
     overflow-y      : auto      !important;
     overflow-x      : hidden    !important;
-    padding-bottom  : 14px      !important;
+    padding-bottom  : none      !important;
 }
 
 .overlay_window_content {
