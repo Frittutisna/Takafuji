@@ -574,35 +574,7 @@ def build_initial_slots(default_q_ids, bank, player_pk):
                 v, op, val = eff["var"], eff["op"], eff["val"]
                 if op != "add": continue
 
-                if v == "Poll":
-                    score_global_json.append({
-                        "model"     : "campaign_trail.answer_score_global",
-                        "pk"        : sg_pk,
-                        "fields"    : {
-                            "answer"                : a_pk,
-                            "candidate"             : player_pk,
-                            "affected_candidate"    : player_pk,
-                            "global_multiplier"     : round(val * 0.008, 4),
-                        },
-                    })
-
-                    sg_pk += 1
-                elif v in ("MoheijiPoll", "SatsukiPoll", "YuukiPoll"):
-                    target = {"MoheijiPoll": 1003, "SatsukiPoll": 1002, "YuukiPoll": 1001}[v]
-
-                    score_global_json.append({
-                        "model"     : "campaign_trail.answer_score_global",
-                        "pk"        : sg_pk,
-                        "fields"    : {
-                            "answer"                : a_pk,
-                            "candidate"             : player_pk,
-                            "affected_candidate"    : target,
-                            "global_multiplier"     : round(val * 0.008, 4),
-                        },
-                    })
-
-                    sg_pk += 1
-                elif v in ISSUE_KEY_TO_PK:
+                if v in ISSUE_KEY_TO_PK:
                     score_issue_json.append({
                         "model"     : "campaign_trail.answer_score_issue",
                         "pk"        : si_pk,
@@ -655,17 +627,27 @@ SHARED_UI_JS = r"""
 }
 
 .overlay_window {
-    height              : auto      !important;
-    max-height          : 84vh      !important;
-    overflow-y          : auto      !important;
-    overflow-x          : hidden    !important;
-    padding-bottom      : 14px      !important;
+    height              : auto          !important;
+    min-height          : 0             !important;
+    max-height          : 84vh          !important;
+    overflow-y          : auto          !important;
+    overflow-x          : hidden        !important;
+    padding-bottom      : 14px          !important;
+    justify-content     : flex-start    !important;
 }
 
 .overlay_window_content {
-    height              : auto      !important;
-    max-height          : none      !important;
-    overflow            : visible   !important;
+    height              : auto          !important;
+    min-height          : 0             !important;
+    max-height          : none          !important;
+    overflow            : visible       !important;
+    flex                : 0 0 auto      !important;
+    margin-bottom       : 0             !important;
+    padding-bottom      : 0             !important;
+}
+
+.overlay_window_content p:last-child {
+    margin-bottom       : 0             !important;
 }
 
 .overlay_window_content::after {
@@ -675,10 +657,15 @@ SHARED_UI_JS = r"""
 }
 
 .overlay_buttons {
-    position            : static    !important;
-    clear               : both      !important;
-    margin-top          : 10px      !important;
-    padding-top         : 6px       !important;
+    position            : static        !important;
+    top                 : auto          !important;
+    bottom              : auto          !important;
+    clear               : both          !important;
+    flex                : 0 0 auto      !important;
+    height              : auto          !important;
+    min-height          : 0             !important;
+    margin-top          : 10px          !important;
+    padding-top         : 4px           !important;
 }
 
 #no_feedback_button,                #no_advisor_button                                  {display: none !important}
@@ -755,7 +742,7 @@ SHARED_UI_JS = r"""
         const ns    = "http://www.w3.org/2000/svg";
         const svg   = document.createElementNS(ns, "svg");
 
-        svg.setAttribute("viewBox", "0 0 930 570");
+        svg.setAttribute("viewBox", "-75 -30 1080 635");
         svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
 
         svg.style.width         = "100%";
@@ -763,28 +750,6 @@ SHARED_UI_JS = r"""
         svg.style.display       = "block";
         svg.style.userSelect    = "none";
 
-        const bg = document.createElementNS(ns, "rect");
-
-        bg.setAttribute("x",        "0");
-        bg.setAttribute("y",        "0");
-        bg.setAttribute("width",    "930");
-        bg.setAttribute("height",   "570");
-        bg.setAttribute("fill",     "#ffffff");
-
-        svg.appendChild(bg);
-        const title = document.createElementNS(ns, "text");
-
-        title.setAttribute("x",                 "465");
-        title.setAttribute("y",                 "19");
-        title.setAttribute("text-anchor",       "middle");
-        title.setAttribute("font-family",       "sans-serif");
-        title.setAttribute("font-size",         "13");
-        title.setAttribute("font-weight",       "bold");
-        title.setAttribute("letter-spacing",    "1");
-        title.setAttribute("fill",              "#2c3e50");
-
-        title.textContent = "Takafuji Academy";
-        svg.appendChild(title);
         const pathMap = {};
 
         for (const lbl of TAKAFUJI_MAP_LABELS) {
@@ -832,64 +797,32 @@ SHARED_UI_JS = r"""
             const gTxt = document.createElementNS(ns, "g");
             gTxt.setAttribute("pointer-events", "none");
 
-            const parts         = lbl.name.split(" / ");
             const compactHeight = lbl.h < 85;
+            const l1            = document.createElementNS(ns, "text");
 
-            if (parts.length === 2 && lbl.name.length > 16) {
-                const l1 = document.createElementNS(ns, "text");
+            l1.setAttribute("x",            String(lbl.cx));
+            l1.setAttribute("y",            String(lbl.cy - (compactHeight ? 1 : 3)));
+            l1.setAttribute("text-anchor",  "middle");
+            l1.setAttribute("font-family",  "sans-serif");
+            l1.setAttribute("font-size",    compactHeight ? "18" : "21");
+            l1.setAttribute("font-weight",  "bold");
+            l1.setAttribute("fill",         "#ffffff");
+            l1.setAttribute("style",        "paint-order: stroke; stroke: #000000; stroke-width: 4px; stroke-linejoin: round;");
 
-                l1.setAttribute("x",            String(lbl.cx));
-                l1.setAttribute("y",            String(lbl.cy - (compactHeight ? 9 : 12)));
-                l1.setAttribute("text-anchor",  "middle");
-                l1.setAttribute("font-family",  "sans-serif");
-                l1.setAttribute("font-size",    compactHeight ? "13" : "14");
-                l1.setAttribute("font-weight",  "bold");
-                l1.setAttribute("fill",         "#111111");
-                l1.setAttribute("style",        "paint-order: stroke; stroke: rgba(255, 255, 255, 0.92); stroke-width: 3.5px; stroke-linejoin: round;");
-
-                l1.textContent = parts[0];
-                gTxt.appendChild(l1);
-                const l2 = document.createElementNS(ns, "text");
-
-                l2.setAttribute("x",            String(lbl.cx));
-                l2.setAttribute("y",            String(lbl.cy + (compactHeight ? 6 : 5)));
-                l2.setAttribute("text-anchor",  "middle");
-                l2.setAttribute("font-family",  "sans-serif");
-                l2.setAttribute("font-size",    compactHeight ? "12" : "13");
-                l2.setAttribute("font-weight",  "bold");
-                l2.setAttribute("fill",         "#111111");
-                l2.setAttribute("style",        "paint-order: stroke; stroke: rgba(255, 255, 255, 0.92); stroke-width: 3.5px; stroke-linejoin: round;");
-
-                l2.textContent = "& " + parts[1];
-                gTxt.appendChild(l2);
-            } else {
-                const l1 = document.createElementNS(ns, "text");
-
-                l1.setAttribute("x",            String(lbl.cx));
-                l1.setAttribute("y",            String(lbl.cy - (compactHeight ? 2 : 5)));
-                l1.setAttribute("text-anchor",  "middle");
-                l1.setAttribute("font-family",  "sans-serif");
-                l1.setAttribute("font-size",    compactHeight ? "13.5" : "14.5");
-                l1.setAttribute("font-weight",  "bold");
-                l1.setAttribute("fill",         "#111111");
-                l1.setAttribute("style",        "paint-order: stroke; stroke: rgba(255, 255, 255, 0.92); stroke-width: 3.5px; stroke-linejoin: round;");
-
-                l1.textContent = lbl.name;
-                gTxt.appendChild(l1);
-            }
-
+            l1.textContent = abbr;
+            gTxt.appendChild(l1);
             const sub = document.createElementNS(ns, "text");
 
             sub.setAttribute("x",           String(lbl.cx));
-            sub.setAttribute("y",           String(lbl.cy + (compactHeight ? 22 : 24)));
+            sub.setAttribute("y",           String(lbl.cy + (compactHeight ? 19 : 21)));
             sub.setAttribute("text-anchor", "middle");
             sub.setAttribute("font-family", "sans-serif");
-            sub.setAttribute("font-size",   "12");
-            sub.setAttribute("font-weight", "600");
-            sub.setAttribute("fill",        "#2c3e50");
-            sub.setAttribute("style",       "paint-order: stroke; stroke: rgba(255, 255, 255, 0.92); stroke-width: 3px; stroke-linejoin: round;");
+            sub.setAttribute("font-size",   compactHeight ? "13" : "14");
+            sub.setAttribute("font-weight", "bold");
+            sub.setAttribute("fill",        "#ffffff");
+            sub.setAttribute("style",       "paint-order: stroke; stroke: #000000; stroke-width: 3px; stroke-linejoin: round;");
 
-            sub.textContent = lbl.students + " students";
+            sub.textContent = String(lbl.students);
 
             gTxt    .appendChild(sub);
             svg     .appendChild(gTxt);
@@ -1045,6 +978,7 @@ const takafujiState = {
     Poise           : 0,
     Satsuki         : 0,
     flags           : {},
+    nuked           : {},
     currentQid      : "Q01",
     slot            : 0,
     primaryPassed   : false,
@@ -1059,6 +993,8 @@ const takafujiState = {
 const ISSUE_KEY_TO_PK = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 
 function getCandidatePopularShare(candPk) {
+    if (takafujiState.nuked[candPk]) return 0;
+
     try {
         if (typeof campaignTrail_temp.final_overall_results !== "undefined" && campaignTrail_temp.final_overall_results) {
             const row = campaignTrail_temp.final_overall_results.find(r => r.candidate === candPk);
@@ -1066,26 +1002,92 @@ function getCandidatePopularShare(candPk) {
         }
     } catch (e) {}
 
-    let cSum = 0;
-    let tSum = 0;
+    const states        = campaignTrail_temp.states_json                        || [];
+    const stateIssues   = campaignTrail_temp.state_issue_score_json             || [];
+    const candIssues    = campaignTrail_temp.candidate_issue_score_json         || [];
+    const rmIssues      = campaignTrail_temp.running_mate_issue_score_json      || [];
+    const mults         = campaignTrail_temp.candidate_state_multiplier_json    || [];
+    const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
+    const cands         = [1001, 1002, 1003, 1004, 1005];
+    const cIssMap       = {};
 
-    for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
-        if (m.fields.candidate === candPk) cSum += Math.max(0, m.fields.state_multiplier);
-        tSum += Math.max(0, m.fields.state_multiplier);
+    for (const c of cands) {
+        cIssMap[c] = {};
+        const rmPk = rmMap[c];
+
+        for (const row of candIssues) {
+            if (row.fields.candidate === c) {
+                const iss   = row.fields.issue;
+                let sc      = row.fields.issue_score;
+
+                if (rmPk) {
+                    const rmRow = rmIssues.find(r => r.fields.candidate === rmPk && r.fields.issue === iss);
+                    if (rmRow) sc = (10 * sc + 3 * rmRow.fields.issue_score) / 13;
+                }
+
+                cIssMap[c][iss] = sc;
+            }
+        }
     }
 
-    return tSum > 0 ? (cSum / tSum) * 100 : 12;
+    let candVotes   = 0;
+    let totalVotes  = 0;
+
+    for (const st of states) {
+        const stPk  = st.pk;
+        const pop   = st.fields.popular_votes || 1;
+        const sIss  = stateIssues.filter(r => r.fields.state === stPk);
+        const wSum  = sIss.reduce((acc, r) => acc + (r.fields.weight || 1), 0) || 1;
+        const raw   = {};
+        let rawSum  = 0;
+
+        for (const c of cands) {
+            if (takafujiState.nuked[c]) {
+                raw[c] = 0;
+                continue;
+            }
+
+            const mRow  = mults.find(m => m.fields.candidate === c && m.fields.state === stPk);
+            const mVal  = mRow ? Math.max(0, mRow.fields.state_multiplier) : 0;
+            let dist2   = 0;
+
+            for (const r of sIss) {
+                const cSc   =   (cIssMap[c] && cIssMap[c][r.fields.issue] != null) ? cIssMap[c][r.fields.issue] : 0;
+                const d     =   r.fields.state_issue_score - cSc;
+                dist2       +=  (r.fields.weight || 1) * d * d;
+            }
+
+            const align =   Math.exp(-1.125 * (dist2 / wSum));
+            raw[c]      =   mVal * align;
+            rawSum      +=  raw[c];
+        }
+
+        if (rawSum > 0) candVotes += pop * (raw[candPk] / rawSum);
+        totalVotes += pop;
+    }
+
+    return totalVotes > 0 ? (candVotes / totalVotes) * 100 : 12;
 }
 
 function adjustGlobal(candPk, delta) {
+    if (takafujiState.nuked[candPk]) return;
+
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
-        if (m.fields.candidate === candPk) {m.fields.state_multiplier = Math.max(0, +(m.fields.state_multiplier + delta).toFixed(4))}
+        if (m.fields.candidate === candPk) {m.fields.state_multiplier = Math.max(0.00001, +(m.fields.state_multiplier + delta).toFixed(4))}
     }
 }
 
 function zeroCandidate(candPk) {
+    takafujiState.nuked[candPk] = true;
+
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
-        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.0001;
+        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.00001;
+    }
+
+    if (Array.isArray(campaignTrail_temp.answer_score_global_json)) {
+        for (const sg of campaignTrail_temp.answer_score_global_json) {
+            if (sg.fields && sg.fields.affected_candidate === candPk) sg.fields.global_multiplier = 0;
+        }
     }
 }
 
@@ -1192,9 +1194,18 @@ function applyEffects(effects) {
 
         if      (v === "Route")                                                                     takafujiState.Route = val;
         else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v))   takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
-        else if (v === "Poll")                                                                      adjustGlobal(1001, val * 0.014);
-        else if (v === "MoheijiPoll")                                                               adjustGlobal(1003, val * 0.014);
-        else if (v === "SatsukiPoll")                                                               adjustGlobal(1002, val * 0.014);
+        else if (v === "Poll") {
+            if (val <= -50) zeroCandidate(1001);
+            else            adjustGlobal(1001, val * 0.035);
+        }
+        else if (v === "MoheijiPoll") {
+            if (val <= -50) zeroCandidate(1003);
+            else            adjustGlobal(1003, val * 0.045);
+        }
+        else if (v === "SatsukiPoll") {
+            if (val <= -50) zeroCandidate(1002);
+            else            adjustGlobal(1002, val * 0.045);
+        }
     }
 
     if ((takafujiState.Route === "A" || takafujiState.Route === "B") && takafujiState.Mouri <= -4) {
@@ -1241,13 +1252,25 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
         takafujiState.primaryPassed = true;
         takafujiState.ayamePassed   = getCandidatePopularShare(1004) >= 10;
 
-        zeroCandidate   (1005);
-        adjustGlobal    (1001, 0.58);
+        zeroCandidate(1005);
 
+        if (!takafujiState.ayamePassed)             zeroCandidate(1004);
+        if (getCandidatePopularShare(1002) < 10)    zeroCandidate(1002);
+        if (getCandidatePopularShare(1003) < 10)    zeroCandidate(1003);
+
+        adjustGlobal(1001, takafujiState.ayamePassed ? 0.25 : 0.45);
         return R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     }
 
-    if (curQid === "Q18A")  return R === "C" ? "Q19C" : "Q19A";
+    if (curQid === "Q18A") {
+        if (R !== "C") {
+            zeroCandidate(1004);
+            return "Q19A";
+        }
+
+        return "Q19C";
+    }
+
     if (curQid === "Q18BD") return "Q19BD";
     if (curQid === "Q18C")  return "Q19C";
 
@@ -1474,6 +1497,7 @@ const takafujiState = {
     Staff           : 0,
     Poise           : 0,
     flags           : {},
+    nuked           : {},
     currentQid      : "Q01",
     slot            : 0,
     forcedEnding    : null,
@@ -1485,17 +1509,104 @@ const takafujiState = {
 
 const ISSUE_KEY_TO_PK = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 
+function getCandidatePopularShare(candPk) {
+    if (takafujiState.nuked[candPk]) return 0;
+
+    try {
+        if (typeof campaignTrail_temp.final_overall_results !== "undefined" && campaignTrail_temp.final_overall_results) {
+            const row = campaignTrail_temp.final_overall_results.find(r => r.candidate === candPk);
+            if (row && row.popular_vote_percent != null) return row.popular_vote_percent;
+        }
+    } catch (e) {}
+
+    const states        = campaignTrail_temp.states_json                        || [];
+    const stateIssues   = campaignTrail_temp.state_issue_score_json             || [];
+    const candIssues    = campaignTrail_temp.candidate_issue_score_json         || [];
+    const rmIssues      = campaignTrail_temp.running_mate_issue_score_json      || [];
+    const mults         = campaignTrail_temp.candidate_state_multiplier_json    || [];
+    const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
+    const cands         = [1001, 1002, 1003, 1004, 1005];
+    const cIssMap       = {};
+
+    for (const c of cands) {
+        cIssMap[c] = {};
+        const rmPk = rmMap[c];
+
+        for (const row of candIssues) {
+            if (row.fields.candidate === c) {
+                const iss   = row.fields.issue;
+                let sc      = row.fields.issue_score;
+
+                if (rmPk) {
+                    const rmRow = rmIssues.find(r => r.fields.candidate === rmPk && r.fields.issue === iss);
+                    if (rmRow) sc = (10 * sc + 3 * rmRow.fields.issue_score) / 13;
+                }
+
+                cIssMap[c][iss] = sc;
+            }
+        }
+    }
+
+    let candVotes   = 0;
+    let totalVotes  = 0;
+
+    for (const st of states) {
+        const stPk  = st.pk;
+        const pop   = st.fields.popular_votes || 1;
+        const sIss  = stateIssues.filter(r => r.fields.state === stPk);
+        const wSum  = sIss.reduce((acc, r) => acc + (r.fields.weight || 1), 0) || 1;
+        const raw   = {};
+        let rawSum  = 0;
+
+        for (const c of cands) {
+            if (takafujiState.nuked[c]) {
+                raw[c] = 0;
+                continue;
+            }
+
+            const mRow  = mults.find(m => m.fields.candidate === c && m.fields.state === stPk);
+            const mVal  = mRow ? Math.max(0, mRow.fields.state_multiplier) : 0;
+            let dist2   = 0;
+
+            for (const r of sIss) {
+                const cSc   =   (cIssMap[c] && cIssMap[c][r.fields.issue] != null) ? cIssMap[c][r.fields.issue] : 0;
+                const d     =   r.fields.state_issue_score - cSc;
+                dist2       +=  (r.fields.weight || 1) * d * d;
+            }
+
+            const align =   Math.exp(-1.125 * (dist2 / wSum));
+            raw[c]      =   mVal * align;
+            rawSum      +=  raw[c];
+        }
+
+        if (rawSum > 0) candVotes += pop * (raw[candPk] / rawSum);
+        totalVotes += pop;
+    }
+
+    return totalVotes > 0 ? (candVotes / totalVotes) * 100 : 12;
+}
+
 function adjustGlobal(candPk, delta) {
+    if (takafujiState.nuked[candPk]) return;
+
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
         if (m.fields.candidate === candPk) {
-            m.fields.state_multiplier = Math.max(0, +(m.fields.state_multiplier + delta).toFixed(4));
+            m.fields.state_multiplier = Math.max(0.00001, +(m.fields.state_multiplier + delta).toFixed(4));
         }
     }
 }
 
 function zeroCandidate(candPk) {
+    takafujiState.nuked[candPk] = true;
+
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
-        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.0001;
+        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.00001;
+    }
+
+    if (Array.isArray(campaignTrail_temp.answer_score_global_json)) {
+        for (const sg of campaignTrail_temp.answer_score_global_json) {
+            if (sg.fields && sg.fields.affected_candidate === candPk) sg.fields.global_multiplier = 0;
+        }
     }
 }
 
@@ -1565,9 +1676,18 @@ function applyEffects(effects) {
         }
 
         if (["Hazuki", "Yuuki", "Staff", "Poise"].includes(v))  takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
-        else if (v === "Poll")                                  adjustGlobal(1002, val * 0.008);
-        else if (v === "MoheijiPoll")                           adjustGlobal(1003, val * 0.008);
-        else if (v === "YuukiPoll")                             adjustGlobal(1001, val * 0.008);
+        else if (v === "Poll") {
+            if (val <= -50) zeroCandidate(1002);
+            else            adjustGlobal(1002, val * 0.008);
+        }
+        else if (v === "MoheijiPoll") {
+            if (val <= -50) zeroCandidate(1003);
+            else            adjustGlobal(1003, val * 0.008);
+        }
+        else if (v === "YuukiPoll") {
+            if (val <= -50) zeroCandidate(1001);
+            else            adjustGlobal(1001, val * 0.008);
+        }
     }
 
     if (takafujiState.Yuuki <= -50) zeroCandidate(1001);
@@ -1580,7 +1700,14 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     const idx   = seq.indexOf(curQid);
 
     if (idx >= 0 && idx < seq.length - 1) {
-        if (curQid === "Q10") zeroCandidate(1005);
+        if (curQid === "Q10") {
+            zeroCandidate(1005);
+
+            for (const pk of [1001, 1003, 1004]) {
+                if (getCandidatePopularShare(pk) < 10) zeroCandidate(pk);
+            }
+        }
+
         return seq[idx + 1];
     }
 

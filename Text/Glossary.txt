@@ -4,10 +4,19 @@ to spend a minimum of 80% of their allocated budget through official, school-san
 While framed by the Treasury as a quality control and auditing measure, critics argue it artificially inflates student costs
 and restricts clubs from taking advantage of open-market pricing.
 
+Ai:
+Sarue Ai is a loud, hyperactive CRC member and one half of the club's infamous "Monkeys" duo alongside Monzennaka Kii.
+Known for her constant complaining and chaotic energy, she nonetheless pitches in with physical errands and event setups when properly motivated.
+
 Asougi:
 Takafuji’s primary student-run news, media, and broadcasting network.
 Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus.
 While officially neutral, its reporters frequently weaponize loaded interview questions, conduct rapid-fire gotcha profiles, and dictate narratives.
+
+Ayame:
+Shirakawa Ayame is a prominent Independent candidate competing in the Primary.
+Vying for the same anti-establishment and non-aligned student vote as Yuuki, 
+her presence makes clearing the 10% Primary threshold—and uniting Independent voters—far more complicated.
 
 Big Three:
 The collective term for the three dominant administrative and political departments that run Takafuji: General Affairs, Security, and Treasury.
@@ -23,12 +32,16 @@ CRC:
 A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket.
 Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Roll),
 the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment.
-Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run
+Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run.
 
 Chisato:
 Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket.
 Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign.
 While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.
+
+Election Committee:
+The ostensibly neutral student body responsible for overseeing Takafuji's Student Council Presidential Election.
+It enforces campaign bylaws, audits candidate spending, administers Primary and Runoff voting, and holds the authority to penalize or disqualify rule-breaking tickets.
 
 FinAid:
 Short for Financial Aid, referring to the student demographic in Takafuji receiving subsidized tuition and welfare support.
@@ -38,12 +51,11 @@ Their welfare status becomes a major ideological battleground every election cyc
 General Affairs:
 One of Takafuji's Big Three, led by the populist candidate Tatsumi Moheiji.
 Controlling campus logistics, maintenance oversight, and student work programs, General Affairs wields formidable organizational reach.
-Beneath its friendly, populist public facade, critics accuse the department of relying on backroom wheeling, voter poaching, and heavy-handed use of FinAid work programs to maintain its grasp on power.
+Beneath its friendly, populist public facade, critics accuse the department of relying on backroom deals and entrenched machine politics to maintain its grasp on power.
 
 Isara:
-Aomi Isara is a quiet, timid FinAid student.
-Frequently targeted by campus bullies due to her FinAid badge, she is assigned to assist the CRC as a paid campaign helper.
-Her personal family struggles and constant fear of further FinAid abuse highlight the human cost of Takafuji's institutional classism.
+Aomi Isara is a quiet, timid FinAid student who works part-time around campus to support her family.
+Frequently targeted by campus bullies due to her FinAid badge, her daily struggles highlight the human cost of Takafuji's institutional classism.
 
 Hazuki:
 Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC.
@@ -54,6 +66,18 @@ Katagiri:
 The Katagiri Faction is a hardline rogue faction within Security.
 Rumored to operate independently of President Mouri's direct oversight, whispers of their unauthorized involvement in campus politics
 make them a volatile wildcard during the presidential election cycle.
+
+Kii:
+Monzennaka Kii is a boisterous, energetic CRC member and one half of the club's infamous "Monkeys" duo alongside Sarue Ai.
+Frequently bickering or grandstanding in the clubroom, she still lends a hand with legwork, bicycle runs, and booth prep when the campaign needs bodies.
+
+Kirsche:
+An eccentric, sharp-tongued student reporter for KitsuNews.
+Notorious for her theatrical flair and smug grin, Kirsche specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates.
+
+KitsuNews:
+A sensationalist student-run campus news outlet and tabloid rival to mainstream Asougi coverage.
+Infamous for rumor-mongering, eccentric reporters, and ambush interviews, KitsuNews thrives on turning minor campaign missteps into campus-wide spectacles.
 
 Michiru:
 Morishita Michiru is a quiet, cat-like first-year student who joins the CRC right as election season begins.
@@ -68,7 +92,7 @@ Quietly supportive and fiercely loyal behind the scenes, her meticulous organiza
 Moheiji:
 Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major candidate in the presidential election.
 Instantly recognizable by the eccentric mask he constantly wears, Moheiji presents himself as a friendly, populist champion of the average student.
-Behind this colorful facade, however, lies a shrewd political strategist who relies on backroom wheeling, voter poaching, and exploiting unpaid student labor to expand his department's reach.
+Behind this colorful, approachable facade, however, rivals view him as a shrewd political strategist skilled at leveraging General Affairs' vast campus network.
 
 Monkeys:
 The humorous, affectionate nickname within the CRC for the hyperactive, joined-at-the-hip duo of Monzennaka Kii and Sarue Ai.
@@ -78,8 +102,7 @@ Despite their loud behavior and frequent complaining, they occasionally assist w
 Mouri:
 Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President.
 Taking power following the fallout of the Oosawa Scandal, Mouri maintains control over campus policing, surveillance, and administrative infrastructure.
-A master strategist with a calm, unshakeable demeanor, he operates behind the scenes to safeguard institutional order,
-frequently offering backend logistics, political advice, or covert deals to candidates who can help secure Security's administrative legacy.
+A master strategist with a calm, unshakeable demeanor, he operates behind the scenes to safeguard institutional order and protect Security's administrative legacy.
 
 Non-chan:
 Edagawa Nozomi is a third-year student and former President of the CRC.
@@ -93,11 +116,18 @@ Energetic and eager to help, Oboro frequently steps up to handle grueling physic
 He also supplies the club with virtually unlimited stock of Yaoi Sticks.
 His uninhibited, overly affectionate behavior towards Yuuki often leads to hilarious misunderstandings.
 
+Oojima Roll:
+Yuuki's signature homemade dessert—a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits.
+A beloved staple of CRC clubroom gatherings, it occasionally doubles as an unlikely goodwill ambassador for the Oojima campaign.
+
 Oosawa:
 Oosawa Yuina is the former Security Commissioner.
 Overstepping her administrative authority during a high-profile investigation,
 her aggressive actions and subsequent public testimony created an institutional crisis that severely damaged student trust.
-Placed on administrative probation and forced to step down from her post, she was succeeded by Mouri Yakumo
+Placed on administrative probation and forced to step down from her post, she was succeeded by Mouri Yakumo.
+
+Ooshima:
+A recurring mispronunciation of Yuuki's surname ("Oojima") by classmates, reporters, and voters across Takafuji—much to his endless exasperation.
 
 Primary:
 The first round of the Student Council Presidential Election, which doubles as Takafuji's annual campus festival.
@@ -118,21 +148,23 @@ Her flagship Club Reform Plan—aimed at defunding unproductive student groups�
 setting up a sharp ideological clash between cold corporate austerity and grassroots student life.
 
 Scandal:
-The Oosawa Scandal is a major administrative scandal that continues to cast a heavy shadow over Takafuji.
-The crisis stems from a former Security Commissioner publicly naming an innocent FinAid student based on a false shoplifting tip,
-causing the student severe distress and subsequent withdrawal.
-The scandal intensified systemic classism against FinAid students, damaged Mouri’s executive legacy,
-and left the Security Department unable to publicly field its own presidential candidate, directly altering the political landscape of the election.
+The Oosawa Scandal is a major administrative crisis that continues to cast a heavy shadow over Takafuji.
+Stemming from former Security Commissioner Oosawa Yuina's mishandling of a high-profile campus incident involving a FinAid student,
+the fallout severely damaged student trust, deepened tensions around FinAid, and left the Security Department unable to publicly field its own presidential candidate,
+directly altering the political landscape of the election.
 
 Security:
 One of Takafuji’s Big Three, responsible for campus policing, administrative surveillance, and enforcing school order.
 Led by Mouri Yakumo following the fallout of the Oosawa Scandal, the department possesses extensive backend logistics and intelligence networks.
 While unable to publicly field a candidate under its own banner due to said scandal,
-Security remains a formidable power broker capable of secretly offering infrastructure, protection, or strict surveillance to candidates on the campaign trail.
+Security remains a formidable power broker whose institutional reach and quiet backing are heavily coveted on the campaign trail.
 
 Shinonome:
 The prominent, influential family name shared by two key figures in Takafuji Academy: Head Treasurer Satsuki and faculty advisor Hazuki.
 The family name carries deep weight within the school's administrative history, though the two rarely speak publicly about their personal relationship.
+
+Supporters' Association:
+An official student coalition formed by friendly clubs and volunteers to back a presidential ticket with manpower, flyers, and grassroots ground-game logistics during the election.
 
 Student Council:
 The highest governing administrative body representing north of 6,000 students within Takafuji.

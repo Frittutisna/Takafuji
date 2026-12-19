@@ -323,19 +323,44 @@ document.head.innerHTML                 +=  `<style>
 #results_container      {color              : #000000}
 .inner_window_w_desc    {background-color   : #ffffff !important}
 
+#candidate_image img, #running_mate_image img {
+    width           : 100%      !important;
+    height          : 100%      !important;
+    object-fit      : contain   !important;
+    object-position : center    !important;
+}
+
+#candidate_summary ul {display: none !important}
+
+#opponent_selection_description_window, #game_type_description {
+    height      : auto  !important;
+    min-height  : 0     !important;
+}
+
+#opponent_selection_description_window      {padding    : 10px 14px !important}
+#opponent_selection_description_window p    {margin     : 0         !important}
+
 .overlay_window {
-    height          : auto      !important;
-    max-height      : none      !important;
-    overflow-y      : auto      !important;
-    overflow-x      : hidden    !important;
-    padding-bottom  : none      !important;
+    height          : auto          !important;
+    min-height      : 0             !important;
+    max-height      : 84vh          !important;
+    overflow-y      : auto          !important;
+    overflow-x      : hidden        !important;
+    padding-bottom  : 14px          !important;
+    justify-content : flex-start    !important;
 }
 
 .overlay_window_content {
-    height      : auto      !important;
-    max-height  : none      !important;
-    overflow    : visible   !important;
+    height          : auto      !important;
+    min-height      : 0         !important;
+    max-height      : none      !important;
+    overflow        : visible   !important;
+    flex            : 0 0 auto  !important;
+    margin-bottom   : 0         !important;
+    padding-bottom  : 0         !important;
 }
+
+.overlay_window_content p:last-child {margin-bottom: 0 !important}
 
 .overlay_window_content::after {
     content : "";
@@ -345,9 +370,14 @@ document.head.innerHTML                 +=  `<style>
 
 .overlay_buttons {
     position    : static    !important;
+    top         : auto      !important;
+    bottom      : auto      !important;
     clear       : both      !important;
+    flex        : 0 0 auto  !important;
+    height      : auto      !important;
+    min-height  : 0         !important;
     margin-top  : 10px      !important;
-    padding-top : 6px       !important;
+    padding-top : 4px       !important;
 }
 
 #no_feedback_button, #no_advisor_button {display: none !important}
@@ -357,7 +387,42 @@ $(document).off("click.takafujiSkipRM").on("click.takafujiSkipRM", "#candidate_i
 $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_selection_id_back",   function () {setTimeout(function () {$("#running_mate_id_back")     .click()}, 0)});
 
 (function initTakafujiGameMode() {
-    function patchGameMode() {
+    function patchSetupScreens() {
+        const candSum = document.getElementById("candidate_summary");
+
+        if (candSum) {
+            candSum.querySelectorAll("li, p").forEach(function (el) {
+                const txt = (el.textContent || "").trim();
+                if (/^(Name|Party|Home State)\s*:/i.test(txt)) el.style.display = "none";
+            });
+        }
+
+        const diffSel = document.getElementById("difficulty_level_id");
+
+        if (diffSel && !diffSel.dataset.takafujiPatched) {
+            diffSel.dataset.takafujiPatched = "1";
+            const medOpt = Array.from(diffSel.options).find(function (o) {return o.textContent.trim().toLowerCase() === "medium" || o.value === "3"});
+
+            if (medOpt) {
+                diffSel.value = medOpt.value;
+                diffSel.dispatchEvent(new Event("change", {bubbles: true}));
+            }
+        }
+
+        const diffRadios    = document.querySelectorAll('input[name="difficulty_level_id"], #difficulty_level input[type="radio"]');
+        const diffWrap      = diffRadios.length ? (diffRadios[0].closest("#difficulty_level, form") || diffRadios[0].parentElement) : null;
+
+        if (diffWrap && !diffWrap.dataset.takafujiDiffRadioPatched) {
+            const medRadio = Array.from(diffRadios).find(function (r) {return r.value === "3" || (r.nextSibling && /medium/i.test(r.nextSibling.textContent || ""))});
+
+            if (medRadio) {
+                diffWrap.dataset.takafujiDiffRadioPatched   = "1";
+                medRadio.checked                            = true;
+
+                medRadio.dispatchEvent(new Event("change", {bubbles: true}));
+            }
+        }
+
         const sel = document.getElementById("game_type_id");
         if (!sel || sel.dataset.takafujiPatched) return;
 
@@ -374,13 +439,13 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
     }
 
     if (typeof MutationObserver !== "undefined") {
-        const obs   = new MutationObserver(patchGameMode);
+        const obs   = new MutationObserver(patchSetupScreens);
         const gw    = document.getElementById("game_window") || document.body;
 
         if (gw && gw.nodeType === 1) obs.observe(gw, {childList: true, subtree: true});
     }
 
-    patchGameMode();
+    patchSetupScreens();
 })();
 
 //#endcode

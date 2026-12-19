@@ -4130,638 +4130,7 @@ campaignTrail_temp.answer_feedback_json = [
     }
 ];
 
-campaignTrail_temp.answer_score_global_json = [
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30001,
-        "fields": {
-            "answer": 10001,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30002,
-        "fields": {
-            "answer": 10003,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30003,
-        "fields": {
-            "answer": 10004,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30004,
-        "fields": {
-            "answer": 10006,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30005,
-        "fields": {
-            "answer": 10007,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30006,
-        "fields": {
-            "answer": 10007,
-            "candidate": 1002,
-            "affected_candidate": 1003,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30007,
-        "fields": {
-            "answer": 10008,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30008,
-        "fields": {
-            "answer": 10008,
-            "candidate": 1002,
-            "affected_candidate": 1001,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30009,
-        "fields": {
-            "answer": 10009,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30010,
-        "fields": {
-            "answer": 10012,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30011,
-        "fields": {
-            "answer": 10013,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30012,
-        "fields": {
-            "answer": 10014,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30013,
-        "fields": {
-            "answer": 10015,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30014,
-        "fields": {
-            "answer": 10016,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30015,
-        "fields": {
-            "answer": 10017,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30016,
-        "fields": {
-            "answer": 10018,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30017,
-        "fields": {
-            "answer": 10020,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30018,
-        "fields": {
-            "answer": 10021,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30019,
-        "fields": {
-            "answer": 10022,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30020,
-        "fields": {
-            "answer": 10023,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30021,
-        "fields": {
-            "answer": 10024,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30022,
-        "fields": {
-            "answer": 10025,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30023,
-        "fields": {
-            "answer": 10027,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30024,
-        "fields": {
-            "answer": 10029,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30025,
-        "fields": {
-            "answer": 10031,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30026,
-        "fields": {
-            "answer": 10034,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30027,
-        "fields": {
-            "answer": 10035,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30028,
-        "fields": {
-            "answer": 10036,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30029,
-        "fields": {
-            "answer": 10037,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30030,
-        "fields": {
-            "answer": 10038,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30031,
-        "fields": {
-            "answer": 10039,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30032,
-        "fields": {
-            "answer": 10040,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30033,
-        "fields": {
-            "answer": 10041,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30034,
-        "fields": {
-            "answer": 10042,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30035,
-        "fields": {
-            "answer": 10043,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30036,
-        "fields": {
-            "answer": 10044,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30037,
-        "fields": {
-            "answer": 10045,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30038,
-        "fields": {
-            "answer": 10047,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30039,
-        "fields": {
-            "answer": 10048,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30040,
-        "fields": {
-            "answer": 10049,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30041,
-        "fields": {
-            "answer": 10050,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30042,
-        "fields": {
-            "answer": 10055,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30043,
-        "fields": {
-            "answer": 10055,
-            "candidate": 1002,
-            "affected_candidate": 1003,
-            "global_multiplier": -0.024
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30044,
-        "fields": {
-            "answer": 10056,
-            "candidate": 1002,
-            "affected_candidate": 1003,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30045,
-        "fields": {
-            "answer": 10057,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30046,
-        "fields": {
-            "answer": 10057,
-            "candidate": 1002,
-            "affected_candidate": 1003,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30047,
-        "fields": {
-            "answer": 10058,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30048,
-        "fields": {
-            "answer": 10058,
-            "candidate": 1002,
-            "affected_candidate": 1003,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30049,
-        "fields": {
-            "answer": 10059,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30050,
-        "fields": {
-            "answer": 10060,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.024
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30051,
-        "fields": {
-            "answer": 10061,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.024
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30052,
-        "fields": {
-            "answer": 10062,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30053,
-        "fields": {
-            "answer": 10064,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.024
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30054,
-        "fields": {
-            "answer": 10065,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30055,
-        "fields": {
-            "answer": 10065,
-            "candidate": 1002,
-            "affected_candidate": 1001,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30056,
-        "fields": {
-            "answer": 10066,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30057,
-        "fields": {
-            "answer": 10067,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30058,
-        "fields": {
-            "answer": 10068,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.024
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30059,
-        "fields": {
-            "answer": 10069,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.024
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30060,
-        "fields": {
-            "answer": 10070,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30061,
-        "fields": {
-            "answer": 10071,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.032
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30062,
-        "fields": {
-            "answer": 10072,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.016
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30063,
-        "fields": {
-            "answer": 10073,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.024
-        }
-    }
-];
+campaignTrail_temp.answer_score_global_json = [];
 
 campaignTrail_temp.answer_score_issue_json = [
     {
@@ -5870,16 +5239,28 @@ campaignTrail_temp.answer_score_state_json = [];
 
 tooltipList = [
     {
+        "searchString": "Supporters' Association",
+        "explanationText": "An official student coalition formed by friendly clubs and volunteers to back a presidential ticket with manpower, flyers, and grassroots ground-game logistics during the election."
+    },
+    {
+        "searchString": "Election Committee",
+        "explanationText": "The ostensibly neutral student body responsible for overseeing Takafuji's Student Council Presidential Election. It enforces campaign bylaws, audits candidate spending, administers Primary and Runoff voting, and holds the authority to penalize or disqualify rule-breaking tickets."
+    },
+    {
         "searchString": "Club Reform Plan",
         "explanationText": "The flagship policy proposal of Head Treasurer Shinonome Satsuki’s presidential manifesto. Driven by strict data-oriented austerity, the plan enforces rigorous financial audits to defund or outright dissolve non-performing, bloated, or unproductive student organizations. While praised by fiscal conservatives and high-achieving sports teams, it places smaller hobby clubs—most notably the CRC—top-line on the administrative chopping block."
     },
     {
         "searchString": "General Affairs",
-        "explanationText": "One of Takafuji's Big Three, led by the populist candidate Tatsumi Moheiji. Controlling campus logistics, maintenance oversight, and student work programs, General Affairs wields formidable organizational reach. Beneath its friendly, populist public facade, critics accuse the department of relying on backroom wheeling, voter poaching, and heavy-handed use of FinAid work programs to maintain its grasp on power."
+        "explanationText": "One of Takafuji's Big Three, led by the populist candidate Tatsumi Moheiji. Controlling campus logistics, maintenance oversight, and student work programs, General Affairs wields formidable organizational reach. Beneath its friendly, populist public facade, critics accuse the department of relying on backroom deals and entrenched machine politics to maintain its grasp on power."
     },
     {
         "searchString": "Student Council",
         "explanationText": "The highest governing administrative body representing north of 6,000 students within Takafuji. Composed of executive officers and led by the Student Council President, the council holds absolute authority over budget distribution, club permits, welfare allocations, and campus regulations. Securing the Council Presidency is the ultimate prize of the election, granting its holder the power to either enforce strict austerity or fundamentally rewrite the school's policies."
+    },
+    {
+        "searchString": "Oojima Roll",
+        "explanationText": "Yuuki's signature homemade dessert—a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits. A beloved staple of CRC clubroom gatherings, it occasionally doubles as an unlikely goodwill ambassador for the Oojima campaign."
     },
     {
         "searchString": "Yaoi Sticks",
@@ -5888,6 +5269,10 @@ tooltipList = [
     {
         "searchString": "Big Three",
         "explanationText": "The collective term for the three dominant administrative and political departments that run Takafuji: General Affairs, Security, and Treasury. Together, they control campus policy, club allocations, policing, and logistics. Their entrenched oligopoly—and heavy campaign subsidies—make running a successful Independent ticket against their political machine an almost-impossible feat."
+    },
+    {
+        "searchString": "KitsuNews",
+        "explanationText": "A sensationalist student-run campus news outlet and tabloid rival to mainstream Asougi coverage. Infamous for rumor-mongering, eccentric reporters, and ambush interviews, KitsuNews thrives on turning minor campaign missteps into campus-wide spectacles."
     },
     {
         "searchString": "Shinonome",
@@ -5907,7 +5292,7 @@ tooltipList = [
     },
     {
         "searchString": "Security",
-        "explanationText": "One of Takafuji’s Big Three, responsible for campus policing, administrative surveillance, and enforcing school order. Led by Mouri Yakumo following the fallout of the Oosawa Scandal, the department possesses extensive backend logistics and intelligence networks. While unable to publicly field a candidate under its own banner due to said scandal, Security remains a formidable power broker capable of secretly offering infrastructure, protection, or strict surveillance to candidates on the campaign trail."
+        "explanationText": "One of Takafuji’s Big Three, responsible for campus policing, administrative surveillance, and enforcing school order. Led by Mouri Yakumo following the fallout of the Oosawa Scandal, the department possesses extensive backend logistics and intelligence networks. While unable to publicly field a candidate under its own banner due to said scandal, Security remains a formidable power broker whose institutional reach and quiet backing are heavily coveted on the campaign trail."
     },
     {
         "searchString": "Takafuji",
@@ -5926,16 +5311,24 @@ tooltipList = [
         "explanationText": "Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket. Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign. While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high."
     },
     {
+        "searchString": "Kirsche",
+        "explanationText": "An eccentric, sharp-tongued student reporter for KitsuNews. Notorious for her theatrical flair and smug grin, Kirsche specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates."
+    },
+    {
         "searchString": "Michiru",
         "explanationText": "Morishita Michiru is a quiet, cat-like first-year student who joins the CRC right as election season begins. Taciturn, aloof, and rarely displaying emotion, she mostly keeps to herself while observing the club's chaotic daily activities. Despite her unassuming appearance and quiet demeanor, she has an uncanny habit of showing up in unexpected places around campus."
     },
     {
         "searchString": "Moheiji",
-        "explanationText": "Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major candidate in the presidential election. Instantly recognizable by the eccentric mask he constantly wears, Moheiji presents himself as a friendly, populist champion of the average student. Behind this colorful facade, however, lies a shrewd political strategist who relies on backroom wheeling, voter poaching, and exploiting unpaid student labor to expand his department's reach."
+        "explanationText": "Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major candidate in the presidential election. Instantly recognizable by the eccentric mask he constantly wears, Moheiji presents himself as a friendly, populist champion of the average student. Behind this colorful, approachable facade, however, rivals view him as a shrewd political strategist skilled at leveraging General Affairs' vast campus network."
     },
     {
         "searchString": "Monkeys",
         "explanationText": "The humorous, affectionate nickname within the CRC for the hyperactive, joined-at-the-hip duo of Monzennaka Kii and Sarue Ai. Notorious for their loud grandstanding, petty complaining, and chaotic antics, the two often cause headaches in the club. Despite their loud behavior and frequent complaining, they occasionally assist with physical ground labor, bicycle transport, and event setups when pushed in the right direction."
+    },
+    {
+        "searchString": "Ooshima",
+        "explanationText": "A recurring mispronunciation of Yuuki's surname (\"Oojima\") by classmates, reporters, and voters across Takafuji—much to his endless exasperation."
     },
     {
         "searchString": "Primary",
@@ -5947,7 +5340,7 @@ tooltipList = [
     },
     {
         "searchString": "Scandal",
-        "explanationText": "The Oosawa Scandal is a major administrative scandal that continues to cast a heavy shadow over Takafuji. The crisis stems from a former Security Commissioner publicly naming an innocent FinAid student based on a false shoplifting tip, causing the student severe distress and subsequent withdrawal. The scandal intensified systemic classism against FinAid students, damaged Mouri’s executive legacy, and left the Security Department unable to publicly field its own presidential candidate, directly altering the political landscape of the election."
+        "explanationText": "The Oosawa Scandal is a major administrative crisis that continues to cast a heavy shadow over Takafuji. Stemming from former Security Commissioner Oosawa Yuina's mishandling of a high-profile campus incident involving a FinAid student, the fallout severely damaged student trust, deepened tensions around FinAid, and left the Security Department unable to publicly field its own presidential candidate, directly altering the political landscape of the election."
     },
     {
         "searchString": "Asougi",
@@ -5967,19 +5360,23 @@ tooltipList = [
     },
     {
         "searchString": "Oosawa",
-        "explanationText": "Oosawa Yuina is the former Security Commissioner. Overstepping her administrative authority during a high-profile investigation, her aggressive actions and subsequent public testimony created an institutional crisis that severely damaged student trust. Placed on administrative probation and forced to step down from her post, she was succeeded by Mouri Yakumo"
+        "explanationText": "Oosawa Yuina is the former Security Commissioner. Overstepping her administrative authority during a high-profile investigation, her aggressive actions and subsequent public testimony created an institutional crisis that severely damaged student trust. Placed on administrative probation and forced to step down from her post, she was succeeded by Mouri Yakumo."
     },
     {
         "searchString": "Runoff",
         "explanationText": "The second round of the Student Council Presidential Election, contested exclusively between candidates who cleared the 10% primary threshold. Unlike the chaotic, crowded primary festival, the runoff is a grueling, multi-way battle involving formal town hall debates, high-profile campus rallies, and intense press coverage. It tests each campaign's long-term endurance, policy vision, and ground game before the entire student body casts their final ballots. No candidates from outside the Big Three have made the runoff in 7 years."
     },
     {
+        "searchString": "Ayame",
+        "explanationText": "Shirakawa Ayame is a prominent Independent candidate competing in the Primary. Vying for the same anti-establishment and non-aligned student vote as Yuuki, her presence makes clearing the 10% Primary threshold—and uniting Independent voters—far more complicated."
+    },
+    {
         "searchString": "Isara",
-        "explanationText": "Aomi Isara is a quiet, timid FinAid student. Frequently targeted by campus bullies due to her FinAid badge, she is assigned to assist the CRC as a paid campaign helper. Her personal family struggles and constant fear of further FinAid abuse highlight the human cost of Takafuji's institutional classism."
+        "explanationText": "Aomi Isara is a quiet, timid FinAid student who works part-time around campus to support her family. Frequently targeted by campus bullies due to her FinAid badge, her daily struggles highlight the human cost of Takafuji's institutional classism."
     },
     {
         "searchString": "Mouri",
-        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri maintains control over campus policing, surveillance, and administrative infrastructure. A master strategist with a calm, unshakeable demeanor, he operates behind the scenes to safeguard institutional order, frequently offering backend logistics, political advice, or covert deals to candidates who can help secure Security's administrative legacy."
+        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri maintains control over campus policing, surveillance, and administrative infrastructure. A master strategist with a calm, unshakeable demeanor, he operates behind the scenes to safeguard institutional order and protect Security's administrative legacy."
     },
     {
         "searchString": "Oboro",
@@ -5995,7 +5392,15 @@ tooltipList = [
     },
     {
         "searchString": "CRC",
-        "explanationText": "A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket. Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Roll), the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment. Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run"
+        "explanationText": "A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket. Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Roll), the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment. Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run."
+    },
+    {
+        "searchString": "Kii",
+        "explanationText": "Monzennaka Kii is a boisterous, energetic CRC member and one half of the club's infamous \"Monkeys\" duo alongside Sarue Ai. Frequently bickering or grandstanding in the clubroom, she still lends a hand with legwork, bicycle runs, and booth prep when the campaign needs bodies."
+    },
+    {
+        "searchString": "Ai",
+        "explanationText": "Sarue Ai is a loud, hyperactive CRC member and one half of the club's infamous \"Monkeys\" duo alongside Monzennaka Kii. Known for her constant complaining and chaotic energy, she nonetheless pitches in with physical errands and event setups when properly motivated."
     }
 ];
 
@@ -9206,17 +8611,27 @@ const takafujiEndings = {
 }
 
 .overlay_window {
-    height              : auto      !important;
-    max-height          : 84vh      !important;
-    overflow-y          : auto      !important;
-    overflow-x          : hidden    !important;
-    padding-bottom      : 14px      !important;
+    height              : auto          !important;
+    min-height          : 0             !important;
+    max-height          : 84vh          !important;
+    overflow-y          : auto          !important;
+    overflow-x          : hidden        !important;
+    padding-bottom      : 14px          !important;
+    justify-content     : flex-start    !important;
 }
 
 .overlay_window_content {
-    height              : auto      !important;
-    max-height          : none      !important;
-    overflow            : visible   !important;
+    height              : auto          !important;
+    min-height          : 0             !important;
+    max-height          : none          !important;
+    overflow            : visible       !important;
+    flex                : 0 0 auto      !important;
+    margin-bottom       : 0             !important;
+    padding-bottom      : 0             !important;
+}
+
+.overlay_window_content p:last-child {
+    margin-bottom       : 0             !important;
 }
 
 .overlay_window_content::after {
@@ -9226,10 +8641,15 @@ const takafujiEndings = {
 }
 
 .overlay_buttons {
-    position            : static    !important;
-    clear               : both      !important;
-    margin-top          : 10px      !important;
-    padding-top         : 6px       !important;
+    position            : static        !important;
+    top                 : auto          !important;
+    bottom              : auto          !important;
+    clear               : both          !important;
+    flex                : 0 0 auto      !important;
+    height              : auto          !important;
+    min-height          : 0             !important;
+    margin-top          : 10px          !important;
+    padding-top         : 4px           !important;
 }
 
 #no_feedback_button,                #no_advisor_button                                  {display: none !important}
@@ -9306,7 +8726,7 @@ const takafujiEndings = {
         const ns    = "http://www.w3.org/2000/svg";
         const svg   = document.createElementNS(ns, "svg");
 
-        svg.setAttribute("viewBox", "0 0 930 570");
+        svg.setAttribute("viewBox", "-75 -30 1080 635");
         svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
 
         svg.style.width         = "100%";
@@ -9314,28 +8734,6 @@ const takafujiEndings = {
         svg.style.display       = "block";
         svg.style.userSelect    = "none";
 
-        const bg = document.createElementNS(ns, "rect");
-
-        bg.setAttribute("x",        "0");
-        bg.setAttribute("y",        "0");
-        bg.setAttribute("width",    "930");
-        bg.setAttribute("height",   "570");
-        bg.setAttribute("fill",     "#ffffff");
-
-        svg.appendChild(bg);
-        const title = document.createElementNS(ns, "text");
-
-        title.setAttribute("x",                 "465");
-        title.setAttribute("y",                 "19");
-        title.setAttribute("text-anchor",       "middle");
-        title.setAttribute("font-family",       "sans-serif");
-        title.setAttribute("font-size",         "13");
-        title.setAttribute("font-weight",       "bold");
-        title.setAttribute("letter-spacing",    "1");
-        title.setAttribute("fill",              "#2c3e50");
-
-        title.textContent = "Takafuji Academy";
-        svg.appendChild(title);
         const pathMap = {};
 
         for (const lbl of TAKAFUJI_MAP_LABELS) {
@@ -9383,64 +8781,32 @@ const takafujiEndings = {
             const gTxt = document.createElementNS(ns, "g");
             gTxt.setAttribute("pointer-events", "none");
 
-            const parts         = lbl.name.split(" / ");
             const compactHeight = lbl.h < 85;
+            const l1            = document.createElementNS(ns, "text");
 
-            if (parts.length === 2 && lbl.name.length > 16) {
-                const l1 = document.createElementNS(ns, "text");
+            l1.setAttribute("x",            String(lbl.cx));
+            l1.setAttribute("y",            String(lbl.cy - (compactHeight ? 1 : 3)));
+            l1.setAttribute("text-anchor",  "middle");
+            l1.setAttribute("font-family",  "sans-serif");
+            l1.setAttribute("font-size",    compactHeight ? "18" : "21");
+            l1.setAttribute("font-weight",  "bold");
+            l1.setAttribute("fill",         "#ffffff");
+            l1.setAttribute("style",        "paint-order: stroke; stroke: #000000; stroke-width: 4px; stroke-linejoin: round;");
 
-                l1.setAttribute("x",            String(lbl.cx));
-                l1.setAttribute("y",            String(lbl.cy - (compactHeight ? 9 : 12)));
-                l1.setAttribute("text-anchor",  "middle");
-                l1.setAttribute("font-family",  "sans-serif");
-                l1.setAttribute("font-size",    compactHeight ? "13" : "14");
-                l1.setAttribute("font-weight",  "bold");
-                l1.setAttribute("fill",         "#111111");
-                l1.setAttribute("style",        "paint-order: stroke; stroke: rgba(255, 255, 255, 0.92); stroke-width: 3.5px; stroke-linejoin: round;");
-
-                l1.textContent = parts[0];
-                gTxt.appendChild(l1);
-                const l2 = document.createElementNS(ns, "text");
-
-                l2.setAttribute("x",            String(lbl.cx));
-                l2.setAttribute("y",            String(lbl.cy + (compactHeight ? 6 : 5)));
-                l2.setAttribute("text-anchor",  "middle");
-                l2.setAttribute("font-family",  "sans-serif");
-                l2.setAttribute("font-size",    compactHeight ? "12" : "13");
-                l2.setAttribute("font-weight",  "bold");
-                l2.setAttribute("fill",         "#111111");
-                l2.setAttribute("style",        "paint-order: stroke; stroke: rgba(255, 255, 255, 0.92); stroke-width: 3.5px; stroke-linejoin: round;");
-
-                l2.textContent = "& " + parts[1];
-                gTxt.appendChild(l2);
-            } else {
-                const l1 = document.createElementNS(ns, "text");
-
-                l1.setAttribute("x",            String(lbl.cx));
-                l1.setAttribute("y",            String(lbl.cy - (compactHeight ? 2 : 5)));
-                l1.setAttribute("text-anchor",  "middle");
-                l1.setAttribute("font-family",  "sans-serif");
-                l1.setAttribute("font-size",    compactHeight ? "13.5" : "14.5");
-                l1.setAttribute("font-weight",  "bold");
-                l1.setAttribute("fill",         "#111111");
-                l1.setAttribute("style",        "paint-order: stroke; stroke: rgba(255, 255, 255, 0.92); stroke-width: 3.5px; stroke-linejoin: round;");
-
-                l1.textContent = lbl.name;
-                gTxt.appendChild(l1);
-            }
-
+            l1.textContent = abbr;
+            gTxt.appendChild(l1);
             const sub = document.createElementNS(ns, "text");
 
             sub.setAttribute("x",           String(lbl.cx));
-            sub.setAttribute("y",           String(lbl.cy + (compactHeight ? 22 : 24)));
+            sub.setAttribute("y",           String(lbl.cy + (compactHeight ? 19 : 21)));
             sub.setAttribute("text-anchor", "middle");
             sub.setAttribute("font-family", "sans-serif");
-            sub.setAttribute("font-size",   "12");
-            sub.setAttribute("font-weight", "600");
-            sub.setAttribute("fill",        "#2c3e50");
-            sub.setAttribute("style",       "paint-order: stroke; stroke: rgba(255, 255, 255, 0.92); stroke-width: 3px; stroke-linejoin: round;");
+            sub.setAttribute("font-size",   compactHeight ? "13" : "14");
+            sub.setAttribute("font-weight", "bold");
+            sub.setAttribute("fill",        "#ffffff");
+            sub.setAttribute("style",       "paint-order: stroke; stroke: #000000; stroke-width: 3px; stroke-linejoin: round;");
 
-            sub.textContent = lbl.students + " students";
+            sub.textContent = String(lbl.students);
 
             gTxt    .appendChild(sub);
             svg     .appendChild(gTxt);
@@ -9591,6 +8957,7 @@ const takafujiState = {
     Staff           : 0,
     Poise           : 0,
     flags           : {},
+    nuked           : {},
     currentQid      : "Q01",
     slot            : 0,
     forcedEnding    : null,
@@ -9602,17 +8969,104 @@ const takafujiState = {
 
 const ISSUE_KEY_TO_PK = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 
+function getCandidatePopularShare(candPk) {
+    if (takafujiState.nuked[candPk]) return 0;
+
+    try {
+        if (typeof campaignTrail_temp.final_overall_results !== "undefined" && campaignTrail_temp.final_overall_results) {
+            const row = campaignTrail_temp.final_overall_results.find(r => r.candidate === candPk);
+            if (row && row.popular_vote_percent != null) return row.popular_vote_percent;
+        }
+    } catch (e) {}
+
+    const states        = campaignTrail_temp.states_json                        || [];
+    const stateIssues   = campaignTrail_temp.state_issue_score_json             || [];
+    const candIssues    = campaignTrail_temp.candidate_issue_score_json         || [];
+    const rmIssues      = campaignTrail_temp.running_mate_issue_score_json      || [];
+    const mults         = campaignTrail_temp.candidate_state_multiplier_json    || [];
+    const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
+    const cands         = [1001, 1002, 1003, 1004, 1005];
+    const cIssMap       = {};
+
+    for (const c of cands) {
+        cIssMap[c] = {};
+        const rmPk = rmMap[c];
+
+        for (const row of candIssues) {
+            if (row.fields.candidate === c) {
+                const iss   = row.fields.issue;
+                let sc      = row.fields.issue_score;
+
+                if (rmPk) {
+                    const rmRow = rmIssues.find(r => r.fields.candidate === rmPk && r.fields.issue === iss);
+                    if (rmRow) sc = (10 * sc + 3 * rmRow.fields.issue_score) / 13;
+                }
+
+                cIssMap[c][iss] = sc;
+            }
+        }
+    }
+
+    let candVotes   = 0;
+    let totalVotes  = 0;
+
+    for (const st of states) {
+        const stPk  = st.pk;
+        const pop   = st.fields.popular_votes || 1;
+        const sIss  = stateIssues.filter(r => r.fields.state === stPk);
+        const wSum  = sIss.reduce((acc, r) => acc + (r.fields.weight || 1), 0) || 1;
+        const raw   = {};
+        let rawSum  = 0;
+
+        for (const c of cands) {
+            if (takafujiState.nuked[c]) {
+                raw[c] = 0;
+                continue;
+            }
+
+            const mRow  = mults.find(m => m.fields.candidate === c && m.fields.state === stPk);
+            const mVal  = mRow ? Math.max(0, mRow.fields.state_multiplier) : 0;
+            let dist2   = 0;
+
+            for (const r of sIss) {
+                const cSc   =   (cIssMap[c] && cIssMap[c][r.fields.issue] != null) ? cIssMap[c][r.fields.issue] : 0;
+                const d     =   r.fields.state_issue_score - cSc;
+                dist2       +=  (r.fields.weight || 1) * d * d;
+            }
+
+            const align =   Math.exp(-1.125 * (dist2 / wSum));
+            raw[c]      =   mVal * align;
+            rawSum      +=  raw[c];
+        }
+
+        if (rawSum > 0) candVotes += pop * (raw[candPk] / rawSum);
+        totalVotes += pop;
+    }
+
+    return totalVotes > 0 ? (candVotes / totalVotes) * 100 : 12;
+}
+
 function adjustGlobal(candPk, delta) {
+    if (takafujiState.nuked[candPk]) return;
+
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
         if (m.fields.candidate === candPk) {
-            m.fields.state_multiplier = Math.max(0, +(m.fields.state_multiplier + delta).toFixed(4));
+            m.fields.state_multiplier = Math.max(0.00001, +(m.fields.state_multiplier + delta).toFixed(4));
         }
     }
 }
 
 function zeroCandidate(candPk) {
+    takafujiState.nuked[candPk] = true;
+
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
-        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.0001;
+        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.00001;
+    }
+
+    if (Array.isArray(campaignTrail_temp.answer_score_global_json)) {
+        for (const sg of campaignTrail_temp.answer_score_global_json) {
+            if (sg.fields && sg.fields.affected_candidate === candPk) sg.fields.global_multiplier = 0;
+        }
     }
 }
 
@@ -9682,9 +9136,18 @@ function applyEffects(effects) {
         }
 
         if (["Hazuki", "Yuuki", "Staff", "Poise"].includes(v))  takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
-        else if (v === "Poll")                                  adjustGlobal(1002, val * 0.008);
-        else if (v === "MoheijiPoll")                           adjustGlobal(1003, val * 0.008);
-        else if (v === "YuukiPoll")                             adjustGlobal(1001, val * 0.008);
+        else if (v === "Poll") {
+            if (val <= -50) zeroCandidate(1002);
+            else            adjustGlobal(1002, val * 0.008);
+        }
+        else if (v === "MoheijiPoll") {
+            if (val <= -50) zeroCandidate(1003);
+            else            adjustGlobal(1003, val * 0.008);
+        }
+        else if (v === "YuukiPoll") {
+            if (val <= -50) zeroCandidate(1001);
+            else            adjustGlobal(1001, val * 0.008);
+        }
     }
 
     if (takafujiState.Yuuki <= -50) zeroCandidate(1001);
@@ -9697,7 +9160,14 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     const idx   = seq.indexOf(curQid);
 
     if (idx >= 0 && idx < seq.length - 1) {
-        if (curQid === "Q10") zeroCandidate(1005);
+        if (curQid === "Q10") {
+            zeroCandidate(1005);
+
+            for (const pk of [1001, 1003, 1004]) {
+                if (getCandidatePopularShare(pk) < 10) zeroCandidate(pk);
+            }
+        }
+
         return seq[idx + 1];
     }
 
