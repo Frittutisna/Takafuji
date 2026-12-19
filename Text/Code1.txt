@@ -136,7 +136,7 @@ campaignTrail_temp.candidate_json = [{
         "party"                         : "Populist",
         "state"                         : "General Affairs",
         "priority"                      : 1,
-        "description"                   : "Head of General Affairs and recognizable across campus by the eccentric, unmoving mask he wears at all times, Tatsumi Moheiji—derisively dubbed \"That Guy\" by rivals—is a master of populist appeal and political strategy. Positioned as a charismatic champion of the average student, Moheiji offers a warm, accessible alternative to Satsuki's cold corporate austerity.",
+        "description"                   : "Head of General Affairs and instantly recognizable across campus by the eccentric, unmoving mask he wears at all times, Tatsumi Moheiji—derisively dubbed \"That Guy\" by rivals—is a master of populist appeal and political strategy. Positioning himself as a warm, approachable champion of the average student, Moheiji presents a lively, accessible counterweight to Satsuki's cold corporate austerity and her controversial Club Reform Plan. Commanding General Affairs' sprawling organizational apparatus across campus logistics, maintenance oversight, and student work programs, he enters the race with a formidable ground game and deep institutional reach among Takafuji's 6,000 students. With Security unable to publicly field a candidate in the wake of the Oosawa Scandal, Moheiji stands as the clear populist standard-bearer poised to challenge the Treasury's dominance—promising to defend student life and club traditions while shrewdly maneuvering behind his colorful facade to claim the Student Council Presidency.",
         "color_hex"                     : "#c83232",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
@@ -441,6 +441,14 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         }
 
         syncMoheijiContinue();
+
+        document.querySelectorAll("#game_window button").forEach(function (btn) {
+            if (/^CONTINUE$/i.test((btn.textContent || "").trim()) && btn.textContent.trim() !== "Next") {
+                btn.textContent         = "Next";
+                btn.style.textTransform = "none";
+            }
+        });
+
         const candSum = document.getElementById("candidate_summary");
 
         if (candSum) candSum.querySelectorAll("li, p").forEach(function (el) {

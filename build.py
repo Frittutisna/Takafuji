@@ -685,7 +685,7 @@ SHARED_UI_JS = r"""
 #overall_result             button:not(#resume_button),
 #state_result               button:not(#resume_button) {display: none !important}
 
-#main_content_area:has(#map_container) {
+#main_content_area:has(#map_container):not([style*="display: none"]) {
     display     : flex      !important;
     align-items : stretch   !important;
 }
@@ -1130,6 +1130,25 @@ SHARED_UI_JS = r"""
 
     function hideStateSummaryEvPv(root) {
         if (!root || !root.querySelectorAll) return;
+
+        root.querySelectorAll("button").forEach(function (btn) {
+            const t = (btn.textContent || "").trim();
+
+            if (/^CONTINUE$/i.test(t) && t !== "Next") {
+                btn.textContent         = "Next";
+                btn.style.textTransform = "none";
+            } else if (btn.id === "view_electoral_map" || /^Latest Polls\/Electoral Map$|^View Electoral Map$/i.test(t)) {
+                if (t !== "Map") {
+                    btn.textContent         = "Map";
+                    btn.style.textTransform = "none";
+                }
+
+                const visitsEnabled = !(typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields && campaignTrail_temp.election_json[0].fields.has_visits === 0);
+                const wantDisplay   = visitsEnabled ? "" : "none";
+
+                if (btn.style.display !== wantDisplay) btn.style.display = wantDisplay;
+            }
+        });
 
         root.querySelectorAll("h1, h2, h3, h4").forEach(function (hd) {
             const t = (hd.textContent || "").trim();
