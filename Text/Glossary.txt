@@ -1,5 +1,6 @@
 80% Rule:
-A restrictive purchasing mandate enforced by the Student Council requiring all registered campus clubs to spend a minimum of 80% of their allocated budget through official, school-sanctioned vendors (primarily Takos).
+A restrictive purchasing mandate enforced by the Student Council requiring all registered campus clubs
+to spend a minimum of 80% of their allocated budget through official, school-sanctioned vendors (primarily Takos).
 While framed by the Treasury as a quality control and auditing measure, critics argue it artificially inflates student costs
 and restricts clubs from taking advantage of open-market pricing.
 
@@ -20,7 +21,8 @@ While praised by fiscal conservatives and high-achieving sports teams, it places
 
 CRC:
 A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket.
-Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Roll), the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment.
+Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Roll),
+the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment.
 Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run
 
 Chisato:
@@ -39,7 +41,7 @@ Controlling campus logistics, maintenance oversight, and student work programs, 
 Beneath its friendly, populist public facade, critics accuse the department of relying on backroom wheeling, voter poaching, and heavy-handed use of FinAid work programs to maintain its grasp on power.
 
 Isara:
-Aomi Isara is a quiet, timid FinAid student who becomes a central figure in the campaign's push for social reform.
+Aomi Isara is a quiet, timid FinAid student.
 Frequently targeted by campus bullies due to her FinAid badge, she is assigned to assist the CRC as a paid campaign helper.
 Her personal family struggles and constant fear of further FinAid abuse highlight the human cost of Takafuji's institutional classism.
 
@@ -62,7 +64,6 @@ Mifuyu:
 Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC.
 Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits.
 Quietly supportive and fiercely loyal behind the scenes, her meticulous organization provides the calm anchor balancing Chisato's fiery energy.
-
 
 Moheiji:
 Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major candidate in the presidential election.
@@ -165,7 +166,6 @@ Its willingness to enforce austerity and defund non-essential activities makes i
 Yaoi Sticks:
 A bizarre, ubiquitous snack supplied to the CRC in seemingly endless quantities by Oboro.
 Despite their eyebrow-raising name, they are a staple fixture of late-night strategy sessions and clubroom gatherings, functioning as unofficial campaign fuel alongside Yuuki's Oojima Rolls.
-
 
 Yuuki:
 Oojima Yuuki is the protagonist and Independent candidate for Student Council President, running under the CRC banner.
