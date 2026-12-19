@@ -394,7 +394,10 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     border-bottom   : 1px solid rgba(255, 255, 255, 0.28) !important;
     border-radius   : 5px 5px 0 0 !important;
     box-shadow      : inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 2px 6px rgba(0, 0, 0, 0.3) !important;
+    box-sizing      : border-box !important;
+    width           : 100% !important;
     padding         : 6px 12px !important;
+    margin          : 0 !important;
 }
 
 .game_header h2, .game_header em, #wittyquote, #wittyquote em {font-style: normal !important}
@@ -420,6 +423,7 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     color           : #142828 !important;
     height          : auto !important;
     min-height      : 0 !important;
+    padding-top     : 0 !important;
 }
 
 #inner_window_1 {padding-bottom: 14px !important}
@@ -507,15 +511,10 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     margin      : 4px auto 0    !important;
 }
 
-#election_year_form, #candidate_form, #running_mate_form, #game_type_form, form[name="election_year"], form[name="candidate"], form[name="running mate"], form[name="game_type_selection"] {
-    padding-top     : 12px  !important;
-    margin-top      : 4px   !important;
-    margin-bottom   : 8px   !important;
-}
-
-#difficulty_level {
-    padding-top     : 10px  !important;
-    margin-top      : 4px   !important;
+#election_year_form, #candidate_form, #running_mate_form, #game_type_form, #difficulty_level,
+form[name="election_year"], form[name="candidate"], form[name="running mate"], form[name="game_type_selection"] {
+    padding-top     : 0     !important;
+    margin-top      : 0     !important;
     margin-bottom   : 6px   !important;
 }
 
@@ -594,6 +593,8 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     font-size       : 13.5px !important;
     font-weight     : 500 !important;
     padding         : 5px 10px !important;
+    margin-top      : 8px !important;
+    margin-bottom   : 6px !important;
     margin-left     : 6px !important;
     box-shadow      : 0 1px 3px rgba(0, 64, 64, 0.12) !important;
     cursor          : pointer !important;
@@ -659,7 +660,7 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     width           : 100% !important;
     box-sizing      : border-box !important;
     padding         : 8px 14px !important;
-    margin          : 0 0 10px 0 !important;
+    margin          : 0 0 12px 0 !important;
     font-size       : 16px !important;
     font-weight     : 600 !important;
     text-transform  : none !important;
@@ -669,6 +670,7 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     border          : 2px solid #006464 !important;
     border-radius   : 5px !important;
     box-shadow      : 0 2px 8px rgba(0, 0, 0, 0.18) !important;
+    margin          : 0 auto 10px auto !important;
 }
 
 .overlay_window_content {
@@ -677,13 +679,16 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     max-height      : none !important;
     overflow        : visible !important;
     flex            : 0 0 auto !important;
-    margin-bottom   : 0 !important;
-    padding         : 4px 14px 0 !important;
+    margin          : 0 !important;
+    padding         : 0 !important;
     line-height     : 1.5 !important;
     color           : #152b2b !important;
+    width           : 100% !important;
+    box-sizing      : border-box !important;
 }
 
-.overlay_window_content p:last-child {margin-bottom: 0 !important}
+.overlay_window_content p               {padding        : 0 18px    !important}
+.overlay_window_content p:last-child    {margin-bottom  : 0         !important}
 
 .overlay_window_content::after {
     content : "";

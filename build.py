@@ -714,25 +714,40 @@ SHARED_UI_JS = r"""
 #answer_select_button, #view_electoral_map {margin: 0 !important}
 
 img#candidate_pic, img#running_mate_pic {
-    border          : 2px solid rgba(255, 255, 255, 0.6)    !important;
+    border          : 2px solid rgba(255, 255, 255, 0.65)   !important;
     border-radius   : 6px                                   !important;
     box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.35)        !important;
-    background      : rgba(255, 255, 255, 0.08)             !important;
+    background      : #ffffff                               !important;
     object-fit      : contain                               !important;
-    height          : 195px                                 !important;
-    width           : auto                                  !important;
-    max-width       : 175px                                 !important;
+    padding         : 0                                     !important;
+    width           : 170px                                 !important;
+    height          : 170px                                 !important;
+    box-sizing      : border-box                            !important;
+}
+
+img#candidate_pic {
+    float   : left              !important;
+    margin  : 10px 0 8px 40px   !important;
+}
+
+img#running_mate_pic {
+    float   : right             !important;
+    margin  : 10px 40px 8px 0   !important;
 }
 
 .inner_window_sign_display {
-    background      : transparent   !important;
-    border          : none          !important;
-    box-shadow      : none          !important;
-    display         : flex          !important;
-    flex-direction  : column        !important;
-    align-items     : center        !important;
-    justify-content : center        !important;
-    gap             : 6px           !important;
+    background      : transparent           !important;
+    border          : none                  !important;
+    box-shadow      : none                  !important;
+    display         : flex                  !important;
+    flex-direction  : column                !important;
+    align-items     : center                !important;
+    justify-content : flex-start            !important;
+    gap             : 10px                  !important;
+    width           : auto                  !important;
+    min-height      : 170px                 !important;
+    margin          : 10px 225px 8px 225px  !important;
+    padding         : 0                     !important;
 }
 
 #progress_bar {
@@ -741,6 +756,7 @@ img#candidate_pic, img#running_mate_pic {
     border-radius   : 5px                                           !important;
     color           : #ffffff                                       !important;
     padding         : 5px 14px                                      !important;
+    margin          : 0 auto                                        !important;
     box-shadow      : 0 2px 6px rgba(0, 0, 0, 0.3)                  !important;
 }
 
@@ -759,10 +775,11 @@ img#candidate_pic, img#running_mate_pic {
     background-color    : transparent   !important;
     border              : none          !important;
     box-shadow          : none          !important;
-    height              : 92px          !important;
+    height              : 112px         !important;
     width               : 100%          !important;
-    min-width           : 180px         !important;
-    margin              : 2px auto 0    !important;
+    max-width           : 300px         !important;
+    min-width           : 0             !important;
+    margin              : 0 auto        !important;
 }
 
 #campaign_sign p {
@@ -779,18 +796,20 @@ img#candidate_pic, img#running_mate_pic {
     max-height      : 84vh          !important;
     overflow-y      : auto          !important;
     overflow-x      : hidden        !important;
-    padding-bottom  : 14px          !important;
+    padding         : 0 0 14px 0    !important;
     justify-content : flex-start    !important;
 }
 
 .overlay_window_content {
-    height          : auto      !important;
-    min-height      : 0         !important;
-    max-height      : none      !important;
-    overflow        : visible   !important;
-    flex            : 0 0 auto  !important;
-    margin-bottom   : 0         !important;
-    padding-bottom  : 0         !important;
+    height      : auto          !important;
+    min-height  : 0             !important;
+    max-height  : none          !important;
+    overflow    : visible       !important;
+    flex        : 0 0 auto      !important;
+    margin      : 0             !important;
+    padding     : 0             !important;
+    width       : 100%          !important;
+    box-sizing  : border-box    !important;
 }
 
 .overlay_window_content p:last-child {margin-bottom: 0 !important}
@@ -1408,23 +1427,103 @@ img#candidate_pic, img#running_mate_pic {
         const overallRes = document.getElementById("overall_result");
         if (!overallRes) return;
 
-        const list      = overallRes.querySelector("ul");
-        const hasPct    = list && /%/.test(list.textContent || "");
+        const list = overallRes.querySelector("ul");
+        if (!list) return;
 
-        if (!hasPct) {
-            const pvBtn = overallRes.querySelector("#pvswitcher") || Array.from(overallRes.querySelectorAll("button")).find(function (b) {
-                return /popular\s*vote|pop\.?\s*vote/i.test((b.textContent || "").trim());
-            });
+        const candMeta  = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.candidate_json) || [];
+        const items     = Array.from(list.querySelectorAll("li"));
+        const hasPct    = /%/.test(list.textContent || "");
 
-            if (pvBtn && !pvBtn.dataset.takafujiPvClicked) {
-                pvBtn.dataset.takafujiPvClicked = "1";
-                pvBtn.click();
+        function findCandColor(text) {
+            const lower = String(text || "").toLowerCase();
+
+            for (const c of candMeta) {
+                if (!c || !c.fields || c.fields.running_mate) continue;
+
+                const ln = (c.fields.last_name || "").toLowerCase();
+                if (ln && lower.includes(ln)) return c.fields.color_hex || "#888888";
+            }
+
+            return "#888888";
+        }
+
+        function ensureSwatch(li, color) {
+            let sw = li.querySelector(".takafuji-swatch");
+
+            if (!sw) {
+                li.querySelectorAll("span").forEach(function (sp) {if (sp.style && (sp.style.backgroundColor || sp.style.color)) sp.remove()});
+
+                sw              = document.createElement("span");
+                sw.className    = "takafuji-swatch";
+
+                sw.style.cssText =
+                    "display: inline-block; width: 11px; height: 11px; margin-right: 6px; " +
+                    "vertical-align: middle; border: 1px solid rgba(255,255,255,0.55); border-radius: 2px; " +
+                    "background-color: " + color + ";";
+
+                li.insertBefore(sw, li.firstChild);
             }
         }
 
-        if (list) list.querySelectorAll("li").forEach(function (li) {
-            const txt = (li.textContent || "").trim();
-            if (/[:\-]\s*0(?:\.0+)?%\s*$/.test(txt)) {if (li.style.display !== "none") li.style.display = "none"}
+        if (!hasPct) {
+            const parsed = items.map(function (li) {
+                const raw   = (li.textContent || "").replace(/^\s*[-—–]+\s*/, "").trim();
+                const m     = raw.match(/^(.+?)(?:\s*[:\-]\s*|\s+)([\d,]+)(?:\s*(?:est\.?\s*)?(?:electoral\s*votes?|evs?))?$/i);
+                const val   = m ? parseInt(m[2].replace(/,/g, ""), 10) : NaN;
+                const name  = m ? m[1].trim() : raw;
+
+                return {li: li, name: name, val: val};
+            });
+
+            const validNums = parsed.filter(p => !isNaN(p.val));
+
+            if (validNums.length > 0) {
+                const totalEv = validNums.reduce((acc, p) => acc + p.val, 0) || 6000;
+
+                parsed.forEach(function (p) {
+                    if (isNaN(p.val)) return;
+
+                    if (p.val <= 0) {
+                        if (p.li.style.display !== "none") p.li.style.display = "none";
+                        return;
+                    }
+
+                    const pctStr        = ((p.val / totalEv) * 100).toFixed(2) + "%";
+                    const color         = findCandColor(p.name);
+                    p.li.textContent    = p.name + ": " + pctStr;
+
+                    ensureSwatch(p.li, color);
+                });
+
+                return;
+            }
+        }
+
+        items.forEach(function (li) {
+            const raw   = (li.textContent || "").replace(/^\s*[-—–]+\s*/, "").trim();
+            const m     = raw.match(/^(.+?)\s*[:\-]\s*(\d+(?:\.\d+)?)%$/);
+
+            if (m) {
+                const name  = m[1].trim();
+                const num   = parseFloat(m[2]);
+
+                if (num <= 0) {
+                    if (li.style.display !== "none") li.style.display = "none";
+                    return;
+                }
+
+                const formatted = name + ": " + num.toFixed(2) + "%";
+                const color     = findCandColor(name);
+                const sw        = li.querySelector(".takafuji-swatch");
+
+                if (!sw || li.textContent.trim() !== formatted) {
+                    li.textContent = formatted;
+                    ensureSwatch(li, color);
+                }
+            } else {
+                const color = findCandColor(raw);
+                ensureSwatch(li, color);
+            }
         });
     }
 
