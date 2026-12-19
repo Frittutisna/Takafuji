@@ -1790,7 +1790,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js)
         f"tooltipList = {json                                           .dumps(glossary,                                        indent = 4, ensure_ascii = False)};", "",
         f"const takafujiBank = {json                                    .dumps(bank,                                            indent = 4, ensure_ascii = False)};", "",
         f"const takafujiEndings = {json                                 .dumps(endings,                                         indent = 4, ensure_ascii = False)};", "",
-        SHARED_UI_JS.strip(), "", cyoa_js.strip(), "",
+        SHARED_UI_JS.strip(), "", cyoa_js.strip()
     ]
 
     with open(out_path, "w", encoding = "utf-8") as f: f.write("\n".join(chunks))
