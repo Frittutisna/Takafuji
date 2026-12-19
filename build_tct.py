@@ -140,18 +140,30 @@ RUNNING_MATE_ISSUES = {
 
 
 def build_usmap_shapes():
-    """Returns { ABBR: 'Mx,yLx2,yLx2,y2Lx,y2Z' } and label metadata for jquery.usmap."""
+    """Returns rounded architectural SVG paths { ABBR: 'M...Z' } and label metadata for 18 campus precincts."""
     shapes = {}
     labels = []
+    r = 10  # rounded corner radius for crisp architectural building blocks
     for p in PRECINCTS:
         abbr, name, students = p[1], p[2], p[3]
         x, y, w, h = p[11]
-        shapes[abbr] = f"M{x},{y}L{x+w},{y}L{x+w},{y+h}L{x},{y+h}Z"
+        # Rounded rectangle path using SVG arcs (works natively in SVG <path>)
+        shapes[abbr] = (
+            f"M{x+r},{y}"
+            f"L{x+w-r},{y}Q{x+w},{y} {x+w},{y+r}"
+            f"L{x+w},{y+h-r}Q{x+w},{y+h} {x+w-r},{y+h}"
+            f"L{x+r},{y+h}Q{x},{y+h} {x},{y+h-r}"
+            f"L{x},{y+r}Q{x},{y} {x+r},{y}Z"
+        )
         short_name = name.replace(" (Boys' & Girls')", "").replace(" & ", " / ")
         labels.append({
             "abbr": abbr,
             "name": short_name,
             "students": students,
+            "x": x,
+            "y": y,
+            "w": w,
+            "h": h,
             "cx": x + w // 2,
             "cy": y + h // 2,
         })
@@ -480,7 +492,7 @@ def build_state_issue_score_json():
                 "fields": {
                     "state": state_pk,
                     "issue": iss["pk"],
-                    "state_score": scores[idx],
+                    "state_issue_score": scores[idx],
                     "weight": weights[idx],
                 },
             })
@@ -512,7 +524,7 @@ def build_running_mate_issue_score_json():
     for rm_pk, scores in RUNNING_MATE_ISSUES.items():
         for idx, iss in enumerate(ISSUES):
             out.append({
-                "model": "campaign_trail.running_mate_issue_score",
+                "model": "campaign_trail.candidate_issue_score",
                 "pk": pk,
                 "fields": {
                     "candidate": rm_pk,
@@ -652,7 +664,7 @@ def build_initial_slots(default_q_ids, bank, player_pk):
                             "answer": a_pk,
                             "issue": ISSUE_KEY_TO_PK[v],
                             "issue_score": max(-1.0, min(1.0, round(val * 0.25, 3))),
-                            "issue_importance": min(1.0, round(abs(val) * 0.2, 3)),
+                            "issue_importance": min(3.0, round(abs(val) * 0.6, 2)),
                         },
                     })
                     si_pk += 1
@@ -788,32 +800,59 @@ SHARED_UI_JS = r"""
 
         const ns = "http://www.w3.org/2000/svg";
         const svg = document.createElementNS(ns, "svg");
-        svg.setAttribute("viewBox", "0 0 930 575");
+        svg.setAttribute("viewBox", "0 0 930 585");
         svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
         svg.style.width = "100%";
         svg.style.height = "100%";
         svg.style.display = "block";
         svg.style.userSelect = "none";
 
-        const bg = document.createElementNS(ns, "rect");
-        bg.setAttribute("x", "0");
-        bg.setAttribute("y", "0");
-        bg.setAttribute("width", "930");
-        bg.setAttribute("height", "575");
-        bg.setAttribute("rx", "10");
-        bg.setAttribute("fill", "#eef3f2");
-        svg.appendChild(bg);
+        // Defs: soft architectural drop shadow + subtle terrain gradients
+        const defs = document.createElementNS(ns, "defs");
+        defs.innerHTML = `
+            <linearGradient id="tfLawn" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e3efe5"/>
+                <stop offset="100%" stop-color="#d2e4d6"/>
+            </linearGradient>
+            <linearGradient id="tfRiver" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#7ec4cf"/>
+                <stop offset="50%" stop-color="#65b2c4"/>
+                <stop offset="100%" stop-color="#7ec4cf"/>
+            </linearGradient>
+            <filter id="tfShadow" x="-6%" y="-6%" width="114%" height="118%">
+                <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#14332d" flood-opacity="0.22"/>
+            </filter>
+        `;
+        svg.appendChild(defs);
 
-        const title = document.createElementNS(ns, "text");
-        title.setAttribute("x", "465");
-        title.setAttribute("y", "20");
-        title.setAttribute("text-anchor", "middle");
-        title.setAttribute("font-family", "sans-serif");
-        title.setAttribute("font-size", "15");
-        title.setAttribute("font-weight", "bold");
-        title.setAttribute("fill", "#004d4d");
-        title.textContent = "TAKAFUJI ACADEMY — 18 CAMPUS PRECINCTS (6,000 STUDENTS)";
-        svg.appendChild(title);
+        // Campus grounds + decorative walkways, quad plaza, river, rail line, and district backdrops
+        const bgLayer = document.createElementNS(ns, "g");
+        bgLayer.innerHTML = `
+            <rect x="0" y="0" width="930" height="585" rx="12" fill="url(#tfLawn)" stroke="#7fa194" stroke-width="2"/>
+            <!-- South River & Lock Gate canal -->
+            <path d="M0,560 Q230,548 465,560 T930,556 L930,585 L0,585 Z" fill="url(#tfRiver)" opacity="0.85"/>
+            <!-- Main Campus Walkways / Promenade -->
+            <rect x="16" y="146" width="898" height="10" rx="5" fill="#f3efe6" opacity="0.9"/>
+            <rect x="16" y="420" width="898" height="11" rx="5" fill="#f3efe6" opacity="0.9"/>
+            <rect x="223" y="28" width="9" height="528" rx="4" fill="#f3efe6" opacity="0.85"/>
+            <rect x="462" y="28" width="9" height="400" rx="4" fill="#f3efe6" opacity="0.85"/>
+            <rect x="678" y="28" width="9" height="400" rx="4" fill="#f3efe6" opacity="0.85"/>
+            <!-- Metro rail track into Campus Metro Station -->
+            <line x1="560" y1="562" x2="725" y2="562" stroke="#4b5a5a" stroke-width="3" stroke-dasharray="8,5" opacity="0.7"/>
+            <!-- Decorative campus trees -->
+            <circle cx="14" cy="151" r="6" fill="#6aa37a" opacity="0.75"/>
+            <circle cx="916" cy="151" r="6" fill="#6aa37a" opacity="0.75"/>
+            <circle cx="227" cy="151" r="7" fill="#5e996f" opacity="0.8"/>
+            <circle cx="466" cy="151" r="7" fill="#5e996f" opacity="0.8"/>
+            <circle cx="682" cy="151" r="7" fill="#5e996f" opacity="0.8"/>
+            <circle cx="227" cy="425" r="7" fill="#5e996f" opacity="0.8"/>
+            <circle cx="466" cy="425" r="7" fill="#5e996f" opacity="0.8"/>
+            <circle cx="682" cy="425" r="7" fill="#5e996f" opacity="0.8"/>
+            <!-- Header Banner -->
+            <rect x="215" y="4" width="500" height="22" rx="11" fill="#004d4d"/>
+            <text x="465" y="19" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="0.8" fill="#f4fafa">TAKAFUJI ACADEMY — CAMPUS PRECINCT MAP</text>
+        `;
+        svg.appendChild(bgLayer);
 
         const pathMap = {};
         for (const lbl of TAKAFUJI_MAP_LABELS) {
@@ -830,15 +869,16 @@ SHARED_UI_JS = r"""
             path.setAttribute("id", abbr);
             path.setAttribute("d", d);
             path.setAttribute("fill", baseFill);
-            path.setAttribute("stroke", "#1f3b3b");
-            path.setAttribute("stroke-width", "2.5");
+            path.setAttribute("stroke", "#1b3b36");
+            path.setAttribute("stroke-width", "2");
+            path.setAttribute("filter", "url(#tfShadow)");
             path.style.cursor = "pointer";
-            path.style.transition = "filter 0.12s ease";
+            path.style.transition = "fill 0.14s ease, stroke-width 0.12s ease";
 
             path.addEventListener("mouseenter", function (ev) {
                 path.setAttribute("fill", hoverFill);
-                path.setAttribute("stroke", "#000000");
-                path.setAttribute("stroke-width", "3.5");
+                path.setAttribute("stroke", "#0b1f1c");
+                path.setAttribute("stroke-width", "3.2");
                 if (typeof cfg.mouseover === "function") {
                     try { cfg.mouseover(ev, { name: abbr }); } catch (e) {}
                 }
@@ -846,8 +886,8 @@ SHARED_UI_JS = r"""
             path.addEventListener("mouseleave", function (ev) {
                 const curFill = (container._takafujiMapOpts.stateSpecificStyles[abbr] && container._takafujiMapOpts.stateSpecificStyles[abbr].fill) || baseFill;
                 path.setAttribute("fill", curFill);
-                path.setAttribute("stroke", "#1f3b3b");
-                path.setAttribute("stroke-width", "2.5");
+                path.setAttribute("stroke", "#1b3b36");
+                path.setAttribute("stroke-width", "2");
                 if (typeof cfg.mouseout === "function") {
                     try { cfg.mouseout(ev, { name: abbr }); } catch (e) {}
                 }
@@ -860,59 +900,99 @@ SHARED_UI_JS = r"""
             svg.appendChild(path);
             pathMap[abbr] = path;
 
+            // Subtle decorative inner frame / track oval on Athletic Field
+            const deco = document.createElementNS(ns, "g");
+            deco.setAttribute("pointer-events", "none");
+            if (abbr === "AF") {
+                const oval = document.createElementNS(ns, "rect");
+                oval.setAttribute("x", String(lbl.x + 12));
+                oval.setAttribute("y", String(lbl.y + 10));
+                oval.setAttribute("width", String(lbl.w - 24));
+                oval.setAttribute("height", String(lbl.h - 20));
+                oval.setAttribute("rx", "42");
+                oval.setAttribute("fill", "none");
+                oval.setAttribute("stroke", "rgba(255,255,255,0.45)");
+                oval.setAttribute("stroke-width", "2");
+                oval.setAttribute("stroke-dasharray", "6,4");
+                deco.appendChild(oval);
+            } else {
+                const inset = document.createElementNS(ns, "rect");
+                inset.setAttribute("x", String(lbl.x + 5));
+                inset.setAttribute("y", String(lbl.y + 5));
+                inset.setAttribute("width", String(lbl.w - 10));
+                inset.setAttribute("height", String(lbl.h - 10));
+                inset.setAttribute("rx", "7");
+                inset.setAttribute("fill", "none");
+                inset.setAttribute("stroke", "rgba(255,255,255,0.38)");
+                inset.setAttribute("stroke-width", "1.2");
+                deco.appendChild(inset);
+            }
+            svg.appendChild(deco);
+
             // High-contrast, large, readable precinct labels (pointer-events: none so clicks hit <path>)
             const gTxt = document.createElementNS(ns, "g");
             gTxt.setAttribute("pointer-events", "none");
 
             const parts = lbl.name.split(" / ");
+            const compactHeight = lbl.h < 85;
             if (parts.length === 2 && lbl.name.length > 16) {
                 const l1 = document.createElementNS(ns, "text");
                 l1.setAttribute("x", String(lbl.cx));
-                l1.setAttribute("y", String(lbl.cy - 12));
+                l1.setAttribute("y", String(lbl.cy - (compactHeight ? 9 : 13)));
                 l1.setAttribute("text-anchor", "middle");
                 l1.setAttribute("font-family", "sans-serif");
-                l1.setAttribute("font-size", "14");
+                l1.setAttribute("font-size", compactHeight ? "13" : "14");
                 l1.setAttribute("font-weight", "bold");
                 l1.setAttribute("fill", "#111111");
-                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.88);stroke-width:3.5px;stroke-linejoin:round;");
+                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.9);stroke-width:3.5px;stroke-linejoin:round;");
                 l1.textContent = parts[0];
                 gTxt.appendChild(l1);
 
                 const l2 = document.createElementNS(ns, "text");
                 l2.setAttribute("x", String(lbl.cx));
-                l2.setAttribute("y", String(lbl.cy + 5));
+                l2.setAttribute("y", String(lbl.cy + (compactHeight ? 6 : 5)));
                 l2.setAttribute("text-anchor", "middle");
                 l2.setAttribute("font-family", "sans-serif");
-                l2.setAttribute("font-size", "13");
+                l2.setAttribute("font-size", compactHeight ? "12" : "13");
                 l2.setAttribute("font-weight", "bold");
                 l2.setAttribute("fill", "#111111");
-                l2.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.88);stroke-width:3.5px;stroke-linejoin:round;");
+                l2.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.9);stroke-width:3.5px;stroke-linejoin:round;");
                 l2.textContent = "& " + parts[1];
                 gTxt.appendChild(l2);
             } else {
                 const l1 = document.createElementNS(ns, "text");
                 l1.setAttribute("x", String(lbl.cx));
-                l1.setAttribute("y", String(lbl.cy - 4));
+                l1.setAttribute("y", String(lbl.cy - (compactHeight ? 2 : 5)));
                 l1.setAttribute("text-anchor", "middle");
                 l1.setAttribute("font-family", "sans-serif");
-                l1.setAttribute("font-size", "14.5");
+                l1.setAttribute("font-size", compactHeight ? "13.5" : "14.5");
                 l1.setAttribute("font-weight", "bold");
                 l1.setAttribute("fill", "#111111");
-                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.88);stroke-width:3.5px;stroke-linejoin:round;");
+                l1.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.9);stroke-width:3.5px;stroke-linejoin:round;");
                 l1.textContent = lbl.name;
                 gTxt.appendChild(l1);
             }
 
+            // Sleek voter count pill badge
+            const pillY = lbl.cy + (compactHeight ? 11 : 14);
+            const pill = document.createElementNS(ns, "rect");
+            pill.setAttribute("x", String(lbl.cx - 38));
+            pill.setAttribute("y", String(pillY));
+            pill.setAttribute("width", "76");
+            pill.setAttribute("height", "18");
+            pill.setAttribute("rx", "9");
+            pill.setAttribute("fill", "rgba(22,42,42,0.78)");
+            gTxt.appendChild(pill);
+
             const sub = document.createElementNS(ns, "text");
             sub.setAttribute("x", String(lbl.cx));
-            sub.setAttribute("y", String(lbl.cy + 22));
+            sub.setAttribute("y", String(pillY + 13));
             sub.setAttribute("text-anchor", "middle");
             sub.setAttribute("font-family", "sans-serif");
-            sub.setAttribute("font-size", "12.5");
+            sub.setAttribute("font-size", "11");
             sub.setAttribute("font-weight", "600");
-            sub.setAttribute("fill", "#1a2a2a");
-            sub.setAttribute("style", "paint-order:stroke;stroke:rgba(255,255,255,0.88);stroke-width:3px;stroke-linejoin:round;");
-            sub.textContent = lbl.students + " voters";
+            sub.setAttribute("fill", "#f4fafa");
+            sub.textContent = lbl.students + " students";
             gTxt.appendChild(sub);
 
             svg.appendChild(gTxt);
@@ -1009,6 +1089,19 @@ SHARED_UI_JS = r"""
         });
     }
 
+    function hideStateSummaryEvPv(root) {
+        if (!root || !root.querySelectorAll) return;
+        const boxes = root.querySelectorAll("#state_info, #state_result_data_summary, #overall_details_container");
+        boxes.forEach(function (box) {
+            box.querySelectorAll("p, li").forEach(function (el) {
+                const txt = (el.textContent || "").trim();
+                if (/^(Electoral Votes|Popular Votes)\s*:/i.test(txt)) {
+                    el.style.display = "none";
+                }
+            });
+        });
+    }
+
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
         let ticking = false;
         const obs = new MutationObserver(function () {
@@ -1019,8 +1112,9 @@ SHARED_UI_JS = r"""
                 const gw = document.getElementById("game_window") || document.body;
                 if (!gw) return;
                 hideNoAdviceButtons(gw);
+                hideStateSummaryEvPv(gw);
                 decorateTooltips(gw);
-                // ONLY populate #final_results_description (never overwrite #results_container!)
+                // ONLY populate #final_results_description if genuinely blank
                 const frd = document.getElementById("final_results_description");
                 if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {
                     window.takafujiRenderEndingIfNeeded(frd);
@@ -1334,7 +1428,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                         answer: aPk,
                         issue: ISSUE_KEY_TO_PK[eff.var],
                         issue_score: Math.max(-1, Math.min(1, +(eff.val * 0.25).toFixed(3))),
-                        issue_importance: Math.min(1, +(Math.abs(eff.val) * 0.2).toFixed(3))
+                        issue_importance: Math.min(3, +(Math.abs(eff.val) * 0.6).toFixed(2))
                     }
                 });
             }
@@ -1588,7 +1682,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                         answer: aPk,
                         issue: ISSUE_KEY_TO_PK[eff.var],
                         issue_score: Math.max(-1, Math.min(1, +(eff.val * 0.25).toFixed(3))),
-                        issue_importance: Math.min(1, +(Math.abs(eff.val) * 0.2).toFixed(3))
+                        issue_importance: Math.min(3, +(Math.abs(eff.val) * 0.6).toFixed(2))
                     }
                 });
             }
