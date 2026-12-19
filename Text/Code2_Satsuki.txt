@@ -6,24 +6,24 @@ campaignTrail_temp.candidate_last_name     = "Satsuki";
 campaignTrail_temp.running_mate_last_name  = "Functional Groups";
 
 const TAKAFUJI_STATE_SHAPES = {
-    "Y1": "M35,30L220,30Q230,30 230,40L230,130Q230,140 220,140L35,140Q25,140 25,130L25,40Q25,30 35,30Z",
-    "Y2": "M255,30L440,30Q450,30 450,40L450,130Q450,140 440,140L255,140Q245,140 245,130L245,40Q245,30 255,30Z",
-    "Y3": "M475,30L660,30Q670,30 670,40L670,130Q670,140 660,140L475,140Q465,140 465,130L465,40Q465,30 475,30Z",
-    "LB": "M695,30L895,30Q905,30 905,40L905,130Q905,140 895,140L695,140Q685,140 685,130L685,40Q685,30 695,30Z",
-    "AH": "M35,160L210,160Q220,160 220,170L220,270Q220,280 210,280L35,280Q25,280 25,270L25,170Q25,160 35,160Z",
-    "CM": "M35,295L210,295Q220,295 220,305L220,405Q220,415 210,415L35,415Q25,415 25,405L25,305Q25,295 35,295Z",
-    "MH": "M245,160L450,160Q460,160 460,170L460,270Q460,280 450,280L245,280Q235,280 235,270L235,170Q235,160 245,160Z",
-    "CN": "M245,295L450,295Q460,295 460,305L460,405Q460,415 450,415L245,415Q235,415 235,405L235,305Q235,295 245,295Z",
-    "AF": "M485,160L665,160Q675,160 675,170L675,270Q675,280 665,280L485,280Q475,280 475,270L475,170Q475,160 485,160Z",
-    "GY": "M485,295L665,295Q675,295 675,305L675,405Q675,415 665,415L485,415Q475,415 475,405L475,305Q475,295 485,295Z",
-    "TR": "M700,160L895,160Q905,160 905,170L905,228Q905,238 895,238L700,238Q690,238 690,228L690,170Q690,160 700,160Z",
-    "GA": "M700,250L895,250Q905,250 905,260L905,318Q905,328 895,328L700,328Q690,328 690,318L690,260Q690,250 700,250Z",
-    "SC": "M700,340L895,340Q905,340 905,350L905,405Q905,415 895,415L700,415Q690,415 690,405L690,350Q690,340 700,340Z",
-    "AS": "M35,435L175,435Q185,435 185,445L185,545Q185,555 175,555L35,555Q25,555 25,545L25,445Q25,435 35,435Z",
-    "FA": "M210,435L355,435Q365,435 365,445L365,545Q365,555 355,555L210,555Q200,555 200,545L200,445Q200,435 210,435Z",
-    "TK": "M390,435L535,435Q545,435 545,445L545,545Q545,555 535,555L390,555Q380,555 380,545L380,445Q380,435 390,435Z",
-    "MS": "M570,435L715,435Q725,435 725,445L725,545Q725,555 715,555L570,555Q560,555 560,545L560,445Q560,435 570,435Z",
-    "DM": "M750,435L895,435Q905,435 905,445L905,545Q905,555 895,555L750,555Q740,555 740,545L740,445Q740,435 750,435Z"
+    "Y1": "M80,50L185,50Q195,50 195,60L195,116Q195,126 185,126L80,126Q70,126 70,116L70,60Q70,50 80,50Z",
+    "Y2": "M255,35L360,35Q370,35 370,45L370,101Q370,111 360,111L255,111Q245,111 245,101L245,45Q245,35 255,35Z",
+    "Y3": "M435,50L540,50Q550,50 550,60L550,116Q550,126 540,126L435,126Q425,126 425,116L425,60Q425,50 435,50Z",
+    "LB": "M630,38L730,38Q740,38 740,48L740,102Q740,112 730,112L630,112Q620,112 620,102L620,48Q620,38 630,38Z",
+    "AH": "M65,185L165,185Q175,185 175,195L175,251Q175,261 165,261L65,261Q55,261 55,251L55,195Q55,185 65,185Z",
+    "CM": "M95,305L190,305Q200,305 200,315L200,369Q200,379 190,379L95,379Q85,379 85,369L85,315Q85,305 95,305Z",
+    "MH": "M280,175L400,175Q410,175 410,185L410,249Q410,259 400,259L280,259Q270,259 270,249L270,185Q270,175 280,175Z",
+    "CN": "M300,300L410,300Q420,300 420,310L420,368Q420,378 410,378L300,378Q290,378 290,368L290,310Q290,300 300,300Z",
+    "AF": "M495,175L620,175Q630,175 630,185L630,241Q630,251 620,251L495,251Q485,251 485,241L485,185Q485,175 495,175Z",
+    "GY": "M520,295L625,295Q635,295 635,305L635,361Q635,371 625,371L520,371Q510,371 510,361L510,305Q510,295 520,295Z",
+    "TR": "M775,135L870,135Q880,135 880,145L880,195Q880,205 870,205L775,205Q765,205 765,195L765,145Q765,135 775,135Z",
+    "GA": "M800,235L895,235Q905,235 905,245L905,295Q905,305 895,305L800,305Q790,305 790,295L790,245Q790,235 800,235Z",
+    "SC": "M770,335L860,335Q870,335 870,345L870,393Q870,403 860,403L770,403Q760,403 760,393L760,345Q760,335 770,335Z",
+    "AS": "M80,440L165,440Q175,440 175,450L175,498Q175,508 165,508L80,508Q70,508 70,498L70,450Q70,440 80,440Z",
+    "FA": "M235,430L335,430Q345,430 345,440L345,494Q345,504 335,504L235,504Q225,504 225,494L225,440Q225,430 235,430Z",
+    "TK": "M410,445L510,445Q520,445 520,455L520,509Q520,519 510,519L410,519Q400,519 400,509L400,455Q400,445 410,445Z",
+    "MS": "M585,430L700,430Q710,430 710,440L710,496Q710,506 700,506L585,506Q575,506 575,496L575,440Q575,430 585,430Z",
+    "DM": "M785,445L885,445Q895,445 895,455L895,509Q895,519 885,519L785,519Q775,519 775,509L775,455Q775,445 785,445Z"
 };
 
 const TAKAFUJI_MAP_LABELS = [
@@ -31,199 +31,199 @@ const TAKAFUJI_MAP_LABELS = [
         "abbr": "Y1",
         "name": "1st-Year Wing",
         "students": 450,
-        "x": 25,
-        "y": 30,
-        "w": 205,
-        "h": 110,
-        "cx": 127,
-        "cy": 85
+        "x": 70,
+        "y": 50,
+        "w": 125,
+        "h": 76,
+        "cx": 132,
+        "cy": 88
     },
     {
         "abbr": "Y2",
         "name": "2nd-Year Wing",
         "students": 450,
         "x": 245,
-        "y": 30,
-        "w": 205,
-        "h": 110,
-        "cx": 347,
-        "cy": 85
+        "y": 35,
+        "w": 125,
+        "h": 76,
+        "cx": 307,
+        "cy": 73
     },
     {
         "abbr": "Y3",
         "name": "3rd-Year Wing",
         "students": 450,
-        "x": 465,
-        "y": 30,
-        "w": 205,
-        "h": 110,
-        "cx": 567,
-        "cy": 85
+        "x": 425,
+        "y": 50,
+        "w": 125,
+        "h": 76,
+        "cx": 487,
+        "cy": 88
     },
     {
         "abbr": "LB",
         "name": "Library",
         "students": 350,
-        "x": 685,
-        "y": 30,
-        "w": 220,
-        "h": 110,
-        "cx": 795,
-        "cy": 85
+        "x": 620,
+        "y": 38,
+        "w": 120,
+        "h": 74,
+        "cx": 680,
+        "cy": 75
     },
     {
         "abbr": "AH",
         "name": "Arts and Hobbies Wing",
         "students": 350,
-        "x": 25,
-        "y": 160,
-        "w": 195,
-        "h": 120,
-        "cx": 122,
-        "cy": 220
+        "x": 55,
+        "y": 185,
+        "w": 120,
+        "h": 76,
+        "cx": 115,
+        "cy": 223
     },
     {
         "abbr": "CM",
         "name": "Cultural Annex",
         "students": 300,
-        "x": 25,
-        "y": 295,
-        "w": 195,
-        "h": 120,
-        "cx": 122,
-        "cy": 355
+        "x": 85,
+        "y": 305,
+        "w": 115,
+        "h": 74,
+        "cx": 142,
+        "cy": 342
     },
     {
         "abbr": "MH",
         "name": "Main Hall",
         "students": 400,
-        "x": 235,
-        "y": 160,
-        "w": 225,
-        "h": 120,
-        "cx": 347,
-        "cy": 220
+        "x": 270,
+        "y": 175,
+        "w": 140,
+        "h": 84,
+        "cx": 340,
+        "cy": 217
     },
     {
         "abbr": "CN",
         "name": "Main Canteen",
         "students": 400,
-        "x": 235,
-        "y": 295,
-        "w": 225,
-        "h": 120,
-        "cx": 347,
-        "cy": 355
+        "x": 290,
+        "y": 300,
+        "w": 130,
+        "h": 78,
+        "cx": 355,
+        "cy": 339
     },
     {
         "abbr": "AF",
         "name": "Athletic Field",
         "students": 350,
-        "x": 475,
-        "y": 160,
-        "w": 200,
-        "h": 120,
-        "cx": 575,
-        "cy": 220
+        "x": 485,
+        "y": 175,
+        "w": 145,
+        "h": 76,
+        "cx": 557,
+        "cy": 213
     },
     {
         "abbr": "GY",
         "name": "Gymnasium",
         "students": 300,
-        "x": 475,
+        "x": 510,
         "y": 295,
-        "w": 200,
-        "h": 120,
-        "cx": 575,
-        "cy": 355
+        "w": 125,
+        "h": 76,
+        "cx": 572,
+        "cy": 333
     },
     {
         "abbr": "TR",
         "name": "Treasury HQ",
         "students": 250,
-        "x": 690,
-        "y": 160,
-        "w": 215,
-        "h": 78,
-        "cx": 797,
-        "cy": 199
+        "x": 765,
+        "y": 135,
+        "w": 115,
+        "h": 70,
+        "cx": 822,
+        "cy": 170
     },
     {
         "abbr": "GA",
         "name": "General Affairs HQ",
         "students": 250,
-        "x": 690,
-        "y": 250,
-        "w": 215,
-        "h": 78,
-        "cx": 797,
-        "cy": 289
+        "x": 790,
+        "y": 235,
+        "w": 115,
+        "h": 70,
+        "cx": 847,
+        "cy": 270
     },
     {
         "abbr": "SC",
         "name": "Security HQ",
         "students": 200,
-        "x": 690,
-        "y": 340,
-        "w": 215,
-        "h": 75,
-        "cx": 797,
-        "cy": 377
+        "x": 760,
+        "y": 335,
+        "w": 110,
+        "h": 68,
+        "cx": 815,
+        "cy": 369
     },
     {
         "abbr": "AS",
         "name": "Asougi Office",
         "students": 150,
-        "x": 25,
-        "y": 435,
-        "w": 160,
-        "h": 120,
-        "cx": 105,
-        "cy": 495
+        "x": 70,
+        "y": 440,
+        "w": 105,
+        "h": 68,
+        "cx": 122,
+        "cy": 474
     },
     {
         "abbr": "FA",
         "name": "FinAid Office",
         "students": 300,
-        "x": 200,
-        "y": 435,
-        "w": 165,
-        "h": 120,
-        "cx": 282,
-        "cy": 495
+        "x": 225,
+        "y": 430,
+        "w": 120,
+        "h": 74,
+        "cx": 285,
+        "cy": 467
     },
     {
         "abbr": "TK",
         "name": "Takos",
         "students": 300,
-        "x": 380,
-        "y": 435,
-        "w": 165,
-        "h": 120,
-        "cx": 462,
-        "cy": 495
+        "x": 400,
+        "y": 445,
+        "w": 120,
+        "h": 74,
+        "cx": 460,
+        "cy": 482
     },
     {
         "abbr": "MS",
         "name": "Metro Station",
         "students": 450,
-        "x": 560,
-        "y": 435,
-        "w": 165,
-        "h": 120,
+        "x": 575,
+        "y": 430,
+        "w": 135,
+        "h": 76,
         "cx": 642,
-        "cy": 495
+        "cy": 468
     },
     {
         "abbr": "DM",
         "name": "Dormitories",
         "students": 300,
-        "x": 740,
-        "y": 435,
-        "w": 165,
-        "h": 120,
-        "cx": 822,
-        "cy": 495
+        "x": 775,
+        "y": 445,
+        "w": 120,
+        "h": 74,
+        "cx": 835,
+        "cy": 482
     }
 ];
 
@@ -8710,6 +8710,29 @@ const takafujiEndings = {
         });
     }
 
+    function getContrastTextColor(color) {
+        if (!color) return "#111111";
+        let r = 200, g = 200, b = 200;
+        const hex = String(color).trim().match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
+
+        if (hex) {
+            const h = hex[1].length === 3 ? hex[1].split("").map(c => c + c).join("") : hex[1];
+            r = parseInt(h.slice(0, 2), 16);
+            g = parseInt(h.slice(2, 4), 16);
+            b = parseInt(h.slice(4, 6), 16);
+        } else {
+            const rgb = String(color).match(/rgb\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/i);
+            if (rgb) {
+                r = parseInt(rgb[1], 10);
+                g = parseInt(rgb[2], 10);
+                b = parseInt(rgb[3], 10);
+            }
+        }
+
+        const brightness = (r * 299 + g * 587 + b * 114) / 1000;
+        return brightness >= 145 ? "#111111" : "#ffffff";
+    }
+
     function renderTakafujiMap(container, opts) {
         if (!container || typeof document === "undefined") return;
 
@@ -8726,7 +8749,7 @@ const takafujiEndings = {
         const ns    = "http://www.w3.org/2000/svg";
         const svg   = document.createElementNS(ns, "svg");
 
-        svg.setAttribute("viewBox", "-75 -30 1080 635");
+        svg.setAttribute("viewBox", "0 0 960 560");
         svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
 
         svg.style.width         = "100%";
@@ -8735,6 +8758,15 @@ const takafujiEndings = {
         svg.style.userSelect    = "none";
 
         const pathMap = {};
+        const textMap = {};
+
+        function applyTileFill(abbr, fillColor) {
+            if (pathMap[abbr]) pathMap[abbr].setAttribute("fill", fillColor);
+            if (textMap[abbr]) {
+                const txtColor = getContrastTextColor(fillColor);
+                for (const t of textMap[abbr]) t.setAttribute("fill", txtColor);
+            }
+        }
 
         for (const lbl of TAKAFUJI_MAP_LABELS) {
             const abbr = lbl.abbr;
@@ -8757,7 +8789,7 @@ const takafujiEndings = {
             path.style.transition   = "fill 0.12s ease";
 
             path.addEventListener("mouseenter", function (ev) {
-                path.setAttribute("fill",           hoverFill);
+                applyTileFill(abbr, hoverFill);
                 path.setAttribute("stroke",         "#000000");
                 path.setAttribute("stroke-width",   "2.75");
 
@@ -8767,7 +8799,7 @@ const takafujiEndings = {
             path.addEventListener("mouseleave", function (ev) {
                 const curFill = (container._takafujiMapOpts.stateSpecificStyles[abbr] && container._takafujiMapOpts.stateSpecificStyles[abbr].fill) || baseFill;
 
-                path.setAttribute("fill",           curFill);
+                applyTileFill(abbr, curFill);
                 path.setAttribute("stroke",         "#2c3e50");
                 path.setAttribute("stroke-width",   "1.75");
 
@@ -8778,41 +8810,42 @@ const takafujiEndings = {
             svg.appendChild(path);
             pathMap[abbr] = path;
 
-            const gTxt = document.createElementNS(ns, "g");
+            const gTxt      = document.createElementNS(ns, "g");
+            const txtColor  = getContrastTextColor(baseFill);
             gTxt.setAttribute("pointer-events", "none");
 
-            const compactHeight = lbl.h < 85;
-            const l1            = document.createElementNS(ns, "text");
+            const l1 = document.createElementNS(ns, "text");
 
             l1.setAttribute("x",            String(lbl.cx));
-            l1.setAttribute("y",            String(lbl.cy - (compactHeight ? 1 : 3)));
+            l1.setAttribute("y",            String(lbl.cy - 5));
             l1.setAttribute("text-anchor",  "middle");
             l1.setAttribute("font-family",  "sans-serif");
-            l1.setAttribute("font-size",    compactHeight ? "18" : "21");
+            l1.setAttribute("font-size",    "17");
             l1.setAttribute("font-weight",  "bold");
-            l1.setAttribute("fill",         "#ffffff");
-            l1.setAttribute("style",        "paint-order: stroke; stroke: #000000; stroke-width: 4px; stroke-linejoin: round;");
+            l1.setAttribute("fill",         txtColor);
 
             l1.textContent = abbr;
             gTxt.appendChild(l1);
             const sub = document.createElementNS(ns, "text");
 
             sub.setAttribute("x",           String(lbl.cx));
-            sub.setAttribute("y",           String(lbl.cy + (compactHeight ? 19 : 21)));
+            sub.setAttribute("y",           String(lbl.cy + 16));
             sub.setAttribute("text-anchor", "middle");
             sub.setAttribute("font-family", "sans-serif");
-            sub.setAttribute("font-size",   compactHeight ? "13" : "14");
+            sub.setAttribute("font-size",   "17");
             sub.setAttribute("font-weight", "bold");
-            sub.setAttribute("fill",        "#ffffff");
-            sub.setAttribute("style",       "paint-order: stroke; stroke: #000000; stroke-width: 3px; stroke-linejoin: round;");
+            sub.setAttribute("fill",        txtColor);
 
             sub.textContent = String(lbl.students);
 
             gTxt    .appendChild(sub);
             svg     .appendChild(gTxt);
+            textMap[abbr] = [l1, sub];
         }
 
-        container._takafujiPathMap = pathMap;
+        container._takafujiPathMap      = pathMap;
+        container._takafujiTextMap      = textMap;
+        container._takafujiApplyFill    = applyTileFill;
         container.appendChild(svg);
     }
 
@@ -8823,7 +8856,12 @@ const takafujiEndings = {
                     if (arg1 === "trigger" && this._takafujiMapOpts && typeof this._takafujiMapOpts[arg3] === "function") {try {this._takafujiMapOpts[arg3]({}, {name: arg2})} catch (e) {}}
                     else if (arg1 === "stateSpecificStyles" && arg2 && this._takafujiPathMap) {
                         this._takafujiMapOpts.stateSpecificStyles = arg2;
-                        for (const abbr in arg2) {if (this._takafujiPathMap[abbr] && arg2[abbr].fill) {this._takafujiPathMap[abbr].setAttribute("fill", arg2[abbr].fill)}}
+                        for (const abbr in arg2) {
+                            if (this._takafujiPathMap[abbr] && arg2[abbr].fill) {
+                                if (typeof this._takafujiApplyFill === "function") this._takafujiApplyFill(abbr, arg2[abbr].fill);
+                                else this._takafujiPathMap[abbr].setAttribute("fill", arg2[abbr].fill);
+                            }
+                        }
                     }
 
                     return;
@@ -8920,6 +8958,18 @@ const takafujiEndings = {
         });
     }
 
+    function rewriteVisitConfirmText(root) {
+        if (!root || !root.querySelectorAll) return;
+        const nodes = root.querySelectorAll(".overlay_window_content p, .overlay_window_content h3, .overlay_window p, #visit_content p, #visit_window p");
+
+        nodes.forEach(function (el) {
+            const txt = el.textContent || "";
+            if (/You have chosen to visit (?!the ).+?\s*(?:--|—|–)\s*is this correct\?/i.test(txt)) {
+                el.textContent = txt.replace(/You have chosen to visit (?!the )(.+?)\s*(?:--|—|–)\s*is this correct\?/i, "You have chosen to visit the $1; is this correct?");
+            }
+        });
+    }
+
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
         let ticking = false;
 
@@ -8927,7 +8977,10 @@ const takafujiEndings = {
             const gw = document.getElementById("game_window") || document.body;
             if (!gw) return;
 
-            hideStateSummaryEvPv(gw);
+            hideStateSummaryEvPv    (gw);
+            rewriteVisitConfirmText (gw);
+
+            if (typeof window !== "undefined" && typeof window.takafujiSyncCYOA === "function") {window.takafujiSyncCYOA()}
 
             if (ticking) return;
             ticking = true;
@@ -8935,8 +8988,9 @@ const takafujiEndings = {
             setTimeout(function () {
                 ticking = false;
 
-                hideNoAdviceButtons (gw);
-                decorateTooltips    (gw);
+                hideNoAdviceButtons     (gw);
+                rewriteVisitConfirmText (gw);
+                decorateTooltips        (gw);
 
                 const frd = document.getElementById("final_results_description");
                 if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
@@ -8958,6 +9012,7 @@ const takafujiState = {
     Poise           : 0,
     flags           : {},
     nuked           : {},
+    lastProcessedLen: 0,
     currentQid      : "Q01",
     slot            : 0,
     forcedEnding    : null,
@@ -9060,7 +9115,7 @@ function zeroCandidate(candPk) {
     takafujiState.nuked[candPk] = true;
 
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
-        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.00001;
+        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0;
     }
 
     if (Array.isArray(campaignTrail_temp.answer_score_global_json)) {
@@ -9268,10 +9323,16 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 }
 
 cyoAdventure = function (a) {
-    const ansObj = campaignTrail_temp.answers_json.find(x => x.pk === a);
+    const pa = Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers : [];
+    if (pa.length && takafujiState.lastProcessedLen >= pa.length) return;
+
+    const ansPk  = pa.length ? Number(pa[pa.length - 1]) : Number(a);
+    const ansObj = campaignTrail_temp.answers_json.find(x => Number(x.pk) === ansPk);
 
     const q = takafujiBank[takafujiState.currentQid];
     if (!q || !ansObj) return;
+
+    takafujiState.lastProcessedLen = pa.length || (takafujiState.lastProcessedLen + 1);
 
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
@@ -9279,7 +9340,7 @@ cyoAdventure = function (a) {
     const outcome = resolveOutcome(ch);
     applyEffects(outcome.effects);
 
-    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => f.fields.answer === a);
+    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
     if (fbRow && outcome.feedback) fbRow.fields.answer_feedback = outcome.feedback;
 
     const nextQid       =   nextSatsukiQuestionId(takafujiState.currentQid, choiceIdx);
@@ -9295,6 +9356,14 @@ cyoAdventure = function (a) {
     takafujiState.currentQid = nextQid;
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
 };
+
+if (typeof window !== "undefined") {
+    window.takafujiSyncCYOA = function () {
+        if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) {
+            cyoAdventure();
+        }
+    };
+}
 
 function resolveSatsukiEnding(overall_results) {
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) return takafujiEndings[takafujiState.forcedEnding];

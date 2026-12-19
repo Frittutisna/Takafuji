@@ -41,24 +41,24 @@ ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
 
 # PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, Map Coordinates
 PRECINCTS = [
-    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 25,  30, 205, 110)),
-    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (245,  30, 205, 110)),
-    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (465,  30, 205, 110)),
-    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (685,  30, 220, 110)),
-    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 25, 160, 195, 120)),
-    (106, "CM", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 25, 295, 195, 120)),
-    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (235, 160, 225, 120)),
-    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (235, 295, 225, 120)),
-    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (475, 160, 200, 120)),
-    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (475, 295, 200, 120)),
-    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (690, 160, 215,  78)),
-    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (690, 250, 215,  78)),
-    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (690, 340, 215,  75)),
-    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 25, 435, 160, 120)),
-    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (200, 435, 165, 120)),
-    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (380, 435, 165, 120)),
-    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (560, 435, 165, 120)),
-    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (740, 435, 165, 120)),
+    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 70,  50, 125,  76)),
+    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (245,  35, 125,  76)),
+    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (425,  50, 125,  76)),
+    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (620,  38, 120,  74)),
+    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 55, 185, 120,  76)),
+    (106, "CM", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 85, 305, 115,  74)),
+    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (270, 175, 140,  84)),
+    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (290, 300, 130,  78)),
+    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (485, 175, 145,  76)),
+    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (510, 295, 125,  76)),
+    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (765, 135, 115,  70)),
+    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (790, 235, 115,  70)),
+    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (760, 335, 110,  68)),
+    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 70, 440, 105,  68)),
+    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (225, 430, 120,  74)),
+    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (400, 445, 120,  74)),
+    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (575, 430, 135,  76)),
+    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (775, 445, 120,  74)),
 ]
 
 assert sum(p[3] for p in PRECINCTS) == 6000, "[!] Precinct students must sum to 6,000"
@@ -726,6 +726,29 @@ SHARED_UI_JS = r"""
         });
     }
 
+    function getContrastTextColor(color) {
+        if (!color) return "#111111";
+        let r = 200, g = 200, b = 200;
+        const hex = String(color).trim().match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
+
+        if (hex) {
+            const h = hex[1].length === 3 ? hex[1].split("").map(c => c + c).join("") : hex[1];
+            r = parseInt(h.slice(0, 2), 16);
+            g = parseInt(h.slice(2, 4), 16);
+            b = parseInt(h.slice(4, 6), 16);
+        } else {
+            const rgb = String(color).match(/rgb\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/i);
+            if (rgb) {
+                r = parseInt(rgb[1], 10);
+                g = parseInt(rgb[2], 10);
+                b = parseInt(rgb[3], 10);
+            }
+        }
+
+        const brightness = (r * 299 + g * 587 + b * 114) / 1000;
+        return brightness >= 145 ? "#111111" : "#ffffff";
+    }
+
     function renderTakafujiMap(container, opts) {
         if (!container || typeof document === "undefined") return;
 
@@ -742,7 +765,7 @@ SHARED_UI_JS = r"""
         const ns    = "http://www.w3.org/2000/svg";
         const svg   = document.createElementNS(ns, "svg");
 
-        svg.setAttribute("viewBox", "-75 -30 1080 635");
+        svg.setAttribute("viewBox", "0 0 960 560");
         svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
 
         svg.style.width         = "100%";
@@ -751,6 +774,15 @@ SHARED_UI_JS = r"""
         svg.style.userSelect    = "none";
 
         const pathMap = {};
+        const textMap = {};
+
+        function applyTileFill(abbr, fillColor) {
+            if (pathMap[abbr]) pathMap[abbr].setAttribute("fill", fillColor);
+            if (textMap[abbr]) {
+                const txtColor = getContrastTextColor(fillColor);
+                for (const t of textMap[abbr]) t.setAttribute("fill", txtColor);
+            }
+        }
 
         for (const lbl of TAKAFUJI_MAP_LABELS) {
             const abbr = lbl.abbr;
@@ -773,7 +805,7 @@ SHARED_UI_JS = r"""
             path.style.transition   = "fill 0.12s ease";
 
             path.addEventListener("mouseenter", function (ev) {
-                path.setAttribute("fill",           hoverFill);
+                applyTileFill(abbr, hoverFill);
                 path.setAttribute("stroke",         "#000000");
                 path.setAttribute("stroke-width",   "2.75");
 
@@ -783,7 +815,7 @@ SHARED_UI_JS = r"""
             path.addEventListener("mouseleave", function (ev) {
                 const curFill = (container._takafujiMapOpts.stateSpecificStyles[abbr] && container._takafujiMapOpts.stateSpecificStyles[abbr].fill) || baseFill;
 
-                path.setAttribute("fill",           curFill);
+                applyTileFill(abbr, curFill);
                 path.setAttribute("stroke",         "#2c3e50");
                 path.setAttribute("stroke-width",   "1.75");
 
@@ -794,41 +826,42 @@ SHARED_UI_JS = r"""
             svg.appendChild(path);
             pathMap[abbr] = path;
 
-            const gTxt = document.createElementNS(ns, "g");
+            const gTxt      = document.createElementNS(ns, "g");
+            const txtColor  = getContrastTextColor(baseFill);
             gTxt.setAttribute("pointer-events", "none");
 
-            const compactHeight = lbl.h < 85;
-            const l1            = document.createElementNS(ns, "text");
+            const l1 = document.createElementNS(ns, "text");
 
             l1.setAttribute("x",            String(lbl.cx));
-            l1.setAttribute("y",            String(lbl.cy - (compactHeight ? 1 : 3)));
+            l1.setAttribute("y",            String(lbl.cy - 5));
             l1.setAttribute("text-anchor",  "middle");
             l1.setAttribute("font-family",  "sans-serif");
-            l1.setAttribute("font-size",    compactHeight ? "18" : "21");
+            l1.setAttribute("font-size",    "17");
             l1.setAttribute("font-weight",  "bold");
-            l1.setAttribute("fill",         "#ffffff");
-            l1.setAttribute("style",        "paint-order: stroke; stroke: #000000; stroke-width: 4px; stroke-linejoin: round;");
+            l1.setAttribute("fill",         txtColor);
 
             l1.textContent = abbr;
             gTxt.appendChild(l1);
             const sub = document.createElementNS(ns, "text");
 
             sub.setAttribute("x",           String(lbl.cx));
-            sub.setAttribute("y",           String(lbl.cy + (compactHeight ? 19 : 21)));
+            sub.setAttribute("y",           String(lbl.cy + 16));
             sub.setAttribute("text-anchor", "middle");
             sub.setAttribute("font-family", "sans-serif");
-            sub.setAttribute("font-size",   compactHeight ? "13" : "14");
+            sub.setAttribute("font-size",   "17");
             sub.setAttribute("font-weight", "bold");
-            sub.setAttribute("fill",        "#ffffff");
-            sub.setAttribute("style",       "paint-order: stroke; stroke: #000000; stroke-width: 3px; stroke-linejoin: round;");
+            sub.setAttribute("fill",        txtColor);
 
             sub.textContent = String(lbl.students);
 
             gTxt    .appendChild(sub);
             svg     .appendChild(gTxt);
+            textMap[abbr] = [l1, sub];
         }
 
-        container._takafujiPathMap = pathMap;
+        container._takafujiPathMap      = pathMap;
+        container._takafujiTextMap      = textMap;
+        container._takafujiApplyFill    = applyTileFill;
         container.appendChild(svg);
     }
 
@@ -839,7 +872,12 @@ SHARED_UI_JS = r"""
                     if (arg1 === "trigger" && this._takafujiMapOpts && typeof this._takafujiMapOpts[arg3] === "function") {try {this._takafujiMapOpts[arg3]({}, {name: arg2})} catch (e) {}}
                     else if (arg1 === "stateSpecificStyles" && arg2 && this._takafujiPathMap) {
                         this._takafujiMapOpts.stateSpecificStyles = arg2;
-                        for (const abbr in arg2) {if (this._takafujiPathMap[abbr] && arg2[abbr].fill) {this._takafujiPathMap[abbr].setAttribute("fill", arg2[abbr].fill)}}
+                        for (const abbr in arg2) {
+                            if (this._takafujiPathMap[abbr] && arg2[abbr].fill) {
+                                if (typeof this._takafujiApplyFill === "function") this._takafujiApplyFill(abbr, arg2[abbr].fill);
+                                else this._takafujiPathMap[abbr].setAttribute("fill", arg2[abbr].fill);
+                            }
+                        }
                     }
 
                     return;
@@ -936,6 +974,18 @@ SHARED_UI_JS = r"""
         });
     }
 
+    function rewriteVisitConfirmText(root) {
+        if (!root || !root.querySelectorAll) return;
+        const nodes = root.querySelectorAll(".overlay_window_content p, .overlay_window_content h3, .overlay_window p, #visit_content p, #visit_window p");
+
+        nodes.forEach(function (el) {
+            const txt = el.textContent || "";
+            if (/You have chosen to visit (?!the ).+?\s*(?:--|—|–)\s*is this correct\?/i.test(txt)) {
+                el.textContent = txt.replace(/You have chosen to visit (?!the )(.+?)\s*(?:--|—|–)\s*is this correct\?/i, "You have chosen to visit the $1; is this correct?");
+            }
+        });
+    }
+
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
         let ticking = false;
 
@@ -943,7 +993,10 @@ SHARED_UI_JS = r"""
             const gw = document.getElementById("game_window") || document.body;
             if (!gw) return;
 
-            hideStateSummaryEvPv(gw);
+            hideStateSummaryEvPv    (gw);
+            rewriteVisitConfirmText (gw);
+
+            if (typeof window !== "undefined" && typeof window.takafujiSyncCYOA === "function") {window.takafujiSyncCYOA()}
 
             if (ticking) return;
             ticking = true;
@@ -951,8 +1004,9 @@ SHARED_UI_JS = r"""
             setTimeout(function () {
                 ticking = false;
 
-                hideNoAdviceButtons (gw);
-                decorateTooltips    (gw);
+                hideNoAdviceButtons     (gw);
+                rewriteVisitConfirmText (gw);
+                decorateTooltips        (gw);
 
                 const frd = document.getElementById("final_results_description");
                 if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
@@ -979,6 +1033,7 @@ const takafujiState = {
     Satsuki         : 0,
     flags           : {},
     nuked           : {},
+    lastProcessedLen: 0,
     currentQid      : "Q01",
     slot            : 0,
     primaryPassed   : false,
@@ -1081,7 +1136,7 @@ function zeroCandidate(candPk) {
     takafujiState.nuked[candPk] = true;
 
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
-        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.00001;
+        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0;
     }
 
     if (Array.isArray(campaignTrail_temp.answer_score_global_json)) {
@@ -1418,10 +1473,16 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 }
 
 cyoAdventure = function (a) {
-    const ansObj = campaignTrail_temp.answers_json.find(x => x.pk === a);
+    const pa = Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers : [];
+    if (pa.length && takafujiState.lastProcessedLen >= pa.length) return;
+
+    const ansPk  = pa.length ? Number(pa[pa.length - 1]) : Number(a);
+    const ansObj = campaignTrail_temp.answers_json.find(x => Number(x.pk) === ansPk);
 
     const q = takafujiBank[takafujiState.currentQid];
     if (!q || !ansObj) return;
+
+    takafujiState.lastProcessedLen = pa.length || (takafujiState.lastProcessedLen + 1);
 
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
@@ -1434,7 +1495,7 @@ cyoAdventure = function (a) {
     const outcome = resolveOutcome(ch);
     applyEffects(outcome.effects);
 
-    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => f.fields.answer === a);
+    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
     if (fbRow && outcome.feedback) fbRow.fields.answer_feedback = outcome.feedback;
 
     const nextQid       =   nextYuukiQuestionId(takafujiState.currentQid, choiceIdx);
@@ -1450,6 +1511,14 @@ cyoAdventure = function (a) {
     takafujiState.currentQid = nextQid;
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
 };
+
+if (typeof window !== "undefined") {
+    window.takafujiSyncCYOA = function () {
+        if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) {
+            cyoAdventure();
+        }
+    };
+}
 
 function resolveYuukiEnding(overall_results) {
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {return takafujiEndings[takafujiState.forcedEnding]}
@@ -1498,6 +1567,7 @@ const takafujiState = {
     Poise           : 0,
     flags           : {},
     nuked           : {},
+    lastProcessedLen: 0,
     currentQid      : "Q01",
     slot            : 0,
     forcedEnding    : null,
@@ -1600,7 +1670,7 @@ function zeroCandidate(candPk) {
     takafujiState.nuked[candPk] = true;
 
     for (const m of campaignTrail_temp.candidate_state_multiplier_json) {
-        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0.00001;
+        if (m.fields.candidate === candPk) m.fields.state_multiplier = 0;
     }
 
     if (Array.isArray(campaignTrail_temp.answer_score_global_json)) {
@@ -1808,10 +1878,16 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 }
 
 cyoAdventure = function (a) {
-    const ansObj = campaignTrail_temp.answers_json.find(x => x.pk === a);
+    const pa = Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers : [];
+    if (pa.length && takafujiState.lastProcessedLen >= pa.length) return;
+
+    const ansPk  = pa.length ? Number(pa[pa.length - 1]) : Number(a);
+    const ansObj = campaignTrail_temp.answers_json.find(x => Number(x.pk) === ansPk);
 
     const q = takafujiBank[takafujiState.currentQid];
     if (!q || !ansObj) return;
+
+    takafujiState.lastProcessedLen = pa.length || (takafujiState.lastProcessedLen + 1);
 
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
@@ -1819,7 +1895,7 @@ cyoAdventure = function (a) {
     const outcome = resolveOutcome(ch);
     applyEffects(outcome.effects);
 
-    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => f.fields.answer === a);
+    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
     if (fbRow && outcome.feedback) fbRow.fields.answer_feedback = outcome.feedback;
 
     const nextQid       =   nextSatsukiQuestionId(takafujiState.currentQid, choiceIdx);
@@ -1835,6 +1911,14 @@ cyoAdventure = function (a) {
     takafujiState.currentQid = nextQid;
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
 };
+
+if (typeof window !== "undefined") {
+    window.takafujiSyncCYOA = function () {
+        if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) {
+            cyoAdventure();
+        }
+    };
+}
 
 function resolveSatsukiEnding(overall_results) {
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) return takafujiEndings[takafujiState.forcedEnding];
