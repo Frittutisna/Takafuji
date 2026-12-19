@@ -29,7 +29,7 @@ campaignTrail_temp.election_json = [
         "pk": 20,
         "fields": {
             "year": 2016,
-            "display_year": "2010-Takafuji",
+            "display_year": "2010",
             "summary": "The 2010 Takafuji Academy Student Council Presidential Election pits entrenched political machines against administrative overhauls and grassroots revolts.\nThe winner holds executive authority over departmental allocations, club permits, vendor contracts, and student welfare policies for over 6,000 students.\nWith the incumbent Security-led administration heavily compromised in the wake of the Oosawa Scandal, the race has blown wide open:\n<ul>\n<li><strong>Oojima Yuuki</strong> must clear the 10% Primary threshold from scratch to save the CRC while surviving the fierce duopoly of the Big Three.</li>\n<li><strong>Shinonome Satsuki</strong> must maintain fiscal authority while carefully softening her cold, technocratic image to avoid alienating moderate voters.</li>\n</ul>",
             "image_url": "https://file.garden/agPr6wzKlhVH5W33/Election.png",
             "winning_electoral_vote_number": 301,
@@ -46,7 +46,7 @@ campaignTrail_temp.temp_election_list = [
         "id": 20,
         "year": 2016,
         "is_premium": 0,
-        "display_year": "2010-Takafuji"
+        "display_year": "2010"
     }
 ]
 
