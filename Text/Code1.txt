@@ -1,0 +1,235 @@
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 3,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 40,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+]
+
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 20,
+        "fields": {
+            "year": 2016,
+            "display_year": "2010-Takafuji",
+            "summary": "The 2010 election pits entrenched political machines against administrative overhauls and grassroots revolts.\nThe winner holds executive authority over departmental allocations, club permits, vendor contracts, and student welfare policies.\nWith the incumbent Security-led administration heavily compromised in the wake of the Oosawa Scandal, the race has blown wide open:\n<ul>\n<li><strong>Yuuki</strong> must build a viable grassroots movement from scratch to save the CRC while surviving the fierce duopoly of the Big Three\n<li><strong>Satsuki</strong> must maintain fiscal authority while carefully softening her cold, technocratic image to avoid alienating moderate voters\n<li><strong>Moheiji</strong> must master the art of machine politics and populist rhetoric to assuage fears surrounding the Club Reform Plan\n</ul>",
+            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Election.png",
+            "winning_electoral_vote_number": 270,
+            "advisor_url": "https://file.garden/agPr6wzKlhVH5W33/Advisor.png",
+            "recommended_reading": "<ul>\n<li><a href=https://www.chicagotribune.com/opinion/editorials/ct-edit-chicago-tribune-biden-endorsement-20200925-lnyxsb5qvrftnjjmj3rnzj33jy-story.html>Our Case For Joe Biden</a></li>\n<li><a href=https://nationalinterest.org/feature/case-trump-166808>The Case For Trump</a></li>\n<li><a href=https://www.npr.org/2020/11/18/935730100/how-biden-won-ramping-up-the-base-and-expanding-margins-in-the-suburbs>How Biden Won: Ramping Up The Base And Expanding Margins In The Suburbs</a></li>\n<li><a href=https://www.prospectmagazine.co.uk/politics/donald-trump-joe-biden-us-election-almost-win-votes-concede>Why Did Trump Almost Win?</a></li>\n<li><a href=https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election>No Evidence For Voter Fraud: A Guide To Statistical Claims About The 2020 Election</a></li>\n</ul>",
+            "has_visits": 1,
+            "no_electoral_majority_image": "../static/images/2012-no-majority.jpg"
+        }
+    }
+]
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 20,
+        "year": 2016,
+        "is_premium": 0,
+        "display_year": "2010-Takafuji"
+    }
+]
+
+campaignTrail_temp.credits = "@Frittutisna"
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1001,
+        "fields": {
+            "first_name": "Oojima",
+            "last_name": "Yuuki",
+            "election": 20,
+            "party": "Independent",
+            "state": "CRC",
+            "priority": 1,
+            "description": "An ordinary second-year student and member of the Culinary Research Club, Yuuki initially had zero interest in campus politics—preferring to spend his after-school hours tasting gourmet snacks and baking his signature Oojima Rolls alongside his closest friends. His peaceful life is completely shattered when Satsuki’s Club Reform Plan places the humble CRC at the top of the administrative chopping block. Thrust into the spotlight by his fiercely protective campaign manager, Chisato, Yuuki mounts a potentially-historic Independent run for Student Council President to save his club's home on campus. As an Independent candidate, his campaign may range from a desperate, single-issue defense of club life to a sweeping grassroots movement that challenges the academy's entrenched political machines. Grounded by his sincerity and unyielding integrity, Yuuki’s campaign may force the entire political establishment to answer to regular students. Before all of that, however, he must survive the chaotic free-for-all that is the Primary, needing 10% of the votes split between more than 100 candidates. If he manages to do so, he'll be the first Independent candidate in the runoff since 2003.",
+            "color_hex": "#d4882a",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Yuuki.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1002,
+        "fields": {
+            "first_name": "Shinonome",
+            "last_name": "Satsuki",
+            "election": 20,
+            "party": "Functional Groups",
+            "state": "Treasury",
+            "priority": 1,
+            "description": "The immaculate Head Treasurer and consensus front-runner in this election, Satsuki is widely respected for her brilliant mind, unwavering composure, and strict adherence to administrative law. She governs the student body through cold numerical data and fiscal discipline, making her flagship Club Reform Plan the central pillar of her presidential manifesto. Driven by a desire to guarantee long-term institutional stability, Satsuki’s platform seeks to enforce rigorous financial audits that will defund or outright dissolve non-performing, bloated, or non-essential student organizations. Her uncompromising technocracy expands into social policy with a controversial proposal to convert non-performing FinAid grants into interest-bearing student loans to eliminate budget leaks and enforce personal accountability. Beneath her formidable public exterior as the Queen of the Treasury, Satsuki must constantly navigate relentless press scrutiny from Asougi reporters, internal campaign friction, and deep personal turmoil surrounding her strained relationship with her half-sister, Hazuki.",
+            "color_hex": "#326496",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Satsuki.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1003,
+        "fields": {
+            "first_name": "Tatsumi",
+            "last_name": "Moheiji",
+            "election": 20,
+            "party": "Populist",
+            "state": "General Affairs",
+            "priority": 1,
+            "description": "Head of General Affairs and recognizable across campus by the eccentric, unmoving mask he wears at all times, Tatsumi Moheiji—derisively dubbed \"That Guy\" by rivals—is a master of populist appeal and political strategy. Positioned as a charismatic champion of the average student, Moheiji offers a warm, accessible alternative to Satsuki's cold corporate austerity. His platform focuses on expanding departmental logistics, securing broad budget increases, and guaranteeing protection for all student organizations facing administrative disbandment. To close the polling gap against her, he can win by harnessing his powerful populist rhetoric: tapping into widespread student discontent, building a passionate broad-tent coalition of endangered club officers, and giving a voice to those left behind by Treasury freezes. At the same time, his deep operational reach as a member of the Big Three gives him access to a full spectrum of campaign tactics—whether that means running a clean, overwhelming grassroots campaign in the quad or quietly deploying backroom deals, press maneuvers, and off-book political leverage to outsmart the opposition.",
+            "color_hex": "#c83232",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://file.garden/agPr6wzKlhVH5W33/Moheiji.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1004,
+        "fields": {
+            "first_name": "Shirakawa",
+            "last_name": "Ayame",
+            "election": 20,
+            "party": "Independent",
+            "state": "Katagiri Faction",
+            "priority": 1,
+            "description": "",
+            "color_hex": "#000000",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1005,
+        "fields": {
+            "first_name": "Other",
+            "last_name": "Independents",
+            "election": 20,
+            "party": "Independent",
+            "state": "Various",
+            "priority": 1,
+            "description": "",
+            "color_hex": "#808080",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    }
+]
+
+campaignTrail_temp.running_mate_json = []
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 20,
+        "candidates": [
+            1001,
+            1002,
+            1003,
+            1004,
+            1005
+        ]
+    }
+]
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 20,
+        "candidates": [
+            1001,
+            1002,
+            1003,
+            1004,
+            1005
+        ]
+    }
+]
+
+jet_data = {
+    "headerColor": "#006464",
+    "windowColor": "#006464",
+    "containerColor": "#FFFFFF",
+    "innerWindowColor": "#ffffff",
+    "bannerImageUrl": "",
+    "backgroundImageUrl": "https://file.garden/agPr6wzKlhVH5W33/Background.png",
+    "endingTextColor": "#000000",
+    "customQuote": "\"It's Oo-JI-ma, not Ooshima!\"—Ooshima Yuuki, whenever people mispronounce his name",
+    "gameTitle": "Takafuji Campaign Trail"
+}
+
+//#startcode
+
+
+corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white"><em>"It's Oo-JI-ma, not Ooshima!"—Ooshima Yuuki, whenever people mispronounce his name</em></font>\n            ';
+
+
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#006464";
+
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#006464";
+
+document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+
+$("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+
+$(".container")[0].style.backgroundColor = "#FFFFFF";
+
+document.getElementById("header").src = "";
+
+document.body.background = "https://file.garden/agPr6wzKlhVH5W33/Background.png";
+
+document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#ffffff!important;}</style>";
+
+//#endcode

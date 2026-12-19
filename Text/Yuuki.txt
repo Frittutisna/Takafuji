@@ -1,0 +1,1647 @@
+Q01. [Survey] You're walking through the cavernous campus halls when you're cornered by a persistent Asougi reporter.
+She thrusts a clipboard into your face, eager to get your thoughts for her latest campus-wide opinion poll.
+Do you want to take it?
+[ ] Sure, I guess I have a few minutes to spare
+(She beams and immediately starts running through her questionnaire)
+{Poll += 1, Optics -= 1}
+[ ] No, thanks. I'm not really interested in student politics
+(She completely ignores your refusal, blocks your path multiple times, then launches straight into her first question anyway)
+{Poll -= 1, Optics += 1}
+
+Q02. [Survey] The Oosawa Scandal has cast a massive shadow over President Mouri, especially with Oosawa explicitly testifying that she's acting under his direct orders.
+Despite his glaring failure to enact the sweeping structural reforms he promised in the immediate aftermath, he chose to sit tight and ride out the rest of his term.
+Given this complete lack of accountability, do you believe his legacy's permanently ruined and he should resign immediately?
+[ ] Absolutely. His tenure has been far too long to have zero tangible results to show for it, and he needs to step down right now
+(Her eyes light up with predatory glee, and she taps her pen enthusiastically against her clipboard as you speak.
+She aggressively checks off a box on her sheet, looking absolutely thrilled that you took her loaded framing and gave her the exact, blistering anti-establishment soundbite she's hoping to publish)
+{Poll += 1, Gov -= 1}
+[ ] He's deeply flawed, but demanding a resignation mere weeks before an election's just political theater
+(She pauses, her pen hovering over the clipboard in mild disappointment.
+While she eagerly jots down your criticism, her posture deflates slightly at your refusal to endorse a dramatic, immediate resignation.
+It's a pragmatic, neutral answer that denies her the chaotic, polarized narrative she desperately wants for her column)
+[ ] No. I want a proper investigation into the scandal, but one incident shouldn't nullify his achievements
+(She sighs loudly, rolling her eyes just enough for you to catch the sheer annoyance in her expression before grudgingly writing down your answer.
+Defending Mouri's administrative timing and advocating for institutional stability clearly wasn't the sensationalist headline she's trying to cook up)
+{Poll -= 1, Gov += 1, Optics += 1}
+
+Q03. [Survey] With President Mouri on his way out regardless of how his term concludes, who do you plan on voting for in the upcoming Student Council Presidential Election?
+Choose from the following options she gave you:
+[ ] The brilliant, beautiful, and diplomatic Head Treasurer, Shinonome Satsuki, said to be the best candidate we've seen in a decade
+(A massive, uncontainable smile breaks out across her face.
+She practically beams as she heavily circles Satsuki's name, making zero effort to hide her blatant favoritism for the Queen of the Treasury)
+{Poll += 1, Gov += 2, Optics += 1, CRC -= 1}
+[ ] Tatsumi Moheiji, General Affairs
+(Her expression immediately sours, her nose wrinkling in poorly concealed distaste.
+She shoots you a look of mild disgust and slowly jots down Moheiji's name, glaring at you like she can't fathom the psychological gymnastics required for anyone to actually cast a ballot for That Guy)
+{Poll -= 1, Gov += 1, CRC -= 2}
+[ ] One of the Independent candidates
+(She almost drops her pen.
+She takes a few seconds to gather herself, freezes in place, then blinks in absolute disbelief.
+She stares emptily at you, as if you left a baby in a hot car)
+{Poll -= 1, Gov -= 2, Optics -= 1, CRC += 3}
+[ ] I'm still undecided
+(She lets out a highly exaggerated, disappointed sigh and furiously scribbles down Undecided with a sharp, dismissive flick of her wrist.
+She glares at you as though you're wasting her time by lacking the political awareness to already be completely sold on Satsuki's campaign)
+{Poll -= 1}
+
+Q04. [Isara] After surviving that exhaustive interrogation, you resume your walk down the hall, only to be stopped by raised voices around the corner.
+A group of track students has backed a quiet, timid girl into a locker, mocking her distinct FinAid badge, and kicking her bag like a football.
+What do you do?
+[ ] Step in directly to break it up. This is as clear a case of bullying and classism as it gets, and I can't just stand by
+(You step between the bullies and the girl, pulling her behind you.
+Stunned by your blunt interference, the group hurls a few vague threats before scoffing and walking away.
+As you help her pick up her scattered books, she introduces herself as Aomi Isara.
+She gives you a deep thank-you bow before quickly heading off, clearly unaccustomed to anyone standing up for a FinAid student)
+{FinAid -= 2, Gov -= 2, Poise += 1}
+[ ] Raise your voice and threaten to call Security if they don't break it up immediately
+(At the mention of a Security report, the bullies pause.
+Not wanting a mark on their records during election season, they huff and disperse.
+Isara gives you a polite, silent bow of gratitude before gathering her belongings and leaving.
+It’s a clean resolution, though it opens your eyes to Takafuji's underbelly, and you don't like what you see)
+{FinAid -= 1, Gov += 1}
+[ ] Keep walking and mind your own business
+(You duck your head and walk past, telling yourself it's not your fight.
+Behind you, the thud of her bag crashing to the floor and the cruel laughter echoing down the hallway stings.
+You saved yourself from trouble today, but a lingering sense of guilt stays with you)
+{FinAid += 3, Gov += 2}
+
+Q05. [Manifesto] Satsuki has just dropped a bombshell by releasing her election manifesto early.
+Her flagship proposal is the Club Reform Plan: a brutal, numbers-driven audit designed to outright disband unproductive groups.
+With the CRC listed top-line on the chopping block, panic erupts in the club room.
+Some members suggest backing Tatsumi Moheiji from General Affairs as the lesser of two evils to save the club.
+How do you respond to this crisis?
+[ ] We can't trust a shady character like Moheiji to save us, but we also can't just sit back and let Satsuki destroy our everyday lives. We need another option
+(Chisato and Hazuki nod in firm agreement.
+Relying on Moheiji’s backroom dealings would be a disaster waiting to happen, but Satsuki's numbers-driven approach leaves zero room for compromise.
+The club's doomed unless you can find a champion to stop her platform outright)
+{CRC += 2, Gov -= 1, Clubs -= 1}
+[ ] If Moheiji's the only established candidate who can stop her, maybe we don't have a choice. We should reach out to his camp
+(Chisato immediately shoots this down, her expression souring.
+Moheiji gives everyone the creeps, and aligning with General Affairs is a non-starter for club morale.
+You'll need to find another way)
+{CRC -= 1, Gov += 3}
+[ ] We need to stay calm and look at our options. Maybe we can present our achievements and prove our value to the Treasury before she takes power?
+(A naive approach.
+Satsuki’s reform isn't a mere policy suggestion—it's an ideological purge of budget drags.
+Attempting to negotiate with her spreadsheets will only fast-track your club's disbandment)
+{CRC -= 2, Econ += 1, Optics += 1}
+
+Q06. [Manifesto] With Moheiji rejected and Satsuki practically signing your death warrant, the room falls into a tense silence.
+Suddenly, Chisato and Hazuki pitch a radical alternative:
+Instead of combing through a sea of hopeless Independents, why don't you run for Student Council President yourself?
+Paper ballots are quickly distributed across the table for the CRC internal primary.
+Who gets your vote?
+[ ] I'll vote for myself. If we're going to challenge the Treasury, we need absolute confidence in our leadership, and I'm ready to take that responsibility
+(The slips are gathered, mixed, and unfolded one by one in heavy silence.
+As Non-chan counts the votes, it becomes clear that everyone else in the room had already made up their mind before the pens even touched paper.
+The CRC stands 100% united behind you)
+{Poise += 2, CRC += 2, Gov -= 1}
+[ ] I'll vote for Chisato. Her passion for keeping this club alive is stronger than anyone else's, making her the true heart of this fight
+(As the folded slips are opened and read aloud, your vote for Chisato stands out as the lone exception.
+The rest of the box is a clean sweep for you.
+Chisato blushes, giving you a warm, appreciative look, but firmly insists that your leadership is the only way forward.
+Ready or not, you're now the face of the ticket)
+{Poise -= 1, CRC += 3, Optics -= 1}
+[ ] I'll vote for Mifuyu. She's level-headed, highly organized, and exactly the kind of steadying presence we need against Satsuki's machine
+(You drop your vote in the box, but as the tally is read, every single other slip bears your name.
+Mifuyu offers a gentle, reassuring smile, quietly making it clear that she's far more effective backing you up from behind the scenes.
+Ready or not, you're now the face of the ticket)
+{Poise -= 1, CRC += 4, Optics += 1}
+
+Q07. [Primary] Now that it's official, the CRC room has geared up into Election HQ mode.
+You need at least 10% of the 6,000-student vote to make the runoff,
+but your campaign won't even get off the ground without a definitive manifesto.
+What will be the main priority of your campaign?
+[ ] Focus exclusively on opposing Satsuki's Club Reform Plan, positioning our campaign as the ultimate shield for all endangered clubs
+(Chisato nods approvingly—protecting the club was the whole point of running, after all.
+However, it feels purely reactive.
+Merely promising to preserve the status quo fails to win over neutral voters who don't care about club activities.
+As you ponder how to broaden your message, a sharp knock at the door cuts the discussion short)
+{CRC += 2, Clubs -= 2, Optics -= 1, Poise -= 1}
+[ ] Out-promise the opposition: pledge not just to save the club budget, but to actively double funding for all student organizations
+(Hazuki lets out a nervous chuckle while Chisato looks at you with wide eyes.
+It’s an aggressive crowd-pleaser that will hook every fringe club on campus, but Satsuki will tear the math to shreds the moment you step onto a debate stage.
+Before you can debate how to fund it, a heavy knock at the club room door catches everyone off guard)
+{CRC -= 1, Clubs -= 4, Econ -= 4, Poise += 1}
+[ ] Make anti-discrimination reform your cornerstone, pledging to dismantle the systemic classism faced by FinAid students
+(Images of Isara’s daily struggles flash through your mind.
+It’s a principled, radical stance that will electrify the long-ignored FinAid faction on campus.
+However, calling out systemic classism puts a target on your back, making the primary even more of an uphill battle.
+Before anyone in the room can debate the risks, a firm knock at the door silences the room)
+{CRC -= 2, FinAid -= 3, Econ -= 1, Gov -= 1}
+
+Q08. [Primary] President Mouri steps into the room to offer a proposition.
+Damaged by the Oosawa Scandal, Security can't field its own candidate.
+Rather than surrendering power to Treasury or General Affairs, Mouri wants to back your campaign behind the scenes.
+His department can provide crucial logistical advice and campaign infrastructure—a massive advantage for a campaign with little election know-how.
+Do you accept his deal?
+[ ] Accept without hesitation. We need every scrap of leverage we can get, even if it means hitching our wagon to Mouri's machine
+(Mouri smiles, satisfied that you understand the reality of Takafuji politics.
+His organizational machine immediately goes to work for you, giving your polling a massive early boost.
+However, Chisato gives you a sour look—by surrendering total leverage this early, you risk becoming little more than a puppet for Security)
+{Route = A, CRC -= 2, Gov += 5, Poll += 2}
+[ ] Agree to a temporary alliance, but make it clear that he plays by our rules, not the other way around
+(You set firm boundaries: you'll accept their backend advice and campaign know-how tentatively.
+Mouri accepts your terms with an amused nod.
+This gives you the vital operational support needed to clear the 10% primary threshold while keeping your independence intact for now)
+{Route = B, CRC += 1, Gov += 1, Poll += 1}
+[ ] Politely decline. We're running to save our club, not to serve as someone else's puppet
+(Mouri looks mildly surprised, bowing politely before taking his leave.
+Chisato beams with pride at your integrity, but the stark reality hits:
+Stripped of Security’s ground game, crossing that 10% threshold becomes a brutal uphill climb)
+{Route = C, CRC += 3, Gov -= 3, Optics -= 1}
+
+Q09A. [Primary] Mouri calls you to the Security office to outline your campaign’s primary directives.
+Instead of asking for your input, he hands you a pre-printed, bound manifesto titled Contract with Takafuji.
+His plan is aggressive: Security guards in plainclothes will actively canvas high-traffic halls,
+distributing said manifesto on Security's budget, and collect voter pledges with precise, military efficiency.
+It guarantees you’ll clear the primary threshold, but it treats your peers like a population to be managed rather than voters to be won over.
+How do you execute his mandatory directives?
+[ ] Follow Mouri's manual to the letter, instructing your core team to adopt Security's aggressive, regimented canvassing tactics
+(Mouri smiles warmly, commending your political discipline.
+Security's well-oiled machine goes into overdrive across campus, locking down a massive voting floor and guaranteeing early polling numbers.
+However, the CRC feels completely alienated by the heavy-handed, militarized optics, and regular students begin viewing your campaign as just an arm of Security)
+{Mouri += 3, Poise += 1, Poll += 2, CRC -= 3, Clubs += 2, Gov += 2, Budget = 3}
+[ ] Soften the approach on the ground: let Security handle the logistics, but instruct your volunteers to maintain a warm, human touch when talking to students
+(You nod along in the meeting, but quietly tell Chisato and the team to run the personal outreach their way.
+Mouri notices the slight dip in cold efficiency, but he respects that your approachable style makes Security's messaging far easier for average voters to swallow.
+It strikes a pragmatic balance that preserves your team's soul while reaping the benefits of Security's backing)
+{Mouri += 1, Poise += 1, Poll += 1, CRC += 1, Clubs -= 1, Optics -= 1, Budget = 3}
+[ ] Push back on Mouri's plan: demand that Security guards stay out of the CRC room and leave student-to-student canvassing strictly to your team
+(Mouri raises an eyebrow at your sudden assertion of independence.
+He reluctantly grants your request to keep uniformed or undercover personnel out of your core operations, but his tone turns icy.
+He reminds you that puppets who pull on their own strings tend to end up tangled.
+You preserve your club's integrity for now, but you've sown early seeds of distrust with your backer)
+{Mouri -= 2, CRC += 3, Poise += 1, Gov -= 1, Budget = 2}
+
+Q09B. [Primary] Mouri has called a private strategy meeting to discuss your ground game.
+Despite your early momentum, he warns that casual supporters are notoriously unreliable on Election Day, even more so in the primary.
+His solution? Distributing formal, signed loyalty pledges to potential voters and campaign volunteers to lock in hard votes.
+He argues that in a race against the Treasury's well-oiled machine, blood-oath metrics are the only numbers that matter.
+Do you go ahead with this aggressive strategy?
+[ ] Yes. We need to know exactly who's with us. Distribute the pledges exactly as Mouri instructed, and make sure our core volunteers sign them first
+(Mouri smiles, pleased that you're finally learning how Takafuji politics truly work.
+Security’s ground game goes into overdrive, aggressively canvassing and successfully locking in your primary base.
+However, rumors of your campaign demanding blood oaths begin to leak.
+You’ve successfully secured your floor, but your heavy-handed tactics have undoubtedly lowered your ceiling in the runoff)
+{Mouri += 2, Poise += 1, Poll -= 1, Clubs += 2, Gov += 2}
+[ ] We'll collect signatures, but we're rebranding this. Think '92 Perot: we're asking the grassroots to sign a petition proving they want us in this fight
+(Mouri raises an eyebrow at the historical comparison, but he accepts the compromise.
+Adopting Perot’s tactic transforms a creepy loyalty oath into an energized, grassroots Save the Clubs petition drive.
+You secure the hard data Mouri demands while mostly avoiding the authoritarian optics.
+It's a masterful stroke of retail politics)
+{Mouri += 1, Poise += 1, Poll += 1, Optics -= 1}
+[ ] Absolutely not. This is a student election, not a mob initiation. Forcing our peers and volunteers to sign pledges is incredibly alienating, and I won't do it
+(Mouri’s expression immediately darkens, the polite veneer of his smile vanishing.
+He expects his political counsel to be heeded, and your flat refusal to play ball breeds immediate, palpable distrust.
+Chisato breathes a sigh of relief at your integrity, and you avoid a potential campus scandal.
+However, you have damaged your alliance with Security.
+If you keep openly defying Mouri, he won't hesitate to pull his support and leave you out to dry)
+{Mouri -= 2, Poise -= 1, Gov -= 1}
+
+Q09-2B. [Primary] Mouri also recommended that you bring someone along to collect signatures—preferably a girl, to balance out your image.
+Who do you bring?
+[ ] He's not a girl, but why not bring Oboro around?
+(Oboro's unrequited homoerotic energy towards you hits like absolute gold with the Doujin Club—or rather, the Fujoshi Nest of Sin.
+They practically swarm the two of you to buy into the subtext, handing over an overwhelming pile of signatures.
+Elsewhere on campus, his upbeat nature brings out plenty of friendly smiles, though his overall effectiveness with standard voters remains fairly middling)
+{Clubs -= 1, Optics -= 2, Poll += 1}
+[ ] Michiru
+(She stammers, avoids eye contact, and fidgets nervously the entire time.
+Her overwhelming shyness makes passersby uncomfortable, and you end up doing almost all the talking yourself.
+While her harmless demeanor doesn't actively hurt your reputation, she brings in next to no signatures, making the petition drive a massive drag on your time)
+{Clubs += 1, Poll -= 2}
+[ ] Non-chan
+(Non-chan uses her bizarre skills, eccentric charisma, and wild intellect to charm students into signing before they even realize what's happening.
+She works the crowd effortlessly—and somehow manages to walk away with three separate marriage proposals in the process.
+You secure a massive mountain of petition signatures and a huge boost to your campaign's momentum)
+{Clubs -= 3, Poll += 3}
+[ ] One of the monkeys
+(Against your better judgment, Kii and Ai insist on coming together as a duo.
+True to form, their smug arrogance and cocky grandstanding immediately irritate almost every student you approach.
+What should have been an inspiring grassroots petition drive devolves into an embarrassing spectacle, leaving you with very few signatures and a minor PR headache)
+{Clubs += 2, Poll -= 3}
+
+Q09C. [Primary] With Mouri politely shown the door, the stark reality of running a true Independent campaign hits immediately.
+Entering the primary ballot's easy enough—alongside at least a hundred other optimistic nobodies whose posters stretch across the courtyard walls.
+The real nightmare is visibility: without Security’s allocated bulletin space or promotional equipment, your face is buried in a sea of joke candidates.
+How do you carve out an actual presence before the primary vote?
+[ ] Take to the central courtyard on Non-chan's newly-built soapbox, delivering raw, unamplified speeches to passing crowds
+(It's an exhausting, awkward blitz.
+You take endless dismissive glares and snickers from students walking past the sea of posters, but sheer persistence pays off.
+Your blunt, megaphone-free delivery pulls in a curious crowd of regular students who respect you putting yourself out there without a glossy PR team)
+{Poise += 2, Poll += 2, Gov -= 2, Optics -= 1, CRC += 1}
+[ ] Focus entirely on the Arts and Hobbies Wing, rallying the fringe clubs to hand-craft hyper-visible custom banners
+(You hit the anime, gaming, and obscure hobby rooms.
+The students inside are thrilled to see an Independent who isn't trying to regulate their space.
+They lend you high-grade art supplies and help erect massive, hand-painted banners that completely tower over the standard primary posters)
+{Clubs -= 3, Gov -= 1, CRC += 2, Poll += 1}
+[ ] Hand-deliver flyers directly outside the FinAid office, appealing to students completely ignored by the mainstream posters
+(Standing outside the FinAid wing draws immediate, heavy glares from passing Security guards.
+However, FinAid students—unused to candidates seeking their support—quietly take your hand-printed flyers.
+It puts you on Security’s radar, but it establishes your campaign as a genuine voice for the marginalized)
+{FinAid -= 3, Gov -= 2, Poll -= 1}
+
+Q10A. [Primary] As you step out of the campus gate to pick up curry ingredients for the CRC,
+Michiru quietly steps out from behind a pillar and falls into lockstep right beside you.
+When you ask why she's following you to the grocery store, she plain-facedly pulls a signed order slip from her blazer bearing Mouri’s official seal:
+Close Protection and Operations Monitoring Detail.
+Mouri didn't just fund your campaign—he assigned Michiru as your bodyguard to ensure both your safety and your loyalty.
+How do you handle your newly assigned handler on the walk to the store?
+[ ] Treat her like a friend: buy her warm milk from a vending machine and try to engage her in casual conversation
+(Michiru blinks in mild surprise as you hand her the milk.
+While her expression remains largely unreadable, her posture visibly relaxes ever so slightly as you walk through the aisles together.
+She remains tightly bound to her Security orders, but treating her like a human being rather than a watchdog creates a subtle, genuine crack in her stoic facade)
+{CRC += 1, Poise += 1, Optics -= 1}
+[ ] Keep it strictly professional: ignore her presence as much as possible, buy the groceries, and head straight back to HQ
+(You treat her as an invisible shadow, focusing entirely on picking out curry roux and paying at the register.
+Michiru follows two paces behind in utter silence, executing her surveillance duty with mechanical precision.
+You avoid any awkward friction or compromised boundaries, but the cold reality of Security's leash feels heavier than ever)
+{Poise -= 1, Gov += 1}
+[ ] Try to gently quiz her about Security's inner workings
+(You ask her about her daily routine in Security and what Mouri's actually afraid of.
+Michiru clams up instantly, her eyes darting around nervously before she softly mutters something you can't quite hear.
+She doesn't betray Mouri, but her tense reaction confirms that Security's hiding something massive beneath the surface)
+{Gov -= 1}
+
+Q10BC. [Black] Ever since you announced your candidacy, a faint, persistent unease has lingered whenever you're out in public—a nagging feeling that someone's trailing your every move.
+While stepping out to the nearby grocery store to pick up ingredients for dinner, that exact sensation returns.
+You catch a subtle shadow out of the corner of your eye; what do you do?
+[ ] Turn around immediately and confront whoever's trailing you
+(You whip around to face your shadow, only to find Michiru staring blankly back at you.
+Without a trace of embarrassment or hesitation, she plainly admits to following you.
+When you ask her why, she simply cocks her head and states that she honestly doesn't know either.
+It's an awkwardly blunt response, but clearing up who was behind you lifts a heavy weight off your shoulders)
+{Route = D}
+[ ] Ignore the feeling, buy the curry ingredients, and head straight back to HQ
+(You decide not to risk making a scene and press forward, focusing entirely on getting the curry supplies back to the club.
+As the distant footsteps fade into the background, you can't help but wonder who was behind you and what could have happened if you had just turned around)
+{CRC -= 1}
+
+Q11. [Primary] Election rumors have been swirling in your class, but most of your classmates have only heard about your campaign in passing.
+During homeroom, the teacher gives you the floor to formally introduce your candidacy and pitch your platform.
+This is a golden opportunity to lock down your home turf before the primary voting begins.
+How do you address your classmates?
+[ ] I'll explain that Satsuki's reform threatens to disband the CRC. I know this battle sounds stupid, but it matters to us. I'll ask anyone not yet firm on their vote to support us
+(There's a moment of stunned silence, followed by a ripple of amused chuckles.
+It certainly isn’t the most presidential speech in Takafuji history, but your blunt honesty is incredibly disarming.
+By openly admitting your selfish, seemingly trivial motives, you successfully capture the apathy vote.
+The students who didn't care about the election or were planning to throw their ballots away have now decided to back the guy trying to save his snack club.
+It's a mild, but crucial success)
+{Poise += 2, Poll += 2, Clubs -= 2, Optics -= 2}
+[ ] I'll deliver a highly polished, aggressive critique of Satsuki's Club Reform Plan, painting the Treasury as a ruthless machine that wants to strip the joy out of Takafuji Academy
+(You deliver the speech flawlessly, but the reaction from your classmates is tepid.
+While a few politically engaged students nod in agreement, the aggressive, hyper-partisan rhetoric feels out of place for a morning homeroom announcement.
+Your classmates have known you for over a year; suddenly sounding like a seasoned political operative makes you seem inauthentic and scripted.
+You secure a few votes, but leave the majority feeling alienated)
+{Poise -= 1, Poll -= 1, Clubs += 1, Optics += 2}
+[ ] I will make a passionate, emotional plea about school tradition, promising to drastically increase the budget for all student organizations so everyone can achieve their dreams
+(You swing for the fences, but the pitch lands completely flat.
+Over-promising massive budget increases to a room full of teenagers who know the school's financial situation just makes you look naive.
+The class gives you a round of polite, obligatory applause as Satsuki's supporters in the back of the room quietly snicker at your lack of economic realism.
+You've blown a major opportunity to secure your home base)
+{Poise -= 2, Poll -= 2, Clubs -= 1, Econ -= 2}
+
+Q12. [Primary] You're walking across the courtyard when you're ambushed by the exact same Asougi reporter who interrogated you earlier.
+Except... she's now a boy?
+Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all presidential candidates.
+To make matters worse, they kick off the interview by introducing you as Candidate Ooshima.
+How do you handle this?
+[ ] This is ridiculous. I'm not dealing with Asougi's tabloid journalism or whoever you are. No comment
+(You brush past, leaving them sputtering in indignation.
+They respond exactly as you'd expect: by publishing a scathing hit piece painting your campaign as arrogant, hostile, and entirely opaque.
+It's a highly visible black mark in the campus paper right before the primary, and your polling momentum takes a noticeable hit as a result)
+{Poll -= 3, Poise -= 1}
+[ ] I'll ignore the butchered name and get straight to our key issue: Opposing Satsuki's Club Reform Plan and acting as a shield for all endangered clubs
+(You swallow your pride and stick to the script.
+The reporter nods, jotting down your answer with surprising accuracy.
+It’s a disciplined response that successfully reinforces your core message to the student body.
+They still print your name as Ooshima in the final article, which dampens your overall brand recognition, but your policy stance lands exactly where it needs to)
+{Poll += 1, Poise += 1, Optics += 1}
+[ ] It's Oo-JI-ma. I need to firmly correct them and make absolutely sure they get my name right before we discuss any actual policy
+(You spend your brief window of time aggressively correcting their pronunciation.
+The reporter sighs loudly, rolling their eyes as they dismissively jot down your correction.
+The next morning, Asougi profiles you as a completely unserious candidate whose key issue is pedantic name pronunciation.
+It's a humiliating, self-inflicted gaffe that makes your campaign look like a complete joke to undecided voters)
+{Poll -= 2, Poise -= 2, Optics -= 2}
+
+Q13A. [Primary] While discussing how to staff your primary festival booth and distribute flyers,
+two uniformed members from Security enter the CRC room carrying heavy equipment crates.
+They politely inform you that per Mouri's directive, Security has assigned a full,
+six-person administrative detail to handle your campaign logistics, printing, and booth operations.
+You don't need to beg fringe clubs for help—Security's staff will handle everything with military precision.
+How do you deploy Security's assigned personnel?
+[ ] Let Security run the booth and ground operations entirely, taking advantage of their professional efficiency
+(Security's staff transforms your campaign presence into a flawless, corporate-style operation.
+Flyers are distributed with pinpoint precision, and your booth looks just as organized as Satsuki's or Moheiji's.
+However, seeing uniformed officers running a grassroots campaign alienates the fringe clubs and makes your campaign look like an official arm of Security)
+{CRC += 1, Poise += 1, Poll += 1, Clubs += 2, Gov += 2, Optics += 1}
+[ ] Put Security staff strictly on backend logistics (printing, heavy lifting) while CRC members man the front booth
+(A smart operational compromise.
+Security handles the exhausting labor behind the scenes—loading crates, printing thousands of high-grade flyers, and handling permits
+—while Chisato and the club members act as the public face of the campaign.
+You gain all the logistical perks without the intimidating police optics)
+{CRC += 3, Poise += 1, Poll += 2, Clubs -= 1}
+[ ] Invite the fringe clubs to share the booth anyway, placing them alongside Security's detail
+(An awkward, chaotic collision of cultures.
+Having stiff, stoic Security guards standing shoulder-to-shoulder with energetic otaku selling custom figures makes your booth the weirdest spectacle at the festival.
+Asougi runs a hilarious article mocking your militarized fan club, but the sheer absurdity draws a massive, curious crowd)
+{CRC += 2, Clubs -= 2, Optics -= 2, Poll += 2}
+
+Q13BCD. [Primary] To get this campaign off the ground, you need a dedicated Supporters' Association to handle the grueling grassroots labor.
+You've reached out to your friends over at the Garage Kit and Doujin clubs to lead the charge.
+They are willing to mobilize their members, but they have a counter-offer:
+In exchange for their labor, they want permission to sell their club goods directly from your primary festival booth.
+How do you respond?
+[ ] Absolutely. If giving up a little booth space gets us a loyal, hardworking coalition, it's a trade I'm more than happy to make
+(This is exactly what you need to survive this primary.
+By warmly embracing their terms, you've just secured a highly organized, deeply motivated grassroots army.
+These clubs are used to long hours, tight deadlines, and complex event logistics; they quickly transform your campaign's ground game into a well-oiled machine.
+It's a perfect, mutually beneficial alliance that gives your momentum a massive bump)
+{CRC += 3, Clubs -= 2, Poise += 1, Poll += 2}
+[ ] I'll agree, but campaign material must be front and center. I won't let our booth turn into a mini-Comiket
+(It's a reasonable compromise, but you've definitely dampened their enthusiasm.
+You secure the baseline manpower you need for the festival, but you miss out on the explosive, dedicated grassroots energy that a full, unrestricted alliance would have provided)
+{CRC += 1, Clubs += 1, Poll += 1}
+[ ] I appreciate the help, but turning our booth into a storefront for hentai and gundam makes us look like a complete joke to mainstream voters
+(A massive tactical error.
+While you preserve the professional optics of your booth, you've just alienated the most reliable source of grassroots labor you had available.
+Without them running your Supporters' Association, your campaign struggles to distribute flyers, paint banners, or even man the booth.
+Your campaign effectively stalls out just as the primary heats up)
+{CRC -= 3, Clubs += 2, Poll -= 3}
+
+Q14A. [Primary] Mouri’s office quietly transfers a generous 70,000 yen discretionary allocation directly into your campaign ledger—no questions asked, no repayment required.
+While the other Independent candidates are desperately holding bake sales or emptying their personal wallets to print basic flyers, your campaign budget is entirely flush.
+However, Mifuyu warns you that sitting on a pile of untraceable Security funds during an election season is a double-edged sword:
+If you spend it recklessly, Asougi’s investigative auditors will start sniffing around your accounting.
+How do you allocate Mouri’s financial backing for the primary push?
+[ ] Blitz the campus: spend the entire budget on high-end professional banners, glossy pamphlets, and digital display rentals
+(Your campaign materials completely dwarf every other non-Big Three candidate in the primary quad.
+The high-production polish gives your campaign an unmistakable aura of power and legitimacy, driving your general polling numbers through the roof.
+However, Asougi journalists immediately run an op-ed questioning how a scrappy snack club managed to afford professional corporate-grade PR overnight)
+{Poise += 1, Poll += 2, Clubs -= 2, Optics += 2, Budget = 4}
+[ ] Keep spending modest and retain the excess funds in reserve to avoid drawing Asougi's media scrutiny
+(You buy standard paper, basic sound equipment, and modest banners, keeping your visible expenditures looking like a typical student effort.
+You successfully avoid triggering Asougi’s financial auditors, preserving a clean public image.
+However, Mouri’s inner circle expresses mild annoyance that you aren't fully utilizing the operational edge his money was meant to buy)
+{Poll += 1, Mouri -= 1, Poise += 1, Optics += 1, Budget = 3}
+[ ] Quietly reallocate a chunk of the funds into the CRC’s general club budget to cover supplies and snacks
+(You cover basic flyer printing and surreptitiously channel the remaining balance into restocking the CRC's snack inventory and buying clubroom upgrades.
+The club members are absolutely thrilled, and morale in HQ reaches an all-time high.
+However, playing fast and loose with Security's money leaves a dangerous paper trail in Mifuyu’s accounting ledger)
+{CRC += 4, Mouri -= 2, Gov += 1, Budget = 2}
+
+Q14BCD. [Primary] Mifuyu sat you down on the state of the campaign coffers, and the math is sobering.
+To print flyers, hire basic sound equipment, and maintain a presence across campus, you need a bare minimum of 30,000 yen—and 50,000 yen if you want to operate with a safe safety margin.
+How do you raise the required funds?
+[ ] Pass the hat to the CRC members, covering the 30,000 yen directly out of your own pockets
+(You all empty your wallets onto the club table.
+Between spare allowance and part-time pay, you manage to scrape together the bare minimum.
+However, the financial drain hits hard, and the total lack of discretionary spending severely limits your campaign's ability to pull off any major marketing stunts or unexpected expenditures.
+You survive the financial milestone, but the team's morale and budget flexibility take a noticeable hit)
+{CRC -= 4, Budget = 1}
+[ ] Skip classes to bake and sell Non-chan's favorite Oojima Rolls at the Primary Day booth
+(It's a grueling, exhausting gamble.
+You skip several classes to bake batch after batch of gourmet roll cakes.
+Taking you off the campaign trail at a critical moment is a risky move, but the results are legendary: 50,000 yen in pure profit.
+You cover the financial gap entirely without spending a dime of personal cash, and introducing the Oojima Roll to the world gives your campaign an unexpected, highly organic PR victory)
+{CRC += 3, Poll += 1, Optics -= 2, Budget = 2}
+[ ] Ask Hazuki for a personal loan
+(Hazuki's deeply hesitant at first, reminding you that faculty members are strictly forbidden from directly intervening in student elections.
+However, after carefully reviewing election bylaws, she notes that a personal, zero-interest loan to a student isn't explicitly banned.
+She provides 30,000 yen on the condition that it's repaid after the election.
+It meets your bare minimum financial requirement and keeps the campaign afloat, but rumor of a teacher-funded campaign quickly leaks, drawing unwanted scrutiny and criticism from Asougi editorial columns)
+{Poll -= 2, CRC -= 1, Budget = 1}
+[Route = B] Request backdoor emergency funding from Security
+[Mouri >= 1]: (Mouri quietly approves an allocation from Security’s discretionary budget.
+Overnight, 50,000 yen in pristine equipment, professional printing supplies, and campaign material arrives at your HQ.
+Financial worries vanish completely, allowing your campaign to run a flawless primary push.
+However, you're now completely indebted to Mouri’s political machine)
+{Route = A, Budget = 3, Gov += 5, Poll += 2}
+[Mouri < 1]: (The moment Security attempts to transfer funds into your campaign's accounting ledger, Asougi auditors catch the paper trail.
+To protect his own skin, Mouri immediately cancels the transfer, denies all involvement, and quietly severs his department's backing.
+Left with zero official support, no extra funding, and a fresh scandal to boot, your campaign's all but doomed)
+{Route = C, Budget = 0, Poll -= 3}
+
+Q15. [Primary] It's finally Primary Day, and the Main Hall is overflowing with thousands of Takafuji students.
+The Election Committee has set up a stage where willing candidates can make one last-minute campaign speech to sway undecided voters.
+You join the queue to secure your slot, but in the frantic rush to the podium, you accidentally grab the wrong envelope from Mifuyu's desk.
+How do you handle your time at the microphone?
+[ ] Rely on your memory and attempt to recite Mifuyu’s original draft off the top of your head
+(You set the wrong papers aside and close your eyes, desperately trying to reconstruct Mifuyu's carefully calculated policy points from memory.
+Unfortunately, public speaking under pressure isn't your strong suit.
+You stumble over complex budget figures, mix up key reform bullet points, and pause awkwardly between sentences while trying to recall her exact phrasing.
+While the crowd appreciates that you aren't reading off a piece of paper,
+the delivery comes across as unpolished, hesitant, and ill-prepared at the exact moment you needed to show absolute presidential authority)
+{Poise -= 2, Poll -= 2, Optics -= 1}
+[ ] Read the text in the envelope out loud—whatever it happens to be
+(Unbeknownst to you, the paper inside isn't a speech at all: it is a deeply personal, raw, and poetically anguished love letter written by Mifuyu.
+With no time to filter the text, you begin reading.
+The vulnerable, heartfelt imagery somehow pulls heartstrings from the crowd, misinterpreting the romantic prose as a profound, revolutionary metaphor.
+It ends in a roaring, standing ovation, accidentally turning a complete administrative blunder into the most talked-about emotional highlight of the entire primary)
+{Poise += 2, Poll += 3, Optics -= 2}
+[ ] Set the folder aside and wing the entire speech on the fly
+[Poise >= 3]: (Adrenaline kicks in and you deliver an absolute masterclass in charismatic retail politics.
+You speak directly from the heart about what the academy means to regular students, cracking sharp, organic jokes at the Treasury's expense and laying out your vision with undeniable passion.
+A flash poll amongst those who watched the speeches reveals you won a plurality—
+helped in no small part by Satsuki fumbling her address with a glance at the giant clock to time her remarks down to the second.
+The hall erupts in spontaneous applause, drastically boosting your standing among fence-sitters)
+{Poise += 3, Poll += 4, Clubs -= 2, Optics -= 1}
+[Poise 0..2]: (You manage to stay grounded, delivering a solid, straightforward speech about saving the clubs and standing up for student life.
+It lacks the polish of a rehearsed address and has a few minor awkward pauses, but your authenticity shines through.
+The crowd responds with warm, respectable applause, keeping your primary momentum steady)
+{Poise += 1, Poll += 1, Clubs -= 1}
+[Poise < 0]: (Without a script, your mind goes blank.
+You launch into an incomprehensible rant—weaving wildly from club anecdotes to lunch prices to dress codes—before attempting to insist it was all one brilliant, interconnected strategy.
+The audience grows restless, whispering among themselves as you wrap up early to spare yourself further embarrassment.
+It is a costly gaffe that halts your momentum at the 11th hour)
+{Poise -= 3, Poll -= 4, Optics -= 2}
+
+Q16. [Primary, ExitPoll >= 5] As soon as the clock reads 8 PM, a loud, demanding knock echoes through the club room.
+Opening it reveals the same Asougi reporter you've been dealing with, carrying a camera, a tripod, and the works.
+Love them or hate them, their presence here is a huge sign:
+Asougi only sends broadcast crews to candidates who passed the 5% exit-poll threshold, thus having a real shot at the runoff.
+They want to film your campaign's live reaction as the official results are announced.
+Do you let the broadcast crew inside to record this potentially momentous night?
+[ ] Open the doors wide. As much as I dislike Asougi, the gravity of this night deserves the spotlight
+(You step aside and invite the crew into the cramped CRC room.
+They immediately scramble for angles as your team tries to look natural.
+Having live cameras in the room cranks the tension to an absolute maximum, but it gives your campaign unmatched, real-time exposure across campus media.
+If you pull this off, the optics of a scrappy underdog reaction will be gold for your runoff momentum—assuming, of course, you actually made the cut)
+{Poll += 2, CRC -= 1}
+[ ] Bar the door. They'll ruin the atmosphere and turn a private moment into a media circus
+(You politely but firmly shut the door in their faces, ignoring the reporter's offended huffs outside.
+Chisato and the rest of the club let out a collective sigh of relief as the room returns to a warm, intimate quiet.
+While you forfeit a massive opportunity for free media coverage, your team gets to digest the life-changing news in peace,
+keeping your group's morale intact and free from Asougi's sensationalist spin)
+{Poll -= 1, CRC += 1}
+
+Q16-Alt. [Primary, ExitPoll < 5] 8 PM passes in complete, heavy silence.
+Unlike the major campaign HQs where news crews are currently crammed wall-to-wall, no broadcast teams come knocking on the CRC’s door.
+Without the necessary 5% exit-poll buzz to draw Asougi’s live cameras, your campaign is left completely out of the media spotlight.
+In the small, quiet room, the weight of a near-certain primary defeat hangs heavy in the air.
+How do you spend these final hours before the official primary tally drops?
+[ ] Gather the team, put on the Asougi election broadcast, and face whatever news comes together as a club
+(Chisato gives a soft, appreciative smile and gathers the tables and chairs.
+Michiru breaks out a fresh box of Yaoi Sticks while Mifuyu quietly pours hot tea for everyone.
+While the lack of media interest confirms your steep uphill battle,
+sitting shoulder-to-shoulder with your friends transforms an impending defeat into a warm, intimate reminder of why you ran in the first place)
+{CRC += 2, Poise += 1}
+[ ] Send everyone home for the night—there's no point in making them sit through a slow, painful loss
+(Chisato firmly refuses, crossing her arms and sitting right back down at her desk while the others quietly agree.
+They refuse to abandon ship, insisting on staying by your side until the very last vote is counted.
+Your attempt to spare their feelings stumbles, but seeing their unwavering loyalty brings a quiet sense of comfort to the room)
+{CRC += 1, Poise -= 1}
+
+Q17. [Primary] Asougi live broadcast starts with the studio anchor immediately calling the race for Satsuki and Moheiji.
+The attention quickly turns to whether any of the Independents will also make the runoff for the first time in 7 years.
+The air in the CRC room turns dead silent as the ticker slowly ticks upward.
+Your campaign team stands frozen around the screen—hands clasped, breaths held, and eyes glued to the rolling numbers.
+Everything rests entirely in the hands of the Takafuji student body.
+You can only watch the numbers climb and wait for your fate to be read aloud.
+[] ...
+(Batch after batch drops onto the screen—600, 700, 800, the numbers climb agonizingly slowly, the tension in the room so thick it feels impossible to breathe.
+Chisato grips your sleeve tightly, while Hazuki and Mifuyu stare fixedly at Asougi broadcast ticker as it inches toward the total tally.
+The anchors waffle on air, breaking down class margins and past comparisons to fill the airtime while the final tally is processed behind the scenes.
+Whether your campaign makes the 10% threshold to advance to the runoff or gets eliminated right here, the die is already cast.
+All you can do is wait for the final drop)
+{Ending: PA, PB, PC, PD}
+
+Q18A. [Primary] The ticker on the television screen finally reads 100%: You made it!
+You've officially secured a runoff slot alongside Satsuki and Moheiji...
+Lone Independent: (...Better yet, you're the only Independent left standing, with Shirakawa Ayame barely failing to make the 10% cut.
+The entire anti-establishment and Independent vote will fall into your lap, setting up a clean, three-way clash for the presidency.
+Before the celebration can truly begin, however...)
+Two Independents: (...But as the initial surge of joy hits the room, a heavy cloud of dread looms over the CRC.
+Against all odds, a second Independent candidate named Shirakawa Ayame has also cleared the 10% cut.
+The runoff won't be a clean three-way debate—
+it is going to be a crowded, chaotic multi-candidate brawl.
+A split Independent vote severely undercuts your chances of mounting a focused assault against Satsuki’s machine.
+The bittersweet victory leaves the room in a quiet, uneasy stupor. Before anyone can even process the tactical headache ahead...)
+Mouri himself steps into the CRC room, flanked by two stoic Security officers.
+He requests a private word with you, dropping a heavy bombshell:
+Ayame’s campaign was an unauthorized sabotage operation orchestrated by the rogue Katagiri Faction within his own Security.
+He assures you that Security will handle Ayame before the runoff,
+but watching Mouri casually discuss purging his own department's dissidents sends a chill down your spine.
+How do you handle his confession?
+[ ] Accept his assurance and double down on Security's backing: let Mouri clean house so you can focus entirely on Satsuki
+(Mouri smiles with cold approval, pleased by your absolute political pragmatism.
+Within hours, Security's internal apparatus goes to work, quietly dismantling Ayame's network and clearing your path for the runoff.
+You stay firmly protected under Mouri's umbrella, but your total reliance on Security turns you into their undisputed puppet.
+Don't expect the Katagiris to stay put either)
+{Mouri += 3, Poise += 1, Poll += 1, CRC -= 2, Gov += 2}
+[ ] Reject him on the spot: declare that you are done being a front for Security's corrupt internal war and tear up the deal
+(Mouri’s polite demeanor vanishes instantly.
+He stares at you in icy silence before bowing dryly and walking out of the room.
+Overnight, Security pulls all funding, confiscates its equipment, and cancels your permits.
+Chisato and the CRC beam with immense pride at your moral courage, but the brutal reality hits:
+You're now a true Independent, stripped of establishment backing, forced to navigate the runoff completely on your own)
+{Mouri -= 100, Gov -= 4, CRC += 4, Poise += 2, Budget = 1, Route = C}
+
+Q18BD. [Primary]
+Common: The ticker on the television screen finally reads 100%: You made it!
+You've officially secured a runoff slot alongside Satsuki and Moheiji...
+Lone Independent: ...Better yet, you're the only Independent left standing.
+The entire anti-establishment and Independent vote will fall into your lap, setting up a clean, three-way clash for the presidency.
+Before the celebration can truly begin, however...
+Two Independents: ...But as the initial surge of joy hits the room, a heavy cloud of dread looms over the CRC.
+Against all odds, a second Independent candidate has also cleared the 10% cut. The runoff won't be a clean three-way debate—
+it is going to be a crowded, chaotic multi-candidate brawl.
+A split Independent vote severely undercuts your chances of mounting a focused assault against Satsuki’s machine.
+The bittersweet victory leaves the room in a quiet, uneasy stupor. Before anyone can even process the tactical headache ahead...
+Common: ...Chisato's phone buzzes on the desk—a direct text from Mouri, demanding she meet him immediately for an urgent, late-night post-primary strategy session.
+Chisato looks exhausted, her shoulders slumping as she glances between you and her phone.
+How do you handle his summon?
+[ ] Let her go. Mouri's machinery is the reason we're in the runoff, and we can't afford to keep him waiting
+(Chisato offers a faint, appreciative smile and nods, adjusting her uniform before heading out into the quiet school halls toward Mouri's office.
+It's a pragmatic choice that keeps your crucial backing intact and demonstrates total discipline to Security's political machine.
+However, leaving your team exhausted on the night of your biggest victory leaves a bittersweet taste in the room, and Mouri's late-night counsel will undoubtedly come with fresh strings attached)
+{CRC -= 1, Mouri += 2, Gov += 1}
+[ ] Tell her to stay, and Mouri that the strategy can wait for tomorrow—tonight is for resting and celebrating as a team
+(You take Chisato's phone and send a short, polite reply pushing the meeting to tomorrow morning, then lock the club room door.
+Chisato lets out a long sigh of relief and sits back down, the entire team letting out a collective laugh as the remaining tension evaporates.
+Asserting your boundaries against Mouri sends a clear signal that he doesn't own your schedule, keeping your core team's morale exceptionally high)
+{CRC += 1, Mouri -= 1, Gov -= 1}
+
+Q18C. [Primary]
+Common: The ticker on the television screen finally reads 100%: You made it!
+You've officially secured a runoff slot alongside Satsuki and Moheiji...
+Lone Independent: ...Better yet, you're the only Independent left standing.
+The entire anti-establishment and Independent vote will fall into your lap, setting up a clean, three-way clash for the presidency.
+Two Independents: ...But as the initial surge of joy hits the room, a heavy cloud of dread looms over the CRC.
+Against all odds, a second Independent candidate has also cleared the 10% cut. The runoff won't be a clean three-way debate—
+it is going to be a crowded, chaotic multi-candidate brawl.
+A split Independent vote severely undercuts your chances of mounting a focused assault against Satsuki’s machine.
+The bittersweet victory leaves the room in a quiet, uneasy stupor. Before anyone can even process the tactical headache ahead...
+Common: ...Chisato tosses a handwritten note onto the table—a list of urgent grassroots tasks, permits, and supply runs needed before the campaign trail reopens.
+Exhausted from the primary push, the team sits in heavy silence.
+How do you manage your team on the night of your biggest victory?
+[ ] Push through the exhaustion: gather the club and pull an all-nighter at HQ to prep our runoff logistics immediately
+(You rally the tired team, keeping everyone up until dawn ironing out flyer designs, inventorying supplies, and drafting campaign schedules.
+It’s a grueling display of discipline that ensures your Independent operation hits the ground running the second campaign season re-opens.
+However, forcing your friends to work through the night leaves everyone completely drained, taking a minor toll on club morale)
+{CRC -= 1, Poise += 1, Poll += 1, Gov -= 1}
+[ ] Call it a night: lock up the club room and insist everyone gets a full night's sleep to celebrate and recharge
+(You step in and call an immediate end to campaign work, forcing Chisato and the others to put down their clipboards and head home for real rest.
+Chisato lets out a long sigh of relief, and the remaining tension in the room completely evaporates.
+While you lose precious prep time for the runoff push, prioritizing your team's mental health keeps the CRC's spirits sky-high heading into the next phase)
+{CRC += 2, Poise -= 1}
+
+Q19A. [Primary] True to his word, Mouri moves with terrifying efficiency.
+By morning, news spreads across campus that Ayame has been abruptly disqualified due to administrative procedural violations—
+effectively silencing Katagiri's rebellion for now, leaving you as Mouri's undisputed standard-bearer in the runoff.
+However, Asougi reporters are already circulating drafts of a front-page article calling out the sudden disqualification as a bludgeon move by Security.
+Mouri’s office sends over a press strategy document, asking how your campaign wants to publicly frame Ayame's sudden disqualification.
+How do you handle the media?
+[ ] Defend Mouri's decision publicly: Election integrity requires strict adherence to administrative rules, regardless of who breaks them
+(You take the line fed by Security's PR department
+While it protects Mouri from direct media damage and cements your standing as his loyal partner,
+it paints your campaign in an unyielding, authoritarian light.
+Conservative and mainstream students appreciate the disciplined legalistic stance,
+but disaffected independents and fringe clubs view you as nothing more than Mouri's press secretary)
+{Mouri += 2, Optics += 2, Gov += 3, Clubs += 2, Poll -= 1}
+[ ] Distance yourself from the drama: Internal Security disputes are outside your campaign's purview and pivot entirely to your platform
+(A disciplined, diplomatic dodged bullet.
+You refuse to take the bait from Asougi journalists, repeatedly steering every interview back to student welfare and campaign issues.
+Mouri respects your refusal to drag his dirty laundry further into the press,
+and your campaign comes across as focused, professional, and unbothered by machine politics)
+{Poise += 1, Poll += 1, Optics += 1}
+[ ] Express quiet sympathy for Ayame's student volunteers while maintaining that the campaign must move forward
+(You step out from Security's pre-approved script to publicly acknowledge the hard work of the regular students who volunteered for Ayame,
+criticizing how student idealism gets caught in administrative crossfire.
+Mouri frowns at your unscripted empathy, but the move softens your public image immensely, winning back a degree of trust among Independent voters)
+{Mouri -= 2, Gov -= 2, Clubs -= 2, CRC += 1}
+
+Q19BD. [Primary] You accompanied Chisato to Mouri's summon, preparing yourself for what's to come.
+However, the moment you close the door of Security's office, Mouri drops to a sudden, deep bow.
+He offers a sincere, uncharacteristic apology, revealing that the second Independent candidate—Shirakawa Ayame—who split the anti-establishment vote
+was actually an unauthorized sabotage campaign orchestrated by the rogue Katagiri Faction within his own Security.
+How do you respond to his confession?
+[ ] Accept his apology, but demand that he clean house immediately so we can focus entirely on Satsuki
+(Mouri raises his head, a cold, resolute look replacing his apologetic demeanor.
+He nods sharply, appreciating your swift transition from anger to operational pragmatism.
+Within hours, Security’s internal apparatus goes into overdrive to neutralize Ayame.
+While this cleans up the runoff field, the overt internal purge leaves Security looking deeply fractured in the eyes of Asougi journalists,
+slightly dampening their ability to provide smooth backend logistics)
+{CRC -= 1, Mouri += 1, Poll -= 1}
+[ ] Exploit his mistake to demand total control over our campaign strategy and full access to Security's resources without any interference
+(Mouri’s eyes narrow slightly, but given the magnitude of his department's blunder, he has no leverage to refuse.
+He gives a quiet, conceding bow, handing over total operational autonomy and unlocking Security’s top-tier promotional network for your team.
+You now possess unmatched campaign infrastructure while remaining entirely free from Mouri's puppet strings.
+However, forcing Mouri into a corner breeds quiet resentment within his loyal inner circle)
+{Mouri += 2, Budget = 4, Poll += 2}
+[ ] Express your deep disappointment and make it clear that you no longer trust his leadership or his department
+(Mouri slowly stands tall, his posture stiffening as your cold rejection lands.
+He accepts your distrust with a silent, formal nod.
+By refusing to let him off the hook or make nice, you preserve your campaign’s moral high ground and completely sever any remaining strings Mouri had on your team.
+However, with trust thoroughly shattered, Mouri’s department quietly dials back their active backing, leaving your ground team to tackle the runoff push mostly on their own)
+{Route = C, Budget = 1, Mouri -= 100, Gov -= 3}
+
+Q19C. [Primary] The next morning, you arrive early at the CRC room to clean up the primary night mess,
+only to find Chisato already sitting alone at her desk, staring blankly at a blank sheet of paper.
+Without Mouri’s Security apparatus to handle campaign logistics, backend permits, or security detail,
+the entire weight of running against two fully funded political machines rests entirely on her shoulders as your campaign manager.
+She looks up at you, her eyes filled with quiet anxiety, and asks if an Independent campaign truly has what it takes to survive the runoff without establishment backing.
+How do you reassure her?
+[ ] Remind her that our complete independence is our greatest strength—we answer to no one, and regular students respect that
+(You pull up a chair and lay out your vision: while Satsuki and Moheiji are chained to party bosses and backroom deals, your campaign is entirely free to speak the unvarnished truth.
+Chisato listens closely, her anxious expression slowly giving way to a confident, resolute smile.
+Reminding her why you chose to reject Mouri in the first place restores her conviction and reinforces your campaign's raw, anti-establishment identity)
+{Poise += 2, Gov -= 2, CRC += 1}
+[ ] Reassure her that she doesn't have to carry the administrative burden alone—we will distribute the campaign workload evenly across the whole team
+(You sit down beside her, take a pen, and begin dividing her overwhelming task list among Mifuyu, Non-chan, the fringe clubs, and yourself.
+Realizing that she doesn't have to act as the sole pillar of the operation lifts an immense physical weight off her shoulders.
+It’s a warm, collaborative moment that deepens your bond with your campaign manager and tightens your core team's organizational unity)
+{Chisato += 3, CRC += 2}
+[ ] Focus strictly on the hard numbers: show her that clearing the 10% primary hurdle proves our ground game is already working
+(You break out the official primary voting data, pointing out the exact numbers and polling trends that brought you past the threshold.
+While your logical, pragmatic breakdown proves that a runoff victory isn't just a fantasy, the cold reliance on statistics feels a bit dry after such an emotional primary run.
+Chisato listens to the numbers and gets back to work, reassured by the data even if the personal touch was missing)
+{Poise += 1, Optics += 1}
+
+Q20. [Isara] With the runoff campaign underway, the CRC officially kicks off their election training camp.
+To assist with the sudden influx of administrative work, the school allocates Aomi Isara—the quiet FinAid student you met earlier—to your team as a paid helper.
+However, partway through the afternoon of the first day, Isara receives an urgent call about her younger brother's failing health and has to leave for a few hours to tend to him.
+Kii and Ai start loudly complaining about her "lack of discipline" and "slacking off on FinAid duty."
+Because they hold you in near-total contempt, Chisato is usually the only one who can actually put them in their place.
+How do you handle them?
+[ ] Step in personally and firmly shut their traps despite the obvious contempt
+(You walk right up to the duo and deliver a stern reprimand, ignoring their snarky rolls of the eyes to demand they show some basic empathy for Isara's family emergency.
+Surprised that you held your ground against their open hostility, Kii and Ai quiet down into a bitter, reluctant silence.
+Taking the hits yourself instead of hiding behind Chisato earns you massive respect from the campaign team, proving your willingness to lead even when it's uncomfortable.
+However, the direct friction creates a brief, uncomfortable awkwardness in the room)
+{CRC -= 2, FinAid -= 3, Poise += 1}
+[ ] Step back and let Chisato handle them—she's the only one they actually listen to anyway
+(Recognizing that Kii and Ai will just scoff if the correction comes from you, you give Chisato a quiet nod.
+Stepping up as the club's undisputed enforcer, Chisato unleashes a blistering, fiery lecture on the duo,
+completely steamrolling their attitude and sending them scrambling back to work with their tails between their legs.
+It's by far the most efficient outcome for the camp's rhythm, highlighting Chisato's crucial role as your fiery right hand.
+However, relying on her to do the heavy lifting keeps your own authority over the club's fringe members relatively low)
+{CRC -= 1, FinAid -= 1}
+[ ] Redirect their energy by handing them a massive pile of administrative work to keep them too busy to complain
+(Instead of starting a dramatic shouting match, you hand them a towering stack of voter contact sheets that need immediate organizing.
+Deflated by the sudden mountain of actual labor, Kii and Ai grumblingly retreat to their corner, completely neutralized.
+You keep the training camp focused and drama-free without losing a second of productivity, though Isara's defense goes somewhat unspoken in the moment)
+{CRC += 2, FinAid += 1}
+
+Q21. [Isara] Later that night, you and Chisato invite Isara for a walk around the quiet, dimly lit campus grounds.
+It's partly to apologize for the monkeys' behavior earlier, but also to properly hear from a FinAid student about what's happening on the ground.
+Isara opens up, confessing her deep fear that Satsuki’s proposed plan to convert FinAid grants into interest-bearing student loans will completely close off her family's future.
+At the same time, she nervously asks you not to make her personal plight the center of the election, terrified that railing against FinAid classism will alienate regular voters and cost you the presidency.
+How do you handle her revelation?
+[ ] Stand proudly and openly behind FinAid students, making them a core issue for your campaign
+(You promise Isara that you will stand up for FinAid students no matter the cost, officially elevating the issue to your main election platform.
+Chisato fumes in frustration—while she deeply sympathizes with Isara, she angrily points out that splitting your message away from the Club Reform Plan dilutes your main campaign thesis right before the runoff.
+Still, your bold stance electrifies the underrepresented FinAid demographic, giving you a passionate core of new supporters while risking your appeal among single-issue club voters)
+{CRC -= 4, FinAid -= 5, Gov -= 3}
+[Route = A, B] Take the issue privately to Mouri and see if Security can exert pressure to protect FinAid
+(Hoping to address Isara's crisis behind closed doors without destabilizing your campaign strategy, you bring her situation directly to Mouri.
+He dismisses the concern immediately with a cold, political scoff, reminding you that FinAid students hold zero institutional leverage,
+and that wasting political capital on them is a fast track to losing the runoff.
+The attempt fails completely, leaving you with no actionable leverage on the issue and making you look politically naive to Security's inner circle)
+{Mouri -= 2, FinAid += 2, Gov -= 1}
+[ ] Keep the FinAid issue quietly on your agenda to address from the Student Council office after you win
+(You reassure Isara that her voice has been heard, explaining that securing the presidency first is the only guaranteed way to block Satsuki's loan proposal.
+Chisato nods in strong agreement with this pragmatic middle ground, and Isara visibly relaxes knowing her personal situation won't be dragged into the public crosshairs.
+It keeps your campaign lean, focused, and united heading into the runoff, though keeping it off the public platform dampens potential grassroots enthusiasm from the FinAid community)
+{CRC += 2, FinAid += 1, Gov += 2, Optics += 1}
+
+Q22. [Runoff] The FinAid issue continues to linger in the back of your mind, heavy and unresolved.
+Knowing that sleep is out of the question tonight, you head out into the quiet night air to clear your head.
+As you wander through the park near the dorms, you spot a familiar figure stumbling around under the dim streetlights—
+it's Hazuki, visibly drunk and sloshing her way forward with zero clear direction.
+Do you step in to help her back to the girls' wing?
+[ ] Ignore what you see and head back to your room. She's an adult, and getting involved will only invite unnecessary trouble
+(You turn around and walk away, telling yourself that a teacher's late-night antics aren't your responsibility.
+While you avoid any potential drama or late-night misunderstandings, a nagging sense of guilt stays with you.
+The next morning, Hazuki looks visibly exhausted, hungover, and emotionally distant, making your campaign interactions with her throughout the day notably awkward)
+{CRC -= 2}
+[ ] Walk her to the main entrance of the girls' wing, making sure she gets inside safely before heading back
+(You sling her arm over your shoulder and steady her unsteady steps all the way to the front lobby doors.
+Hazuki mutters a series of slurred, half-coherent sentences before fumbling her keycard and making it inside.
+It’s a clean, gentlemanly resolution: you ensure her physical safety without crossing any boundaries or drawing unwanted eyes,
+letting you return to your room with a clear conscience)
+{CRC += 1}
+[ ] Escort her all the way up the stairs to ensure she doesn't pass out on the way
+(You carry her drunken mess up the corridor, finally getting her safely inside her room.
+However, as you step back out into the hallway, the elevator doors click open—
+and several girls living in the wing spot you standing outside a female teacher's door at 2 AM.
+Panic sets in as accusations fly, setting off a chaotic, low-visibility goose chase through the halls as you desperately dodge dorm monitors.
+Running out of hallways to hide in, you duck into the first unlocked door you can find—
+only to realize, as the lock clicks behind you, that you've just trespassed directly into Satsuki’s private room)
+{Satsuki -= 1}
+
+Q22-3. [Runoff] Satsuki stands frozen in shock for a fraction of a second before her presidential composure takes back over.
+Outside in the hallway, the sound of searching footsteps and hushed voices continues to pass by her door.
+Rather than raising the alarm or throwing you to the wolves, Satsuki quietly locks the door, turns to you, and offers her room as a temporary hideout—on one strict condition:
+you must answer her questions truthfully and tell her everything about your relationship with her half-sister, Hazuki.
+How do you handle this delicate interrogation?
+[ ] Spill every single detail, holding absolutely nothing back
+(Desperate to stay hidden, you lay out the entire timeline—including the intense emotional baggage, the late-night talks, and the fact that you two kissed.
+Satsuki listens in heavy silence, her posture growing colder with every passing word.
+While she honors her word and lets you hide until the hallways clear, learning the full extent of your intimacy with Hazuki deeply rattles her.
+It creates an immense, unspoken personal barrier between you and Satsuki, severely straining any potential diplomatic or personal rapport with her moving forward)
+{Satsuki -= 100}
+[ ] Explain the situation in detail, but deliberately omit the most intimate moments
+(You give her a clear, honest breakdown of your connection with Hazuki, describing her struggles,
+her emotional burdens, and why you were helping her tonight, while carefully scrubbing out the romantic spark.
+Satsuki scrutinizes your facial expressions closely, weighing your words.
+Satisfied with your explanation, she allows you to wait out the search in peace.
+You satisfy her demand and protect your core secret, preserving a delicate balance of trust without burning bridges in either direction)
+{Satsuki += 3}
+[ ] Give her the absolute bare minimum required to satisfy her condition, keeping it strictly professional
+(You offer a terse, sterile summary: you bumped into a distressed faculty member, tried to escort her safely, and got caught in a misunderstanding with dorm monitors.
+Satsuki’s eyes narrow at your tight-lipped answer, clearly sensing you are holding back.
+She lives up to her end of the bargain and lets you stay until the coast is clear, but your refusal to open up leaves her viewing you as guarded, untrustworthy, and calculating)
+{Satsuki -= 1}
+
+Q23. [Runoff] Through gritted teeth, Kii and Ai have surprisingly been hard at work on the main campaign poster, and the visual design is essentially finished.
+Now, all that’s left is to agree on the final slogan to stitch across the top banner.
+Everyone on the campaign team has pitched an idea, but you need to pick the official tag line for the runoff push.
+Which slogan do you go with?
+[ ] Together We Stand
+(An earnest, unifying call to action that hits the sweet spot between protecting student clubs and bringing the campus together.
+It lacks the explosive edge of a radical campaign, but its broad, accessible message lands smoothly across all student demographics,
+giving your general polling a steady, reliable bump without alienating anyone)
+{Poll += 1, Clubs -= 1, Gov -= 1, Optics -= 1}
+[ ] Fight for Unity
+(A strong, principled slogan that appeals heavily to voters tired of Satsuki’s cold, numbers-driven efficiency and Moheiji’s backroom games.
+While it feels a bit too formal for some of the smaller clubs, it gives your campaign an air of maturity and serious leadership,
+winning over moderate fence-sitters who want an alternative to the status quo)
+{Poll += 1, Clubs -= 1, Optics += 1}
+[ ] Vote Outside The Box
+(A brilliant, magnetic slogan that perfectly encapsulates your underdog identity.
+By directly challenging the bureaucratic duopoly of Satsuki's rigid technocracy and Moheiji's backroom machine,
+it resonates across every demographic—from disaffected independents to single-issue club members.
+It frames your campaign not just as a desperate defense, but as a bold, forward-thinking alternative, giving you a noticeable bump in polling)
+{Poll += 2, CRC += 1, Gov -= 2}
+[ ] Yes We Can
+(The monkeys proudly explain their "genius" logic: since everyone keeps asking if an Independent candidate can actually beat the Treasury, this directly answers the question!
+Unfortunately, blatant plagiarism doesn't translate well to a high school election.
+The moment the banner goes up, Asougi runs a hitpiece mocking your lack of originality.
+While it earns ironic chuckles from those who get it, the overall student body views it as a cringey, derivative joke, forcing you to fight twice as hard to prove you're a serious contender)
+{Poll -= 2, Poise -= 1, Gov -= 1}
+
+Q24. [Chisato] After the final day of training camp ends, you and Chisato walk home under the glow of the streetlights,
+carrying the thick stack of primer papers handed out in preparation for the Town Hall debate.
+You try your best to internalize the policy points, but you remembered Mifuyu's advice to rely on your natural, off-the-cuff instincts instead.
+Suddenly, a sharp gust of wind tears through the intersection, ripping the papers right out of Chisato's hands.
+As she lets out a startled gasp, you instinctively leap onto the asphalt to catch the fluttering sheets—
+just as the harsh beam of headlights sweeps around the corner, followed by the screeching of tires...
+[ ] ...
+(The driver slammed on the brakes just in time.
+Aside from a few nasty bruises, scraped elbows, and a mandatory ER checkup to clear you for a mild concussion, you walked away relatively unscathed.
+Chisato, however, is deeply shaken to her core.
+Seeing you tempt death triggered the bottled-up guilt over her younger brother's tragic accident, leaving her pale, trembling, and utterly paralyzed by the fear of losing someone else she loves)
+{Chisato -= 5}
+
+Q25. [Chisato] You try to sleep off the night you almost died, but every time you close your eyes, the glare of those headlights flashes across your eyelids.
+A lingering dread creeps over you—the tiny, irrational fear that if you drift off, you might not wake up in the morning.
+Eventually, exhaustion wins out, and you fall into a deep, heavy sleep.
+When morning comes, you stir, blinking against the sunlight—only to realize your bed feels surprisingly cramped.
+Moving your hand, you brush against soft fabric and hear a gentle, familiar breath right next to you.
+Chisato is curled up beneath your blankets, pale-faced, red-eyed, and clutching your shirt tightly while whispering, "Don't leave me..."
+How do you react?
+[ ] Comfort her, apologize for putting her through that scare, and accept her staying
+(You wrap your arms around her, gently stroking her hair and apologizing for making her relive her past trauma.
+Overwhelmed by relief, Chisato bursts into tears before explaining that she called both sets of parents and secured complete adult approval to move into your house.
+She firmly announces that she isn't letting you out of her sight ever again—a stubborn resolution that finally lets her start processing her past trauma, with you right by her side)
+{Chisato += 6}
+[ ] Set a strict boundary: thank her for caring, but tell her moving in is way too extreme and she needs to return home
+(You gently but firmly sit her up and explain that while you appreciate her concern, jumping to moving into your bedroom is an unhealthy overreaction.
+Chisato looks hurt initially, but your calm, level-headed framing helps her ground herself.
+She agrees to return home and maintain a professional relationship as your campaign manager, though a faint, lingering emotional distance remains between you two for the rest of the runoff)
+{Chisato += 4, Optics += 1}
+[ ] Reprimand her sharply: tell her off for hijacking your near-death experience to center her own unresolved issues and brother's past
+(You shove her back, snapping at her for invading your space and making a traumatic incident where you almost died entirely about her and her late brother.
+Chisato looks at you as if she's been slapped.
+The harsh reality hits her, but her defensive pride kicks in.
+Tearfully declaring that she "obviously isn't needed here," she packs her bags and formally resigns as your campaign manager on the spot.
+You retain total independence, but losing your primary organizer right before the runoff sends shockwaves through the campaign HQ, forcing the rest to scramble to fill the administrative void)
+{Chisato -= 100, CRC -= 5, Poise -= 3, Poll -= 2}
+
+Q26. [Runoff] Now that campaign season has officially reopened for the runoff, your team sets up a makeshift stage at the park near the station—
+a strategic bottleneck to catch spillover from Satsuki and Moheiji's massive, high-budget rallies.
+Standing behind the microphone, you look out at a crowd that isn't just curious anymore; they expect a real candidate for President.
+How do you address the crowd for your first runoff appearance?
+[ ] Pitch yourself as the authentic, anti-establishment alternative: attack Satsuki's cold technocracy and Moheiji's shady backroom deals
+(You tear into the status quo, framing the election not as a policy debate, but as a fight for the soul of Takafuji.
+You call out Satsuki’s spreadsheet-driven governance that treats student life like a corporate balance sheet, while slamming Moheiji as the embodiment of corrupt campus machine politics.
+The crowd, tired of glossy PR and political games, responds with loud cheers and nodding heads.
+It’s a fiery, populistic delivery that cements your status as the undisputed flag-bearer for disaffected students and independent voters, giving your momentum a massive surge)
+{Poise += 2, Poll += 3, Clubs -= 2, Gov -= 4}
+[ ] Focus on pragmatic compromise: present a balanced vision that protects student clubs while offering realistic budget accountability
+(You take the high road, acknowledging that while Satsuki’s financial concerns aren't entirely wrong, her wholesale destruction of student clubs is an aggressive overcorrection.
+You propose clear, practical audit standards that give clubs a fair chance to prove their value without cutting their throats.
+While the delivery lacks the explosive energy of a mudslinging speech, moderate fence-sitters and undecided voters in the crowd are visibly impressed.
+You come across as thoughtful, level-headed, and shockingly presidential—proving to mainstream students that you're not just an angry protest candidate)
+{Poise += 1, Poll += 2, Clubs -= 1, Econ += 2, Optics += 2}
+[ ] Make an emotional, grassroots plea: share your personal story of why the CRC matters, speaking directly to the human side of student life
+(You step out from behind the podium, ditching your prepared notes to talk openly about what the CRC gave you: a place to belong, real friends, and a home on campus.
+You remind everyone that school isn't just about grades, career prep, or council prestige—it's about the memories made in the quiet spaces in between.
+A quiet hush falls over the park, followed by warm, enthusiastic applause.
+It’s an incredibly moving speech that humanizes your campaign in a way Satsuki’s polished statistics never could,
+winning over heartstrings and securing strong grassroots backing across all years)
+{Poise += 2, Poll += 3, Clubs -= 3, Gov -= 3, Optics -= 3}
+[ ] Direct the spotlight entirely onto the FinAid crisis, promising to dismantle institutional classism and block the loan conversion plan
+(You pivot hard from club politics to shine a glaring spotlight on the administration’s mistreatment of FinAid students,
+calling out Satsuki’s plan to convert grants into interest-bearing loans as a heartless betrayal of hard-working peers.
+The speech draws stunned gasps and fierce applause from FinAid students in the audience, turning your stage into the vocal center for campus social reform.
+However, conservative and single-issue club voters in the crowd look visibly alienated by the sudden shift in focus, making this a high-voltage, high-risk play for your campaign)
+{Poise += 1, Poll += 1, Clubs += 2, FinAid -= 4, Gov -= 3, Econ -= 2}
+
+Q27. [Town Hall] The debate stage is set for the Town Hall-style event in the Main Hall.
+Because questions are asked in order of primary vote tally, Satsuki takes the first turn,
+highlighting fiscal reform and abolishing non-essential line items—a thinly veiled attack on FinAid grants.
+Moheiji follows with a pitch on "expanding independent club revenue," putting a polished, populist spin on essentially the exact same austerity policy.
+Finally, a reporter from the Newspaper Club (unaffiliated with Asougi) leans toward your desk:
+"Candidate Oojima, try to be as concise as possible for the voters. What is your single biggest key issue for Takafuji Academy?"
+[ ] The single greatest issue facing Takafuji Academy isn't a lack of funds or club budgets—it's institutional rot
+(You bypass the spreadsheet debates and strike directly at the core of the administration.
+By framing your entire platform—saving student clubs, opposing classism, and restoring real representation—
+under one broad banner, you call out both Satsuki's technocracy and Moheiji's backroom deals as symptoms of a broken, self-serving system.
+The auditorium erupts into a roaring ovation, catching both Satsuki and Moheiji off guard.
+Synthesizing every major campus grievance into a single rally cry instantly makes your response the defining highlight to start the Town Hall)
+{Poise += 2, Poll += 3, Gov -= 2}
+
+Q28. [Town Hall] Asahara from Dokkei256 steps up to the microphone, adjusting his glasses before addressing you directly:
+Over the past several years, overall club allocations have remained essentially flat.
+These minor adjustments haven't kept pace with inflation, let alone our growing student headcount.
+Every single year, active clubs submit formal requests for budget increases to cover rising costs—and every year, the Treasury turns them down.
+As an Independent running to save student organizations, what concrete mechanism will your administration introduce to handle club funding differently?
+[ ] We will implement a Triple Lock guarantee on club funding: annual budget increases will automatically match whichever is highest—inflation, attending headcount growth, or a baseline 2.5%
+(A wave of gasps and excited murmurs ripples across the auditorium, followed by loud cheers from club officers in the crowd.
+It is an extraordinarily bold, pro-student policy that guarantees bulletproof financial security for every organization on campus.
+While Satsuki visibly winces at the math and quietly jots down a note to tear your numbers to shreds,
+the proposal electrifies single-issue club voters and gives your platform a massive populist boost)
+{Poise -= 1, Poll += 2, Clubs -= 4, Econ -= 3}
+[ ] We will end top-down Treasury freezes and establish a participatory budgeting council where active club representatives directly vote on how surplus funds are distributed
+(You pitch a democratic overhaul that strips exclusive financial control away from the Treasury and hands it back to the students.
+The idea of direct representation lands smoothly with disaffected, independent-minded voters who are tired of bureaucratic stonewalling.
+While traditionalists view it as an overly complex administrative headache, it reinforces your core identity as a genuine, grass-roots reformer)
+{Poll += 1, Clubs -= 2, Gov -= 1, Econ -= 1}
+[ ] Our priority isn't promising blanket budget hikes we can't fund—it's immediately abolishing the 80% Rule so clubs can stretch their existing money by buying off-campus
+(You bypass direct school funding altogether and attack the restrictive purchasing mandates instead.
+By pointing out that letting clubs buy supplies freely on the open market instantly increases their purchasing power without costing the school an extra yen,
+you present a remarkably sharp, common-sense economic solution.
+It earns respectful nods across the hall—though it draws an icy, unblinking glare from Mouri in the front row)
+{Mouri -= 3, Poll += 2, Clubs -= 2, Econ -= 2, Optics += 1, Eighty += 1}
+
+Q29. [Town Hall] As the Town Hall continues, the questions take a turn into the absurd.
+Kirsche from KitsuNews steps up to the microphone, grinning smugly:
+"On top of all the glaring issues regarding his character and judgement, some people are rightfully asking for Mouri's long-form birth certificate.
+What do you have to say on the matter?"
+Satsuki maintains total stoicism and curtly declines to answer, while Moheiji squints at the podium, completely and visibly confused.
+The entire audience now looks at you, waiting to see how you navigate the birther conspiracy live on stage.
+How do you respond?
+[ ] Reject the premise: state that Mouri's administrative failures are right in front of us, no birth certificate required
+(You lean into the microphone and tell Kirsche that whether Mouri was born in Takafuji or on Mars, his actual record of broken promises and scandal is what matters.
+It's a sharp, grounded pivot that draws nods from serious voters, cleanly bypassing the conspiracy while keeping the pressure on the administration)
+{Gov -= 1, Mouri -= 2, Poise += 2, Poll += 2}
+[ ] Lean into the absurdity: suggest we focus on auditing Security's budget before we start auditing birth registries
+(You crack a dry smile, remarking that if Security is hiding something, it’s probably lost in their missing receipts rather than Mouri’s family tree.
+The crowd breaks into appreciative laughter, breaking the bizarre tension and making you look infinitely more grounded than the reporter asking the question)
+{Mouri -= 1, Poll += 1, Optics -= 1}
+[ ] Demand KitsuNews present their own sources before wasting the student body's time with tabloid theories
+(You bluntly call out KitsuNews for pushing sensationalist fluff during a serious debate about the academy's future.
+Kirsche huffs and steps back, slightly taken aback.
+Independent voters applaud your willingness to shut down bad-faith distractions, though KitsuNews will definitely remember the slight in their post-debate coverage)
+{Poll -= 1, Mouri += 2, Optics += 1}
+[ ] No comment
+(You match Satsuki's stoicism and gesturing for the next question.
+It lacks flair and leaves the audience slightly unsatisfied, but it safely neutralizes the distraction without giving Kirsche any soundbites to spin against you)
+{Poll -= 1, Mouri += 1, Optics += 2}
+
+Q30. [Town Hall] The same persistent Asougi reporter steps up to the microphone, turning the topic to the academy's most volatile social issue:
+In every presidential election, systemic discrimination against FinAid students remains a massive point of contention.
+Tell us how, in terms of concrete structural reform, you plan to solve this problem.
+Satsuki coldly declares her intention to terminate the FinAid grant program entirely and gradually replace it with her interest-bearing loan system—
+a proposal met with mild-to-negative murmurs from the audience.
+Moheiji follows with a demagogic spin: he argues the solution is simply recruiting more FinAid students to increase their campus visibility,
+masking the reality that expanding the program just brings in a larger pool of unpaid student labor.
+The crowd, falling for his populist framing, responds with warm applause.
+The microphone is now handed to you. How do you respond?
+[ ] We'll commission a full investigation into FinAid discrimination and expand the HR Department by eliminating election subsidies for the Big Three
+(You lay out a sweeping reform package that takes money out of machine politics to fund campus HR oversight.
+In the heat of the moment, the stage erupts into roaring cheers—stripping the establishment's cash to protect students sounds like a masterclass in populist triumph.
+However, as the dust settles, the backlash hits from every side.
+Asougi immediately publishes a scathing editorial, accusing your empowered HR apparatus of setting up a speech-policing bureaucracy that threatens student press freedom.
+Worse, Mouri lambasts your call: he points out that FinAid discrimination consists almost entirely of verbal friction with zero concrete paper trails.
+By handing HR unchecked disciplinary power over subjective harassment, you've effectively made FinAid students an untouchable class—
+shattering the delicate balance of administrative control and alienating your own allies)
+{CRC -= 25, Mouri -= 25, Gov -= 5, FinAid -= 4, Poll -= 4}
+[ ] The solution isn't loan traps or exploitation—it's immediately repealing the mandatory labor requirement and integrating FinAid students into standard grants
+(You deliver a bold, principled attack against the systemic classism embedded in Takafuji's labor policies.
+FinAid students in the audience erupt into fierce, passionate applause.
+However, conservative fence-sitters and traditionalists respond with cold, uncomfortable silence, making this a polarizing stance that cements your status as a radical reformer)
+{Gov -= 3, FinAid -= 4, Econ -= 2}
+[ ] We need to reform the oversight committee first. Until we eliminate the bias in how funds are managed, any structural policy change is just smoke and mirrors
+(You pivot away from ideological promises to propose a pragmatic, process-oriented compromise.
+You advocate for an independent audit of the Security and Treasury departments' handling of FinAid allocations.
+The pitch lands solidly with moderate, policy-minded students, earning steady nods and respectable applause across the hall)
+{Optics += 2, Econ += 1, Gov += 1, FinAid -= 1, Poll += 1}
+[ ] We'll strictly enforce anti-bullying policies to protect FinAid students; every dropout is lost revenue, and funds saved will directly expand club budgets
+(You frame human empathy through sharp economic realism, proving that preventing FinAid dropouts preserves tuition and administrative allocations that can be funneled directly into club budgets.
+The auditorium explodes into enthusiastic applause, winning over single-issue club members and fiscally-minded independents alike.
+However, the public callout backfires on the ground: enraged at being put in the crosshairs,
+campus bullies intensify their harassment of FinAid students out of pure spite, creating a spike in tension across the halls)
+{Poise += 1, Poll += 2, FinAid += 1, Clubs -= 3, Econ += 1}
+
+Q31A. [S-Puppet] Mouri calls you into his office, tossing a folder onto his desk containing transcribed audio logs and photographs.
+Security operatives caught Moheiji's lieutenants attempting to meet privately with your remaining fringe club volunteers to offer them inflated budget allocations in exchange for flipping.
+Mouri leans back, utterly unfazed by the bribery attempt.
+In fact, he views it as a political opportunity.
+"Tatsumi's getting desperate," Mouri says with a faint, dry smile.
+"He knows Satsuki's numbers are solid, and he thinks you're our weak link.
+I'll let you decide how we handle his little stunt—just make sure it hurts his polling, not ours"
+How do you handle Moheiji's attempted poaching on the Security ticket?
+[ ] Let Security leak the wiretaps directly to Asougi, exposing Moheiji's backroom bribery on the front page
+(Mouri's PR apparatus goes to work, feeding the intercepted logs to campus journalists.
+The scandal explodes, shattering Moheiji's already-shady image.
+While Asougi reporters question how Security obtained the recordings so quickly,
+the immediate damage to General Affairs gives your campaign a massive surge in the polls)
+{Poise += 1, Poll += 2, Gov -= 1, MoheijiPoll -= 3, Mouri += 1}
+[ ] Use the incident as attack material at your next rally: Call out Moheiji while sprinkling a jab at Mouri's overbearing surveillance state for good measure
+(You take the stage and tear into Moheiji for resorting to backroom bribes,
+while cheekily adding that "even Mouri's creepy surveillance team caught you red-handed."
+The crowd erupts in laughter and applause.
+Mouri doesn't even blink—he takes the public jab on the chin like a professional,
+delighted that your fake distance from him is making your anti-corruption message land so effectively)
+{Poise += 2, Poll += 3, Gov -= 3, MoheijiPoll -= 2, Mouri += 2}
+[ ] Instruct Security to quietly intimidate Moheiji's recruiters, shutting down his operation without making a public scene
+(Security officers deliver a stern, quiet warning to Moheiji's agents, causing his poaching operation to evaporate overnight.
+It avoids drawing unwanted press attention or prompting media audits into Security's wiretapping methods,
+keeping your campaign's runoff push quiet, disciplined, and steady)
+{Mouri += 2, Optics += 2, Poise += 1, Poll += 1}
+
+Q31BCD. [Runoff] Rumors are swirling across campus that Moheiji has been snooping around the clubs in your Supporters' Association,
+promising to significantly increase their official funding if they flip their support to his campaign.
+What will you do about this attempted poaching?
+[ ] Expose his desperate backroom dealings publicly at your next rally, framing it as proof that General Affairs can only win through bribery
+(Shining a bright light on Moheiji's corrupt tactics plays directly into your anti-establishment image.
+Calling out his backroom politics electrifies your grassroots base and paints your campaign as the only honest choice left.
+However, the mudslinging underlines how the race is going to the gutter)
+{Poise -= 1, Gov -= 2, MoheijiPoll -= 1}
+[ ] Meet with Association club leaders privately to reaffirm your shared vision and offer modest, realistic budget protections once elected
+(A calm, disciplined response.
+By sitting down face-to-face with the courted clubs, you reassure them that your platform offers genuine, long-term stability rather than Moheiji's empty promises.
+It successfully locks down your core volunteer base without causing unnecessary drama in the press, keeping your runoff campaign steady, professional, and focused)
+{CRC += 1, Optics += 1}
+[ ] Counter his pitch by promising to abolish the 80% Rule, allowing clubs to spend off-campus freely
+(While creative clubs celebrate the extra purchasing power, you've just crossed a massive line with Mouri.
+The 80% Rule feeds directly into the academy's financial ecosystem and store kickbacks that Security relies on.
+Viewing this platform shift as a direct assault on institutional revenue,
+Mouri immediately cancels your backend deal and pulls all Security support, leaving your ground game completely stranded)
+{Route = C, Budget = 1, Clubs -= 2, Econ -= 2, Eighty += 1}
+[ ] Ignore the rumors and stay focused on delivering your core campaign message to mainstream voters
+(Taking the high road preserves your presidential image, but leaving Moheiji's poaching unchecked comes at a real cost.
+While you maintain total focus on your general voter outreach, a handful of fringe clubs take his financial bait and quietly pull their volunteers from your ground game)
+{CRC -= 1, Poll -= 2, Clubs += 2}
+
+Q30-1. [Town Hall] Your HR proposal has detonated inside your own campaign HQ.
+Only Hazuki, Oboro, Michiru, Non-chan, and Isara are still with you, leaving HQ looking rather derelict.
+Smelling blood in the water, Moheiji creeps into your empty campaign office.
+Fixing you with a sly grin, he offers to sit down for a private "chat."
+How do you respond to his overture?
+[ ] Enthusiastically agree to hear him out—we need a lifeline, and aligning with General Affairs might be our only way forward
+(You warmly invite him in, desperate for any leverage to stay afloat.
+Moheiji lays out his blueprint: he wants to compare notes and coordinate a joint attack to gang up on Satsuki during the debate, promising that General Affairs will shield your endangered clubs in exchange.
+Watching you jump into bed with a machine politician is the final straw for Non-chan—she quietly packs her things and quits the campaign on the spot.
+You accept Moheiji's proposal, but your integrity is completely shattered, turning your campaign into little more than a junior satellite for General Affairs)
+{Route = E, CRC -= 100, Gov += 4}
+[ ] Hear him out of curiosity, but keep your guard up and make no promises
+(You grant him a few minutes to talk.
+Moheiji eagerly pitches his scheme: exchanging policy notes so you can gang up on Satsuki in the upcoming debate, offering General Affairs' protection for your clubs as a sweetener.
+Having heard his plan, you firmly reject the offer anyway, refusing to be his cat's-paw.
+However, simply entertaining a backroom deal with That Guy deeply repulses Non-chan; she gives you a look of utter disappointment before walking out of the campaign for good.
+You gain valuable intelligence on Moheiji's debate strategy, but your campaign team is now completely gutted)
+{CRC -= 5, Poll -= 1}
+[ ] Firmly reject him and demand he get out of your campaign office immediately
+(You refuse to give him even a single second of your time, ordering him out of the room.
+Moheiji scoffs, muttering about your stubborn pride before slinking back down the hallway.
+Non-chan breathes a massive sigh of relief, visibly moved by your refusal to compromise your morals even when backed into a corner.
+She remains steadfastly by your side, keeping a tiny ember of hope alive in your battered campaign HQ)
+{Poise += 1, CRC += 1, Gov -= 1}
+
+Q32. [Runoff] Oboro had the period right before lunch off, so you tasked him with camping the prime campaign spot right outside the campus metro station.
+However, someone beat him to the punch—a FinAid worker handing out flyers for Satsuki’s campaign.
+A quick check of the class schedule reveals the student skipped class to reserve the spot; a direct violation of election bylaws.
+How do you handle this dispute?
+[Route = A] Have Security personnel step in to cite the violation, clearing the spot immediately without entangling your own team
+(Uniformed Security guards arrive within minutes, strictly enforcing the class-attendance bylaw and removing Satsuki's representative from the station grounds.
+Leveraging Security's enforcement authority secures you the prime location cleanly and efficiently, demonstrating the undeniable perks of Mouri's machinery.
+However, passing students view the cold, heavy-handed removal of a struggling FinAid worker as an uncomfortable display of state power, slightly souring your grassroots appeal)
+{Mouri += 1, Gov += 2, FinAid += 2, Clubs += 1, Budget = 3}
+[ ] File a formal complaint with the Election Committee, demanding Satsuki's campaign forfeit the spot for breaking election rules
+(The committee rules in your favor, forcing Satsuki's team to yield the spot and take a public slap on the wrist.
+However, Satsuki's campaign captains immediately scapegoat the FinAid student, stripping his shift pay and putting his grant at risk.
+You secure the prime location, but punishing an exploited student leaves a sour taste in the mouths of campus reformers and costs you standing among FinAid voters)
+{FinAid += 2, Satsuki -= 2, CRC += 1, Gov += 1}
+[ ] Offer a peaceful resolution, realizing his situation as a FinAid student and the pressure he's under from Satsuki's team
+(When approached, the terrified student admits Satsuki's field captains threatened his FinAid standing if he didn't secure the spot early.
+Instead of turning him in, you offer to share the area so he doesn't lose his pay.
+Stunned by your empathy, the worker quietly spreads the word among his peers about your fairness,
+earning your campaign significant grassroots goodwill among the FinAid community without triggering an administrative war)
+{FinAid -= 2, Satsuki += 1, Poll += 1}
+[ ] Drop the issue entirely and set up elsewhere—reporting a student forced into rule-breaking by Satsuki's machine only harms the victim
+(You take the high road, refusing to let a struggling student get thrown under the administrative bus just to win a turf battle.
+While ceding the prime metro station spot hurts your campaign's lunch-hour exposure and slightly dampens your runoff reach, your quiet integrity does not go unnoticed.
+It reinforces your image as a leader who actually practices what he preaches regarding student welfare)
+{FinAid -= 2, Satsuki += 2, CRC -= 2, Poll -= 1}
+
+Q33A. [Runoff] You have a rare day off in the middle of the hectic campaign season.
+While you don't have to worry about campaign logistics thanks to Mouri's machinery running in the background,
+a subtle, uneasy tension lingers over the CRC room.
+How do you choose to spend your free day?
+[ ] Chisato
+(You and Chisato take a quiet walk through the park near the dorms, away from the constant chatter of campaign strategy.
+She speaks openly about her anxiety—not about winning the runoff, but about how much control Mouri and Security now hold over your team.
+You spend the afternoon reassuring her, promising that no matter how much Mouri pulls the strings behind the scenes, you are still running this campaign for the CRC.
+Rebuilding her trust restores her spirit, giving you both the quiet resolve needed to face the final push)
+{Chisato += 3, CRC += 2, Poise += 1}
+[ ] Michiru
+(You invite your assigned bodyguard out into town for lunch, treating her like a normal peer rather than a Security watchdog.
+Away from Mouri's watchful eyes, Michiru's stoic, robotic posture slowly softens.
+While she remains bound to her official duty, she softly expresses a rare moment of personal gratitude,
+admitting that guarding your campaign feels different from any assignment she's been given before.
+It's a calm, sweet afternoon that deepens your mutual trust without triggering Security's suspicion)
+{Poise += 1, Mouri += 1, CRC += 1}
+[ ] Mouri at the Security HQ
+(You use your day off to visit the Security HQ, sitting down with Mouri to review high-level voter analytics and polling metrics.
+Mouri welcomes your initiative, commending your ruthlessly professional work ethic and treating you like a true political partner.
+You gain invaluable insights into the Treasury's weak points and secure additional operational resources for the final debate,
+though immersing yourself in machine politics leaves you feeling just a bit colder)
+{Mouri += 3, Poise += 2, Gov += 2, Poll += 1}
+
+Q33BCD. [Runoff] You have a rare day off in the middle of the hectic campaign season.
+Who do you choose to spend the day off with?
+[Still a member] Chisato
+[Still a member] Mifuyu
+(You spend the day with Mifuyu helping out with campaign logistics away from the public eye.
+Between sorting through stack after stack of voter feedback forms and grabbing lunch together at a quiet café,
+she lets her usual professional guard down, sharing her gentle, honest thoughts about how much working alongside you means to her.
+It’s a calm, reassuring day that deepens your mutual trust and leaves both of you ready to tackle the rest of the runoff)
+{CRC += 1, Poise += 1}
+[ ] Michiru
+(You and Michiru take a walk through town to catch your breath.
+You watch a very average movie, have lunch at a diner, bought her a necklace, all the couple stuff.
+Her muted expression shows her smiling all the while, yet you can't help but notice a pang of guilt behind it
+As you two round off the day back at the CRC HQ, she confesses something to you...)
+[ ] Isara
+(Q30-1): (You and Isara spend the entire day on a grueling apology tour across town.
+You hunt down every single member who walked out to personally take accountability for the HR disaster, apologize for the misstep, and ask for a second chance.
+Seeing you swallow your pride alongside Isara's quiet, heartfelt appeals gradually melts their anger.
+By the time the sun sets, one by one, the entire team agrees to return to HQ.
+You’ve successfully pulled your campaign back from the brink of total collapse)
+{CRC += 25}
+Else: (You and Isara head out into town for a much-needed break from campaign politics.
+You grab lunch at a quiet local cafe, browse through a nearby bookstore, and enjoy a peaceful walk through the park away from the glaring eyes of the Student Council.
+Seeing her relax, laugh, and smile without the constant weight of FinAid stigma or campaign stress makes every second worth it.
+You return to HQ fully recharged, with a renewed fire to win this runoff for her and everyone sharing her struggles)
+{CRC += 1, FinAid -= 1}
+
+Q33-1BCD. [Runoff] You and Chisato take a walk through town to catch your breath.
+Along the way, you run into the old chapel staff member your mother used to work for.
+Desperate, he begs the two of you to step in as last-minute replacement models for a mock wedding ceremony.
+Chisato’s eyes light up with eager excitement, but as a Presidential candidate, getting caught with your campaign manager in wedding attire could turn heads.
+Do you agree to help?
+[ ] Agree to help out with the mock ceremony to make Chisato happy and support an old family contact
+50%: (The ceremony goes off without a single hitch.
+Dressed in full wedding attire, you and Chisato share a quiet, beautiful moment together away from the chaos of Takafuji politics.
+The photos turn out fantastic and Chisato is over the moon; it’s a flawless day off that brings the two of you closer than ever)
+{CRC += 2, Chisato += 5}
+25%: (A student photographer spots you two at the altar, and photos of the event immediately circulate across social media.
+Fortunately, Asougi frames it as a sweet, wholesome, and surprisingly humanizing moment of community work.
+Voters find the romantic chemistry charming, giving your public profile an unexpected bump in general popularity)
+{Chisato += 5, Poll += 2, Optics -= 1}
+25%: (A KitsuNews reporter catches you at the altar and immediately publishes a scandalous front-page headline:
+"Conflict of Interest or Wedding Bells? Candidate Uses Campaign Manager for Private Romantic Getaways!"
+Satsuki’s supporters mock your lack of professional boundaries, and you had to put out administrative fires instead of campaigning)
+{Chisato += 3, Poll -= 2, Optics -= 1}
+[ ] Politely decline the offer, explaining that you can't risk generating bad PR so close to Election Day
+(Chisato lowers her head in mild disappointment, her shoulders slumping slightly as her excitement fades.
+However, she quickly manages a gentle, understanding smile, acknowledging that keeping a clean, professional profile during the runoff has to come first.
+You safely avoid any potential tabloid scandals, but the lingering what-if leaves the rest of your walk together feeling just a little bit quieter than before)
+{Chisato -= 1, CRC -= 1, Optics += 1}
+
+Q33-3BCD. [Black] She confesses that she was actually a plant sent by Security to monitor your campaign, passing every update directly to Mouri's inner circle.
+Tears stream down her face as she admits her guilt.
+Before you can process her confession, she bursts out of the clubroom, sobbing uncontrollably.
+You rush to follow her, but three Security lackeys drag you into a blacked-out van.
+You wake up tied to a chair with Mouri standing over you.
+He lays out the dark truth: Security embezzled funds to keep their spy, Michiru's dear friend, on life support after a mission exposing the Katagiri-General Affairs deal went wrong.
+He hid Kana's fate from Michiru to protect her, but your campaign's surge threatens to expose everything.
+Mouri gives you an ultimatum: align your campaign with Security to protect them, or have your platform incinerated before Election Day.
+How do you respond?
+[ ] Expose Mouri's plot to your campaign team immediately, refusing to play along even if Security claims it's protecting Kana and Michiru
+(Exposing the embezzlement plot and Kana's cover-up unifies your core team like never before,
+but it officially transforms Mouri into an active enemy who will deploy every administrative weapon available to destroy your campaign before the polls open)
+{Route = C, Budget = 1, Gov -= 3}
+[ ] Keep the embezzlement documents secret, feigning compliance with Mouri to secretly use the leak against Moheiji
+(You offer your team a brief excuse for your absence and quietly pocket the encrypted files.
+By playing along with Mouri's scheme, you gain access to dirt on Moheiji that helps your chances)
+{Mouri += 3, Chisato -= 2, CRC -= 2, MoheijiPoll -= 2}
+[ ] Put campaign strategy on hold and track down Michiru to tell her the truth about Kana and Mouri's operation
+(You slip past Security's monitors and search the campus grounds, finding Michiru weeping near the River Lock Gate.
+Revealing Security's underbelly puts your safety at risk, but bringing the full truth to light gives you the ultimate moral leverage needed to dismantle Mouri's plot from the inside)
+{CRC += 3, Gov -= 1}
+
+Q33E. [Runoff] You have a rare day off in the middle of the hectic campaign season.
+Normally, you'd spend this catching your breath with Chisato or the rest of the CRC.
+But the clubroom is dead silent.
+Since you made your deal with Moheiji, the team has gutted itself.
+Instead of a peaceful break, your phone buzzes.
+It's Tatsumi Moheiji, summoning you to the General Affairs HQ to synchronize your debate strategy.
+How do you handle your new boss?
+[ ] Swallow your pride and head over immediately, ready to take his instructions
+(You walk into General Affairs HQ and are immediately treated like a junior staffer.
+Moheiji hands you a stack of opposition research aimed squarely at Satsuki's Treasury.
+You are expected to be his attack dog on the debate stage, softening her up so he can swoop in as the reasonable populist.
+It’s humiliating work, but leaning into the role solidifies General Affairs' protection for what's left of your club)
+{Poise -= 2, MoheijiPoll += 1, Gov += 2}
+[ ] Show up, but demand that he treat you as an equal partner in this alliance
+(You march in and attempt to assert your boundaries, demanding equal input on the debate strategy.
+Moheiji pauses, then bursts into genuine, hearty laughter.
+He pats you on the shoulder condescendingly, reminding you that a captain without a crew is just a guy in a sinking boat.
+He hands you your script anyway.
+Your weak attempt at defiance only highlights your complete lack of leverage)
+{Poise -= 2, MoheijiPoll += 1, Gov += 2}
+
+Q34ABCD. [Debate] This is your final opportunity to share the stage with Satsuki and Moheiji, and your last real chance to peel off wavering voters before the polls open.
+The debate moderator turns to you and grants you the floor for your opening cross-examination.
+Who will you target with your first major attack?
+[ ] Satsuki
+[ ] Moheiji
+[ ] Both
+
+Q34(-1ABCD/E). [Debate] You turn directly toward Head Treasurer Shinonome Satsuki to open your cross-examination.
+Which line of questioning do you hit her with?
+[ ] Does your Club Reform Plan not ignore the cultural and social value of student life, reducing our vibrant academy down to a cold, heartless financial spreadsheet?
+(Chisato clenches her fist in approval—framing Satsuki as a heartless bureaucrat directly attacks her biggest vulnerability.
+Satsuki attempts a razor-sharp defense of fiscal responsibility,
+but your question successfully forces her onto the back foot, rallying single-issue club voters and fence-sitters to your side)
+{Clubs -= 3, Poll += 2, SatsukiPoll -= 1}
+[ ] How can you champion fiscal prudence when your proposed FinAid loan conversion forces low-income students into predatory debt traps just to get an education?
+(Satsuki’s eyes narrow, but she coolly insists that loans encourage personal accountability and fiscal discipline.
+While FinAid supporters and social reformers cheer your blunt callout,
+traditionalist and conservative fence-sitters in the crowd look visibly uncomfortable with the polarizing ideological clash)
+{FinAid -= 3, Gov -= 1, Econ -= 1}
+[ ] Why do you continue to rigorously enforce the 80% Rule rather than allowing open-market purchasing for student groups?
+(You hit Satsuki on a hyper-niche administrative technicality.
+She barely blinks, easily reciting three separate clauses of institutional budget law while pointing out that your proposal would violate existing vendor contracts.
+You end up looking completely out of your depth on policy, handing Satsuki an easy win on stage)
+{Poise -= 2, Poll -= 2, Econ -= 2, Eighty += 1}
+
+Q34-2ABCD. [Debate] You pivot toward General Affairs candidate Tatsumi Moheiji to initiate your attack.
+What question do you put to him?
+[ ] How can the student body trust a candidate who relies on backroom bribery and illegal funding promises to poach behind closed doors?
+(Moheiji squints beneath his mask, attempting to laugh off the allegation as unfounded political gossip.
+However, the direct callout leaves a sharp, unpleasant lingering doubt among undecided voters,
+effectively neutering his attempt to present himself as a clean, populist alternative)
+{Gov -= 1, MoheijiPoll -= 2}
+[ ] Your club funding increase is paid for by expanding FinAid, but isn't your plan just exploiting unpaid labor—and won't having more FinAid students alienate your own core base?
+(You strike directly at the glaring contradiction in Moheiji's platform.
+By exposing that his budget relies on exploiting free student labor, you disgust human rights advocates while simultaneously triggering his traditionalist base,
+who are already hostile toward FinAid students and furious at the thought of making them more prevalent on campus.
+Moheiji stammers as his coalition takes a massive, dual hit)
+{Optics += 1, FinAid -= 2, MoheijiPoll -= 3}
+[ ] You claim to represent the average student, so why does General Affairs treat FinAid workers like an endless pool of cheap, disposable labor for school maintenance?
+(Moheiji smoothly spins his policy, arguing that General Affairs provides vital job training and work experience for students in need.
+While you manage to highlight the exploitative nature of the system, his populist deflection lands surprisingly well with the mainstream audience, leaving the exchange a wash)
+{Gov += 1, FinAid += 1}
+
+Q34-3ABCD. [Debate] You step to the center of the stage, taking a deep breath before launching a dual broadside at both established front-runners.
+How do you press them simultaneously?
+[ ] Between Satsuki's heartless austerity and Moheiji's corrupt backroom games, isn't it clear that neither of you actually care about regular students?
+(A fiery populist attack. While the dramatic line draws enthusiastic cheers from your diehard supporters,
+both Satsuki and Moheiji easily team up to dismiss you as an unserious candidate relying on cheap insults instead of policy.
+It creates great theater, but fails to move any uncommitted voters into your column)
+{CRC += 1, Poise -= 1, Optics -= 1}
+[ ] Whether it is turning grants into loan traps or expanding mandatory labor hours, why do both of your platforms treat our most vulnerable FinAid peers as political bargaining chips?
+(You attempt to draw a parallel between Satsuki’s debt proposal and Moheiji’s work programs,
+but the comparison comes off as forced and convoluted under the tight debate timer.
+Both opponents easily clarify their positions, leaving you looking like you're reaching for outrage rather than offering substantive policy alternatives)
+{Gov -= 1, FinAid -= 2, Poise -= 1, Poll -= 1}
+[ ] Neither of you has offered a single real solution for institutional reform—so why should voters choose between a financial dictator and a backroom fixer?
+(An overly aggressive, mudslinging gamble. The unprovoked hostility completely backfires—
+the debate moderator immediately cuts your microphone to sternly reprimand you for violating debate decorum.
+The audience murmurs in disapproval, casting your campaign as uncouth, desperate, and unpresidential)
+{Poll -= 2, Poise -= 2, Gov -= 3, Optics -= 2}
+
+Q35. [Debate] The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room.
+Satsuki's rigid policy advisors and Moheiji's smooth-talking PR reps are already swarming the reporters to control the narrative.
+You need to deploy your own surrogates to spin the debate in your favor.
+How do you coordinate your team?
+[Still a member] Send Chisato in to aggressively hammer home our outsider appeal and attack Satsuki's robotic performance
+(Chisato marches into the lobby with her clipboard clutched like a weapon.
+She ruthlessly shoots down the Treasury's spin, reminding the press how Satsuki completely failed to connect with the audience on a human level.
+It’s an aggressive, highly effective deployment that cements your image as the populist victor of the night, giving you a strong post-debate polling bump)
+{CRC += 2, Poll += 2, Optics -= 1}
+[Still a member] Have Mifuyu circulate quietly among the independent reporters to break down our club audit compromise, ensuring we look like a serious policy campaign
+(Mifuyu avoids the loud, sensationalist Asougi cameras, instead pulling aside reporters from the Newspaper Club and smaller broadsheets.
+With a soft smile and meticulous notes, she thoroughly explains the math behind your alternative club audit.
+It’s a tactical move that secures positive write-ups in the more serious papers, reinforcing your credibility with moderate and academic voters)
+{CRC += 1, Poll += 2, Optics += 2}
+[ ] We don't need to play these media games. The debate speaks for itself, so let's just pack up and go home
+(You usher your team out the back exit, leaving the lobby entirely to the opposition.
+Without anyone there to defend your performance, Satsuki's advisors and Moheiji's reps completely dominate the post-debate narrative,
+tearing apart your answers and framing your platform as structurally unsound.
+By morning, the campus consensus is that you lost the debate, halting your runoff momentum entirely)
+{Poise -= 2, Poll -= 3}
+[ ] Surrogates? I'm the candidate. I'll walk into the spin room and field the media's questions myself
+[Poise >= 3]: (You stride confidently into the press pool, catching Asougi reporters completely off guard.
+Bypassing the usual surrogate buffer makes you look incredibly accessible and transparent.
+While you take a few tough questions about your budget math,
+your sheer charisma and refusal to hide behind PR reps earn you a respectable, if modest, bump in the media cycle)
+{Poise += 2, Poll += 2, Gov -= 1, Optics -= 1}
+[Poise < 3]: (You step directly into the lion's den without a buffer.
+Asougi reporters, smelling blood in the water, instantly swarm you with rapid-fire gotcha questions regarding the exact logistical details of your FinAid alternative.
+Exhausted from the debate, you stumble over a key figure and lose your temper slightly.
+The media captures the gaffe on camera, running the clip the next morning to paint you as unpresidential and erratic.
+It's a massive, self-inflicted wound)
+{Poise -= 2, Poll -= 3, Optics -= 2}
+
+Q36ABCD. [Runoff, Route = A or (Route = B, C, D and Eighty = 0)] The morning after the Town Hall, Asougi broadcasts its final pre-election polling snapshot.
+Your campaign is hovering right on the edge of a historic breakthrough—but casual, non-aligned voters remain undecided.
+With less than 48 hours before the polls open, where do you direct your Supporters' Association for one last major push?
+[ ] Launch an all-out blitz across high-traffic hubs like the metro station and main cafeteria
+(Your volunteers flood the main thoroughfares, handing out thousands of summary pamphlets detailing your club protection plan.
+The sheer visibility keeps your campaign top-of-mind for standard students rushing between classes, giving your general voter turnout a late-game bump)
+{Poll += 2, Clubs -= 2}
+[ ] Target non-aligned, mid-sized organizations like the Track Team and Debate Club to negotiate silent endorsements
+(Your team conducts a series of quiet, professional meetings with neutral club leaders who are terrified of Satsuki's audits but skeptical of Moheiji's backroom reputation.
+Your polished, sensible compromises win over key student leaders, locking in solid support among organized voting blocks)
+{Poll += 2, Clubs -= 1, Optics += 1}
+[ ] Hold an open-mic rally in the central courtyard to keep the heat on Satsuki and Moheiji
+(You set up a basic stage in the quad, inviting regular students to step up and voice their frustrations with the campus administration.
+It turns into an energized, organic town hall that reinforces your standing as the undisputed anti-establishment candidate)
+{Poll += 2, Gov -= 3, Optics -= 1}
+
+Q36BCD-Alt. [Crisis, Eighty > 0] Returning to HQ after a grueling day of campaigning,
+you unlock the CRC door only to trigger a wire connected to a live firework bomb left inside the room.
+It detonates in a terrifying flash of sparks and smoke.
+Sifting through the singed debris, you find an unsent snack order receipt with a heavy threat scribbled on the back,
+explicitly warning that your campaign team will suffer physical harm if you don't immediately drop your anti-80% Rule stance from the platform.
+The club is devastated, assuming the kindly Takos lady must have been forced into giving it up or taken advantage of.
+How do you handle this direct threat?
+[ ] Go public immediately and hold an emergency press conference in front of the damaged clubroom to expose the violent intimidation
+(You hold up the singed threat note directly in front of Asougi cameras, exposing the violent mob tactics being used to suppress an Independent run.
+The story explodes across campus, horrifying neutral students.
+While you can't prove who planted it, the overwhelming wave of sympathy gives your campaign a massive surge in moral high ground)
+{Poll += 2, Gov -= 4}
+[ ] Bring the evidence directly to Mouri and Security to demand a full investigation
+(Route = B): (Security steps in with cold, methodical efficiency.
+Viewing the firework attack as an direct threat to his political investment, Mouri immediately assigns elite bodyguard students to secure your HQ around the clock.
+With your physical safety guaranteed, your campaign operates with total peace of mind, though the heavy security detail turns your cozy clubroom into an armored fortress)
+(Route = C): (Despite having no political alliance with you, Mouri cannot ignore an explosive device detonating on campus grounds.
+Security dispatches a strictly by-the-book patrol to log the incident, sweep the hallway, and post an officer near the wing.
+Mouri himself offers only a cool, pointed remark that Independent campaigns who refuse Security's umbrella shouldn't be surprised when the rain hits—leaving your club physically safe, though slightly rattled by the reminder of your vulnerability)
+{Gov += 3, Optics += 1}
+(Route = D): (Security steps in with cold, methodical efficiency.
+Sensing an opportunity to regain leverage over your campaign, Mouri uses the breach as a pretext to place your team under round-the-clock surveillance detail.
+While it keeps your physical space safe from further attacks, the suffocating police presence stifles your grassroots energy and gives Security a front-row seat to your every move)
+{Gov += 1, Mouri += 1}
+[ ] Comfort the team and visit the Takos lady to check if she was hurt or forced into handing over the spare key
+(Seeing how shaken the club members are, you head down to Takos to make sure she's alright.
+She tears up in horror, claiming a student must have swiped her key ring while her back was turned stocking shelves.
+You leave believing she's an innocent victim in this, though the perpetrator remains at large)
+{CRC += 1}
+[ ] Back down on the 80% Rule stance to guarantee the physical safety of your team
+(Terrified that Chisato or the others could actually be hurt in another explosion, you scrub the 80% Rule repeal from your official platform.
+The immediate threats stop, but your campaign looks spineless.
+Your core supporters are crushed by the sudden retreat, causing your polling numbers to drop sharply)
+{Poll -= 3, Gov += 5, Clubs += 4, CRC -= 1, Eighty = 0}
+
+Q36E. [GA-Puppet] The morning after the debate, you are summoned directly to General Affairs HQ.
+Moheiji hands you a glossy, printed script containing exact, aggressive talking points aimed squarely at Satsuki’s financial record.
+He makes it clear: your job for the remaining 48 hours is to act as his frontline wrecking ball,
+softening up Satsuki’s corporate credibility so General Affairs can sweep up her disillusioned voters.
+How do you execute his orders on the campaign trail?
+[ ] Follow the script word-for-word, ruthlessly attacking the Treasury at every public stop
+(You march out and deliver Moheiji’s scripted attacks with total discipline.
+Satsuki’s polling takes a visible hit under the constant barrage, pleasing Moheiji immensely.
+However, watching you act as a literal mouthpiece for General Affairs deeply disgusts neutral students,
+completely destroying what little outsider credibility you had left)
+{MoheijiPoll += 2, SatsukiPoll -= 2, Gov += 3, Poise -= 2, Poll -= 2}
+[ ] Soften the rhetoric slightly, mixing Moheiji’s anti-Treasury points with your own genuine stance on saving student clubs
+(You deliver his requested critiques, but frame them through your original Save the Clubs message.
+It makes the attacks sound far more natural and persuasive to regular voters.
+Moheiji scoffs at your minor deviation, but accepts it because the strategy effectively pulls moderate voters away from Satsuki)
+{Clubs -= 2, MoheijiPoll += 1, SatsukiPoll -= 1, Gov += 1}
+[ ] Drag your feet on the trail, delivering sluggish, half-hearted speeches to minimize the damage
+(You go through the motions, stumbling over Moheiji’s talking points and refusing to put real energy into the attacks.
+While you spare Satsuki from a full-blown media campaign, Moheiji’s lieutenants notice your passive resistance immediately.
+Moheiji sends a stern warning that General Affairs won't protect a useless puppet)
+{MoheijiPoll -= 1, Poise -= 1, Gov -= 1}
+
+Q37ABCD. [Runoff, Q36ABCD or Q36BCD-Alt-4] The final flyers have been stamped, campaign materials are locked up, and the campus quad has fallen into a stillness you haven't felt in weeks.
+Inside the quiet CRC room, you gather around the desk to share a simple, late-night dinner before turning in.
+How do you address your team on the eve of the vote?
+[ ] Express your deepest gratitude to everyone, reassuring them that whatever happens, what you built together was worth it
+(You speak from the heart, thanking everyone for turning a humble snack club into a genuine political movement.
+The quiet moment deepens your team's bond, leaving everyone rested, emotionally grounded, and ready for whatever comes next)
+{CRC += 2, Poise += 1, Optics -= 1}
+[ ] Keep the team's focus razor-sharp, reminding them that Satsuki and Moheiji will pull out all the stops in the final hours
+(You warn the team against early celebrations, pointing out that both established fronts are backed into a corner and will fight dirty before the polls open.
+The mood in the room turns serious and hyper-vigilant, ensuring your volunteers stay sharp and on high alert)
+{Poise += 2, Optics += 1}
+[ ] Spend the evening methodically reviewing voter turnout metrics, district breakdowns, and poll-watching assignments
+(You pore over campaign maps and spreadsheet projections, double-checking every detail for the ground game on Election Day.
+While it lacks emotional warmth, the rigorous organizational check guarantees your campaign machinery will run with total efficiency)
+{Poise += 1, Optics += 2, Poll += 1}
+
+Q37BCD-Alt. [Crisis, Q36BCD-Alt-[123]] High-gloss smear flyers suddenly flood campus.
+The headlines claim Chisato’s father—who were friends with the founder of Takos before a bitter falling out—
+is using his daughter as a proxy in a personal vendetta aimed at uprooting Takos and destroying the academy's primary supplier.
+With the student body panicking over losing their main campus grocery store, how do you counter this targeted smear?
+[ ] Pivot the platform: Adopt Chisato’s dad's proposal to replace closed-door supply monopolies with an open, competitive bidding process
+(Instead of getting dragged into a personal family drama, you turn the crisis into policy.
+You propose ending closed-door supplier exclusivity in favor of a transparent, competitive bidding system that protects affordable snack prices while opening up fair trade.
+It disarms the smear entirely and wins over policy-minded fence-sitters)
+{Chisato += 1, Econ -= 1, Optics += 2, Poll += 2}
+[ ] Launch a counter-offensive to aggressively fight the lie in the media and clear his name
+(You deploy your press team to hand out fact-check sheets explaining the true history and proving Chisato's campaign has zero interest in shutting down Takos.
+While you clear his name among rational voters, getting dragged into public mudslinging bogs your campaign down in defensive PR right when you need to make your closing push)
+{Chisato += 2, Poll -= 1}
+[ ] Ignore the smear entirely and keep your campaign focused on your core platform
+(Taking the high road backfires.
+Unanswered lies quickly spread among regular students who rely on Takos every day for lunch and snacks.
+Whispers of a personal grudge sour your reputation, causing you to lose ground among mainstream voters)
+{Poll -= 2, Econ += 1}
+[ ] Back down and issue a public statement reassuring the student body that Takos will never be touched
+(In a bid to end the panic, you issue a defensive apology.
+The opposition immediately frames this as a soft admission of guilt.
+The smear campaign achieves its goal, mortally wounding your candidacy 24 hours before the polls open)
+{Poll -= 3, Poise -= 2, Econ += 2, Eighty = 0}
+
+Q37E. [GA-Puppet] It is the eve of Election Day, and your internal polling has unexpectedly surged.
+By attacking Satsuki so effectively, you’ve pulled far more independent and moderate votes into your column than General Affairs ever anticipated—
+endangering Moheiji’s own path to victory.
+Moheiji summons you to his office, drops his friendly populist facade, and issues a cold demand:
+You must use your final address tomorrow to formally withdraw from the race and endorse him.
+He reminds you that if you refuse, General Affairs will destroy what's left of the CRC the moment he takes office.
+[ ] Yield to his demand: agree to drop out and endorse him on stage tomorrow
+(Moheiji smiles warmly, clapping you on the shoulder and praising your pragmatic maturity.
+He guarantees that the CRC will receive full funding and protection under his administration.
+You have officially secured the club's survival, but at the total expense of your personal integrity and candidacy)
+{MoheijiPoll += 3, Poise -= 3, Gov += 5}
+[ ] Nod and agree to his face, but secretly resolve to double-cross him live on stage tomorrow
+(You play the dutiful puppet, bowing your head and accepting his script.
+Moheiji lowers his guard completely, confident that he has you fully under control.
+Behind your calm facade, your blood boils—you are setting up an explosive, high-stakes betrayal at the Main Hall)
+{Poise += 3, Gov -= 3, MoheijiPoll += 1}
+[ ] Refuse him outright to his face: state that you are taking your campaign all the way to the ballot box
+(Moheiji’s eyes turn icy cold.
+Without raising his voice, he revokes your campaign's General Affairs backing on the spot.
+Within hours, his goons strip your posters, confiscate your stage permits, and abandon your campaign to the wolves,
+leaving you completely stranded 24 hours before the vote)
+{MoheijiPoll -= 3, Gov -= 4, CRC -= 5, Budget = 0}
+
+Q38ABCD. [Crisis] On the eve of Election Day, an emergency summons arrives from the Election Committee.
+General Affairs, acting on anonymous tips, has formally challenged your campaign's eligibility.
+They allege illegal off-book funding and administrative irregularities, demanding an immediate snap audit of your ledger.
+If you fail to clear your books before tomorrow morning, your campaign will be suspended and your name stricken from the ballot.
+How do you survive this administrative ambush?
+[Route = A, B] Call upon Mouri to deploy Security's legal team and assert jurisdictional authority over the Committee
+(You call Mouri's office.
+Within fifteen minutes, uniformed Security representatives march into Committee HQ, invoking emergency administrative overrides to halt the proceedings indefinitely.
+The threat vanishes instantly, but watching Security step in to squash a civil audit leaves neutral observers deeply uneasy,
+souring your anti-establishment credentials while pulling you deeper under Mouri's thumb)
+{Mouri += 2, Gov += 4, Poise += 1, Optics += 1}
+[Still a member] Hand over our financial ledger immediately and let Mifuyu ruthlessly dismantle their accusations with raw, airtight accounting
+Q14BCD-3: (Mifuyu's accounting is meticulous, but as the committee scrutinizes the 30,000 yen entry, they flag it as suspect faculty financing.
+To protect Hazuki from administrative punishment, Mifuyu is forced to perform frantic legal gymnastics to reclassify the funds.
+You clear the audit and stay on the ballot, but the uncomfortable close call leaves Hazuki shaken and exposes your campaign to quiet whispers of faculty favoritism)
+{Poise -= 1, CRC -= 2, Poll -= 2, Optics -= 1}
+Else: (Mifuyu steps up with her binders full of colors, completely taking control of the room.
+She breaks down every single yen with terrifying precision, leaving the committee members sputtering as she proves every transaction complies with election bylaws.
+It is an absolute administrative masterclass that thoroughly embarrasses your accusers, cementing your reputation as a disciplined and credible campaign)
+{Poise += 2, CRC += 2, Optics += 2, Poll += 2}
+[ ] Turn the audit into a public spectacle: hold an emergency rally outside Committee HQ, framing the audit as Moheiji's desperate attempt to steal the election
+(You gather the press and crowd outside the committee doors,
+delivering a fiery speech accusing them of weaponizing red tape to eliminate an Independent candidate on the eve of victory.
+Asougi cameras capture the roaring crowd outside, turning the snap audit into a massive campus news story.
+Terrified of being seen as a puppet for General Affairs, the Committee hastily defers the audit until after the election, giving your campaign a massive populist surge)
+{Poise += 2, Gov -= 4, Poll += 2, Optics -= 2}
+[ ] Spend the entire night auditing every receipt yourself with the team, scrubbing any ambiguous items before presenting the books
+(Your team pulls an all-nighter in HQ, re-checking every single receipt, flyer order, and snack expense line-by-line.
+You present an unassailable financial report just as dawn breaks, forcing the Committee to reluctantly dismiss the charges.
+You safely preserve your spot on the ballot, but pulling an all-nighter leaves your entire team completely exhausted going into Election Day)
+{CRC -= 2, Poise += 1, Optics += 1}
+
+Q38E. [GA-Puppet, Q37E-[12]] You return late at night to the CRC HQ.
+Since you aligned with General Affairs, the room has been practically deserted—
+Non-chan quit, the Supporters' Association disbanded, and the vibrant energy of the primary is completely dead.
+You found Chisato sitting alone at her desk in the dim light.
+She found a draft of Moheiji's withdrawal speech on your clipboards.
+With tears welling in her eyes, she asks if you truly sold out everything you stood for just to play politics with That Guy.
+[ ] Tell her the sad, cold truth: principles don't protect club budgets, power does. This was the only way to save our home
+(Chisato looks at you as if you're a stranger.
+She buries her face in her hands, weeping quietly not out of anger, but out of sheer heartbreak over what politics turned you into.
+She doesn't leave, but the heavy, suffocating silence in the room marks the complete death of the CRC's spirit.
+Was this truly worth it?)
+{Chisato -= 5, CRC -= 5, Poise -= 2}
+[Q37E-2] Reassure her in secret that it's a trap—you're going to destroy Moheiji on stage tomorrow
+(You pull her close and whisper the truth: you fed Moheiji a lie to keep him off guard, and tomorrow you're burning his machine to the ground.
+Chisato’s eyes widen in shock before a fierce, resolute smile returns to her face.
+Faith restored, she squeezes your hand tightly, ready to stand by you for one last wild stand)
+{Chisato += 5, CRC += 3, Poise += 2}
+
+Q38E-Alt. [GA-Puppet, Q37E-3] Having told Moheiji to go to hell, you return to the CRC room only to find General Affairs goons actively raiding your HQ.
+Invoking emergency administrative authority, they carry out desks, seize your remaining flyer inventory,
+and lock down the room under the guise of an unauthorized campaign office audit.
+Chisato is standing outside in the hallway, holding a single box of personal belongings, her eyes red from fighting back tears.
+Without General Affairs' shield or Security's backing, your campaign has been physically dismantled overnight.
+[ ] Sit on the hallway floor with Chisato, organize what few flyers you have left, and promise to fight on foot tomorrow
+(You refuse to let them break your spirit.
+Sitting under the dim hallway lights, you and Chisato spend the night hand-writing basic signs on the back of leftover cardboard.
+Seeing your absolute refusal to surrender fills Chisato with immense pride. You have lost your equipment, but you have restored the soul of your campaign)
+{Chisato += 6, CRC += 4, Poise += 3, Gov -= 3}
+[ ] Rage against the goons, demanding to know how they can live with themselves as spineless thugs
+(You let your anger fly, shouting down the General Affairs workers as they lock the CRC door.
+They ignore you with cold indifference, but venting your fury gives you a temporary surge of adrenaline.
+Chisato gently pulls you away, reminding you that saving your voice for tomorrow is the only revenge that matters)
+{Poise += 1, Gov -= 2}
+[ ] Realize the sheer hopelessness of your situation and collapse into silence beside Chisato
+(The crushing reality of machine politics hits you all at once.
+Without an office, equipment, or backing, taking the stage tomorrow feels like walking to an execution.
+Chisato quietly wraps her arms around you, offering silent comfort as the gravity of your defeat sets in)
+{Poise -= 4, CRC -= 2, Poll -= 2}
+
+Q39AD. [Black] Election Day arrives, but a nightmare unfolds: your phone rings, and a mysterious voice announces that Chisato has been kidnapped.
+You are ruthlessly puppeteered from one end of campus to another, sent on a desperate wild goose chase designed to burn the clock and force you to miss your final Presidential speech.
+Exhausted and running out of time, you finally reach the River Lock Gate.
+Expecting a shadow operative, you instead find a phone sitting alone on a bench.
+Picking it up, the bitter, unmistakable voice on the other end belongs to none other than the disgraced Oosawa Yuina from the Katagiri Faction—
+acting out of pure vengeance to ruin your campaign before you can reach the podium.
+How do you deal with her over the line to secure Chisato's location and make your speech in time?
+[ ] Call her bluff and cut right through her bitter monologue, demanding Chisato's location immediately
+[Poise >= 3 or CRC >= 4, else 70%]: (You cold-read her desperation, refusing to let her drag out her revenge speech.
+Rattled that her dramatic moment was completely shut down, she bitterly snaps Chisato’s location at the old storehouse before hanging up.
+You sprint over, untie a unharmed Chisato, and jump onto Kii and Ai’s bicycles, speeding toward the Main Hall just as time expires)
+{Poise += 2, Poll += 2, Gov -= 2}
+[Fail]: (Your blunt tone pushes her over the edge.
+Enraged by your lack of fear, she hangs up the phone entirely, leaving you in total silence.
+By the time you blindly search the surrounding grounds and finally locate Chisato, the timer on the Town Hall stage has long expired, forcing your campaign to forfeit the address)
+{Ending: Z1}
+[ ] Play along with her rant about Mouri and the Katagiri Faction, feeding her ego to get her to spill the location
+[Poise >= 1 or CRC >= 2, else 90%]: (You lower your voice and feign intense interest in her grievance, letting her boast about her scheme to ruin Mouri's investment.
+Pleased that she finally got her audience, she carelessly lets slip that Chisato is being held right behind the Lock Gate control room.
+You rush in, free Chisato, and hop onto the back of the monkeys' bikes, arriving at the Main Hall with seconds to spare)
+{Poise += 2, Poll += 2, Gov -= 2}
+[Fail]: (You try to indulge her rant, but her paranoia catches on.
+Realizing you are just playing for time to reach the debate stage, she mocks your amateurism and abruptly severs the line.
+You spend crucial minutes tracking down the room, leaving you completely out of time to reach the Main Hall before the moderator closes the stage)
+{Ending: Z1}
+[ ] Remind her of the legal consequences and threaten to turn this entire recording over to the Election Committee and Asougi
+[Poise >= 4 or CRC >= 5, else 60%]: (You point out that a disgraced figure orchestrating a kidnapping on campus grounds will guarantee her permanent expulsion and public ruin.
+Terrified of further legal backlash, she cracks under the pressure, blurting out Chisato’s whereabouts before fleeing.
+You rescue Chisato, leap onto the back pegs of the monkeys' bicycles, and race frantically toward the podium)
+{Poise += 2, Poll += 3, Gov -= 3}
+[Fail]: (Having already lost everything through her own scandal, she laughs hysterically at your threats, reminding you she has nothing left to lose.
+She burns the remaining time on the clock mocking your helplessness before cutting the call.
+The severe delay leaves you physically exhausted and unable to reach the stage before the event is officially called off)
+{Ending: Z1}
+
+Q39(BC/E-Alt). [Crisis/GA-Puppet, (Route = B, C and (Q37ABCD or Q36BCD-Alt-4 or Q37BCD-Alt-4)) or Q37E-3] On the morning of the final address, General Affairs attempts one last dirty play to keep you off the stage entirely.
+When you arrive at the Main Hall, a line of General Affairs lackeys blocks the candidate entrance, claiming your accreditation badge has been temporarily suspended pending an emergency administrative review.
+They intend to stall you in the foyer until the debate moderator calls time and forces your campaign to forfeit.
+[ ] Raise your voice to create a massive scene in the lobby, forcing the press and students to look over
+[Poise >= 2, else 80%]: (You shout at the top of your lungs, calling out General Affairs for physically barring a presidential candidate from the podium.
+Asougi camera crews immediately pivot their lenses toward the commotion.
+Terrified of a live press scandal right outside the auditorium doors, the marshals reluctantly step aside and let you pass)
+{Poll += 3, Gov -= 3, Poise += 2}
+[Fail]: (You try to raise your voice, but a thick wall of General Affairs enforcers quickly surrounds you, drowning out your shouts under calculated cross-chatter.
+By the time an Asougi crew notices the commotion, the timer on the Town Hall stage has long expired, forcing your campaign to forfeit)
+{Ending: Z3}
+[ ] Use Chisato as a distraction to slip past the blockade through the backstage side door
+[Chisato >= 3, else 90%]: (Chisato intentionally drops her box of materials, sending papers flying across the floor to draw the marshals' attention.
+While they reflexively glance down, you dart past the turnstiles and sprint down the backstage hallway, reaching the stage wings just as your name is called)
+{Chisato += 2, Poise += 2, Poll += 1}
+[Fail]: (Chisato drops her box of supplies to draw their attention, but the General Affairs marshals see right through the ploy.
+Two enforcers move to block the side door before you can even take a step, trapping you both in the foyer until the moderator officially closes the stage)
+{Ending: Z3}
+[ ] Try to reason with them using election bylaws
+[Poise >= 4, else 70%]: (You try to argue procedural rules with people who take direct orders from Moheiji.
+They smugly ignore your points, burning valuable time.
+You eventually have to physically shove your way through, arriving at the podium disheveled, out of breath, and deeply rattled)
+{Poise -= 2, Poll -= 2, Optics -= 1}
+[Fail]: (You attempt to cite election bylaws, but the marshals smother your legal arguments in an endless loop of bad-faith bureaucratic stalling.
+They hold you in the lobby just long enough for the official timer to run out, sealing your campaign's forfeiture)
+{Ending: Z3}
+
+Q39BC-Alt. [Crisis, Route != D, Q37BCD-Alt-[123]] Election Day arrives, but a nightmare unfolds: your phone rings, and a mysterious voice announces that Chisato has been kidnapped.
+You are ruthlessly puppeteered from one end of campus to another, sent on a desperate wild goose chase designed to burn the clock and force you to miss your final Presidential speech.
+Exhausted and running out of time, you finally reach the River Lock Gate.
+There, standing alone in the quiet, you find Chisato blindfolded with a box-cutter blade pressed against her throat—held by none other than the Takos lady.
+Bitterly dismissing your campaign, she sneers at you for believing in revolutionary nonsense and disrespecting real adult business.
+How do you handle the standoff to save Chisato?
+[ ] Charge in directly to disarm her yourself, putting your own life on the line
+[CRC >= 3, else 80%]: (Ignoring the blade, you sprint forward.
+The Takos lady slashes wildly, grazing your arm, but you tackle her away from Chisato and kick the cutter into the river.
+Chisato breaks free, weeping in sheer relief and terror.
+Just as the Takos lady recovers, the monkeys roll up on their bicycles in the nick of time.
+You secure Chisato, hop onto the back of their bikes, and speed off toward the Main Hall with wind in your hair and blood on your sleeve)
+{Poise += 2, Poll += 3, Gov -= 3, CRC += 2}
+[Fail]: (You rush forward, but the Takos lady panics at your sudden speed. In a violent knee-jerk reflex, she slashes wildly—
+catching Chisato deep across the shoulder before driving the blade into your arm as you tackle her.
+Blood drenches the concrete as you disarm her.
+The monkeys arrive to find both of you collapsed in shock.
+There is no speech today; the bicycles are used to desperately haul both of you to the emergency room, forcing your campaign to forfeit the election)
+{Ending: Z2}
+[ ] Play along with her lecture to stall for time, looking for a split-second gap in her guard
+[Poise >= 2 or CRC >= 2, else 90%]: (You drop your hands and pretend to accept her cynical rant about adult business, feeding her ego to ease the tension on the blade.
+The moment her grip slackens, you lunge forward, yank Chisato out of her grasp, and shield her with your body.
+Right on cue, Kii and Ai skid to a halt on their bicycles, yelling at you to move it.
+You both leap onto the back pegs and pedal like mad toward the Main Hall)
+{Poise += 2, Poll += 2, Gov -= 2, CRC += 1}
+[Fail]: (You try to stall, but your shaky voice betrays your ploy. Realizing you're just playing for time, the Takos lady shoves Chisato hard to the ground while slashing out in anger.
+The blade inflicts a deep, painful laceration across Chisato's arm.
+You tackle the Takos lady, but the standoff burns through your remaining time.
+The monkeys arrive to help, but the delay and medical emergency leave you unable to reach the Main Hall before the debate moderator closes the stage)
+{Ending: Z2}
+[ ] Try to appeal to her humanity, bringing up her long relationship with the CRC and the school
+[CRC >= 5, else 70%]: (You try to remind her of all the quiet afternoons and snack runs, asking if throwing her life away over corporate bitterness is really worth it.
+The emotional plea makes her hesitate, but she panics at her own doubts, resulting in a clumsy, terrifying struggle for the knife.
+You manage to wrench Chisato free unharmed, just as the monkeys ride up to the rescue.
+You jump on the bicycles and sprint for the stage, the clock ticking down to the final second)
+{Poise += 2, Poll += 2, CRC += 3, Gov -= 1}
+[Fail]: (Your sentimental speech only infuriates her further.
+She violently shoves Chisato toward you while slashing out.
+The cutter catches you deep across the forearm, causing heavy bleeding.
+You manage to shield Chisato from further harm as the Takos lady flees, but the shock and blood loss leave you physically unable to stand, let alone deliver a presidential address)
+{Ending: Z2}
+
+Q39E. [GA-Puppet, Q37E-[12]] Election Day arrives.
+Because you are under Moheiji’s wing (or pretending to be), General Affairs escorts step up to your door, smoothly walking you through quiet hallways toward the Main Hall.
+Every student you pass in the corridor gives you a lingering look—some with cold disappointment, others with quiet disgust, knowing you became Moheiji’s lapdog.
+As you stand in the wings of the stage, Moheiji gives you a smug, expectant nod.
+Satsuki watches you coldly from across the aisle.
+[Q37E-1] Suppress your pride, take a deep breath, and accept the role you chose to play
+(You lock away your regrets, telling yourself that saving the club was the only mission that ever mattered.
+You adjust your blazer and step onto the stage with a cold, hollow stoicism, ready to deliver the requested endorsement)
+{Poise -= 2, Optics += 1}
+[Q37E-2] Let the adrenaline flow: memorize the exact moment you will tear his speech in half
+(Your heart thumps against your ribs as you glance at Moheiji’s smug face in the wings.
+You grip his prepared script in your hands, counting down the seconds until you blow the entire election wide open)
+{Poise += 4, Gov -= 2}
+
+Q40ABCD. [Crisis, Q39(AD/(BC/E-Alt)/BC-Alt)-Success] Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live.
+Just as the moderator raises his hand to officially close off the event, the doors at the back of the Main Hall burst open.
+Thousands of stunned eyes fall upon you—your uniform is torn, your breath is ragged, yet you step up to the microphone nonetheless.
+How do you deliver your final address to Takafuji Academy?
+[ ] Expose the entire conspiracy live on stage and demand an end to campus corruption
+(You hold up your bloodied sleeve and lay bare the entire timeline.
+You declare that Satsuki’s cold spreadsheets and Moheiji’s backroom crimes created the rot that allowed this to happen.
+The hall goes dead quiet before exploding into a deafening, historic ovation.
+You frame the vote as a moral choice for the soul of the academy)
+{Gov -= 3, Poll += 3, Poise += 2}
+[ ] Ditch politics entirely and speak directly from the heart about protecting our shared home
+(You ignore your injuries and talk about Chisato, Mifuyu, the CRC, the FinAid students, and the small, beautiful moments that make Takafuji worth fighting for.
+You argue that governance isn't about supply monopolies or financial metrics—it's about protecting the place where people grow up together.
+Tears stream down faces in the crowd; it is an unforgettable, deeply human address that wins over every heart in the room)
+{Poll += 3, CRC += 3, Optics -= 3}
+[ ] Deliver a calm, razor-sharp policy address that proves you can't be broken by terror tactics
+(You adjust your torn jacket, compose yourself, and deliver a breathtakingly precise, presidential address outlining your vision for balanced audits, FinAid dignity, and student freedom.
+The sheer strength of character required to stand up there and deliver a flawless policy pitch after being attacked stuns the establishment.
+You leave no doubt that you are ready to govern)
+{Poll += 3, Optics += 3, FinAid -= 1, Clubs -= 1}
+[ ] Dedicate your final moments to burning down the class system once and for all
+(You turn the entire stage into a rallying cry for the oppressed.
+You call out the system that treats FinAid students like disposable cattle and regular students like financial metrics.
+You promise that tomorrow, the hierarchy ends.
+The entire FinAid section stands on their chairs roaring, igniting an unprecedented, historic turnout that completely reshapes Takafuji Academy)
+{Poll += 2, FinAid -= 5, Gov -= 2}
+
+Q40E. [GA-Puppet, Q39E or Q39E-Alt-Success] The debate moderator introduces you, and thousands of eyes in the packed auditorium turn toward the podium.
+Moheiji watches expectantly from the wings, adjusting his mask with a smug grin.
+Satsuki waits in silence across the aisle.
+The student body is holding its breath, waiting to hear what the Independent candidate has to say.
+How do you close out your campaign?
+[Q37E-1] Deliver the endorsement: formally drop out and urge all your supporters to cast their ballots for Tatsumi Moheiji
+(You swallow your pride and read the script.
+You announce your withdrawal and endorse General Affairs under the guise of saving student organizations.
+The auditorium breaks into uncomfortable, scattered applause, mixed with audible scoffs and boos from disaffected independents.
+The CRC’s safety looks secured, but you become a campus pariah—despised by reformers for selling out as yet another lapdog)
+{Poll -= 100, MoheijiPoll += 5, Gov += 10, Poise -= 5}
+[Q37E-2] Tear up Moheiji's script live on stage, expose his extortion, and declare that neither machine deserves to rule Takafuji
+Q38E-1: (Because you kept Chisato completely in the dark, Moheiji and his inner circle had zero suspicion that a betrayal was brewing.
+When you hold up Moheiji's written extortion demands, shred them live on stage, and denounce both political machines,
+the raw, unfiltered shock on Chisato's face in the front row is caught live on Asougi cameras.
+Realizing in an instant that you endured her tearful disappointment just to keep the trap airtight,
+her sorrow transforms into a radiant, roaring cheer that electrifies the entire auditorium.
+The press catches the unscripted emotional triumph,
+turning your double-cross into a legendary anti-corruption movement that shatters General Affairs and locks in your legacy as an absolute tactical mastermind)
+{Chisato += 15, Gov -= 5, Poise += 5, Poll += 4, MoheijiPoll -= 10, SatsukiPoll -= 3}
+Q38E-2: (You hold up Moheiji's written orders, tear them into shreds, and throw them into the crowd.
+You lay bare every threat and backroom deal General Affairs forced on you, declaring that both Moheiji's corruption and Satsuki's cold austerity are a disease on this campus.
+The hall explodes into sheer, unadulterated chaos.
+Your nuclear truth-bomb craters the election math, leaving the outcome a wild, uncertain brawl)
+{Gov -= 8, Poise += 3, Poll += 3, MoheijiPoll -= 10, SatsukiPoll -= 3}
+[Q37E-3] Deliver a scorching, unscripted eulogy for student independence before accepting defeat
+(Stripped of your office, equipment, and backing, you stand at the microphone in a rumpled uniform with handwritten notes.
+You deliver a breathtaking, tragic address about how Takafuji's political machines crush anyone who tries to build something genuine.
+You don't beg for votes; you ask the student body to remember that they surrendered their own freedom.
+It is a heartbreaking, legendary speech that draws a standing ovation from regular students.
+You walk off that stage as an unbowed martyr for campus reform)
+{Gov -= 10, Poise += 5, CRC += 5, Poll += 4, SatsukiPoll += 3}
