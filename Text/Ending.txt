@@ -492,7 +492,7 @@ You didn't win the presidency (or perhaps you did), you didn't lose the primary 
 and you didn't even get kidnapped by a disgraced faction leader or blocked by General Affairs marshals (or perhaps you did).
 Through some bizarre, paradoxical twist of fate—or perhaps a single misplaced gear in the Takafuji Election Machine—your campaign managed to slip entirely outside the parameters of the simulation.
 "Well," Chisato says softly, stepping up beside you and looking out at the frozen world. "I guess... what do we do now?"
-You have achieved the ultimate secret ending: transcending the political duopoly, breaking the state variables, and marooning your campaign in the void between lines of code.
+You have achieved the ultimate secret ending: transcending the political oligopoly, breaking the state variables, and marooning your campaign in the void between lines of code.
 
 Developer Note: If you are reading this in-game, congratulations!
 You found a broken route flag or a missing variable check.
