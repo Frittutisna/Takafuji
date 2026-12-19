@@ -637,6 +637,10 @@ SHARED_UI_JS = r"""
     box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.22)                    !important;
     padding         : 10px 14px 12px                                    !important;
     color           : #132626                                           !important;
+    height          : auto                                              !important;
+    min-height      : 0                                                 !important;
+    max-height      : none                                              !important;
+    overflow        : visible                                           !important;
 }
 
 .inner_window_question h3 {
@@ -715,6 +719,9 @@ img#candidate_pic, img#running_mate_pic {
     box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.35)        !important;
     background      : rgba(255, 255, 255, 0.08)             !important;
     object-fit      : contain                               !important;
+    height          : 195px                                 !important;
+    width           : auto                                  !important;
+    max-width       : 175px                                 !important;
 }
 
 .inner_window_sign_display {
@@ -827,12 +834,12 @@ img#candidate_pic, img#running_mate_pic {
 }
 
 #map_container {
-    background-color    : #ffffff                               !important;
-    border              : 1px solid rgba(255, 255, 255, 0.35)   !important;
-    border-radius       : 6px                                   !important;
-    box-shadow          : 0 4px 14px rgba(0, 0, 0, 0.28)        !important;
-    height              : auto                                  !important;
-    min-height          : 0                                     !important;
+    background          : transparent   !important;
+    background-color    : transparent   !important;
+    border              : none          !important;
+    box-shadow          : none          !important;
+    height              : auto          !important;
+    min-height          : 0             !important;
 }
 
 #menu_container {
@@ -842,7 +849,7 @@ img#candidate_pic, img#running_mate_pic {
     box-shadow          : none          !important;
     display             : flex          !important;
     flex-direction      : column        !important;
-    gap                 : 10px          !important;
+    gap                 : 2px           !important;
     padding             : 4px 6px       !important;
     color               : #ffffff       !important;
 }
@@ -851,7 +858,7 @@ img#candidate_pic, img#running_mate_pic {
     height              : auto          !important;
     min-height          : 0             !important;
     margin              : 0             !important;
-    padding             : 2px 4px       !important;
+    padding             : 0 4px         !important;
     background          : transparent   !important;
     background-color    : transparent   !important;
     border              : none          !important;
@@ -863,40 +870,55 @@ img#candidate_pic, img#running_mate_pic {
 #overall_result > h3, #overall_result_container > h3, #state_info > h3, #state_result_container > h3, #state_result > h3 {display: none !important}
 
 #overall_result ul {
+    list-style  : none      !important;
+    padding     : 0         !important;
+    margin      : 0 0 2px 0 !important;
+    text-align  : left      !important;
+}
+
+#overall_result li {
+    color       : #ffffff   !important;
+    font-size   : 13.5px    !important;
+    line-height : 1.45      !important;
+    padding     : 0         !important;
+}
+
+#state_info p.takafuji-keep, #state_result_data_summary p.takafuji-keep, #state_info h4 {
+    color       : #ffffff       !important;
+    font-weight : 600           !important;
+    font-size   : 14px          !important;
+    margin      : 2px 0 3px 0   !important;
+    text-align  : center        !important;
+}
+
+#state_info ul, #state_result_data_summary ul {
     list-style  : none  !important;
     padding     : 0     !important;
     margin      : 0     !important;
     text-align  : left  !important;
 }
 
-#overall_result li {
-    color       : #ffffff   !important;
-    font-size   : 13.5px    !important;
-    line-height : 1.55      !important;
-    padding     : 1px 0     !important;
-}
-
-#state_info p.takafuji-keep, #state_result_data_summary p.takafuji-keep {
-    color       : #ffffff       !important;
-    font-weight : 600           !important;
-    font-size   : 14px          !important;
-    margin      : 4px 0 4px 0   !important;
-    text-align  : left          !important;
-}
-
-#state_info ul, #state_result_data_summary ul {
-    list-style  : none      !important;
-    padding     : 0         !important;
-    margin      : 2px 0 0 0 !important;
-    text-align  : left      !important;
-}
-
 #state_info li, #state_result_data_summary li {
     color       : #e4f5f5   !important;
     font-size   : 13px      !important;
-    line-height : 1.48      !important;
-    padding     : 1px 0     !important;
+    line-height : 1.24      !important;
+    padding     : 0         !important;
+    margin      : 0         !important;
 }
+
+#state_info .tooltip, #state_result_data_summary .tooltip {
+    display         : inline                !important;
+    background      : transparent           !important;
+    border          : none                  !important;
+    border-bottom   : 1.5px dotted #8ad8d8  !important;
+    color           : #ffffff               !important;
+    font-weight     : 600                   !important;
+    cursor          : help                  !important;
+    padding         : 0                     !important;
+    text-decoration : none                  !important;
+}
+
+#state_info .tooltip .tooltiptext, #state_result_data_summary .tooltip .tooltiptext {display: none !important}
 
 #map_footer {
     display         : flex          !important;
@@ -934,12 +956,17 @@ img#candidate_pic, img#running_mate_pic {
         document._takafujiTooltipBound = true;
 
         document.addEventListener("mouseover", function (ev) {
-            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip") : null;
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
             if (!target) return;
 
-            const text  = target.getAttribute("data-tip");
-            const box   = getTooltipPortal();
+            let text = target.getAttribute("data-tip");
 
+            if (!text && target.classList.contains("tooltip")) {
+                const tt = target.querySelector(".tooltiptext");
+                if (tt) text = (tt.textContent || "").trim();
+            }
+
+            const box = getTooltipPortal();
             if (!text || !box) return;
 
             box.textContent     = text;
@@ -959,7 +986,7 @@ img#candidate_pic, img#running_mate_pic {
         });
 
         document.addEventListener("mouseout", function (ev) {
-            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip") : null;
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
             if (!target) return;
 
             const box = document.getElementById("takafuji_floating_tooltip");
@@ -1051,9 +1078,6 @@ img#candidate_pic, img#running_mate_pic {
                 path.setAttribute("stroke-width",   "2.75");
 
                 if (typeof cfg.mouseover === "function") {try {cfg.mouseover(ev, {name: abbr})} catch (e) {}}
-
-                takafujiHoveredAbbr = abbr;
-                updateEstimatedSupportPanel(abbr);
             });
 
             path.addEventListener("mouseleave", function (ev) {
@@ -1064,9 +1088,6 @@ img#candidate_pic, img#running_mate_pic {
                 path.setAttribute("stroke-width",   "1.75");
 
                 if (typeof cfg.mouseout === "function") {try {cfg.mouseout(ev, {name: abbr})} catch (e) {}}
-
-                takafujiHoveredAbbr = null;
-                updateEstimatedSupportPanel(null);
             });
 
             path.addEventListener("click", function (ev) {if (typeof cfg.click === "function") {try {cfg.click(ev, {name: abbr})} catch (e) {}}});
@@ -1362,7 +1383,7 @@ img#candidate_pic, img#running_mate_pic {
         const isSatsuki = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.candidate_last_name === "Satsuki");
 
         if (isSatsuki) {
-            const wantBg = 'url("https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Satsuki.png")';
+            const wantBg = 'url("https://file.garden/agPr6wzKlhVH5W33/TCT/Banner-Satsuki.jpeg")';
 
             if (sign.style.display          !== "")     sign.style.display          = "";
             if (sign.style.backgroundImage  !== wantBg) sign.style.backgroundImage  = wantBg;
@@ -1370,7 +1391,7 @@ img#candidate_pic, img#running_mate_pic {
             const passed = (typeof takafujiState !== "undefined" && !!takafujiState.primaryPassed);
 
             if (passed) {
-                const wantBg = 'url("https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Yuuki.png")';
+                const wantBg = 'url("https://file.garden/agPr6wzKlhVH5W33/TCT/Banner-Yuuki.jpeg")';
 
                 if (sign.style.display          !== "")     sign.style.display          = "";
                 if (sign.style.backgroundImage  !== wantBg) sign.style.backgroundImage  = wantBg;
@@ -1379,6 +1400,32 @@ img#candidate_pic, img#running_mate_pic {
                 if (sign.style.backgroundImage  !== "none") sign.style.backgroundImage  = "none";
             }
         }
+    }
+
+    function syncEnginePopularVote() {
+        if (typeof document === "undefined") return;
+
+        const overallRes = document.getElementById("overall_result");
+        if (!overallRes) return;
+
+        const list      = overallRes.querySelector("ul");
+        const hasPct    = list && /%/.test(list.textContent || "");
+
+        if (!hasPct) {
+            const pvBtn = overallRes.querySelector("#pvswitcher") || Array.from(overallRes.querySelectorAll("button")).find(function (b) {
+                return /popular\s*vote|pop\.?\s*vote/i.test((b.textContent || "").trim());
+            });
+
+            if (pvBtn && !pvBtn.dataset.takafujiPvClicked) {
+                pvBtn.dataset.takafujiPvClicked = "1";
+                pvBtn.click();
+            }
+        }
+
+        if (list) list.querySelectorAll("li").forEach(function (li) {
+            const txt = (li.textContent || "").trim();
+            if (/[:\-]\s*0(?:\.0+)?%\s*$/.test(txt)) {if (li.style.display !== "none") li.style.display = "none"}
+        });
     }
 
     function hideStateSummaryEvPv(root) {
@@ -1447,14 +1494,16 @@ img#candidate_pic, img#running_mate_pic {
             }
         });
 
-        if (document.getElementById("overall_result") || document.getElementById("overall_result_container")) {updateEstimatedSupportPanel(takafujiHoveredAbbr)}
-        const boxes = root.querySelectorAll("#state_info, #state_result_data_summary");
+        syncEnginePopularVote();
+
+        const boxes         = root.querySelectorAll("#state_info, #state_result_data_summary");
+        const hideMapHintRe = /Click(?:\s*\/\s*hover)?\s+on\s+a\s+state|Hover\s+(?:over|on)\s+a\s+state|Use\s+this\s+map\s+to\s+click|Precise\s+results\s+will\s+be/i;
 
         boxes.forEach(function (box) {
             box.querySelectorAll("p, li").forEach(function (el) {
                 const txt = (el.textContent || "").trim();
 
-                if (/^(Electoral Votes|Popular Votes)\s*:/i.test(txt) || /Click on a state to view more info|Use this map to click/i.test(txt)) {
+                if (/^(Electoral Votes|Popular Votes)\s*:/i.test(txt) || hideMapHintRe.test(txt)) {
                     if (el.style.display !== "none") el.style.display = "none";
                     el.classList.remove("takafuji-keep");
                 } else {
@@ -1477,10 +1526,11 @@ img#candidate_pic, img#running_mate_pic {
             });
         });
 
-        root.querySelectorAll("p, span, div").forEach(function (el) {
+        root.querySelectorAll("p, span, div, li").forEach(function (el) {
             if (el.children.length > 0 && el.tagName === "DIV") return;
+
             const txt = (el.textContent || "").trim();
-            if (/Click on a state to view more info|Use this map to click/i.test(txt)) {if (el.style.display !== "none") el.style.display = "none"}
+            if (hideMapHintRe.test(txt)) {if (el.style.display !== "none") el.style.display = "none"}
         });
 
         syncCampaignBanner();

@@ -307,7 +307,7 @@ jet_data = {
 
 //#startcode
 
-corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white"><em>"It\'s Oo-JI-ma, not Ooshima!"—Ooshima Yuuki, whenever people mispronounce his name</em></font>\n            ';
+corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white">"It\'s Oo-JI-ma, not Ooshima!"—Ooshima Yuuki, whenever people mispronounce his name</font>\n            ';
 
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_title    = "#005959";
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_window   = "#004d4d";
@@ -360,9 +360,15 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     padding     : 0.4em 0.75em 1em !important;
 }
 
-.container #site_credits p, .container #site_credits a, #credits {
+.container #site_credits p, .container #site_credits a {
     color       : #d7f2f2 !important;
     text-shadow : 0 1px 2px rgba(0, 0, 0, 0.65);
+}
+
+#credits, #credits p, #credits a, #credits span {
+    color       : #000000 !important;
+    text-shadow : none !important;
+    font-weight : normal !important;
 }
 
 #game_window {
@@ -371,15 +377,27 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     border-radius   : 6px !important;
     box-shadow      : 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
     margin          : 0.6em auto !important;
-    overflow        : hidden;
+    height          : auto !important;
+    min-height      : 580px !important;
+    padding-bottom  : 12px !important;
+    overflow        : visible !important;
+}
+
+#game_window::after {
+    content : "";
+    display : table;
+    clear   : both;
 }
 
 .game_header {
     background      : linear-gradient(to bottom, #007777 0%, #005757 55%, #004141 100%) !important;
     border-bottom   : 1px solid rgba(255, 255, 255, 0.28) !important;
+    border-radius   : 5px 5px 0 0 !important;
     box-shadow      : inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 2px 6px rgba(0, 0, 0, 0.3) !important;
     padding         : 6px 12px !important;
 }
+
+.game_header h2, .game_header em, #wittyquote, #wittyquote em {font-style: normal !important}
 
 .game_header h2 {
     color           : #ffffff !important;
@@ -400,6 +418,29 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     border-radius   : 6px !important;
     box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.22) !important;
     color           : #142828 !important;
+    height          : auto !important;
+    min-height      : 0 !important;
+}
+
+#inner_window_1 {padding-bottom: 14px !important}
+
+#inner_window_1 .takafuji-prologue {
+    padding     : 10px 22px 4px !important;
+    text-align  : left !important;
+    line-height : 1.56 !important;
+    font-size   : 14.5px !important;
+    color       : #162b2b !important;
+}
+
+#inner_window_1 .takafuji-prologue p {margin: 0 0 10px 0 !important}
+
+#inner_window_1 .takafuji-prologue p:first-of-type::first-letter {
+    float       : left;
+    font-weight : 700;
+    font-size   : 3.3em;
+    line-height : 0.78;
+    margin      : 3px 8px 0 0;
+    color       : #006464;
 }
 
 .inner_window_w_desc h3, #inner_window_1 h3, #inner_window_2 h3, #inner_window_3 h3, #inner_window_4 h3 {
@@ -459,10 +500,34 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
 #election_summary li {margin-bottom: 4px !important}
 
 .campaign_trail_start_emphasis {
-    background      : linear-gradient(to bottom, #f4fafa, #e5f2f2) !important;
-    border          : 1px solid #b4d4d4 !important;
-    border-radius   : 5px !important;
-    padding         : 6px 10px !important;
+    background  : transparent   !important;
+    border      : none          !important;
+    box-shadow  : none          !important;
+    padding     : 4px 0         !important;
+    margin      : 4px auto 0    !important;
+}
+
+#election_year_form, #candidate_form, #running_mate_form, #game_type_form, form[name="election_year"], form[name="candidate"], form[name="running mate"], form[name="game_type_selection"] {
+    padding-top     : 12px  !important;
+    margin-top      : 4px   !important;
+    margin-bottom   : 8px   !important;
+}
+
+#difficulty_level {
+    padding-top     : 10px  !important;
+    margin-top      : 4px   !important;
+    margin-bottom   : 6px   !important;
+}
+
+#inner_window_4 {padding-bottom: 14px !important}
+
+#opponent_selection_id_button_p, #inner_window_4 p:has(#opponent_selection_id_button), #inner_window_4 p:has(#opponent_selection_id_back) {
+    margin-top      : 8px       !important;
+    margin-bottom   : 4px       !important;
+    display         : flex      !important;
+    justify-content : center    !important;
+    align-items     : center    !important;
+    gap             : 10px      !important;
 }
 
 #candidate_image img, #running_mate_image img {
@@ -522,12 +587,41 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
 }
 
 #game_window select, #election_id, #candidate_id, #running_mate_id, #game_type_id, #difficulty_level_id {
-    background      : linear-gradient(to bottom, #ffffff, #edf5f5) !important;
-    border          : 1px solid #7aa6a6 !important;
-    border-radius   : 4px !important;
-    color           : #0d2b2b !important;
-    padding         : 4px 8px !important;
-    margin-left     : 4px !important;
+    background      : linear-gradient(to bottom, #ffffff, #e8f4f4) !important;
+    border          : 1.5px solid #5f9696 !important;
+    border-radius   : 5px !important;
+    color           : #0b2f2f !important;
+    font-size       : 13.5px !important;
+    font-weight     : 500 !important;
+    padding         : 5px 10px !important;
+    margin-left     : 6px !important;
+    box-shadow      : 0 1px 3px rgba(0, 64, 64, 0.12) !important;
+    cursor          : pointer !important;
+    outline         : none !important;
+}
+
+#game_window select:hover, #election_id:hover, #candidate_id:hover, #game_type_id:hover, #difficulty_level_id:hover {
+    border-color    : #006464 !important;
+    background      : linear-gradient(to bottom, #ffffff, #d9eded) !important;
+}
+
+#game_window select:focus, #election_id:focus, #candidate_id:focus, #game_type_id:focus, #difficulty_level_id:focus {
+    border-color    : #006464 !important;
+    box-shadow      : 0 0 0 2px rgba(0, 100, 100, 0.22) !important;
+}
+
+#game_window select option {
+    background-color    : #ffffff !important;
+    color               : #0d2b2b !important;
+    padding             : 6px 10px !important;
+    font-size           : 13.5px !important;
+}
+
+#game_window select option:nth-child(even) {background-color: #eef7f7 !important}
+
+#game_window select option:checked {
+    background-color    : #006464 !important;
+    color               : #ffffff !important;
 }
 
 @keyframes takafujiFadeIn {
@@ -553,7 +647,7 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     max-height      : 84vh !important;
     overflow-y      : auto !important;
     overflow-x      : hidden !important;
-    padding-bottom  : 14px !important;
+    padding         : 0 0 14px 0 !important;
     justify-content : flex-start !important;
 }
 
@@ -561,7 +655,10 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     background      : linear-gradient(to bottom, #007373, #005555) !important;
     color           : #ffffff !important;
     border-bottom   : 1px solid #003e3e !important;
-    padding         : 7px 14px !important;
+    border-radius   : 5px 5px 0 0 !important;
+    width           : 100% !important;
+    box-sizing      : border-box !important;
+    padding         : 8px 14px !important;
     margin          : 0 0 10px 0 !important;
     font-size       : 16px !important;
     font-weight     : 600 !important;
@@ -658,7 +755,54 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         candBtn.disabled        = isMoheiji;
     }
 
+    function patchIntroScreen() {
+        const inner = document.getElementById("inner_window_1");
+
+        if (inner && !inner.dataset.takafujiIntroPatched) {
+            inner.dataset.takafujiIntroPatched = "1";
+
+            const headingEl = inner.querySelector("h3");
+            if (headingEl) headingEl.textContent = "Takafuji Academy, Autumn 2010";
+
+            const gameStart = document.getElementById("game_start");
+
+            if (gameStart) {
+                gameStart.textContent           = "Start";
+                gameStart.style.fontWeight      = "normal";
+                gameStart.style.textTransform   = "none";
+            }
+
+            const contentEl = inner.children.length >= 2 ? inner.children[1] : null;
+
+            const prologueHtml =
+                "<p><b>Takafuji Academy</b> is no ordinary high school. Six thousand students move through its sprawling wings, dormitories, and transit gates every morning—governed not by faculty memos, but by a Student Council that commands real departmental budgets, vendor contracts, club charters, and financial aid. For years, that machinery has been divided among the Big Three: General Affairs, Treasury, and Security.</p>" +
+                "<p>Now, in the autumn of 2010, the Oosawa Scandal has shattered Security's grip on the presidency and blown the election wide open. From Treasury HQ, <b>Shinonome Satsuki</b> steps forward with cold ledgers and a sweeping Club Reform Plan designed to audit—and dissolve—every non-performing club on campus. Across the quad, masked populist <b>Tatsumi Moheiji</b> rallies General Affairs' vast ground game to defend student traditions and claim the top seat for himself.</p>" +
+                "<p>Caught in the crossfire is the humble Culinary Research Club—and an ordinary second-year student named <b>Oojima Yuuki</b>, pushed into a chaotic 100-candidate Primary where surviving the 10% threshold alone would make campus history. Whether you seek to protect what you love or bring ironclad order to Takafuji, the campaign starts now.</p>";
+
+            if (contentEl && contentEl !== gameStart && !contentEl.contains(gameStart)) {
+                if (contentEl.tagName === "P") {
+                    const wrap      = document.createElement("div");
+                    wrap.className  = "takafuji-prologue";
+                    wrap.innerHTML  = prologueHtml;
+
+                    contentEl.replaceWith(wrap);
+                } else {
+                    contentEl.classList.add("takafuji-prologue");
+                    contentEl.innerHTML = prologueHtml;
+                }
+            }
+        }
+
+        const startBtn = document.getElementById("game_start");
+
+        if (startBtn && (startBtn.textContent || "").trim() !== "Start") {
+            startBtn.textContent        = "Start";
+            startBtn.style.fontWeight   = "normal";
+        }
+    }
+
     function patchSetupScreens() {
+        patchIntroScreen();
         const rmBtn = document.getElementById(takafujiRmDir === "back" ? "running_mate_id_back" : "running_mate_id_button");
 
         if (rmBtn && !rmBtn.dataset.takafujiClicked) {
