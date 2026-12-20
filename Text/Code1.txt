@@ -332,7 +332,7 @@ body {
     background-position     : center                                                            !important;
     background-size         : cover                                                             !important;
     background-attachment   : fixed                                                             !important;
-    font-family             : "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif    !important;
+    font-family             : "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif        !important;
 }
 
 p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif}
@@ -378,8 +378,8 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     box-shadow      : 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
     margin          : 0.6em auto !important;
     height          : auto !important;
-    min-height      : 580px !important;
-    padding-bottom  : 12px !important;
+    min-height      : 0 !important;
+    padding-bottom  : 16px !important;
     overflow        : visible !important;
 }
 
@@ -424,9 +424,18 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     height          : auto !important;
     min-height      : 0 !important;
     padding-top     : 0 !important;
+    margin          : 16px 16px 0 16px !important;
 }
 
 #inner_window_1 {padding-bottom: 14px !important}
+
+#inner_window_2         > div   :first-child, #inner_window_3 > div     :first-child, #inner_window_4 > div     :first-child,
+#inner_window_2         > form  :first-child, #inner_window_3 > form    :first-child, #inner_window_4 > form    :first-child,
+.inner_window_w_desc    > div   :first-child,
+.inner_window_w_desc    > form  :first-child {
+    margin-top  : 0 !important;
+    padding-top : 0 !important;
+}
 
 #inner_window_1 .takafuji-prologue {
     padding     : 10px 22px 4px !important;
@@ -516,6 +525,42 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     padding-top     : 0     !important;
     margin-top      : 0     !important;
     margin-bottom   : 6px   !important;
+}
+
+.takafuji-inline-controls {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    gap             : 8px           !important;
+    margin          : 8px auto 10px !important;
+}
+
+.takafuji-inline-controls select, .takafuji-inline-controls button {margin: 0 !important}
+
+#candidate_description_window, .person_description_window {
+    height      : auto              !important;
+    min-height  : 0                 !important;
+    display     : flex              !important;
+    align-items : flex-start        !important;
+    gap         : 14px              !important;
+    padding     : 12px 14px         !important;
+    margin      : 0 14px 14px 14px  !important;
+}
+
+#candidate_image {
+    flex    : 0 0 auto  !important;
+    width   : 205px     !important;
+    height  : auto      !important;
+    margin  : 0         !important;
+}
+
+#candidate_summary {
+    flex        : 1 1 auto  !important;
+    height      : auto      !important;
+    margin      : 0         !important;
+    padding     : 0         !important;
+    text-align  : left      !important;
+    line-height : 1.48      !important;
 }
 
 #inner_window_4 {padding-bottom: 14px !important}
@@ -648,7 +693,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     max-height      : 84vh !important;
     overflow-y      : auto !important;
     overflow-x      : hidden !important;
-    padding         : 0 0 14px 0 !important;
+    padding         : 0 0 10px 0 !important;
     justify-content : flex-start !important;
 }
 
@@ -659,8 +704,8 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     border-radius   : 5px 5px 0 0 !important;
     width           : 100% !important;
     box-sizing      : border-box !important;
-    padding         : 8px 14px !important;
-    margin          : 0 0 12px 0 !important;
+    padding         : 7px 14px !important;
+    margin          : 0 0 8px 0 !important;
     font-size       : 16px !important;
     font-weight     : 600 !important;
     text-transform  : none !important;
@@ -670,7 +715,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     border          : 2px solid #006464 !important;
     border-radius   : 5px !important;
     box-shadow      : 0 2px 8px rgba(0, 0, 0, 0.18) !important;
-    margin          : 0 auto 10px auto !important;
+    margin          : 0 auto 6px auto !important;
 }
 
 .overlay_window_content {
@@ -681,14 +726,18 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     flex            : 0 0 auto !important;
     margin          : 0 !important;
     padding         : 0 !important;
-    line-height     : 1.5 !important;
+    line-height     : 1.45 !important;
     color           : #152b2b !important;
     width           : 100% !important;
     box-sizing      : border-box !important;
 }
 
-.overlay_window_content p               {padding        : 0 18px    !important}
-.overlay_window_content p:last-child    {margin-bottom  : 0         !important}
+.overlay_window_content p {
+    padding : 0 18px    !important;
+    margin  : 4px 0     !important;
+}
+
+.overlay_window_content p:last-child {margin-bottom: 0 !important}
 
 .overlay_window_content::after {
     content : "";
@@ -704,13 +753,14 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     flex            : 0 0 auto  !important;
     height          : auto      !important;
     min-height      : 0         !important;
-    margin-top      : 12px      !important;
-    padding-top     : 4px       !important;
+    margin-top      : 6px       !important;
+    padding-top     : 0         !important;
     display         : flex      !important;
     justify-content : center    !important;
-    gap             : 10px      !important;
+    gap             : 8px       !important;
 }
 
+.overlay_buttons button                                                                                     {margin     : 0 !important}
 .overlay_buttons #no_feedback_button, .overlay_buttons #no_advisor_button                                   {display    : none !important}
 #results_container, #final_results_description, #final_results_description h3, #final_results_description p {color      : #ffffff !important}
 
@@ -767,7 +817,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             inner.dataset.takafujiIntroPatched = "1";
 
             const headingEl = inner.querySelector("h3");
-            if (headingEl) headingEl.textContent = "Takafuji Academy, Autumn 2010";
+            if (headingEl) headingEl.textContent = "October 5th, 2010";
 
             const gameStart = document.getElementById("game_start");
 
@@ -826,6 +876,41 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             } else if ((btn.textContent || "").trim() === "Next" && btn.style.fontWeight !== "normal") btn.style.fontWeight = "normal";
         });
 
+        ["inner_window_2", "inner_window_3", "inner_window_4"].forEach(function (id) {
+            const win = document.getElementById(id);
+            if (!win) return;
+
+            win.querySelectorAll("h3").forEach(function (h3) {
+                let prev = h3.previousElementSibling;
+
+                while (prev && (prev.tagName === "BR" || (prev.tagName === "P" && !prev.textContent.trim() && !prev.querySelector("select, button, input")))) {
+                    const toRemove  = prev;
+                    prev            = prev.previousElementSibling;
+
+                    toRemove.remove();
+                }
+            });
+        });
+
+        const candSel   = document.getElementById("candidate_id");
+        const candBack  = document.getElementById("candidate_id_back");
+        const candNext  = document.getElementById("candidate_id_button");
+
+        if (candSel && (candBack || candNext) && !candSel.dataset.takafujiInlineRow) {
+            candSel.dataset.takafujiInlineRow   = "1";
+            const row                           = document.createElement("div");
+            row.className                       = "takafuji-inline-controls";
+            const oldParent                     = (candNext && candNext.parentElement) || (candBack && candBack.parentElement);
+
+            candSel.parentNode.insertBefore(row, candSel);
+            row.appendChild(candSel);
+
+            if (candBack) row.appendChild(candBack);
+            if (candNext) row.appendChild(candNext);
+
+            if (oldParent && oldParent !== row && !oldParent.textContent.trim() && !oldParent.querySelector("button, select, input")) oldParent.style.display = "none";
+        }
+
         const candSum = document.getElementById("candidate_summary");
 
         if (candSum) candSum.querySelectorAll("li, p").forEach(function (el) {
@@ -833,7 +918,15 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             if (/^(Name|Party|Home State)\s*:/i.test(txt)) el.style.display = "none";
         });
 
-        const diffSel = document.getElementById("difficulty_level_id");
+        const win4      = document.getElementById("inner_window_4");
+        const sel       = document.getElementById("game_type_id");
+        const diffSel   = document.getElementById("difficulty_level_id");
+
+        if (sel && !sel.dataset.takafujiPatched) {
+            sel.innerHTML               = '<option value="2" selected>Two-Round Runoff</option>';
+            sel.value                   = "2";
+            sel.dataset.takafujiPatched = "1";
+        }
 
         if (diffSel && !diffSel.dataset.takafujiPatched) {
             diffSel.dataset.takafujiPatched = "1";
@@ -842,6 +935,54 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             if (medOpt) {
                 diffSel.value = medOpt.value;
                 diffSel.dispatchEvent(new Event("change", {bubbles: true}));
+            }
+        }
+
+        if (win4 && !win4.dataset.takafujiModeReordered) {
+            win4.dataset.takafujiModeReordered = "1";
+            win4.querySelectorAll("h3").forEach(function (h3) {if (/select your game mode/i.test((h3.textContent || "").trim())) h3.style.display = "none"});
+
+            if (sel) {
+                const selForm = sel.closest("form, #game_type_form");
+
+                if (selForm)    selForm .style.display = "none";
+                else            sel     .style.display = "none";
+            }
+
+            const descBox = document.getElementById("opponent_selection_description_window") || document.getElementById("game_type_description");
+            const oppBack = document.getElementById("opponent_selection_id_back");
+            const oppNext = document.getElementById("opponent_selection_id_button");
+
+            if (descBox) descBox.innerHTML =
+                "The Takafuji Student Council Presidential Election is contested across two rounds:<br>"                                                                                    +
+                "<strong>Primary:</strong> Over 100 candidates compete during the campus festival. Candidates must clear the <strong>10%</strong> popular vote threshold to advance<br>"    +
+                "<strong>Runoff:</strong> Advancing contenders face off in formal debates and rallies, with the Presidency decided by campus-wide popular vote across all 18 precincts";
+
+            const diffH3 = Array.from(win4.querySelectorAll("h3")).find(function (h3) {return /difficulty/i.test((h3.textContent || "").trim())});
+
+            if (diffSel) {
+                const topWrap           = document.createElement("div");
+                topWrap.style.margin    = "0";
+                topWrap.style.padding   = "0";
+
+                if (diffH3) topWrap.appendChild(diffH3);
+
+                const row           = document.createElement("div");
+                row.className       = "takafuji-inline-controls";
+                const oldBtnParent  = (oppNext && oppNext.parentElement) || (oppBack && oppBack.parentElement);
+
+                row.appendChild(diffSel);
+
+                if (oppBack) row.appendChild(oppBack);
+                if (oppNext) row.appendChild(oppNext);
+
+                topWrap.appendChild(row);
+                if (oldBtnParent && oldBtnParent !== row && !oldBtnParent.textContent.trim() && !oldBtnParent.querySelector("button, select, input")) oldBtnParent.style.display = "none";
+
+                const diffForm = document.getElementById("difficulty_level");
+                if (diffForm && !diffForm.querySelector("select, input, button")) diffForm.style.display = "none";
+
+                win4.insertBefore(topWrap, win4.firstChild);
             }
         }
 
@@ -857,20 +998,6 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
                 medRadio.dispatchEvent(new Event("change", {bubbles: true}));
             }
-        }
-
-        const sel = document.getElementById("game_type_id");
-        if (!sel || sel.dataset.takafujiPatched) return;
-
-        sel.innerHTML               = '<option value="2" selected>Two-Round Runoff</option>';
-        sel.value                   = "2";
-        sel.dataset.takafujiPatched = "1";
-        const desc                  = document.getElementById("game_type_description") || document.getElementById("opponent_selection_description_window");
-
-        if (desc) {desc.innerHTML =
-            "The Takafuji Student Council Presidential Election is contested across two rounds:<br>" +
-            "<strong>Primary:</strong> Over 100 candidates compete during the campus festival. Candidates must clear the <strong>10%</strong> popular vote threshold to advance<br>" +
-            "<strong>Runoff:</strong> Advancing contenders face off in formal debates and rallies, with the Presidency decided by campus-wide popular vote across all 18 precincts"
         }
     }
 

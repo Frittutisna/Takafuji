@@ -727,12 +727,12 @@ img#candidate_pic, img#running_mate_pic {
 
 img#candidate_pic {
     float   : left              !important;
-    margin  : 10px 0 8px 40px   !important;
+    margin  : 10px 0 8px 95px   !important;
 }
 
 img#running_mate_pic {
     float   : right             !important;
-    margin  : 10px 40px 8px 0   !important;
+    margin  : 10px 95px 8px 0   !important;
 }
 
 .inner_window_sign_display {
@@ -743,10 +743,10 @@ img#running_mate_pic {
     flex-direction  : column                !important;
     align-items     : center                !important;
     justify-content : flex-start            !important;
-    gap             : 10px                  !important;
+    gap             : 6px                   !important;
     width           : auto                  !important;
     min-height      : 170px                 !important;
-    margin          : 10px 225px 8px 225px  !important;
+    margin          : 10px 275px 8px 275px  !important;
     padding         : 0                     !important;
 }
 
@@ -775,9 +775,9 @@ img#running_mate_pic {
     background-color    : transparent   !important;
     border              : none          !important;
     box-shadow          : none          !important;
-    height              : 112px         !important;
+    height              : 128px         !important;
     width               : 100%          !important;
-    max-width           : 300px         !important;
+    max-width           : 420px         !important;
     min-width           : 0             !important;
     margin              : 0 auto        !important;
 }
@@ -828,16 +828,17 @@ img#running_mate_pic {
     flex            : 0 0 auto  !important;
     height          : auto      !important;
     min-height      : 0         !important;
-    margin-top      : 10px      !important;
-    padding-top     : 4px       !important;
+    margin-top      : 6px       !important;
+    padding-top     : 0         !important;
     display         : flex      !important;
     justify-content : center    !important;
-    gap             : 10px      !important;
+    gap             : 8px       !important;
 }
 
-.overlay_buttons #no_feedback_button, .overlay_buttons #no_advisor_button, .visit_text  {display        : none !important}
-#state_info p:not(.takafuji-keep), #state_result_data_summary p:not(.takafuji-keep)     {display        : none !important}
-#game_window h3, #game_window h4                                                        {text-transform : none !important}
+.overlay_buttons button                                                                 {margin         : 0     !important}
+.overlay_buttons #no_feedback_button, .overlay_buttons #no_advisor_button, .visit_text  {display        : none  !important}
+#state_info p:not(.takafuji-keep), #state_result_data_summary p:not(.takafuji-keep)     {display        : none  !important}
+#game_window h3, #game_window h4                                                        {text-transform : none  !important}
 
 #overall_result_container   button:not(#resume_button),
 #state_result_container     button:not(#resume_button),
@@ -904,9 +905,9 @@ img#running_mate_pic {
 
 #state_info p.takafuji-keep, #state_result_data_summary p.takafuji-keep, #state_info h4 {
     color       : #ffffff       !important;
-    font-weight : 600           !important;
-    font-size   : 14px          !important;
-    margin      : 2px 0 3px 0   !important;
+    font-weight : 700           !important;
+    font-size   : 17px          !important;
+    margin      : 6px 0 4px 0   !important;
     text-align  : center        !important;
 }
 
@@ -919,8 +920,8 @@ img#running_mate_pic {
 
 #state_info li, #state_result_data_summary li {
     color       : #e4f5f5   !important;
-    font-size   : 13px      !important;
-    line-height : 1.24      !important;
+    font-size   : 13.5px    !important;
+    line-height : 1.28      !important;
     padding     : 0         !important;
     margin      : 0         !important;
 }
@@ -1421,110 +1422,206 @@ img#running_mate_pic {
         }
     }
 
+    function computeExactTctEntries() {
+        if (typeof campaignTrail_temp === "undefined") return [];
+        const candMeta = campaignTrail_temp.candidate_json || [];
+
+        if (Array.isArray(campaignTrail_temp.final_overall_results) && campaignTrail_temp.final_overall_results.length) {
+            const out = [];
+
+            for (const r of campaignTrail_temp.final_overall_results) {
+                const pct = Number(r.popular_vote_percent || 0);
+                if (pct <= 0) continue;
+
+                const meta  = candMeta.find(x => x.pk === r.candidate);
+                const name  = (meta && meta.fields && meta.fields.last_name) || String(r.candidate);
+                const color = (meta && meta.fields && meta.fields.color_hex) || "#888888";
+
+                out.push({pk: r.candidate, name: name, color: color, pct: pct});
+            }
+
+            out.sort((a, b) => b.pct - a.pct);
+            if (out.length) return out;
+        }
+
+        try {
+            if (typeof A === "function") {
+                const stateRes = A(2);
+
+                if (Array.isArray(stateRes) && stateRes.length) {
+                    const totals    = {};
+                    let grandTotal  = 0;
+
+                    for (const st of stateRes) {
+                        const rows = st.result || st.results || [];
+
+                        for (const row of rows) {
+                            const v                 =   Number(row.votes || row.popular_votes || 0);
+                            totals[row.candidate]   =   (totals[row.candidate] || 0) + v;
+                            grandTotal              +=  v;
+                        }
+                    }
+
+                    if (grandTotal > 0) {
+                        const out = [];
+
+                        for (const k in totals) {
+                            const pk = Number(k);
+
+                            const pct = (totals[k] / grandTotal) * 100;
+                            if (pct <= 0) continue;
+
+                            const meta  = candMeta.find(x => x.pk === pk);
+                            const name  = (meta && meta.fields && meta.fields.last_name) || String(pk);
+                            const color = (meta && meta.fields && meta.fields.color_hex) || "#888888";
+
+                            out.push({pk: pk, name: name, color: color, pct: pct});
+                        }
+
+                        out.sort((a, b) => b.pct - a.pct);
+                        if (out.length) return out;
+                    }
+                }
+            }
+        } catch (e) {}
+
+        const states        = campaignTrail_temp.states_json                        || [];
+        const stateIssues   = campaignTrail_temp.state_issue_score_json             || [];
+        const candIssues    = campaignTrail_temp.candidate_issue_score_json         || [];
+        const rmIssues      = campaignTrail_temp.running_mate_issue_score_json      || [];
+        const mults         = campaignTrail_temp.candidate_state_multiplier_json    || [];
+        const ansIss        = campaignTrail_temp.answer_score_issue_json            || [];
+        const playerAns     = Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers : [];
+        const playerPk      = Number(campaignTrail_temp.candidate_id                || (campaignTrail_temp.candidate_last_name === "Satsuki" ? 1002 : 1001));
+        const diffMult      = Number(campaignTrail_temp.difficulty_level_multiplier || 1);
+        const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
+        const cands         = [1001, 1002, 1003, 1004, 1005];
+        const cIssMap       = {};
+
+        for (const c of cands) {
+            cIssMap[c] = {};
+            const rmPk = rmMap[c];
+
+            for (const row of candIssues) {
+                if (row.fields.candidate === c) {
+                    const iss   = row.fields.issue;
+                    let num     = 10 * row.fields.issue_score;
+                    let den     = 10;
+
+                    if (rmPk) {
+                        const rmRow = rmIssues.find(r => r.fields.candidate === rmPk && r.fields.issue === iss);
+
+                        if (rmRow) {
+                            num += 3 * rmRow.fields.issue_score;
+                            den += 3;
+                        }
+                    }
+
+                    if (c === playerPk && playerAns.length) {
+                        for (const ansPk of playerAns) {
+                            for (const ai of ansIss) {
+                                if (Number(ai.fields.answer) === Number(ansPk) && ai.fields.issue === iss) {
+                                    const imp = Number(ai.fields.issue_importance || 0);
+
+                                    num += Number(ai.fields.issue_score || 0) * imp;
+                                    den += imp;
+                                }
+                            }
+                        }
+                    }
+
+                    cIssMap[c][iss] = den > 0 ? num / den : 0;
+                }
+            }
+        }
+
+        const votes     = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+        let totalVotes  = 0;
+
+        for (const st of states) {
+            const stPk  = st.pk;
+            const pop   = st.fields.popular_votes || 1;
+            const sIss  = stateIssues.filter(r => r.fields.state === stPk);
+            const wSum  = sIss.reduce((acc, r) => acc + (r.fields.weight || 1), 0) || 1;
+            const raw   = {};
+            let rawSum  = 0;
+
+            for (const c of cands) {
+                const mRow  = mults.find(m => m.fields.candidate === c && m.fields.state === stPk);
+                let mVal    = mRow ? Math.max(0, mRow.fields.state_multiplier) : 0;
+
+                if (mVal <= 0) {
+                    raw[c] = 0;
+                    continue;
+                }
+
+                if (c === playerPk) mVal *= diffMult;
+                let dist2 = 0;
+
+                for (const r of sIss) {
+                    const cSc   =   (cIssMap[c] && cIssMap[c][r.fields.issue] != null) ? cIssMap[c][r.fields.issue] : 0;
+                    const d     =   r.fields.state_issue_score - cSc;
+                    dist2       +=  (r.fields.weight || 1) * d * d;
+                }
+
+                const align =   Math.exp(-1.125 * (dist2 / wSum));
+                raw[c]      =   mVal * align;
+                rawSum      +=  raw[c];
+            }
+
+            if (rawSum > 0) {for (const c of cands) votes[c] += pop * (raw[c] / rawSum)}
+            totalVotes += pop;
+        }
+
+        const out = [];
+
+        for (const c of cands) {
+            const pct = totalVotes > 0 ? (votes[c] / totalVotes) * 100 : 0;
+            if (pct <= 0) continue;
+
+            const meta  = candMeta.find(x => x.pk === c);
+            const name  = (meta && meta.fields && meta.fields.last_name) || String(c);
+            const color = (meta && meta.fields && meta.fields.color_hex) || "#888888";
+
+            out.push({pk: c, name: name, color: color, pct: pct});
+        }
+
+        out.sort((a, b) => b.pct - a.pct);
+        return out;
+    }
+
     function syncEnginePopularVote() {
         if (typeof document === "undefined") return;
 
         const overallRes = document.getElementById("overall_result");
         if (!overallRes) return;
 
-        const list = overallRes.querySelector("ul");
-        if (!list) return;
+        const entries = computeExactTctEntries();
+        if (!entries.length) return;
 
-        const candMeta  = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.candidate_json) || [];
-        const items     = Array.from(list.querySelectorAll("li"));
-        const hasPct    = /%/.test(list.textContent || "");
-
-        function findCandColor(text) {
-            const lower = String(text || "").toLowerCase();
-
-            for (const c of candMeta) {
-                if (!c || !c.fields || c.fields.running_mate) continue;
-
-                const ln = (c.fields.last_name || "").toLowerCase();
-                if (ln && lower.includes(ln)) return c.fields.color_hex || "#888888";
-            }
-
-            return "#888888";
-        }
-
-        function ensureSwatch(li, color) {
-            let sw = li.querySelector(".takafuji-swatch");
-
-            if (!sw) {
-                li.querySelectorAll("span").forEach(function (sp) {if (sp.style && (sp.style.backgroundColor || sp.style.color)) sp.remove()});
-
-                sw              = document.createElement("span");
-                sw.className    = "takafuji-swatch";
-
-                sw.style.cssText =
-                    "display: inline-block; width: 11px; height: 11px; margin-right: 6px; " +
-                    "vertical-align: middle; border: 1px solid rgba(255,255,255,0.55); border-radius: 2px; " +
-                    "background-color: " + color + ";";
-
-                li.insertBefore(sw, li.firstChild);
-            }
-        }
-
-        if (!hasPct) {
-            const parsed = items.map(function (li) {
-                const raw   = (li.textContent || "").replace(/^\s*[-—–]+\s*/, "").trim();
-                const m     = raw.match(/^(.+?)(?:\s*[:\-]\s*|\s+)([\d,]+)(?:\s*(?:est\.?\s*)?(?:electoral\s*votes?|evs?))?$/i);
-                const val   = m ? parseInt(m[2].replace(/,/g, ""), 10) : NaN;
-                const name  = m ? m[1].trim() : raw;
-
-                return {li: li, name: name, val: val};
-            });
-
-            const validNums = parsed.filter(p => !isNaN(p.val));
-
-            if (validNums.length > 0) {
-                const totalEv = validNums.reduce((acc, p) => acc + p.val, 0) || 6000;
-
-                parsed.forEach(function (p) {
-                    if (isNaN(p.val)) return;
-
-                    if (p.val <= 0) {
-                        if (p.li.style.display !== "none") p.li.style.display = "none";
-                        return;
-                    }
-
-                    const pctStr        = ((p.val / totalEv) * 100).toFixed(2) + "%";
-                    const color         = findCandColor(p.name);
-                    p.li.textContent    = p.name + ": " + pctStr;
-
-                    ensureSwatch(p.li, color);
-                });
-
-                return;
-            }
-        }
-
-        items.forEach(function (li) {
-            const raw   = (li.textContent || "").replace(/^\s*[-—–]+\s*/, "").trim();
-            const m     = raw.match(/^(.+?)\s*[:\-]\s*(\d+(?:\.\d+)?)%$/);
-
-            if (m) {
-                const name  = m[1].trim();
-                const num   = parseFloat(m[2]);
-
-                if (num <= 0) {
-                    if (li.style.display !== "none") li.style.display = "none";
-                    return;
-                }
-
-                const formatted = name + ": " + num.toFixed(2) + "%";
-                const color     = findCandColor(name);
-                const sw        = li.querySelector(".takafuji-swatch");
-
-                if (!sw || li.textContent.trim() !== formatted) {
-                    li.textContent = formatted;
-                    ensureSwatch(li, color);
-                }
-            } else {
-                const color = findCandColor(raw);
-                ensureSwatch(li, color);
-            }
+        Array.from(overallRes.children).forEach(function (ch) {
+            if (ch.classList && ch.classList.contains("takafuji-support-list")) return;
+            if (ch.tagName === "H3" || ch.tagName === "BUTTON")                 return;
+            if (ch.style.display !== "none")                                    ch.style.display = "none";
         });
+
+        let list = overallRes.querySelector("ul.takafuji-support-list");
+
+        if (!list) {
+            list            = document.createElement("ul");
+            list.className  = "takafuji-support-list";
+
+            overallRes.appendChild(list);
+        }
+
+        const html = entries.map(function (e) {return (
+            '<li><span class="takafuji-swatch" style="display: inline-block; width: 11px; height: 11px; '   +
+            'margin-right: 6px; vertical-align: middle; border: 1px solid rgba(255,255,255,0.55); '         +
+            'border-radius: 2px; background-color: ' + e.color + ';"></span>'                               +
+            '<strong>' + e.name + ':</strong> ' + e.pct.toFixed(2) + '%</li>'
+        )}).join("");
+
+        if (list.innerHTML !== html) list.innerHTML = html;
     }
 
     function hideStateSummaryEvPv(root) {
@@ -1560,7 +1657,19 @@ img#running_mate_pic {
             } else if (/^Enable\s+advisor\s+feedback$/i.test(t)) {
                 btn.textContent         = "Enable Feedback";
                 btn.style.textTransform = "none";
+            } else if (/^YES$/i.test(t) && t !== "Yes") {
+                btn.textContent         = "Yes";
+                btn.style.textTransform = "none";
+            } else if (/^NO$/i.test(t) && t !== "No") {
+                btn.textContent         = "No";
+                btn.style.textTransform = "none";
             }
+        });
+
+        root.querySelectorAll(".overlay_buttons").forEach(function (ob) {
+            Array.from(ob.childNodes).forEach(function (n) {
+                if (n.nodeType === 3 && /^[\s\u00a0]*$/.test(n.nodeValue || "")) ob.removeChild(n);
+            });
         });
 
         const nextBtn = document.getElementById("answer_select_button");
@@ -1607,13 +1716,22 @@ img#running_mate_pic {
                     el.classList.remove("takafuji-keep");
                 } else {
                     if (typeof document !== "undefined" && document.createTreeWalker) {
+                        el.querySelectorAll(".tooltip").forEach(function (tt) {
+                            Array.from(tt.childNodes).forEach(function (cn) {
+                                if (cn.nodeType === 3 && cn.nodeValue !== cn.nodeValue.trim()) cn.nodeValue = cn.nodeValue.trim();
+                            });
+                        });
+
                         const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
                         let tn;
 
                         while ((tn = tw.nextNode())) {
-                            if (tn.parentElement && tn.parentElement.closest(".tooltiptext, .mytooltip")) continue;
+                            if (tn.parentElement && tn.parentElement.closest(".tooltiptext, .mytooltip, .tooltip")) continue;
 
-                            if (tn.nodeValue && /\s*(?:--|—|–)\s*/.test(tn.nodeValue)) {
+                            if (tn.nodeValue && /^\s*(?:--|—|–|:)\s*/.test(tn.nodeValue)) {
+                                const updated = tn.nodeValue.replace(/^\s*(?:--|—|–|:)\s*/, ": ");
+                                if (tn.nodeValue !== updated) tn.nodeValue = updated;
+                            } else if (tn.nodeValue && /\s*(?:--|—|–)\s*/.test(tn.nodeValue)) {
                                 const updated = tn.nodeValue.replace(/\s*(?:--|—|–)\s*/, ": ");
                                 if (tn.nodeValue !== updated) tn.nodeValue = updated;
                             }
