@@ -246,7 +246,7 @@ def parse_script(filepath):
     q_re = re.compile(r"^(Q[0-9A-Za-z\-()/]+)\.\s*(\[(?:[^\[\]]|\[[^\]]*\])*\])?\s*(.*)$")
     c_re = re.compile(r"^\[([^\]]*)\]\s*(.*)$")
 
-    outcome_prefix_re = re.compile(r"^(\[[^\]]+\]|\(Route\s*=\s*[A-Z]\)|\(Q30-1\)|Q14BCD-3|Q38E-[12]|Else)\s*:\s*(\(.*)$")
+    outcome_prefix_re = re.compile(r"^(\[[^\]]+\]|\(Route\s*=\s*[A-Z]\)|\(Q30-1\)|Q14BCD-3|Q38E-[12]|\d+%|Else)\s*:\s*(\(.*)$")
 
     questions   = {}
     q_order     = []
@@ -485,32 +485,32 @@ def build_candidate_state_multiplier_json(mode):
 
         if mode == "yuuki":
             base = {
-                1001: 0.16, # Yuuki                 (~5%)
-                1002: 2.12, # Satsuki               (~40%)
-                1003: 0.92, # Moheiji               (~31-32%)
-                1004: 0.19, # Ayame                 (~8%)
-                1005: 0.38  # Other Independents    (~12%)
+                1001: 0.155, # Yuuki                (~6%)
+                1002: 2.460, # Satsuki              (~42%)
+                1003: 0.840, # Moheiji              (~37%)
+                1004: 0.175, # Ayame                (~7%)
+                1005: 0.235, # Other Independents   (~8%)
             }
 
             if abbr in ("AH", "Y2", "CA")   : base[1001] += 0.06
-            if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.22
-            if abbr == "AF"                 : base[1003] += 0.10
-            if abbr == "GA"                 : base[1003]  = 2.60
-            if abbr == "SC"                 : base[1004]  = 4.20
+            if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.26
+            if abbr == "AF"                 : base[1003] += 0.08
+            if abbr == "GA"                 : base[1003] =  5.50
+            if abbr == "SC"                 : base[1004] =  4.10
         else:
             base = {
-                1001: 0.42, # Yuuki                 (~12-14%)
-                1002: 2.05, # Satsuki               (~44%)
-                1003: 0.95, # Moheiji               (~34-35%)
-                1004: 0.06, # Ayame                 (~3%)
-                1005: 0.14, # Other Independents    (~5%)
+                1001: 0.420, # Yuuki                (~12-14%)
+                1002: 2.050, # Satsuki              (~44%)
+                1003: 0.900, # Moheiji              (~34-35%)
+                1004: 0.060, # Ayame                (~3%)
+                1005: 0.140, # Other Independents   (~5%)
             }
 
             if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.18
             if abbr in ("AH", "FA")         : base[1001] += 0.10
-            if abbr == "AF"                 : base[1003] += 0.10
-            if abbr == "GA"                 : base[1003]  = 2.75
-            if abbr == "SC"                 : base[1004]  = 1.40
+            if abbr == "AF"                 : base[1003] += 0.08
+            if abbr == "GA"                 : base[1003] =  5.50
+            if abbr == "SC"                 : base[1004] =  1.40
 
         for cand_pk, mult in base.items():
             out.append({
@@ -889,12 +889,16 @@ img#running_mate_pic {
     padding     : 0         !important;
 }
 
-#state_info p.takafuji-keep, #state_result_data_summary p.takafuji-keep, #state_info h4 {
-    color       : #ffffff       !important;
-    font-weight : 700           !important;
-    font-size   : 17px          !important;
-    margin      : 8px 0 8px 0   !important;
-    text-align  : center        !important;
+#state_info p.takafuji-keep, #state_result_data_summary p.takafuji-keep, #state_info h4 {display: none !important}
+#state_result_container, #state_result, #state_result_data_summary                      {display: none !important}
+
+.takafuji-map-place-name {
+    color       : #ffffff   !important;
+    font-weight : 700       !important;
+    font-size   : 16px      !important;
+    margin      : 0 0 6px 0 !important;
+    text-align  : left      !important;
+    text-shadow : 0 1px 2px rgba(0, 0, 0, 0.65);
 }
 
 #state_info ul, #state_result_data_summary ul {
@@ -936,9 +940,140 @@ img#running_mate_pic {
     margin          : 0             !important;
 }
 
-#results_container, #final_results_description, #final_results_description h3, #final_results_description p {color      : #ffffff   !important}
-.person_image                                                                                               {object-fit : contain   !important}
-#overall_result_ev, #ev_bar, #electoral_vote_bar, .ev_bar                                                   {display    : none      !important}
+#results_container, #final_results_description, #final_results_description h3, #final_results_description p {color          : #ffffff   !important}
+#final_results_description p:last-child                                                                     {margin-bottom  : 6px       !important}
+.person_image                                                                                               {object-fit     : contain   !important}
+#overall_result_ev, #ev_bar, #electoral_vote_bar, .ev_bar                                                   {display        : none      !important}
+
+.takafuji-end-nav {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+    gap             : 6px           !important;
+    margin          : 20px auto 4px !important;
+    padding         : 0             !important;
+}
+
+.takafuji-end-nav button {margin: 0 !important}
+
+#map_footer.takafuji-end-nav {
+    gap     : 6px           !important;
+    padding : 14px 10px 6px !important;
+    margin  : 0             !important;
+}
+
+table.takafuji-styled-table {
+    border-collapse : separate                                          !important;
+    border-spacing  : 0                                                 !important;
+    margin          : 8px auto 22px auto                                !important;
+    min-width       : 420px                                             !important;
+    max-width       : 92%                                               !important;
+    background      : linear-gradient(180deg, #ffffff 0%, #f2f8f8 100%) !important;
+    border          : 1.5px solid #5f9696                               !important;
+    border-radius   : 6px                                               !important;
+    overflow        : hidden                                            !important;
+    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.28)                    !important;
+    color           : #142828                                           !important;
+    text-shadow     : none                                              !important;
+}
+
+table.takafuji-styled-table *, table.takafuji-styled-table th, table.takafuji-styled-table td, table.takafuji-styled-table span {text-shadow: none !important}
+
+table.takafuji-styled-table th {
+    background      : linear-gradient(to bottom, #e6f4f4, #d2eaea)  !important;
+    color           : #0b3a3a                                       !important;
+    border          : none                                          !important;
+    border-bottom   : 1px solid #a9cfcf                             !important;
+    font-weight     : 600                                           !important;
+    font-size       : 13.5px                                        !important;
+    padding         : 7px 16px                                      !important;
+    text-align      : center                                        !important;
+}
+
+table.takafuji-styled-table td {
+    background      : transparent       !important;
+    color           : #142828           !important;
+    border          : none              !important;
+    border-bottom   : 1px solid #dceaea !important;
+    font-size       : 13.5px            !important;
+    padding         : 6px 16px          !important;
+    text-align      : center            !important;
+    vertical-align  : middle            !important;
+}
+
+table.takafuji-styled-table td:first-child          {text-align     : left      !important}
+table.takafuji-styled-table tr:nth-child(even)  td  {background     : #f5fbfb   !important}
+table.takafuji-styled-table tr:last-child       td  {border-bottom  : none      !important}
+
+table.takafuji-styled-table .takafuji-table-swatch {
+    display         : inline-block                  !important;
+    width           : 12px                          !important;
+    height          : 12px                          !important;
+    min-width       : 12px                          !important;
+    min-height      : 12px                          !important;
+    padding         : 0                             !important;
+    margin          : 0 8px 0 0                     !important;
+    vertical-align  : middle                        !important;
+    border-radius   : 2px                           !important;
+    border          : 1px solid rgba(0, 0, 0, 0.25) !important;
+    box-sizing      : border-box                    !important;
+    line-height     : 12px                          !important;
+}
+
+.takafuji-state-controls {
+    display         : flex              !important;
+    justify-content : center            !important;
+    align-items     : center            !important;
+    gap             : 10px              !important;
+    margin          : 12px auto 12px    !important;
+    padding         : 0                 !important;
+}
+
+.takafuji-state-controls select {margin: 0 !important}
+
+.takafuji-export-row {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    gap             : 8px           !important;
+    margin          : 12px auto 6px !important;
+}
+
+.takafuji-load-btn {
+    display         : inline-flex                                           !important;
+    align-items     : center                                                !important;
+    justify-content : center                                                !important;
+    background      : linear-gradient(to bottom, #ffffff 0%, #e7f0f0 100%)  !important;
+    border          : 1.5px solid #5f9696                                   !important;
+    border-radius   : 5px                                                   !important;
+    color           : #0d2b2b                                               !important;
+    cursor          : pointer                                               !important;
+    font-weight     : normal                                                !important;
+    font-size       : 13.5px                                                !important;
+    height          : 30px                                                  !important;
+    line-height     : 26px                                                  !important;
+    padding         : 0 14px                                                !important;
+    box-sizing      : border-box                                            !important;
+    box-shadow      : 0 1px 2px rgba(0, 0, 0, 0.12)                         !important;
+    text-decoration : none                                                  !important;
+    margin          : 0                                                     !important;
+    text-shadow     : none                                                  !important;
+}
+
+.takafuji-load-btn:hover {
+    background      : linear-gradient(to bottom, #ffffff 0%, #d4e8e8 100%)  !important;
+    border-color    : #006464                                               !important;
+    box-shadow      : 0 2px 5px rgba(0, 64, 64, 0.22)                       !important;
+}
+
+.takafuji-ref-box, .takafuji-ref-box h3, .takafuji-ref-box p, .takafuji-ref-box a {
+    color       : #ffffff !important;
+    text-shadow : 0 1px 2px rgba(0, 0, 0, 0.55);
+}
+
+.takafuji-ref-box a         {text-decoration    : underline !important}
+.takafuji-ref-box a:hover   {color              : #b8f2f2   !important}
 `;
 
         document.head.appendChild(st);
@@ -1270,6 +1405,34 @@ img#running_mate_pic {
         });
     }
 
+    function skipEmptyAdvisorFeedback(root) {
+        if (!root || !root.querySelectorAll) return;
+
+        root.querySelectorAll(".overlay_window").forEach(function (ov) {
+            if (ov.id === "visit_window" || ov.dataset.takafujiAutoSkipped) return;
+
+            const okBtn = ov.querySelector("#ok_button, .overlay_buttons button");
+            if (!okBtn) return;
+
+            const h3 = ov.querySelector("h3");
+
+            const title = h3 ? (h3.textContent || "").trim() : "";
+            if (title && !/advisor\s+feedback/i.test(title)) return;
+
+            const content = ov.querySelector(".overlay_window_content");
+            if (!content) return;
+
+            const txt = (content.textContent || "").replace(/[\s\u00a0]+/g, "").trim();
+
+            if (!txt || txt === "null" || txt === "undefined") {
+                ov.dataset.takafujiAutoSkipped  = "1";
+                ov.style.display                = "none";
+
+                okBtn.click();
+            }
+        });
+    }
+
     function hideNoAdviceButtons(root) {
         if (!root || !root.querySelectorAll) return;
 
@@ -1280,6 +1443,35 @@ img#running_mate_pic {
     }
 
     let takafujiHoveredAbbr = null;
+    let takafujiCachedA2Key = null;
+    let takafujiCachedA2Res = null;
+
+    function getCachedA2StateResults() {
+        if (typeof campaignTrail_temp === "undefined")                                                              return null;
+        if (Array.isArray(campaignTrail_temp.final_state_results) && campaignTrail_temp.final_state_results.length) return campaignTrail_temp.final_state_results;
+
+        const paLen     = Array.isArray(campaignTrail_temp.player_answers)  ? campaignTrail_temp.player_answers .length : 0;
+        const visLen    = Array.isArray(campaignTrail_temp.player_visits)   ? campaignTrail_temp.player_visits  .length : 0;
+        const qNum      = campaignTrail_temp.question_number != null        ? campaignTrail_temp.question_number        : paLen;
+        const key       = paLen + "|" + visLen + "|" + qNum;
+
+        if (takafujiCachedA2Key === key && Array.isArray(takafujiCachedA2Res) && takafujiCachedA2Res.length) return takafujiCachedA2Res;
+
+        try {
+            if (typeof A === "function") {
+                const res = A(2);
+
+                if (Array.isArray(res) && res.length) {
+                    takafujiCachedA2Key = key;
+                    takafujiCachedA2Res = res;
+
+                    return res;
+                }
+            }
+        } catch (e) {}
+
+        return null;
+    }
 
     function computeSupportEntries(abbr) {
         if (typeof campaignTrail_temp === "undefined") return [];
@@ -1452,45 +1644,43 @@ img#running_mate_pic {
         }
 
         try {
-            if (typeof A === "function") {
-                const stateRes = A(2);
+            const stateRes = getCachedA2StateResults();
 
-                if (Array.isArray(stateRes) && stateRes.length) {
-                    const targetSt  = abbr ? states.find(s => s.fields.abbr === abbr) : null;
-                    const targetPk  = targetSt ? targetSt.pk : null;
-                    const totals    = {};
-                    let grandTotal  = 0;
+            if (Array.isArray(stateRes) && stateRes.length) {
+                const targetSt  = abbr ? states.find(s => s.fields.abbr === abbr) : null;
+                const targetPk  = targetSt ? targetSt.pk : null;
+                const totals    = {};
+                let grandTotal  = 0;
 
-                    for (const st of stateRes) {
-                        if (targetPk != null && Number(st.state) !== Number(targetPk)) continue;
-                        const rows = st.result || st.results || [];
+                for (const st of stateRes) {
+                    if (targetPk != null && Number(st.state) !== Number(targetPk)) continue;
+                    const rows = st.result || st.results || [];
 
-                        for (const row of rows) {
-                            const v                 =   Number(row.votes || row.popular_votes || 0);
-                            totals[row.candidate]   =   (totals[row.candidate] || 0) + v;
-                            grandTotal              +=  v;
-                        }
+                    for (const row of rows) {
+                        const v                 =   Number(row.votes || row.popular_votes || 0);
+                        totals[row.candidate]   =   (totals[row.candidate] || 0) + v;
+                        grandTotal              +=  v;
+                    }
+                }
+
+                if (grandTotal > 0) {
+                    const out = [];
+
+                    for (const k in totals) {
+                        const pk = Number(k);
+
+                        const pct = (totals[k] / grandTotal) * 100;
+                        if (pct <= 0) continue;
+
+                        const meta  = candMeta.find(x => x.pk === pk);
+                        const name  = (meta && meta.fields && meta.fields.last_name) || String(pk);
+                        const color = (meta && meta.fields && meta.fields.color_hex) || "#888888";
+
+                        out.push({pk: pk, name: name, color: color, pct: pct});
                     }
 
-                    if (grandTotal > 0) {
-                        const out = [];
-
-                        for (const k in totals) {
-                            const pk = Number(k);
-
-                            const pct = (totals[k] / grandTotal) * 100;
-                            if (pct <= 0) continue;
-
-                            const meta  = candMeta.find(x => x.pk === pk);
-                            const name  = (meta && meta.fields && meta.fields.last_name) || String(pk);
-                            const color = (meta && meta.fields && meta.fields.color_hex) || "#888888";
-
-                            out.push({pk: pk, name: name, color: color, pct: pct});
-                        }
-
-                        out.sort((a, b) => b.pct - a.pct);
-                        if (out.length) return out;
-                    }
+                    out.sort((a, b) => b.pct - a.pct);
+                    if (out.length) return out;
                 }
             }
         } catch (e) {}
@@ -1612,11 +1802,28 @@ img#running_mate_pic {
         if (!entries.length) return;
 
         Array.from(overallRes.children).forEach(function (ch) {
-            if (ch.classList && ch.classList.contains("takafuji-support-list")) return;
-            if (ch.tagName === "H3" || ch.tagName === "BUTTON")                 return;
-            if (ch.style.display !== "none")                                    ch.style.display = "none";
+            if (ch.classList && (ch.classList.contains("takafuji-support-list") || ch.classList.contains("takafuji-map-place-name")))   return;
+            if (ch.tagName === "H3" || ch.tagName === "BUTTON")                                                                         return;
+            if (ch.style.display !== "none")                                                                                            ch.style.display = "none";
         });
 
+        let placeEl = overallRes.querySelector("div.takafuji-map-place-name");
+
+        if (!placeEl) {
+            placeEl             = document.createElement("div");
+            placeEl.className   = "takafuji-map-place-name";
+
+            overallRes.insertBefore(placeEl, overallRes.firstChild);
+        }
+
+        let placeName = "Campus-Wide";
+
+        if (targetAbbr && typeof TAKAFUJI_MAP_LABELS !== "undefined") {
+            const lbl = TAKAFUJI_MAP_LABELS.find(l => l.abbr === targetAbbr);
+            if (lbl && lbl.name) placeName = lbl.name;
+        }
+
+        if (placeEl.textContent !== placeName) placeEl.textContent = placeName;
         let list = overallRes.querySelector("ul.takafuji-support-list");
 
         if (!list) {
@@ -1704,6 +1911,27 @@ img#running_mate_pic {
                 btn.style.textTransform = "none";
             } else if (/^NO$/i.test(t) && t !== "No") {
                 btn.textContent         = "No";
+                btn.style.textTransform = "none";
+            } else if (/^Final Election Results$/i.test(t)) {
+                btn.textContent         = "Results";
+                btn.style.textTransform = "none";
+            } else if (/^Election Map$/i.test(t)) {
+                btn.textContent         = "Map";
+                btn.style.textTransform = "none";
+            } else if (/^Results by State$/i.test(t)) {
+                btn.textContent         = "Breakdown";
+                btn.style.textTransform = "none";
+            } else if (/^Overall Results Details$/i.test(t)) {
+                btn.textContent         = "Details";
+                btn.style.textTransform = "none";
+            } else if (/^Further Reading$/i.test(t)) {
+                btn.textContent         = "Reference";
+                btn.style.textTransform = "none";
+            } else if (/^Play Again!?$/i.test(t) && t !== "Play Again") {
+                btn.textContent         = "Play Again";
+                btn.style.textTransform = "none";
+            } else if (/^Export Game as File$/i.test(t)) {
+                btn.textContent         = "Export";
                 btn.style.textTransform = "none";
             }
         });
@@ -1797,6 +2025,223 @@ img#running_mate_pic {
         syncCampaignBanner();
     }
 
+    function styleResultsTable(tbl, omitPercent) {
+        if (!tbl) return;
+        tbl.classList.add("takafuji-styled-table");
+
+        const headerRow = tbl.querySelector("tr");
+        if (!headerRow) return;
+
+        const headers   = Array.from(headerRow.children);
+        const hideCols  = [];
+
+        headers.forEach(function (th, idx) {
+            const txt = (th.textContent || "").trim();
+
+            if      (/electoral\s*vote|^ev$/i.test(txt))    hideCols.push(idx);
+            else if (omitPercent && /%|percent/i.test(txt)) hideCols.push(idx);
+            else if (/^Popular\s+Votes$/i.test(txt))        th.textContent = "Popular Vote";
+        });
+
+        tbl.querySelectorAll("tr").forEach(function (tr, rowIdx) {
+            hideCols.forEach(function (idx) {if (tr.children[idx] && tr.children[idx].style.display !== "none") tr.children[idx].style.display = "none"});
+
+            if (rowIdx > 0 && tr.children[0]) {
+                const firstCell = tr.children[0];
+
+                firstCell.querySelectorAll("span").forEach(function (sp) {
+                    const bg = sp.style && sp.style.backgroundColor;
+
+                    if (bg) {
+                        sp.classList.add("takafuji-table-swatch");
+                        sp.textContent = "";
+                    }
+                });
+            }
+        });
+    }
+
+    function patchEndGameScreens(root) {
+        if (!root || !root.querySelectorAll) return;
+        const endNavLabels = new Set(["Results", "Map", "Breakdown", "Details", "Reference", "Play Again"]);
+
+        root.querySelectorAll("button").forEach(function (btn) {
+            if (!endNavLabels.has((btn.textContent || "").trim())) return;
+
+            const parent = btn.parentElement;
+            if (!parent || parent.classList.contains("takafuji-end-nav")) return;
+
+            const navBtns = Array.from(parent.querySelectorAll(":scope > button")).filter(b => endNavLabels.has((b.textContent || "").trim()));
+
+            if (navBtns.length >= 4) {
+                parent.classList.add("takafuji-end-nav");
+                Array.from(parent.childNodes).forEach(function (n) {if (n.nodeType === 3 && /^[\s\u00a0]*$/.test(n.nodeValue || "")) parent.removeChild(n)});
+            }
+        });
+
+        root.querySelectorAll("h1, h2, h3, h4, p, div, span, u, strong").forEach(function (el) {
+            if (el.children.length > 0 && (el.tagName === "DIV" || el.tagName === "P") && !/^Difficulty\s+Multiplier/i.test((el.textContent || "").trim())) return;
+            const txt = (el.textContent || "").trim();
+
+            if (
+                /^Difficulty\s+Multiplier\s*:/i.test(txt)                   ||
+                /^Election\s+Results\s+and\s+Data\s+by\s+State$/i.test(txt) ||
+                /^Overall\s+Election\s+Details$/i.test(txt)                 ||
+                /^Results\s*[-–—]\s*(This\s+Game|Historical)$/i.test(txt)
+            ) if (el.style.display !== "none") el.style.display = "none";
+        });
+
+        const allTables = Array.from(root.querySelectorAll("table"))    .filter(t   => !t.classList.contains("takafuji-combined-details") && t.style.display !== "none");
+        const exportBtn = Array.from(root.querySelectorAll("button"))   .find(b     => /^(Export|Export Game as File)$/i.test((b.textContent || "").trim()));
+
+        if (exportBtn) {
+            const detailTables = allTables.filter(t => !t.closest("#map_container"));
+
+            if (detailTables.length >= 2 && !root.querySelector("table.takafuji-combined-details")) {
+                const tActual       = detailTables[0];
+                const tHistoric     = detailTables[1];
+                const actualRows    = [];
+
+                Array.from(tActual.querySelectorAll("tr")).slice(1).forEach(function (tr) {
+                    const tds = Array.from(tr.children);
+                    if (tds.length < 2) return;
+
+                    const candHtml  = tds[0].innerHTML;
+                    const candName  = (tds[0].textContent || "").trim();
+                    const pv        = (tds[1].textContent || "").trim();
+                    const pct       = tds[2] ? (tds[2].textContent || "").trim() : "";
+
+                    actualRows.push({candHtml: candHtml, candName: candName, actual: pct ? (pv + " (" + pct + ")") : pv});
+                });
+
+                const histMap = {};
+
+                Array.from(tHistoric.querySelectorAll("tr")).slice(1).forEach(function (tr) {
+                    const tds = Array.from(tr.children);
+                    if (tds.length < 2) return;
+
+                    const name  = (tds[0].textContent || "").trim();
+                    const pv    = (tds[1].textContent || "").trim();
+                    const pct   = tds[2] ? (tds[2].textContent || "").trim() : "";
+
+                    if (name && name !== "N/A" && pv !== "0") histMap[name.toLowerCase()] = pct ? (pv + " (" + pct + ")") : pv;
+                });
+
+                const combined      = document.createElement("table");
+                combined.className  = "takafuji-styled-table takafuji-combined-details";
+
+                combined.innerHTML = "<tr><th>Candidate</th><th>Actual</th><th>Historic</th></tr>" + actualRows.map(function (r) {
+                    const hVal = histMap[r.candName.toLowerCase()] || "—";
+                    return "<tr><td>" + r.candHtml + "</td><td>" + r.actual + "</td><td>" + hVal + "</td></tr>";
+                }).join("");
+
+                combined.querySelectorAll("td:first-child span").forEach(function (sp) {if (sp.style && sp.style.backgroundColor) {
+                    sp.classList.add("takafuji-table-swatch");
+                    sp.textContent = "";
+                }});
+
+                tActual.parentNode.insertBefore(combined, tActual);
+
+                tActual     .style.display = "none";
+                tHistoric   .style.display = "none";
+            }
+
+            const loadLink = Array.from(root.querySelectorAll("a, span, label")).find(el => /load\s+exported\s+save/i.test((el.textContent || "").trim()));
+
+            if (loadLink) {
+                if ((loadLink.textContent || "").trim() !== "Load") loadLink.textContent = "Load";
+
+                loadLink.classList.add("takafuji-load-btn");
+                const p = loadLink.parentElement;
+
+                if (p && !p.classList.contains("takafuji-export-row")) {
+                    if (p.contains(exportBtn)) {
+                        p.classList.add("takafuji-export-row");
+                        Array.from(p.childNodes).forEach(function (n) {if (n.nodeType === 3 && /^[\s\u00a0()]*$/.test(n.nodeValue || "")) p.removeChild(n)});
+                    } else if (exportBtn.parentElement) {
+                        const row       = document.createElement("div");
+                        row.className   = "takafuji-export-row";
+
+                        exportBtn.parentNode.insertBefore(row, exportBtn);
+
+                        row.appendChild(exportBtn);
+                        row.appendChild(loadLink);
+
+                        if (p && !p.textContent.trim().replace(/[()]/g, "") && !p.querySelector("button, a, input")) p.style.display = "none";
+                    }
+                }
+            }
+        } else allTables.forEach(function (tbl) {styleResultsTable(tbl, true)});
+
+        const stateSelects = Array.from(root.querySelectorAll("select")).filter(function (s) {
+            return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.offsetParent !== null;
+        });
+
+        if (stateSelects.length === 2 && !stateSelects[0].closest(".takafuji-state-controls")) {
+            const s1 = stateSelects[0];
+            const s2 = stateSelects[1];
+            const p1 = s1.parentElement;
+            const p2 = s2.parentElement;
+
+            const row       = document.createElement("div");
+            row.className   = "takafuji-state-controls";
+            const anchor    = (p1 && p1.parentElement) ? p1 : s1;
+
+            anchor.parentNode.insertBefore(row, anchor);
+
+            row.appendChild(s1);
+            row.appendChild(s2);
+
+            [p1, p2].forEach(function (p) {
+                if (!p || p === row) return;
+
+                const txt = (p.textContent || "").trim();
+                if (!p.querySelector("select, button, table, input") && (!txt || /^(View\s+States\s+by|Select\s+a\s+state)\s*:?$/i.test(txt))) p.style.display = "none";
+            });
+        }
+
+        if (stateSelects.length === 2 && typeof document !== "undefined" && document.createTreeWalker) {
+            const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+            let tn;
+            while ((tn = tw.nextNode())) {if (tn.nodeValue && /^(View\s+States\s+by|Select\s+a\s+state)\s*:?$/i.test(tn.nodeValue.trim())) tn.nodeValue = ""}
+        }
+
+        const refHeading = Array.from(root.querySelectorAll("h3")).find(h => /^Further\s+Reading$/i.test((h.textContent || "").trim()));
+
+        const refContainer = document.getElementById("recommended_reading_box") ||
+            Array.from(root.querySelectorAll("div, p")).find(el => /This election has no further reading/i.test((el.textContent || "").trim()) && el.children.length <= 2) ||
+            (refHeading ? refHeading.parentElement : null);
+
+        if (refContainer && !refContainer.dataset.takafujiRefPatched) {
+            refContainer.dataset.takafujiRefPatched = "1";
+            refContainer.classList.add("takafuji-ref-box");
+
+            const h3 = refContainer.querySelector("h3") || refHeading;
+
+            if (h3) {
+                h3.textContent = "Reference";
+                h3.style.color = "#ffffff";
+            }
+
+            const linkHtml = '<p><a href="https://vndb.org/v4028" target="_blank" rel="noopener noreferrer">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) — Visual Novel</a></p>';
+
+            if (refContainer.tagName === "P") {
+                refContainer.innerHTML = '<a href="https://vndb.org/v4028" target="_blank" rel="noopener noreferrer">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) — Visual Novel</a>';
+            } else if (/This election has no further reading/i.test(refContainer.textContent || "") || !refContainer.querySelector('a[href*="vndb.org/v4028"]')) {
+                const nav = refContainer.querySelector(".takafuji-end-nav");
+
+                if (nav) {
+                    Array.from(refContainer.children).forEach(function (ch) {if (ch !== h3 && ch !== nav && !ch.contains(nav)) ch.remove()});
+
+                    const p     = document.createElement("p");
+                    p.innerHTML = '<a href="https://vndb.org/v4028" target="_blank" rel="noopener noreferrer">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) — Visual Novel</a>';
+
+                    refContainer.insertBefore(p, nav);
+                } else refContainer.innerHTML = (h3 ? h3.outerHTML : "<h3>Reference</h3>") + linkHtml;
+            }
+        }
+    }
+
     function polishTakafujiUI(root) {
         if (!root || !root.querySelectorAll) return;
 
@@ -1888,11 +2333,13 @@ img#running_mate_pic {
             obs.disconnect();
 
             try {
-                hideStateSummaryEvPv    (gw);
-                hideNoAdviceButtons     (gw);
-                polishTakafujiUI        (gw);
-                rewriteVisitConfirmText (gw);
-                decorateTooltips        (gw);
+                skipEmptyAdvisorFeedback    (gw);
+                hideStateSummaryEvPv        (gw);
+                hideNoAdviceButtons         (gw);
+                polishTakafujiUI            (gw);
+                patchEndGameScreens         (gw);
+                rewriteVisitConfirmText     (gw);
+                decorateTooltips            (gw);
 
                 const frd = document.getElementById("final_results_description");
                 if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
@@ -1905,8 +2352,10 @@ img#running_mate_pic {
             if (gw) {
                 obs.disconnect();
 
-                try     {hideStateSummaryEvPv(gw)}
-                finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
+                try {
+                    skipEmptyAdvisorFeedback    (gw);
+                    hideStateSummaryEvPv        (gw);
+                } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
             }
 
             if (typeof window !== "undefined" && typeof window.takafujiSyncCYOA === "function") {window.takafujiSyncCYOA()}
@@ -2158,15 +2607,33 @@ function applyEffects(effects) {
         else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v))   takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
         else if (v === "Poll") {
             if (val <= -50) zeroCandidate(1001);
-            else            adjustGlobal(1001, val * 0.035);
-        }
-        else if (v === "MoheijiPoll") {
-            if (val <= -50) zeroCandidate(1003);
-            else            adjustGlobal(1003, val * 0.045);
-        }
-        else if (v === "SatsukiPoll") {
-            if (val <= -50) zeroCandidate(1002);
-            else            adjustGlobal(1002, val * 0.045);
+            else {
+                const R = takafujiState.Route;
+                let step;
+
+                if (!takafujiState.primaryPassed) {
+                    if (val > 0) {
+                        const routeGain = R === "A" ? 1.25 : (R === "B" ? 1.00 : (R === "D" ? 0.90 : 0.78));
+                        step            = val * 0.015 * routeGain;
+                    } else {
+                        const negScale  = R === "C" ? 0.028 : 0.024;
+                        step            = val * negScale;
+                    }
+                } else {
+                    if (val > 0) {
+                        const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.90 : 1.00)));
+                        step            = val * 0.028 * routeGain;
+                    } else step         = val * 0.042;
+                }
+
+                adjustGlobal(1001, step);
+            }
+        } else if (v === "MoheijiPoll") {
+            if (val <= -50) zeroCandidate   (1003);
+            else            adjustGlobal    (1003, val * 0.035);
+        } else if (v === "SatsukiPoll") {
+            if (val <= -50) zeroCandidate   (1002);
+            else            adjustGlobal    (1002, val * 0.050);
         }
     }
 
@@ -2211,7 +2678,8 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q16"    || curQid === "Q16-Alt")    return "Q17";
 
     if (curQid === "Q17") {
-        const share = getCandidatePopularShare(1001) + (takafujiState.Budget >= 2 ? 1.5 : 0);
+        const routeBonus    = R === "A" ? (takafujiState.Budget >= 2 ? 1.2 : 0.4) : (R === "B" ? (takafujiState.Budget >= 2 ? 0.5 : 0) : 0);
+        const share         = getCandidatePopularShare(1001) + routeBonus;
 
         if (share < 10) {
             takafujiState.forcedEnding = "P" + (["A", "B", "C", "D"].includes(R) ? R : "C");
@@ -2228,7 +2696,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
         if (getCandidatePopularShare(1002) < 10)    zeroCandidate(1002);
         if (getCandidatePopularShare(1003) < 10)    zeroCandidate(1003);
 
-        adjustGlobal(1001, takafujiState.ayamePassed ? 0.25 : 0.45);
+        adjustGlobal(1001, takafujiState.ayamePassed ? 0.05 : 0.14);
         return R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     }
 
@@ -2670,12 +3138,10 @@ function applyEffects(effects) {
         else if (v === "Poll") {
             if (val <= -50) zeroCandidate(1002);
             else            adjustGlobal(1002, val * 0.008);
-        }
-        else if (v === "MoheijiPoll") {
+        } else if (v === "MoheijiPoll") {
             if (val <= -50) zeroCandidate(1003);
             else            adjustGlobal(1003, val * 0.008);
-        }
-        else if (v === "YuukiPoll") {
+        } else if (v === "YuukiPoll") {
             if (val <= -50) zeroCandidate(1001);
             else            adjustGlobal(1001, val * 0.008);
         }

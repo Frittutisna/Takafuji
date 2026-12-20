@@ -31,7 +31,7 @@ campaignTrail_temp.election_json = [{
         "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png",
         "winning_electoral_vote_number" : 3001,
         "advisor_url"                   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Advisor.png",
-        "recommended_reading"           : "<ul>\n<li><em>Takafuji Academy Student Council Bylaws and Election Charter (2010 Edition)</em></li>\n<li><em>Asougi Special Report: The Fallout of the Oosawa Scandal</em></li>\n<li><em>Treasury White Paper: The Club Reform Plan and Fiscal Solvency</em></li>\n<li><em>Koi to Senkyo to Chocolate</em> (Sprite, 2010)</li>\n</ul>",
+        "recommended_reading"           : "<p><a href=\"https://vndb.org/v4028\" target=\"_blank\" rel=\"noopener noreferrer\">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) — Visual Novel</a></p>",
         "has_visits"                    : 1,
         "no_electoral_majority_image"   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png"
     }
@@ -44,7 +44,8 @@ campaignTrail_temp.temp_election_list = [{
     "display_year"  : "2010"
 }]
 
-campaignTrail_temp.credits = "@Frittutisna"
+campaignTrail_temp.credits              = "@Frittutisna"
+campaignTrail_temp.recommended_reading  = "<p><a href=\"https://vndb.org/v4028\" target=\"_blank\" rel=\"noopener noreferrer\">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) — Visual Novel</a></p>"
 
 campaignTrail_temp.difficulty_level_json = [{
     "model"     : "campaign_trail.difficulty_level",
@@ -535,16 +536,30 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     margin  : 0 !important;
 }
 
-.takafuji-inline-controls {
-    display         : flex          !important;
-    justify-content : center        !important;
-    align-items     : center        !important;
-    gap             : 8px           !important;
-    margin          : 4px auto 4px  !important;
-    padding         : 0             !important;
+#election_year_form p,      #candidate_form p,
+#inner_window_2     > form, #inner_window_3 > form,
+#inner_window_2     > p,    #inner_window_3 > p,
+#election_year_form > div,  #candidate_form > div {
+    margin  : 0 !important;
+    padding : 0 !important;
 }
 
-.takafuji-inline-controls select, .takafuji-inline-controls button {margin: 0 !important}
+#election_year_form br, #candidate_form br {display: none !important}
+
+.takafuji-inline-controls {
+    display         : flex              !important;
+    justify-content : center            !important;
+    align-items     : center            !important;
+    gap             : 8px               !important;
+    margin          : 10px auto 10px    !important;
+    padding         : 0                 !important;
+}
+
+.takafuji-inline-controls select,
+.takafuji-inline-controls button,
+.takafuji-inline-controls #election_id,
+.takafuji-inline-controls #candidate_id,
+.takafuji-inline-controls #difficulty_level_id {margin: 0 !important}
 
 #candidate_description_window, .person_description_window {
     height      : auto              !important;
@@ -946,6 +961,12 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             row.appendChild(elecNext);
 
             if (oldParent && oldParent !== row && !oldParent.textContent.trim() && !oldParent.querySelector("button, select, input")) oldParent.style.display = "none";
+            const win2 = document.getElementById("inner_window_2");
+
+            if (win2) Array.from(win2.querySelectorAll("p, br")).forEach(function (el) {
+                if      (el.tagName === "BR")                                                                                                       el.style.display = "none";
+                else if (!el.textContent.trim() && !el.querySelector("button, select, input, img") && !el.closest("#election_description_window"))  el.style.display = "none";
+            });
         }
 
         const creditsEl = document.getElementById("credits");
@@ -978,6 +999,12 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             if (candNext) row.appendChild(candNext);
 
             if (oldParent && oldParent !== row && !oldParent.textContent.trim() && !oldParent.querySelector("button, select, input")) oldParent.style.display = "none";
+            const win3 = document.getElementById("inner_window_3");
+
+            if (win3) Array.from(win3.querySelectorAll("p, br")).forEach(function (el) {
+                if      (el.tagName === "BR")                                                                                                                                   el.style.display = "none";
+                else if (!el.textContent.trim() && !el.querySelector("button, select, input, img") && !el.closest("#candidate_description_window, .person_description_window")) el.style.display = "none";
+            });
         }
 
         const candSum = document.getElementById("candidate_summary");
