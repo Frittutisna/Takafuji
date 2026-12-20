@@ -565,7 +565,7 @@ def build_initial_slots(default_q_ids, bank, player_pk):
 
             first_out = ch["outcomes"][0] if ch["outcomes"] else {"feedback": "", "effects": []}
 
-            feedback_json.append({
+            if (first_out.get("feedback") or "").strip(): feedback_json.append({
                 "model"     : "campaign_trail.answer_feedback",
                 "pk"        : fb_pk,
                 "fields"    : {
@@ -634,7 +634,7 @@ SHARED_UI_JS = r"""
 .inner_window_question {
     background      : linear-gradient(180deg, #ffffff 0%, #f4fafa 100%) !important;
     border          : 1px solid rgba(0, 100, 100, 0.38)                 !important;
-    border-radius   : 6px                                               !important;
+    border-radius   : 0                                                 !important;
     box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.22)                    !important;
     padding         : 10px 14px 12px                                    !important;
     color           : #132626                                           !important;
@@ -657,6 +657,11 @@ SHARED_UI_JS = r"""
     text-transform  : none                                          !important;
 }
 
+#question_form {
+    margin  : 0 !important;
+    padding : 0 !important;
+}
+
 #question_form br {display: none !important}
 
 #question_form form {
@@ -665,20 +670,22 @@ SHARED_UI_JS = r"""
     align-items             : start     !important;
     row-gap                 : 2px       !important;
     max-width               : 100%      !important;
+    margin                  : 0         !important;
+    padding                 : 0         !important;
     text-align              : left      !important;
 }
 
 #question_form input[type="radio"] {
-    grid-column     : 1                 !important;
-    margin          : 5px 10px 0 4px    !important;
-    cursor          : pointer           !important;
-    accent-color    : #006464           !important;
+    grid-column     : 1             !important;
+    margin          : 6px 4px 0 2px !important;
+    cursor          : pointer       !important;
+    accent-color    : #006464       !important;
 }
 
 #question_form input[type="radio"] + label {
     grid-column     : 2                                                     !important;
     display         : block                                                 !important;
-    padding         : 5px 8px                                               !important;
+    padding         : 5px 8px 5px 4px                                       !important;
     margin          : 0                                                     !important;
     font-size       : 14px                                                  !important;
     font-weight     : 400                                                   !important;
@@ -714,6 +721,17 @@ SHARED_UI_JS = r"""
 
 #answer_select_button, #view_electoral_map {margin: 0 !important}
 
+.takafuji-bottom-strip {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    gap             : 12px          !important;
+    margin          : 10px auto 4px !important;
+    padding         : 0             !important;
+    width           : 100%          !important;
+    box-sizing      : border-box    !important;
+}
+
 img#candidate_pic, img#running_mate_pic {
     border          : 2px solid #006464                 !important;
     border-radius   : 5px                               !important;
@@ -724,6 +742,7 @@ img#candidate_pic, img#running_mate_pic {
     width           : 170px                             !important;
     height          : 170px                             !important;
     box-sizing      : border-box                        !important;
+    flex            : 0 0 auto                          !important;
 }
 
 img#candidate_pic {
@@ -736,6 +755,12 @@ img#running_mate_pic {
     margin  : 8px 150px 6px 0   !important;
 }
 
+.takafuji-bottom-strip img#candidate_pic,
+.takafuji-bottom-strip img#running_mate_pic {
+    float   : none  !important;
+    margin  : 0     !important;
+}
+
 .inner_window_sign_display {
     background      : transparent           !important;
     border          : none                  !important;
@@ -746,9 +771,16 @@ img#running_mate_pic {
     justify-content : center                !important;
     gap             : 0                     !important;
     width           : auto                  !important;
+    height          : 170px                 !important;
     min-height      : 170px                 !important;
     margin          : 8px 326px 6px 326px   !important;
     padding         : 0                     !important;
+    flex            : 0 0 auto              !important;
+}
+
+.takafuji-bottom-strip .inner_window_sign_display {
+    margin  : 0 !important;
+    padding : 0 !important;
 }
 
 #progress_bar {display: none !important}
@@ -760,11 +792,27 @@ img#running_mate_pic {
     background-color    : transparent   !important;
     border              : none          !important;
     box-shadow          : none          !important;
-    height              : 150px         !important;
-    width               : 100%          !important;
-    max-width           : 340px         !important;
+    height              : 170px         !important;
+    width               : auto          !important;
     min-width           : 0             !important;
-    margin              : 0 auto        !important;
+    margin              : 0             !important;
+    padding             : 0             !important;
+    display             : flex          !important;
+    align-items         : center        !important;
+    justify-content     : center        !important;
+}
+
+#campaign_sign img.takafuji-banner-img {
+    display         : block                             !important;
+    height          : 170px                             !important;
+    width           : auto                              !important;
+    max-width       : 380px                             !important;
+    border          : 2px solid #006464                 !important;
+    border-radius   : 5px                               !important;
+    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)    !important;
+    box-sizing      : border-box                        !important;
+    margin          : 0                                 !important;
+    padding         : 0                                 !important;
 }
 
 #campaign_sign p {
@@ -859,6 +907,10 @@ img#running_mate_pic {
     color               : #ffffff       !important;
 }
 
+#game_window:has(#final_results_button, #skip_button) #menu_container, #main_content_area.takafuji-election-night #menu_container                               {display            : none      !important}
+#game_window:has(#final_results_button, #skip_button) #main_content_area:has(#map_container), #main_content_area.takafuji-election-night:has(#map_container)    {justify-content    : center    !important}
+#game_window:has(#final_results_button, #skip_button) #map_container, #main_content_area.takafuji-election-night #map_container                                 {margin             : 0 auto    !important}
+
 #overall_result_container, #state_result_container, #overall_result, #state_result, #state_info, #state_result_data_summary {
     height              : auto          !important;
     min-height          : 0             !important;
@@ -872,7 +924,8 @@ img#running_mate_pic {
     text-shadow         : 0 1px 2px rgba(0, 0, 0, 0.65);
 }
 
-#overall_result > h3, #overall_result_container > h3, #state_info > h3, #state_result_container > h3, #state_result > h3 {display: none !important}
+#state_info                                                                                                                 {margin-top : 16px !important}
+#overall_result > h3, #overall_result_container > h3, #state_info > h3, #state_result_container > h3, #state_result > h3    {display    : none !important}
 
 #overall_result ul {
     list-style  : none  !important;
@@ -1003,9 +1056,13 @@ table.takafuji-styled-table td {
     vertical-align  : middle            !important;
 }
 
-table.takafuji-styled-table td:first-child          {text-align     : left      !important}
-table.takafuji-styled-table tr:nth-child(even)  td  {background     : #f5fbfb   !important}
-table.takafuji-styled-table tr:last-child       td  {border-bottom  : none      !important}
+table.takafuji-styled-table td:first-child {
+    text-align      : left  !important;
+    padding-left    : 8px   !important;
+}
+
+table.takafuji-styled-table tr:nth-child(even)  td {background      : #f5fbfb   !important}
+table.takafuji-styled-table tr:last-child       td {border-bottom   : none      !important}
 
 table.takafuji-styled-table .takafuji-table-swatch {
     display         : inline-block                  !important;
@@ -1022,14 +1079,19 @@ table.takafuji-styled-table .takafuji-table-swatch {
     line-height     : 12px                          !important;
 }
 
-#main_content_area:not(:has(#map_container)) #state_result_container,
-#main_content_area:not(:has(#map_container)) #state_result_data_summary,
-#main_content_area:not(:has(#map_container)) #state_result_data_container {
-    width       : 100%      !important;
-    float       : none      !important;
-    margin      : 0 auto    !important;
-    padding     : 0         !important;
-    text-align  : center    !important;
+#game_window:not(:has(#map_container)) #state_result_container,
+#game_window:not(:has(#map_container)) #state_result_data_summary,
+#game_window:not(:has(#map_container)) #state_result_data_container,
+#game_window:not(:has(#map_container)) :has(.takafuji-state-controls) {
+    width           : 100%          !important;
+    max-width       : 100%          !important;
+    float           : none          !important;
+    margin-left     : 0             !important;
+    margin-right    : 0             !important;
+    padding-left    : 0             !important;
+    padding-right   : 0             !important;
+    box-sizing      : border-box    !important;
+    text-align      : center        !important;
 }
 
 .takafuji-state-controls {
@@ -1042,6 +1104,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     clear           : both              !important;
     margin          : 12px auto 12px    !important;
     padding         : 0                 !important;
+    box-sizing      : border-box        !important;
 }
 
 #game_window .takafuji-state-controls select, .takafuji-state-controls select {margin: 0 !important}
@@ -1420,9 +1483,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
     }
 
     function skipEmptyAdvisorFeedback(root) {
-        if (!root || !root.querySelectorAll) return;
+        const scope = (typeof document !== "undefined" && document.querySelectorAll) ? document : root;
+        if (!scope || !scope.querySelectorAll) return;
 
-        root.querySelectorAll(".overlay_window").forEach(function (ov) {
+        scope.querySelectorAll(".overlay_window").forEach(function (ov) {
             if (ov.id === "visit_window" || ov.dataset.takafujiAutoSkipped) return;
 
             const btns = Array.from(ov.querySelectorAll("button"));
@@ -1456,9 +1520,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             if (isEmpty) {
-                ov.dataset.takafujiAutoSkipped  = "1";
-                ov.style.display                = "none";
+                ov.dataset.takafujiAutoSkipped = "1";
+                ov.style.setProperty("display", "none", "important");
 
+                if (ov.parentElement && ov.parentElement.classList && ov.parentElement.classList.contains("overlay")) ov.parentElement.style.setProperty("display", "none", "important")
+                try {okBtn.click()} catch (e) {}
                 setTimeout(function () {if (document.body.contains(okBtn)) okBtn.click()}, 0);
             }
         });
@@ -1615,28 +1681,54 @@ table.takafuji-styled-table .takafuji-table-swatch {
     function syncCampaignBanner() {
         if (typeof document === "undefined") return;
 
-        const sign = document.getElementById("campaign_sign");
+        const candPic   = document.getElementById   ("candidate_pic");
+        const rmPic     = document.getElementById   ("running_mate_pic");
+        const signWrap  = document.querySelector    (".inner_window_sign_display");
+        const sign      = document.getElementById   ("campaign_sign");
+
+        if (candPic && rmPic && signWrap && !candPic.closest(".takafuji-bottom-strip")) {
+            const parent = candPic.parentElement;
+
+            if (parent) {
+                const strip     = document.createElement("div");
+                strip.className = "takafuji-bottom-strip";
+
+                parent.insertBefore(strip, candPic);
+
+                strip.appendChild(candPic);
+                strip.appendChild(signWrap);
+                strip.appendChild(rmPic);
+            }
+        }
+
         if (!sign) return;
 
         const isSatsuki = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.candidate_last_name === "Satsuki");
+        let bannerUrl   = null;
 
-        if (isSatsuki) {
-            const wantBg = 'url("https://file.garden/agPr6wzKlhVH5W33/TCT/Banner-Satsuki.jpeg")';
+        if      (isSatsuki)                                                             bannerUrl = "https://file.garden/agPr6wzKlhVH5W33/TCT/Banner-Satsuki.jpeg";
+        else if (typeof takafujiState !== "undefined" && !!takafujiState.primaryPassed) bannerUrl = "https://file.garden/agPr6wzKlhVH5W33/TCT/Banner-Yuuki.jpeg";
 
-            if (sign.style.display          !== "")     sign.style.display          = "";
-            if (sign.style.backgroundImage  !== wantBg) sign.style.backgroundImage  = wantBg;
-        } else {
-            const passed = (typeof takafujiState !== "undefined" && !!takafujiState.primaryPassed);
+        if (bannerUrl) {
+            if (signWrap && signWrap.style.display  !== "")     signWrap    .style.display          = "";
+            if (sign.style.display                  !== "")     sign        .style.display          = "";
+            if (sign.style.backgroundImage          !== "none") sign        .style.backgroundImage  = "none";
 
-            if (passed) {
-                const wantBg = 'url("https://file.garden/agPr6wzKlhVH5W33/TCT/Banner-Yuuki.jpeg")';
+            let img = sign.querySelector("img.takafuji-banner-img");
 
-                if (sign.style.display          !== "")     sign.style.display          = "";
-                if (sign.style.backgroundImage  !== wantBg) sign.style.backgroundImage  = wantBg;
-            } else {
-                if (sign.style.display          !== "none") sign.style.display          = "none";
-                if (sign.style.backgroundImage  !== "none") sign.style.backgroundImage  = "none";
+            if (!img) {
+                img             = document.createElement("img");
+                img.className   = "takafuji-banner-img";
+                img.alt         = "Campaign Banner";
+
+                sign.appendChild(img);
             }
+
+            if (img.getAttribute("src") !== bannerUrl) img.setAttribute("src", bannerUrl);
+        } else {
+            if (signWrap && signWrap.style.display  !== "none") signWrap    .style.display          = "none";
+            if (sign.style.display                  !== "none") sign        .style.display          = "none";
+            if (sign.style.backgroundImage          !== "none") sign        .style.backgroundImage  = "none";
         }
     }
 
@@ -1838,20 +1930,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
     function syncEnginePopularVote(abbr) {
         if (typeof document === "undefined") return;
 
+        const mainArea = document.getElementById("main_content_area");
+        const isReveal = isElectionNightReveal();
+
+        if (mainArea) mainArea.classList.toggle("takafuji-election-night", isReveal);
+        if (isReveal) return;
+
         const overallRes = document.getElementById("overall_result");
         if (!overallRes) return;
-
-        if (isElectionNightReveal()) {
-            overallRes.querySelectorAll(".takafuji-map-place-name, .takafuji-support-list").forEach(function (el) {if (el.style.display !== "none") el.style.display = "none"});
-
-            Array.from(overallRes.children).forEach(function (ch) {
-                if (ch.classList && (ch.classList.contains("takafuji-support-list") || ch.classList.contains("takafuji-map-place-name")))   return;
-                if (ch.tagName === "H3" || ch.tagName === "BUTTON")                                                                         return;
-                if (ch.style.display === "none")                                                                                            ch.style.display = "";
-            });
-
-            return;
-        }
 
         const targetAbbr = (typeof abbr !== "undefined") ? abbr : takafujiHoveredAbbr;
 
@@ -2126,6 +2212,27 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         }
                     }
                 });
+
+                if (!firstCell.querySelector(".takafuji-table-swatch") && typeof campaignTrail_temp !== "undefined" && Array.isArray(campaignTrail_temp.candidate_json)) {
+                    const cellName = (firstCell.textContent || "").trim().toLowerCase();
+
+                    const candMatch = campaignTrail_temp.candidate_json.find(function (c) {
+                        if (!c || !c.fields || c.fields.running_mate) return false;
+
+                        const full = ((c.fields.first_name || "") + " " + (c.fields.last_name || "")).trim().toLowerCase();
+                        const last = (c.fields.last_name || "").trim().toLowerCase();
+
+                        return cellName === full || cellName === last;
+                    });
+
+                    if (candMatch && candMatch.fields.color_hex) {
+                        const sw                    = document.createElement("span");
+                        sw.className                = "takafuji-table-swatch";
+                        sw.style.backgroundColor    = candMatch.fields.color_hex;
+
+                        firstCell.insertBefore(sw, firstCell.firstChild);
+                    }
+                }
             }
         });
     }
@@ -2424,6 +2531,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 try {
                     skipEmptyAdvisorFeedback    (gw);
                     hideStateSummaryEvPv        (gw);
+                    patchEndGameScreens         (gw);
                 } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
             }
 
@@ -2901,7 +3009,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         const previewOut = resolveOutcome(ch);
 
-        campaignTrail_temp.answer_feedback_json.push({
+        if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
             model   : "campaign_trail.answer_feedback",
             pk      : takafujiState.nextFbPk++,
             fields  : {answer: aPk, candidate: 1001, answer_feedback: previewOut.feedback}
@@ -2947,8 +3055,17 @@ cyoAdventure = function (a) {
     const outcome = resolveOutcome(ch);
     applyEffects(outcome.effects);
 
-    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
-    if (fbRow && outcome.feedback) fbRow.fields.answer_feedback = outcome.feedback;
+    const fbText    = (outcome.feedback || "").trim();
+    const fbRow     = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
+
+    if (fbText) {
+        if (fbRow) fbRow.fields.answer_feedback = outcome.feedback;
+        else campaignTrail_temp.answer_feedback_json.push({
+            model   : "campaign_trail.answer_feedback",
+            pk      : takafujiState.nextFbPk++,
+            fields  : {answer: ansPk, candidate: 1001, answer_feedback: outcome.feedback}
+        });
+    } else if (fbRow) campaignTrail_temp.answer_feedback_json = campaignTrail_temp.answer_feedback_json.filter(f => Number(f.fields.answer) !== ansPk);
 
     const nextQid       =   nextYuukiQuestionId(takafujiState.currentQid, choiceIdx);
     takafujiState.slot  +=  1;
@@ -3310,7 +3427,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         const previewOut = resolveOutcome(ch);
 
-        campaignTrail_temp.answer_feedback_json.push({
+        if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
             model   : "campaign_trail.answer_feedback",
             pk      : takafujiState.nextFbPk++,
             fields  : {answer: aPk, candidate: 1002, answer_feedback: previewOut.feedback}
@@ -3351,8 +3468,17 @@ cyoAdventure = function (a) {
     const outcome = resolveOutcome(ch);
     applyEffects(outcome.effects);
 
-    const fbRow = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
-    if (fbRow && outcome.feedback) fbRow.fields.answer_feedback = outcome.feedback;
+    const fbText    = (outcome.feedback || "").trim();
+    const fbRow     = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
+
+    if (fbText) {
+        if (fbRow) fbRow.fields.answer_feedback = outcome.feedback;
+        else campaignTrail_temp.answer_feedback_json.push({
+            model   : "campaign_trail.answer_feedback",
+            pk      : takafujiState.nextFbPk++,
+            fields  : {answer: ansPk, candidate: 1002, answer_feedback: outcome.feedback}
+        });
+    } else if (fbRow) campaignTrail_temp.answer_feedback_json = campaignTrail_temp.answer_feedback_json.filter(f => Number(f.fields.answer) !== ansPk);
 
     const nextQid       =   nextSatsukiQuestionId(takafujiState.currentQid, choiceIdx);
     takafujiState.slot  +=  1;

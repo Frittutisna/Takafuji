@@ -478,12 +478,12 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
 }
 
 #election_description_window {
-    display     : flex              !important;
-    align-items : center            !important;
-    height      : auto              !important;
-    padding     : 10px 12px         !important;
-    margin      : 0 14px 6px 14px   !important;
-    gap         : 14px              !important;
+    display     : flex          !important;
+    align-items : center        !important;
+    height      : auto          !important;
+    padding     : 10px 12px     !important;
+    margin      : 0 14px 0 14px !important;
+    gap         : 14px          !important;
 }
 
 #election_image {
@@ -526,8 +526,13 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
 }
 
 #credits {
-    margin  : 4px 0 8px 0   !important;
-    padding : 0             !important;
+    margin  : 0         !important;
+    padding : 10px 0    !important;
+}
+
+#credits p {
+    margin  : 0 !important;
+    padding : 0 !important;
 }
 
 #election_year_form, #candidate_form, #running_mate_form, #game_type_form, #difficulty_level,
