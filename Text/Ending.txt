@@ -1,7 +1,9 @@
 A1: Iron Crown
 
 The electronic ticker on the Asougi live broadcast freeze-frames on the final, improbable numbers before exploding into a cascading visual array of bright blue victory banners.
+
 [BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT AFTER HISTORIC CAMPAIGN
+
 You have done the statistically impossible: an Independent ticket has claimed the Student Council Presidency of Takafuji Academy.
 In the packed Main Hall, a roar of stunned, confused, and historic applause erupts.
 On paper, it is a triumph for the ages—a scrappy underdog defeating both the Treasury's financial machine and General Affairs' backroom network.
@@ -118,7 +120,9 @@ You tried to play the political game cautiously, managing risks instead of inspi
 C1: Unbought Horizon
 
 The electronic ticker on the Asougi live broadcast freezes before flashing in a blazing, gold-embossed cascade across the screen:
+
 [BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN HISTORIC LANDSLIDE
+
 A deafening, absolute roar shatters the quiet of the CRC room.
 Outside in the hallways and quad, a sudden tidal wave of student cheers ripples through the building.
 Chisato completely breaks down in tears, lunging forward to throw her arms around your neck, while Mifuyu, Non-chan, and the rest of the team cheer until their voices go hoarse.
@@ -171,7 +175,9 @@ You lost the ballot, but you won something far more permanent—and your light r
 D1: Shadow Minister
 
 The Asougi live broadcast ticker freezes before flashing in a deep, violent crimson:
+
 [BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN HISTORIC SURGE
+
 There is no triumphant fanfare in the Main Hall, only a heavy, stunned murmur that ripples through the crowd.
 On paper, it is a miracle: a rogue Independent ticket conquering both the Treasury and General Affairs.
 But inside the private President's office, the air is suffocatingly cold.
@@ -245,7 +251,9 @@ You are safe from immediate ruin only because Mouri considers you thoroughly bro
 E1: Ashes and Rust
 
 The electronic ticker on the Asougi live broadcast freeze-frames, its graphical overlay flashing erratically before locking onto the final, unthinkable numbers:
+
 [BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN HISTORIC UPSET
+
 A stunned, horrified silence hangs over the General Affairs headquarters.
 In the Main Hall, a wave of confused, fragmented applause breaks out across the audience—nobody, from the media anchors to the campus pollsters, can comprehend what just happened.
 You were brought into Moheiji’s orbit to be his frontline wrecking ball.
@@ -596,7 +604,9 @@ The microphone sits dead and silent, leaving your unbowed message forever unspok
 S1: Iron Ledger
 
 The electronic ticker on the Asougi live broadcast freezes, locking into a crisp, unmistakable navy-blue banner across the bottom of the screen:
+
 [BREAKING NEWS] HEAD TREASURER SHINONOME SATSUKI ELECTED STUDENT COUNCIL PRESIDENT
+
 Across the packed Main Hall, a wave of orderly, respectful applause breaks out.
 There is no chaotic shouting, no tearful grassroots pandemonium—only the quiet, inevitable recognition that the numbers were right all along.
 You ran on fiscal discipline, institutional order, and uncompromising administrative law, and the student body handed you a decisive mandate to execute it.
@@ -616,7 +626,9 @@ Takafuji Academy is solvent, orderly, and entirely yours—even if you have to g
 S2: Balanced Books
 
 The electronic ticker on the Asougi live broadcast freezes before flashing in a bright, triumphant navy-blue cascade:
+
 [BREAKING NEWS] SHINONOME SATSUKI CLAIMS PRESIDENCY IN BROAD-COALITION VICTORY
+
 A genuine, roaring ovation erupts across the Main Hall—not just from the honors students and Treasury staffers in the front rows,
 but from moderate club officers, undecided fence-sitters, and even pockets of the FinAid section.
 You entered this race as the intimidating, untouchable Queen of the Treasury; you leave it as a leader who proved that fiscal responsibility does not have to come at the cost of human empathy.
@@ -635,7 +647,9 @@ As you pour two cups and look out over the brightly lit campus courtyard below, 
 S3: Queen of Hearts
 
 The electronic ticker on the Asougi live broadcast freezes before exploding into a blinding navy-and-gold graphic:
+
 [BREAKING NEWS] SHINONOME SATSUKI WINS HISTORIC RUNOFF AMID UNPRECEDENTED TURNOUT
+
 The Main Hall erupts into deafening cheers, camera flashes, and whistling from every corner of the auditorium.
 Political pundits on Asougi's panel are left utterly speechless.
 By every conventional rule of Takafuji politics, admitting live on the debate stage that you were dating your Independent rival—and surviving a subsequent staff revolt—should have incinerated your front-runner lead overnight.
@@ -654,7 +668,9 @@ The spreadsheets are intact, the Presidency is yours, and for the first time in 
 S4: Margin of Error
 
 The electronic ticker on the Asougi live broadcast clicks to its final, improbable resting state:
+
 [BREAKING NEWS] INDEPENDENT OOJIMA YUUKI UPSETS TREASURY FRONT-RUNNER IN HISTORIC RUNOFF
+
 A stunned, breathless hush falls over the Treasury campaign headquarters, followed by the soft, steady click of pens being set down across clipboards.
 Your advisors stare at the precinct breakdowns in quiet disbelief, muttering about turnout models and statistical anomalies.
 Every metric, every institutional endorsement, and every balanced budget projection pointed to a comfortable Treasury victory—yet somehow, an ordinary second-year from a snack club bridged the gap on raw sincerity alone.
@@ -672,7 +688,9 @@ For the first time in your meticulously planned life, a margin of error doesn't 
 S5: Deficit Spending
 
 The electronic ticker on the Asougi live broadcast flashes a harsh, celebratory crimson across the screen:
+
 [BREAKING NEWS] GENERAL AFFAIRS HEAD TATSUMI MOHEIJI ELECTED STUDENT COUNCIL PRESIDENT
+
 Inside the Treasury HQ, the air turns ice-cold.
 Across the courtyard, the raucous cheers of General Affairs marshals echo through the open windows, drowning out the stunned commentary of Asougi's studio anchors.
 Your meticulous costings, your warnings about structural deficits, and your appeal to administrative order were drowned out by a tidal wave of populist promises and backroom voter poaching.
@@ -690,7 +708,9 @@ Every unbudgeted yen leaves a trail, and when General Affairs' house of cards in
 SW: Voluntary Audit
 
 The cameras in the Annex Hall click in frantic, stunned silence as you step away from the microphone.
+
 [BREAKING NEWS] FRONT-RUNNER SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING INTERNAL STAFF REVOLT
+
 There are no shouted rebuttals, no messy finger-pointing, and no desperate attempts to salvage polling numbers amid the wreckage of your former advisor's leaked blackmail smear.
 Recognizing that allowing personal drama and backroom sabotage to consume the election would permanently stain the dignity of the Treasury, you made the hardest executive call of your life:
 you accepted full responsibility for the dysfunction inside your own house, issued a crisp, deeply dignified apology to the student body, and formally withdrew from the presidential race.
