@@ -427,25 +427,26 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     margin          : 16px 16px 0 16px !important;
 }
 
-#inner_window_1 {padding-bottom: 14px !important}
+#inner_window_1                 {padding-bottom : 10px      !important}
+#inner_window_1 > p:last-child  {margin         : 4px 0 0 0 !important}
 
-#inner_window_2         > div   :first-child, #inner_window_3 > div     :first-child, #inner_window_4 > div     :first-child,
-#inner_window_2         > form  :first-child, #inner_window_3 > form    :first-child, #inner_window_4 > form    :first-child,
-.inner_window_w_desc    > div   :first-child,
-.inner_window_w_desc    > form  :first-child {
+#inner_window_2 > div:first-child, #inner_window_3 > div:first-child, #inner_window_4 > div:first-child,
+#inner_window_2 > form:first-child, #inner_window_3 > form:first-child, #inner_window_4 > form:first-child,
+.inner_window_w_desc > div:first-child, .inner_window_w_desc > form:first-child {
     margin-top  : 0 !important;
     padding-top : 0 !important;
 }
 
 #inner_window_1 .takafuji-prologue {
-    padding     : 10px 22px 4px !important;
+    padding     : 10px 22px 0 !important;
     text-align  : left !important;
     line-height : 1.56 !important;
     font-size   : 14.5px !important;
     color       : #162b2b !important;
 }
 
-#inner_window_1 .takafuji-prologue p {margin: 0 0 10px 0 !important}
+#inner_window_1 .takafuji-prologue p            {margin         : 0 0 10px 0    !important}
+#inner_window_1 .takafuji-prologue p:last-child {margin-bottom  : 4px           !important}
 
 #inner_window_1 .takafuji-prologue p:first-of-type::first-letter {
     float       : left;
@@ -461,8 +462,10 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     color           : #0b3a3a !important;
     border-bottom   : 1px solid #a9cfcf !important;
     border-radius   : 5px 5px 0 0 !important;
-    padding         : 6px 12px !important;
-    margin-top      : 0 !important;
+    padding         : 9px 14px !important;
+    margin          : 0 !important;
+    line-height     : 1.3 !important;
+    box-sizing      : border-box !important;
     text-transform  : none !important;
 }
 
@@ -474,11 +477,12 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
 }
 
 #election_description_window {
-    display     : flex          !important;
-    align-items : center        !important;
-    height      : auto          !important;
-    padding     : 10px 12px     !important;
-    gap         : 14px          !important;
+    display     : flex              !important;
+    align-items : center            !important;
+    height      : auto              !important;
+    padding     : 10px 12px         !important;
+    margin      : 0 14px 6px 14px   !important;
+    gap         : 14px              !important;
 }
 
 #election_image {
@@ -516,8 +520,13 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
     background  : transparent   !important;
     border      : none          !important;
     box-shadow  : none          !important;
-    padding     : 4px 0         !important;
-    margin      : 4px auto 0    !important;
+    padding     : 0             !important;
+    margin      : 2px auto 0    !important;
+}
+
+#credits {
+    margin  : 4px 0 8px 0   !important;
+    padding : 0             !important;
 }
 
 #election_year_form, #candidate_form, #running_mate_form, #game_type_form, #difficulty_level,
@@ -547,11 +556,14 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     margin      : 0 14px 14px 14px  !important;
 }
 
-#candidate_image {
-    flex    : 0 0 auto  !important;
-    width   : 205px     !important;
-    height  : auto      !important;
-    margin  : 0         !important;
+#candidate_image, #running_mate_image {
+    flex        : 0 0 auto      !important;
+    width       : 205px         !important;
+    height      : auto          !important;
+    margin      : 0             !important;
+    padding     : 0             !important;
+    border      : none          !important;
+    background  : transparent   !important;
 }
 
 #candidate_summary {
@@ -563,7 +575,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     line-height : 1.48      !important;
 }
 
-#inner_window_4 {padding-bottom: 14px !important}
+#inner_window_4 {padding-bottom: 12px !important}
 
 #opponent_selection_id_button_p, #inner_window_4 p:has(#opponent_selection_id_button), #inner_window_4 p:has(#opponent_selection_id_back) {
     margin-top      : 8px       !important;
@@ -575,16 +587,19 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 }
 
 #candidate_image img, #running_mate_image img {
-    width           : 100%      !important;
-    height          : 100%      !important;
-    object-fit      : contain   !important;
-    object-position : center    !important;
-    border-radius   : 4px       !important;
+    width           : 100% !important;
+    height          : 100% !important;
+    object-fit      : contain !important;
+    object-position : center !important;
+    border          : 2px solid #006464 !important;
+    border-radius   : 5px !important;
+    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.18) !important;
+    box-sizing      : border-box !important;
 }
 
 .person_image {
     object-fit      : contain   !important;
-    border-radius   : 4px       !important;
+    border-radius   : 5px       !important;
 }
 
 #candidate_summary ul {display: none !important}
@@ -595,24 +610,29 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 }
 
 #opponent_selection_description_window {
-    padding     : 12px 16px !important;
-    line-height : 1.5       !important;
+    padding     : 10px 14px     !important;
+    margin      : 0 14px 0 14px !important;
+    line-height : 1.5           !important;
 }
 
 #opponent_selection_description_window p {margin: 0 !important}
 
 #game_window button, .overlay_window button, #map_footer button {
     background      : linear-gradient(to bottom, #ffffff 0%, #e7f0f0 100%) !important;
-    border          : 1px solid #7aa6a6 !important;
+    border          : 1.5px solid #5f9696 !important;
     border-radius   : 5px !important;
     color           : #0d2b2b !important;
     cursor          : pointer !important;
     font-weight     : normal !important;
     font-size       : 13.5px !important;
-    padding         : 5px 14px !important;
+    height          : 30px !important;
+    line-height     : 26px !important;
+    padding         : 0 14px !important;
+    box-sizing      : border-box !important;
     box-shadow      : 0 1px 2px rgba(0, 0, 0, 0.12) !important;
     transition      : background 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease !important;
     text-transform  : none !important;
+    vertical-align  : middle !important;
 }
 
 #game_window button strong, .overlay_window button strong, #answer_select_button, #answer_select_button strong {font-weight: normal !important}
@@ -631,24 +651,35 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 }
 
 #game_window select, #election_id, #candidate_id, #running_mate_id, #game_type_id, #difficulty_level_id {
-    background      : linear-gradient(to bottom, #ffffff, #e8f4f4) !important;
-    border          : 1.5px solid #5f9696 !important;
-    border-radius   : 5px !important;
-    color           : #0b2f2f !important;
-    font-size       : 13.5px !important;
-    font-weight     : 500 !important;
-    padding         : 5px 10px !important;
-    margin-top      : 8px !important;
-    margin-bottom   : 6px !important;
-    margin-left     : 6px !important;
-    box-shadow      : 0 1px 3px rgba(0, 64, 64, 0.12) !important;
-    cursor          : pointer !important;
-    outline         : none !important;
+    appearance          : none !important;
+    -webkit-appearance  : none !important;
+    -moz-appearance     : none !important;
+    background-color    : #f4fafa !important;
+    background-image    : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23005555' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E"), linear-gradient(to bottom, #ffffff, #e8f4f4) !important;
+    background-repeat   : no-repeat, repeat !important;
+    background-position : right 10px center, 0 0 !important;
+    background-size     : 12px 12px, 100% 100% !important;
+    border              : 1.5px solid #5f9696 !important;
+    border-radius       : 5px !important;
+    color               : #0b2f2f !important;
+    font-size           : 13.5px !important;
+    font-weight         : 500 !important;
+    height              : 30px !important;
+    line-height         : 26px !important;
+    padding             : 0 32px 0 10px !important;
+    box-sizing          : border-box !important;
+    margin-top          : 8px !important;
+    margin-bottom       : 6px !important;
+    margin-left         : 6px !important;
+    box-shadow          : 0 1px 3px rgba(0, 64, 64, 0.12) !important;
+    cursor              : pointer !important;
+    outline             : none !important;
+    vertical-align      : middle !important;
 }
 
 #game_window select:hover, #election_id:hover, #candidate_id:hover, #game_type_id:hover, #difficulty_level_id:hover {
-    border-color    : #006464 !important;
-    background      : linear-gradient(to bottom, #ffffff, #d9eded) !important;
+    border-color        : #006464 !important;
+    background-image    : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23003d3d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E"), linear-gradient(to bottom, #ffffff, #d9eded) !important;
 }
 
 #game_window select:focus, #election_id:focus, #candidate_id:focus, #game_type_id:focus, #difficulty_level_id:focus {
@@ -664,6 +695,11 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 }
 
 #game_window select option:nth-child(even) {background-color: #eef7f7 !important}
+
+#game_window select option:hover, #game_window select option:focus {
+    background-color    : #cde9e9 !important;
+    color               : #062b2b !important;
+}
 
 #game_window select option:checked {
     background-color    : #006464 !important;
@@ -732,12 +768,14 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     box-sizing      : border-box !important;
 }
 
-.overlay_window_content p {
-    padding : 0 18px    !important;
-    margin  : 4px 0     !important;
+.overlay_window_content p, .overlay_window_content p strong, #visit_window p, #visit_window p strong {
+    padding     : 0 18px    !important;
+    margin      : 4px 0     !important;
+    font-weight : normal    !important;
 }
 
-.overlay_window_content p:last-child {margin-bottom: 0 !important}
+.overlay_window_content p strong, #visit_window p strong    {padding        : 0 !important}
+.overlay_window_content p:last-child                        {margin-bottom  : 0 !important}
 
 .overlay_window_content::after {
     content : "";
@@ -892,6 +930,37 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             });
         });
 
+        const elecSel   = document.getElementById("election_id");
+        const elecNext  = document.getElementById("election_id_button");
+
+        if (elecSel && elecNext && !elecSel.dataset.takafujiInlineRow) {
+            elecSel.dataset.takafujiInlineRow = "1";
+
+            const row       = document.createElement("div");
+            row.className   = "takafuji-inline-controls";
+            const oldParent = elecNext.parentElement;
+
+            elecSel.parentNode.insertBefore(row, elecSel);
+
+            row.appendChild(elecSel);
+            row.appendChild(elecNext);
+
+            if (oldParent && oldParent !== row && !oldParent.textContent.trim() && !oldParent.querySelector("button, select, input")) oldParent.style.display = "none";
+        }
+
+        const creditsEl = document.getElementById("credits");
+
+        if (creditsEl && /@Frittutisna\./.test(creditsEl.textContent || "")) {
+            const tw = document.createTreeWalker(creditsEl, NodeFilter.SHOW_TEXT, null, false);
+            let tn;
+
+            while ((tn = tw.nextNode())) {
+                if (tn.nodeValue && /@Frittutisna\./.test(tn.nodeValue)) {
+                    tn.nodeValue = tn.nodeValue.replace(/@Frittutisna\./g, "@Frittutisna");
+                }
+            }
+        }
+
         const candSel   = document.getElementById("candidate_id");
         const candBack  = document.getElementById("candidate_id_back");
         const candNext  = document.getElementById("candidate_id_button");
@@ -983,6 +1052,18 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 if (diffForm && !diffForm.querySelector("select, input, button")) diffForm.style.display = "none";
 
                 win4.insertBefore(topWrap, win4.firstChild);
+
+                Array.from(win4.children).forEach(function (ch) {
+                    if (ch === topWrap || ch === descBox)   return;
+                    if (descBox && ch.contains(descBox))    return;
+
+                    if (ch.querySelector && ch.querySelector("#game_type_id")) {
+                        ch.style.display = "none";
+                        return;
+                    }
+
+                    if (!ch.textContent.trim() && !ch.querySelector("button, select, input")) ch.style.display = "none";
+                });
             }
         }
 

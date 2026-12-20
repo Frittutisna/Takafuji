@@ -714,25 +714,25 @@ SHARED_UI_JS = r"""
 #answer_select_button, #view_electoral_map {margin: 0 !important}
 
 img#candidate_pic, img#running_mate_pic {
-    border          : 2px solid rgba(255, 255, 255, 0.65)   !important;
-    border-radius   : 6px                                   !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.35)        !important;
-    background      : #ffffff                               !important;
-    object-fit      : contain                               !important;
-    padding         : 0                                     !important;
-    width           : 170px                                 !important;
-    height          : 170px                                 !important;
-    box-sizing      : border-box                            !important;
+    border          : 2px solid #006464                 !important;
+    border-radius   : 5px                               !important;
+    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)    !important;
+    background      : #ffffff                           !important;
+    object-fit      : contain                           !important;
+    padding         : 0                                 !important;
+    width           : 170px                             !important;
+    height          : 170px                             !important;
+    box-sizing      : border-box                        !important;
 }
 
 img#candidate_pic {
     float   : left              !important;
-    margin  : 10px 0 8px 95px   !important;
+    margin  : 8px 0 6px 135px   !important;
 }
 
 img#running_mate_pic {
     float   : right             !important;
-    margin  : 10px 95px 8px 0   !important;
+    margin  : 8px 135px 6px 0   !important;
 }
 
 .inner_window_sign_display {
@@ -743,10 +743,10 @@ img#running_mate_pic {
     flex-direction  : column                !important;
     align-items     : center                !important;
     justify-content : flex-start            !important;
-    gap             : 6px                   !important;
+    gap             : 3px                   !important;
     width           : auto                  !important;
     min-height      : 170px                 !important;
-    margin          : 10px 275px 8px 275px  !important;
+    margin          : 8px 312px 6px 312px   !important;
     padding         : 0                     !important;
 }
 
@@ -755,7 +755,7 @@ img#running_mate_pic {
     border          : 1px solid rgba(255, 255, 255, 0.25)           !important;
     border-radius   : 5px                                           !important;
     color           : #ffffff                                       !important;
-    padding         : 5px 14px                                      !important;
+    padding         : 4px 14px                                      !important;
     margin          : 0 auto                                        !important;
     box-shadow      : 0 2px 6px rgba(0, 0, 0, 0.3)                  !important;
 }
@@ -775,9 +775,9 @@ img#running_mate_pic {
     background-color    : transparent   !important;
     border              : none          !important;
     box-shadow          : none          !important;
-    height              : 128px         !important;
+    height              : 132px         !important;
     width               : 100%          !important;
-    max-width           : 420px         !important;
+    max-width           : 360px         !important;
     min-width           : 0             !important;
     margin              : 0 auto        !important;
 }
@@ -869,7 +869,7 @@ img#running_mate_pic {
     box-shadow          : none          !important;
     display             : flex          !important;
     flex-direction      : column        !important;
-    gap                 : 2px           !important;
+    gap                 : 0             !important;
     padding             : 4px 6px       !important;
     color               : #ffffff       !important;
 }
@@ -890,10 +890,10 @@ img#running_mate_pic {
 #overall_result > h3, #overall_result_container > h3, #state_info > h3, #state_result_container > h3, #state_result > h3 {display: none !important}
 
 #overall_result ul {
-    list-style  : none      !important;
-    padding     : 0         !important;
-    margin      : 0 0 2px 0 !important;
-    text-align  : left      !important;
+    list-style  : none  !important;
+    padding     : 0     !important;
+    margin      : 0     !important;
+    text-align  : left  !important;
 }
 
 #overall_result li {
@@ -907,7 +907,7 @@ img#running_mate_pic {
     color       : #ffffff       !important;
     font-weight : 700           !important;
     font-size   : 17px          !important;
-    margin      : 6px 0 4px 0   !important;
+    margin      : 2px 0 2px 0   !important;
     text-align  : center        !important;
 }
 
