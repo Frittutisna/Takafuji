@@ -13890,15 +13890,15 @@ const takafujiEndings = {
 #answer_select_button, #view_electoral_map {margin: 0 !important}
 
 img#candidate_pic, img#running_mate_pic {
-    border          : 2px solid #006464                     !important;
-    border-radius   : 5px                                   !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)        !important;
-    background      : #ffffff                               !important;
-    object-fit      : contain                               !important;
-    padding         : 0                                     !important;
-    width           : 170px                                 !important;
-    height          : 170px                                 !important;
-    box-sizing      : border-box                            !important;
+    border          : 2px solid #006464                 !important;
+    border-radius   : 5px                               !important;
+    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)    !important;
+    background      : #ffffff                           !important;
+    object-fit      : contain                           !important;
+    padding         : 0                                 !important;
+    width           : 170px                             !important;
+    height          : 170px                             !important;
+    box-sizing      : border-box                        !important;
 }
 
 img#candidate_pic {
@@ -14066,10 +14066,10 @@ img#running_mate_pic {
 #overall_result > h3, #overall_result_container > h3, #state_info > h3, #state_result_container > h3, #state_result > h3 {display: none !important}
 
 #overall_result ul {
-    list-style  : none      !important;
-    padding     : 0         !important;
-    margin      : 0         !important;
-    text-align  : left      !important;
+    list-style  : none  !important;
+    padding     : 0     !important;
+    margin      : 0     !important;
+    text-align  : left  !important;
 }
 
 #overall_result li {
