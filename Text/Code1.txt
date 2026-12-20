@@ -538,8 +538,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 
 #election_year_form p,      #candidate_form p,
 #inner_window_2     > form, #inner_window_3 > form,
-#inner_window_2     > p,    #inner_window_3 > p,
-#election_year_form > div,  #candidate_form > div {
+#inner_window_2     > p,    #inner_window_3 > p {
     margin  : 0 !important;
     padding : 0 !important;
 }

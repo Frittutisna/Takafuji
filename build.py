@@ -889,8 +889,8 @@ img#running_mate_pic {
     padding     : 0         !important;
 }
 
-#state_info p.takafuji-keep, #state_result_data_summary p.takafuji-keep, #state_info h4 {display: none !important}
-#state_result_container, #state_result, #state_result_data_summary                      {display: none !important}
+#state_info p.takafuji-keep, #state_result_data_summary p.takafuji-keep, #state_info h4                                 {display: none !important}
+#main_content_area:has(#map_container) #state_result, #main_content_area:has(#map_container) #state_result_data_summary {display: none !important}
 
 .takafuji-map-place-name {
     color       : #ffffff   !important;
@@ -967,7 +967,8 @@ table.takafuji-styled-table {
     border-collapse : separate                                          !important;
     border-spacing  : 0                                                 !important;
     margin          : 8px auto 22px auto                                !important;
-    min-width       : 420px                                             !important;
+    width           : auto                                              !important;
+    min-width       : 0                                                 !important;
     max-width       : 92%                                               !important;
     background      : linear-gradient(180deg, #ffffff 0%, #f2f8f8 100%) !important;
     border          : 1.5px solid #5f9696                               !important;
@@ -1013,7 +1014,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     min-width       : 12px                          !important;
     min-height      : 12px                          !important;
     padding         : 0                             !important;
-    margin          : 0 8px 0 0                     !important;
+    margin          : 0 5px 0 0                     !important;
     vertical-align  : middle                        !important;
     border-radius   : 2px                           !important;
     border          : 1px solid rgba(0, 0, 0, 0.25) !important;
@@ -1021,16 +1022,29 @@ table.takafuji-styled-table .takafuji-table-swatch {
     line-height     : 12px                          !important;
 }
 
+#main_content_area:not(:has(#map_container)) #state_result_container,
+#main_content_area:not(:has(#map_container)) #state_result_data_summary,
+#main_content_area:not(:has(#map_container)) #state_result_data_container {
+    width       : 100%      !important;
+    float       : none      !important;
+    margin      : 0 auto    !important;
+    padding     : 0         !important;
+    text-align  : center    !important;
+}
+
 .takafuji-state-controls {
     display         : flex              !important;
     justify-content : center            !important;
     align-items     : center            !important;
-    gap             : 10px              !important;
+    gap             : 6px               !important;
+    width           : 100%              !important;
+    float           : none              !important;
+    clear           : both              !important;
     margin          : 12px auto 12px    !important;
     padding         : 0                 !important;
 }
 
-.takafuji-state-controls select {margin: 0 !important}
+#game_window .takafuji-state-controls select, .takafuji-state-controls select {margin: 0 !important}
 
 .takafuji-export-row {
     display         : flex          !important;
@@ -1411,24 +1425,41 @@ table.takafuji-styled-table .takafuji-table-swatch {
         root.querySelectorAll(".overlay_window").forEach(function (ov) {
             if (ov.id === "visit_window" || ov.dataset.takafujiAutoSkipped) return;
 
-            const okBtn = ov.querySelector("#ok_button, .overlay_buttons button");
+            const btns = Array.from(ov.querySelectorAll("button"));
+            if (!btns.length) return;
+
+            const hasYesNo = btns.some(b => /^(yes|no)$/i.test((b.textContent || "").trim()));
+            if (hasYesNo) return;
+
+            const okBtn = ov.querySelector("#ok_button") || btns.find(b => /^(ok|next|continue)$/i.test((b.textContent || "").trim()));
             if (!okBtn) return;
 
             const h3 = ov.querySelector("h3");
 
             const title = h3 ? (h3.textContent || "").trim() : "";
-            if (title && !/advisor\s+feedback/i.test(title)) return;
+            if (title && !/advisor\s+feedback|feedback/i.test(title)) return;
 
-            const content = ov.querySelector(".overlay_window_content");
-            if (!content) return;
+            let isEmpty = false;
+            const clone = ov.cloneNode(true);
 
-            const txt = (content.textContent || "").replace(/[\s\u00a0]+/g, "").trim();
+            clone.querySelectorAll("h1, h2, h3, h4, button, .overlay_buttons, script, style").forEach(function (el) {el.remove()});
 
-            if (!txt || txt === "null" || txt === "undefined") {
+            const bodyTxt = (clone.textContent || "").replace(/[\s\u00a0]+/g, "").trim();
+            if (!bodyTxt || bodyTxt === "null" || bodyTxt === "undefined") isEmpty = true;
+
+            if (!isEmpty && typeof campaignTrail_temp !== "undefined" && Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length) {
+                const lastAnsPk = Number(campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length - 1]);
+                const fbList    = campaignTrail_temp.answer_feedback_json || [];
+
+                const fbRow = fbList.find(f => f && f.fields && Number(f.fields.answer) === lastAnsPk);
+                if (!fbRow || !(fbRow.fields.answer_feedback || "").trim()) isEmpty = true;
+            }
+
+            if (isEmpty) {
                 ov.dataset.takafujiAutoSkipped  = "1";
                 ov.style.display                = "none";
 
-                okBtn.click();
+                setTimeout(function () {if (document.body.contains(okBtn)) okBtn.click()}, 0);
             }
         });
     }
@@ -1790,11 +1821,37 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return out;
     }
 
+    function isElectionNightReveal() {
+        if (typeof document === "undefined") return false;
+
+        const gw = document.getElementById("game_window");
+        if (!gw) return false;
+
+        return Array.from(gw.querySelectorAll("button")).some(function (b) {
+            if (b.style.display === "none") return false;
+
+            const t = (b.textContent || "").trim();
+            return /^(Go to Final Results|Skip)$/i.test(t) || b.id === "final_results_button" || b.id === "skip_button";
+        });
+    }
+
     function syncEnginePopularVote(abbr) {
         if (typeof document === "undefined") return;
 
         const overallRes = document.getElementById("overall_result");
         if (!overallRes) return;
+
+        if (isElectionNightReveal()) {
+            overallRes.querySelectorAll(".takafuji-map-place-name, .takafuji-support-list").forEach(function (el) {if (el.style.display !== "none") el.style.display = "none"});
+
+            Array.from(overallRes.children).forEach(function (ch) {
+                if (ch.classList && (ch.classList.contains("takafuji-support-list") || ch.classList.contains("takafuji-map-place-name")))   return;
+                if (ch.tagName === "H3" || ch.tagName === "BUTTON")                                                                         return;
+                if (ch.style.display === "none")                                                                                            ch.style.display = "";
+            });
+
+            return;
+        }
 
         const targetAbbr = (typeof abbr !== "undefined") ? abbr : takafujiHoveredAbbr;
 
@@ -1802,9 +1859,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (!entries.length) return;
 
         Array.from(overallRes.children).forEach(function (ch) {
-            if (ch.classList && (ch.classList.contains("takafuji-support-list") || ch.classList.contains("takafuji-map-place-name")))   return;
-            if (ch.tagName === "H3" || ch.tagName === "BUTTON")                                                                         return;
-            if (ch.style.display !== "none")                                                                                            ch.style.display = "none";
+            if (ch.classList && (ch.classList.contains("takafuji-support-list") || ch.classList.contains("takafuji-map-place-name"))) {
+                if (ch.style.display === "none") ch.style.display = "";
+                return;
+            }
+
+            if (ch.tagName === "H3" || ch.tagName === "BUTTON") return;
+            if (ch.style.display !== "none")                    ch.style.display = "none";
         });
 
         let placeEl = overallRes.querySelector("div.takafuji-map-place-name");
@@ -1912,6 +1973,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
             } else if (/^NO$/i.test(t) && t !== "No") {
                 btn.textContent         = "No";
                 btn.style.textTransform = "none";
+            } else if (/^Go to Final Results$/i.test(t)) {
+                btn.textContent         = "Skip";
+                btn.style.textTransform = "none";
             } else if (/^Final Election Results$/i.test(t)) {
                 btn.textContent         = "Results";
                 btn.style.textTransform = "none";
@@ -1921,12 +1985,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
             } else if (/^Results by State$/i.test(t)) {
                 btn.textContent         = "Breakdown";
                 btn.style.textTransform = "none";
-            } else if (/^Overall Results Details$/i.test(t)) {
+            } else if (/^(Overall Results Details|Details)$/i.test(t)) {
                 btn.textContent         = "Details";
-                btn.style.textTransform = "none";
-            } else if (/^Further Reading$/i.test(t)) {
+                btn.style.display       = "none";
+            } else if (/^(Further Reading|Reference)$/i.test(t)) {
                 btn.textContent         = "Reference";
-                btn.style.textTransform = "none";
+                btn.style.display       = "none";
             } else if (/^Play Again!?$/i.test(t) && t !== "Play Again") {
                 btn.textContent         = "Play Again";
                 btn.style.textTransform = "none";
@@ -2055,6 +2119,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     if (bg) {
                         sp.classList.add("takafuji-table-swatch");
                         sp.textContent = "";
+
+                        if (sp.nextSibling && sp.nextSibling.nodeType === 3) {
+                            const trimmed = sp.nextSibling.nodeValue.replace(/^[\s\u00a0]+/, "");
+                            if (sp.nextSibling.nodeValue !== trimmed) sp.nextSibling.nodeValue = trimmed;
+                        }
                     }
                 });
             }
