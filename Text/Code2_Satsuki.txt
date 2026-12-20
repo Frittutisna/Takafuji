@@ -2706,7 +2706,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1005,
         "fields": {
             "priority": 4,
-            "description": "Back in the Treasury HQ, your core advisory team gathers to finalize the core thesis of your upcoming election manifesto. The flagship proposal will define your entire presidential campaign. While your advisors press for various angles, the final decision rests entirely on your vision. What will be the primary focus of your manifesto?",
+            "description": "Back in the Treasury HQ, your core advisory team gathers to finalize the core thesis of your upcoming election manifesto. The flagship proposal will define your entire Presidential campaign. While your advisors press for various angles, the final decision rests entirely on your vision. What will be the primary focus of your manifesto?",
             "likelihood": 1.0
         }
     },
@@ -2742,7 +2742,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1009,
         "fields": {
             "priority": 8,
-            "description": "Your campaign design team presents the final print-ready draft for your official presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?",
+            "description": "Your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?",
             "likelihood": 1.0
         }
     },
@@ -2751,7 +2751,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1010,
         "fields": {
             "priority": 9,
-            "description": "It is finally Primary Day, and the Main Hall is buzzing with energy as thousands of students gather for the candidates' addresses. As you prepare to enter the speech queue, your phone buzzes with a brief message from Hazuki: she curtly informs you that she won't be able to attend your mother's upcoming memorial service later this week. The sudden rejection stings, but as you look across the crowded venue, you spot Hazuki milling about near the CRC's primary booth. With you already in queue for the speech, how do you handle this distraction?",
+            "description": "It's Primary Day in a packed Main Hall. Just as you join the speech queue, your phone buzzes—Hazuki curtly texts that she won't attend your mother's memorial service later this week. The rejection stings, and worse, you spot her across the venue milling near the CRC booth. With your turn at the podium approaching, how do you handle this?",
             "likelihood": 1.0
         }
     },
@@ -2760,7 +2760,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1011,
         "fields": {
             "priority": 10,
-            "description": "Late at night, while you are reviewing campaign financial figures in your dorm room, you hear a sudden, erratic commotion in the hallway. Moments later, your door handle jiggles and someone bursts in—it's Oojima from the CRC, looking utterly panicked. Outside, the raised voices of dorm monitors and female students echo down the corridor, accusing an intruder of lurking outside a female faculty member's room at 2 AM. Before the search party reaches your door, Oojima desperately begs you not to hand him over. How do you handle this sudden, volatile intrusion?",
+            "description": "Late at night in your dorm room, a sudden commotion erupts in the hallway. Your door bursts open—it's a panicked Oojima from the CRC. Outside, dorm monitors and female students shout about an intruder caught outside a female teacher's room at 2 AM. With the search party closing in, Oojima begs you not to turn him in. What do you do?",
             "likelihood": 1.0
         }
     },
@@ -2805,7 +2805,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1016,
         "fields": {
             "priority": 15,
-            "description": "Your campaign staff assigned a FinAid worker to reserve the prime campaign spot outside the campus metro station right before lunch. However, to guarantee he got there first, the student skipped class—a direct violation of election bylaws. Later that period, an opposing surrogate whose class period was actually off arrived to set up, only to find the spot already taken. A heated spat immediately broke out between the two over who had the legitimate right to the location. Word of the altercation quickly reaches your desk. How do you resolve the situation?",
+            "description": "Your staff sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch. To get there first, he skipped class—a clear bylaw violation. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?",
             "likelihood": 1.0
         }
     },
@@ -2814,7 +2814,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1017,
         "fields": {
             "priority": 16,
-            "description": "Late at night, while you are reviewing primers for the days ahead, your phone rings. It's Hazuki, her voice heavily slurred and clearly intoxicated. Tired of the animosity between you two, she proposes a winner-take-all competition: If she loses, she promises to drop her cold facade and finally give you the full, unvarnished truth as to why she is extricating herself from your family. If she wins, you must immediately suspend your campaign and drop out of the presidential race. Do you take the deal?",
+            "description": "Late at night, a heavily intoxicated Hazuki calls you. Tired of the hostility between you, she proposes a winner-take-all bet: if she loses, she'll drop the cold facade and finally tell you why she's cutting ties with your family. If she wins, you drop out of the Presidential race immediately. Do you take the deal?",
             "likelihood": 1.0
         }
     },
@@ -2868,7 +2868,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1023,
         "fields": {
             "priority": 22,
-            "description": "The Main Hall is packed to maximum capacity for the final Presidential addresses. Yuuki drew the first lot to speak, but mere minutes before he's set to step up to the podium, his phone rings with horrifying news: Chisato has been targeted in a late-night kidnapping setup off-campus. Overcome with panic, Yuuki abandons the waiting room and rushes out of the building to save her. With your opponent MIA, Moheiji preparing to step up, and you holding the third slot, how do you handle his sudden disappearance?",
+            "description": "The Main Hall is packed for the final Presidential addresses. Minutes before his opening slot, Yuuki gets a horrifying call—Chisato has been lured into a kidnapping off-campus—and bolts from the waiting room to save her. With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his sudden absence?",
             "likelihood": 1.0
         }
     },
@@ -2913,7 +2913,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10004,
         "fields": {
             "question": 1002,
-            "description": "The Oosawa Scandal is an indelible stain on our institution. His failure to enact reform has damaged student trust, and an immediate resignation is necessary to restore integrity"
+            "description": "The Oosawa Scandal is a stain on this academy. Having failed to enact reform, he must resign immediately to restore trust"
         }
     },
     {
@@ -3049,7 +3049,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10021,
         "fields": {
             "question": 1007,
-            "description": "Keep it brief and pragmatic: acknowledge their support, remind them of your proven track record, and urge them to fulfill their civic duty by voting"
+            "description": "Keep it brief: thank them for their support, point to your record, and urge them to vote"
         }
     },
     {
@@ -3089,7 +3089,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10026,
         "fields": {
             "question": 1009,
-            "description": "Swap the photo for a standard, dignified Treasury portrait. We are running a presidential campaign, not marketing a Visual Novel"
+            "description": "Swap the photo for a standard, dignified Treasury portrait. We are running a Presidential campaign, not marketing a Visual Novel"
         }
     },
     {
@@ -3129,7 +3129,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10031,
         "fields": {
             "question": 1011,
-            "description": "Expose him immediately. A presidential candidate caught lurking around the girls' wing at night is an irredeemable scandal, and you enforce the rules strictly"
+            "description": "Expose him immediately. A Presidential candidate caught lurking around the girls' wing at night is an irredeemable scandal, and you enforce the rules strictly"
         }
     },
     {
@@ -3153,7 +3153,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10034,
         "fields": {
             "question": 1012,
-            "description": "Fiscal responsibility is not an ideological choice—it is the foundation of our academy's survival. My record proves that structure and discipline deliver real results"
+            "description": "Fiscal discipline isn't ideology—it's survival. My record proves structure and accountability deliver real results"
         }
     },
     {
@@ -3185,7 +3185,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10038,
         "fields": {
             "question": 1013,
-            "description": "This is a direct symptom of our current, bloated distribution model. By executing the Club Reform Plan, we can finally unlock frozen capital and redirect it to high-performing groups"
+            "description": "Our current model is bloated. The Club Reform Plan will unlock frozen capital and redirect it to high-performing groups"
         }
     },
     {
@@ -3193,7 +3193,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10039,
         "fields": {
             "question": 1013,
-            "description": "The Treasury is currently exploring targeted, performance-based grant programs that allow growing clubs to apply for supplementary funding outside the standard budget baseline"
+            "description": "The Treasury is exploring performance-based grant programs so growing clubs can apply for supplemental funding"
         }
     },
     {
@@ -3225,7 +3225,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10043,
         "fields": {
             "question": 1015,
-            "description": "A welfare system without accountability is simply an unsustainable leak; replacing it with structured loans instills fiscal discipline and ensures long-term program solvency"
+            "description": "Unchecked welfare is an unsustainable leak; structured loans instill accountability and keep the program solvent"
         }
     },
     {
@@ -3233,7 +3233,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10044,
         "fields": {
             "question": 1015,
-            "description": "My model is designed to expand access. By recovering capital through low-interest repayments, we can fund loans for twice as many incoming students as the current grant model allows"
+            "description": "My model expands access—recycling low-interest repayments lets us fund twice as many incoming students as current grants allow"
         }
     },
     {
@@ -3549,7 +3549,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10009,
             "candidate": 1002,
-            "answer_feedback": "The reporter lets out a disappointed sigh at your flawlessly neutral, front-runner diplomacy. Refusing to engage in mudslinging protects your presidential dignity and keeps the focus entirely on your own terms. It presents you as the adult in the room, though your supporters might find the lack of aggressive contrast overly cautious"
+            "answer_feedback": "The reporter lets out a disappointed sigh at your flawlessly neutral, front-runner diplomacy. Refusing to engage in mudslinging protects your Presidential dignity and keeps the focus entirely on your own terms. It presents you as the adult in the room, though your supporters might find the lack of aggressive contrast overly cautious"
         }
     },
     {
@@ -3639,7 +3639,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10019,
             "candidate": 1002,
-            "answer_feedback": "You deliver the presentation with crisp, unshakeable authority, laying out exact figures and budget projections. While the technical depth leaves a few casual students stranded, the sheer competence and seriousness of your pitch leave a deep impression. You cleanly secure the vote of every academically minded and policy-focused student in the room, setting an untouchable standard for presidential poise—even if it feels a bit like a corporate board meeting"
+            "answer_feedback": "You deliver the presentation with crisp, unshakeable authority, laying out exact figures and budget projections. While the technical depth leaves a few casual students stranded, the sheer competence and seriousness of your pitch leave a deep impression. You cleanly secure the vote of every academically minded and policy-focused student in the room, setting an untouchable standard for Presidential poise—even if it feels a bit like a corporate board meeting"
         }
     },
     {
@@ -4026,7 +4026,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10062,
             "candidate": 1002,
-            "answer_feedback": "You take the high road with absolute presidential authority, refusing to let campus governance devolve into lawless chaos. By treating the attack as an intolerable breach of institutional order rather than a political opportunity, you demonstrate true, commanding leadership. Neutral voters, traditionalists, and faculty heavily approve of your dignified response, cementing your image as the only candidate capable of maintaining stability in a crisis"
+            "answer_feedback": "You take the high road with absolute Presidential authority, refusing to let campus governance devolve into lawless chaos. By treating the attack as an intolerable breach of institutional order rather than a political opportunity, you demonstrate true, commanding leadership. Neutral voters, traditionalists, and general faculty heavily approve of your dignified response, cementing your image as the only candidate capable of maintaining stability in a crisis"
         }
     },
     {
@@ -4098,7 +4098,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10070,
             "candidate": 1002,
-            "answer_feedback": "You remain seated in silent composure while the hall stews in confusion over the empty first slot. Moheiji eventually steps up for the second address, after which you're set to take the stage. While legally and procedurally undeniable, your total indifference to your rival's disappearance and willingness to let the stage sit in awkward silence reinforces your reputation as an unfeeling, rigid bureaucrat"
+            "answer_feedback": "You remain seated in silent composure while the hall stews in confusion over the empty first slot. Moheiji eventually steps up for the second address, after which you're set to take the stage. While legally and procedurally undeniable, your total indifference to your rival's disappearance, and willingness to let the stage sit in awkward silence reinforces your reputation as an unfeeling, rigid bureaucrat"
         }
     },
     {
@@ -4116,7 +4116,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10072,
             "candidate": 1002,
-            "answer_feedback": "You deliver an iron-willed, uncompromising economic sermon that Thatcher would have been proud of. While traditionalists, auditors, and faculty marvel at your total refusal to engage in populist pandering or soften your stance, the icy delivery alienates regular students. Your final appeal lands more like a stern audit report than an inspiring presidential address"
+            "answer_feedback": "You deliver an iron-willed, uncompromising economic sermon that Thatcher would have been proud of. While traditionalists, auditors, and faculty marvel at your total refusal to engage in populist pandering or soften your stance, the icy delivery alienates regular students. Your final appeal lands more like a stern audit report than an inspiring Presidential address"
         }
     },
     {
@@ -5503,7 +5503,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "The Oosawa Scandal is an indelible stain on our institution. His failure to enact reform has damaged student trust, and an immediate resignation is necessary to restore integrity",
+                "text": "The Oosawa Scandal is a stain on this academy. Having failed to enact reform, he must resign immediately to restore trust",
                 "outcomes": [
                     {
                         "cond": "",
@@ -5681,7 +5681,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "The reporter lets out a disappointed sigh at your flawlessly neutral, front-runner diplomacy. Refusing to engage in mudslinging protects your presidential dignity and keeps the focus entirely on your own terms. It presents you as the adult in the room, though your supporters might find the lack of aggressive contrast overly cautious"
+                        "feedback": "The reporter lets out a disappointed sigh at your flawlessly neutral, front-runner diplomacy. Refusing to engage in mudslinging protects your Presidential dignity and keeps the focus entirely on your own terms. It presents you as the adult in the room, though your supporters might find the lack of aggressive contrast overly cautious"
                     }
                 ]
             }
@@ -5883,7 +5883,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Back in the Treasury HQ, your core advisory team gathers to finalize the core thesis of your upcoming election manifesto. The flagship proposal will define your entire presidential campaign. While your advisors press for various angles, the final decision rests entirely on your vision. What will be the primary focus of your manifesto?"
+        "prompt": "Back in the Treasury HQ, your core advisory team gathers to finalize the core thesis of your upcoming election manifesto. The flagship proposal will define your entire Presidential campaign. While your advisors press for various angles, the final decision rests entirely on your vision. What will be the primary focus of your manifesto?"
     },
     "Q06": {
         "id": "Q06",
@@ -6014,7 +6014,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You deliver the presentation with crisp, unshakeable authority, laying out exact figures and budget projections. While the technical depth leaves a few casual students stranded, the sheer competence and seriousness of your pitch leave a deep impression. You cleanly secure the vote of every academically minded and policy-focused student in the room, setting an untouchable standard for presidential poise—even if it feels a bit like a corporate board meeting"
+                        "feedback": "You deliver the presentation with crisp, unshakeable authority, laying out exact figures and budget projections. While the technical depth leaves a few casual students stranded, the sheer competence and seriousness of your pitch leave a deep impression. You cleanly secure the vote of every academically minded and policy-focused student in the room, setting an untouchable standard for Presidential poise—even if it feels a bit like a corporate board meeting"
                     }
                 ]
             },
@@ -6044,7 +6044,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Keep it brief and pragmatic: acknowledge their support, remind them of your proven track record, and urge them to fulfill their civic duty by voting",
+                "text": "Keep it brief: thank them for their support, point to your record, and urge them to vote",
                 "outcomes": [
                     {
                         "cond": "",
@@ -6208,7 +6208,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Swap the photo for a standard, dignified Treasury portrait. We are running a presidential campaign, not marketing a Visual Novel",
+                "text": "Swap the photo for a standard, dignified Treasury portrait. We are running a Presidential campaign, not marketing a Visual Novel",
                 "outcomes": [
                     {
                         "cond": "",
@@ -6262,7 +6262,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your campaign design team presents the final print-ready draft for your official presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?"
+        "prompt": "Your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?"
     },
     "Q10": {
         "id": "Q10",
@@ -6431,7 +6431,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "It is finally Primary Day, and the Main Hall is buzzing with energy as thousands of students gather for the candidates' addresses. As you prepare to enter the speech queue, your phone buzzes with a brief message from Hazuki: she curtly informs you that she won't be able to attend your mother's upcoming memorial service later this week. The sudden rejection stings, but as you look across the crowded venue, you spot Hazuki milling about near the CRC's primary booth. With you already in queue for the speech, how do you handle this distraction?"
+        "prompt": "It's Primary Day in a packed Main Hall. Just as you join the speech queue, your phone buzzes—Hazuki curtly texts that she won't attend your mother's memorial service later this week. The rejection stings, and worse, you spot her across the venue milling near the CRC booth. With your turn at the podium approaching, how do you handle this?"
     },
     "Q11": {
         "id": "Q11",
@@ -6440,7 +6440,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Expose him immediately. A presidential candidate caught lurking around the girls' wing at night is an irredeemable scandal, and you enforce the rules strictly",
+                "text": "Expose him immediately. A Presidential candidate caught lurking around the girls' wing at night is an irredeemable scandal, and you enforce the rules strictly",
                 "outcomes": [
                     {
                         "cond": "",
@@ -6522,7 +6522,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Late at night, while you are reviewing campaign financial figures in your dorm room, you hear a sudden, erratic commotion in the hallway. Moments later, your door handle jiggles and someone bursts in—it's Oojima from the CRC, looking utterly panicked. Outside, the raised voices of dorm monitors and female students echo down the corridor, accusing an intruder of lurking outside a female faculty member's room at 2 AM. Before the search party reaches your door, Oojima desperately begs you not to hand him over. How do you handle this sudden, volatile intrusion?"
+        "prompt": "Late at night in your dorm room, a sudden commotion erupts in the hallway. Your door bursts open—it's a panicked Oojima from the CRC. Outside, dorm monitors and female students shout about an intruder caught outside a female teacher's room at 2 AM. With the search party closing in, Oojima begs you not to turn him in. What do you do?"
     },
     "Q11-1": {
         "id": "Q11-1",
@@ -6531,7 +6531,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Extend a structured olive branch: reframing your Club Reform Plan to include a fair, transparent audit system that offers productive clubs a guaranteed path to protection",
+                "text": "Offer an olive branch: reframe the Club Reform Plan around transparent audits that guarantee productive clubs protection",
                 "outcomes": [
                     {
                         "cond": "",
@@ -6642,7 +6642,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Fiscal responsibility is not an ideological choice—it is the foundation of our academy's survival. My record proves that structure and discipline deliver real results",
+                "text": "Fiscal discipline isn't ideology—it's survival. My record proves structure and accountability deliver real results",
                 "outcomes": [
                     {
                         "cond": "",
@@ -6776,7 +6776,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "This is a direct symptom of our current, bloated distribution model. By executing the Club Reform Plan, we can finally unlock frozen capital and redirect it to high-performing groups",
+                "text": "Our current model is bloated. The Club Reform Plan will unlock frozen capital and redirect it to high-performing groups",
                 "outcomes": [
                     {
                         "cond": "",
@@ -6804,7 +6804,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "The Treasury is currently exploring targeted, performance-based grant programs that allow growing clubs to apply for supplementary funding outside the standard budget baseline",
+                "text": "The Treasury is exploring performance-based grant programs so growing clubs can apply for supplemental funding",
                 "outcomes": [
                     {
                         "cond": "",
@@ -6935,7 +6935,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "A welfare system without accountability is simply an unsustainable leak; replacing it with structured loans instills fiscal discipline and ensures long-term program solvency",
+                "text": "Unchecked welfare is an unsustainable leak; structured loans instill accountability and keep the program solvent",
                 "outcomes": [
                     {
                         "cond": "",
@@ -6968,7 +6968,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "My model is designed to expand access. By recovering capital through low-interest repayments, we can fund loans for twice as many incoming students as the current grant model allows",
+                "text": "My model expands access—recycling low-interest repayments lets us fund twice as many incoming students as current grants allow",
                 "outcomes": [
                     {
                         "cond": "",
@@ -7133,7 +7133,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your campaign staff assigned a FinAid worker to reserve the prime campaign spot outside the campus metro station right before lunch. However, to guarantee he got there first, the student skipped class—a direct violation of election bylaws. Later that period, an opposing surrogate whose class period was actually off arrived to set up, only to find the spot already taken. A heated spat immediately broke out between the two over who had the legitimate right to the location. Word of the altercation quickly reaches your desk. How do you resolve the situation?"
+        "prompt": "Your staff sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch. To get there first, he skipped class—a clear bylaw violation. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?"
     },
     "Q17": {
         "id": "Q17",
@@ -7224,7 +7224,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Late at night, while you are reviewing primers for the days ahead, your phone rings. It's Hazuki, her voice heavily slurred and clearly intoxicated. Tired of the animosity between you two, she proposes a winner-take-all competition: If she loses, she promises to drop her cold facade and finally give you the full, unvarnished truth as to why she is extricating herself from your family. If she wins, you must immediately suspend your campaign and drop out of the presidential race. Do you take the deal?"
+        "prompt": "Late at night, a heavily intoxicated Hazuki calls you. Tired of the hostility between you, she proposes a winner-take-all bet: if she loses, she'll drop the cold facade and finally tell you why she's cutting ties with your family. If she wins, you drop out of the Presidential race immediately. Do you take the deal?"
     },
     "Q18": {
         "id": "Q18",
@@ -7420,7 +7420,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Without a day of Student Council experience or a basic grasp of administrative law, isn't your candidacy an insult to the students who keep this school running?",
+                "text": "With zero Student Council experience or grasp of administrative law, isn't your candidacy an insult to this school?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -7460,7 +7460,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Whether it's backroom promises or economic fantasies, neither of you offer a single yen of actual funding logic. Why should voters choose between two forms of bankruptcy?",
+                "text": "Between backroom bribes and economic fantasies, neither of you has funded a single yen. Why choose between two bankruptcies?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -7488,7 +7488,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Between turning a blind eye to FinAid labor and exploiting welfare issues for political theater, how can either of you claim to represent student dignity?",
+                "text": "Between exploiting FinAid labor and using welfare for theater, how can either of you claim student dignity?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -7511,7 +7511,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Neither of you possesses the basic competence required to manage a school of 6,000 students. I suggest you both forfeit your time so we can address actual policy",
+                "text": "Neither of you is competent to run a school of 6,000 students. Forfeit your time and let's discuss policy",
                 "outcomes": [
                     {
                         "cond": "",
@@ -7664,7 +7664,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Moheiji adjusts his mask with a dark, knowing smirk and leans toward his microphone, completely ignoring your policy question: \"A fascinating economic theory, Head Treasurer. But before we get bogged down in ledgers, let's talk about accountability,\" he sneers, his voice carrying clearly across the silent hall. \"Where were you yesterday between the hours of 7 and 9 PM, and who were you with? Because rumors are circulating that two rival candidates were seen engaging in some very suspicious, off-campus coordination in Ginji-cho.\" The hall erupts into excited whispers. He is heavily implying that you and Yuuki were engaged in illegal backroom electioneering to throw the race. How do you respond to his sudden cross-examination?"
+        "prompt": "Moheiji adjusts his mask with a knowing smirk, ignoring your question entirely. \"Forget the ledgers, Head Treasurer—let's talk accountability,\" he sneers into the mic. \"Where were you yesterday from 7 to 9 PM, and who were you with? Rumor has it two rival candidates were spotted coordinating off-campus in Ginji-cho.\" Whispers erupt across the hall at the clear implication of illegal backroom electioneering with Yuuki. How do you respond?"
     },
     "Q18-1-A-3": {
         "id": "Q18-1-A-3",
@@ -7729,7 +7729,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Issue a cold, rigid economic reminder that your romantic life does not alter your ironclad ledger math nor the necessity of the Club Reform Plan",
+                "text": "Issue a cold reminder that your personal life changes neither the budget math nor Club Reform",
                 "outcomes": [
                     {
                         "cond": "",
@@ -7760,7 +7760,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "While your honest revelation completely neutralized Moheiji’s illegal electioneering trap, it ignited an immediate firestorm off stage. A heated verbal spat between you and your chief campaign advisor was leaked straight to the Asougi. The leak captures your advisor shouting in sheer frustration, warning that publicly admitting to dating Yuuki is an administrative nightmare that will severely alienate your core base of traditionalists and male voters. With the headline \"Queen of Heart-break: Camp in Turmoil\" all but certain to be frontpage tomorrow, how do you handle the situation?"
+        "prompt": "Your candid confession neutralized Moheiji's trap, but sparked a firestorm backstage. Audio of a heated argument with your chief advisor has leaked to Asougi—catching them shouting that dating Yuuki will alienate your traditionalist and male base. With \"Queen of Heart-break\" set for tomorrow's front page, how do you respond?"
     },
     "Q19": {
         "id": "Q19",
@@ -7952,7 +7952,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Hold a joint press conference with Yuuki to dismantle the blackmail claims directly, framing the leak as a desperate hit piece by disgraced political operatives",
+                "text": "Hold a joint press conference with Yuuki to debunk the blackmail claims and expose the bitter leak",
                 "outcomes": [
                     {
                         "cond": "",
@@ -7990,7 +7990,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Accept full personal responsibility for the internal chaos, issue a formal public apology for the administrative dysfunction, and withdraw from the presidential race",
+                "text": "Take full responsibility for the internal chaos, apologize to the student body, and withdraw",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8016,7 +8016,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Despite your decisive executive move, the fallout from publicly revealing your relationship with Yuuki refuses to abate. Asougi publishes a explosive front-page report alleging that Yuuki had been blackmailing you into the relationship and coerced you into making the public confession live on the debate stage. While the story is complete fabrication, the true disaster lies in its source: the allegation was leaked directly by your newly dismissed campaign advisor in retaliation for their firing. Paranoia and distrust now threaten to tear your remaining campaign apparatus apart from within. How do you handle this escalating internal revolt?"
+        "prompt": "The fallout from revealing your relationship with Yuuki only worsens. Asougi runs a front-page bombshell claiming Yuuki blackmailed you into the relationship and coerced your confession on stage. It's pure fabrication—leaked directly by your fired campaign advisor in retaliation. With paranoia and distrust threatening to tear your remaining team apart from within, how do you handle the revolt?"
     },
     "Q20": {
         "id": "Q20",
@@ -8051,7 +8051,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You take the high road with absolute presidential authority, refusing to let campus governance devolve into lawless chaos. By treating the attack as an intolerable breach of institutional order rather than a political opportunity, you demonstrate true, commanding leadership. Neutral voters, traditionalists, and faculty heavily approve of your dignified response, cementing your image as the only candidate capable of maintaining stability in a crisis"
+                        "feedback": "You take the high road with absolute Presidential authority, refusing to let campus governance devolve into lawless chaos. By treating the attack as an intolerable breach of institutional order rather than a political opportunity, you demonstrate true, commanding leadership. Neutral voters, traditionalists, and general faculty heavily approve of your dignified response, cementing your image as the only candidate capable of maintaining stability in a crisis"
                     }
                 ]
             },
@@ -8335,12 +8335,12 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You remain seated in silent composure while the hall stews in confusion over the empty first slot. Moheiji eventually steps up for the second address, after which you're set to take the stage. While legally and procedurally undeniable, your total indifference to your rival's disappearance and willingness to let the stage sit in awkward silence reinforces your reputation as an unfeeling, rigid bureaucrat"
+                        "feedback": "You remain seated in silent composure while the hall stews in confusion over the empty first slot. Moheiji eventually steps up for the second address, after which you're set to take the stage. While legally and procedurally undeniable, your total indifference to your rival's disappearance, and willingness to let the stage sit in awkward silence reinforces your reputation as an unfeeling, rigid bureaucrat"
                     }
                 ]
             }
         ],
-        "prompt": "The Main Hall is packed to maximum capacity for the final Presidential addresses. Yuuki drew the first lot to speak, but mere minutes before he's set to step up to the podium, his phone rings with horrifying news: Chisato has been targeted in a late-night kidnapping setup off-campus. Overcome with panic, Yuuki abandons the waiting room and rushes out of the building to save her. With your opponent MIA, Moheiji preparing to step up, and you holding the third slot, how do you handle his sudden disappearance?"
+        "prompt": "The Main Hall is packed for the final Presidential addresses. Minutes before his opening slot, Yuuki gets a horrifying call—Chisato has been lured into a kidnapping off-campus—and bolts from the waiting room to save her. With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his sudden absence?"
     },
     "Q23": {
         "id": "Q23",
@@ -8413,7 +8413,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You deliver an iron-willed, uncompromising economic sermon that Thatcher would have been proud of. While traditionalists, auditors, and faculty marvel at your total refusal to engage in populist pandering or soften your stance, the icy delivery alienates regular students. Your final appeal lands more like a stern audit report than an inspiring presidential address"
+                        "feedback": "You deliver an iron-willed, uncompromising economic sermon that Thatcher would have been proud of. While traditionalists, auditors, and faculty marvel at your total refusal to engage in populist pandering or soften your stance, the icy delivery alienates regular students. Your final appeal lands more like a stern audit report than an inspiring Presidential address"
                     }
                 ]
             },
