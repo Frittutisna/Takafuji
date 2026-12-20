@@ -243,9 +243,10 @@ def clean_q18_prompt(raw_prompt, ayame_passed = False):
 def parse_script(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
 
-    q_re                = re.compile(r"^(Q[0-9A-Za-z\-()/]+)\.\s*(\[[^\]]*\])?\s*(.*)$")
-    c_re                = re.compile(r"^\[([^\]]*)\]\s*(.*)$")
-    outcome_prefix_re   = re.compile(r"^(\[[^\]]+\]|\(Route\s*=\s*[A-Z]\)|\(Q30-1\)|Q14BCD-3|Q38E-[12]|Else)\s*:\s*(\(.*)$")
+    q_re = re.compile(r"^(Q[0-9A-Za-z\-()/]+)\.\s*(\[(?:[^\[\]]|\[[^\]]*\])*\])?\s*(.*)$")
+    c_re = re.compile(r"^\[([^\]]*)\]\s*(.*)$")
+
+    outcome_prefix_re = re.compile(r"^(\[[^\]]+\]|\(Route\s*=\s*[A-Z]\)|\(Q30-1\)|Q14BCD-3|Q38E-[12]|Else)\s*:\s*(\(.*)$")
 
     questions   = {}
     q_order     = []
@@ -727,12 +728,12 @@ img#candidate_pic, img#running_mate_pic {
 
 img#candidate_pic {
     float   : left              !important;
-    margin  : 8px 0 6px 135px   !important;
+    margin  : 8px 0 6px 150px   !important;
 }
 
 img#running_mate_pic {
     float   : right             !important;
-    margin  : 8px 135px 6px 0   !important;
+    margin  : 8px 150px 6px 0   !important;
 }
 
 .inner_window_sign_display {
@@ -742,31 +743,15 @@ img#running_mate_pic {
     display         : flex                  !important;
     flex-direction  : column                !important;
     align-items     : center                !important;
-    justify-content : flex-start            !important;
-    gap             : 3px                   !important;
+    justify-content : center                !important;
+    gap             : 0                     !important;
     width           : auto                  !important;
     min-height      : 170px                 !important;
-    margin          : 8px 312px 6px 312px   !important;
+    margin          : 8px 326px 6px 326px   !important;
     padding         : 0                     !important;
 }
 
-#progress_bar {
-    background      : linear-gradient(to bottom, #003b3b, #002929)  !important;
-    border          : 1px solid rgba(255, 255, 255, 0.25)           !important;
-    border-radius   : 5px                                           !important;
-    color           : #ffffff                                       !important;
-    padding         : 4px 14px                                      !important;
-    margin          : 0 auto                                        !important;
-    box-shadow      : 0 2px 6px rgba(0, 0, 0, 0.3)                  !important;
-}
-
-#progress_bar h3 {
-    color           : #ffffff   !important;
-    font-size       : 14px      !important;
-    font-weight     : 600       !important;
-    margin          : 0         !important;
-    text-transform  : none      !important;
-}
+#progress_bar {display: none !important}
 
 #campaign_sign {
     background-position : center        !important;
@@ -775,9 +760,9 @@ img#running_mate_pic {
     background-color    : transparent   !important;
     border              : none          !important;
     box-shadow          : none          !important;
-    height              : 132px         !important;
+    height              : 150px         !important;
     width               : 100%          !important;
-    max-width           : 360px         !important;
+    max-width           : 340px         !important;
     min-width           : 0             !important;
     margin              : 0 auto        !important;
 }
@@ -899,7 +884,8 @@ img#running_mate_pic {
 #overall_result li {
     color       : #ffffff   !important;
     font-size   : 13.5px    !important;
-    line-height : 1.45      !important;
+    line-height : 1.24      !important;
+    margin      : 1px 0     !important;
     padding     : 0         !important;
 }
 
@@ -907,7 +893,7 @@ img#running_mate_pic {
     color       : #ffffff       !important;
     font-weight : 700           !important;
     font-size   : 17px          !important;
-    margin      : 2px 0 2px 0   !important;
+    margin      : 8px 0 8px 0   !important;
     text-align  : center        !important;
 }
 
@@ -1094,20 +1080,29 @@ img#running_mate_pic {
 
             path.addEventListener("mouseenter", function (ev) {
                 applyTileFill(abbr, hoverFill);
+
                 path.setAttribute("stroke",         "#000000");
                 path.setAttribute("stroke-width",   "2.75");
 
                 if (typeof cfg.mouseover === "function") {try {cfg.mouseover(ev, {name: abbr})} catch (e) {}}
+                takafujiHoveredAbbr = abbr;
+
+                syncHoverStateInfo      ();
+                syncEnginePopularVote   (abbr);
             });
 
             path.addEventListener("mouseleave", function (ev) {
                 const curFill = (container._takafujiMapOpts.stateSpecificStyles[abbr] && container._takafujiMapOpts.stateSpecificStyles[abbr].fill) || baseFill;
-
                 applyTileFill(abbr, curFill);
+
                 path.setAttribute("stroke",         "#2c3e50");
                 path.setAttribute("stroke-width",   "1.75");
 
                 if (typeof cfg.mouseout === "function") {try {cfg.mouseout(ev, {name: abbr})} catch (e) {}}
+                takafujiHoveredAbbr = null;
+
+                syncHoverStateInfo      ();
+                syncEnginePopularVote   (null);
             });
 
             path.addEventListener("click", function (ev) {if (typeof cfg.click === "function") {try {cfg.click(ev, {name: abbr})} catch (e) {}}});
@@ -1422,11 +1417,23 @@ img#running_mate_pic {
         }
     }
 
-    function computeExactTctEntries() {
-        if (typeof campaignTrail_temp === "undefined") return [];
-        const candMeta = campaignTrail_temp.candidate_json || [];
+    function syncHoverStateInfo() {
+        if (typeof document === "undefined") return;
 
-        if (Array.isArray(campaignTrail_temp.final_overall_results) && campaignTrail_temp.final_overall_results.length) {
+        const si = document.getElementById("state_info");
+        if (!si) return;
+
+        const wantDisplay = takafujiHoveredAbbr ? "" : "none";
+        if (si.style.display !== wantDisplay) si.style.display = wantDisplay;
+    }
+
+    function computeExactTctEntries(abbr) {
+        if (typeof campaignTrail_temp === "undefined") return [];
+
+        const candMeta  = campaignTrail_temp.candidate_json || [];
+        const states    = campaignTrail_temp.states_json    || [];
+
+        if (!abbr && Array.isArray(campaignTrail_temp.final_overall_results) && campaignTrail_temp.final_overall_results.length) {
             const out = [];
 
             for (const r of campaignTrail_temp.final_overall_results) {
@@ -1449,10 +1456,13 @@ img#running_mate_pic {
                 const stateRes = A(2);
 
                 if (Array.isArray(stateRes) && stateRes.length) {
+                    const targetSt  = abbr ? states.find(s => s.fields.abbr === abbr) : null;
+                    const targetPk  = targetSt ? targetSt.pk : null;
                     const totals    = {};
                     let grandTotal  = 0;
 
                     for (const st of stateRes) {
+                        if (targetPk != null && Number(st.state) !== Number(targetPk)) continue;
                         const rows = st.result || st.results || [];
 
                         for (const row of rows) {
@@ -1485,7 +1495,7 @@ img#running_mate_pic {
             }
         } catch (e) {}
 
-        const states        = campaignTrail_temp.states_json                        || [];
+        const targetStates  = abbr ? states.filter(s => s.fields.abbr === abbr) : states;
         const stateIssues   = campaignTrail_temp.state_issue_score_json             || [];
         const candIssues    = campaignTrail_temp.candidate_issue_score_json         || [];
         const rmIssues      = campaignTrail_temp.running_mate_issue_score_json      || [];
@@ -1538,7 +1548,7 @@ img#running_mate_pic {
         const votes     = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
         let totalVotes  = 0;
 
-        for (const st of states) {
+        for (const st of targetStates) {
             const stPk  = st.pk;
             const pop   = st.fields.popular_votes || 1;
             const sIss  = stateIssues.filter(r => r.fields.state === stPk);
@@ -1590,13 +1600,15 @@ img#running_mate_pic {
         return out;
     }
 
-    function syncEnginePopularVote() {
+    function syncEnginePopularVote(abbr) {
         if (typeof document === "undefined") return;
 
         const overallRes = document.getElementById("overall_result");
         if (!overallRes) return;
 
-        const entries = computeExactTctEntries();
+        const targetAbbr = (typeof abbr !== "undefined") ? abbr : takafujiHoveredAbbr;
+
+        const entries = computeExactTctEntries(targetAbbr);
         if (!entries.length) return;
 
         Array.from(overallRes.children).forEach(function (ch) {
@@ -1622,6 +1634,36 @@ img#running_mate_pic {
         )}).join("");
 
         if (list.innerHTML !== html) list.innerHTML = html;
+    }
+
+    function syncInlineQuestionNumber(root) {
+        if (!root || !root.querySelector) return;
+
+        const qH3 = root.querySelector(".inner_window_question h3");
+        if (!qH3) return;
+
+        let qNum = null;
+        const pb = document.getElementById("progress_bar");
+
+        if (pb) {
+            const m = (pb.textContent || "").match(/Question\s+(\d+)/i);
+            if (m) qNum = m[1];
+        }
+
+        if (!qNum && typeof campaignTrail_temp !== "undefined") qNum = String((Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers.length : 0) + 1)
+        if (!qNum)                                              return;
+
+        const prefix    = "Q" + qNum + ": ";
+        let tag         = qH3.querySelector("span.takafuji-qnum");
+
+        if (!tag) {
+            tag             = document.createElement("span");
+            tag.className   = "takafuji-qnum";
+
+            qH3.insertBefore(tag, qH3.firstChild);
+        }
+
+        if (tag.textContent !== prefix) tag.textContent = prefix;
     }
 
     function hideStateSummaryEvPv(root) {
@@ -1702,7 +1744,9 @@ img#running_mate_pic {
             }
         });
 
-        syncEnginePopularVote();
+        syncHoverStateInfo          ();
+        syncEnginePopularVote       ();
+        syncInlineQuestionNumber    (root);
 
         const boxes         = root.querySelectorAll("#state_info, #state_result_data_summary");
         const hideMapHintRe = /Click(?:\s*\/\s*hover)?\s+on\s+a\s+state|Hover\s+(?:over|on)\s+a\s+state|Use\s+this\s+map\s+to\s+click|Precise\s+results\s+will\s+be/i;

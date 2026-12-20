@@ -531,9 +531,8 @@ p, div, label, td, td span, th, li, li span, h1, h2, h3, h4, button, select {fon
 
 #election_year_form, #candidate_form, #running_mate_form, #game_type_form, #difficulty_level,
 form[name="election_year"], form[name="candidate"], form[name="running mate"], form[name="game_type_selection"] {
-    padding-top     : 0     !important;
-    margin-top      : 0     !important;
-    margin-bottom   : 6px   !important;
+    padding : 0 !important;
+    margin  : 0 !important;
 }
 
 .takafuji-inline-controls {
@@ -541,7 +540,8 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     justify-content : center        !important;
     align-items     : center        !important;
     gap             : 8px           !important;
-    margin          : 8px auto 10px !important;
+    margin          : 4px auto 4px  !important;
+    padding         : 0             !important;
 }
 
 .takafuji-inline-controls select, .takafuji-inline-controls button {margin: 0 !important}
