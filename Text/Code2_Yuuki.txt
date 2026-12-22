@@ -13745,7 +13745,7 @@ const takafujiEndings = {
         st.textContent  = `
 .mytooltip {
     display         : inline;
-    border-bottom   : 1.5px dotted #006464;
+    border-bottom   : 1.5px dotted var(--tk-teal-base, #006464);
     color           : #004d4d;
     cursor          : help;
     font-weight     : 600;
@@ -13758,7 +13758,7 @@ const takafujiEndings = {
     background-color    : #122828;
     color               : #f4fafa;
     text-align          : left;
-    font-family         : "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family         : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
     font-weight         : normal;
     font-size           : 13px;
     line-height         : 1.45;
@@ -13771,34 +13771,44 @@ const takafujiEndings = {
 }
 
 .inner_window_question {
-    background      : linear-gradient(180deg, #ffffff 0%, #f4fafa 100%) !important;
-    border          : 1px solid rgba(0, 100, 100, 0.38)                 !important;
-    border-radius   : 0                                                 !important;
-    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.22)                    !important;
-    padding         : 10px 14px 12px                                    !important;
-    color           : #132626                                           !important;
-    height          : auto                                              !important;
-    min-height      : 0                                                 !important;
-    max-height      : none                                              !important;
-    overflow        : visible                                           !important;
+    background      : linear-gradient(180deg, var(--tk-surface-top, #ffffff) 0%, var(--tk-surface-bot, #f2f8f8) 100%)   !important;
+    border          : 1px solid rgba(0, 100, 100, 0.32)                                                                 !important;
+    border-radius   : 6px                                                                                               !important;
+    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.22)                                                                    !important;
+    margin          : 16px 16px 0 16px                                                                                  !important;
+    padding         : 0 0 12px 0                                                                                        !important;
+    color           : var(--tk-ink, #142828)                                                                            !important;
+    height          : auto                                                                                              !important;
+    min-height      : 0                                                                                                 !important;
+    max-height      : none                                                                                              !important;
+    overflow        : visible                                                                                           !important;
+    box-sizing      : border-box                                                                                        !important;
+}
+
+.inner_window_question > .inner_inner_window {
+    height  : auto  !important;
+    margin  : 0     !important;
+    padding : 0     !important;
 }
 
 .inner_window_question h3 {
-    background      : linear-gradient(to bottom, #e8f5f5, #d5ebeb)  !important;
-    border          : 1px solid #a6cece                             !important;
-    border-radius   : 5px                                           !important;
-    color           : #0b3636                                       !important;
-    font-size       : 1.06em                                        !important;
-    font-weight     : 600                                           !important;
-    line-height     : 1.42                                          !important;
-    margin          : 0 0 10px 0                                    !important;
-    padding         : 8px 12px                                      !important;
-    text-transform  : none                                          !important;
+    background      : linear-gradient(to bottom, var(--tk-head-top, #e6f4f4), var(--tk-head-bot, #d2eaea))  !important;
+    border          : none                                                                                  !important;
+    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)                                              !important;
+    border-radius   : 5px 5px 0 0                                                                           !important;
+    color           : var(--tk-ink-strong, #0b3a3a)                                                         !important;
+    font-size       : 1.04em                                                                                !important;
+    font-weight     : 600                                                                                   !important;
+    line-height     : 1.44                                                                                  !important;
+    margin          : 0 0 8px 0                                                                             !important;
+    padding         : 10px 16px                                                                             !important;
+    box-sizing      : border-box                                                                            !important;
+    text-transform  : none                                                                                  !important;
 }
 
 #question_form {
-    margin  : 0 !important;
-    padding : 0 !important;
+    margin  : 0         !important;
+    padding : 0 14px    !important;
 }
 
 #question_form br {display: none !important}
@@ -13815,10 +13825,10 @@ const takafujiEndings = {
 }
 
 #question_form input[type="radio"] {
-    grid-column     : 1             !important;
-    margin          : 6px 4px 0 2px !important;
-    cursor          : pointer       !important;
-    accent-color    : #006464       !important;
+    grid-column     : 1                             !important;
+    margin          : 6px 4px 0 2px                 !important;
+    cursor          : pointer                       !important;
+    accent-color    : var(--tk-teal-base, #006464)  !important;
 }
 
 #question_form input[type="radio"] + label {
@@ -13829,20 +13839,27 @@ const takafujiEndings = {
     font-size       : 14px                                                  !important;
     font-weight     : 400                                                   !important;
     line-height     : 1.38                                                  !important;
-    color           : #142828                                               !important;
+    color           : var(--tk-ink, #142828)                                !important;
     border-bottom   : 1px dashed #c7dddd                                    !important;
     border-radius   : 4px                                                   !important;
     cursor          : pointer                                               !important;
     transition      : background-color 0.14s ease, border-color 0.14s ease  !important;
 }
 
-#question_form form > input[type="radio"]:last-of-type + label  {border-bottom      : none      !important}
-#question_form input[type="radio"] + label:hover                {background-color   : #eef7f7   !important}
+#question_form form > input[type="radio"]:last-of-type + label {border-bottom: none !important}
+
+#question_form input[type="radio"] + label:hover {
+    background-color    : #eef7f7   !important;
+    font-size           : 14px      !important;
+    font-weight         : 400       !important;
+}
 
 #question_form input[type="radio"]:checked + label {
-    background-color    : #dff0f0 !important;
-    border-bottom-color : #006464 !important;
-    color               : #062b2b !important;
+    background-color    : #dff0f0                       !important;
+    border-bottom-color : var(--tk-teal-base, #006464)  !important;
+    color               : #062b2b                       !important;
+    font-size           : 14px                          !important;
+    font-weight         : 400                           !important;
 }
 
 .inner_window_question p:has(#answer_select_button), .inner_window_question p:last-of-type:has(button) {
@@ -13850,12 +13867,8 @@ const takafujiEndings = {
     justify-content : center        !important;
     align-items     : center        !important;
     gap             : 10px          !important;
-    margin          : 10px auto 2px !important;
-}
-
-#answer_select_button, #answer_select_button strong, #view_electoral_map, #game_window button, #game_window button strong {
-    font-weight     : normal    !important;
-    text-transform  : none      !important;
+    margin          : 10px auto 0   !important;
+    padding         : 0 14px        !important;
 }
 
 #answer_select_button, #view_electoral_map {margin: 0 !important}
@@ -13865,33 +13878,33 @@ const takafujiEndings = {
     justify-content : center        !important;
     align-items     : center        !important;
     gap             : 12px          !important;
-    margin          : 10px auto 4px !important;
-    padding         : 0             !important;
+    margin          : 14px auto 0   !important;
+    padding         : 0 16px        !important;
     width           : 100%          !important;
     box-sizing      : border-box    !important;
 }
 
 img#candidate_pic, img#running_mate_pic {
-    border          : 2px solid #006464                 !important;
-    border-radius   : 5px                               !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)    !important;
-    background      : #ffffff                           !important;
-    object-fit      : contain                           !important;
-    padding         : 0                                 !important;
-    width           : 170px                             !important;
-    height          : 170px                             !important;
-    box-sizing      : border-box                        !important;
-    flex            : 0 0 auto                          !important;
+    border          : 2px solid var(--tk-teal-base, #006464)    !important;
+    border-radius   : 5px                                       !important;
+    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)            !important;
+    background      : #ffffff                                   !important;
+    object-fit      : contain                                   !important;
+    padding         : 0                                         !important;
+    width           : 170px                                     !important;
+    height          : 170px                                     !important;
+    box-sizing      : border-box                                !important;
+    flex            : 0 0 auto                                  !important;
 }
 
 img#candidate_pic {
     float   : left              !important;
-    margin  : 8px 0 6px 150px   !important;
+    margin  : 14px 0 0 150px    !important;
 }
 
 img#running_mate_pic {
     float   : right             !important;
-    margin  : 8px 150px 6px 0   !important;
+    margin  : 14px 150px 0 0    !important;
 }
 
 .takafuji-bottom-strip img#candidate_pic,
@@ -13912,7 +13925,7 @@ img#running_mate_pic {
     width           : auto                  !important;
     height          : 170px                 !important;
     min-height      : 170px                 !important;
-    margin          : 8px 326px 6px 326px   !important;
+    margin          : 14px 326px 0 326px    !important;
     padding         : 0                     !important;
     flex            : 0 0 auto              !important;
 }
@@ -13942,16 +13955,16 @@ img#running_mate_pic {
 }
 
 #campaign_sign img.takafuji-banner-img {
-    display         : block                             !important;
-    height          : 170px                             !important;
-    width           : auto                              !important;
-    max-width       : 380px                             !important;
-    border          : 2px solid #006464                 !important;
-    border-radius   : 5px                               !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)    !important;
-    box-sizing      : border-box                        !important;
-    margin          : 0                                 !important;
-    padding         : 0                                 !important;
+    display         : block                                     !important;
+    height          : 170px                                     !important;
+    width           : auto                                      !important;
+    max-width       : 380px                                     !important;
+    border          : 2px solid var(--tk-teal-base, #006464)    !important;
+    border-radius   : 5px                                       !important;
+    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)            !important;
+    box-sizing      : border-box                                !important;
+    margin          : 0                                         !important;
+    padding         : 0                                         !important;
 }
 
 #campaign_sign p {
@@ -13962,66 +13975,27 @@ img#running_mate_pic {
     font-size   : 0             !important;
 }
 
-.overlay_window {
-    height          : auto          !important;
-    min-height      : 0             !important;
-    max-height      : 84vh          !important;
-    overflow-y      : auto          !important;
-    overflow-x      : hidden        !important;
-    padding         : 0 0 14px 0    !important;
-    justify-content : flex-start    !important;
-}
+.visit_text, #margin_switcher, #difficulty_mult, #overall_details_button, #recommended_reading_button   {display        : none !important}
+#state_info p:not(.takafuji-keep), #state_result_data_summary p:not(.takafuji-keep)                     {display        : none !important}
+#game_window h3, #game_window h4                                                                        {text-transform : none !important}
 
-.overlay_window_content {
+#overall_result_container   button,
+#state_result_container     button,
+#overall_result             button,
+#state_result               button,
+#pvswitcher, #ev_est {display: none !important}
+
+#main_content_area {
     height      : auto          !important;
-    min-height  : 0             !important;
-    max-height  : none          !important;
-    overflow    : visible       !important;
-    flex        : 0 0 auto      !important;
     margin      : 0             !important;
-    padding     : 0             !important;
-    width       : 100%          !important;
     box-sizing  : border-box    !important;
 }
-
-.overlay_window_content p:last-child {margin-bottom: 0 !important}
-
-.overlay_window_content::after {
-    content : "";
-    display : table;
-    clear   : both;
-}
-
-.overlay_buttons {
-    position        : static    !important;
-    top             : auto      !important;
-    bottom          : auto      !important;
-    clear           : both      !important;
-    flex            : 0 0 auto  !important;
-    height          : auto      !important;
-    min-height      : 0         !important;
-    margin-top      : 6px       !important;
-    padding-top     : 0         !important;
-    display         : flex      !important;
-    justify-content : center    !important;
-    gap             : 8px       !important;
-}
-
-.overlay_buttons button                                                                 {margin         : 0     !important}
-.overlay_buttons #no_feedback_button, .overlay_buttons #no_advisor_button, .visit_text  {display        : none  !important}
-#state_info p:not(.takafuji-keep), #state_result_data_summary p:not(.takafuji-keep)     {display        : none  !important}
-#game_window h3, #game_window h4                                                        {text-transform : none  !important}
-
-#overall_result_container   button:not(#resume_button),
-#state_result_container     button:not(#resume_button),
-#overall_result             button:not(#resume_button),
-#state_result               button:not(#resume_button) {display: none !important}
 
 #main_content_area:has(#map_container):not([style*="display: none"]) {
     display     : flex          !important;
     align-items : stretch       !important;
-    gap         : 10px          !important;
-    padding     : 8px 10px      !important;
+    gap         : 12px          !important;
+    padding     : 12px 14px     !important;
     box-sizing  : border-box    !important;
 }
 
@@ -14030,8 +14004,11 @@ img#running_mate_pic {
     background-color    : transparent   !important;
     border              : none          !important;
     box-shadow          : none          !important;
+    float               : none          !important;
+    margin              : 0             !important;
     height              : auto          !important;
     min-height          : 0             !important;
+    flex                : 1 1 75%       !important;
 }
 
 #menu_container {
@@ -14039,16 +14016,25 @@ img#running_mate_pic {
     background-color    : transparent   !important;
     border              : none          !important;
     box-shadow          : none          !important;
+    float               : none          !important;
+    margin              : 0             !important;
     display             : flex          !important;
     flex-direction      : column        !important;
     gap                 : 0             !important;
     padding             : 4px 6px       !important;
     color               : #ffffff       !important;
+    flex                : 0 0 22%       !important;
+    width               : auto          !important;
+    box-sizing          : border-box    !important;
 }
 
-#game_window:has(#final_results_button, #skip_button) #menu_container, #main_content_area.takafuji-election-night #menu_container                               {display            : none      !important}
-#game_window:has(#final_results_button, #skip_button) #main_content_area:has(#map_container), #main_content_area.takafuji-election-night:has(#map_container)    {justify-content    : center    !important}
-#game_window:has(#final_results_button, #skip_button) #map_container, #main_content_area.takafuji-election-night #map_container                                 {margin             : 0 auto    !important}
+#game_window:has(#final_result_button) #menu_container, #main_content_area.takafuji-election-night #menu_container                              {display            : none      !important}
+#game_window:has(#final_result_button) #main_content_area:has(#map_container), #main_content_area.takafuji-election-night:has(#map_container)   {justify-content    : center    !important}
+
+#game_window:has(#final_result_button) #map_container, #main_content_area.takafuji-election-night #map_container {
+    margin  : 0 auto    !important;
+    flex    : 0 1 82%   !important;
+}
 
 #overall_result_container, #state_result_container, #overall_result, #state_result, #state_info, #state_result_data_summary {
     height              : auto          !important;
@@ -14128,76 +14114,127 @@ img#running_mate_pic {
     align-items     : center        !important;
     flex-wrap       : wrap          !important;
     gap             : 10px          !important;
-    padding         : 8px 10px 10px !important;
+    padding         : 10px 14px 2px !important;
     margin          : 0             !important;
 }
 
-#results_container, #final_results_description, #final_results_description h3, #final_results_description p {color          : #ffffff   !important}
-#final_results_description p:last-child                                                                     {margin-bottom  : 6px       !important}
-.person_image                                                                                               {object-fit     : contain   !important}
-#overall_result_ev, #ev_bar, #electoral_vote_bar, .ev_bar                                                   {display        : none      !important}
+#results_container {
+    height      : auto          !important;
+    padding     : 12px 20px 4px !important;
+    box-sizing  : border-box    !important;
+    color       : #ffffff       !important;
+}
+
+#results_container::after {
+    content : "";
+    display : table;
+    clear   : both;
+}
+
+#results_container > br, #overall_vote_statistics br {display: none !important}
+
+#results_container img.person_image {
+    float           : left                                      !important;
+    width           : 205px                                     !important;
+    height          : auto                                      !important;
+    max-height      : 245px                                     !important;
+    margin          : 4px 18px 10px 0                           !important;
+    border          : 2px solid var(--tk-teal-base, #006464)    !important;
+    border-radius   : 5px                                       !important;
+    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)            !important;
+    background      : #ffffff                                   !important;
+    object-fit      : contain                                   !important;
+    box-sizing      : border-box                                !important;
+}
+
+#final_results_description {
+    color       : #ffffff   !important;
+    font-size   : 14.5px    !important;
+    line-height : 1.56      !important;
+    text-align  : left      !important;
+}
+
+#final_results_description h3 {
+    color           : #ffffff                       !important;
+    font-size       : 1.45em                        !important;
+    font-weight     : 700                           !important;
+    text-align      : center                        !important;
+    margin          : 4px 0 10px 0                  !important;
+    padding         : 0                             !important;
+    text-shadow     : 0 1px 3px rgba(0, 0, 0, 0.5)  !important;
+}
+
+#final_results_description p {
+    color       : #ffffff       !important;
+    margin      : 0 0 10px 0    !important;
+    text-align  : left          !important;
+}
+
+#final_results_description p:last-child {margin-bottom  : 8px       !important}
+#overall_vote_statistics                {margin-top     : 14px      !important}
+.person_image                           {object-fit     : contain   !important}
 
 .takafuji-end-nav {
     display         : flex          !important;
     justify-content : center        !important;
     align-items     : center        !important;
     flex-wrap       : wrap          !important;
-    gap             : 6px           !important;
-    margin          : 20px auto 4px !important;
+    gap             : 8px           !important;
+    margin          : 16px auto 2px !important;
     padding         : 0             !important;
 }
 
 .takafuji-end-nav button {margin: 0 !important}
 
 #map_footer.takafuji-end-nav {
-    gap     : 6px           !important;
-    padding : 14px 10px 6px !important;
+    gap     : 8px           !important;
+    padding : 12px 14px 2px !important;
     margin  : 0             !important;
 }
 
 table.takafuji-styled-table {
-    border-collapse : separate                                          !important;
-    border-spacing  : 0                                                 !important;
-    margin          : 8px auto 22px auto                                !important;
-    width           : auto                                              !important;
-    min-width       : 0                                                 !important;
-    max-width       : 92%                                               !important;
-    background      : linear-gradient(180deg, #ffffff 0%, #f2f8f8 100%) !important;
-    border          : 1.5px solid #5f9696                               !important;
-    border-radius   : 6px                                               !important;
-    overflow        : hidden                                            !important;
-    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.28)                    !important;
-    color           : #142828                                           !important;
-    text-shadow     : none                                              !important;
+    border-collapse : separate                                                                                          !important;
+    border-spacing  : 0                                                                                                 !important;
+    margin          : 8px auto 18px auto                                                                                !important;
+    width           : auto                                                                                              !important;
+    min-width       : 0                                                                                                 !important;
+    max-width       : 92%                                                                                               !important;
+    background      : linear-gradient(180deg, var(--tk-surface-top, #ffffff) 0%, var(--tk-surface-bot, #f2f8f8) 100%)   !important;
+    border          : 1.5px solid var(--tk-border, #5f9696)                                                             !important;
+    border-radius   : 6px                                                                                               !important;
+    overflow        : hidden                                                                                            !important;
+    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.28)                                                                    !important;
+    color           : var(--tk-ink, #142828)                                                                            !important;
+    text-shadow     : none                                                                                              !important;
 }
 
 table.takafuji-styled-table *, table.takafuji-styled-table th, table.takafuji-styled-table td, table.takafuji-styled-table span {text-shadow: none !important}
 
 table.takafuji-styled-table th {
-    background      : linear-gradient(to bottom, #e6f4f4, #d2eaea)  !important;
-    color           : #0b3a3a                                       !important;
-    border          : none                                          !important;
-    border-bottom   : 1px solid #a9cfcf                             !important;
-    font-weight     : 600                                           !important;
-    font-size       : 13.5px                                        !important;
-    padding         : 7px 16px                                      !important;
-    text-align      : center                                        !important;
+    background      : linear-gradient(to bottom, var(--tk-head-top, #e6f4f4), var(--tk-head-bot, #d2eaea))  !important;
+    color           : var(--tk-ink-strong, #0b3a3a)                                                         !important;
+    border          : none                                                                                  !important;
+    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)                                              !important;
+    font-weight     : 600                                                                                   !important;
+    font-size       : 13.5px                                                                                !important;
+    padding         : 7px 16px                                                                              !important;
+    text-align      : center                                                                                !important;
 }
 
 table.takafuji-styled-table td {
-    background      : transparent       !important;
-    color           : #142828           !important;
-    border          : none              !important;
-    border-bottom   : 1px solid #dceaea !important;
-    font-size       : 13.5px            !important;
-    padding         : 6px 16px          !important;
-    text-align      : center            !important;
-    vertical-align  : middle            !important;
+    background      : transparent               !important;
+    color           : var(--tk-ink, #142828)    !important;
+    border          : none                      !important;
+    border-bottom   : 1px solid #dceaea         !important;
+    font-size       : 13.5px                    !important;
+    padding         : 6px 16px                  !important;
+    text-align      : center                    !important;
+    vertical-align  : middle                    !important;
 }
 
 table.takafuji-styled-table td:first-child {
-    text-align      : left  !important;
-    padding-left    : 8px   !important;
+    text-align      : left !important;
+    padding-left    : 10px !important;
 }
 
 table.takafuji-styled-table tr:nth-child(even)  td {background      : #f5fbfb   !important}
@@ -14210,7 +14247,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     min-width       : 12px                          !important;
     min-height      : 12px                          !important;
     padding         : 0                             !important;
-    margin          : 0 5px 0 0                     !important;
+    margin          : 0 6px 0 0                     !important;
     vertical-align  : middle                        !important;
     border-radius   : 2px                           !important;
     border          : 1px solid rgba(0, 0, 0, 0.25) !important;
@@ -14218,9 +14255,22 @@ table.takafuji-styled-table .takafuji-table-swatch {
     line-height     : 12px                          !important;
 }
 
+#drop_down_area_state {
+    width       : 100%          !important;
+    margin      : 0             !important;
+    padding     : 0             !important;
+    box-sizing  : border-box    !important;
+}
+
+#sort_tab_area, #state_tab_area {
+    text-align  : center    !important;
+    margin      : 0         !important;
+    padding     : 0         !important;
+}
+
 #game_window:not(:has(#map_container)) #state_result_container,
 #game_window:not(:has(#map_container)) #state_result_data_summary,
-#game_window:not(:has(#map_container)) #state_result_data_container,
+#game_window:not(:has(#map_container)) #state_result_data_details,
 #game_window:not(:has(#map_container)) :has(.takafuji-state-controls) {
     width           : 100%          !important;
     max-width       : 100%          !important;
@@ -14237,11 +14287,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
     display         : flex              !important;
     justify-content : center            !important;
     align-items     : center            !important;
-    gap             : 6px               !important;
+    flex-wrap       : wrap              !important;
+    gap             : 8px               !important;
     width           : 100%              !important;
     float           : none              !important;
     clear           : both              !important;
-    margin          : 12px auto 12px    !important;
+    margin          : 10px auto 12px    !important;
     padding         : 0                 !important;
     box-sizing      : border-box        !important;
 }
@@ -14257,30 +14308,39 @@ table.takafuji-styled-table .takafuji-table-swatch {
 }
 
 .takafuji-load-btn {
-    display         : inline-flex                                           !important;
-    align-items     : center                                                !important;
-    justify-content : center                                                !important;
-    background      : linear-gradient(to bottom, #ffffff 0%, #e7f0f0 100%)  !important;
-    border          : 1.5px solid #5f9696                                   !important;
-    border-radius   : 5px                                                   !important;
-    color           : #0d2b2b                                               !important;
-    cursor          : pointer                                               !important;
-    font-weight     : normal                                                !important;
-    font-size       : 13.5px                                                !important;
-    height          : 30px                                                  !important;
-    line-height     : 26px                                                  !important;
-    padding         : 0 14px                                                !important;
-    box-sizing      : border-box                                            !important;
-    box-shadow      : 0 1px 2px rgba(0, 0, 0, 0.12)                         !important;
-    text-decoration : none                                                  !important;
-    margin          : 0                                                     !important;
-    text-shadow     : none                                                  !important;
+    display         : inline-flex                                                                                       !important;
+    align-items     : center                                                                                            !important;
+    justify-content : center                                                                                            !important;
+    background      : linear-gradient(to bottom, var(--tk-surface-top, #ffffff) 0%, var(--tk-btn-bot, #e7f0f0) 100%)    !important;
+    border          : 1.5px solid var(--tk-border, #5f9696)                                                             !important;
+    border-radius   : 5px                                                                                               !important;
+    color           : var(--tk-ink-btn, #0d2b2b)                                                                        !important;
+    cursor          : pointer                                                                                           !important;
+    font-weight     : normal                                                                                            !important;
+    font-size       : 13.5px                                                                                            !important;
+    height          : 30px                                                                                              !important;
+    line-height     : 26px                                                                                              !important;
+    padding         : 0 14px                                                                                            !important;
+    box-sizing      : border-box                                                                                        !important;
+    box-shadow      : 0 1px 2px rgba(0, 0, 0, 0.14)                                                                     !important;
+    text-decoration : none                                                                                              !important;
+    margin          : 0                                                                                                 !important;
+    text-shadow     : none                                                                                              !important;
 }
 
 .takafuji-load-btn:hover {
-    background      : linear-gradient(to bottom, #ffffff 0%, #d4e8e8 100%)  !important;
-    border-color    : #006464                                               !important;
-    box-shadow      : 0 2px 5px rgba(0, 64, 64, 0.22)                       !important;
+    background      : linear-gradient(to bottom, var(--tk-surface-top, #ffffff) 0%, var(--tk-btn-hover, #d4e8e8) 100%)  !important;
+    border-color    : var(--tk-teal-base, #006464)                                                                      !important;
+    box-shadow      : 0 2px 5px rgba(0, 64, 64, 0.24)                                                                   !important;
+}
+
+#recommended_reading_box {
+    background      : rgba(0, 38, 38, 0.5)                  !important;
+    border          : 1px solid rgba(255, 255, 255, 0.22)   !important;
+    border-radius   : 6px                                   !important;
+    padding         : 12px 16px                             !important;
+    margin          : 10px auto                             !important;
+    color           : #ffffff                               !important;
 }
 
 .takafuji-ref-box, .takafuji-ref-box h3, .takafuji-ref-box p, .takafuji-ref-box a {
@@ -14290,6 +14350,27 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 .takafuji-ref-box a         {text-decoration    : underline !important}
 .takafuji-ref-box a:hover   {color              : #b8f2f2   !important}
+
+@media only screen and (max-width: 768px) {
+    .inner_window_question {margin: 10px 8px 0 8px !important}
+
+    .takafuji-bottom-strip {
+        flex-wrap   : wrap  !important;
+        gap         : 8px   !important;
+        padding     : 0 8px !important;
+    }
+
+    #main_content_area:has(#map_container):not([style*="display: none"]) {
+        flex-direction  : column    !important;
+        padding         : 10px 8px  !important;
+    }
+
+    #results_container img.person_image {
+        float   : none              !important;
+        display : block             !important;
+        margin  : 0 auto 12px auto  !important;
+    }
+}
 `;
 
         document.head.appendChild(st);
@@ -15062,7 +15143,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (b.style.display === "none") return false;
 
             const t = (b.textContent || "").trim();
-            return /^(Go to Final Results|Skip)$/i.test(t) || b.id === "final_results_button" || b.id === "skip_button";
+            return /^(Go to Final Results|Skip)$/i.test(t) || b.id === "final_result_button" || b.id === "overlay_result_button";
         });
     }
 
@@ -15225,7 +15306,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
         });
 
-        root.querySelectorAll(".overlay_buttons").forEach(function (ob) {
+        root.querySelectorAll(".overlay_buttons, #visit_buttons").forEach(function (ob) {
             Array.from(ob.childNodes).forEach(function (n) {
                 if (n.nodeType === 3 && /^[\s\u00a0]*$/.test(n.nodeValue || "")) ob.removeChild(n);
             });
