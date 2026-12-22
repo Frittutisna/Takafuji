@@ -772,7 +772,9 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 .custom_theme_menu .load-btn,
 #cts-import-apply-btn:not(:disabled),
 #customAlertOkBtn, #customConfirmOkBtn, #saveEditModBtn,
-#variableChangesButton[aria-pressed="true"] {
+#variableChangesButton  [aria-pressed="true"],
+#takafujiCheatToggle    [aria-pressed="true"],
+#mobileModeButton       [aria-pressed="true"] {
     background      : linear-gradient(to bottom, #007777 0%, #005757 100%) !important;
     border-color    : #003e3e !important;
     color           : #ffffff !important;
@@ -783,7 +785,9 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 .custom_theme_menu .load-btn:hover,
 #cts-import-apply-btn:not(:disabled):hover,
 #customAlertOkBtn:hover, #customConfirmOkBtn:hover, #saveEditModBtn:hover,
-#variableChangesButton[aria-pressed="true"]:hover {
+#variableChangesButton[aria-pressed="true"]:hover,
+#takafujiCheatToggle[aria-pressed="true"]:hover,
+#mobileModeButton[aria-pressed="true"]:hover {
     background      : linear-gradient(to bottom, #008888 0%, #006464 100%) !important;
     border-color    : #004747 !important;
     color           : #ffffff !important;
@@ -958,7 +962,10 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     border      : none !important;
     border-top  : 1px solid rgba(255, 255, 255, 0.16) !important;
     margin      : 6px 0 0 0 !important;
+    display     : none !important;
 }
+
+.footer > hr.is-open {display: block !important}
 
 #cheatMenu, #autoplayMenu {
     flex            : 0 0 100% !important;
@@ -1177,8 +1184,11 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 }
 
 #benefitwindow {
-    height      : auto !important;
-    max-height  : 86vh !important;
+    background      : rgba(0, 34, 34, 0.92) !important;
+    backdrop-filter : blur(4px) !important;
+    color           : #ffffff !important;
+    height          : auto !important;
+    max-height      : 86vh !important;
 }
 
 #achwindow {
@@ -1260,25 +1270,27 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     text-align      : left !important;
     font-size       : 13px !important;
     line-height     : 1.48 !important;
-    color           : var(--tk-ink) !important;
+    color           : #ffffff !important;
     scrollbar-width : thin;
-    scrollbar-color : var(--tk-border) #eef7f7;
+    scrollbar-color : var(--tk-border) rgba(0, 34, 34, 0.6);
 }
 
 #benefitcontent p {
-    background      : #ffffff !important;
-    border          : 1px solid var(--tk-border-subtle) !important;
+    background      : rgba(255, 255, 255, 0.06) !important;
+    border          : 1px solid rgba(255, 255, 255, 0.16) !important;
     border-radius   : 5px !important;
     padding         : 8px 10px !important;
     margin          : 0 0 8px 0 !important;
+    color           : #ffffff !important;
 }
 
 #benefitcontent p:last-child {margin-bottom: 0 !important}
 
-#benefitcontent em {
+#benefitcontent b, #benefitcontent em {
     font-style  : normal !important;
-    font-weight : 600 !important;
-    color       : #000000 !important;
+    font-weight : 700 !important;
+    font-size   : inherit !important;
+    color       : #ffffff !important;
 }
 
 #benefitcontent > br {display: none !important}
@@ -1480,6 +1492,29 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     display         : inline-flex   !important;
     align-items     : center        !important;
     justify-content : center        !important;
+}
+
+#question_form input[type="radio"].cheat-hint-applied {
+    appearance          : none !important;
+    -webkit-appearance  : none !important;
+    width               : 14px !important;
+    height              : 14px !important;
+    border-radius       : 50% !important;
+    border              : 2px solid rgba(0, 0, 0, 0.35) !important;
+    box-shadow          : inset 0 0 0 2px #ffffff !important;
+    margin              : 6px 5px 0 2px !important;
+    vertical-align      : middle !important;
+    transition          : transform 0.12s ease, box-shadow 0.12s ease !important;
+}
+
+#question_form input[type="radio"].cheat-hint-applied:hover {
+    border-color    : #0b3a3a !important;
+    transform       : scale(1.08) !important;
+}
+
+#question_form input[type="radio"].cheat-hint-applied:checked {
+    border-color    : #0b3a3a !important;
+    box-shadow      : inset 0 0 0 2.5px #ffffff, 0 0 0 1.5px var(--tk-teal-base, #006464) !important;
 }
 
 #question_form .vs-inline {
@@ -1757,7 +1792,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             if (descBox) descBox.innerHTML =
                 "The Takafuji Student Council Presidential Election is contested across two rounds:<br>"                                                                                    +
                 "<strong>Primary:</strong> Over 100 candidates compete during the campus festival. Candidates must clear the <strong>10%</strong> popular vote threshold to advance<br>"    +
-                "<strong>Runoff:</strong> Advancing contenders face off in the Runoff, with the Presidency decided by the FPTP winner of the campus-wide popular vote";
+                "<strong>Runoff:</strong> Advancing contenders face off in the Runoff, with the Presidency decided by the FPTP winner of the popular vote";
 
             const diffH3 = Array.from(win4.querySelectorAll("h3")).find(function (h3) {return /difficulty/i.test((h3.textContent || "").trim())});
 
@@ -1827,15 +1862,53 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 (function initTakafujiShellUI() {
     if (typeof document === "undefined") return;
 
+    function centerFloatingWindowOnce(el, fallbackW, fallbackH) {
+        if (!el || el.dataset.takafujiCentered) return;
+        el.dataset.takafujiCentered = "1";
+
+        requestAnimationFrame(function () {
+            const w = el.offsetWidth    || fallbackW || 420;
+            const h = el.offsetHeight   || fallbackH || 280;
+
+            el.style.left   = Math.max(12, Math.round(window.scrollX + (window.innerWidth   - w) / 2)) + "px";
+            el.style.top    = Math.max(12, Math.round(window.scrollY + (window.innerHeight  - h) / 2)) + "px";
+        });
+    }
+
     function syncMobileModeLabel(enabled) {
         const mobileBtn = document.getElementById("mobileModeButton");
         if (!mobileBtn) return;
 
-        const isEnabled         = typeof enabled === "boolean"  ? enabled           : (localStorage.getItem("mobileMode") === "true");
-        mobileBtn.textContent   = isEnabled                     ? "Mobile Mode: On" : "Mobile Mode: Off";
+        const isEnabled         = typeof enabled === "boolean" ? enabled : (localStorage.getItem("mobileMode") === "true");
+        mobileBtn.textContent   = "Mobile Mode";
+
+        mobileBtn.setAttribute("aria-pressed", String(isEnabled));
     }
 
-    if (typeof window !== "undefined") window.updateMobileModeButtonText = function (enabled) {syncMobileModeLabel(Boolean(enabled))};
+    if (typeof window !== "undefined") {
+        window.updateMobileModeButtonText = function (enabled) {syncMobileModeLabel(Boolean(enabled))};
+
+        window.syncVariableChangesButton = function () {
+            const button = document.getElementById("variableChangesButton");
+            if (!button) return;
+
+            const isEnabled = typeof variableChanges !== "undefined" && Boolean(variableChanges.enabled);
+            button.setAttribute("aria-pressed", String(isEnabled));
+            button.textContent = "Variable Changes";
+        };
+    }
+
+    window.addEventListener("keydown", function (ev) {
+        if (ev.key !== "ArrowLeft") return;
+
+        const tgt = ev.target;
+        if (tgt && (tgt.tagName === "INPUT" || tgt.tagName === "TEXTAREA")) return;
+
+        if (document.querySelector("#question_form")) {
+            ev.stopImmediatePropagation ();
+            ev.stopPropagation          ();
+        }
+    }, true);
 
     function patchBenefitCheckerWindow() {
         const closeBtn = document.getElementById("benefitclose");
@@ -1859,6 +1932,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 contentEl.querySelectorAll("p").forEach(function (p) {
                     let html = p.innerHTML;
 
+                    html = html.replace(/(<b>Answer:\s*<\/b>)'([\s\S]*?)'(?=<br\s*\/?>|$)/i, "$1$2");
                     html = html.replace(/Feedback:\s*<b>([\s\S]*?)<\/b>/gi, "<b>Feedback: </b>$1");
                     html = html.replace(/(^|<br\s*\/?>)\s*Feedback:\s*(?=<br\s*\/?>|$)/gi, "$1<b>Feedback: </b>");
                     html = html.replace(/(<br\s*\/?>\s*){2,}/gi, "<br>");
@@ -1907,36 +1981,40 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         const body = container.querySelector(".terminal-body");
 
         if (body && !body.dataset.takafujiTextPatched) {
-            const lines = body.querySelectorAll("div");
+            body.dataset.takafujiTextPatched = "1";
 
-            if (lines.length > 0) {
-                body.dataset.takafujiTextPatched = "1";
+            const helpLines = [
+                "global Oojima Yuuki; 0.05  # Boosts Yuuki globally by 0.05",
+                "state Satsuki; TR; 0.02    # Boosts Satsuki in the Treasury HQ by 0.02",
+                "optrng on                  # Toggles the optimal RNG rolls",
+                "answerhints on             # Toggles the color-coded answer hints",
+                "ignore GA                  # Ignores the General Affairs HQ from answer calculations",
+                "autovisit LB               # Automatically visits the Library",
+                "sortanswers on             # Sorts the answers from best to worst",
+                "reset                      # Resets all cheats and parameters back to normal",
+            ];
 
-                const replacements = [
-                    [/Welcome to the TCT Cheat Menu\./g, "Welcome to the Takafuji Campaign Trail Console."],
-                    [/Press Tab to autocomplete commands, states, and candidates\./g, "Press Tab to autocomplete commands, precincts, and candidates."],
-                    [/global Joe Biden; 0\.05\s+# Boost Joe Biden globally by 0\.05/g, "global Oojima Yuuki; 0.05 \t# Boost Oojima Yuuki globally by 0.05"],
-                    [/state \[candidate ;\] <state> ; <modifier> - Add a state modifier \(defaults to player\)\. Examples:/g, "state [candidate ;] <precinct> ; <modifier> - Add a precinct modifier (defaults to player). Examples:"],
-                    [/state Trump; MI; 0\.02\s+# Boost Donald Trump in Michigan by 0\.02/g, "state Satsuki; TR; 0.02 \t# Boost Shinonome Satsuki in Treasury HQ by 0.02"],
-                    [/state Michigan; 0\.02\s+# Boost player candidate in Michigan by 0\.02/g, "state Main Hall; 0.02 \t# Boost player candidate in Main Hall by 0.02"],
-                    [/ignore \[state ;\]\.\.\. - Ignore state\(s\) for answer calculation \(or 'ignore all'\)/g, "ignore [precinct ;]... - Ignore precinct(s) for answer calculation (or 'ignore all')"],
-                    [/unignore \[state ;\]\.\.\. - Remove state\(s\) from ignore list \(or 'unignore all'\)/g, "unignore [precinct ;]... - Remove precinct(s) from ignore list (or 'unignore all')"],
-                    [/autovisit <state\|all\|off> - Automatically visit specified state each turn/g, "autovisit <precinct|all|off> - Automatically visit specified precinct each turn"],
-                ];
+            body.innerHTML = "";
 
-                lines.forEach(function (div) {
-                    let txt = div.textContent || "";
-                    replacements.forEach(function (pair) {txt = txt.replace(pair[0], pair[1])});
-                    div.textContent = txt;
-                });
-            }
+            helpLines.forEach(function (text) {
+                const line              = document.createElement("div");
+                line.textContent        = text;
+                line.style.color        = "#aaa";
+                line.style.whiteSpace   = "pre-wrap";
+
+                body.appendChild(line);
+            });
         }
+
+        centerFloatingWindowOnce(container, 520, 320);
 
         window.toggleCampaignTerminal = function () {
             const isHidden          = container.style.display === "none";
             container.style.display = isHidden ? "flex" : "none";
 
             container.classList.remove("minimized");
+            if (isHidden) centerFloatingWindowOnce(container, 520, 320);
+
             return isHidden;
         };
     }
@@ -1949,17 +2027,17 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             term = document.querySelector(".terminal-container");
 
             if (term) {
-                patchConsoleWindow(term);
                 term.style.display = "flex";
+                patchConsoleWindow(term);
             }
 
             return;
         }
 
-        patchConsoleWindow(term);
-
         const isHidden      = term.style.display === "none";
         term.style.display  = isHidden ? "flex" : "none";
+
+        patchConsoleWindow(term);
     }
 
     function patchFooterAndCredits() {
@@ -2003,7 +2081,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                     if      (typeof activateBenefitCheck === "function")    activateBenefitCheck();
                     else if (bw)                                            bw.style.display = "block";
 
-                    patchBenefitCheckerWindow();
+                    patchBenefitCheckerWindow   ();
+                    centerFloatingWindowOnce    (bw, 360, 260);
                 }
             });
 
@@ -2017,21 +2096,29 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             cheatBar.appendChild(benefitBtn);
             cheatBar.appendChild(consoleBtn);
 
-            const varBtn = document.getElementById("variableChangesButton");
+            let varBtn = document.getElementById("variableChangesButton");
 
             if (varBtn) {
                 varBtn.removeAttribute("style");
+                varBtn.textContent = "Variable Changes";
                 cheatBar.appendChild(varBtn);
             } else {
-                const fallbackVarBtn        = document.createElement("button");
-                fallbackVarBtn.type         = "button";
-                fallbackVarBtn.id           = "variableChangesButton";
-                fallbackVarBtn.textContent  = "Variable Changes";
+                varBtn              = document.createElement("button");
+                varBtn.type         = "button";
+                varBtn.id           = "variableChangesButton";
+                varBtn.textContent  = "Variable Changes";
 
-                fallbackVarBtn.setAttribute     ("aria-pressed", "false");
-                fallbackVarBtn.addEventListener ("click", function () {if (typeof toggleVariableChanges === "function") toggleVariableChanges()});
+                varBtn.setAttribute     ("aria-pressed", "false");
+                varBtn.addEventListener ("click", function () {if (typeof toggleVariableChanges === "function") toggleVariableChanges()});
+                cheatBar.appendChild    (varBtn);
+            }
 
-                cheatBar.appendChild(fallbackVarBtn);
+            if (varBtn && !varBtn.dataset.takafujiVarObserved && typeof MutationObserver !== "undefined") {
+                varBtn.dataset.takafujiVarObserved = "1";
+
+                new MutationObserver(function () {
+                    if (varBtn.textContent.trim() !== "Variable Changes") varBtn.textContent = "Variable Changes";
+                }).observe(varBtn, {childList: true, characterData: true, subtree: true});
             }
 
             hr.insertAdjacentElement("afterend", cheatBar);
@@ -2039,14 +2126,17 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             const cheatToggleBtn        = document.createElement("button");
             cheatToggleBtn.type         = "button";
             cheatToggleBtn.id           = "takafujiCheatToggle";
-            cheatToggleBtn.textContent  = "Cheat: Off";
-            let cheatOn                 = false;
+            cheatToggleBtn.textContent  = "Cheat";
+
+            cheatToggleBtn.setAttribute("aria-pressed", "false");
+            let cheatOn = false;
 
             cheatToggleBtn.addEventListener("click", function () {
-                cheatOn                     = !cheatOn;
-                cheatToggleBtn.textContent  = cheatOn ? "Cheat: On" : "Cheat: Off";
+                cheatOn = !cheatOn;
+                cheatToggleBtn.setAttribute("aria-pressed", String(cheatOn));
 
-                cheatBar.classList.toggle("is-open", cheatOn);
+                hr          .classList.toggle("is-open", cheatOn);
+                cheatBar    .classList.toggle("is-open", cheatOn);
             });
 
             const siteCredits = document.getElementById("site_credits");
