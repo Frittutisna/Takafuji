@@ -2,6 +2,7 @@ import json, os, re
 
 ROOT        = os.path.dirname(os.path.abspath(__file__))
 TEXT_DIR    = os.path.join(ROOT, "Text")
+SCRIPT_DIR  = os.path.join(ROOT, "Script")
 
 ISSUES = [
     {
@@ -2111,8 +2112,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const isSatsuki = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.candidate_last_name === "Satsuki");
         let bannerUrl   = null;
 
-        if      (isSatsuki)                                                             bannerUrl = "https://file.garden/agPr6wzKlhVH5W33/TCT/Banner-Satsuki.jpeg";
-        else if (typeof takafujiState !== "undefined" && !!takafujiState.primaryPassed) bannerUrl = "https://file.garden/agPr6wzKlhVH5W33/TCT/Banner-Yuuki.jpeg";
+        if      (isSatsuki)                                                             bannerUrl = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Banner-Satsuki.jpeg";
+        else if (typeof takafujiState !== "undefined" && !!takafujiState.primaryPassed) bannerUrl = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Banner-Yuuki.jpeg";
 
         if (bannerUrl) {
             if (signWrap && signWrap.style.display  !== "")     signWrap    .style.display          = "";
@@ -2883,7 +2884,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const src = img.getAttribute("src") || "";
 
             if (!src || src === "undefined" || src === "null" || (img.complete && img.naturalWidth === 0)) {
-                const fallback = (typeof campaignTrail_temp !== "undefined" && (campaignTrail_temp.image || campaignTrail_temp.candidate_image_url)) || "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png";
+                const fallback = (typeof campaignTrail_temp !== "undefined" && (campaignTrail_temp.image || campaignTrail_temp.candidate_image_url)) || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png";
                 if (img.src !== fallback) img.src = fallback;
             }
         });
@@ -3693,7 +3694,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
-    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png";
+    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [end.html];
 
@@ -4112,7 +4113,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
-    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png";
+    campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [end.html];
 
@@ -4142,14 +4143,14 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js)
     usmap_shapes, usmap_labels                  = build_usmap_shapes()
 
     if mode == "yuuki": ticket_header = [
-        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Yuuki.webp";',
-        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Yuuki.png";',
+        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp";',
+        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Logo-Yuuki.png";',
         'campaignTrail_temp.candidate_last_name     = "Yuuki";',
         'campaignTrail_temp.running_mate_last_name  = "CRC";',
     ]
     else: ticket_header = [
-        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Satsuki.webp";',
-        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Satsuki.png";',
+        'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp";',
+        'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Logo-Satsuki.png";',
         'campaignTrail_temp.candidate_last_name     = "Satsuki";',
         'campaignTrail_temp.running_mate_last_name  = "Functional Groups";',
     ]
@@ -4177,6 +4178,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js)
         SHARED_UI_JS.strip(), "", cyoa_js.strip()
     ]
 
+    os.makedirs(os.path.dirname(out_path), exist_ok = True)
     with open(out_path, "w", encoding = "utf-8") as f: f.write("\n".join(chunks))
 
 def main():
@@ -4255,9 +4257,8 @@ def main():
         "Q23",
     ]
 
-    write_code2(os.path.join(TEXT_DIR, "Code2_Yuuki.txt"),  "yuuki",    y_bank, yuuki_default,      endings, glossary, YUUKI_CYOA_JS)
-    write_code2(os.path.join(TEXT_DIR, "Code2_Satsuki.txt"), "satsuki", s_bank, satsuki_default,    endings, glossary, SATSUKI_CYOA_JS)
-
+    write_code2(os.path.join(SCRIPT_DIR, "Code2-Yuuki.js"),     "yuuki",    y_bank, yuuki_default,      endings, glossary, YUUKI_CYOA_JS)
+    write_code2(os.path.join(SCRIPT_DIR, "Code2-Satsuki.js"),   "satsuki",  s_bank, satsuki_default,    endings, glossary, SATSUKI_CYOA_JS)
 
     assert "Common:"            not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Common:"
     assert "Lone Independent:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Lone Independent:"
@@ -4265,7 +4266,8 @@ def main():
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt_two_ind"],   "Q18BD two_ind still has Two Independents:"
 
     print(f"Parsed {len(glossary)} glossary entries and {len(endings)} endings")
-    print(f"Yuuki   : {len(y_bank)} questions, Text/Code2_Yuuki.txt")
-    print(f"Satsuki : {len(s_bank)} questions, Text/Code2_Satsuki.txt")
+    print(f"Yuuki   : {len(y_bank)} questions, Script/Code2-Yuuki.js")
+    print(f"Satsuki : {len(s_bank)} questions, Script/Code2-Satsuki.js")
+
 
 if __name__ == "__main__": main()

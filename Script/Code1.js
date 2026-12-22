@@ -28,12 +28,12 @@ campaignTrail_temp.election_json = [{
         "year"                          : 2016,
         "display_year"                  : "2010TK",
         "summary"                       : "The 2010 Takafuji Academy Student Council Presidential Election pits entrenched political machines against administrative overhauls and grassroots revolts.\nThe winner holds executive authority over departmental allocations, club permits, vendor contracts, and student welfare policies for 6,000 students.\nWith the incumbent Security-led administration heavily compromised in the wake of the Oosawa Scandal, the race has blown wide open:\n<ul>\n<li><strong>Oojima Yuuki</strong> must clear the 10% Primary threshold if he wants a chance to save the CRC while surviving the fierce oligopoly of the Big Three.</li>\n<li><strong>Shinonome Satsuki</strong> must maintain fiscal authority while carefully softening her cold, technocratic image to avoid alienating moderate voters.</li>\n<li><strong>Tatsumi Moheiji</strong> must leverage General Affairs' sprawling ground game and populist appeal to rally students against club reforms and close the polling gap to Satsuki.</li>\n</ul>",
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "winning_electoral_vote_number" : 3001,
-        "advisor_url"                   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Advisor.png",
+        "advisor_url"                   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Advisor.png",
         "recommended_reading"           : "<p><a href=\"https://vndb.org/v4028\" target=\"_blank\" rel=\"noopener noreferrer\">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) — Visual Novel</a></p>",
         "has_visits"                    : 1,
-        "no_electoral_majority_image"   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Election.png"
+        "no_electoral_majority_image"   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png"
     }
 }]
 
@@ -97,7 +97,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#d4882a",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Yuuki.webp",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -119,7 +119,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#326496",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Satsuki.webp",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -141,7 +141,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#c83232",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Moheiji.webp",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Moheiji.webp",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -207,7 +207,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#d4882a",
         "secondary_color_hex"           : null,
         "is_active"                     : 0,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Yuuki.png",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Logo-Yuuki.png",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -229,7 +229,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#326496",
         "secondary_color_hex"           : null,
         "is_active"                     : 0,
-        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Logo-Satsuki.png",
+        "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Logo-Satsuki.png",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -313,8 +313,8 @@ jet_data = {
     "windowColor"           : "#006464",
     "containerColor"        : "#003838",
     "innerWindowColor"      : "#ffffff",
-    "bannerImageUrl"        : "https://file.garden/agPr6wzKlhVH5W33/TCT/Banner.png",
-    "backgroundImageUrl"    : "https://file.garden/agPr6wzKlhVH5W33/TCT/Background.png",
+    "bannerImageUrl"        : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Banner.png",
+    "backgroundImageUrl"    : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Background.png",
     "endingTextColor"       : "#FFFFFF",
     "customQuote"           : "\"It's Oo-JI-ma, not Ooshima!\"—Ooshima Yuuki, whenever people mispronounce his name",
     "gameTitle"             : "Takafuji Campaign Trail"
@@ -387,7 +387,7 @@ document.body.background = jet_data.backgroundImageUrl;
 
 body {
     background-color        : var(--tk-teal-deepest)                                            !important;
-    background-image        : url("https://file.garden/agPr6wzKlhVH5W33/TCT/Background.png")    !important;
+    background-image        : url("https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Background.png")    !important;
     background-position     : center                                                            !important;
     background-size         : cover                                                             !important;
     background-attachment   : fixed                                                             !important;
