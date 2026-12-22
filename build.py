@@ -39,39 +39,46 @@ ISSUES = [
 
 ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
 
-# PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, (SVG Path D, (Label CX, Label CY))
+# PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, (Label Col, Label Row)
 PRECINCTS = [
-    # Sports Group
-    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, ("M84,24 L188,24 A58,58 0 0 1 188,140 L84,140 A58,58 0 0 1 84,24 Z",                                                              (136,  82))),
-    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, ("M42,148 L230,148 Q244,148 244,162 L244,218 L218,244 L36,244 Q26,244 26,234 L26,164 Q26,148 42,148 Z",                         (132, 198))),
+    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, (13.5,  8.5)),
+    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, ( 9.0, 11.5)),
+    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (16.2, 11.4)),
+    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, ( 9.5,  6.5)),
+    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 1.5,  2.5)),
+    (106, "CA", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 5.2,  2.4)),
+    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (16.5,  5.5)),
+    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (18.2,  8.4)),
+    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (11.2,  2.4)),
+    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (18.5,  1.8)),
+    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (22.0, 10.5)),
+    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (19.0, 14.6)),
+    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, ( 6.5,  8.5)),
+    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 3.5,  7.5)),
+    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, ( 9.0, 15.0)),
+    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, ( 3.5, 13.5)),
+    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, ( 1.0,  9.0)),
+    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (22.2,  4.2)),
+]
 
-    # Club Group
-    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ("M36,274 L108,274 Q116,274 116,282 L116,418 Q116,426 124,426 L236,426 Q244,426 244,434 L244,518 L226,536 L44,536 L26,518 L26,284 Q26,274 36,274 Z", (134, 482))),
-    (106, "CA", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ("M132,274 L228,274 L244,290 L244,410 Q244,418 236,418 L132,418 Q124,418 124,410 L124,282 Q124,274 132,274 Z",                  (184, 348))),
-
-    # Academic Group
-    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ("M290,24 L414,24 L394,132 L272,148 L272,42 Z",                                                                                  (336,  84))),
-    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, ("M422,24 L560,24 L580,132 L402,132 Z",                                                                                          (491,  80))),
-    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, ("M568,24 L692,24 L710,42 L710,148 L588,132 Z",                                                                                  (646,  84))),
-
-    # Central Core
-    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, ("M378,162 L556,162 L572,178 L572,276 L544,296 L406,296 L378,276 L378,178 Z",                                                    (475, 228))),
-    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, ("M582,174 L696,174 Q710,174 710,188 L710,296 L582,296 L582,174 Z",                                                              (646, 236))),
-    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ("M406,304 L544,304 L556,320 L556,386 L538,402 L412,402 L394,386 L394,320 Z",                                                    (475, 354))),
-    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, ("M566,304 L710,304 L710,388 L694,402 L566,402 L566,304 Z",                                                                      (638, 354))),
-
-    # Commercial and Transit
-    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, ("M286,430 L446,430 L422,536 L286,536 L272,522 L272,444 Z",                                                                      (352, 484))),
-    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, ("M456,430 L692,430 L710,448 L710,518 L692,536 L432,536 Z",                                                                      (574, 484))),
-
-    # Big Three
-    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, ("M754,24 L832,24 L848,40 L848,150 L832,166 L754,166 L738,144 L738,46 Z",                                                        (793,  95))),
-    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, ("M286,174 L354,174 L366,192 L366,384 L354,402 L286,402 L272,384 L272,192 Z",                                                    (319, 288))),
-    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, ("M748,194 L838,194 L848,208 L848,342 L838,356 L748,356 L738,342 L738,208 Z",                                                    (793, 275))),
-    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, ("M754,384 L832,384 L848,400 L848,520 L832,536 L754,536 L738,514 L738,406 Z",                                                    (793, 460))),
-
-    # Residential
-    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, ("M884,36 L932,36 Q944,36 944,48 L944,512 Q944,524 932,524 L884,524 Q872,524 872,512 L872,418 L886,402 L886,318 L872,302 L872,258 L886,242 L886,158 L872,142 L872,48 Q872,36 884,36 Z", (910, 280))),
+# 24-by-16 interlocking campus partition
+CAMPUS_GRID = [
+    "AH AH AH CA CA CA CA AF AF AF AF AF AF AF AF AF GY GY GY GY GY DM DM DM".split(),
+    "AH AH AH CA CA CA CA AF AF AF AF AF AF AF AF AF GY GY GY GY GY DM DM DM".split(),
+    "AH AH AH CA CA CA CA AF AF AF AF AF AF AF AF AF GY GY GY GY GY DM DM DM".split(),
+    "AH AH AH AH CA CA CA AF AF AF AF AF AF AF AF AF GY GY GY MH DM DM DM DM".split(),
+    "AH AH AH AH CA CA CA AF AF AF AF AF AF MH MH MH MH MH MH MH DM DM DM DM".split(),
+    "MS MS AH AH AH LB LB LB LB LB LB LB LB MH MH MH MH MH MH MH DM DM DM DM".split(),
+    "MS MS AS AS AS LB LB LB LB LB LB LB LB MH MH MH MH MH MH MH DM DM DM DM".split(),
+    "MS MS AS AS AS SC SC SC LB LB LB Y1 Y1 Y1 Y1 Y1 CN CN CN CN CN TR TR TR".split(),
+    "MS MS AS AS AS SC SC SC Y1 Y1 Y1 Y1 Y1 Y1 Y1 Y1 CN CN CN CN CN TR TR TR".split(),
+    "MS MS SC SC SC SC SC SC Y1 Y1 Y1 Y1 Y1 Y1 Y1 Y1 CN CN CN CN TR TR TR TR".split(),
+    "MS MS SC SC SC Y2 Y2 Y2 Y2 Y2 Y2 Y2 Y2 Y3 Y3 Y3 Y3 Y3 Y3 Y3 TR TR TR TR".split(),
+    "MS MS TK TK TK Y2 Y2 Y2 Y2 Y2 Y2 Y2 Y2 Y3 Y3 Y3 Y3 Y3 Y3 Y3 TR TR TR TR".split(),
+    "MS MS TK TK TK Y2 Y2 Y2 Y2 Y2 Y2 Y2 Y2 Y3 Y3 Y3 Y3 Y3 Y3 GA GA TR TR TR".split(),
+    "TK TK TK TK TK FA FA Y2 Y2 Y2 Y2 FA FA Y3 Y3 Y3 GA GA GA GA GA GA GA GA".split(),
+    "TK TK TK TK TK FA FA FA FA FA FA FA FA GA GA GA GA GA GA GA GA GA GA GA".split(),
+    "TK TK TK TK TK FA FA FA FA FA FA FA FA GA GA GA GA GA GA GA GA GA GA GA".split(),
 ]
 
 assert sum(p[3] for p in PRECINCTS) == 6000, "[!] Precinct students must sum to 6,000"
@@ -90,22 +97,115 @@ RUNNING_MATE_ISSUES = {
     2003: (-0.50,  0.40,  0.60, -0.50, -0.10), # General Affairs
 }
 
+def grid_cells_to_inset_svg_path(cells, ox = 24, oy = 24, cw = 38, ch = 32, pad = 6, r = 4):
+    cell_set    = set(cells)
+    edges       = {}
+
+    for gx, gy in cell_set:
+        if (gx, gy - 1) not in cell_set: edges.setdefault((gx,      gy),        []).append((gx + 1, gy))
+        if (gx + 1, gy) not in cell_set: edges.setdefault((gx + 1,  gy),        []).append((gx + 1, gy + 1))
+        if (gx, gy + 1) not in cell_set: edges.setdefault((gx + 1,  gy + 1),    []).append((gx,     gy + 1))
+        if (gx - 1, gy) not in cell_set: edges.setdefault((gx,      gy + 1),    []).append((gx,     gy))
+
+    start   = min(edges.keys())
+    loop    = [start]
+    cur     = start
+    prev    = None
+
+    while True:
+        nxts = edges[cur]
+
+        if len(nxts) == 1: nxt = nxts[0]
+        else:
+            dx, dy  = (cur[0] - prev[0], cur[1] - prev[1]) if prev else (1, 0)
+            nxt     = sorted(nxts, key = lambda p: -((p[0] - cur[0]) * (-dy) + (p[1] - cur[1]) * dx))[0]
+
+        edges[cur].remove(nxt)
+        if nxt == start: break
+
+        loop.append(nxt)
+        prev, cur = cur, nxt
+
+    simp    = []
+    n       = len(loop)
+
+    for i in range(n):
+        p0, p1, p2 = loop[(i - 1) % n], loop[i], loop[(i + 1) % n]
+        if (p1[0] - p0[0]) * (p2[1] - p1[1]) != (p1[1] - p0[1]) * (p2[0] - p1[0]): simp.append(p1)
+
+    pts_px  = [(ox + gx * cw, oy + gy * ch) for gx, gy in simp]
+    m       = len(pts_px)
+    inset   = []
+
+    for i in range(m):
+        x0, y0      = pts_px[(i - 1) % m]
+        x1, y1      = pts_px[i]
+        x2, y2      = pts_px[(i + 1) % m]
+        dx1, dy1    = x1 - x0, y1 - y0
+        dx2, dy2    = x2 - x1, y2 - y1
+
+        nx1 = -1 if dy1 > 0 else (1     if dy1 < 0 else 0)
+        ny1 =  1 if dx1 > 0 else (-1    if dx1 < 0 else 0)
+        nx2 = -1 if dy2 > 0 else (1     if dy2 < 0 else 0)
+        ny2 =  1 if dx2 > 0 else (-1    if dx2 < 0 else 0)
+
+        inset.append((x1 + (nx1 + nx2) * pad, y1 + (ny1 + ny2) * pad))
+
+    cmds = []
+
+    for i in range(m):
+        x0, y0      = inset[(i - 1) % m]
+        x1, y1      = inset[i]
+        x2, y2      = inset[(i + 1) % m]
+        dx1, dy1    = x1 - x0, y1 - y0
+        dx2, dy2    = x2 - x1, y2 - y1
+        len1        = abs(dx1) + abs(dy1)
+        len2        = abs(dx2) + abs(dy2)
+        cr          = min(r, len1 // 2, len2 // 2)
+
+        ux1 = 1 if dx1 > 0 else (-1 if dx1 < 0 else 0)
+        uy1 = 1 if dy1 > 0 else (-1 if dy1 < 0 else 0)
+        ux2 = 1 if dx2 > 0 else (-1 if dx2 < 0 else 0)
+        uy2 = 1 if dy2 > 0 else (-1 if dy2 < 0 else 0)
+
+        sx, sy = x1 - ux1 * cr, y1 - uy1 * cr
+        ex, ey = x1 + ux2 * cr, y1 + uy2 * cr
+
+        if i == 0   : cmds.append(f"M{sx},{sy}")
+        else        : cmds.append(f"L{sx},{sy}")
+
+        cmds.append(f"Q{x1},{y1} {ex},{ey}")
+
+    cmds.append("Z")
+    return "".join(cmds)
+
 def build_usmap_shapes():
-    shapes  = {}
-    labels  = []
+    ox, oy, cw, ch, pad = 24, 24, 38, 32, 6
+    by_abbr             = {}
+
+    for gy, row in enumerate(CAMPUS_GRID):
+        assert len(row) == 24, f"[!] Row {gy} must have 24 columns"
+        for gx, abbr in enumerate(row): by_abbr.setdefault(abbr, []).append((gx, gy))
+
+    shapes = {}
+    labels = []
 
     for p in PRECINCTS:
         abbr, name, students    = p[1], p[2], p[3]
-        svg_d, (cx, cy)         = p[11]
-        shapes[abbr]            = svg_d
-        short_name              = name.replace(" (Boys' & Girls')", "").replace(" & ", " / ")
+        lcx, lcy                = p[11]
+        cells                   = by_abbr.get(abbr, [])
+
+        assert cells, f"[!] No grid cells assigned for {abbr}"
+
+        shapes[abbr]    = grid_cells_to_inset_svg_path(cells, ox = ox, oy = oy, cw = cw, ch = ch, pad = pad, r = 4)
+        short_name      = name.replace(" (Boys' & Girls')", "").replace(" & ", " / ")
 
         labels.append({
             "abbr"      : abbr,
             "name"      : short_name,
             "students"  : students,
-            "cx"        : cx,
-            "cy"        : cy,
+            "cx"        : round(ox + lcx * cw),
+            "cy"        : round(oy + lcy * ch),
         })
 
     return shapes, labels
@@ -2948,8 +3048,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         if (tickerEl) {
             if (takafujiHoveredAbbr && Array.isArray(ct.final_state_results)) {
-                const stObj = (ct.states_json || []).find(function (s) {return s.fields.abbr === takafujiHoveredAbbr});
-                const stRes = stObj ? ct.final_state_results.find(function (r) {return r.state === stObj.pk}) : null;
+                const stObj     = (ct.states_json || []).find(function (s) {return s.fields.abbr === takafujiHoveredAbbr});
+                const stRes     = stObj ? ct.final_state_results.find(function (r) {return r.state === stObj.pk}) : null;
+                const defHex    = ((ct.global_parameter_json && ct.global_parameter_json[0] && ct.global_parameter_json[0].fields && ct.global_parameter_json[0].fields.default_map_color_hex) || "#C9C9C9").toLowerCase();
+                const curStyle  = mapCont._takafujiMapOpts && mapCont._takafujiMapOpts.stateSpecificStyles && mapCont._takafujiMapOpts.stateSpecificStyles[takafujiHoveredAbbr];
+                const isCalled  = Boolean(curStyle && curStyle.fill && String(curStyle.fill).toLowerCase() !== defHex);
+
+                if (stObj && !isCalled) {
+                    tickerEl.innerHTML = '<span><strong>' + stObj.fields.name + '</strong>: Returns not yet available</span><span>' + stObj.fields.popular_votes + ' students</span>';
+                    return;
+                }
 
                 if (stObj && stRes && Array.isArray(stRes.result)) {
                     const stTotal = stRes.result.reduce(function (a, b) {return a + (Number(b.votes) || 0)}, 0);
@@ -2962,7 +3070,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         return ln + " " + sp + "%";
                     }).join("  ·  ");
 
-                    tickerEl.innerHTML = '<span><strong>' + stObj.fields.name + '</strong> — ' + top3 + '</span><span>' + stObj.fields.popular_votes + ' students</span>';
+                    tickerEl.innerHTML = '<span><strong>' + stObj.fields.name + '</strong>: ' + top3 + '</span><span>' + stObj.fields.popular_votes + ' students</span>';
                     return;
                 }
             }
