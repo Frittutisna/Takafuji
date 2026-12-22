@@ -1495,25 +1495,75 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     justify-content : center        !important;
 }
 
-#question_form input[type="radio"].cheat-hint-applied {
-    appearance          : auto          !important;
-    -webkit-appearance  : auto          !important;
-    width               : auto          !important;
-    height              : auto          !important;
-    background-color    : transparent   !important;
-    border              : none          !important;
-    box-shadow          : none          !important;
-    border-radius       : 0             !important;
+#question_form input[type="radio"], #question_form input[type="radio"].cheat-hint-applied {
+    appearance          : none !important;
+    -webkit-appearance  : none !important;
+    width               : 16px !important;
+    height              : 16px !important;
+    min-width           : 16px !important;
+    min-height          : 16px !important;
+    border-radius       : 50% !important;
+    background-color    : #ffffff !important;
+    border              : 2px solid var(--tk-border, #5f9696) !important;
+    box-shadow          : none !important;
+    margin              : 5px 6px 0 2px !important;
+    padding             : 0 !important;
+    display             : inline-flex !important;
+    align-items         : center !important;
+    justify-content     : center !important;
+    cursor              : pointer !important;
+    box-sizing          : border-box !important;
+    transition          : border-color 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease !important;
 }
+
+#question_form input[type="radio"]::before, #question_form input[type="radio"].cheat-hint-applied::before {
+    content             : ""                                                !important;
+    width               : 8px                                               !important;
+    height              : 8px                                               !important;
+    border-radius       : 50%                                               !important;
+    background-color    : transparent                                       !important;
+    transition          : background-color 0.14s ease, transform 0.14s ease !important;
+}
+
+#question_form input[type="radio"]:hover, #question_form input[type="radio"].cheat-hint-applied:hover {
+    border-color        : var(--tk-teal-base, #006464) !important;
+    background-color    : #eef7f7 !important;
+}
+
+#question_form input[type="radio"]:checked, #question_form input[type="radio"].cheat-hint-applied:checked {
+    border-color        : var(--tk-teal-base, #006464) !important;
+    background-color    : #ffffff !important;
+}
+
+#question_form input[type="radio"]:checked::before,
+#question_form input[type="radio"].cheat-hint-applied:checked::before {background-color: var(--tk-teal-base, #006464) !important}
+
+#question_form input[type="radio"].takafuji-answer-hint {
+    border-color        : var(--tk-hint-color)          !important;
+    background-color    : var(--tk-hint-bg)             !important;
+    box-shadow          : 0 0 0 2px var(--tk-hint-ring) !important;
+}
+
+#question_form input[type="radio"].takafuji-answer-hint:hover {
+    border-color        : var(--tk-hint-color)      !important;
+    background-color    : var(--tk-hint-bg-hover)   !important;
+}
+
+#question_form input[type="radio"].takafuji-answer-hint:checked {
+    border-color        : var(--tk-hint-color) !important;
+    background-color    : #ffffff !important;
+    box-shadow          : 0 0 0 2px var(--tk-hint-ring) !important;
+}
+
+#question_form input[type="radio"].takafuji-answer-hint:checked::before {background-color: var(--tk-hint-color) !important}
 
 #question_form label.takafuji-answer-hint {
-    border-left         : 3px solid var(--tk-hint-color, transparent)   !important;
-    padding-left        : 8px                                           !important;
-    background-color    : var(--tk-hint-bg, transparent)                !important;
+    background-color    : var(--tk-hint-bg)     !important;
+    border-bottom-color : var(--tk-hint-ring)   !important;
 }
 
-#question_form label.takafuji-answer-hint:hover                         {background-color: var(--tk-hint-bg-hover,  #eef7f7) !important}
-#question_form input[type="radio"]:checked + label.takafuji-answer-hint {background-color: var(--tk-hint-bg-active, #dff0f0) !important}
+#question_form label.takafuji-answer-hint:hover                         {background-color: var(--tk-hint-bg-hover)  !important}
+#question_form input[type="radio"]:checked + label.takafuji-answer-hint {background-color: var(--tk-hint-bg-active) !important}
 
 #question_form .vs-inline {
     background      : #e6f4f4 !important;
@@ -2025,21 +2075,33 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                             touched                 = true;
 
                             const cmd   = raw.slice(2).trim();
-                            const m     = cmd.match(/^answerhints\s+(on|off)\b/i);
+                            const mh    = cmd.match(/^answerhints\s+(on|off)\b/i);
+                            const ms    = cmd.match(/^sortanswers\s+(on|off)\b/i);
 
-                            if (m) {
-                                takafujiAnswerHintsEnabled = m[1].toLowerCase() === "on";
-                                renderTakafujiAnswerHints();
+                            if (mh) {
+                                takafujiAnswerHintsEnabled = mh[1].toLowerCase() === "on";
+                                applyTakafujiQuestionCheats();
+                            } else if (ms) {
+                                takafujiSortAnswersEnabled = ms[1].toLowerCase() === "on";
+                                applyTakafujiQuestionCheats();
                             } else if (/^reset\b/i.test(cmd)) {
                                 takafujiAnswerHintsEnabled = false;
-                                renderTakafujiAnswerHints();
+                                takafujiSortAnswersEnabled = false;
+
+                                applyTakafujiQuestionCheats();
                             }
                         } else if (/Turned answer hints on/i.test(raw)) {
                             takafujiAnswerHintsEnabled = true;
-                            renderTakafujiAnswerHints();
+                            applyTakafujiQuestionCheats();
                         } else if (/Turned answer hints off/i.test(raw)) {
                             takafujiAnswerHintsEnabled = false;
-                            renderTakafujiAnswerHints();
+                            applyTakafujiQuestionCheats();
+                        } else if (/Turned on answer sorting/i.test(raw)) {
+                            takafujiSortAnswersEnabled = true;
+                            applyTakafujiQuestionCheats();
+                        } else if (/Turned off answer sorting/i.test(raw)) {
+                            takafujiSortAnswersEnabled = false;
+                            applyTakafujiQuestionCheats();
                         }
                     }
                 }
@@ -2061,7 +2123,9 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         };
     }
 
-    let takafujiAnswerHintsEnabled = false;
+    let takafujiAnswerHintsEnabled  = false;
+    let takafujiSortAnswersEnabled  = false;
+    let takafujiCheatsMutating      = false;
 
     function lerpHintRgb(n) {
         const clamped = Math.max(0, Math.min(1, n));
@@ -2143,94 +2207,176 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         return score;
     }
 
-    function renderTakafujiAnswerHints() {
-        const inputs = document.querySelectorAll("#question_form input[name='game_answers']");
+    function getAnswerLabel(inp) {
+        if (inp.nextElementSibling && inp.nextElementSibling.tagName === "LABEL") return inp.nextElementSibling;
+        return inp.id ? document.querySelector('#question_form label[for="' + CSS.escape(inp.id) + '"]') : null;
+    }
+
+    function applyTakafujiQuestionCheats() {
+        const form = document.querySelector("#question_form form");
+        if (!form) return;
+
+        const inputs = Array.from(form.querySelectorAll("input[name='game_answers']"));
         if (!inputs.length) return;
 
-        if (!takafujiAnswerHintsEnabled) {
-            inputs.forEach(function (inp) {
-                const label = inp.nextElementSibling && inp.nextElementSibling.tagName === "LABEL" ? inp.nextElementSibling : document.querySelector('#question_form label[for="' + CSS.escape(inp.id) + '"]');
-                if (!label) return;
+        takafujiCheatsMutating = true;
 
-                label.classList.remove("takafuji-answer-hint");
+        try {
+            const items = inputs.map(function (inp, idx) {
+                if (inp.dataset.takafujiOrigIdx === undefined) inp.dataset.takafujiOrigIdx = String(idx);
 
-                label.style.removeProperty("--tk-hint-color");
-                label.style.removeProperty("--tk-hint-bg");
-                label.style.removeProperty("--tk-hint-bg-hover");
-                label.style.removeProperty("--tk-hint-bg-active");
+                const label = getAnswerLabel(inp);
+                const br    = label && label.nextElementSibling && label.nextElementSibling.tagName === "BR" ? label.nextElementSibling : null;
+                const aPk   = Number(inp.value);
 
-                label.removeAttribute("title");
+                return {
+                    inp     : inp,
+                    label   : label,
+                    br      : br,
+                    aPk     : aPk,
+                    origIdx : Number(inp.dataset.takafujiOrigIdx),
+                    score   : scoreAnswerLive(aPk),
+                };
             });
 
-            return;
-        }
-
-        const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
-        const candId    = ct ? ct.candidate_id : null;
-        const entries   = [];
-        let minScore    = Infinity;
-        let maxScore    = -Infinity;
-
-        inputs.forEach(function (inp) {
-            const aPk   = Number(inp.value);
-            const s     = scoreAnswerLive(aPk);
-
-            if (s < minScore) minScore = s;
-            if (s > maxScore) maxScore = s;
-
-            const label = inp.nextElementSibling && inp.nextElementSibling.tagName === "LABEL" ? inp.nextElementSibling : document.querySelector('#question_form label[for="' + CSS.escape(inp.id) + '"]');
-            entries.push({aPk: aPk, score: s, label: label});
-        });
-
-        const range = maxScore - minScore;
-
-        entries.forEach(function (entry) {
-            if (!entry.label) return;
-
-            const norm      = range > 1e-6 ? (entry.score - minScore) / range : 0.5;
-            const rgb       = lerpHintRgb(norm);
-            const rgbStr    = rgb[0] + ", " + rgb[1] + ", " + rgb[2];
-
-            entry.label.classList.add("takafuji-answer-hint");
-
-            entry.label.style.setProperty("--tk-hint-color",        "rgb    (" + rgbStr + ")");
-            entry.label.style.setProperty("--tk-hint-bg",           "rgba   (" + rgbStr + ", 0.10)");
-            entry.label.style.setProperty("--tk-hint-bg-hover",     "rgba   (" + rgbStr + ", 0.17)");
-            entry.label.style.setProperty("--tk-hint-bg-active",    "rgba   (" + rgbStr + ", 0.22)");
-
-            if (ct) {
-                const fbObj     = (ct.answer_feedback_json || []).find(function (f) {return Number(f.fields.answer) === entry.aPk && (!f.fields.candidate || f.fields.candidate == candId)});
-                const tipParts  = [];
-
-                if (fbObj && fbObj.fields.answer_feedback) tipParts.push("Feedback: " + fbObj.fields.answer_feedback);
-
-                (ct.answer_score_issue_json || []).forEach(function (iss) {
-                    if (Number(iss.fields.answer) !== entry.aPk) return;
-
-                    const issObj    = (ct.issues_json || []).find(function (x) {return x.pk === iss.fields.issue});
-                    const issName   = issObj ? issObj.fields.name : ("Issue #" + iss.fields.issue);
-
-                    tipParts.push(issName + ": score " + iss.fields.issue_score + ", importance " + iss.fields.issue_importance);
+            if (takafujiSortAnswersEnabled) {
+                const sorted = items.slice().sort(function (a, b) {
+                    if (Math.abs(b.score - a.score) > 1e-6) return b.score - a.score;
+                    return a.origIdx - b.origIdx;
                 });
 
-                if (tipParts.length) entry.label.title = tipParts.join("\n");
+                let needsReorder = false;
+
+                for (let i = 0; i < sorted.length; i++) {
+                    if (sorted[i].inp !== inputs[i]) {
+                        needsReorder = true;
+                        break;
+                    }
+                }
+
+                if (needsReorder) {
+                    const checkedInp = form.querySelector("input[name='game_answers']:checked");
+
+                    sorted.forEach(function (it) {
+                        form.appendChild(it.inp);
+
+                        if (it.label)   form.appendChild(it.label);
+                        if (it.br)      form.appendChild(it.br);
+                    });
+
+                    if (checkedInp) checkedInp.checked = true;
+                }
+            } else {
+                const restored = items.slice().sort(function (a, b) {return a.origIdx - b.origIdx});
+                let needsRestore = false;
+
+                for (let i = 0; i < restored.length; i++) {
+                    if (restored[i].inp !== inputs[i]) {
+                        needsRestore = true;
+                        break;
+                    }
+                }
+
+                if (needsRestore) {
+                    const checkedInp = form.querySelector("input[name='game_answers']:checked");
+
+                    restored.forEach(function (it) {
+                        form.appendChild(it.inp);
+
+                        if (it.label)   form.appendChild(it.label);
+                        if (it.br)      form.appendChild(it.br);
+                    });
+
+                    if (checkedInp) checkedInp.checked = true;
+                }
             }
-        });
+
+            if (!takafujiAnswerHintsEnabled) {
+                items.forEach(function (it) {
+                    [it.inp, it.label].forEach(function (el) {
+                        if (!el) return;
+                        el.classList.remove("takafuji-answer-hint");
+
+                        el.style.removeProperty("--tk-hint-color");
+                        el.style.removeProperty("--tk-hint-ring");
+                        el.style.removeProperty("--tk-hint-bg");
+                        el.style.removeProperty("--tk-hint-bg-hover");
+                        el.style.removeProperty("--tk-hint-bg-active");
+                    });
+
+                    if (it.label) it.label.removeAttribute("title");
+                });
+
+                return;
+            }
+
+            const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+            const candId    = ct ? ct.candidate_id : null;
+            let minScore    = Infinity;
+            let maxScore    = -Infinity;
+
+            items.forEach(function (it) {
+                if (it.score < minScore) minScore = it.score;
+                if (it.score > maxScore) maxScore = it.score;
+            });
+
+            const range = maxScore - minScore;
+
+            items.forEach(function (it) {
+                const norm      = range > 1e-6 ? (it.score - minScore) / range : 0.5;
+                const rgb       = lerpHintRgb(norm);
+                const rgbStr    = rgb[0] + ", " + rgb[1] + ", " + rgb[2];
+                const solid     = "rgb(" + rgbStr + ")";
+                const ring      = "rgba(" + rgbStr + ", 0.24)";
+                const bg        = "rgba(" + rgbStr + ", 0.11)";
+                const bgHover   = "rgba(" + rgbStr + ", 0.18)";
+                const bgActive  = "rgba(" + rgbStr + ", 0.24)";
+
+                [it.inp, it.label].forEach(function (el) {
+                    if (!el) return;
+                    el.classList.add("takafuji-answer-hint");
+
+                    el.style.setProperty("--tk-hint-color",     solid);
+                    el.style.setProperty("--tk-hint-ring",      ring);
+                    el.style.setProperty("--tk-hint-bg",        bg);
+                    el.style.setProperty("--tk-hint-bg-hover",  bgHover);
+                    el.style.setProperty("--tk-hint-bg-active", bgActive);
+                });
+
+                if (ct && it.label) {
+                    const fbObj     = (ct.answer_feedback_json || []).find(function (f) {return Number(f.fields.answer) === it.aPk && (!f.fields.candidate || f.fields.candidate == candId)});
+                    const tipParts  = [];
+
+                    if (fbObj && fbObj.fields.answer_feedback) tipParts.push("Feedback: " + fbObj.fields.answer_feedback);
+
+                    (ct.answer_score_issue_json || []).forEach(function (iss) {
+                        if (Number(iss.fields.answer) !== it.aPk) return;
+
+                        const issObj    = (ct.issues_json || []).find(function (x) {return x.pk === iss.fields.issue});
+                        const issName   = issObj ? issObj.fields.name : ("Issue #" + iss.fields.issue);
+
+                        tipParts.push(issName + ": score " + iss.fields.issue_score + ", importance " + iss.fields.issue_importance);
+                    });
+
+                    if (tipParts.length) it.label.title = tipParts.join("\n");
+                }
+            });
+        } finally {takafujiCheatsMutating = false}
     }
 
     if (typeof MutationObserver !== "undefined") {
         const gw = document.getElementById("game_window");
 
         if (gw) {
-            let hintRaf = false;
+            let cheatRaf = false;
 
             new MutationObserver(function () {
-                if (!takafujiAnswerHintsEnabled || hintRaf) return;
-                hintRaf = true;
+                if (takafujiCheatsMutating || (!takafujiAnswerHintsEnabled && !takafujiSortAnswersEnabled) || cheatRaf) return;
+                cheatRaf = true;
 
                 requestAnimationFrame(function () {
-                    hintRaf = false;
-                    renderTakafujiAnswerHints();
+                    cheatRaf = false;
+                    applyTakafujiQuestionCheats();
                 });
             }).observe(gw, {childList: true, subtree: true});
         }
