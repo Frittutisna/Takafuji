@@ -775,7 +775,8 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 #customAlertOkBtn, #customConfirmOkBtn, #saveEditModBtn,
 #variableChangesButton  [aria-pressed="true"],
 #takafujiCheatToggle    [aria-pressed="true"],
-#mobileModeButton       [aria-pressed="true"] {
+#mobileModeButton       [aria-pressed="true"],
+#game_window button     [aria-pressed="true"] {
     background      : linear-gradient(to bottom, #007777 0%, #005757 100%) !important;
     border-color    : #003e3e !important;
     color           : #ffffff !important;
@@ -788,7 +789,8 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 #customAlertOkBtn:hover, #customConfirmOkBtn:hover, #saveEditModBtn:hover,
 #variableChangesButton[aria-pressed="true"]:hover,
 #takafujiCheatToggle[aria-pressed="true"]:hover,
-#mobileModeButton[aria-pressed="true"]:hover {
+#mobileModeButton[aria-pressed="true"]:hover,
+#game_window button[aria-pressed="true"]:hover {
     background      : linear-gradient(to bottom, #008888 0%, #006464 100%) !important;
     border-color    : #004747 !important;
     color           : #ffffff !important;

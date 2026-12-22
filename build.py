@@ -39,26 +39,39 @@ ISSUES = [
 
 ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
 
-# PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, Map Coordinates
+# PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, (SVG Path D, (Label CX, Label CY))
 PRECINCTS = [
-    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ( 62,  25, 152,  60)),
-    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, (252,  25, 152,  60)),
-    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (442,  25, 152,  60)),
-    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, (632,  25,  76, 330)),
-    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 62, 115, 152,  60)),
-    (106, "CA", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 62, 295, 152,  60)),
-    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (252, 115, 152, 240)),
-    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (442, 205, 152,  60)),
-    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, ( 62, 385, 342,  60)),
-    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (442, 295, 152,  60)),
-    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (442, 385, 152,  60)),
-    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (442, 475, 152,  60)),
-    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, (632, 385,  76, 150)),
-    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 62, 475, 152,  60)),
-    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, (252, 475, 152,  60)),
-    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, (442, 115, 152,  60)),
-    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, (746, 475, 152,  60)),
-    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (746,  25, 152, 420)),
+    # Sports Group
+    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, ("M84,24 L188,24 A58,58 0 0 1 188,140 L84,140 A58,58 0 0 1 84,24 Z",                                                              (136,  82))),
+    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, ("M42,148 L230,148 Q244,148 244,162 L244,218 L218,244 L36,244 Q26,244 26,234 L26,164 Q26,148 42,148 Z",                         (132, 198))),
+
+    # Club Group
+    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ("M36,274 L108,274 Q116,274 116,282 L116,418 Q116,426 124,426 L236,426 Q244,426 244,434 L244,518 L226,536 L44,536 L26,518 L26,284 Q26,274 36,274 Z", (134, 482))),
+    (106, "CA", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ("M132,274 L228,274 L244,290 L244,410 Q244,418 236,418 L132,418 Q124,418 124,410 L124,282 Q124,274 132,274 Z",                  (184, 348))),
+
+    # Academic Group
+    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, ("M290,24 L414,24 L394,132 L272,148 L272,42 Z",                                                                                  (336,  84))),
+    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, ("M422,24 L560,24 L580,132 L402,132 Z",                                                                                          (491,  80))),
+    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, ("M568,24 L692,24 L710,42 L710,148 L588,132 Z",                                                                                  (646,  84))),
+
+    # Central Core
+    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, ("M378,162 L556,162 L572,178 L572,276 L544,296 L406,296 L378,276 L378,178 Z",                                                    (475, 228))),
+    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, ("M582,174 L696,174 Q710,174 710,188 L710,296 L582,296 L582,174 Z",                                                              (646, 236))),
+    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ("M406,304 L544,304 L556,320 L556,386 L538,402 L412,402 L394,386 L394,320 Z",                                                    (475, 354))),
+    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, ("M566,304 L710,304 L710,388 L694,402 L566,402 L566,304 Z",                                                                      (638, 354))),
+
+    # Commercial and Transit
+    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, ("M286,430 L446,430 L422,536 L286,536 L272,522 L272,444 Z",                                                                      (352, 484))),
+    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, ("M456,430 L692,430 L710,448 L710,518 L692,536 L432,536 Z",                                                                      (574, 484))),
+
+    # Big Three
+    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, ("M754,24 L832,24 L848,40 L848,150 L832,166 L754,166 L738,144 L738,46 Z",                                                        (793,  95))),
+    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, ("M286,174 L354,174 L366,192 L366,384 L354,402 L286,402 L272,384 L272,192 Z",                                                    (319, 288))),
+    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, ("M748,194 L838,194 L848,208 L848,342 L838,356 L748,356 L738,342 L738,208 Z",                                                    (793, 275))),
+    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, ("M754,384 L832,384 L848,400 L848,520 L832,536 L754,536 L738,514 L738,406 Z",                                                    (793, 460))),
+
+    # Residential
+    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, ("M884,36 L932,36 Q944,36 944,48 L944,512 Q944,524 932,524 L884,524 Q872,524 872,512 L872,418 L886,402 L886,318 L872,302 L872,258 L886,242 L886,158 L872,142 L872,48 Q872,36 884,36 Z", (910, 280))),
 ]
 
 assert sum(p[3] for p in PRECINCTS) == 6000, "[!] Precinct students must sum to 6,000"
@@ -80,32 +93,19 @@ RUNNING_MATE_ISSUES = {
 def build_usmap_shapes():
     shapes  = {}
     labels  = []
-    r       = 3
 
     for p in PRECINCTS:
         abbr, name, students    = p[1], p[2], p[3]
-        x, y, w, h              = p[11]
-
-        shapes[abbr] = (
-            f"M{x+r},{y}"
-            f"L{x+w-r},{y}Q{x+w},{y} {x+w},{y+r}"
-            f"L{x+w},{y+h-r}Q{x+w},{y+h} {x+w-r},{y+h}"
-            f"L{x+r},{y+h}Q{x},{y+h} {x},{y+h-r}"
-            f"L{x},{y+r}Q{x},{y} {x+r},{y}Z"
-        )
-
-        short_name = name.replace(" (Boys' & Girls')", "").replace(" & ", " / ")
+        svg_d, (cx, cy)         = p[11]
+        shapes[abbr]            = svg_d
+        short_name              = name.replace(" (Boys' & Girls')", "").replace(" & ", " / ")
 
         labels.append({
             "abbr"      : abbr,
             "name"      : short_name,
             "students"  : students,
-            "x"         : x,
-            "y"         : y,
-            "w"         : w,
-            "h"         : h,
-            "cx"        : x + w // 2,
-            "cy"        : y + h // 2,
+            "cx"        : cx,
+            "cy"        : cy,
         })
 
     return shapes, labels
@@ -889,12 +889,271 @@ img#running_mate_pic {
     box-sizing          : border-box    !important;
 }
 
-#game_window:has(#final_result_button) #menu_container, #main_content_area.takafuji-election-night #menu_container                              {display            : none      !important}
-#game_window:has(#final_result_button) #main_content_area:has(#map_container), #main_content_area.takafuji-election-night:has(#map_container)   {justify-content    : center    !important}
+#game_window:has(#final_result_button) #menu_container, #main_content_area.takafuji-election-night #menu_container {display: none !important}
+
+#game_window:has(#final_result_button) #main_content_area:has(#map_container), #main_content_area.takafuji-election-night:has(#map_container) {
+    flex-direction  : column        !important;
+    align-items     : stretch       !important;
+    justify-content : flex-start    !important;
+    gap             : 4px           !important;
+}
 
 #game_window:has(#final_result_button) #map_container, #main_content_area.takafuji-election-night #map_container {
-    margin  : 0 auto    !important;
-    flex    : 0 1 82%   !important;
+    margin      : 0         !important;
+    width       : 100%      !important;
+    max-width   : 100%      !important;
+    flex        : 0 0 auto  !important;
+}
+
+#map_footer:empty {display: none !important}
+
+@keyframes tkLivePulse {
+    0%, 100%    {opacity: 1}
+    50%         {opacity: 0.35}
+}
+
+@keyframes tkStampPop {
+    0% {
+        opacity     : 0;
+        transform   : scale(1.35);
+    }
+
+    100% {
+        opacity     : 1;
+        transform   : scale(1);
+    }
+}
+
+#takafuji_tv_broadcast {
+    width           : 100%;
+    box-sizing      : border-box;
+    background      : linear-gradient(180deg, rgba(0, 32, 36, 0.96) 0%, rgba(0, 20, 24, 0.98) 100%);
+    border          : 1.5px solid rgba(110, 195, 195, 0.36);
+    border-top      : 3px solid #006464;
+    border-radius   : 7px;
+    box-shadow      : 0 8px 22px rgba(0, 0, 0, 0.42);
+    color           : #f2fafa;
+    overflow        : hidden;
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    text-align      : left;
+}
+
+.tk-tv-head {
+    display         : flex;
+    align-items     : center;
+    justify-content : space-between;
+    gap             : 12px;
+    padding         : 7px 14px;
+    background      : linear-gradient(90deg, #004e52 0%, #00353a 60%, #00272b 100%);
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.tk-tv-brand {
+    display     : flex;
+    align-items : center;
+    gap         : 9px;
+}
+
+.tk-tv-live {
+    display         : inline-flex;
+    align-items     : center;
+    gap             : 5px;
+    background      : #c83232;
+    color           : #ffffff;
+    font-size       : 10.5px;
+    font-weight     : 700;
+    letter-spacing  : 0.9px;
+    padding         : 2px 7px;
+    border-radius   : 3px;
+}
+
+.tk-tv-live-dot {
+    width           : 6px;
+    height          : 6px;
+    border-radius   : 50%;
+    background      : #ffffff;
+    animation       : tkLivePulse 1.3s ease-in-out infinite;
+}
+
+.tk-tv-title {
+    font-size       : 14.5px;
+    font-weight     : 700;
+    letter-spacing  : 0.4px;
+    color           : #ffffff;
+}
+
+.tk-tv-meta {
+    display                 : flex;
+    align-items             : center;
+    gap                     : 10px;
+    font-size               : 12px;
+    color                   : #cbe8e8;
+    font-variant-numeric    : tabular-nums;
+}
+
+#takafuji_tv_broadcast #final_result_button {
+    height      : 24px      !important;
+    line-height : 20px      !important;
+    padding     : 0 11px    !important;
+    font-size   : 12px      !important;
+    margin      : 0         !important;
+}
+
+.tk-tv-prog-wrap {
+    width           : 92px;
+    height          : 6px;
+    background      : rgba(255, 255, 255, 0.14);
+    border-radius   : 99px;
+    overflow        : hidden;
+}
+
+.tk-tv-prog-fill {
+    height      : 100%;
+    width       : 0%;
+    background  : #006464;
+    transition  : width 0.45s ease;
+}
+
+.tk-tv-rows {
+    display         : flex;
+    flex-direction  : column;
+    padding         : 8px 14px 10px;
+    gap             : 7px;
+}
+
+.tk-tv-row {
+    display                 : grid;
+    grid-template-columns   : 36px 175px 1fr 96px;
+    align-items             : center;
+    gap                     : 10px;
+    padding                 : 4px 6px;
+    border-radius           : 5px;
+    background              : rgba(255, 255, 255, 0.035);
+    transition              : background-color 0.2s ease;
+}
+
+.tk-tv-row.is-leader {background: rgba(255, 255, 255, 0.075)}
+
+.tk-tv-avatar {
+    width           : 36px;
+    height          : 36px;
+    border-radius   : 5px;
+    border          : 2px solid #5f9696;
+    object-fit      : cover;
+    object-position : top center;
+    background      : #0c2628;
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    font-size       : 13px;
+    font-weight     : 700;
+    color           : #ffffff;
+    box-sizing      : border-box;
+    overflow        : hidden;
+}
+
+.tk-tv-avatar img {
+    width           : 100%;
+    height          : 100%;
+    object-fit      : cover;
+    object-position : top center;
+    display         : block;
+}
+
+.tk-tv-name-col {
+    display         : flex;
+    flex-direction  : column;
+    min-width       : 0;
+}
+
+.tk-tv-name-line {
+    display     : flex;
+    align-items : center;
+    gap         : 6px;
+}
+
+.tk-tv-name {
+    font-size       : 13.5px;
+    font-weight     : 700;
+    color           : #ffffff;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-tv-party {
+    font-size       : 11px;
+    color           : #9cc6c6;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-tv-stamp {
+    display         : none;
+    align-items     : center;
+    justify-content : center;
+    background      : #005757;
+    border          : 1px solid #4aa3a3;
+    color           : #ffffff;
+    font-size       : 10.5px;
+    font-weight     : 700;
+    letter-spacing  : 0.4px;
+    padding         : 1px 6px;
+    border-radius   : 3px;
+    line-height     : 1.25;
+    animation       : tkStampPop 0.25s ease-out forwards;
+}
+
+.tk-tv-stamp.is-called {display: inline-flex}
+
+.tk-tv-track {
+    position        : relative;
+    height          : 18px;
+    background      : rgba(255, 255, 255, 0.08);
+    border-radius   : 3px;
+    overflow        : hidden;
+}
+
+.tk-tv-bar {
+    height          : 100%;
+    width           : 0%;
+    border-radius   : 3px;
+    transition      : width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tk-tv-stats {
+    display                 : flex;
+    flex-direction          : column;
+    align-items             : flex-end;
+    font-variant-numeric    : tabular-nums;
+    line-height             : 1.18;
+}
+
+.tk-tv-pct {
+    font-size   : 15px;
+    font-weight : 700;
+    color       : #ffffff;
+}
+
+.tk-tv-votes {
+    font-size   : 11px;
+    color       : #9cc6c6;
+}
+
+.tk-tv-ticker {
+    display         : flex;
+    align-items     : center;
+    justify-content : space-between;
+    gap             : 10px;
+    padding         : 6px 14px;
+    background      : rgba(0, 14, 18, 0.72);
+    border-top      : 1px solid rgba(255, 255, 255, 0.1);
+    font-size       : 12px;
+    color           : #c6e6e6;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
 }
 
 #overall_result_container, #state_result_container, #overall_result, #state_result, #state_info, #state_result_data_summary {
@@ -1380,8 +1639,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 if (typeof cfg.mouseover === "function") {try {cfg.mouseover(ev, {name: abbr})} catch (e) {}}
                 takafujiHoveredAbbr = abbr;
 
-                syncHoverStateInfo      ();
-                syncEnginePopularVote   (abbr);
+                syncHoverStateInfo          ();
+                syncEnginePopularVote       (abbr);
+                syncElectionNightBroadcast  ();
             });
 
             path.addEventListener("mouseleave", function (ev) {
@@ -1394,18 +1654,19 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 if (typeof cfg.mouseout === "function") {try {cfg.mouseout(ev, {name: abbr})} catch (e) {}}
                 takafujiHoveredAbbr = null;
 
-                syncHoverStateInfo      ();
-                syncEnginePopularVote   (null);
+                syncHoverStateInfo          ();
+                syncEnginePopularVote       (null);
+                syncElectionNightBroadcast  ();
             });
 
             path.addEventListener("click", function (ev) {if (typeof cfg.click === "function") {try {cfg.click(ev, {name: abbr})} catch (e) {}}});
             svg.appendChild(path);
-            pathMap[abbr] = path;
 
+            pathMap[abbr]   = path;
             const gTxt      = document.createElementNS(ns, "g");
             const txtColor  = getContrastTextColor(baseFill);
-            gTxt.setAttribute("pointer-events", "none");
 
+            gTxt.setAttribute("pointer-events", "none");
             const l1 = document.createElementNS(ns, "text");
 
             l1.setAttribute("x",            String(lbl.cx));
@@ -1435,44 +1696,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
             textMap[abbr] = [l1, sub];
         }
 
-        const starGroup = document.createElementNS(ns, "g");
-        starGroup.setAttribute("pointer-events", "none");
-
-        const starRect = document.createElementNS(ns, "rect");
-
-        starRect.setAttribute("x",              "62");
-        starRect.setAttribute("y",              "205");
-        starRect.setAttribute("width",          "152");
-        starRect.setAttribute("height",         "60");
-        starRect.setAttribute("rx",             "3");
-        starRect.setAttribute("ry",             "3");
-        starRect.setAttribute("fill",           "#111111");
-        starRect.setAttribute("stroke",         "#2c3e50");
-        starRect.setAttribute("stroke-width",   "1.75");
-
-        starGroup.appendChild(starRect);
-
-        const starCx    = 138;
-        const starCy    = 235;
-        const outerR    = 18;
-        const innerR    = 7.4;
-        const starPts   = [];
-
-        for (let i = 0; i < 10; i++) {
-            const rad = (i % 2 === 0) ? outerR : innerR;
-            const ang = -Math.PI / 2 + i * (Math.PI / 5);
-
-            starPts.push((starCx + rad * Math.cos(ang)).toFixed(2) + "," + (starCy + rad * Math.sin(ang)).toFixed(2));
-        }
-
-        const starPoly = document.createElementNS(ns, "polygon");
-
-        starPoly.setAttribute("points", starPts.join(" "));
-        starPoly.setAttribute("fill",   "#ffffff");
-
-        starGroup   .appendChild(starPoly);
-        svg         .appendChild(starGroup);
-
         container._takafujiPathMap      = pathMap;
         container._takafujiTextMap      = textMap;
         container._takafujiApplyFill    = applyTileFill;
@@ -1487,6 +1710,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     if (arg1 === "trigger" && this._takafujiMapOpts && typeof this._takafujiMapOpts[arg3] === "function") {try {this._takafujiMapOpts[arg3]({}, {name: arg2})} catch (e) {}}
                     else if (arg1 === "stateSpecificStyles" && arg2 && this._takafujiPathMap) {
                         this._takafujiMapOpts.stateSpecificStyles = arg2;
+
                         for (const abbr in arg2) {
                             if (this._takafujiPathMap[abbr] && arg2[abbr].fill) {
                                 if (typeof this._takafujiApplyFill === "function") this._takafujiApplyFill(abbr, arg2[abbr].fill);
@@ -2129,11 +2353,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 btn.textContent         = "Back";
                 btn.style.textTransform = "none";
             } else if (/^Disable\s+advisor\s+feedback$/i.test(t)) {
-                btn.textContent         = "Disable Feedback";
+                btn.textContent         = "Feedback";
                 btn.style.textTransform = "none";
+                btn.setAttribute("aria-pressed", "true");
             } else if (/^Enable\s+advisor\s+feedback$/i.test(t)) {
-                btn.textContent         = "Enable Feedback";
+                btn.textContent         = "Feedback";
                 btn.style.textTransform = "none";
+                btn.setAttribute("aria-pressed", "false");
             } else if (/^YES$/i.test(t) && t !== "Yes") {
                 btn.textContent         = "Yes";
                 btn.style.textTransform = "none";
@@ -2579,6 +2805,177 @@ table.takafuji-styled-table .takafuji-table-swatch {
         });
     }
 
+    function syncElectionNightBroadcast() {
+        const finalBtn  = document.getElementById("final_result_button");
+        const mainArea  = document.getElementById("main_content_area");
+        const mapCont   = document.getElementById("map_container");
+
+        if (!finalBtn || !mainArea || !mapCont) return;
+        mainArea.classList.add("takafuji-election-night");
+
+        const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        if (!ct) return;
+
+        let panel = document.getElementById("takafuji_tv_broadcast");
+
+        if (!panel) {
+            panel       = document.createElement("div");
+            panel.id    = "takafuji_tv_broadcast";
+
+            panel.innerHTML =
+                '<div class="tk-tv-head">' +
+                    '<div class="tk-tv-brand" id="tk_tv_brand">' +
+                        '<span class="tk-tv-live"><span class="tk-tv-live-dot"></span>LIVE</span>' +
+                        '<span class="tk-tv-title">Takafuji Decides 2010</span>' +
+                    '</div>' +
+                    '<div class="tk-tv-meta" id="tk_tv_meta">' +
+                        '<span id="tk_tv_reporting_txt">0%</span>' +
+                        '<div class="tk-tv-prog-wrap"><div class="tk-tv-prog-fill" id="tk_tv_prog_fill"></div></div>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="tk-tv-rows" id="tk_tv_rows"></div>' +
+                '<div class="tk-tv-ticker" id="tk_tv_ticker"><span>Polls close across Takafuji Academy at 6PM JST</span><span>0 counted</span></div>';
+
+            mainArea.insertBefore(panel, mapCont);
+        }
+
+        const brandEl = document.getElementById("tk_tv_brand");
+
+        if (brandEl && finalBtn.parentElement !== brandEl) {
+            if (/^Go to Final Results$/i.test((finalBtn.textContent || "").trim())) finalBtn.textContent = "Skip";
+            brandEl.appendChild(finalBtn);
+        }
+
+        const cands = (ct.candidate_json || []).filter(function (c) {return c && c.fields && !c.fields.running_mate});
+
+        const candMap = new Map();
+        cands.forEach(function (c) {candMap.set(Number(c.pk), c.fields)});
+
+        const overall   = Array.isArray(ct.final_overall_results) ? ct.final_overall_results : [];
+        const totalV    = overall.reduce(function (acc, r) {return acc + (Number(r.popular_votes) || 0)}, 0);
+        const ovP       = document.querySelector("#overall_result > p");
+        const pctMatch  = ovP           ? (ovP.textContent || "").match(/(\d+)\s*%/)        : null;
+        const rawPct    = pctMatch      ? parseInt(pctMatch[1], 10)                         : 0;
+        let reportPct   = totalV > 0    ? Math.min(100, Math.round((totalV / 6000) * 100))  : Math.min(100, rawPct * 2);
+
+        if (rawPct >= 100 || totalV >= 5990) reportPct = 100;
+
+        const repTxt    = document.getElementById("tk_tv_reporting_txt");
+        const progFill  = document.getElementById("tk_tv_prog_fill");
+
+        if (repTxt)     repTxt.textContent      = reportPct + "%";
+        if (progFill)   progFill.style.width    = reportPct + "%";
+
+        const rowsWrap  = document.getElementById("tk_tv_rows");
+        if (!rowsWrap) return;
+
+        const rowsData = overall.map(function (r) {
+            const pk    = Number(r.candidate);
+            const f     = candMap.get(pk) || {};
+            const name  = ((f.first_name || "") + " " + (f.last_name || "")).trim() || ("Candidate " + pk);
+            const votes = Math.round(Number(r.popular_votes) || 0);
+            const share = totalV > 0 ? (votes / totalV) * 100 : 0;
+
+            return {
+                pk      : pk,
+                name    : name,
+                party   : f.party       || "",
+                color   : f.color_hex   || "#5f9696",
+                img     : f.image_url   || "",
+                votes   : votes,
+                share   : share,
+            };
+        }).filter(function (d) {return d.votes > 0 || d.pk === 1001 || d.pk === 1002 || d.pk === 1003});
+
+        rowsData.sort(function (a, b) {return b.votes - a.votes || a.pk - b.pk});
+
+        const winTarget     = (ct.election_json && ct.election_json[0] && ct.election_json[0].fields && ct.election_json[0].fields.winning_electoral_vote_number) || 3001;
+        const leader        = rowsData[0] || null;
+        const runnerUp      = rowsData[1] || null;
+        const winnerCalled  = Boolean(leader && (leader.votes >= winTarget || (reportPct >= 100 && leader.votes > 0)));
+
+        rowsData.forEach(function (d, idx) {
+            let row = rowsWrap.querySelector('.tk-tv-row[data-cand-pk="' + d.pk + '"]');
+
+            if (!row) {
+                row             = document.createElement("div");
+                row.className   = "tk-tv-row";
+
+                row.setAttribute("data-cand-pk", String(d.pk));
+                const initials = d.name.split(/\s+/).map(function (w) {return w[0] || ""}).join("").slice(0, 2).toUpperCase();
+
+                const avatarHtml = d.img
+                    ? '<div class="tk-tv-avatar" style="border-color:' + d.color + '"><img src="' + d.img   + '" alt=""></div>'
+                    : '<div class="tk-tv-avatar" style="border-color:' + d.color + ';background:' + d.color + '">' + initials + '</div>';
+
+                row.innerHTML =
+                    avatarHtml +
+                    '<div class="tk-tv-name-col">' +
+                        '<div class="tk-tv-name-line">' +
+                            '<span class="tk-tv-name"></span>' +
+                            '<span class="tk-tv-stamp">Win</span>' +
+                        '</div>' +
+                        '<span class="tk-tv-party"></span>' +
+                    '</div>' +
+                    '<div class="tk-tv-track"><div class="tk-tv-bar"></div></div>' +
+                    '<div class="tk-tv-stats">' +
+                        '<span class="tk-tv-pct">0.00%</span>' +
+                        '<span class="tk-tv-votes">0</span>' +
+                    '</div>';
+
+                row.querySelector(".tk-tv-name")    .textContent        = d.name;
+                row.querySelector(".tk-tv-party")   .textContent        = d.party;
+                row.querySelector(".tk-tv-bar")     .style.background   = d.color;
+
+                rowsWrap.appendChild(row);
+            }
+
+            row.style.order = String(idx);
+            row.classList.toggle("is-leader", idx === 0 && d.votes > 0);
+
+            const barEl     = row.querySelector(".tk-tv-bar");
+            const pctEl     = row.querySelector(".tk-tv-pct");
+            const votesEl   = row.querySelector(".tk-tv-votes");
+            const stampEl   = row.querySelector(".tk-tv-stamp");
+
+            if (barEl)      barEl.style.width   = Math.min(100, d.share).toFixed(2) + "%";
+            if (pctEl)      pctEl.textContent   = d.share.toFixed(2)                + "%";
+            if (votesEl)    votesEl.textContent = d.votes.toLocaleString()          + " votes";
+            if (stampEl)    stampEl.classList.toggle("is-called", idx === 0 && winnerCalled);
+        });
+
+        const tickerEl = document.getElementById("tk_tv_ticker");
+
+        if (tickerEl) {
+            if (takafujiHoveredAbbr && Array.isArray(ct.final_state_results)) {
+                const stObj = (ct.states_json || []).find(function (s) {return s.fields.abbr === takafujiHoveredAbbr});
+                const stRes = stObj ? ct.final_state_results.find(function (r) {return r.state === stObj.pk}) : null;
+
+                if (stObj && stRes && Array.isArray(stRes.result)) {
+                    const stTotal = stRes.result.reduce(function (a, b) {return a + (Number(b.votes) || 0)}, 0);
+
+                    const top3 = stRes.result.slice().sort(function (a, b) {return b.votes - a.votes}).slice(0, 3).map(function (r) {
+                        const cf = candMap.get(Number(r.candidate)) || {};
+                        const ln = cf.last_name || ("#" + r.candidate);
+                        const sp = stTotal > 0 ? ((r.votes / stTotal) * 100).toFixed(2) : "0.00";
+
+                        return ln + " " + sp + "%";
+                    }).join("  ·  ");
+
+                    tickerEl.innerHTML = '<span><strong>' + stObj.fields.name + '</strong> — ' + top3 + '</span><span>' + stObj.fields.popular_votes + ' students</span>';
+                    return;
+                }
+            }
+
+            if (winnerCalled && leader) {
+                tickerEl.innerHTML = '<span>Asougi projects <strong>' + leader.name + '</strong> as the next Takafuji Student Council President</span><span>' + totalV.toLocaleString() + ' counted</span>';
+            } else if (leader && leader.votes > 0) {
+                const margin = runnerUp ? (leader.votes - runnerUp.votes).toLocaleString() : leader.votes.toLocaleString();
+                tickerEl.innerHTML = '<span>' + leader.name + ' leads by ' + margin + ' votes; hover any precinct for detailed returns</span><span>' + totalV.toLocaleString() + ' counted</span>';
+            } else tickerEl.innerHTML = '<span>Polls close across Takafuji Academy at 6PM JST</span><span>0 counted</span>';
+        }
+    }
+
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
         let ticking     = false;
         const target    = document.getElementById("game_window") || document.body;
@@ -2595,6 +2992,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 hideNoAdviceButtons         (gw);
                 polishTakafujiUI            (gw);
                 patchEndGameScreens         (gw);
+                syncElectionNightBroadcast  ();
                 rewriteVisitConfirmText     (gw);
                 decorateTooltips            (gw);
 
@@ -2613,6 +3011,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     skipEmptyAdvisorFeedback    (gw);
                     hideStateSummaryEvPv        (gw);
                     patchEndGameScreens         (gw);
+                    syncElectionNightBroadcast  ();
                 } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
             }
 
