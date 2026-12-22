@@ -917,32 +917,21 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 
 .footer > br {display: none !important}
 
-.footer > h4 {
-    margin      : 0 !important;
-    padding     : 0 !important;
-    font-size   : 13.5px !important;
-    font-weight : 600 !important;
-    color       : var(--tk-ink-light) !important;
-    text-shadow : 0 1px 2px rgba(0, 0, 0, 0.55) !important;
-    line-height : 30px !important;
+.footer > h4, #theme_picker, #custom_theme_button_container, #showBenefitCheckButton, #cheatMenu, #site_credits {display: none !important}
+
+#takafujiCheatBar {
+    flex            : 0 0 100%  !important;
+    display         : none;
+    flex-wrap       : wrap      !important;
+    justify-content : center    !important;
+    align-items     : center    !important;
+    gap             : 8px 10px  !important;
+    margin          : 2px 0 0 0 !important;
+    padding         : 0         !important;
 }
 
-#theme_picker {
-    display         : inline-flex !important;
-    align-items     : center !important;
-    gap             : 8px !important;
-    margin          : 0 !important;
-    padding         : 0 12px 0 0 !important;
-    border-right    : 1px solid rgba(255, 255, 255, 0.2) !important;
-}
-
-#custom_theme_button_container {
-    margin      : 0             !important;
-    padding     : 0             !important;
-    display     : inline-flex   !important;
-}
-
-#copyLinkButton {margin: 0 !important}
+#takafujiCheatBar.is-open   {display    : flex  !important}
+#copyLinkButton             {margin     : 0     !important}
 
 #music_player:not([style*="display: none"]):not([style*="display:none"]) {
     display     : inline-flex   !important;
@@ -1187,6 +1176,11 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     overflow        : hidden !important;
 }
 
+#benefitwindow {
+    height      : auto !important;
+    max-height  : 86vh !important;
+}
+
 #achwindow {
     padding-bottom  : 12px !important;
     max-height      : 72vh !important;
@@ -1202,7 +1196,7 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     text-shadow     : 0 1px 2px rgba(0, 0, 0, 0.35) !important;
 }
 
-#benefitclose, #achclose {
+#achclose {
     position        : absolute !important;
     top             : 50% !important;
     bottom          : auto !important;
@@ -1223,15 +1217,45 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     box-shadow      : none !important;
 }
 
-#benefitclose:hover, #achclose:hover {
+#achclose:hover {
     background      : rgba(255, 255, 255, 0.3) !important;
     border-color    : #ffffff !important;
 }
 
+#benefitclose, .terminal-close {
+    position        : absolute !important;
+    top             : 50% !important;
+    bottom          : auto !important;
+    left            : 8px !important;
+    transform       : translateY(-50%) !important;
+    width           : 26px !important;
+    height          : 26px !important;
+    padding         : 0 !important;
+    margin          : 0 !important;
+    background      : transparent !important;
+    border          : none !important;
+    outline         : none !important;
+    border-radius   : 4px !important;
+    color           : #ffffff !important;
+    font-size       : 14px !important;
+    font-weight     : 400 !important;
+    line-height     : 26px !important;
+    cursor          : pointer !important;
+    box-shadow      : none !important;
+}
+
+#benefitclose:hover, .terminal-close:hover {
+    background      : rgba(255, 255, 255, 0.18) !important;
+    border          : none !important;
+    outline         : none !important;
+}
+
 #benefitcontent {
     margin          : 0 !important;
-    padding         : 10px 12px 16px !important;
-    height          : calc(100% - 42px) !important;
+    padding         : 10px 12px !important;
+    height          : auto !important;
+    max-height      : calc(86vh - 44px) !important;
+    overflow-y      : auto !important;
     box-sizing      : border-box !important;
     text-align      : left !important;
     font-size       : 13px !important;
@@ -1249,10 +1273,12 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     margin          : 0 0 8px 0 !important;
 }
 
+#benefitcontent p:last-child {margin-bottom: 0 !important}
+
 #benefitcontent em {
-    font-style  : normal                !important;
-    font-weight : 600                   !important;
-    color       : var(--tk-teal-mid)    !important;
+    font-style  : normal !important;
+    font-weight : 600 !important;
+    color       : #000000 !important;
 }
 
 #benefitcontent > br {display: none !important}
@@ -1425,20 +1451,35 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 
 .terminal-container {
     background-color    : rgba(0, 34, 34, 0.92) !important;
-    border              : 1.5px solid #4aa3a3 !important;
+    border              : 2px solid var(--tk-teal-base) !important;
     border-radius       : 7px !important;
-    box-shadow          : 0 10px 28px rgba(0, 0, 0, 0.5) !important;
+    box-shadow          : 0 10px 30px rgba(0, 0, 0, 0.45) !important;
 }
 
 .terminal-header {
+    position        : relative !important;
+    display         : block !important;
+    text-align      : center !important;
     background      : linear-gradient(to bottom, #007373, #005555) !important;
-    border-bottom   : 1px solid rgba(255, 255, 255, 0.2) !important;
+    color           : #ffffff !important;
+    border-bottom   : 1px solid #003e3e !important;
+    font-size       : 15.5px !important;
     font-weight     : 600 !important;
+    padding         : 9px 38px !important;
+    text-shadow     : 0 1px 2px rgba(0, 0, 0, 0.35) !important;
+    cursor          : move !important;
 }
 
 .terminal-footer {
     border-top          : 1px solid rgba(255, 255, 255, 0.18) !important;
     background-color    : rgba(0, 46, 46, 0.72) !important;
+}
+
+.terminal-footer .submit-button {
+    font-size       : 13px          !important;
+    display         : inline-flex   !important;
+    align-items     : center        !important;
+    justify-content : center        !important;
 }
 
 #question_form .vs-inline {
@@ -1781,6 +1822,287 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
     }
 
     patchSetupScreens();
+})();
+
+(function initTakafujiShellUI() {
+    if (typeof document === "undefined") return;
+
+    function syncMobileModeLabel(enabled) {
+        const mobileBtn = document.getElementById("mobileModeButton");
+        if (!mobileBtn) return;
+
+        const isEnabled         = typeof enabled === "boolean"  ? enabled           : (localStorage.getItem("mobileMode") === "true");
+        mobileBtn.textContent   = isEnabled                     ? "Mobile Mode: On" : "Mobile Mode: Off";
+    }
+
+    if (typeof window !== "undefined") window.updateMobileModeButtonText = function (enabled) {syncMobileModeLabel(Boolean(enabled))};
+
+    function patchBenefitCheckerWindow() {
+        const closeBtn = document.getElementById("benefitclose");
+        if (closeBtn && closeBtn.textContent.trim() !== "✕") closeBtn.textContent = "✕";
+
+        const contentEl = document.getElementById("benefitcontent");
+        if (!contentEl) return;
+
+        let patchingBenefit = false;
+
+        function formatBenefitContent() {
+            if (patchingBenefit) return;
+            patchingBenefit = true;
+
+            try {
+                Array.from(contentEl.childNodes).forEach(function (node) {
+                    if      (node.nodeType === 3 && /Benefit Checker code/i.test(node.nodeValue || "")) node.remove();
+                    else if (node.nodeType === 1 && node.tagName === "BR")                              node.remove();
+                });
+
+                contentEl.querySelectorAll("p").forEach(function (p) {
+                    let html = p.innerHTML;
+
+                    html = html.replace(/Feedback:\s*<b>([\s\S]*?)<\/b>/gi, "<b>Feedback: </b>$1");
+                    html = html.replace(/(^|<br\s*\/?>)\s*Feedback:\s*(?=<br\s*\/?>|$)/gi, "$1<b>Feedback: </b>");
+                    html = html.replace(/(<br\s*\/?>\s*){2,}/gi, "<br>");
+                    html = html.replace(/(<br\s*\/?>\s*)+$/gi, "");
+
+                    if (p.innerHTML !== html) p.innerHTML = html;
+                });
+            } finally patchingBenefit = false;
+        }
+
+        if (!contentEl.dataset.takafujiBenefitObserved && typeof MutationObserver !== "undefined") {
+            contentEl.dataset.takafujiBenefitObserved = "1";
+            new MutationObserver(formatBenefitContent).observe(contentEl, {childList: true, subtree: true, characterData: true});
+        }
+
+        formatBenefitContent();
+    }
+
+    function patchConsoleWindow(container) {
+        if (!container) return;
+
+        container.classList.remove("minimized");
+        const header = container.querySelector(".terminal-header");
+
+        if (header && !header.dataset.takafujiPatched) {
+            header.dataset.takafujiPatched  = "1";
+            header.innerHTML                = "";
+
+            const closeBtn          = document.createElement("button");
+            closeBtn.type           = "button";
+            closeBtn.className      = "terminal-close";
+            closeBtn.textContent    = "✕";
+
+            closeBtn.addEventListener("click", function (ev) {
+                ev.stopPropagation();
+                container.style.display = "none";
+            });
+
+            header.appendChild(closeBtn);
+            header.appendChild(document.createTextNode("Console"));
+        }
+
+        const submitBtn = container.querySelector(".terminal-footer .submit-button");
+        if (submitBtn && submitBtn.textContent.trim() !== "▶") submitBtn.textContent = "▶";
+
+        const body = container.querySelector(".terminal-body");
+
+        if (body && !body.dataset.takafujiTextPatched) {
+            const lines = body.querySelectorAll("div");
+
+            if (lines.length > 0) {
+                body.dataset.takafujiTextPatched = "1";
+
+                const replacements = [
+                    [/Welcome to the TCT Cheat Menu\./g, "Welcome to the Takafuji Campaign Trail Console."],
+                    [/Press Tab to autocomplete commands, states, and candidates\./g, "Press Tab to autocomplete commands, precincts, and candidates."],
+                    [/global Joe Biden; 0\.05\s+# Boost Joe Biden globally by 0\.05/g, "global Oojima Yuuki; 0.05 \t# Boost Oojima Yuuki globally by 0.05"],
+                    [/state \[candidate ;\] <state> ; <modifier> - Add a state modifier \(defaults to player\)\. Examples:/g, "state [candidate ;] <precinct> ; <modifier> - Add a precinct modifier (defaults to player). Examples:"],
+                    [/state Trump; MI; 0\.02\s+# Boost Donald Trump in Michigan by 0\.02/g, "state Satsuki; TR; 0.02 \t# Boost Shinonome Satsuki in Treasury HQ by 0.02"],
+                    [/state Michigan; 0\.02\s+# Boost player candidate in Michigan by 0\.02/g, "state Main Hall; 0.02 \t# Boost player candidate in Main Hall by 0.02"],
+                    [/ignore \[state ;\]\.\.\. - Ignore state\(s\) for answer calculation \(or 'ignore all'\)/g, "ignore [precinct ;]... - Ignore precinct(s) for answer calculation (or 'ignore all')"],
+                    [/unignore \[state ;\]\.\.\. - Remove state\(s\) from ignore list \(or 'unignore all'\)/g, "unignore [precinct ;]... - Remove precinct(s) from ignore list (or 'unignore all')"],
+                    [/autovisit <state\|all\|off> - Automatically visit specified state each turn/g, "autovisit <precinct|all|off> - Automatically visit specified precinct each turn"],
+                ];
+
+                lines.forEach(function (div) {
+                    let txt = div.textContent || "";
+                    replacements.forEach(function (pair) {txt = txt.replace(pair[0], pair[1])});
+                    div.textContent = txt;
+                });
+            }
+        }
+
+        window.toggleCampaignTerminal = function () {
+            const isHidden          = container.style.display === "none";
+            container.style.display = isHidden ? "flex" : "none";
+
+            container.classList.remove("minimized");
+            return isHidden;
+        };
+    }
+
+    function toggleConsoleWindow() {
+        let term = document.querySelector(".terminal-container");
+
+        if (!term) {
+            if (typeof useConsoleCheats === "function") useConsoleCheats();
+            term = document.querySelector(".terminal-container");
+
+            if (term) {
+                patchConsoleWindow(term);
+                term.style.display = "flex";
+            }
+
+            return;
+        }
+
+        patchConsoleWindow(term);
+
+        const isHidden      = term.style.display === "none";
+        term.style.display  = isHidden ? "flex" : "none";
+    }
+
+    function patchFooterAndCredits() {
+        const footer = document.querySelector(".footer");
+
+        if (footer && !footer.dataset.takafujiFooterPatched) {
+            footer.dataset.takafujiFooterPatched = "1";
+            footer.querySelectorAll(":scope > h4").forEach(function (h4) {if (/theme picker/i.test((h4.textContent || "").trim())) h4.remove()});
+
+            const themePicker = document.getElementById("theme_picker");
+            if (themePicker) themePicker.remove();
+
+            const customThemeBtn = document.getElementById("custom_theme_button_container");
+            if (customThemeBtn) customThemeBtn.remove();
+
+            const goBackBtn = document.getElementById("goBackButton");
+            if (goBackBtn) goBackBtn.textContent = "Exit Mod";
+
+            let hr = footer.querySelector(":scope > hr");
+
+            if (!hr) {
+                hr = document.createElement("hr");
+                footer.appendChild(hr);
+            }
+
+            const cheatBar  = document.createElement("div");
+            cheatBar.id     = "takafujiCheatBar";
+
+            const benefitBtn        = document.createElement("button");
+            benefitBtn.type         = "button";
+            benefitBtn.id           = "takafujiBenefitBtn";
+            benefitBtn.textContent  = "Benefit Checker";
+
+            benefitBtn.addEventListener("click", function () {
+                const bw = document.getElementById("benefitwindow");
+
+                if (bw && bw.style.display !== "none") {
+                    if (typeof hideBenefitChecker === "function")   hideBenefitChecker();
+                    else                                            bw.style.display = "none";
+                } else {
+                    if      (typeof activateBenefitCheck === "function")    activateBenefitCheck();
+                    else if (bw)                                            bw.style.display = "block";
+
+                    patchBenefitCheckerWindow();
+                }
+            });
+
+            const consoleBtn        = document.createElement("button");
+            consoleBtn.type         = "button";
+            consoleBtn.id           = "takafujiConsoleBtn";
+            consoleBtn.textContent  = "Console";
+
+            consoleBtn.addEventListener("click", toggleConsoleWindow);
+
+            cheatBar.appendChild(benefitBtn);
+            cheatBar.appendChild(consoleBtn);
+
+            const varBtn = document.getElementById("variableChangesButton");
+
+            if (varBtn) {
+                varBtn.removeAttribute("style");
+                cheatBar.appendChild(varBtn);
+            } else {
+                const fallbackVarBtn        = document.createElement("button");
+                fallbackVarBtn.type         = "button";
+                fallbackVarBtn.id           = "variableChangesButton";
+                fallbackVarBtn.textContent  = "Variable Changes";
+
+                fallbackVarBtn.setAttribute     ("aria-pressed", "false");
+                fallbackVarBtn.addEventListener ("click", function () {if (typeof toggleVariableChanges === "function") toggleVariableChanges()});
+
+                cheatBar.appendChild(fallbackVarBtn);
+            }
+
+            hr.insertAdjacentElement("afterend", cheatBar);
+
+            const cheatToggleBtn        = document.createElement("button");
+            cheatToggleBtn.type         = "button";
+            cheatToggleBtn.id           = "takafujiCheatToggle";
+            cheatToggleBtn.textContent  = "Cheat: Off";
+            let cheatOn                 = false;
+
+            cheatToggleBtn.addEventListener("click", function () {
+                cheatOn                     = !cheatOn;
+                cheatToggleBtn.textContent  = cheatOn ? "Cheat: On" : "Cheat: Off";
+
+                cheatBar.classList.toggle("is-open", cheatOn);
+            });
+
+            const siteCredits = document.getElementById("site_credits");
+
+            if (siteCredits) {
+                const mobileBtn     = document.getElementById("mobileModeButton");
+                const transferBtn   = document.getElementById("dataTransferButton");
+
+                footer.insertBefore(cheatToggleBtn, hr);
+
+                if (mobileBtn) {
+                    mobileBtn.removeAttribute("style");
+                    footer.insertBefore(mobileBtn, hr);
+
+                    if (!mobileBtn.dataset.takafujiMobileBound) {
+                        mobileBtn.dataset.takafujiMobileBound = "1";
+                        mobileBtn.addEventListener("click", function () {setTimeout(syncMobileModeLabel, 0)});
+                    }
+
+                    syncMobileModeLabel();
+                }
+
+                if (transferBtn) {
+                    transferBtn.removeAttribute("style");
+                    footer.insertBefore(transferBtn, hr);
+                }
+
+                siteCredits.innerHTML       = "";
+                siteCredits.style.display   = "none";
+            } else footer.insertBefore(cheatToggleBtn, hr);
+        }
+
+        const goBackBtn = document.getElementById("goBackButton");
+        if (goBackBtn && goBackBtn.textContent.trim() !== "Exit Mod") goBackBtn.textContent = "Exit Mod";
+
+        syncMobileModeLabel         ();
+        patchBenefitCheckerWindow   ();
+
+        const term = document.querySelector(".terminal-container");
+        if (term) patchConsoleWindow(term);
+    }
+
+    if (typeof MutationObserver !== "undefined" && document.body) {
+        new MutationObserver(function (mutations) {
+            for (let i = 0; i < mutations.length; i++) {
+                const added = mutations[i].addedNodes;
+
+                for (let j = 0; j < added.length; j++) {
+                    const node = added[j];
+                    if (node && node.nodeType === 1 && node.classList && node.classList.contains("terminal-container")) patchConsoleWindow(node);
+                }
+            }
+        }).observe(document.body, {childList: true});
+    }
+
+    patchFooterAndCredits();
 })();
 
 //#endcode
