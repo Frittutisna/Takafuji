@@ -445,6 +445,39 @@ MUSIC_BASE_URL      = "https://file.garden/agPr6wzKlhVH5W33/TCT/Music"
 ELECTION_MUSIC_URL  = f"{MUSIC_BASE_URL}/21.mp3"
 ENDING_MUSIC_URL    = f"{MUSIC_BASE_URL}/22.mp3"
 
+def parse_achievements(filepath):
+    with open(filepath, "r", encoding = "utf-8") as f: raw = f.read()
+    items = {}
+
+    for block in re.split(r"\r?\n\s*\r?\n", raw.strip()):
+        lines = [ln.strip() for ln in block.splitlines() if ln.strip()]
+        if not lines: continue
+
+        head    = lines[0]
+        m       = re.match(r"^(.+?)\s*\[([^\]]+)\]\s*$", head)
+
+        if m:
+            title   = m.group(1).strip()
+            img_raw = m.group(2).strip()
+            img_url = img_raw if re.match(r"^https?://", img_raw, re.I) else f"{IMAGE_BASE_URL}/{img_raw}"
+        else:
+            title   = head.strip()
+            img_url = f"{IMAGE_BASE_URL}/Election.png"
+
+        desc            = " ".join(lines[1:]).strip()
+        items[title]    = {"image": img_url, "description": desc}
+
+    return dict(sorted(items.items(), key = lambda kv: kv[0].lower()))
+
+def sync_code1_achievements(code1_path, achievements):
+    with open(code1_path, "r", encoding = "utf-8") as f: src = f.read()
+
+    block           = f"campaignTrail_temp.achievements = {json.dumps(achievements, indent = 4, ensure_ascii = False)};"
+    new_src, count  = re.subn(r"campaignTrail_temp\.achievements\s*=\s*\{[\s\S]*?\n\};", lambda _m: block, src, count = 1)
+
+    assert count == 1, "[!] Could not locate campaignTrail_temp.achievements in Script/Code1.js"
+    with open(code1_path, "w", encoding = "utf-8") as f: f.write(new_src)
+
 def parse_music(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
 
@@ -5345,6 +5378,8 @@ function applyEffects(effects) {
     if ((takafujiState.Route === "A" || takafujiState.Route === "B") && takafujiState.Mouri <= -4) {
         takafujiState.Route     = "C";
         takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
+
+        if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Biting the Hand");
     }
 
     syncCandidateEndingMessages();
@@ -5617,7 +5652,9 @@ function finalizeTakafujiPrimary() {
         return;
     }
 
-    takafujiState.primaryPassed                 = true;
+    takafujiState.primaryPassed = true;
+    if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Past the 10% Line");
+
     takafujiState.ayamePassed                   = ayamePassed;
     campaignTrail_temp.primary                  = false;
     campaignTrail_temp.primary_code             = null;
@@ -5677,8 +5714,21 @@ cyoAdventure = function (a) {
     if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
     if (takafujiState.currentQid === "Q38E")                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
 
+    const prevRoute = takafujiState.Route;
+    const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
+
+    if (unlockAch) {
+        if (takafujiState.currentQid === "Q29"      && choiceIdx === 2)                 unlockAch("Long-Form Audit");
+        if (takafujiState.currentQid === "Q33-1BCD" && choiceIdx === 1)                 unlockAch("Wedding Bells");
+        if (takafujiState.currentQid === "Q33-3BCD" && choiceIdx === 3)                 unlockAch("Out of the Shadows");
+        if (takafujiState.currentQid === "Q40E"     && takafujiState.flags["Q38E-2"])   unlockAch("Tearing Up the Script");
+    }
+
     const outcome = resolveOutcome(ch);
     applyEffects(outcome.effects);
+
+    if (unlockAch && (prevRoute === "A" || prevRoute            === "B") && takafujiState.Route === "C")    unlockAch("Biting the Hand");
+    if (unlockAch && prevRoute  === "B" && takafujiState.Route  === "A")                                    unlockAch("Locked Down");
 
     const fbText    = (outcome.feedback || "").trim();
     const fbRow     = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
@@ -5731,21 +5781,77 @@ if (typeof window !== "undefined") {
     };
 }
 
-function resolveYuukiEnding(overall_results) {
-    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {return takafujiEndings[takafujiState.forcedEnding]}
+function resolveYuukiEndingCode(overall_results) {
+    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) return takafujiState.forcedEnding;
 
-    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));    
+    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const rank      = sorted.findIndex(r => r.candidate === 1001) + 1;
     const place     = rank === 1 ? "1" : (rank === 2 ? "2" : "3");
-    const code      = takafujiState.Route + place;
 
+    return takafujiState.Route + place;
+}
+
+function resolveYuukiEnding(overall_results) {
+    const code = resolveYuukiEndingCode(overall_results);
     return takafujiEndings[code] || takafujiEndings["XY"];
 }
 
+function unlockYuukiEndingAchievements(code, overall_results) {
+    if (takafujiState.endingAchUnlocked) return;
+    takafujiState.endingAchUnlocked = true;
+
+    const unlock = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
+    if (!unlock) return;
+
+    const isVeryEasy = Number(campaignTrail_temp.difficulty_level_id) === 1 || Number(campaignTrail_temp.difficulty_level_multiplier) >= 1.15;
+    const isVeryHard = Number(campaignTrail_temp.difficulty_level_id) === 5 || Number(campaignTrail_temp.difficulty_level_multiplier) <= 0.85;
+
+    if (["PY", "PAY", "PX", "PS", "PM"].includes(code)) {
+        unlock("Game Development Department");
+        return;
+    }
+
+    if (code === "Z2") unlock("Kenkou Hoken");
+
+    if (takafujiState.forcedEnding) {
+        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3"].includes(code) && isVeryEasy) unlock("Election Newbie");
+        return;
+    }
+
+    const endingAchMap = {
+        C1: "Unbought Horizon",
+        D1: "Shadow Minister",
+        E1: "Ashes and Rust",
+        E2: "Frankenstein Gambit"
+    };
+
+    if (endingAchMap[code]) unlock(endingAchMap[code]);
+
+    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const totalV    = sorted.reduce((acc, r) => acc + (Number(r.popular_votes) || 0), 0);
+    const won       = sorted[0] && Number(sorted[0].candidate) === 1001;
+    const winPct    = totalV > 0 && sorted[0] ? ((Number(sorted[0].popular_votes) || 0) / totalV) * 100 : 0;
+    const secPct    = totalV > 0 && sorted[1] ? ((Number(sorted[1].popular_votes) || 0) / totalV) * 100 : 0;
+    const trState   = (campaignTrail_temp.final_state_results || []).find(s => Number(s.state) === 111);
+    const trTop     = trState && Array.isArray(trState.result) && trState.result.length ? trState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
+
+    if (trTop && Number(trTop.candidate) === 1001 && (Number(trTop.votes) || 0) > 0) unlock("Behind Enemy Lines");
+
+    if (won) {
+        if (winPct >= (200 / 3))                                                                                        unlock("Amendment Powers");
+        if ((winPct - secPct) < 0.5)                                                                                    unlock("Recount Margins");
+        if (takafujiState.Eighty > 0 && !takafujiState.flags["Q36BCD-Alt-4"] && !takafujiState.flags["Q37BCD-Alt-4"])   unlock("Four-Fifths Clause");
+        if (isVeryHard)                                                                                                 unlock("Takafuji Legend");
+    } else if (isVeryEasy) unlock("Election Newbie");
+}
+
 endingPicker = function (out, totv, aa, quickstats) {
-    const end       = resolveYuukiEnding(aa);
+    const code      = resolveYuukiEndingCode(aa);
+    const end       = takafujiEndings[code] || takafujiEndings["XY"];
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
+
+    unlockYuukiEndingAchievements(code, aa);
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
@@ -5760,8 +5866,11 @@ if (typeof window !== "undefined") {
     window.takafujiRenderEndingIfNeeded = function (frd) {
         if (!frd || frd.dataset.takafujiEndingDone) return;
 
-        const end = resolveYuukiEnding(campaignTrail_temp.final_overall_results || []);
+        const code  = resolveYuukiEndingCode(campaignTrail_temp.final_overall_results || []);
+        const end   = takafujiEndings[code] || takafujiEndings["XY"];
+
         if (!end) return;
+        unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
         if (frd.textContent.trim().length < 20) {frd.innerHTML = end.html}
         frd.dataset.takafujiEndingDone = "1";
@@ -6109,6 +6218,14 @@ cyoAdventure = function (a) {
 
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
+    const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
+
+    if (unlockAch) {
+        if (takafujiState.currentQid === "Q11"      && choiceIdx === 1) unlockAch("2 AM Intruder");
+        if (takafujiState.currentQid === "Q14"      && choiceIdx === 3) unlockAch("Long-Form Audit");
+        if (takafujiState.currentQid === "Q17"      && choiceIdx === 3) unlockAch("Sober Terms");
+        if (takafujiState.currentQid === "Q18-1-A"  && choiceIdx === 3) unlockAch("Ginji-cho Confession");
+    }
 
     const outcome = resolveOutcome(ch);
     applyEffects(outcome.effects);
@@ -6147,27 +6264,75 @@ if (typeof window !== "undefined") {
     };
 }
 
-function resolveSatsukiEnding(overall_results) {
-    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) return takafujiEndings[takafujiState.forcedEnding];
+function resolveSatsukiEndingCode(overall_results) {
+    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) return takafujiState.forcedEnding;
 
-    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
-    const winner    = sorted[0] ? sorted[0].candidate : 1002;
-    let code        = "XX";
+    const sorted = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const winner = sorted[0] ? sorted[0].candidate : 1002;
 
     if (winner === 1002) {
-        if      (takafujiState.flags["DateRevealed"])                   code = "S3";
-        else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) code = "S2";
-        else                                                            code = "S1";
-    } else if (winner === 1001) code = "S4";
-    else code = "S5";
+        if      (takafujiState.flags["DateRevealed"])                   return "S3";
+        else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) return "S2";
+        else                                                            return "S1";
+    } else if (winner === 1001) return "S4";
 
+    return "S5";
+}
+
+function resolveSatsukiEnding(overall_results) {
+    const code = resolveSatsukiEndingCode(overall_results);
     return takafujiEndings[code] || takafujiEndings["XX"];
 }
 
+function unlockSatsukiEndingAchievements(code, overall_results) {
+    if (takafujiState.endingAchUnlocked) return;
+    takafujiState.endingAchUnlocked = true;
+
+    const unlock = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
+    if (!unlock) return;
+
+    const isVeryEasy = Number(campaignTrail_temp.difficulty_level_id) === 1 || Number(campaignTrail_temp.difficulty_level_multiplier) >= 1.15;
+    const isVeryHard = Number(campaignTrail_temp.difficulty_level_id) === 5 || Number(campaignTrail_temp.difficulty_level_multiplier) <= 0.85;
+
+    if (code === "SW") {
+        unlock("Voluntary Audit");
+        if (isVeryEasy) unlock("Election Newbie");
+
+        return;
+    }
+
+    if (takafujiState.forcedEnding) return;
+    if (code === "S3")              unlock("Queen of Hearts");
+
+    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const totalV    = sorted.reduce((acc, r) => acc + (Number(r.popular_votes) || 0), 0);
+    const won       = sorted[0] && Number(sorted[0].candidate) === 1002;
+    const winPct    = totalV > 0 && sorted[0] ? ((Number(sorted[0].popular_votes) || 0) / totalV) * 100 : 0;
+    const secPct    = totalV > 0 && sorted[1] ? ((Number(sorted[1].popular_votes) || 0) / totalV) * 100 : 0;
+    const ahState   = (campaignTrail_temp.final_state_results || []).find(s => Number(s.state) === 105);
+    const ahTop     = ahState && Array.isArray(ahState.result) && ahState.result.length ? ahState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
+
+    if (ahTop && Number(ahTop.candidate) === 1002 && (Number(ahTop.votes) || 0) > 0) unlock("Heart of the Hobbyists");
+
+    const trState   = (campaignTrail_temp.final_state_results || []).find(s => Number(s.state) === 111);
+    const trTop     = trState && Array.isArray(trState.result) && trState.result.length ? trState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
+
+    if (trTop && Number(trTop.candidate) !== 1002 && (Number(trTop.votes) || 0) > 0) unlock("Den of Traitors");
+
+    if (won) {
+        if (winPct >= (200 / 3))        unlock("Amendment Powers");
+        if ((winPct - secPct) < 0.5)    unlock("Recount Margins");
+        if (isVeryHard)                 unlock("Takafuji Legend");
+    } else if (isVeryEasy)              unlock("Election Newbie");
+}
+
 endingPicker = function (out, totv, aa, quickstats) {
-    const end       = resolveSatsukiEnding(aa);
+    const code      = resolveSatsukiEndingCode(aa);
+    const end       = takafujiEndings[code] || takafujiEndings["XX"];
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
+
+    unlockSatsukiEndingAchievements(code, aa);
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
@@ -6182,8 +6347,12 @@ if (typeof window !== "undefined") {
     window.takafujiRenderEndingIfNeeded = function (frd) {
         if (!frd || frd.dataset.takafujiEndingDone) return;
 
-        const end = resolveSatsukiEnding(campaignTrail_temp.final_overall_results || []);
+        const code = resolveSatsukiEndingCode(campaignTrail_temp.final_overall_results || []);
+
+        const end = takafujiEndings[code] || takafujiEndings["XX"];
         if (!end) return;
+
+        unlockSatsukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
         if (frd.textContent.trim().length < 20) frd.innerHTML = end.html;
         frd.dataset.takafujiEndingDone = "1";
@@ -6244,11 +6413,12 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
     with open(out_path, "w", encoding = "utf-8") as f: f.write("\n".join(chunks))
 
 def main():
-    glossary        = parse_glossary    (os.path.join(TEXT_DIR, "Glossary.txt"))
-    endings         = parse_endings     (os.path.join(TEXT_DIR, "Ending.txt"))
-    music_tracks    = parse_music       (os.path.join(TEXT_DIR, "Music.txt"))
-    _, y_bank       = parse_script      (os.path.join(TEXT_DIR, "Yuuki.txt"))
-    _, s_bank       = parse_script      (os.path.join(TEXT_DIR, "Satsuki.txt"))
+    glossary        = parse_glossary        (os.path.join(TEXT_DIR, "Glossary.txt"))
+    endings         = parse_endings         (os.path.join(TEXT_DIR, "Ending.txt"))
+    music_tracks    = parse_music           (os.path.join(TEXT_DIR, "Music.txt"))
+    achievements    = parse_achievements    (os.path.join(TEXT_DIR, "Achievement.txt"))
+    _, y_bank       = parse_script          (os.path.join(TEXT_DIR, "Yuuki.txt"))
+    _, s_bank       = parse_script          (os.path.join(TEXT_DIR, "Satsuki.txt"))
 
     yuuki_default = [
         "Q01",
@@ -6320,6 +6490,8 @@ def main():
         "Q23",
     ]
 
+    sync_code1_achievements(os.path.join(SCRIPT_DIR, "Code1.js"), achievements)
+
     write_code2(os.path.join(SCRIPT_DIR, "Code2-Yuuki.js"),     "yuuki",    y_bank, yuuki_default,      endings, glossary, music_tracks, YUUKI_CYOA_JS)
     write_code2(os.path.join(SCRIPT_DIR, "Code2-Satsuki.js"),   "satsuki",  s_bank, satsuki_default,    endings, glossary, music_tracks, SATSUKI_CYOA_JS)
 
@@ -6328,7 +6500,7 @@ def main():
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Two Independents:"
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt_two_ind"],   "Q18BD two_ind still has Two Independents:"
 
-    print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings, and {len(music_tracks)} music tracks")
+    print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings, {len(music_tracks)} music tracks, and {len(achievements)} achievements")
     print(f"Yuuki   : {len(y_bank)} questions, Script/Code2-Yuuki.js")
     print(f"Satsuki : {len(s_bank)} questions, Script/Code2-Satsuki.js")
 

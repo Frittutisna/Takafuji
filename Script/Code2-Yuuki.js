@@ -13774,8 +13774,8 @@ const takafujiEndings = {
         "html": "<h3>PM: General Landslide</h3><p>The Asougi broadcast studio erupts into audible chaos as the crimson bar surges past the 50% line, locking into a headline nobody in Takafuji Academy thought possible:</p><p>[BREAKING NEWS] TATSUMI MOHEIJI WINS OUTRIGHT PRIMARY MAJORITY</p><p>For a full ten seconds, the studio anchor simply stares at his teleprompter in disbelief. In a primary field crowded with over a hundred candidates—and against the formidable, immaculate front-runner of the Treasury— the head of General Affairs has somehow swept more than half of the entire student body on the first ballot. Every campus pollster, every Treasury projection, and every piece of conventional wisdom at Takafuji has just been incinerated live on air.</p><p>Across the quad, the distant roar of General Affairs marshals echoes through the evening air, already celebrating a victory that bypassed the runoff entirely. Cutaway footage from Treasury HQ shows Satsuki standing rigid behind her podium, her usually unshakeable composure cracked by sheer, bewildered shock as her advisors frantically check precinct tallies for an error that isn't there.</p><p>Inside the CRC room, Mifuyu closes her laptop with a quiet sigh. There will be no runoff campaign, no three-way debates, and no Independent surge to hold the establishment accountable. Tatsumi Moheiji has claimed the Student Council Presidency in a single, seismic stroke—leaving the rest of the academy to wonder what backroom miracle just handed General Affairs absolute power.</p>"
     },
     "PY": {
-        "title": "Game Development Department",
-        "html": "<h3>PY: Game Development Department</h3><p>The electronic ticker on the Asougi live broadcast violently stalls, your amber bar rocketing past Satsuki, past Moheiji, and straight through the 50% ceiling before shattering the studio graphics:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Inside the CRC room, Chisato drops her clipboard, Mifuyu's glasses nearly slide off her nose, and Non-chan freezes mid-bite over an Oojima Roll. Over a hundred candidates entered the primary. You were a second-year from a tiny snack club polling in single digits two weeks ago— and you just cleared an absolute majority of the entire 6,000-student campus on Primary Night, cancelling the runoff before it even started.</p><p>On television, the Asougi anchor nervously loosens his collar, squinting at the precinct returns as if expecting them to rearrange themselves. Satsuki is speechless at Treasury HQ, Moheiji's mask practically radiates existential confusion, and Mouri quietly closes his dossier in the back of the Security office, muttering something about \"statistically impossible variables.\" Nobody in Takafuji Academy can explain how a grassroots snack club outvoted every political machine on campus combined in the first round.</p><p>...Of course, you know exactly how it happened. Somewhere just beyond the fourth wall, another clubroom's window peeks monitor light in the dark of night. Whether they juiced the multipliers or rewrote the laws of campus arithmetic by hand, Congratulations: The Primary broke, the game skipped its second half, and you speedran your way straight into the President's chair.</p>"
+        "title": "Veritas Girls",
+        "html": "<h3>PY: Veritas Girls</h3><p>The electronic ticker on the Asougi live broadcast violently stalls, your amber bar rocketing past Satsuki, past Moheiji, and straight through the 50% ceiling before shattering the studio graphics:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Inside the CRC room, Chisato drops her clipboard, Mifuyu's glasses nearly slide off her nose, and Non-chan freezes mid-bite over an Oojima Roll. Over a hundred candidates entered the primary. You were a second-year from a tiny snack club polling in single digits two weeks ago— and you just cleared an absolute majority of the entire 6,000-student campus on Primary Night, cancelling the runoff before it even started.</p><p>On television, the Asougi anchor nervously loosens his collar, squinting at the precinct returns as if expecting them to rearrange themselves. Satsuki is speechless at Treasury HQ, Moheiji's mask practically radiates existential confusion, and Mouri quietly closes his dossier in the back of the Security office, muttering something about \"statistically impossible variables.\" Nobody in Takafuji Academy can explain how a grassroots snack club outvoted every political machine on campus combined in the first round.</p><p>...Of course, you know exactly how it happened. Somewhere just beyond the fourth wall, another clubroom's window leaks monitor light and whiffs of Frenzy MAX energy drinks in the dark of night. Whether they juiced the multipliers or rewrote the laws of campus arithmetic by hand, Congratulations: The Primary broke, the game skipped its second half, and you speedran your way straight into the Presidency.</p>"
     },
     "PAY": {
         "title": "N21C-03-257",
@@ -18365,6 +18365,8 @@ function applyEffects(effects) {
     if ((takafujiState.Route === "A" || takafujiState.Route === "B") && takafujiState.Mouri <= -4) {
         takafujiState.Route     = "C";
         takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
+
+        if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Biting the Hand");
     }
 
     syncCandidateEndingMessages();
@@ -18637,7 +18639,9 @@ function finalizeTakafujiPrimary() {
         return;
     }
 
-    takafujiState.primaryPassed                 = true;
+    takafujiState.primaryPassed = true;
+    if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Past the 10% Line");
+
     takafujiState.ayamePassed                   = ayamePassed;
     campaignTrail_temp.primary                  = false;
     campaignTrail_temp.primary_code             = null;
@@ -18697,8 +18701,21 @@ cyoAdventure = function (a) {
     if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
     if (takafujiState.currentQid === "Q38E")                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
 
+    const prevRoute = takafujiState.Route;
+    const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
+
+    if (unlockAch) {
+        if (takafujiState.currentQid === "Q29"      && choiceIdx === 2)                 unlockAch("Long-Form Audit");
+        if (takafujiState.currentQid === "Q33-1BCD" && choiceIdx === 1)                 unlockAch("Wedding Bells");
+        if (takafujiState.currentQid === "Q33-3BCD" && choiceIdx === 3)                 unlockAch("Out of the Shadows");
+        if (takafujiState.currentQid === "Q40E"     && takafujiState.flags["Q38E-2"])   unlockAch("Tearing Up the Script");
+    }
+
     const outcome = resolveOutcome(ch);
     applyEffects(outcome.effects);
+
+    if (unlockAch && (prevRoute === "A" || prevRoute            === "B") && takafujiState.Route === "C")    unlockAch("Biting the Hand");
+    if (unlockAch && prevRoute  === "B" && takafujiState.Route  === "A")                                    unlockAch("Locked Down");
 
     const fbText    = (outcome.feedback || "").trim();
     const fbRow     = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
@@ -18751,21 +18768,77 @@ if (typeof window !== "undefined") {
     };
 }
 
-function resolveYuukiEnding(overall_results) {
-    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {return takafujiEndings[takafujiState.forcedEnding]}
+function resolveYuukiEndingCode(overall_results) {
+    if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) return takafujiState.forcedEnding;
 
-    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));    
+    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const rank      = sorted.findIndex(r => r.candidate === 1001) + 1;
     const place     = rank === 1 ? "1" : (rank === 2 ? "2" : "3");
-    const code      = takafujiState.Route + place;
 
+    return takafujiState.Route + place;
+}
+
+function resolveYuukiEnding(overall_results) {
+    const code = resolveYuukiEndingCode(overall_results);
     return takafujiEndings[code] || takafujiEndings["XY"];
 }
 
+function unlockYuukiEndingAchievements(code, overall_results) {
+    if (takafujiState.endingAchUnlocked) return;
+    takafujiState.endingAchUnlocked = true;
+
+    const unlock = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
+    if (!unlock) return;
+
+    const isVeryEasy = Number(campaignTrail_temp.difficulty_level_id) === 1 || Number(campaignTrail_temp.difficulty_level_multiplier) >= 1.15;
+    const isVeryHard = Number(campaignTrail_temp.difficulty_level_id) === 5 || Number(campaignTrail_temp.difficulty_level_multiplier) <= 0.85;
+
+    if (["PY", "PAY", "PX", "PS", "PM"].includes(code)) {
+        unlock("Game Development Department");
+        return;
+    }
+
+    if (code === "Z2") unlock("Kenkou Hoken");
+
+    if (takafujiState.forcedEnding) {
+        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3"].includes(code) && isVeryEasy) unlock("Election Newbie");
+        return;
+    }
+
+    const endingAchMap = {
+        C1: "Unbought Horizon",
+        D1: "Shadow Minister",
+        E1: "Ashes and Rust",
+        E2: "Frankenstein Gambit"
+    };
+
+    if (endingAchMap[code]) unlock(endingAchMap[code]);
+
+    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const totalV    = sorted.reduce((acc, r) => acc + (Number(r.popular_votes) || 0), 0);
+    const won       = sorted[0] && Number(sorted[0].candidate) === 1001;
+    const winPct    = totalV > 0 && sorted[0] ? ((Number(sorted[0].popular_votes) || 0) / totalV) * 100 : 0;
+    const secPct    = totalV > 0 && sorted[1] ? ((Number(sorted[1].popular_votes) || 0) / totalV) * 100 : 0;
+    const trState   = (campaignTrail_temp.final_state_results || []).find(s => Number(s.state) === 111);
+    const trTop     = trState && Array.isArray(trState.result) && trState.result.length ? trState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
+
+    if (trTop && Number(trTop.candidate) === 1001 && (Number(trTop.votes) || 0) > 0) unlock("Behind Enemy Lines");
+
+    if (won) {
+        if (winPct >= (200 / 3))                                                                                        unlock("Amendment Powers");
+        if ((winPct - secPct) < 0.5)                                                                                    unlock("Recount Margins");
+        if (takafujiState.Eighty > 0 && !takafujiState.flags["Q36BCD-Alt-4"] && !takafujiState.flags["Q37BCD-Alt-4"])   unlock("Four-Fifths Clause");
+        if (isVeryHard)                                                                                                 unlock("Takafuji Legend");
+    } else if (isVeryEasy) unlock("Election Newbie");
+}
+
 endingPicker = function (out, totv, aa, quickstats) {
-    const end       = resolveYuukiEnding(aa);
+    const code      = resolveYuukiEndingCode(aa);
+    const end       = takafujiEndings[code] || takafujiEndings["XY"];
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
+
+    unlockYuukiEndingAchievements(code, aa);
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
@@ -18780,8 +18853,11 @@ if (typeof window !== "undefined") {
     window.takafujiRenderEndingIfNeeded = function (frd) {
         if (!frd || frd.dataset.takafujiEndingDone) return;
 
-        const end = resolveYuukiEnding(campaignTrail_temp.final_overall_results || []);
+        const code  = resolveYuukiEndingCode(campaignTrail_temp.final_overall_results || []);
+        const end   = takafujiEndings[code] || takafujiEndings["XY"];
+
         if (!end) return;
+        unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
         if (frd.textContent.trim().length < 20) {frd.innerHTML = end.html}
         frd.dataset.takafujiEndingDone = "1";

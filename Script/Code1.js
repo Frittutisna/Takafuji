@@ -308,6 +308,113 @@ campaignTrail_temp.modBoxTheme = {
     "scrollbar_width"               : "thin"
 };
 
+campaignTrail_temp.achievements = {
+    "2AM Intruder": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Hand Yuuki to the dorm monitors"
+    },
+    "Amendment Powers": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Win with at least two-thirds of the popular vote"
+    },
+    "Ashes and Rust": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Double-cross Moheiji and win the Presidency"
+    },
+    "Behind Enemy Lines": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Carry the Treasury HQ on Election Day"
+    },
+    "Biting the Hand": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Burn the bridge with Mouri"
+    },
+    "Den of Traitors": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Lose the Treasury HQ on Election Day"
+    },
+    "Election Newbie": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Lose on Very Easy difficulty"
+    },
+    "Four-Fifths Clause": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Don't back down from the 80% Rule repeal and win the Presidency"
+    },
+    "Frankenstein Gambit": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Finish 2nd as Moheiji's lapdog"
+    },
+    "Frenzy MAX": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Break the Primary so hard that the runoff refuses to load"
+    },
+    "Ginji-cho Confession": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Admit your relationship with Yuuki on stage"
+    },
+    "Heart of the Hobbyists": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Carry the Arts and Hobbies Wing"
+    },
+    "Kenkou Hoken": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Get slashed"
+    },
+    "Locked Down": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Get pulled deeper into Mouri's machine than you intended"
+    },
+    "Long-Form Audit": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Roast the birther conspiracy with an audit joke"
+    },
+    "Out of the Shadows": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Bring the truth about Kana to light"
+    },
+    "Past the Line": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Clear the Primary threshold"
+    },
+    "Queen of Hearts": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Admit your relationship with Yuuki on stage and win the Presidency"
+    },
+    "Recount Margins": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Win by less than 0.5%"
+    },
+    "Shadow Minister": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Unearth Takafuji's darkest secrets and win the Presidency"
+    },
+    "Sponsored by BetterHelp": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Stop Hazuki from drinking her woes"
+    },
+    "Takafuji Legend": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Win on Very Hard difficulty"
+    },
+    "Tearing Up the Script": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Shred Moheiji's written orders on stage"
+    },
+    "Unbought Horizon": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Win on a pure grassroots campaign"
+    },
+    "Voluntary Audit": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Drop out of the race"
+    },
+    "Wedding Bells": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Get married"
+    }
+};
+
 jet_data = {
     "headerColor"           : "#006464",
     "windowColor"           : "#006464",
@@ -874,6 +981,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 .custom_theme_menu .load-btn,
 #cts-import-apply-btn:not(:disabled),
 #customAlertOkBtn, #customConfirmOkBtn, #saveEditModBtn,
+#achButton[aria-pressed="true"],
 #variableChangesButton[aria-pressed="true"],
 #takafujiCheatToggle[aria-pressed="true"],
 #takafujiBenefitBtn[aria-pressed="true"],
@@ -891,6 +999,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 .custom_theme_menu .load-btn:hover,
 #cts-import-apply-btn:not(:disabled):hover,
 #customAlertOkBtn:hover, #customConfirmOkBtn:hover, #saveEditModBtn:hover,
+#achButton[aria-pressed="true"]:hover,
 #variableChangesButton[aria-pressed="true"]:hover,
 #takafujiCheatToggle[aria-pressed="true"]:hover,
 #takafujiBenefitBtn[aria-pressed="true"]:hover,
@@ -914,11 +1023,6 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 .custom_theme_menu .delete-btn:hover {
     background      : #f2c4c4 !important;
     border-color    : #a34040 !important;
-}
-
-#dataTransferButton {
-    min-width   : 32px      !important;
-    padding     : 0 10px    !important;
 }
 
 #game_window select, .footer select, #themePicker,
@@ -1031,9 +1135,7 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     clear           : both          !important;
 }
 
-.footer > br {display: none !important}
-
-.footer > h4, #theme_picker, #custom_theme_button_container, #showBenefitCheckButton, #cheatMenu, #site_credits {display: none !important}
+.footer > br, .footer > h4, #theme_picker, #custom_theme_button_container, #showBenefitCheckButton, #cheatMenu, #site_credits, #dataTransferButton {display: none !important}
 
 #takafujiCheatBar {
     flex            : 0 0 100%  !important;
@@ -1289,29 +1391,30 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 .overlay_buttons br, #visit_buttons br, .overlay_buttons #no_feedback_button    {display    : none  !important}
 
 #benefitwindow, #achwindow {
-    background      : var(--tk-surface-overlay) !important;
-    border          : 2px solid var(--tk-base)  !important;
-    border-radius   : 7px                       !important;
-    box-shadow      : none                      !important;
-    color           : var(--tk-ink)             !important;
-    z-index         : 1000                      !important;
-    overflow        : hidden                    !important;
-}
-
-#benefitwindow {
     background      : var(--tk-glass-bg) !important;
     backdrop-filter : none !important;
+    border          : 2px solid var(--tk-base) !important;
+    border-radius   : 7px !important;
+    box-shadow      : none !important;
     color           : #ffffff !important;
+    z-index         : 1000 !important;
+    overflow        : hidden !important;
     height          : auto !important;
-    max-height      : 86vh !important;
 }
 
+#benefitwindow {max-height: 86vh !important}
+
 #achwindow {
-    padding-bottom  : 12px !important;
-    max-height      : 72vh !important;
+    width       : min(680px, 92vw)  !important;
+    max-height  : 82vh              !important;
+    padding     : 0                 !important;
+    text-align  : left              !important;
 }
 
 #benefitwindowheader, #achwindowheader {
+    position        : relative !important;
+    display         : block !important;
+    text-align      : center !important;
     background      : var(--tk-modal-head-bot) !important;
     color           : #ffffff !important;
     border-bottom   : 1px solid var(--tk-dark) !important;
@@ -1319,35 +1422,10 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     font-weight     : 600 !important;
     padding         : 9px 38px !important;
     text-shadow     : none !important;
+    cursor          : move !important;
 }
 
-#achclose {
-    position        : absolute !important;
-    top             : 50% !important;
-    bottom          : auto !important;
-    left            : 8px !important;
-    transform       : translateY(-50%) !important;
-    width           : 26px !important;
-    height          : 26px !important;
-    padding         : 0 !important;
-    margin          : 0 !important;
-    background      : rgba(255, 255, 255, 0.16) !important;
-    border          : 1px solid rgba(255, 255, 255, 0.48) !important;
-    border-radius   : 4px !important;
-    color           : #ffffff !important;
-    font-size       : 13px !important;
-    font-weight     : 600 !important;
-    line-height     : 24px !important;
-    cursor          : pointer !important;
-    box-shadow      : none !important;
-}
-
-#achclose:hover {
-    background      : rgba(255, 255, 255, 0.3) !important;
-    border-color    : #ffffff !important;
-}
-
-#benefitclose, .terminal-close {
+#benefitclose, #achclose, .terminal-close {
     position        : absolute !important;
     top             : 50% !important;
     bottom          : auto !important;
@@ -1369,7 +1447,7 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     box-shadow      : none !important;
 }
 
-#benefitclose:hover, .terminal-close:hover {
+#benefitclose:hover, #achclose:hover, .terminal-close:hover {
     background      : rgba(255, 255, 255, 0.18) !important;
     border          : none !important;
     outline         : none !important;
@@ -1411,75 +1489,159 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 #benefitcontent > br {display: none !important}
 
 #achcontent {
-    padding         : 8px 12px 10px     !important;
-    box-sizing      : border-box        !important;
-    max-height      : calc(72vh - 50px) !important;
+    display         : block !important;
+    margin          : 0 !important;
+    padding         : 10px 12px 12px !important;
+    width           : 100% !important;
+    height          : auto !important;
+    max-height      : calc(82vh - 44px) !important;
+    overflow-y      : auto !important;
+    overflow-x      : hidden !important;
+    box-sizing      : border-box !important;
+    text-align      : left !important;
+    color           : #ffffff !important;
     scrollbar-width : thin;
-    scrollbar-color : var(--tk-border) var(--tk-hover-bg);
+    scrollbar-color : var(--tk-border) var(--tk-glass-track);
 }
 
-.ach-search-container {
-    margin  : 4px 0 8px !important;
-    padding : 0         !important;
+.ach-search-container, .ach-controls, .ach-pagination, #legacyViewCheckbox {display: none !important}
+
+.tk-ach-grid {
+    display                 : grid;
+    grid-template-columns   : repeat(2, minmax(0, 1fr));
+    gap                     : 7px;
+    width                   : 100%;
+    box-sizing              : border-box;
 }
 
-.ach-search-input {
-    padding : 6px 10px  !important;
-    height  : 32px      !important;
+.tk-ach-card {
+    display         : flex;
+    align-items     : center;
+    gap             : 9px;
+    padding         : 5px 9px;
+    border-radius   : 5px;
+    background      : rgba(255, 255, 255, 0.06);
+    border          : 1px solid rgba(255, 255, 255, 0.16);
+    box-sizing      : border-box;
+    text-align      : left;
+    transition      : background-color 0.15s ease, border-color 0.15s ease;
 }
 
-.ach-controls, .ach-pagination {
-    gap     : 6px   !important;
-    margin  : 6px 0 !important;
+.tk-ach-card.is-unlocked {
+    background      : rgba(255, 255, 255, 0.11);
+    border-color    : var(--tk-mp-btn-active-border);
 }
 
-.ach-pagination-info {
-    color       : var(--tk-ink-strong)  !important;
-    font-size   : 13px                  !important;
-    font-weight : 600                   !important;
-    line-height : 30px                  !important;
-    padding     : 0 8px                 !important;
+.tk-ach-card.is-locked {opacity: 0.72}
+
+.tk-ach-icon {
+    width           : 46px;
+    height          : 46px;
+    flex            : 0 0 46px;
+    border-radius   : 5px;
+    overflow        : hidden;
+    background      : var(--tk-tv-avatar-bg);
+    border          : 1.5px solid rgba(255, 255, 255, 0.22);
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    box-sizing      : border-box;
 }
 
-.achHolder {
-    outline         : none                          !important;
-    border          : 1.5px solid var(--tk-border)  !important;
-    border-radius   : 6px                           !important;
-    overflow        : hidden                        !important;
-    background      : var(--tk-surface-bot)         !important;
-    margin          : 14px auto                     !important;
-    box-shadow      : none                          !important;
+.tk-ach-card.is-unlocked .tk-ach-icon {border-color: var(--tk-border)}
+
+.tk-ach-icon img {
+    width       : 100%;
+    height      : 100%;
+    object-fit  : cover;
+    display     : block;
 }
 
-.achLabel {
-    background-color    : var(--tk-ach-label);
-    color               : var(--tk-ink-strong);
-    font-size           : 18px      !important;
-    font-weight         : 700       !important;
-    padding             : 6px 48px  !important;
-    align-items         : center    !important;
+.tk-ach-card.is-locked .tk-ach-icon img {filter: grayscale(85%) brightness(0.75)}
+
+.tk-ach-icon-fallback {
+    font-size   : 18px;
+    line-height : 1;
+    color       : var(--tk-tv-sub);
+    user-select : none;
 }
 
-.achLabel p {margin: 4px 0 !important}
+.tk-ach-card.is-unlocked .tk-ach-icon-fallback {color: var(--tk-mp-eq)}
 
-.achBox {
-    outline             : none                          !important;
-    border              : 1.5px solid var(--tk-border)  !important;
-    border-radius       : 6px                           !important;
-    background-color    : var(--tk-head-top);
-    color               : var(--tk-ink-strong);
-    box-shadow          : none                          !important;
+.tk-ach-body {
+    min-width       : 0;
+    flex            : 1 1 auto;
+    display         : flex;
+    flex-direction  : column;
+    gap             : 2px;
 }
 
-.pin-button {
-    background-color    : var(--tk-base) !important;
-    border              : none !important;
-    color               : #ffffff !important;
+.tk-ach-title {
+    font-size   : 13px;
+    font-weight : 600;
+    color       : #ffffff;
+    line-height : 1.22;
+    word-break  : break-word;
 }
 
-.pin-button.pinned, .fav-icon {
-    background-color    : #d4882a !important;
-    color               : #ffffff !important;
+.tk-ach-desc {
+    font-size   : 12px;
+    line-height : 1.36;
+    color       : var(--tk-tv-meta);
+    word-break  : break-word;
+}
+
+.tk-ach-empty {
+    background      : rgba(255, 255, 255, 0.06);
+    border          : 1px solid rgba(255, 255, 255, 0.16);
+    border-radius   : 5px;
+    padding         : 16px 14px;
+    text-align      : center;
+    color           : var(--tk-tv-meta);
+    font-size       : 13px;
+    line-height     : 1.5;
+}
+
+.tk-ach-toast-stack {
+    position        : fixed;
+    right           : 16px;
+    bottom          : 16px;
+    z-index         : 10050;
+    display         : flex;
+    flex-direction  : column;
+    gap             : 8px;
+    pointer-events  : none;
+    max-width       : min(360px, calc(100vw - 32px));
+}
+
+.tk-ach-toast {
+    display         : flex;
+    align-items     : center;
+    gap             : 11px;
+    padding         : 10px 12px;
+    border-radius   : 7px;
+    background      : var(--tk-glass-bg);
+    border          : 2px solid var(--tk-base);
+    color           : #ffffff;
+    box-sizing      : border-box;
+    pointer-events  : auto;
+    opacity         : 0;
+    transform       : translateY(10px);
+    transition      : opacity 0.22s ease, transform 0.22s ease;
+}
+
+.tk-ach-toast.is-visible {
+    opacity     : 1;
+    transform   : translateY(0);
+}
+
+.tk-ach-toast-kicker {
+    font-size       : 10.5px;
+    font-weight     : 600;
+    letter-spacing  : 0.4px;
+    text-transform  : uppercase;
+    color           : var(--tk-mp-eq);
+    line-height     : 1.2;
 }
 
 .custom_theme_menu {
@@ -1730,8 +1892,13 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
         border-right    : none  !important;
     }
 
-    #achwindow  {max-height: 86vh               !important}
-    #achcontent {max-height: calc(86vh - 54px)  !important}
+    #achwindow {
+        max-height  : 86vh !important;
+        height      : auto !important;
+    }
+
+    #achcontent     {max-height             : calc(86vh - 44px) !important}
+    .tk-ach-grid    {grid-template-columns  : 1fr}
 }
 `;
 })();
@@ -2077,6 +2244,247 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         const isOpen    = Boolean(term && term.style.display !== "none" && getComputedStyle(term).display !== "none");
 
         btn.setAttribute("aria-pressed", String(isOpen));
+    }
+
+    function syncAchButton() {
+        const btn = document.getElementById("achButton");
+        if (!btn) return;
+
+        const aw        = document.getElementById("achwindow");
+        const isOpen    = Boolean(aw && aw.style.display !== "none" && getComputedStyle(aw).display !== "none");
+
+        btn.setAttribute("aria-pressed", String(isOpen));
+    }
+
+    function getTakafujiAchievements() {
+        if (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && campaignTrail_temp.achievements && Object.keys(campaignTrail_temp.achievements).length > 0) {
+            return campaignTrail_temp.achievements;
+        }
+
+        const modName = (typeof getCurrentModName === "function" && getCurrentModName()) || window.modBeingPlayed;
+        if (modName && typeof allAch === "object" && allAch && allAch[modName]) return allAch[modName];
+
+        return {};
+    }
+
+    function isTakafujiAchUnlocked(achName, achData) {
+        const modName = (typeof getCurrentModName === "function" && getCurrentModName()) || window.modBeingPlayed || "2010TK";
+        if (typeof isAchievementUnlocked === "function") try {if (isAchievementUnlocked(modName, achName, achData)) return true} catch (e) {}
+
+        try {
+            const raw = localStorage.getItem("unlockedAch");
+
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && (parsed[modName + ":" + achName] != null || parsed[achName] != null)) return true;
+            }
+        } catch (e) {}
+
+        return false;
+    }
+
+    function renderTakafujiAchievements() {
+        const contentEl = document.getElementById("achcontent");
+        if (!contentEl) return;
+
+        const achMap        = getTakafujiAchievements();
+        const entries       = Object.entries(achMap).sort(function (a, b) {return a[0].localeCompare(b[0])});
+        contentEl.innerHTML = "";
+
+        if (entries.length === 0) {
+            const empty         = document.createElement("div");
+            empty.className     = "tk-ach-empty";
+            empty.textContent   = "No achievements have been configured for this mod yet";
+
+            contentEl.appendChild(empty);
+            return;
+        }
+
+        const grid      = document.createElement("div");
+        grid.className  = "tk-ach-grid";
+
+        entries.forEach(function (pair) {
+            const name          = pair[0];
+            const data          = pair[1] || {};
+            const unlocked      = isTakafujiAchUnlocked(name, data);
+            const card          = document.createElement("div");
+            card.className      = "tk-ach-card " + (unlocked ? "is-unlocked" : "is-locked");
+            const iconWrap      = document.createElement("div");
+            iconWrap.className  = "tk-ach-icon";
+
+            function mountFallbackIcon() {
+                iconWrap.innerHTML  = "";
+                const glyph         = document.createElement("span");
+                glyph.className     = "tk-ach-icon-fallback";
+                glyph.textContent   = unlocked ? "★" : "✦";
+
+                iconWrap.appendChild(glyph);
+            }
+
+            if (data.image) {
+                const img   = document.createElement("img");
+                img.src     = data.image;
+                img.alt     = name;
+                img.loading = "lazy";
+                img.onerror = mountFallbackIcon;
+
+                iconWrap.appendChild(img);
+            } else mountFallbackIcon();
+
+            const body          = document.createElement("div");
+            body.className      = "tk-ach-body";
+            const title         = document.createElement("div");
+            title.className     = "tk-ach-title";
+            title.textContent   = name;
+            const desc          = document.createElement("div");
+            desc.className      = "tk-ach-desc";
+            desc.textContent    = data.description || "";
+
+            body.appendChild(title);
+            body.appendChild(desc);
+            card.appendChild(iconWrap);
+            card.appendChild(body);
+            grid.appendChild(card);
+        });
+
+        contentEl.appendChild(grid);
+    }
+
+    function patchAchievementsWindow() {
+        const aw = document.getElementById("achwindow");
+
+        if (aw && !aw.dataset.takafujiAchVisObserved && typeof MutationObserver !== "undefined") {
+            aw.dataset.takafujiAchVisObserved = "1";
+            new MutationObserver(syncAchButton).observe(aw, {attributes: true, attributeFilter: ["style", "class"]});
+        }
+
+        const closeBtn = document.getElementById("achclose");
+        if (closeBtn && closeBtn.textContent.trim() !== "✕") closeBtn.textContent = "✕";
+
+        syncAchButton();
+    }
+
+    function openTakafujiAchievements() {
+        const aw = document.getElementById("achwindow");
+        if (!aw) return;
+
+        patchAchievementsWindow     ();
+        renderTakafujiAchievements  ();
+
+        aw.style.display = "block";
+
+        centerFloatingWindowOnce    (aw, 680, 420);
+        syncAchButton               ();
+    }
+
+    function closeTakafujiAchievements() {
+        const aw = document.getElementById("achwindow");
+        if (aw) aw.style.display = "none";
+
+        syncAchButton();
+    }
+
+    function toggleAchievementsWindow() {
+        const aw        = document.getElementById("achwindow");
+        const isOpen    = Boolean(aw && aw.style.display !== "none" && getComputedStyle(aw).display !== "none");
+
+        if (isOpen) closeTakafujiAchievements   ();
+        else        openTakafujiAchievements    ();
+    }
+
+    function showTakafujiAchToast(achName, achData) {
+        if (typeof document === "undefined" || !document.body) return;
+        let stack = document.getElementById("tk-ach-toast-stack");
+
+        if (!stack) {
+            stack           = document.createElement("div");
+            stack.id        = "tk-ach-toast-stack";
+            stack.className = "tk-ach-toast-stack";
+
+            document.body.appendChild(stack);
+        }
+
+        const toast         = document.createElement("div");
+        toast.className     = "tk-ach-toast";
+        const iconWrap      = document.createElement("div");
+        iconWrap.className  = "tk-ach-icon";
+
+        function mountFallback() {
+            iconWrap.innerHTML  = "";
+            const glyph         = document.createElement("span");
+            glyph.className     = "tk-ach-icon-fallback";
+            glyph.textContent   = "★";
+
+            iconWrap.appendChild(glyph);
+        }
+
+        if (achData && achData.image) {
+            const img   = document.createElement("img");
+            img.src     = achData.image;
+            img.alt     = achName;
+            img.onerror = mountFallback;
+
+            iconWrap.appendChild(img);
+        } else mountFallback();
+
+        const body          = document.createElement("div");
+        body.className      = "tk-ach-body";
+        const kicker        = document.createElement("div");
+        kicker.className    = "tk-ach-toast-kicker";
+        kicker.textContent  = "Achievement Unlocked";
+        const title         = document.createElement("div");
+        title.className     = "tk-ach-title";
+        title.textContent   = achName;
+        const desc          = document.createElement("div");
+        desc.className      = "tk-ach-desc";
+        desc.textContent    = (achData && achData.description) || "";
+
+        body    .appendChild(kicker);
+        body    .appendChild(title);
+        body    .appendChild(desc);
+        toast   .appendChild(iconWrap);
+        toast   .appendChild(body);
+        stack   .appendChild(toast);
+
+        requestAnimationFrame(function () {toast.classList.add("is-visible")});
+
+        setTimeout(function () {
+            toast.classList.remove("is-visible");
+            setTimeout(function () {toast.remove()}, 260);
+        }, 4800);
+    }
+
+    function unlockTakafujiAchievement(achName) {
+        const achMap    = getTakafujiAchievements();
+        const achData   = achMap[achName];
+
+        if (!achData)                                   return;
+        if (isTakafujiAchUnlocked(achName, achData))    return;
+
+        const modName   = (typeof getCurrentModName === "function" && getCurrentModName()) || window.modBeingPlayed || "2010TK";
+        const key       = modName + ":" + achName;
+        const record    = Object.assign({}, achData, {modName: modName, achName: achName});
+
+        try {
+            const raw       = localStorage.getItem("unlockedAch");
+            const stored    = raw ? JSON.parse(raw) : {};
+            stored[key]     = record;
+
+            localStorage.setItem("unlockedAch", JSON.stringify(stored));
+        } catch (e) {}
+
+        try {if (typeof window.unlockedAch === "object" && window.unlockedAch !== null) window.unlockedAch[key] = record} catch (e) {}
+
+        renderTakafujiAchievements  ();
+        showTakafujiAchToast        (achName, achData);
+    }
+
+    if (typeof window !== "undefined") {
+        window.openAchievements             = openTakafujiAchievements;
+        window.closeAchievements            = closeTakafujiAchievements;
+        window.addAllAchievements           = renderTakafujiAchievements;
+        window.takafujiUnlockAchievement    = unlockTakafujiAchievement;
+        window.unlockAchievement            = unlockTakafujiAchievement;
     }
 
     if (typeof window !== "undefined") {
@@ -2715,15 +3123,25 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                     syncMobileModeLabel();
                 }
 
-                if (transferBtn) {
-                    transferBtn.removeAttribute("style");
-                    footer.insertBefore(transferBtn, hr);
-                }
+                if (transferBtn) transferBtn.remove();
 
                 siteCredits.innerHTML       = "";
                 siteCredits.style.display   = "none";
             } else footer.insertBefore(cheatToggleBtn, hr);
         }
+
+        const achBtn = document.getElementById("achButton");
+
+        if (achBtn && !achBtn.dataset.takafujiAchBound) {
+            achBtn.dataset.takafujiAchBound = "1";
+
+            achBtn.removeAttribute  ("onclick");
+            achBtn.setAttribute     ("aria-pressed", "false");
+            achBtn.addEventListener ("click", toggleAchievementsWindow);
+        }
+
+        const strayTransferBtn = document.getElementById("dataTransferButton");
+        if (strayTransferBtn) strayTransferBtn.remove();
 
         const goBackBtn = document.getElementById("goBackButton");
         if (goBackBtn && goBackBtn.textContent.trim() !== "Exit Mod") goBackBtn.textContent = "Exit Mod";
@@ -2731,10 +3149,13 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         syncMobileModeLabel     ();
         syncBenefitButton       ();
         syncConsoleButton       ();
+        syncAchButton           ();
         syncCheatAvailability   ();
 
         if (typeof window.syncVariableChangesButton === "function") window.syncVariableChangesButton();
-        patchBenefitCheckerWindow();
+
+        patchBenefitCheckerWindow   ();
+        patchAchievementsWindow     ();
 
         const term = document.querySelector(".terminal-container");
         if (term) patchConsoleWindow(term);
