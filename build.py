@@ -237,6 +237,37 @@ def parse_glossary(filepath):
     entries.sort(key = lambda e: -len(e["searchString"]))
     return entries
 
+MUSIC_BASE_URL      = "https://file.garden/agPr6wzKlhVH5W33/TCT/Music"
+ELECTION_MUSIC_URL  = f"{MUSIC_BASE_URL}/21.mp3"
+
+def parse_music(filepath):
+    with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
+
+    tracks  = []
+    line_re = re.compile(r"^(\d+)\.\s+(.+)$")
+
+    for raw in lines:
+        line = raw.strip()
+        if not line: continue
+
+        m = line_re.match(line)
+        if not m: continue
+
+        num_str = m.group(1).zfill(2)
+        rest    = m.group(2).strip()
+
+        if " by " in rest   : title, artist = rest.rsplit(" by ", 1)
+        else                : title, artist = rest, ""
+
+        tracks.append({
+            "id"        : num_str,
+            "title"     : title.strip(),
+            "artist"    : artist.strip(),
+            "url"       : f"{MUSIC_BASE_URL}/{num_str}.mp3",
+        })
+
+    return tracks
+
 def parse_endings(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
 
@@ -1571,6 +1602,405 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 .takafuji-ref-box a         {text-decoration    : underline !important}
 .takafuji-ref-box a:hover   {color              : #b8f2f2   !important}
+
+@keyframes tkEqBar1 {
+    0%, 100%    {height: 4px}
+    50%         {height: 13px}
+}
+
+@keyframes tkEqBar2 {
+    0%, 100%    {height: 11px}
+    45%         {height: 4px}
+    80%         {height: 14px}
+}
+
+@keyframes tkEqBar3 {
+    0%, 100%    {height: 6px}
+    35%         {height: 12px}
+    70%         {height: 3px}
+}
+
+@keyframes tkHeartPop {
+    0%      {transform: scale(1)}
+    45%     {transform: scale(1.28)}
+    100%    {transform: scale(1)}
+}
+
+#takafuji_music_player {
+    width           : 100%;
+    box-sizing      : border-box;
+    margin          : 0 auto 0.75em;
+    background      : linear-gradient(180deg, rgba(0, 44, 46, 0.96) 0%, rgba(0, 26, 28, 0.98) 100%);
+    border          : 1px solid rgba(255, 255, 255, 0.24);
+    border-top      : 2px solid var(--tk-teal-bright, #007777);
+    border-radius   : 6px;
+    box-shadow      : 0 6px 20px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    color           : #eef9f9;
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    overflow        : hidden;
+    user-select     : none;
+    outline         : none;
+}
+
+#takafuji_music_player.tk-mp-hidden {display: none !important}
+
+.tk-mp-top {
+    display         : flex;
+    align-items     : center;
+    justify-content : space-between;
+    gap             : 12px;
+    padding         : 8px 14px 7px;
+    background      : linear-gradient(90deg, rgba(0, 87, 87, 0.55) 0%, rgba(0, 52, 54, 0.35) 100%);
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.tk-mp-meta {
+    display     : flex;
+    align-items : center;
+    gap         : 10px;
+    min-width   : 0;
+    flex        : 1 1 auto;
+}
+
+.tk-mp-badge {
+    display                 : inline-flex;
+    align-items             : center;
+    gap                     : 6px;
+    padding                 : 2px 8px;
+    border-radius           : 4px;
+    background              : rgba(0, 20, 22, 0.55);
+    border                  : 1px solid rgba(110, 195, 195, 0.3);
+    font-size               : 11px;
+    font-weight             : 600;
+    color                   : #a9dede;
+    font-variant-numeric    : tabular-nums;
+    flex                    : 0 0 auto;
+    letter-spacing          : 0.4px;
+}
+
+.tk-mp-eq {
+    display     : inline-flex;
+    align-items : flex-end;
+    gap         : 2px;
+    height      : 14px;
+    width       : 11px;
+}
+
+.tk-mp-eq span {
+    display         : block;
+    width           : 2.5px;
+    height          : 4px;
+    border-radius   : 1px;
+    background      : #6fd3d3;
+    transition      : height 0.18s ease, opacity 0.18s ease;
+    opacity         : 0.55;
+}
+
+#takafuji_music_player.is-playing .tk-mp-eq span                    {opacity    : 1}
+#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(1)       {animation  : tkEqBar1 0.85s ease-in-out infinite}
+#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(2)       {animation  : tkEqBar2 0.72s ease-in-out infinite}
+#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(3)       {animation  : tkEqBar3 0.94s ease-in-out infinite}
+
+.tk-mp-track-text {
+    display         : flex;
+    align-items     : baseline;
+    gap             : 7px;
+    min-width       : 0;
+    flex            : 1 1 auto;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-mp-title {
+    font-size       : 14px;
+    font-weight     : 600;
+    color           : #ffffff;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-mp-sep {
+    color       : rgba(169, 222, 222, 0.5);
+    font-size   : 12px;
+    flex        : 0 0 auto;
+}
+
+.tk-mp-artist {
+    font-size       : 12.5px;
+    color           : #a6d4d4;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-mp-modes {
+    display     : flex;
+    align-items : center;
+    gap         : 4px;
+    flex        : 0 0 auto;
+}
+
+.tk-mp-deck {
+    display     : flex;
+    align-items : center;
+    gap         : 14px;
+    padding     : 8px 14px 9px;
+}
+
+.tk-mp-transport {
+    display     : flex;
+    align-items : center;
+    gap         : 6px;
+    flex        : 0 0 auto;
+}
+
+.tk-mp-btn {
+    position        : relative;
+    display         : inline-flex;
+    align-items     : center;
+    justify-content : center;
+    width           : 28px;
+    height          : 28px;
+    padding         : 0;
+    margin          : 0;
+    border          : 1px solid transparent;
+    border-radius   : 5px;
+    background      : transparent;
+    color           : #cdeaea;
+    cursor          : pointer;
+    transition      : background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease, transform 0.1s ease;
+    box-sizing      : border-box;
+    outline         : none;
+}
+
+.tk-mp-btn:hover {
+    background      : rgba(255, 255, 255, 0.11);
+    border-color    : rgba(140, 215, 215, 0.28);
+    color           : #ffffff;
+}
+
+.tk-mp-btn:active {transform: scale(0.94)}
+
+.tk-mp-btn:focus-visible {
+    border-color    : #7ee0e0;
+    box-shadow      : 0 0 0 2px rgba(126, 224, 224, 0.3);
+}
+
+.tk-mp-btn svg {
+    width           : 16px;
+    height          : 16px;
+    display         : block;
+    pointer-events  : none;
+}
+
+.tk-mp-btn.is-active {
+    background      : rgba(0, 128, 128, 0.45);
+    border-color    : rgba(111, 211, 211, 0.55);
+    color           : #ffffff;
+}
+
+.tk-mp-btn.tk-mp-play {
+    width           : 34px;
+    height          : 34px;
+    border-radius   : 50%;
+    background      : linear-gradient(180deg, #008282 0%, #005b5b 100%);
+    border          : 1.5px solid rgba(152, 232, 232, 0.52);
+    color           : #ffffff;
+    box-shadow      : 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.tk-mp-btn.tk-mp-play:hover {
+    background      : linear-gradient(180deg, #009494 0%, #006a6a 100%);
+    border-color    : rgba(190, 245, 245, 0.78);
+}
+
+.tk-mp-btn.tk-mp-play svg {
+    width   : 17px;
+    height  : 17px;
+}
+
+.tk-mp-btn.tk-mp-fav.is-popping svg {animation: tkHeartPop 0.28s ease-out}
+
+.tk-mp-scrub {
+    display     : flex;
+    align-items : center;
+    gap         : 9px;
+    flex        : 1 1 auto;
+    min-width   : 140px;
+}
+
+.tk-mp-time {
+    font-size               : 11px;
+    color                   : #a4d1d1;
+    min-width               : 34px;
+    text-align              : center;
+    font-variant-numeric    : tabular-nums;
+    flex                    : 0 0 auto;
+}
+
+.tk-mp-bar-wrap {
+    position    : relative;
+    flex        : 1 1 auto;
+    height      : 20px;
+    display     : flex;
+    align-items : center;
+    cursor      : pointer;
+}
+
+.tk-mp-bar-track {
+    position        : absolute;
+    left            : 0;
+    right           : 0;
+    height          : 5px;
+    border-radius   : 99px;
+    background      : rgba(255, 255, 255, 0.14);
+    overflow        : hidden;
+    pointer-events  : none;
+}
+
+.tk-mp-bar-buf {
+    position            : absolute;
+    inset               : 0;
+    background          : rgba(154, 224, 224, 0.26);
+    transform-origin    : left center;
+    transform           : scaleX(0);
+    pointer-events      : none;
+}
+
+.tk-mp-bar-fill {
+    position            : absolute;
+    inset               : 0;
+    background          : #4dc8c8;
+    transform-origin    : left center;
+    transform           : scaleX(0);
+    pointer-events      : none;
+}
+
+.tk-mp-bar-thumb {
+    position        : absolute;
+    left            : 0;
+    width           : 12px;
+    height          : 12px;
+    margin-left     : -6px;
+    border-radius   : 50%;
+    background      : #eafafa;
+    border          : 2px solid #006464;
+    box-shadow      : 0 1px 4px rgba(0, 0, 0, 0.45);
+    pointer-events  : none;
+    transform       : translate3d(0, 0, 0);
+    box-sizing      : border-box;
+    transition      : width 0.12s ease, height 0.12s ease, margin-left 0.12s ease;
+}
+
+.tk-mp-bar-wrap:hover .tk-mp-bar-thumb {
+    width       : 14px;
+    height      : 14px;
+    margin-left : -7px;
+}
+
+.tk-mp-seeker {
+    position    : absolute;
+    inset       : 0;
+    width       : 100%;
+    height      : 100%;
+    margin      : 0;
+    opacity     : 0;
+    cursor      : pointer;
+    z-index     : 2;
+}
+
+.tk-mp-vol {
+    display     : flex;
+    align-items : center;
+    gap         : 6px;
+    flex        : 0 0 auto;
+}
+
+.tk-mp-vol-wrap {
+    position    : relative;
+    width       : 76px;
+    height      : 18px;
+    display     : flex;
+    align-items : center;
+    cursor      : pointer;
+}
+
+.tk-mp-vol-track {
+    position        : absolute;
+    left            : 0;
+    right           : 0;
+    height          : 4px;
+    border-radius   : 99px;
+    background      : rgba(255, 255, 255, 0.18);
+    overflow        : hidden;
+    pointer-events  : none;
+}
+
+.tk-mp-vol-fill {
+    position            : absolute;
+    inset               : 0;
+    background          : #4dc8c8;
+    transform-origin    : left center;
+    transform           : scaleX(0.25);
+    pointer-events      : none;
+}
+
+.tk-mp-vol-thumb {
+    position        : absolute;
+    left            : 25%;
+    width           : 11px;
+    height          : 11px;
+    margin-left     : -5.5px;
+    border-radius   : 50%;
+    background      : #eafafa;
+    border          : 1.5px solid #005757;
+    box-shadow      : 0 1px 3px rgba(0, 0, 0, 0.4);
+    pointer-events  : none;
+    box-sizing      : border-box;
+}
+
+.tk-mp-vol-slider {
+    position    : absolute;
+    inset       : 0;
+    width       : 100%;
+    height      : 100%;
+    margin      : 0;
+    padding     : 0;
+    opacity     : 0;
+    cursor      : pointer;
+    z-index     : 2;
+}
+
+.tk-mp-vol-pct {
+    font-size               : 11px;
+    color                   : #a4d1d1;
+    min-width               : 30px;
+    text-align              : right;
+    font-variant-numeric    : tabular-nums;
+}
+
+@media only screen and (max-width: 768px) {
+    .tk-mp-top {
+        padding : 7px 10px 6px;
+        gap     : 8px;
+    }
+
+    .tk-mp-deck {
+        flex-wrap       : wrap;
+        gap             : 8px 10px;
+        padding         : 7px 10px 8px;
+        justify-content : space-between;
+    }
+
+    .tk-mp-scrub {
+        order   : -1;
+        flex    : 1 0 100%;
+    }
+
+    .tk-mp-vol-wrap {width: 64px}
+}
 
 @media only screen and (max-width: 768px) {
     .inner_window_question {margin: 10px 8px 0 8px !important}
@@ -3085,6 +3515,591 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
     }
 
+    let syncMusicPlayerMode = function () {};
+
+    (function initTakafujiMusicPlayer() {
+        if (typeof document === "undefined" || typeof window === "undefined")                                                       return;
+        if (typeof TAKAFUJI_MUSIC_TRACKS === "undefined" || !Array.isArray(TAKAFUJI_MUSIC_TRACKS) || !TAKAFUJI_MUSIC_TRACKS.length) return;
+        if (typeof window._takafujiMusicCleanup === "function")                                                                     try {window._takafujiMusicCleanup()} catch (e) {}
+
+        const STORAGE_KEY       = "takafuji_music_state_v2";
+        const ELECTION_BG_URL   = (typeof TAKAFUJI_ELECTION_MUSIC_URL !== "undefined" && TAKAFUJI_ELECTION_MUSIC_URL) ? TAKAFUJI_ELECTION_MUSIC_URL : "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/21.mp3";
+
+        const SVG = {
+            play        : '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>',
+            pause       : '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>',
+            prev        : '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6l-8.5 6z"/></svg>',
+            next        : '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6v12z"/></svg>',
+            shuffle     : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>',
+            repeat      : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>',
+            repeatOne   : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/><path d="M12.3 9.2v5.6M10.8 10.4L12.3 9.2" stroke-width="1.8"/></svg>',
+            heart       : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
+            heartOn     : '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
+            volHigh     : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>',
+            volMute     : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>'
+        };
+
+        function loadSaved() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                return raw ? JSON.parse(raw) : {};
+            } catch (e) {return {}}
+        }
+
+        function saveState(patch) {
+            try {
+                const next = Object.assign(loadSaved(), patch);
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+            } catch (e) {}
+        }
+
+        function shuffleCopy(arr) {
+            const out = arr.slice();
+
+            for (let i = out.length - 1; i > 0; i--) {
+                const j     = Math.floor(Math.random() * (i + 1));
+                const tmp   = out[i];
+                out[i]      = out[j];
+                out[j]      = tmp;
+            }
+
+            return out;
+        }
+
+        function fmtTime(sec) {
+            if (!isFinite(sec) || sec < 0) return "--:--";
+
+            const total = Math.floor(sec);
+            const m     = Math.floor(total / 60);
+            const s     = total % 60;
+
+            return m + ":" + (s < 10 ? "0" + s : s);
+        }
+
+        const saved         = loadSaved();
+        const baseTracks    = TAKAFUJI_MUSIC_TRACKS.slice();
+        let isShuffle       = Boolean(saved.shuffle);
+        let repeatMode      = ["all", "one", "none"].includes(saved.repeatMode) ? saved.repeatMode : "all";
+        let volume          = (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 1) ? saved.volume : 0.1;
+        let isMuted         = Boolean(saved.muted);
+        let lastNonZeroVol  = volume > 0 ? volume : 0.1;
+        let likedIds        = new Set(Array.isArray(saved.favorites) ? saved.favorites : []);
+        let order           = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
+        let currentIndex    = 0;
+
+        if (saved.lastTrackId) {
+            const foundIdx = order.findIndex(function (t) {return t.id === saved.lastTrackId});
+            if (foundIdx >= 0) currentIndex = foundIdx;
+        }
+
+        const mainAudio             = new Audio();
+        mainAudio.preload           = "metadata";
+        const electionAudio         = new Audio();
+        electionAudio.preload       = "none";
+        electionAudio.loop          = true;
+        electionAudio.src           = ELECTION_BG_URL;
+        let isSeeking               = false;
+        let rafId                   = 0;
+        let barWidth                = 0;
+        let inElectionCoverage      = false;
+        let resumeAfterElection     = false;
+        let pendingElectionRetry    = false;
+
+        const oldEl = document.getElementById("takafuji_music_player");
+        if (oldEl) oldEl.remove();
+
+        const root      = document.createElement("div");
+        root.id         = "takafuji_music_player";
+        root.tabIndex   = 0;
+
+        root.setAttribute("role",       "region");
+        root.setAttribute("aria-label", "Soundtrack Player");
+
+        root.innerHTML =
+            '<div class="tk-mp-top">' +
+                '<div class="tk-mp-meta">' +
+                    '<div class="tk-mp-badge">' +
+                        '<span class="tk-mp-eq" aria-hidden="true"><span></span><span></span><span></span></span>' +
+                        '<span class="tk-mp-idx">01 / ' + String(order.length).padStart(2, "0") + '</span>' +
+                    '</div>' +
+                    '<div class="tk-mp-track-text" role="status" aria-live="polite">' +
+                        '<span class="tk-mp-title"></span>' +
+                        '<span class="tk-mp-sep" aria-hidden="true">·</span>' +
+                        '<span class="tk-mp-artist"></span>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="tk-mp-modes">' +
+                    '<button type="button" class="tk-mp-btn tk-mp-fav" title="Favorite" aria-label="Favorite" aria-pressed="false">' + SVG.heart + '</button>' +
+                    '<button type="button" class="tk-mp-btn tk-mp-shuffle" title="Shuffle" aria-label="Shuffle" aria-pressed="false">' + SVG.shuffle + '</button>' +
+                    '<button type="button" class="tk-mp-btn tk-mp-repeat" title="Repeat" aria-label="Repeat">' + SVG.repeat + '</button>' +
+                '</div>' +
+            '</div>' +
+            '<div class="tk-mp-deck">' +
+                '<div class="tk-mp-transport">' +
+                    '<button type="button" class="tk-mp-btn tk-mp-prev" title="Previous" aria-label="Previous">' + SVG.prev + '</button>' +
+                    '<button type="button" class="tk-mp-btn tk-mp-play" title="Play" aria-label="Play">' + SVG.play + '</button>' +
+                    '<button type="button" class="tk-mp-btn tk-mp-next" title="Next" aria-label="Next">' + SVG.next + '</button>' +
+                '</div>' +
+                '<div class="tk-mp-scrub">' +
+                    '<span class="tk-mp-time tk-mp-cur">0:00</span>' +
+                    '<div class="tk-mp-bar-wrap">' +
+                        '<div class="tk-mp-bar-track">' +
+                            '<div class="tk-mp-bar-buf"></div>' +
+                            '<div class="tk-mp-bar-fill"></div>' +
+                        '</div>' +
+                        '<div class="tk-mp-bar-thumb"></div>' +
+                        '<input type="range" class="tk-mp-seeker" min="0" max="100" step="0.1" value="0" aria-label="Seek">' +
+                    '</div>' +
+                    '<span class="tk-mp-time tk-mp-dur">--:--</span>' +
+                '</div>' +
+                '<div class="tk-mp-vol">' +
+                    '<button type="button" class="tk-mp-btn tk-mp-mute" title="Mute" aria-label="Mute">' + SVG.volHigh + '</button>' +
+                    '<div class="tk-mp-vol-wrap">' +
+                        '<div class="tk-mp-vol-track"><div class="tk-mp-vol-fill"></div></div>' +
+                        '<div class="tk-mp-vol-thumb"></div>' +
+                        '<input type="range" class="tk-mp-vol-slider" min="0" max="1" step="0.01" value="' + volume + '" aria-label="Volume">' +
+                    '</div>' +
+                    '<span class="tk-mp-vol-pct">' + Math.round(volume * 100) + '%</span>' +
+                '</div>' +
+            '</div>';
+
+        const gw = document.getElementById("game_window");
+
+        if      (gw && gw.parentNode)   gw.parentNode.insertBefore(root, gw.nextSibling);
+        else if (document.body)         document.body.appendChild(root);
+
+        const idxEl     = root.querySelector(".tk-mp-idx");
+        const titleEl   = root.querySelector(".tk-mp-title");
+        const sepEl     = root.querySelector(".tk-mp-sep");
+        const artistEl  = root.querySelector(".tk-mp-artist");
+        const favBtn    = root.querySelector(".tk-mp-fav");
+        const shufBtn   = root.querySelector(".tk-mp-shuffle");
+        const repBtn    = root.querySelector(".tk-mp-repeat");
+        const prevBtn   = root.querySelector(".tk-mp-prev");
+        const playBtn   = root.querySelector(".tk-mp-play");
+        const nextBtn   = root.querySelector(".tk-mp-next");
+        const curEl     = root.querySelector(".tk-mp-cur");
+        const durEl     = root.querySelector(".tk-mp-dur");
+        const barWrap   = root.querySelector(".tk-mp-bar-wrap");
+        const barBuf    = root.querySelector(".tk-mp-bar-buf");
+        const barFill   = root.querySelector(".tk-mp-bar-fill");
+        const barThumb  = root.querySelector(".tk-mp-bar-thumb");
+        const seeker    = root.querySelector(".tk-mp-seeker");
+        const muteBtn   = root.querySelector(".tk-mp-mute");
+        const volFill   = root.querySelector(".tk-mp-vol-fill");
+        const volThumb  = root.querySelector(".tk-mp-vol-thumb");
+        const volSlider = root.querySelector(".tk-mp-vol-slider");
+        const volPctEl  = root.querySelector(".tk-mp-vol-pct");
+
+        function currentTrack() {return order[currentIndex] || order[0]}
+
+        function applyVolume() {
+            const effVol                = isMuted ? 0 : volume;
+            const pct                   = Math.round(effVol * 100);
+            mainAudio.volume            = effVol;
+            mainAudio.muted             = isMuted;
+            electionAudio.volume        = effVol;
+            electionAudio.muted         = isMuted;
+            volSlider.value             = String(effVol);
+            volFill.style.transform     = "scaleX(" + effVol.toFixed(4) + ")";
+            volThumb.style.left         = pct + "%";
+            volPctEl.textContent        = pct + "%";
+            muteBtn.innerHTML           = (isMuted || effVol === 0) ? SVG.volMute : SVG.volHigh;
+            muteBtn.title               = (isMuted || effVol === 0) ? "Unmute" : "Mute";
+
+            muteBtn.setAttribute("aria-label", muteBtn.title);
+        }
+
+        function updateProgressUI(pct, bufPct) {
+            const ratio     = Math.max(0, Math.min(1, pct       / 100));
+            const bufRatio  = Math.max(0, Math.min(1, bufPct    / 100));
+            const w         = barWidth || barWrap.clientWidth || 0;
+
+            barFill     .style.transform = "scaleX      (" + ratio          .toFixed(4) + ")";
+            barBuf      .style.transform = "scaleX      (" + bufRatio       .toFixed(4) + ")";
+            barThumb    .style.transform = "translate3d (" + (w * ratio)    .toFixed(2) + "px, 0, 0)";
+        }
+
+        function getBufferedPct() {
+            if (!mainAudio.duration || !mainAudio.buffered || !mainAudio.buffered.length) return 0;
+
+            try {
+                const end = mainAudio.buffered.end(mainAudio.buffered.length - 1);
+                return (end / mainAudio.duration) * 100;
+            } catch (e) {return 0}
+        }
+
+        function syncPlayStateUI() {
+            const playing = !mainAudio.paused && !mainAudio.ended;
+            root.classList.toggle("is-playing", playing);
+
+            playBtn.innerHTML   = playing ? SVG.pause   : SVG.play;
+            playBtn.title       = playing ? "Pause"     : "Play";
+
+            playBtn.setAttribute("aria-label", playBtn.title);
+        }
+
+        function syncModesUI() {
+            const tr    = currentTrack();
+            const liked = Boolean(tr && likedIds.has(tr.id));
+
+            favBtn.classList.toggle("is-active", liked);
+            favBtn.innerHTML = liked ? SVG.heartOn : SVG.heart;
+            favBtn.setAttribute("aria-pressed", String(liked));
+            favBtn.title = liked ? "Unfavorite" : "Favorite";
+
+            shufBtn.classList.toggle("is-active", isShuffle);
+            shufBtn.setAttribute("aria-pressed", String(isShuffle));
+            shufBtn.title = isShuffle ? "Shuffle: On" : "Shuffle: Off";
+
+            repBtn.classList.toggle("is-active", repeatMode !== "none");
+
+            repBtn.innerHTML    = repeatMode === "one" ? SVG.repeatOne : SVG.repeat;
+            repBtn.title        = repeatMode === "one" ? "Repeat: One" : (repeatMode === "all" ? "Repeat: All" : "Repeat: Off");
+
+            repBtn.setAttribute("aria-label", repBtn.title);
+        }
+
+        function syncTrackInfoUI() {
+            const tr = currentTrack();
+            if (!tr) return;
+
+            idxEl.textContent       = String(currentIndex + 1).padStart(2, "0") + " / " + String(order.length).padStart(2, "0");
+            titleEl.textContent     = tr.title;
+            titleEl.title           = tr.title;
+            artistEl.textContent    = tr.artist;
+            artistEl.title          = tr.artist;
+            sepEl.style.display     = tr.artist ? "" : "none";
+
+            syncModesUI();
+        }
+
+        function stopRaf() {
+            if (rafId) {
+                cancelAnimationFrame(rafId);
+                rafId = 0;
+            }
+        }
+
+        function tickProgress() {
+            if (mainAudio.paused || mainAudio.ended || inElectionCoverage) {
+                rafId = 0;
+                return;
+            }
+
+            if (!isSeeking && isFinite(mainAudio.duration) && mainAudio.duration > 0) {
+                const pct           = (mainAudio.currentTime / mainAudio.duration) * 100;
+                seeker.value        = pct.toFixed(2);
+                curEl.textContent   = fmtTime(mainAudio.currentTime);
+
+                updateProgressUI(pct, getBufferedPct());
+            }
+
+            rafId = requestAnimationFrame(tickProgress);
+        }
+
+        function startRaf() {
+            if (!rafId && !mainAudio.paused && !inElectionCoverage) rafId = requestAnimationFrame(tickProgress);
+        }
+
+        function loadTrack(idx, autoPlay) {
+            if (!order.length) return;
+
+            currentIndex    = ((idx % order.length) + order.length) % order.length;
+            const tr        = currentTrack();
+
+            stopRaf();
+
+            mainAudio.src = tr.url;
+            mainAudio.load();
+
+            seeker.value        = "0";
+            curEl.textContent   = "0:00";
+            durEl.textContent   = "--:--";
+
+            updateProgressUI    (0, 0);
+            syncTrackInfoUI     ();
+            saveState           ({lastTrackId: tr.id});
+
+            if (autoPlay && !inElectionCoverage) {
+                const p = mainAudio.play();
+                if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+            }
+
+            syncPlayStateUI();
+        }
+
+        function togglePlay() {
+            if (inElectionCoverage) return;
+
+            if (mainAudio.paused || mainAudio.ended) {
+                const p = mainAudio.play();
+                if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+            } else mainAudio.pause();
+        }
+
+        function playNext(forcePlay) {
+            const shouldPlay = typeof forcePlay === "boolean" ? forcePlay : (!mainAudio.paused || forcePlay === true);
+            loadTrack(currentIndex + 1, shouldPlay);
+        }
+
+        function playPrev() {
+            if (mainAudio.currentTime > 3) {
+                mainAudio.currentTime   = 0;
+                curEl.textContent       = "0:00";
+
+                updateProgressUI(0, getBufferedPct());
+                return;
+            }
+
+            loadTrack(currentIndex - 1, !mainAudio.paused);
+        }
+
+        playBtn.addEventListener("click", togglePlay);
+        nextBtn.addEventListener("click", function () {playNext(!mainAudio.paused)});
+        prevBtn.addEventListener("click", playPrev);
+
+        favBtn.addEventListener("click", function () {
+            const tr = currentTrack();
+            if (!tr) return;
+
+            if (likedIds.has(tr.id)) likedIds.delete(tr.id);
+            else {
+                likedIds.add            (tr.id);
+                favBtn.classList.remove ("is-popping");
+
+                void favBtn.offsetWidth;
+                favBtn.classList.add("is-popping");
+            }
+
+            saveState   ({favorites: Array.from(likedIds)});
+            syncModesUI ();
+        });
+
+        shufBtn.addEventListener("click", function () {
+            const tr    = currentTrack();
+            isShuffle   = !isShuffle;
+            order       = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
+
+            if (tr) {
+                const nextIdx   = order.findIndex(function (x) {return x.id === tr.id});
+                currentIndex    = nextIdx >= 0 ? nextIdx : 0;
+            }
+
+            saveState       ({shuffle: isShuffle});
+            syncTrackInfoUI ();
+        });
+
+        repBtn.addEventListener("click", function () {
+            const modes = ["all", "one", "none"];
+            repeatMode  = modes[(modes.indexOf(repeatMode) + 1) % modes.length];
+
+            saveState   ({repeatMode: repeatMode});
+            syncModesUI ();
+        });
+
+        muteBtn.addEventListener("click", function () {
+            if (isMuted || volume === 0) {
+                isMuted = false;
+                if (volume === 0) volume = lastNonZeroVol || 0.1;
+            } else {
+                lastNonZeroVol  = volume;
+                isMuted         = true;
+            }
+
+            applyVolume ();
+            saveState   ({volume: volume, muted: isMuted});
+        });
+
+        volSlider.addEventListener("input", function () {
+            const v = parseFloat(volSlider.value);
+            if (!isFinite(v)) return;
+
+            volume  = Math.max(0, Math.min(1, v));
+            isMuted = volume === 0;
+
+            if (volume > 0) lastNonZeroVol = volume;
+
+            applyVolume ();
+            saveState   ({volume: volume, muted: isMuted});
+        });
+
+        seeker.addEventListener("pointerdown", function () {isSeeking = true});
+
+        seeker.addEventListener("input", function () {
+            isSeeking = true;
+            const pct = parseFloat(seeker.value) || 0;
+
+            updateProgressUI(pct, getBufferedPct());
+            if (isFinite(mainAudio.duration) && mainAudio.duration > 0) curEl.textContent = fmtTime((pct / 100) * mainAudio.duration);
+        });
+
+        function commitSeek() {
+            if (!isSeeking) return;
+
+            isSeeking = false;
+            const pct = parseFloat(seeker.value) || 0;
+
+            if (isFinite(mainAudio.duration) && mainAudio.duration > 0) {
+                mainAudio.currentTime   = (pct / 100) * mainAudio.duration;
+                curEl.textContent       = fmtTime(mainAudio.currentTime);
+            }
+
+            updateProgressUI(pct, getBufferedPct());
+        }
+
+        seeker.addEventListener("change",       commitSeek);
+        seeker.addEventListener("pointerup",    commitSeek);
+
+        mainAudio.addEventListener("loadedmetadata", function () {
+            durEl.textContent = fmtTime(mainAudio.duration);
+            updateProgressUI(0, getBufferedPct());
+        });
+
+        mainAudio.addEventListener("progress", function () {
+            if (isSeeking) return;
+
+            const pct = (isFinite(mainAudio.duration) && mainAudio.duration > 0) ? (mainAudio.currentTime / mainAudio.duration) * 100 : 0;
+            updateProgressUI(pct, getBufferedPct());
+        });
+
+        mainAudio.addEventListener("play", function () {
+            syncPlayStateUI ();
+            startRaf        ();
+        });
+
+        mainAudio.addEventListener("pause", function () {
+            syncPlayStateUI ();
+            stopRaf         ();
+        });
+
+        mainAudio.addEventListener("ended", function () {
+            stopRaf();
+            if (inElectionCoverage) return;
+
+            if (repeatMode === "one") {
+                mainAudio.currentTime = 0;
+
+                const p = mainAudio.play();
+                if (p && typeof p.catch === "function") p.catch(function () {});
+
+                return;
+            }
+
+            if (repeatMode === "all" || currentIndex < order.length - 1) loadTrack(currentIndex + 1, true);
+            else {
+                updateProgressUI    (100, 100);
+                syncPlayStateUI     ();
+            }
+        });
+
+        mainAudio.addEventListener("error", function () {
+            stopRaf         ();
+            syncPlayStateUI ();
+        });
+
+        root.addEventListener("keydown", function (ev) {
+            const tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
+            if (tag === "input" || tag === "textarea" || tag === "select") return;
+
+            if      (ev.key === " " || ev.key === "k" || ev.key === "K")    {ev.preventDefault(); togglePlay    ()}
+            else if (ev.key === "m" || ev.key === "M")                      {ev.preventDefault(); muteBtn.click ()}
+            else if (ev.key === "s" || ev.key === "S")                      {ev.preventDefault(); shufBtn.click ()}
+            else if (ev.key === "r" || ev.key === "R")                      {ev.preventDefault(); repBtn.click  ()}
+            else if (ev.key === "n" || ev.key === "N")                      {ev.preventDefault(); playNext      (!mainAudio.paused)}
+            else if (ev.key === "p" || ev.key === "P")                      {ev.preventDefault(); playPrev      ()}
+        });
+
+        let ro = null;
+
+        if (typeof ResizeObserver !== "undefined") {
+            ro = new ResizeObserver(function (entries) {
+                for (let i = 0; i < entries.length; i++) {
+                    barWidth = entries[i].contentRect.width;
+                    updateProgressUI(parseFloat(seeker.value) || 0, getBufferedPct());
+                }
+            });
+
+            ro.observe(barWrap);
+        }
+
+        function tryStartElectionAudio() {
+            if (!inElectionCoverage) return;
+            const p = electionAudio.play();
+
+            if (p && typeof p.catch === "function") {
+                p.catch(function () {
+                    if (pendingElectionRetry) return;
+                    pendingElectionRetry = true;
+
+                    const retry = function () {
+                        pendingElectionRetry = false;
+
+                        if (inElectionCoverage && electionAudio.paused) {
+                            const r = electionAudio.play();
+                            if (r && typeof r.catch === "function") r.catch(function () {});
+                        }
+                    };
+
+                    document.addEventListener("pointerdown",    retry, {once: true});
+                    document.addEventListener("keydown",        retry, {once: true});
+                });
+            }
+        }
+
+        syncMusicPlayerMode = function () {
+            const isElection = isElectionNightReveal();
+
+            if (isElection && !inElectionCoverage) {
+                inElectionCoverage  = true;
+                resumeAfterElection = !mainAudio.paused && !mainAudio.ended;
+
+                mainAudio.pause     ();
+                stopRaf             ();
+                root.classList.add  ("tk-mp-hidden");
+
+                electionAudio.currentTime = 0;
+
+                applyVolume             ();
+                tryStartElectionAudio   ();
+            } else if (!isElection && inElectionCoverage) {
+                inElectionCoverage = false;
+
+                electionAudio.pause();
+                electionAudio.currentTime = 0;
+
+                root.classList.remove("tk-mp-hidden");
+
+                if (resumeAfterElection) {
+                    const p = mainAudio.play();
+                    if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+                }
+
+                syncPlayStateUI();
+            }
+        };
+
+        function cleanupMusicPlayer() {
+            stopRaf();
+            if (ro) {try {ro.disconnect()} catch (e) {} ro = null;}
+
+            try {mainAudio      .pause(); mainAudio     .src = ""} catch (e) {}
+            try {electionAudio  .pause(); electionAudio .src = ""} catch (e) {}
+
+            if (root && root.parentNode) root.parentNode.removeChild(root);
+        }
+
+        window._takafujiMusicCleanup = cleanupMusicPlayer;
+        window.addEventListener("beforeunload", cleanupMusicPlayer);
+
+        const exitBtn = document.getElementById("goBackButton");
+        if (exitBtn) exitBtn.addEventListener("click", cleanupMusicPlayer, {once: true});
+
+        applyVolume         ();
+        loadTrack           (currentIndex, true);
+        syncMusicPlayerMode ();
+    })();
+
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
         let ticking     = false;
         const target    = document.getElementById("game_window") || document.body;
@@ -3102,6 +4117,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 polishTakafujiUI            (gw);
                 patchEndGameScreens         (gw);
                 syncElectionNightBroadcast  ();
+                syncMusicPlayerMode         ();
                 rewriteVisitConfirmText     (gw);
                 decorateTooltips            (gw);
 
@@ -3121,6 +4137,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     hideStateSummaryEvPv        (gw);
                     patchEndGameScreens         (gw);
                     syncElectionNightBroadcast  ();
+                    syncMusicPlayerMode         ();
                 } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
             }
 
@@ -3145,26 +4162,26 @@ campaignTrail_temp.multiple_endings = true;
 if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {campaignTrail_temp.election_json[0].fields.has_visits = 0}
 
 const takafujiState = {
-    Route           : "B",
-    Eighty          : 0,
-    Mouri           : 0,
-    CRC             : 0,
-    Chisato         : 0,
-    Budget          : 1,
-    Poise           : 0,
-    Satsuki         : 0,
-    flags           : {},
-    nuked           : {},
-    lastProcessedLen: 0,
-    currentQid      : "Q01",
-    slot            : 0,
-    primaryPassed   : false,
-    ayamePassed     : false,
-    forcedEnding    : null,
-    nextAnswerPk    : 50000,
-    nextFbPk        : 60000,
-    nextSgPk        : 70000,
-    nextSiPk        : 80000
+    Route               : "B",
+    Eighty              : 0,
+    Mouri               : 0,
+    CRC                 : 0,
+    Chisato             : 0,
+    Budget              : 1,
+    Poise               : 0,
+    Satsuki             : 0,
+    flags               : {},
+    nuked               : {},
+    lastProcessedLen    : 0,
+    currentQid          : "Q01",
+    slot                : 0,
+    primaryPassed       : false,
+    ayamePassed         : false,
+    forcedEnding        : null,
+    nextAnswerPk        : 50000,
+    nextFbPk            : 60000,
+    nextSgPk            : 70000,
+    nextSiPk            : 80000
 };
 
 const ISSUE_KEY_TO_PK = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
@@ -3725,20 +4742,20 @@ campaignTrail_temp.global_parameter_json[0].fields.question_count   = 24;
 if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {campaignTrail_temp.election_json[0].fields.has_visits = 1}
 
 const takafujiState = {
-    Hazuki          : 0,
-    Yuuki           : 0,
-    Staff           : 0,
-    Poise           : 0,
-    flags           : {},
-    nuked           : {},
-    lastProcessedLen: 0,
-    currentQid      : "Q01",
-    slot            : 0,
-    forcedEnding    : null,
-    nextAnswerPk    : 50000,
-    nextFbPk        : 60000,
-    nextSgPk        : 70000,
-    nextSiPk        : 80000
+    Hazuki              : 0,
+    Yuuki               : 0,
+    Staff               : 0,
+    Poise               : 0,
+    flags               : {},
+    nuked               : {},
+    lastProcessedLen    : 0,
+    currentQid          : "Q01",
+    slot                : 0,
+    forcedEnding        : null,
+    nextAnswerPk        : 50000,
+    nextFbPk            : 60000,
+    nextSgPk            : 70000,
+    nextSiPk            : 80000
 };
 
 const ISSUE_KEY_TO_PK = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
@@ -4026,12 +5043,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (eff.op === "add" && ISSUE_KEY_TO_PK[eff.var]) {
                 campaignTrail_temp.answer_score_issue_json.push({
                     model   : "campaign_trail.answer_score_issue",
-                    pk:      takafujiState.nextSiPk++,
+                    pk      : takafujiState.nextSiPk++,
                     fields  : {
                         answer              : aPk,
                         issue               : ISSUE_KEY_TO_PK[eff.var],
-                        issue_score         : Math.max(-1, Math.min(1, +(eff.val * 0.25).toFixed(3))),
-                        issue_importance    : Math.min(3, +(Math.abs(eff.val) * 0.6).toFixed(2))
+                        issue_score         : Math.max(-1,  Math.min(1, +(eff.val * 0.25)   .toFixed(3))),
+                        issue_importance    : Math.min(3,   +(Math.abs(eff.val) * 0.6)      .toFixed(2))
                     }
                 });
             }
@@ -4137,7 +5154,7 @@ if (typeof window !== "undefined") {
 syncCandidateEndingMessages();
 """
 
-def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js):
+def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tracks, cyoa_js):
     player_pk                                   = 1001 if mode == "yuuki" else 1002
     q_json, a_json, fb_json, sg_json, si_json   = build_initial_slots(default_q_ids, bank, player_pk)
     usmap_shapes, usmap_labels                  = build_usmap_shapes()
@@ -4175,6 +5192,8 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js)
         f"tooltipList = {json                                           .dumps(glossary,                                        indent = 4, ensure_ascii = False)};", "",
         f"const takafujiBank = {json                                    .dumps(bank,                                            indent = 4, ensure_ascii = False)};", "",
         f"const takafujiEndings = {json                                 .dumps(endings,                                         indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_MUSIC_TRACKS = {json                           .dumps(music_tracks,                                    indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_ELECTION_MUSIC_URL = {json                     .dumps(ELECTION_MUSIC_URL,                              indent = 4, ensure_ascii = False)};", "",
         SHARED_UI_JS.strip(), "", cyoa_js.strip()
     ]
 
@@ -4182,10 +5201,11 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, cyoa_js)
     with open(out_path, "w", encoding = "utf-8") as f: f.write("\n".join(chunks))
 
 def main():
-    glossary    = parse_glossary    (os.path.join(TEXT_DIR, "Glossary.txt"))
-    endings     = parse_endings     (os.path.join(TEXT_DIR, "Ending.txt"))
-    _, y_bank   = parse_script      (os.path.join(TEXT_DIR, "Yuuki.txt"))
-    _, s_bank   = parse_script      (os.path.join(TEXT_DIR, "Satsuki.txt"))
+    glossary        = parse_glossary    (os.path.join(TEXT_DIR, "Glossary.txt"))
+    endings         = parse_endings     (os.path.join(TEXT_DIR, "Ending.txt"))
+    music_tracks    = parse_music       (os.path.join(TEXT_DIR, "Music.txt"))
+    _, y_bank       = parse_script      (os.path.join(TEXT_DIR, "Yuuki.txt"))
+    _, s_bank       = parse_script      (os.path.join(TEXT_DIR, "Satsuki.txt"))
 
     yuuki_default = [
         "Q01",
@@ -4257,17 +5277,16 @@ def main():
         "Q23",
     ]
 
-    write_code2(os.path.join(SCRIPT_DIR, "Code2-Yuuki.js"),     "yuuki",    y_bank, yuuki_default,      endings, glossary, YUUKI_CYOA_JS)
-    write_code2(os.path.join(SCRIPT_DIR, "Code2-Satsuki.js"),   "satsuki",  s_bank, satsuki_default,    endings, glossary, SATSUKI_CYOA_JS)
+    write_code2(os.path.join(SCRIPT_DIR, "Code2-Yuuki.js"),     "yuuki",    y_bank, yuuki_default,      endings, glossary, music_tracks, YUUKI_CYOA_JS)
+    write_code2(os.path.join(SCRIPT_DIR, "Code2-Satsuki.js"),   "satsuki",  s_bank, satsuki_default,    endings, glossary, music_tracks, SATSUKI_CYOA_JS)
 
     assert "Common:"            not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Common:"
     assert "Lone Independent:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Lone Independent:"
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Two Independents:"
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt_two_ind"],   "Q18BD two_ind still has Two Independents:"
 
-    print(f"Parsed {len(glossary)} glossary entries and {len(endings)} endings")
+    print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings, and {len(music_tracks)} music tracks")
     print(f"Yuuki   : {len(y_bank)} questions, Script/Code2-Yuuki.js")
     print(f"Satsuki : {len(s_bank)} questions, Script/Code2-Satsuki.js")
-
 
 if __name__ == "__main__": main()
