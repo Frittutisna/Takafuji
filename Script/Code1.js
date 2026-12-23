@@ -329,6 +329,14 @@ campaignTrail_temp.achievements = {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Burn the bridge with Mouri"
     },
+    "Clean Sweep": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Carry all 18 precincts"
+    },
+    "Degree in Marketing": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Approve the gratuitous cover"
+    },
     "Den of Traitors": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
         "description": "Lose the Treasury HQ on Election Day"
@@ -349,13 +357,13 @@ campaignTrail_temp.achievements = {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "description": "Break the Primary so hard that the runoff refuses to load"
     },
-    "Ginji-cho Confession": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
-        "description": "Admit your relationship with Yuuki on stage"
-    },
     "Heart of the Hobbyists": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
         "description": "Carry the Arts and Hobbies Wing"
+    },
+    "Hope and Change": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Mimic Obama on the campaign trail"
     },
     "Kenkou Hoken": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
@@ -368,10 +376,6 @@ campaignTrail_temp.achievements = {
     "Long-Form Audit": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
         "description": "Roast the birther conspiracy with an audit joke"
-    },
-    "Out of the Shadows": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Bring the truth about Kana to light"
     },
     "Past the Line": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
@@ -396,10 +400,6 @@ campaignTrail_temp.achievements = {
     "Takafuji Legend": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "description": "Win on Very Hard difficulty"
-    },
-    "Tearing Up the Script": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Shred Moheiji's written orders on stage"
     },
     "Unbought Horizon": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
@@ -1491,10 +1491,10 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 #achcontent {
     display         : block !important;
     margin          : 0 !important;
-    padding         : 10px 12px 12px !important;
+    padding         : 10px 12px !important;
     width           : 100% !important;
     height          : auto !important;
-    max-height      : calc(82vh - 44px) !important;
+    max-height      : 350px !important;
     overflow-y      : auto !important;
     overflow-x      : hidden !important;
     box-sizing      : border-box !important;
@@ -1897,7 +1897,7 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
         height      : auto !important;
     }
 
-    #achcontent     {max-height             : calc(86vh - 44px) !important}
+    #achcontent     {max-height             : min(350px, calc(86vh - 44px)) !important}
     .tk-ach-grid    {grid-template-columns  : 1fr}
 }
 `;
@@ -2348,6 +2348,22 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         });
 
         contentEl.appendChild(grid);
+
+        requestAnimationFrame(function () {
+            const cards = grid.querySelectorAll(".tk-ach-card");
+            const cols  = window.innerWidth <= 768 ? 1 : 2;
+
+            const rows = Math.min(5, Math.ceil(cards.length / cols));
+            if (rows <= 0) return;
+
+            const endIdx = Math.min(cards.length, rows * cols) - 1;
+
+            const lastCard = cards[endIdx];
+            if (!lastCard) return;
+
+            const bottom = lastCard.offsetTop + lastCard.offsetHeight;
+            if (bottom > 0) contentEl.style.setProperty("max-height", (bottom + 10) + "px", "important");
+        });
     }
 
     function patchAchievementsWindow() {

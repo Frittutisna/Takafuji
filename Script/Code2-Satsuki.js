@@ -13247,10 +13247,10 @@ cyoAdventure = function (a) {
     const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
 
     if (unlockAch) {
-        if (takafujiState.currentQid === "Q11"      && choiceIdx === 1) unlockAch("2 AM Intruder");
-        if (takafujiState.currentQid === "Q14"      && choiceIdx === 3) unlockAch("Long-Form Audit");
-        if (takafujiState.currentQid === "Q17"      && choiceIdx === 3) unlockAch("Sober Terms");
-        if (takafujiState.currentQid === "Q18-1-A"  && choiceIdx === 3) unlockAch("Ginji-cho Confession");
+        if (takafujiState.currentQid === "Q09" && choiceIdx === 1) unlockAch("Degree in Marketing");
+        if (takafujiState.currentQid === "Q11" && choiceIdx === 1) unlockAch("2AM Intruder");
+        if (takafujiState.currentQid === "Q14" && choiceIdx === 3) unlockAch("Long-Form Audit");
+        if (takafujiState.currentQid === "Q17" && choiceIdx === 3) unlockAch("Sponsored by BetterHelp");
     }
 
     const outcome = resolveOutcome(ch);
@@ -13330,20 +13330,26 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
     if (takafujiState.forcedEnding) return;
     if (code === "S3")              unlock("Queen of Hearts");
 
-    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
-    const totalV    = sorted.reduce((acc, r) => acc + (Number(r.popular_votes) || 0), 0);
-    const won       = sorted[0] && Number(sorted[0].candidate) === 1002;
-    const winPct    = totalV > 0 && sorted[0] ? ((Number(sorted[0].popular_votes) || 0) / totalV) * 100 : 0;
-    const secPct    = totalV > 0 && sorted[1] ? ((Number(sorted[1].popular_votes) || 0) / totalV) * 100 : 0;
-    const ahState   = (campaignTrail_temp.final_state_results || []).find(s => Number(s.state) === 105);
-    const ahTop     = ahState && Array.isArray(ahState.result) && ahState.result.length ? ahState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
+    const sorted        = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const totalV        = sorted.reduce((acc, r) => acc + (Number(r.popular_votes) || 0), 0);
+    const won           = sorted[0] && Number(sorted[0].candidate) === 1002;
+    const winPct        = totalV > 0 && sorted[0] ? ((Number(sorted[0].popular_votes) || 0) / totalV) * 100 : 0;
+    const secPct        = totalV > 0 && sorted[1] ? ((Number(sorted[1].popular_votes) || 0) / totalV) * 100 : 0;
+    const stateResults  = campaignTrail_temp.final_state_results || [];
+    const ahState       = stateResults.find(s => Number(s.state) === 105);
+    const ahTop         = ahState && Array.isArray(ahState.result) && ahState.result.length ? ahState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
 
     if (ahTop && Number(ahTop.candidate) === 1002 && (Number(ahTop.votes) || 0) > 0) unlock("Heart of the Hobbyists");
 
-    const trState   = (campaignTrail_temp.final_state_results || []).find(s => Number(s.state) === 111);
+    const trState   = stateResults.find(s => Number(s.state) === 111);
     const trTop     = trState && Array.isArray(trState.result) && trState.result.length ? trState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
 
     if (trTop && Number(trTop.candidate) !== 1002 && (Number(trTop.votes) || 0) > 0) unlock("Den of Traitors");
+
+    if (stateResults.length >= 18 && stateResults.every(st => {
+        const top = Array.isArray(st.result) && st.result.length ? st.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
+        return top && Number(top.candidate) === 1002 && (Number(top.votes) || 0) > 0;
+    })) unlock("Clean Sweep");
 
     if (won) {
         if (winPct >= (200 / 3))        unlock("Amendment Powers");

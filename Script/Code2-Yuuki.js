@@ -18640,7 +18640,7 @@ function finalizeTakafujiPrimary() {
     }
 
     takafujiState.primaryPassed = true;
-    if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Past the 10% Line");
+    if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Past the Line");
 
     takafujiState.ayamePassed                   = ayamePassed;
     campaignTrail_temp.primary                  = false;
@@ -18705,10 +18705,9 @@ cyoAdventure = function (a) {
     const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
 
     if (unlockAch) {
-        if (takafujiState.currentQid === "Q29"      && choiceIdx === 2)                 unlockAch("Long-Form Audit");
-        if (takafujiState.currentQid === "Q33-1BCD" && choiceIdx === 1)                 unlockAch("Wedding Bells");
-        if (takafujiState.currentQid === "Q33-3BCD" && choiceIdx === 3)                 unlockAch("Out of the Shadows");
-        if (takafujiState.currentQid === "Q40E"     && takafujiState.flags["Q38E-2"])   unlockAch("Tearing Up the Script");
+        if (takafujiState.currentQid === "Q23"      && choiceIdx === 4) unlockAch("Hope and Change");
+        if (takafujiState.currentQid === "Q29"      && choiceIdx === 2) unlockAch("Long-Form Audit");
+        if (takafujiState.currentQid === "Q33-1BCD" && choiceIdx === 1) unlockAch("Wedding Bells");
     }
 
     const outcome = resolveOutcome(ch);
@@ -18794,7 +18793,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     const isVeryHard = Number(campaignTrail_temp.difficulty_level_id) === 5 || Number(campaignTrail_temp.difficulty_level_multiplier) <= 0.85;
 
     if (["PY", "PAY", "PX", "PS", "PM"].includes(code)) {
-        unlock("Game Development Department");
+        unlock("Frenzy MAX");
         return;
     }
 
@@ -18814,15 +18813,21 @@ function unlockYuukiEndingAchievements(code, overall_results) {
 
     if (endingAchMap[code]) unlock(endingAchMap[code]);
 
-    const sorted    = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
-    const totalV    = sorted.reduce((acc, r) => acc + (Number(r.popular_votes) || 0), 0);
-    const won       = sorted[0] && Number(sorted[0].candidate) === 1001;
-    const winPct    = totalV > 0 && sorted[0] ? ((Number(sorted[0].popular_votes) || 0) / totalV) * 100 : 0;
-    const secPct    = totalV > 0 && sorted[1] ? ((Number(sorted[1].popular_votes) || 0) / totalV) * 100 : 0;
-    const trState   = (campaignTrail_temp.final_state_results || []).find(s => Number(s.state) === 111);
-    const trTop     = trState && Array.isArray(trState.result) && trState.result.length ? trState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
+    const sorted        = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const totalV        = sorted.reduce((acc, r) => acc + (Number(r.popular_votes) || 0), 0);
+    const won           = sorted[0] && Number(sorted[0].candidate) === 1001;
+    const winPct        = totalV > 0 && sorted[0] ? ((Number(sorted[0].popular_votes) || 0) / totalV) * 100 : 0;
+    const secPct        = totalV > 0 && sorted[1] ? ((Number(sorted[1].popular_votes) || 0) / totalV) * 100 : 0;
+    const stateResults  = campaignTrail_temp.final_state_results || [];
+    const trState       = stateResults.find(s => Number(s.state) === 111);
+    const trTop         = trState && Array.isArray(trState.result) && trState.result.length ? trState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
 
     if (trTop && Number(trTop.candidate) === 1001 && (Number(trTop.votes) || 0) > 0) unlock("Behind Enemy Lines");
+
+    if (stateResults.length >= 18 && stateResults.every(st => {
+        const top = Array.isArray(st.result) && st.result.length ? st.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
+        return top && Number(top.candidate) === 1001 && (Number(top.votes) || 0) > 0;
+    })) unlock("Clean Sweep");
 
     if (won) {
         if (winPct >= (200 / 3))                                                                                        unlock("Amendment Powers");
