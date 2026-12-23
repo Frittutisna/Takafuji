@@ -164,7 +164,7 @@ campaignTrail_temp.states_json = [
             "abbr": "Y1",
             "electoral_votes": 463,
             "popular_votes": 463,
-            "poll_closing_time": 25,
+            "poll_closing_time": 30,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -177,7 +177,7 @@ campaignTrail_temp.states_json = [
             "abbr": "Y2",
             "electoral_votes": 447,
             "popular_votes": 447,
-            "poll_closing_time": 30,
+            "poll_closing_time": 40,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -190,7 +190,7 @@ campaignTrail_temp.states_json = [
             "abbr": "Y3",
             "electoral_votes": 438,
             "popular_votes": 438,
-            "poll_closing_time": 35,
+            "poll_closing_time": 50,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -203,7 +203,7 @@ campaignTrail_temp.states_json = [
             "abbr": "LB",
             "electoral_votes": 342,
             "popular_votes": 342,
-            "poll_closing_time": 40,
+            "poll_closing_time": 60,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -229,7 +229,7 @@ campaignTrail_temp.states_json = [
             "abbr": "CA",
             "electoral_votes": 314,
             "popular_votes": 314,
-            "poll_closing_time": 45,
+            "poll_closing_time": 70,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -242,7 +242,7 @@ campaignTrail_temp.states_json = [
             "abbr": "MH",
             "electoral_votes": 412,
             "popular_votes": 412,
-            "poll_closing_time": 60,
+            "poll_closing_time": 100,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -255,7 +255,7 @@ campaignTrail_temp.states_json = [
             "abbr": "CN",
             "electoral_votes": 389,
             "popular_votes": 389,
-            "poll_closing_time": 50,
+            "poll_closing_time": 80,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -268,7 +268,7 @@ campaignTrail_temp.states_json = [
             "abbr": "AF",
             "electoral_votes": 364,
             "popular_votes": 364,
-            "poll_closing_time": 55,
+            "poll_closing_time": 90,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -281,7 +281,7 @@ campaignTrail_temp.states_json = [
             "abbr": "GY",
             "electoral_votes": 287,
             "popular_votes": 287,
-            "poll_closing_time": 65,
+            "poll_closing_time": 110,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -294,7 +294,7 @@ campaignTrail_temp.states_json = [
             "abbr": "TR",
             "electoral_votes": 243,
             "popular_votes": 243,
-            "poll_closing_time": 70,
+            "poll_closing_time": 120,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -307,7 +307,7 @@ campaignTrail_temp.states_json = [
             "abbr": "GA",
             "electoral_votes": 261,
             "popular_votes": 261,
-            "poll_closing_time": 75,
+            "poll_closing_time": 130,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -320,7 +320,7 @@ campaignTrail_temp.states_json = [
             "abbr": "SC",
             "electoral_votes": 194,
             "popular_votes": 194,
-            "poll_closing_time": 80,
+            "poll_closing_time": 140,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -333,7 +333,7 @@ campaignTrail_temp.states_json = [
             "abbr": "AS",
             "electoral_votes": 146,
             "popular_votes": 146,
-            "poll_closing_time": 45,
+            "poll_closing_time": 70,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -346,7 +346,7 @@ campaignTrail_temp.states_json = [
             "abbr": "FA",
             "electoral_votes": 291,
             "popular_votes": 291,
-            "poll_closing_time": 85,
+            "poll_closing_time": 150,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -359,7 +359,7 @@ campaignTrail_temp.states_json = [
             "abbr": "TK",
             "electoral_votes": 308,
             "popular_votes": 308,
-            "poll_closing_time": 60,
+            "poll_closing_time": 100,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -372,7 +372,7 @@ campaignTrail_temp.states_json = [
             "abbr": "MS",
             "electoral_votes": 436,
             "popular_votes": 436,
-            "poll_closing_time": 90,
+            "poll_closing_time": 160,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -385,7 +385,7 @@ campaignTrail_temp.states_json = [
             "abbr": "DM",
             "electoral_votes": 306,
             "popular_votes": 306,
-            "poll_closing_time": 75,
+            "poll_closing_time": 130,
             "winner_take_all_flg": 0,
             "election": 20
         }
@@ -10094,12 +10094,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
             path.style.transition   = "fill 0.12s ease";
 
             path.addEventListener("mouseenter", function (ev) {
-                applyTileFill(abbr, hoverFill);
+                const curCfg    = container._takafujiMapOpts || cfg;
+                const curHover  = (curCfg.stateSpecificHoverStyles && curCfg.stateSpecificHoverStyles[abbr] && curCfg.stateSpecificHoverStyles[abbr].fill) || (curCfg.stateHoverStyles && curCfg.stateHoverStyles.fill) || hoverFill;
+
+                applyTileFill(abbr, curHover);
 
                 path.setAttribute("stroke",         "#000000");
                 path.setAttribute("stroke-width",   "2.75");
 
-                if (typeof cfg.mouseover === "function") {try {cfg.mouseover(ev, {name: abbr})} catch (e) {}}
+                if (typeof curCfg.mouseover === "function") {try {curCfg.mouseover(ev, {name: abbr})} catch (e) {}}
                 takafujiHoveredAbbr = abbr;
 
                 syncHoverStateInfo          ();
@@ -10108,13 +10111,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
             });
 
             path.addEventListener("mouseleave", function (ev) {
-                const curFill = (container._takafujiMapOpts.stateSpecificStyles[abbr] && container._takafujiMapOpts.stateSpecificStyles[abbr].fill) || baseFill;
+                const curCfg    = container._takafujiMapOpts || cfg;
+                const curFill   = (curCfg.stateSpecificStyles && curCfg.stateSpecificStyles[abbr] && curCfg.stateSpecificStyles[abbr].fill) || (curCfg.stateStyles && curCfg.stateStyles.fill) || baseFill;
+
                 applyTileFill(abbr, curFill);
 
                 path.setAttribute("stroke",         "#2c3e50");
                 path.setAttribute("stroke-width",   "1.75");
 
-                if (typeof cfg.mouseout === "function") {try {cfg.mouseout(ev, {name: abbr})} catch (e) {}}
+                if (typeof curCfg.mouseout === "function") {try {curCfg.mouseout(ev, {name: abbr})} catch (e) {}}
                 takafujiHoveredAbbr = null;
 
                 syncHoverStateInfo          ();
@@ -10122,7 +10127,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 syncElectionNightBroadcast  ();
             });
 
-            path.addEventListener("click", function (ev) {if (typeof cfg.click === "function") {try {cfg.click(ev, {name: abbr})} catch (e) {}}});
+            path.addEventListener("click", function (ev) {
+                const curCfg = container._takafujiMapOpts || cfg;
+                if (typeof curCfg.click === "function") {try {curCfg.click(ev, {name: abbr})} catch (e) {}}
+            });
+
             svg.appendChild(path);
 
             pathMap[abbr]   = path;
@@ -10180,6 +10189,31 @@ table.takafuji-styled-table .takafuji-table-swatch {
                                 else this._takafujiPathMap[abbr].setAttribute("fill", arg2[abbr].fill);
                             }
                         }
+                    }
+
+                    return;
+                }
+
+                if (arg1 && typeof arg1 === "object" && this._takafujiPathMap && this.querySelector("svg")) {
+                    const nextCfg = Object.assign({
+                        stateStyles                 : {fill: "#C9C9C9", stroke: "#1f3b3b"},
+                        stateHoverStyles            : {fill: "#ffe299"},
+                        stateSpecificStyles         : {},
+                        stateSpecificHoverStyles    : {}
+                    }, arg1);
+
+                    this._takafujiMapOpts = nextCfg;
+
+                    for (const abbr in this._takafujiPathMap) {
+                        if (!Object.prototype.hasOwnProperty.call(this._takafujiPathMap, abbr)) continue;
+                        const isHovered = takafujiHoveredAbbr === abbr;
+
+                        const fill = isHovered
+                            ? ((nextCfg.stateSpecificHoverStyles[abbr] && nextCfg.stateSpecificHoverStyles[abbr].fill) || (nextCfg.stateHoverStyles && nextCfg.stateHoverStyles.fill) || (nextCfg.stateSpecificStyles[abbr] && nextCfg.stateSpecificStyles[abbr].fill) || "#ffe299")
+                            : ((nextCfg.stateSpecificStyles[abbr] && nextCfg.stateSpecificStyles[abbr].fill) || (nextCfg.stateStyles && nextCfg.stateStyles.fill) || "#d9dde0");
+
+                        if (typeof this._takafujiApplyFill === "function")  this._takafujiApplyFill                     (abbr,      fill);
+                        else                                                this._takafujiPathMap[abbr].setAttribute    ("fill",    fill);
                     }
 
                     return;
@@ -11546,8 +11580,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const defHex    = ((ct.global_parameter_json && ct.global_parameter_json[0] && ct.global_parameter_json[0].fields && ct.global_parameter_json[0].fields.default_map_color_hex) || "#C9C9C9").toLowerCase();
                 const curStyle  = mapCont._takafujiMapOpts && mapCont._takafujiMapOpts.stateSpecificStyles && mapCont._takafujiMapOpts.stateSpecificStyles[takafujiHoveredAbbr];
                 const isCalled  = Boolean(curStyle && curStyle.fill && String(curStyle.fill).toLowerCase() !== defHex);
+                const frac      = (stRes && typeof stRes._takafujiRevealFrac === "number") ? stRes._takafujiRevealFrac : (isCalled ? 1 : 0);
 
-                if (stObj && !isCalled) {
+                if (stObj && frac <= 0) {
                     setTicker('<span><strong>' + stObj.fields.name + '</strong>: Returns not yet available</span><span>' + stObj.fields.popular_votes + ' students</span>');
                     return;
                 }
@@ -11555,15 +11590,23 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 if (stObj && stRes && Array.isArray(stRes.result)) {
                     const stTotal = stRes.result.reduce(function (a, b) {return a + (Number(b.votes) || 0)}, 0);
 
-                    const top3 = stRes.result.slice().sort(function (a, b) {return b.votes - a.votes}).slice(0, 3).map(function (r) {
+                    const revRows = stRes.result.map(function (r) {
+                        const rawV = Number(r.votes) || 0;
+                        return {candidate: r.candidate, votes: frac >= 1 ? rawV : Math.round(rawV * frac)};
+                    });
+
+                    const stRevTot  = revRows.reduce(function (a, b) {return a + b.votes}, 0);
+                    const pctIn     = frac >= 1 ? 100 : Math.min(99, Math.max(1, Math.round(frac * 100)));
+
+                    const top3 = revRows.slice().sort(function (a, b) {return b.votes - a.votes}).slice(0, 3).map(function (r) {
                         const cf = candMap.get(Number(r.candidate)) || {};
                         const ln = cf.last_name || ("#" + r.candidate);
-                        const sp = stTotal > 0 ? ((r.votes / stTotal) * 100).toFixed(2) : "0.00";
+                        const sp = stRevTot > 0 ? ((r.votes / stRevTot) * 100).toFixed(2) : "0.00";
 
                         return ln + " " + sp + "%";
                     }).join("  ·  ");
 
-                    setTicker('<span><strong>' + stObj.fields.name + '</strong>: ' + top3 + '</span><span>' + stObj.fields.popular_votes + ' students</span>');
+                    setTicker('<span><strong>' + stObj.fields.name + '</strong> (' + pctIn + '% in): ' + top3 + '</span><span>' + stRevTot.toLocaleString() + '/' + stTotal.toLocaleString() + ' counted</span>');
                     return;
                 }
             }
@@ -11595,6 +11638,368 @@ table.takafuji-styled-table .takafuji-table-swatch {
             } else setTicker('<span>Polls close across Takafuji Academy at 6PM JST</span><span>0 counted</span>');
         }
     }
+
+    (function initTakafujiElectionNight() {
+        if (typeof window === "undefined") return;
+
+        function parseHexRgb(hex) {
+            const clean = String(hex || "").trim().replace(/^#/, "");
+
+            if (clean.length === 3) return [
+                parseInt(clean[0] + clean[0], 16) || 0,
+                parseInt(clean[1] + clean[1], 16) || 0,
+                parseInt(clean[2] + clean[2], 16) || 0
+            ];
+
+            if (clean.length === 6) return [
+                parseInt(clean.slice(0, 2), 16) || 0,
+                parseInt(clean.slice(2, 4), 16) || 0,
+                parseInt(clean.slice(4, 6), 16) || 0
+            ];
+
+            return [201, 201, 201];
+        }
+
+        function blendHexColors(hexA, hexB, weightB) {
+            const w     = Math.max(0, Math.min(1, Number(weightB) || 0));
+            const a     = parseHexRgb(hexA);
+            const b     = parseHexRgb(hexB);
+            const r     = Math.round(a[0] + (b[0] - a[0]) * w);
+            const g     = Math.round(a[1] + (b[1] - a[1]) * w);
+            const bl    = Math.round(a[2] + (b[2] - a[2]) * w);
+
+            return "#" + [r, g, bl].map(function (v) {return Math.max(0, Math.min(255, v)).toString(16).padStart(2, "0")}).join("");
+        }
+
+        function buildStateLookup(ct) {
+            const map = new Map();
+            ((ct && ct.states_json) || []).forEach(function (s) {if (s) map.set(String(s.pk), s.fields || {})});
+
+            return map;
+        }
+
+        function buildCandLookup(ct) {
+            const map = new Map();
+            ((ct && ct.candidate_json) || []).forEach(function (c) {if (c) map.set(String(c.pk), c.fields || {})});
+
+            return map;
+        }
+
+        function ensurePrecinctDropSchedule(stRes, stateMap, forceReset) {
+            if (!stRes)                                                                             return;
+            if (!forceReset && Array.isArray(stRes._takafujiSteps) && stRes._takafujiSteps.length)  return;
+
+            const stFields  = stateMap.get(String(stRes.state))     || {};
+            const pollClose = Number(stFields.poll_closing_time)    || 0;
+            const steps     = [];
+            let cum         = 0;
+
+            while (cum < 1) {
+                const inc   = 0.05 + Math.random() * 0.05;
+                cum         = Math.min(1, cum + inc);
+
+                if (1 - cum < 1e-4) cum = 1;
+                steps.push(cum);
+            }
+
+            stRes._takafujiPollClose    = pollClose;
+            stRes._takafujiSteps        = steps;
+            stRes._takafujiRevealFrac   = 0;
+            stRes.result_time           = pollClose + Math.max(0, steps.length - 1) * 10;
+        }
+
+        function getPrecinctRevealFraction(stRes, time, stateMap) {
+            if (!stRes)         return 0;
+            if (time >= 500)    return 1;
+
+            ensurePrecinctDropSchedule(stRes, stateMap, false);
+
+            const pollClose = Number(stRes._takafujiPollClose) || 0;
+            if (time < pollClose) return 0;
+
+            const idx   = Math.floor((time - pollClose) / 10);
+            const steps = stRes._takafujiSteps || [1];
+
+            return idx >= steps.length ? 1 : steps[idx];
+        }
+
+        window.handleFinalResults = function (t) {
+            const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+            if (!ct || !Array.isArray(ct.final_overall_results) || !Array.isArray(ct.final_state_results)) return 0;
+
+            const stateMap  = buildStateLookup(ct);
+            let completed   = 0;
+
+            ct.final_overall_results.forEach(function (f) {
+                f.popular_votes     = 0;
+                f.electoral_votes   = 0;
+            });
+
+            ct.final_state_results.forEach(function (stRes) {
+                const frac = getPrecinctRevealFraction(stRes, t, stateMap);
+                stRes._takafujiRevealFrac = frac;
+
+                if (frac >= 1) completed++;
+                if (frac <= 0) return;
+
+                (stRes.result || []).forEach(function (g) {
+                    const rawV  = Number(g.votes)           || 0;
+                    const rawEv = Number(g.electoral_votes) || 0;
+                    const revV  = frac >= 1 ? rawV  : Math.round(rawV   * frac);
+                    const revEv = frac >= 1 ? rawEv : Math.round(rawEv  * frac);
+
+                    ct.final_overall_results.forEach(function (h) {if (h.candidate === g.candidate) {
+                        h.popular_votes     += revV;
+                        h.electoral_votes   += revEv;
+                    }});
+                });
+            });
+
+            ct.final_overall_results.forEach(function (f) {f.electoral_votes += (ct.extraEVs && ct.extraEVs[f.candidate]) ? ct.extraEVs[f.candidate] : 0});
+
+            ct.final_overall_results.sort(function (a, b) {
+                if (b.electoral_votes !== a.electoral_votes) return b.electoral_votes - a.electoral_votes;
+                return b.popular_votes - a.popular_votes;
+            });
+
+            return completed;
+        };
+
+        window.mapResultColor = function (time) {
+            const ct            = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+            const candMap       = buildCandLookup(ct);
+            const stateMap      = buildStateLookup(ct);
+            const defHex        = (ct && ct.global_parameter_json && ct.global_parameter_json[0] && ct.global_parameter_json[0].fields && ct.global_parameter_json[0].fields.default_map_color_hex) || "#C9C9C9";
+            const opacity       = (ct && ct.stateOpacity != null) ? ct.stateOpacity : 1;
+            const stateColor    = {};
+
+            ((ct && ct.final_state_results) || []).forEach(function (f) {
+                const frac = getPrecinctRevealFraction(f, time, stateMap);
+                f._takafujiRevealFrac = frac;
+
+                const sorted    = (f.result || []).slice().sort(function (a, b) {return (Number(b.votes) || 0) - (Number(a.votes) || 0)});
+                const leader    = sorted[0] ? candMap.get(String(sorted[0].candidate)) : null;
+                const cHex      = (leader && leader.color_hex) || defHex;
+                let fillHex     = defHex;
+
+                if      (frac >= 1) fillHex = cHex;
+                else if (frac >  0) fillHex = blendHexColors(defHex, cHex, 0.35 + 0.65 * frac);
+
+                stateColor[f.abbr] = {
+                    fill            : fillHex,
+                    "fill-opacity"  : opacity
+                };
+            });
+
+            return {
+                stateStyles                 : {fill: "transparent"},
+                stateHoverStyles            : {fill: "transparent"},
+                stateSpecificStyles         : stateColor,
+                stateSpecificHoverStyles    : stateColor,
+
+                click: function (i, a) {
+                    const stateResElement = typeof $ !== "undefined" ? $("#state_result") : null;
+                    if (!stateResElement || !stateResElement.length || !ct) return;
+
+                    const stateResults = (ct.final_state_results || []).find(function (f) {return String(f.abbr) === String(a.name)});
+                    if (!stateResults) return;
+
+                    const frac = getPrecinctRevealFraction(stateResults, time, stateMap);
+
+                    if (frac <= 0) {
+                        stateResElement.html("<h3>Precinct Results</h3><p>Returns for this precinct are not yet available</p>");
+                        return;
+                    }
+
+                    const stateObj = (ct.states_json || []).find(function (f) {return String(f.fields.abbr) === String(a.name)});
+                    if (!stateObj) return;
+
+                    const pctIn = frac >= 1 ? 100 : Math.min(99, Math.max(1, Math.round(frac * 100)));
+
+                    const resultHtml = (stateResults.result || [])
+                        .slice()    .sort   (function (x, y)    {return (Number(y.votes)    || 0) -         (Number(x.votes) || 0)})
+                        .slice(0, 4).filter (function (f)       {return (Number(f.percent)  || 0) > 0 ||    (Number(f.votes) || 0) > 0})
+                        .map(function (f) {
+                            const candObj = candMap.get(String(f.candidate));
+                            if (!candObj) return "";
+
+                            return '<li><span style="color:' + candObj.color_hex + '; background-color:' + candObj.color_hex + '">--</span> ' + candObj.last_name + ': ' + (100 * (Number(f.percent) || 0)).toFixed(1) + '%</li>';
+                        }).join("");
+
+                    stateResElement.html("<h3>Precinct</h3>" + "<p>" + stateObj.fields.name + " (" + pctIn + "% reporting)</p>" + "<ul>" + resultHtml + "</ul>");
+                }
+            };
+        };
+
+        window.electionNight = function (type, timestep, states) {
+            const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+            if (!ct || typeof $ === "undefined") return;
+
+            clearTimeout(window.results_timeout);
+
+            const isGeneral     = (type || "general") === "general";
+            const globalParam   = (ct.global_parameter_json && ct.global_parameter_json[0] && ct.global_parameter_json[0].fields) || {};
+            const activeStates  = isGeneral ? (ct.states_json || []) : (states || []);
+            const stateMap      = buildStateLookup(ct);
+            const sortedCands   = typeof window.getSortedCands === "function" ? window.getSortedCands() : [];
+            const ignoreEVs     = Number(ct.game_type_id) === 2 || (ct.states_json || []).every(function (s) {return s.fields.electoral_votes <= 0});
+
+            const listHtml = sortedCands.map(function (f) {
+                const hasNoVotes = (ct.final_state_results || []).every(function (st) {return (st.result || []).every(function (c) {return c.candidate !== f.candidate || (c.votes === 0 && c.electoral_votes === 0)})});
+                return hasNoVotes ? "" : '<li><span style="color:' + f.color + '; background-color:' + f.color + '">--</span> ' + f.last_name + ': ' + (!ignoreEVs ? '0 / ' : '') + '0.0%</li>';
+            }).join("");
+
+            const electionObj   = ((ct.election_json || []).find(function (x) {return String(x.pk) === String(ct.election_id)}) || {}).fields || {};
+            const winningEV     = Number(electionObj.winning_electoral_vote_number) || 3001;
+            const fmtWinEV      = typeof window.formatNumbers === "function" ? window.formatNumbers(winningEV) : winningEV.toLocaleString();
+            const evsToWin      = !ignoreEVs ? "</br>" + fmtWinEV + " " + (ct.winDescriptor || "to win") : "";
+            const footerText    = isGeneral ? "Go to Final Results" : "Go back to questions";
+
+            const removeElectionNightWindows = function () {$("#election_night_overlay, #election_night_window").remove()};
+
+            $("#game_window").html(
+                '<div class="game_header">' + (window.corrr || "") + '</div>' +
+                '<div id="main_content_area">' +
+                    '<div id="map_container"></div>' +
+                    '<div id="menu_container">' +
+                        '<div id="overall_result_container">' +
+                            '<div id="overall_result">' +
+                                '<h3>' + (isGeneral ? 'ELECTORAL VOTES' : 'DELEGATES') + '</h3>' +
+                                '<ul>' + listHtml + '</ul>' +
+                                '<p>0% complete ' + evsToWin + '</p>' +
+                            '</div>' +
+                        '</div>' +
+                        '<div id="state_result_container">' +
+                            '<div id="state_result">' +
+                                '<h3>Precinct Results</h3>' +
+                                '<p>Click on a precinct to view detailed results once returns for that precinct arrive</p>' +
+                            '</div>' +
+                        '</div>' +
+                    '</div>' +
+                '</div>' +
+                '<div id="map_footer">' +
+                    '<button id="final_result_button">' + footerText + '</button>' +
+                '</div>' +
+                '<div class="overlay" id="election_night_overlay"></div>' +
+                '<div class="overlay_window" id="election_night_window">' +
+                    '<div class="overlay_window_content" id="election_night_content">' +
+                        '<h3>Advisor Feedback</h3>' +
+                        '<img src="' + (electionObj.advisor_url || "") + '" width="208" height="128"/>' +
+                        '<p>' + (isGeneral ? (ct.ElectionPopup || "") : 'Primary Night is here. You need 10% of the popular vote to make the runoff') + '</p>' +
+                    '</div>' +
+                    '<div class="overlay_buttons" id="election_night_buttons">' +
+                        '<button id="ok_button">OK</button><br>' +
+                    '</div>' +
+                '</div>'
+            );
+
+            const defaultStyles = {};
+
+            activeStates.forEach(function (st) {
+                if (st && st.fields) {
+                    defaultStyles[st.fields.abbr] = {
+                        fill            : globalParam.default_map_color_hex || "#C9C9C9",
+                        "fill-opacity"  : ct.stateOpacity
+                    };
+                }
+            });
+
+            const finalResListener = function () {
+                clearTimeout(window.results_timeout);
+                $("#map_footer").html("<i>Processing Results, wait one moment...</i>");
+
+                if (isGeneral) {
+                    window.handleFinalResults(500);
+                    if (typeof window.m === "function") window.m();
+                } else {
+                    ct.question_number++;
+                    if (typeof window.nextQuestion === "function") window.nextQuestion();
+                }
+            };
+
+            $("#map_container").usmap({
+                stateStyles                 : {fill: "transparent"},
+                stateHoverStyles            : {fill: "transparent"},
+                stateSpecificStyles         : defaultStyles,
+                stateSpecificHoverStyles    : defaultStyles
+            });
+
+            $("#final_result_button").click(finalResListener);
+
+            ct.final_overall_results = (ct.final_state_results && ct.final_state_results[0] && ct.final_state_results[0].result || []).map(function (f) {return {
+                candidate       : f.candidate,
+                electoral_votes : 0,
+                popular_votes   : 0
+            }});
+
+            const overallRes    = ct.final_overall_results;
+            let minPollClose    = Infinity;
+            let finalTotalV     = 0;
+
+            (ct.final_state_results || []).forEach(function (f) {
+                ensurePrecinctDropSchedule(f, stateMap, true);
+
+                if (f._takafujiPollClose < minPollClose) minPollClose = f._takafujiPollClose;
+                (f.result || []).forEach(function (r) {finalTotalV += (Number(r.votes) || 0)});
+            });
+
+            const step      = 10;
+            const startTime = isFinite(minPollClose) ? Math.floor(minPollClose / step) * step : 0;
+            const tickMs    = 2000;
+
+            syncElectionNightBroadcast();
+
+            $("#ok_button").click(function () {
+                removeElectionNightWindows();
+
+                window.results_timeout = setTimeout(function () {
+                    (function loop(time) {
+                        let prevMax = 0;
+                        overallRes.forEach(function (f) {if (f.electoral_votes > prevMax) prevMax = f.electoral_votes});
+
+                        const completedStates   = window.handleFinalResults(time);
+                        const totalVotes        = overallRes.reduce(function (sum, f) {return sum + (Number(f.popular_votes) || 0)}, 0);
+                        let currentMax          = 0;
+
+                        overallRes.forEach(function (f) {if (f.electoral_votes > currentMax) currentMax = f.electoral_votes});
+
+                        const candList  = typeof window.generateCandidateList === "function" ? window.generateCandidateList(sortedCands, overallRes, ct.final_state_results, totalVotes, ignoreEVs) : "";
+                        let h           = finalTotalV > 0 ? Math.min(99, Math.round((totalVotes / finalTotalV) * 100)) : 0;
+                        const p         = window.mapResultColor(time);
+
+                        if (typeof window.updateUsMapStyles === "function") window.updateUsMapStyles(p);
+                        else                                                $("#map_container").usmap(p);
+
+                        $("#overall_result > ul")   .html(candList);
+                        $("#overall_result > p")    .html(h + "% complete " + evsToWin);
+
+                        syncElectionNightBroadcast();
+
+                        if (isGeneral && prevMax < winningEV && currentMax >= winningEV && typeof window.showOutcomePopup === "function") {
+                            window.showOutcomePopup(ct.election_id, overallRes);
+
+                            $("#ok_button").click(function () {
+                                removeElectionNightWindows();
+                                window.results_timeout = setTimeout(function () {loop(time + step)}, tickMs);
+                            });
+
+                            $("#overlay_result_button").click(function () {
+                                removeElectionNightWindows();
+                                finalResListener();
+                            });
+                        } else if (time >= 500 || completedStates >= activeStates.length) {
+                            h = 100;
+
+                            $("#overall_result > ul")   .html(candList);
+                            $("#overall_result > p")    .html(h + "% complete " + evsToWin);
+
+                            syncElectionNightBroadcast();
+                        } else window.results_timeout = setTimeout(function () {loop(time + step)}, tickMs);
+                    })(startTime);
+                }, tickMs);
+            });
+        };
+    })();
 
     let syncMusicPlayerMode = function () {};
 
