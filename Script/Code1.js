@@ -137,7 +137,7 @@ campaignTrail_temp.candidate_json = [{
         "party"                         : "Populist",
         "state"                         : "General Affairs",
         "priority"                      : 1,
-        "description"                   : "Head of General Affairs and instantly recognizable across campus by the eccentric, unmoving mask he wears at all times, Tatsumi Moheiji—derisively dubbed \"That Guy\" by rivals—is a master of populist appeal and political strategy. Positioning himself as a warm, approachable champion of the average student, Moheiji presents a lively, accessible counterweight to Satsuki's cold corporate austerity and her controversial Club Reform Plan. Commanding General Affairs' sprawling organizational apparatus across campus logistics, maintenance oversight, and student work programs, he enters the race with a formidable ground game and deep institutional reach among Takafuji's 6,000 students. With Security unable to publicly field a candidate in the wake of the Oosawa Scandal, Moheiji stands as the clear challenger against Treasury's dominance—promising to defend student life and club traditions while shrewdly maneuvering behind his colorful facade to claim the Student Council Presidency. He trails Satsuki in the polling by some margin, so he has his work cut out for him.",
+        "description"                   : "Head of General Affairs and instantly recognizable across campus by the eccentric, unmoving mask he wears at all times, Tatsumi Moheiji—derisively dubbed \"That Guy\" by critics—is a master of populist appeal and political strategy. Positioning himself as a warm, approachable champion of the average student, Moheiji presents a lively, accessible counterweight to Satsuki's cold corporate austerity and her controversial Club Reform Plan. Commanding General Affairs' sprawling organizational apparatus across campus logistics, maintenance oversight, and student work programs, he enters the race with a formidable ground game and deep institutional reach among Takafuji's 6,000 students. With Security unable to publicly field a candidate in the wake of the Oosawa Scandal, Moheiji stands as the clear challenger against Treasury's dominance—promising to defend student life and club traditions while shrewdly maneuvering behind his colorful facade to claim the Student Council Presidency. He trails Satsuki in the polling by some margin, so he has his work cut out for him.",
         "color_hex"                     : "#c83232",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
@@ -573,7 +573,7 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
     box-shadow      : none !important;
     box-sizing      : border-box !important;
     width           : 100% !important;
-    padding         : 6px 12px !important;
+    padding         : 3px 12px 4px !important;
     margin          : 0 !important;
 }
 
@@ -583,12 +583,18 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
     color           : #ffffff !important;
     letter-spacing  : 0.3px;
     text-shadow     : none !important;
-    margin          : 2px 0 3px !important;
+    line-height     : 1.15 !important;
+    padding         : 0 !important;
+    margin          : 0 0 1px !important;
 }
 
 #wittyquote {
+    display     : block                 !important;
     color       : var(--tk-witty-quote) !important;
     font-size   : 13.5px                !important;
+    line-height : 1.25                  !important;
+    margin      : 0                     !important;
+    padding     : 0                     !important;
     opacity     : 0.92;
 }
 

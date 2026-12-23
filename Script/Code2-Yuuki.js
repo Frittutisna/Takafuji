@@ -132,7 +132,8 @@ const TAKAFUJI_THEME = {
         "image_border": "2px solid #d4882a",
         "scrollbar_color": "#ba8645 #4d310f",
         "scrollbar_width": "thin"
-    }
+    },
+    "header_image_url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Header-Yuuki.jpeg"
 };
 
 const TAKAFUJI_STATE_SHAPES = {
@@ -6771,7 +6772,7 @@ tooltipList = [
     },
     {
         "searchString": "Ooshima",
-        "explanationText": "A recurring mispronunciation of Yuuki's surname (\"Oojima\") by classmates, reporters, and voters across Takafuji—much to his endless exasperation."
+        "explanationText": "A recurring mispronunciation of Yuuki's surname by classmates, reporters, and voters across Takafuji—much to his endless exasperation."
     },
     {
         "searchString": "Primary",
@@ -13977,6 +13978,11 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
             nct_stuff.themes[nct_stuff.selectedTheme].coloring_title        = TAKAFUJI_THEME.coloring_title;
             nct_stuff.themes[nct_stuff.selectedTheme].coloring_window       = TAKAFUJI_THEME.coloring_window;
             nct_stuff.themes[nct_stuff.selectedTheme].coloring_container    = TAKAFUJI_THEME.coloring_container;
+            if (TAKAFUJI_THEME.header_image_url) nct_stuff.themes[nct_stuff.selectedTheme].banner = TAKAFUJI_THEME.header_image_url;
+        }} catch (e) {}
+
+        try {if (typeof jet_data !== "undefined" && jet_data && TAKAFUJI_THEME.header_image_url) {
+            jet_data.bannerImageUrl = TAKAFUJI_THEME.header_image_url;
         }} catch (e) {}
 
         try {if (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && TAKAFUJI_THEME.modBoxTheme) {
@@ -13995,6 +14001,13 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
 
             const themeMeta = document.querySelector('meta[name="theme-color"]');
             if (themeMeta) themeMeta.setAttribute("content", TAKAFUJI_THEME.coloring_window);
+
+            const headerEl = document.getElementById("header");
+
+            if (headerEl && TAKAFUJI_THEME.header_image_url) {
+                headerEl.src            = TAKAFUJI_THEME.header_image_url;
+                headerEl.style.display  = "block";
+            }
         }
     }
 
@@ -14170,7 +14183,7 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     justify-content : center        !important;
     align-items     : center        !important;
     gap             : 12px          !important;
-    margin          : 14px auto 0   !important;
+    margin          : 16px auto 0   !important;
     padding         : 0 16px        !important;
     width           : 100%          !important;
     box-sizing      : border-box    !important;
@@ -14227,7 +14240,8 @@ img#running_mate_pic {
     padding : 0 !important;
 }
 
-#progress_bar {display: none !important}
+.inner_window_sign_display.tk-banner-hidden, #campaign_sign.tk-banner-hidden    {display: none !important}
+#progress_bar                                                                   {display: none !important}
 
 #campaign_sign {
     background-position : center        !important;
@@ -14964,8 +14978,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
 .tk-mp-badge {
     display                 : inline-flex;
     align-items             : center;
-    gap                     : 6px;
-    padding                 : 2px 8px;
+    gap                     : 5px;
+    padding                 : 2px 5px;
     border-radius           : 4px;
     background              : var(--tk-mp-badge-bg, rgba(0, 20, 22, 0.55));
     border                  : 1px solid var(--tk-mp-badge-border, rgba(110, 195, 195, 0.3));
@@ -14982,12 +14996,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
     align-items : flex-end;
     gap         : 2px;
     height      : 14px;
-    width       : 11px;
+    width       : 10px;
 }
 
 .tk-mp-eq span {
     display         : block;
-    width           : 2.5px;
+    width           : 2px;
+    flex            : 0 0 2px;
     height          : 4px;
     border-radius   : 1px;
     background      : var(--tk-mp-eq, #6fd3d3);
@@ -15001,33 +15016,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 #takafuji_music_player.is-playing .tk-mp-eq span:nth-child(3)       {animation  : tkEqBar3 0.94s ease-in-out infinite}
 
 .tk-mp-track-text {
-    display         : flex;
-    align-items     : baseline;
-    gap             : 7px;
     min-width       : 0;
     flex            : 1 1 auto;
-    white-space     : nowrap;
-    overflow        : hidden;
-    text-overflow   : ellipsis;
-}
-
-.tk-mp-title {
-    font-size       : 14px;
-    font-weight     : 600;
-    color           : #ffffff;
-    white-space     : nowrap;
-    overflow        : hidden;
-    text-overflow   : ellipsis;
-}
-
-.tk-mp-sep {
-    color       : var(--tk-mp-sep, rgba(169, 222, 222, 0.5));
-    font-size   : 12px;
-    flex        : 0 0 auto;
-}
-
-.tk-mp-artist {
     font-size       : 12.5px;
+    font-weight     : 400;
     color           : var(--tk-mp-artist, #a6d4d4);
     white-space     : nowrap;
     overflow        : hidden;
@@ -15967,9 +15959,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
         else if (typeof takafujiState !== "undefined" && !!takafujiState.primaryPassed) bannerUrl = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Banner-Yuuki.jpeg";
 
         if (bannerUrl) {
-            if (signWrap && signWrap.style.display  !== "")     signWrap    .style.display          = "";
-            if (sign.style.display                  !== "")     sign        .style.display          = "";
-            if (sign.style.backgroundImage          !== "none") sign        .style.backgroundImage  = "none";
+            if (signWrap) signWrap.classList.remove("tk-banner-hidden");
+
+            sign.classList.remove("tk-banner-hidden");
+            if (sign.style.backgroundImage !== "none") sign.style.backgroundImage = "none";
 
             let img = sign.querySelector("img.takafuji-banner-img");
 
@@ -15983,9 +15976,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             if (img.getAttribute("src") !== bannerUrl) img.setAttribute("src", bannerUrl);
         } else {
-            if (signWrap && signWrap.style.display  !== "none") signWrap    .style.display          = "none";
-            if (sign.style.display                  !== "none") sign        .style.display          = "none";
-            if (sign.style.backgroundImage          !== "none") sign        .style.backgroundImage  = "none";
+            if (signWrap) signWrap.classList.add("tk-banner-hidden");
+
+            sign.classList.add("tk-banner-hidden");
+            if (sign.style.backgroundImage !== "none") sign.style.backgroundImage = "none";
         }
     }
 
@@ -17560,13 +17554,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 '<div class="tk-mp-meta">' +
                     '<div class="tk-mp-badge">' +
                         '<span class="tk-mp-eq" aria-hidden="true"><span></span><span></span><span></span></span>' +
-                        '<span class="tk-mp-idx">01 / ' + String(order.length).padStart(2, "0") + '</span>' +
+                        '<span class="tk-mp-idx">01/' + String(order.length).padStart(2, "0") + '</span>' +
                     '</div>' +
-                    '<div class="tk-mp-track-text" role="status" aria-live="polite">' +
-                        '<span class="tk-mp-title"></span>' +
-                        '<span class="tk-mp-sep" aria-hidden="true">·</span>' +
-                        '<span class="tk-mp-artist"></span>' +
-                    '</div>' +
+                    '<div class="tk-mp-track-text" role="status" aria-live="polite"></div>' +
                 '</div>' +
                 '<div class="tk-mp-modes">' +
                     '<button type="button" class="tk-mp-btn tk-mp-fav" title="Favorite" aria-label="Favorite" aria-pressed="false">' + SVG.heart + '</button>' +
@@ -17608,28 +17598,26 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if      (gw && gw.parentNode)   gw.parentNode.insertBefore(root, gw.nextSibling);
         else if (document.body)         document.body.appendChild(root);
 
-        const idxEl     = root.querySelector(".tk-mp-idx");
-        const titleEl   = root.querySelector(".tk-mp-title");
-        const sepEl     = root.querySelector(".tk-mp-sep");
-        const artistEl  = root.querySelector(".tk-mp-artist");
-        const favBtn    = root.querySelector(".tk-mp-fav");
-        const shufBtn   = root.querySelector(".tk-mp-shuffle");
-        const repBtn    = root.querySelector(".tk-mp-repeat");
-        const prevBtn   = root.querySelector(".tk-mp-prev");
-        const playBtn   = root.querySelector(".tk-mp-play");
-        const nextBtn   = root.querySelector(".tk-mp-next");
-        const curEl     = root.querySelector(".tk-mp-cur");
-        const durEl     = root.querySelector(".tk-mp-dur");
-        const barWrap   = root.querySelector(".tk-mp-bar-wrap");
-        const barBuf    = root.querySelector(".tk-mp-bar-buf");
-        const barFill   = root.querySelector(".tk-mp-bar-fill");
-        const barThumb  = root.querySelector(".tk-mp-bar-thumb");
-        const seeker    = root.querySelector(".tk-mp-seeker");
-        const muteBtn   = root.querySelector(".tk-mp-mute");
-        const volFill   = root.querySelector(".tk-mp-vol-fill");
-        const volThumb  = root.querySelector(".tk-mp-vol-thumb");
-        const volSlider = root.querySelector(".tk-mp-vol-slider");
-        const volPctEl  = root.querySelector(".tk-mp-vol-pct");
+        const idxEl         = root.querySelector(".tk-mp-idx");
+        const trackTextEl   = root.querySelector(".tk-mp-track-text");
+        const favBtn        = root.querySelector(".tk-mp-fav");
+        const shufBtn       = root.querySelector(".tk-mp-shuffle");
+        const repBtn        = root.querySelector(".tk-mp-repeat");
+        const prevBtn       = root.querySelector(".tk-mp-prev");
+        const playBtn       = root.querySelector(".tk-mp-play");
+        const nextBtn       = root.querySelector(".tk-mp-next");
+        const curEl         = root.querySelector(".tk-mp-cur");
+        const durEl         = root.querySelector(".tk-mp-dur");
+        const barWrap       = root.querySelector(".tk-mp-bar-wrap");
+        const barBuf        = root.querySelector(".tk-mp-bar-buf");
+        const barFill       = root.querySelector(".tk-mp-bar-fill");
+        const barThumb      = root.querySelector(".tk-mp-bar-thumb");
+        const seeker        = root.querySelector(".tk-mp-seeker");
+        const muteBtn       = root.querySelector(".tk-mp-mute");
+        const volFill       = root.querySelector(".tk-mp-vol-fill");
+        const volThumb      = root.querySelector(".tk-mp-vol-thumb");
+        const volSlider     = root.querySelector(".tk-mp-vol-slider");
+        const volPctEl      = root.querySelector(".tk-mp-vol-pct");
 
         function currentTrack() {return order[currentIndex] || order[0]}
 
@@ -17703,12 +17691,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const tr = currentTrack();
             if (!tr) return;
 
-            idxEl.textContent       = String(currentIndex + 1).padStart(2, "0") + " / " + String(order.length).padStart(2, "0");
-            titleEl.textContent     = tr.title;
-            titleEl.title           = tr.title;
-            artistEl.textContent    = tr.artist;
-            artistEl.title          = tr.artist;
-            sepEl.style.display     = tr.artist ? "" : "none";
+            const fullLabel         = tr.artist ? (tr.title + " by " + tr.artist) : tr.title;
+            idxEl.textContent       = String(currentIndex + 1).padStart(2, "0") + "/" + String(order.length).padStart(2, "0");
+            trackTextEl.textContent = fullLabel;
+            trackTextEl.title       = fullLabel;
 
             syncModesUI();
         }
