@@ -1,4 +1,4 @@
-import json, os, re
+import colorsys, json, os, re
 
 ROOT        = os.path.dirname(os.path.abspath(__file__))
 TEXT_DIR    = os.path.join(ROOT, "Text")
@@ -43,23 +43,23 @@ ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
 # PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, (Label Col, Label Row)
 PRECINCTS = [
     (101, "Y1", "1st-Year Wing",            463, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3),  30, (13.5,  8.5)),
-    (102, "Y2", "2nd-Year Wing",            447, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1),  40, ( 9.0, 12.0)),
+    (102, "Y2", "2nd-Year Wing",            447, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1),  40, ( 9.0, 11.5)),
     (103, "Y3", "3rd-Year Wing",            438,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2),  50, (16.2, 11.4)),
     (104, "LB", "Library",                  342,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4),  60, ( 9.5,  6.5)),
     (105, "AH", "Arts and Hobbies Wing",    359, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1),  20, ( 1.5,  2.5)),
-    (106, "CA", "Cultural Annex",           314, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0),  70, ( 5.2,  2.4)),
+    (106, "CA", "Cultural Annex",           314, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0),  70, ( 5.5,  2.5)),
     (107, "MH", "Main Hall",                412, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 100, (16.5,  5.5)),
     (108, "CN", "Main Canteen",             389, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1),  80, (18.0,  8.5)),
-    (109, "AF", "Athletic Field",           364,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9),  90, (11.5,  2.0)),
-    (110, "GY", "Gymnasium",                287,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 110, (18.5,  1.5)),
-    (111, "TR", "Treasury HQ",              243,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 120, (22.5, 10.0)),
+    (109, "AF", "Athletic Field",           364,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9),  90, (10.0,  2.0)),
+    (110, "GY", "Gymnasium",                287,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 110, (17.5,  1.5)),
+    (111, "TR", "Treasury HQ",              243,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 120, (22.5, 10.5)),
     (112, "GA", "General Affairs HQ",       261, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 130, (19.0, 14.6)),
     (113, "SC", "Security HQ",              194,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 140, ( 6.5,  8.5)),
     (114, "AS", "Asougi Office",            146,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6),  70, ( 3.5,  7.5)),
     (115, "FA", "FinAid Office",            291, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 150, ( 9.0, 15.0)),
     (116, "TK", "Takos",                    308, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 100, ( 3.5, 13.5)),
     (117, "MS", "Metro Station",            436, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 160, ( 1.0,  9.0)),
-    (118, "DM", "Dormitories",              306, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 130, (22.5,  3.5)),
+    (118, "DM", "Dormitories",              306, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 130, (22.5,  5.0)),
 ]
 
 # 24-by-16 interlocking campus partition
@@ -211,6 +211,213 @@ def build_usmap_shapes():
 
     return shapes, labels
 
+IMAGE_BASE_URL          = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image"
+GLOSSARY_IMAGE_TERMS    = {"Ai", "Asougi", "Chisato", "Hazuki", "Isara", "Kii", "Michiru", "Mifuyu", "Moheiji", "Mouri", "Non-chan", "Oboro", "Satsuki", "Yuuki"}
+CHARACTER_COLOR_HEX     = {"yuuki": "#d4882a", "satsuki": "#326496"}
+
+def _hex_to_hsl(hex_color):
+    h               = hex_color.lstrip("#")
+    r, g, b         = (int(h[i:i + 2], 16) / 255.0 for i in (0, 2, 4))
+    hue, lit, sat   = colorsys.rgb_to_hls(r, g, b)
+
+    return hue, sat, lit
+
+def _hsl_to_rgb255(hue, sat, lit):
+    r, g, b = colorsys.hls_to_rgb(hue % 1.0, max(0.0, min(1.0, lit)), max(0.0, min(1.0, sat)))
+    return round(r * 255), round(g * 255), round(b * 255)
+
+def _hsl_hex(hue, sat, lit):
+    r, g, b = _hsl_to_rgb255(hue, sat, lit)
+    return f"#{r:02x}{g:02x}{b:02x}"
+
+def _hsl_rgba(hue, sat, lit, alpha):
+    r, g, b = _hsl_to_rgb255(hue, sat, lit)
+    return f"rgba({r}, {g}, {b}, {alpha})"
+
+def _rel_luminance(hex_color):
+    h   = hex_color.lstrip("#")
+    rgb = [int(h[i:i + 2], 16) / 255.0 for i in (0, 2, 4)]
+    lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]
+
+    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+
+def _contrast_white(hex_color): return 1.05 / (_rel_luminance(hex_color) + 0.05)
+
+def _select_arrow_url(hex_color):
+    enc = "%23" + hex_color.lstrip("#")
+    return f"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='{enc}' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")"
+
+def build_theme_from_hex(color_hex):
+    hue, sat, lit   = _hex_to_hsl(color_hex)
+    s_dark          = min(0.80, max(0.48, sat))
+    s_mid           = min(0.74, max(0.42, sat * 0.92))
+    s_border        = min(0.48, max(0.28, sat * 0.68))
+    s_light         = min(0.54, max(0.28, sat * 0.64))
+    s_accent        = min(0.84, max(0.55, sat * 1.08))
+
+    l_top = min(lit, 0.42)
+    while l_top > 0.22 and _contrast_white(_hsl_hex(hue, s_dark, l_top)) < 5.5: l_top -= 0.01
+
+    l_mid       = max(0.18, l_top - 0.07)
+    l_win_top   = max(0.19, l_top - 0.08)
+    l_win_solid = max(0.15, l_top - 0.12)
+    l_dark      = max(0.12, l_top - 0.16)
+    l_deepest   = max(0.09, l_top - 0.21)
+
+    deepest         = _hsl_hex(hue, s_dark,         l_deepest)
+    container_solid = _hsl_hex(hue, s_dark,         l_deepest + 0.03)
+    dark            = _hsl_hex(hue, s_dark,         l_dark)
+    container_top   = _hsl_hex(hue, s_dark,         l_dark + 0.03)
+    window_solid    = _hsl_hex(hue, s_dark,         l_win_solid)
+    header_bot      = _hsl_hex(hue, s_dark,         l_dark + 0.02)
+    header_mid      = _hsl_hex(hue, s_dark,         l_mid)
+    header_solid    = _hsl_hex(hue, s_dark,         l_mid + 0.02)
+    window_top      = _hsl_hex(hue, s_dark,         l_win_top)
+    modal_head_bot  = _hsl_hex(hue, s_dark,         l_mid)
+    modal_head_top  = _hsl_hex(hue, s_dark,         l_top)
+    header_top      = _hsl_hex(hue, s_dark,         l_top)
+    active_hov_top  = _hsl_hex(hue, s_dark,         min(0.46, l_top + 0.04))
+    active_hov_bot  = _hsl_hex(hue, s_dark,         l_mid + 0.03)
+    border          = _hsl_hex(hue, s_border,       0.50)
+    surface_bot     = _hsl_hex(hue, s_light,        0.96)
+    ink             = _hsl_hex(hue, min(0.55, sat), 0.13)
+    ink_strong      = _hsl_hex(hue, s_dark,         0.16)
+    arrow_stroke    = _hsl_hex(hue, s_dark,         0.24)
+    arrow_hov       = _hsl_hex(hue, s_dark,         0.17)
+
+    css_vars = {
+        "--tk-deepest"                  : deepest,
+        "--tk-container-solid"          : container_solid,
+        "--tk-dark"                     : dark,
+        "--tk-container-top"            : container_top,
+        "--tk-window-solid"             : window_solid,
+        "--tk-header-bot"               : header_bot,
+        "--tk-header-mid"               : header_mid,
+        "--tk-header-solid"             : header_solid,
+        "--tk-window-top"               : window_top,
+        "--tk-modal-head-bot"           : modal_head_bot,
+        "--tk-modal-head-top"           : modal_head_top,
+        "--tk-base"                     : color_hex,
+        "--tk-bright"                   : _hsl_hex          (hue, s_accent,         min(0.58, max(lit, 0.42))),
+        "--tk-header-top"               : header_top,
+        "--tk-active-hover-top"         : active_hov_top,
+        "--tk-active-hover-bot"         : active_hov_bot,
+        "--tk-active-hover-border"      : container_top,
+        "--tk-scrollbar-thumb"          : _hsl_hex          (hue, s_border,         0.46),
+        "--tk-border"                   : border,
+        "--tk-border-soft"              : _hsl_hex          (hue, s_border,         0.74),
+        "--tk-border-subtle"            : _hsl_hex          (hue, s_border,         0.79),
+        "--tk-border-dashed"            : _hsl_hex          (hue, s_border,         0.83),
+        "--tk-border-row"               : _hsl_hex          (hue, s_border,         0.88),
+        "--tk-surface-top"              : "#ffffff",
+        "--tk-surface-bot"              : surface_bot,
+        "--tk-surface-alt"              : _hsl_hex          (hue, s_light,          0.97),
+        "--tk-surface-overlay"          : _hsl_hex          (hue, s_light,          0.965),
+        "--tk-head-top"                 : _hsl_hex          (hue, s_light,          0.93),
+        "--tk-head-bot"                 : _hsl_hex          (hue, s_light,          0.87),
+        "--tk-ach-label"                : _hsl_hex          (hue, s_light,          0.88),
+        "--tk-btn-bot"                  : _hsl_hex          (hue, s_light,          0.97),
+        "--tk-btn-hover"                : _hsl_hex          (hue, s_light,          0.89),
+        "--tk-btn-active-top"           : _hsl_hex          (hue, s_light,          0.89),
+        "--tk-btn-active-bot"           : _hsl_hex          (hue, s_light,          0.95),
+        "--tk-hover-bg"                 : _hsl_hex          (hue, s_light,          0.95),
+        "--tk-checked-bg"               : _hsl_hex          (hue, s_light,          0.90),
+        "--tk-select-bg"                : _hsl_hex          (hue, s_light,          0.97),
+        "--tk-select-bot"               : _hsl_hex          (hue, s_light,          0.93),
+        "--tk-select-hover-bot"         : _hsl_hex          (hue, s_light,          0.89),
+        "--tk-select-opt-hover"         : _hsl_hex          (hue, s_light,          0.85),
+        "--tk-input-focus-bg"           : _hsl_hex          (hue, s_light,          0.98),
+        "--tk-saved-item-bg"            : _hsl_hex          (hue, s_light,          0.94),
+        "--tk-ink"                      : ink,
+        "--tk-ink-strong"               : ink_strong,
+        "--tk-ink-btn"                  : _hsl_hex          (hue, s_dark,           0.14),
+        "--tk-ink-checked"              : _hsl_hex          (hue, s_dark,           0.12),
+        "--tk-ink-muted"                : _hsl_hex          (hue, s_border,         0.34),
+        "--tk-tooltip-link"             : _hsl_hex          (hue, s_dark,           0.28),
+        "--tk-ink-light"                : _hsl_hex          (hue, s_light + 0.14,   0.90),
+        "--tk-ink-light-dim"            : _hsl_hex          (hue, s_light + 0.08,   0.79),
+        "--tk-ink-light-bright"         : _hsl_hex          (hue, s_light + 0.12,   0.93),
+        "--tk-witty-quote"              : _hsl_hex          (hue, s_light + 0.14,   0.91),
+        "--tk-link-hover-dark"          : _hsl_hex          (hue, s_accent,         0.84),
+        "--tk-tooltip-bg"               : _hsl_hex          (hue, s_mid,            0.12),
+        "--tk-tooltip-fg"               : _hsl_hex          (hue, s_light,          0.97),
+        "--tk-tooltip-border"           : _hsl_hex          (hue, s_accent,         0.56),
+        "--tk-map-tooltip-underline"    : _hsl_hex          (hue, s_accent,         0.72),
+        "--tk-glass-bg"                 : _hsl_rgba         (hue, s_dark,           0.10, 0.92),
+        "--tk-glass-footer"             : _hsl_rgba         (hue, s_dark,           0.13, 0.72),
+        "--tk-glass-track"              : _hsl_rgba         (hue, s_dark,           0.10, 0.6),
+        "--tk-ref-box-bg"               : _hsl_rgba         (hue, s_dark,           0.11, 0.5),
+        "--tk-card-border-alpha"        : _hsl_rgba         (hue, s_dark,           0.30, 0.32),
+        "--tk-focus-ring"               : _hsl_rgba         (hue, s_accent,         0.40, 0.24),
+        "--tk-btn-hover-shadow"         : _hsl_rgba         (hue, s_dark,           0.22, 0.24),
+        "--tk-btn-active-shadow"        : _hsl_rgba         (hue, s_dark,           0.22, 0.18),
+        "--tk-select-shadow"            : _hsl_rgba         (hue, s_dark,           0.22, 0.14),
+        "--tk-desc-inset"               : _hsl_rgba         (hue, s_dark,           0.20, 0.06),
+        "--tk-credits-underline"        : _hsl_rgba         (hue, s_light + 0.14,   0.90, 0.45),
+        "--tk-select-arrow"             : _select_arrow_url (arrow_stroke),
+        "--tk-select-arrow-hover"       : _select_arrow_url (arrow_hov),
+        "--tk-tv-bg-top"                : _hsl_rgba         (hue, s_dark,           0.10, 0.96),
+        "--tk-tv-bg-bot"                : _hsl_rgba         (hue, s_dark,           0.07, 0.98),
+        "--tk-tv-border"                : _hsl_rgba         (hue, s_accent,         0.64, 0.36),
+        "--tk-tv-head-1"                : _hsl_hex          (hue, s_dark,           0.20),
+        "--tk-tv-head-2"                : _hsl_hex          (hue, s_dark,           0.14),
+        "--tk-tv-head-3"                : _hsl_hex          (hue, s_dark,           0.10),
+        "--tk-tv-text"                  : _hsl_hex          (hue, s_light,          0.97),
+        "--tk-tv-meta"                  : _hsl_hex          (hue, s_light + 0.10,   0.85),
+        "--tk-tv-sub"                   : _hsl_hex          (hue, s_light + 0.05,   0.72),
+        "--tk-tv-avatar-bg"             : _hsl_hex          (hue, s_dark, 0.12),
+        "--tk-tv-ticker-bg"             : _hsl_rgba         (hue, s_dark,           0.06, 0.74),
+        "--tk-tv-ticker-fg"             : _hsl_hex          (hue, s_light + 0.10,   0.84),
+        "--tk-mp-bg-top"                : _hsl_rgba         (hue, s_dark,           0.12, 0.96),
+        "--tk-mp-bg-bot"                : _hsl_rgba         (hue, s_dark,           0.08, 0.98),
+        "--tk-mp-top-1"                 : _hsl_rgba         (hue, s_dark,           0.24, 0.55),
+        "--tk-mp-top-2"                 : _hsl_rgba         (hue, s_dark,           0.16, 0.35),
+        "--tk-mp-badge-bg"              : _hsl_rgba         (hue, s_dark,           0.07, 0.55),
+        "--tk-mp-badge-border"          : _hsl_rgba         (hue, s_accent,         0.64, 0.30),
+        "--tk-mp-badge-fg"              : _hsl_hex          (hue, s_light + 0.12,   0.78),
+        "--tk-mp-eq"                    : _hsl_hex          (hue, s_accent,         0.65),
+        "--tk-mp-sep"                   : _hsl_rgba         (hue, s_light + 0.12,   0.78, 0.50),
+        "--tk-mp-artist"                : _hsl_hex          (hue, s_light + 0.10,   0.76),
+        "--tk-mp-btn-fg"                : _hsl_hex          (hue, s_light + 0.12,   0.86),
+        "--tk-mp-btn-hover-border"      : _hsl_rgba         (hue, s_accent,         0.70, 0.28),
+        "--tk-mp-btn-focus-border"      : _hsl_hex          (hue, s_accent,         0.72),
+        "--tk-mp-btn-focus-ring"        : _hsl_rgba         (hue, s_accent,         0.72, 0.30),
+        "--tk-mp-btn-active-bg"         : _hsl_rgba         (hue, s_dark,           0.32, 0.48),
+        "--tk-mp-btn-active-border"     : _hsl_rgba         (hue, s_accent,         0.65, 0.55),
+        "--tk-mp-play-top"              : _hsl_hex          (hue, s_dark,           l_top),
+        "--tk-mp-play-bot"              : _hsl_hex          (hue, s_dark,           l_mid),
+        "--tk-mp-play-border"           : _hsl_rgba         (hue, s_accent,         0.75, 0.52),
+        "--tk-mp-play-hover-top"        : active_hov_top,
+        "--tk-mp-play-hover-bot"        : active_hov_bot,
+        "--tk-mp-play-hover-border"     : _hsl_rgba         (hue, s_accent,         0.85, 0.78),
+        "--tk-mp-time"                  : _hsl_hex          (hue, s_light + 0.10,   0.75),
+        "--tk-mp-buf"                   : _hsl_rgba         (hue, s_accent,         0.74, 0.26),
+        "--tk-mp-fill"                  : _hsl_hex          (hue, s_accent,         0.60),
+        "--tk-mp-thumb-bg"              : _hsl_hex          (hue, s_light,          0.95),
+    }
+
+    return {
+        "color_hex"             : color_hex,
+        "coloring_title"        : header_solid,
+        "coloring_window"       : window_solid,
+        "coloring_container"    : container_solid,
+        "vars"                  : css_vars,
+
+        "modBoxTheme": {
+            "header_color"                  : header_solid,
+            "header_text_color"             : "#ffffff",
+            "description_text_color"        : ink,
+            "description_background_color"  : surface_bot,
+            "main_color"                    : window_solid,
+            "secondary_color"               : color_hex,
+            "secondary_hover_color"         : active_hov_top,
+            "ui_text_color"                 : "#ffffff",
+            "image_border"                  : f"2px solid {color_hex}",
+            "scrollbar_color"               : f"{border} {dark}",
+            "scrollbar_width"               : "thin"
+        }
+    }
+
 def parse_glossary(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
 
@@ -218,21 +425,20 @@ def parse_glossary(filepath):
     cur_term    = None
     cur_body    = []
 
+    def push_entry(term, body):
+        entry = {"searchString": term, "explanationText": " ".join(body).strip()}
+        if term in GLOSSARY_IMAGE_TERMS: entry["imageUrl"] = f"{IMAGE_BASE_URL}/{term}.webp"
+        entries.append(entry)
+
     for line in lines:
         if re.match(r"^[A-Za-z0-9%'\- ]+:$", line.strip()) and not line.startswith(" "):
-            if cur_term and cur_body: entries.append({
-                "searchString"      : cur_term,
-                "explanationText"   : " ".join(cur_body).strip(),
-            })
+            if cur_term and cur_body: push_entry(cur_term, cur_body)
 
             cur_term = line.strip()[:-1]
             cur_body = []
         elif line.strip(): cur_body.append(line.strip())
 
-    if cur_term and cur_body: entries.append({
-        "searchString"      : cur_term,
-        "explanationText"   : " ".join(cur_body).strip(),
-    })
+    if cur_term and cur_body: push_entry(cur_term, cur_body)
 
     entries.sort(key = lambda e: -len(e["searchString"]))
     return entries
@@ -733,14 +939,55 @@ def build_initial_slots(default_q_ids, bank, player_pk):
 
 SHARED_UI_JS = r"""
 (function initTakafujiUI() {
+    if (typeof TAKAFUJI_THEME !== "undefined" && TAKAFUJI_THEME) {
+        if (typeof document !== "undefined" && document.head && TAKAFUJI_THEME.vars) {
+            let tst = document.getElementById("takafuji_theme_css");
+
+            if (!tst) {
+                tst     = document.createElement("style");
+                tst.id  = "takafuji_theme_css";
+
+                document.head.appendChild(tst);
+            }
+
+            const decls     = Object.keys(TAKAFUJI_THEME.vars).map(function (k) {return "    " + k + ": " + TAKAFUJI_THEME.vars[k] + ";"}).join("\n");
+            tst.textContent = ":root {\n" + decls + "\n}";
+        }
+
+        try {if (typeof nct_stuff !== "undefined" && nct_stuff && nct_stuff.themes && nct_stuff.themes[nct_stuff.selectedTheme]) {
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_title        = TAKAFUJI_THEME.coloring_title;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_window       = TAKAFUJI_THEME.coloring_window;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_container    = TAKAFUJI_THEME.coloring_container;
+        }} catch (e) {}
+
+        try {if (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && TAKAFUJI_THEME.modBoxTheme) {
+            campaignTrail_temp.modBoxTheme = Object.assign({}, campaignTrail_temp.modBoxTheme || {}, TAKAFUJI_THEME.modBoxTheme);
+        }} catch (e) {}
+
+        if (typeof document !== "undefined") {
+            const gameHeaderEl = document.getElementsByClassName("game_header")[0];
+            if (gameHeaderEl) gameHeaderEl.style.backgroundColor = TAKAFUJI_THEME.coloring_title;
+
+            const gameWindowEl = document.getElementById("game_window");
+            if (gameWindowEl) gameWindowEl.style.backgroundColor = TAKAFUJI_THEME.coloring_window;
+
+            const containerEl = document.querySelector(".container");
+            if (containerEl) containerEl.style.backgroundColor = TAKAFUJI_THEME.coloring_container;
+
+            const themeMeta = document.querySelector('meta[name="theme-color"]');
+            if (themeMeta) themeMeta.setAttribute("content", TAKAFUJI_THEME.coloring_window);
+        }
+    }
+
     if (typeof document !== "undefined" && document.head && !document.getElementById("takafuji_ui_css")) {
-        const st        = document.createElement("style");
-        st.id           = "takafuji_ui_css";
-        st.textContent  = `
+        const st    = document.createElement("style");
+        st.id       = "takafuji_ui_css";
+
+        st.textContent = `
 .mytooltip {
     display         : inline;
-    border-bottom   : 1.5px dotted var(--tk-teal-base, #006464);
-    color           : #004d4d;
+    border-bottom   : 1.5px dotted var(--tk-base, #006464);
+    color           : var(--tk-tooltip-link, #004d4d);
     cursor          : help;
     font-weight     : 600;
 }
@@ -749,34 +996,66 @@ SHARED_UI_JS = r"""
     position            : fixed;
     z-index             : 999999;
     max-width           : 320px;
-    background-color    : #122828;
-    color               : #f4fafa;
+    background-color    : var(--tk-tooltip-bg, #122828);
+    color               : var(--tk-tooltip-fg, #f4fafa);
     text-align          : left;
     font-family         : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
     font-weight         : normal;
     font-size           : 13px;
     line-height         : 1.45;
     border-radius       : 6px;
-    border              : 1.5px solid #4aa3a3;
+    border              : 1.5px solid var(--tk-tooltip-border, #4aa3a3);
     padding             : 9px 12px;
-    box-shadow          : 0 6px 18px rgba(0, 0, 0, 0.42);
+    box-shadow          : none;
     pointer-events      : none;
     display             : none;
 }
 
+#takafuji_floating_tooltip.has-img {max-width: calc(100vw - 24px)}
+
+#takafuji_floating_tooltip .tk-tooltip-body {
+    display     : flex;
+    align-items : flex-start;
+    gap         : 10px;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-img {
+    display         : block;
+    flex            : 0 0 auto;
+    width           : auto;
+    max-width       : none;
+    object-fit      : contain;
+    border-radius   : 4px;
+    border          : 1px solid var(--tk-tooltip-border, #4aa3a3);
+    background      : rgba(255, 255, 255, 0.06);
+    box-sizing      : border-box;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-text {
+    display     : block;
+    flex        : 1 1 auto;
+    min-width   : 0;
+}
+
+#takafuji_floating_tooltip.has-img .tk-tooltip-text {
+    flex        : 0 0 auto;
+    width       : 296px;
+    max-width   : calc(100vw - 48px);
+}
+
 .inner_window_question {
-    background      : linear-gradient(180deg, var(--tk-surface-top, #ffffff) 0%, var(--tk-surface-bot, #f2f8f8) 100%)   !important;
-    border          : 1px solid rgba(0, 100, 100, 0.32)                                                                 !important;
-    border-radius   : 6px                                                                                               !important;
-    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.22)                                                                    !important;
-    margin          : 16px 16px 0 16px                                                                                  !important;
-    padding         : 0 0 12px 0                                                                                        !important;
-    color           : var(--tk-ink, #142828)                                                                            !important;
-    height          : auto                                                                                              !important;
-    min-height      : 0                                                                                                 !important;
-    max-height      : none                                                                                              !important;
-    overflow        : visible                                                                                           !important;
-    box-sizing      : border-box                                                                                        !important;
+    background      : var(--tk-surface-bot, #f2f8f8)                                    !important;
+    border          : 1px solid var(--tk-card-border-alpha, rgba(0, 100, 100, 0.32))    !important;
+    border-radius   : 6px                                                               !important;
+    box-shadow      : none                                                              !important;
+    margin          : 16px 16px 0 16px                                                  !important;
+    padding         : 0 0 12px 0                                                        !important;
+    color           : var(--tk-ink, #142828)                                            !important;
+    height          : auto                                                              !important;
+    min-height      : 0                                                                 !important;
+    max-height      : none                                                              !important;
+    overflow        : visible                                                           !important;
+    box-sizing      : border-box                                                        !important;
 }
 
 .inner_window_question > .inner_inner_window {
@@ -786,18 +1065,18 @@ SHARED_UI_JS = r"""
 }
 
 .inner_window_question h3 {
-    background      : linear-gradient(to bottom, var(--tk-head-top, #e6f4f4), var(--tk-head-bot, #d2eaea))  !important;
-    border          : none                                                                                  !important;
-    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)                                              !important;
-    border-radius   : 5px 5px 0 0                                                                           !important;
-    color           : var(--tk-ink-strong, #0b3a3a)                                                         !important;
-    font-size       : 1.04em                                                                                !important;
-    font-weight     : 600                                                                                   !important;
-    line-height     : 1.44                                                                                  !important;
-    margin          : 0 0 8px 0                                                                             !important;
-    padding         : 10px 16px                                                                             !important;
-    box-sizing      : border-box                                                                            !important;
-    text-transform  : none                                                                                  !important;
+    background      : var(--tk-head-bot, #d2eaea)               !important;
+    border          : none                                      !important;
+    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)  !important;
+    border-radius   : 5px 5px 0 0                               !important;
+    color           : var(--tk-ink-strong, #0b3a3a)             !important;
+    font-size       : 1.04em                                    !important;
+    font-weight     : 600                                       !important;
+    line-height     : 1.44                                      !important;
+    margin          : 0 0 8px 0                                 !important;
+    padding         : 10px 16px                                 !important;
+    box-sizing      : border-box                                !important;
+    text-transform  : none                                      !important;
 }
 
 #question_form {
@@ -819,10 +1098,10 @@ SHARED_UI_JS = r"""
 }
 
 #question_form input[type="radio"] {
-    grid-column     : 1                             !important;
-    margin          : 6px 4px 0 2px                 !important;
-    cursor          : pointer                       !important;
-    accent-color    : var(--tk-teal-base, #006464)  !important;
+    grid-column     : 1                         !important;
+    margin          : 6px 4px 0 2px             !important;
+    cursor          : pointer                   !important;
+    accent-color    : var(--tk-base, #006464)   !important;
 }
 
 #question_form input[type="radio"] + label {
@@ -834,7 +1113,7 @@ SHARED_UI_JS = r"""
     font-weight     : 400                                                   !important;
     line-height     : 1.38                                                  !important;
     color           : var(--tk-ink, #142828)                                !important;
-    border-bottom   : 1px dashed #c7dddd                                    !important;
+    border-bottom   : 1px dashed var(--tk-border-dashed, #c7dddd)           !important;
     border-radius   : 4px                                                   !important;
     cursor          : pointer                                               !important;
     transition      : background-color 0.14s ease, border-color 0.14s ease  !important;
@@ -843,17 +1122,17 @@ SHARED_UI_JS = r"""
 #question_form form > input[type="radio"]:last-of-type + label {border-bottom: none !important}
 
 #question_form input[type="radio"] + label:hover {
-    background-color    : #eef7f7   !important;
-    font-size           : 14px      !important;
-    font-weight         : 400       !important;
+    background-color    : var(--tk-hover-bg, #eef7f7)   !important;
+    font-size           : 14px                          !important;
+    font-weight         : 400                           !important;
 }
 
 #question_form input[type="radio"]:checked + label {
-    background-color    : #dff0f0                       !important;
-    border-bottom-color : var(--tk-teal-base, #006464)  !important;
-    color               : #062b2b                       !important;
-    font-size           : 14px                          !important;
-    font-weight         : 400                           !important;
+    background-color    : var(--tk-checked-bg,  #dff0f0)    !important;
+    border-bottom-color : var(--tk-base,        #006464)    !important;
+    color               : var(--tk-ink-checked, #062b2b)    !important;
+    font-size           : 14px                              !important;
+    font-weight         : 400                               !important;
 }
 
 .inner_window_question p:has(#answer_select_button), .inner_window_question p:last-of-type:has(button) {
@@ -879,16 +1158,16 @@ SHARED_UI_JS = r"""
 }
 
 img#candidate_pic, img#running_mate_pic {
-    border          : 2px solid var(--tk-teal-base, #006464)    !important;
-    border-radius   : 5px                                       !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)            !important;
-    background      : #ffffff                                   !important;
-    object-fit      : contain                                   !important;
-    padding         : 0                                         !important;
-    width           : 170px                                     !important;
-    height          : 170px                                     !important;
-    box-sizing      : border-box                                !important;
-    flex            : 0 0 auto                                  !important;
+    border          : 2px solid var(--tk-base, #006464) !important;
+    border-radius   : 5px                               !important;
+    box-shadow      : none                              !important;
+    background      : #ffffff                           !important;
+    object-fit      : contain                           !important;
+    padding         : 0                                 !important;
+    width           : 170px                             !important;
+    height          : 170px                             !important;
+    box-sizing      : border-box                        !important;
+    flex            : 0 0 auto                          !important;
 }
 
 img#candidate_pic {
@@ -949,16 +1228,16 @@ img#running_mate_pic {
 }
 
 #campaign_sign img.takafuji-banner-img {
-    display         : block                                     !important;
-    height          : 170px                                     !important;
-    width           : auto                                      !important;
-    max-width       : 380px                                     !important;
-    border          : 2px solid var(--tk-teal-base, #006464)    !important;
-    border-radius   : 5px                                       !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)            !important;
-    box-sizing      : border-box                                !important;
-    margin          : 0                                         !important;
-    padding         : 0                                         !important;
+    display         : block                             !important;
+    height          : 170px                             !important;
+    width           : auto                              !important;
+    max-width       : 380px                             !important;
+    border          : 2px solid var(--tk-base, #006464) !important;
+    border-radius   : 5px                               !important;
+    box-shadow      : none                              !important;
+    box-sizing      : border-box                        !important;
+    margin          : 0                                 !important;
+    padding         : 0                                 !important;
 }
 
 #campaign_sign p {
@@ -1066,12 +1345,12 @@ img#running_mate_pic {
 #takafuji_tv_broadcast {
     width           : 100%;
     box-sizing      : border-box;
-    background      : linear-gradient(180deg, rgba(0, 32, 36, 0.96) 0%, rgba(0, 20, 24, 0.98) 100%);
-    border          : 1.5px solid rgba(110, 195, 195, 0.36);
-    border-top      : 3px solid #006464;
+    background      : var(--tk-tv-bg-top, rgba(0, 32, 36, 0.96));
+    border          : 1.5px solid var(--tk-tv-border, rgba(110, 195, 195, 0.36));
+    border-top      : 3px solid var(--tk-base, #006464);
     border-radius   : 7px;
-    box-shadow      : 0 8px 22px rgba(0, 0, 0, 0.42);
-    color           : #f2fafa;
+    box-shadow      : none;
+    color           : var(--tk-tv-text, #f2fafa);
     overflow        : hidden;
     font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
     text-align      : left;
@@ -1083,7 +1362,7 @@ img#running_mate_pic {
     justify-content : space-between;
     gap             : 12px;
     padding         : 7px 14px;
-    background      : linear-gradient(90deg, #004e52 0%, #00353a 60%, #00272b 100%);
+    background      : var(--tk-tv-head-2, #00353a);
     border-bottom   : 1px solid rgba(255, 255, 255, 0.14);
 }
 
@@ -1126,7 +1405,7 @@ img#running_mate_pic {
     align-items             : center;
     gap                     : 10px;
     font-size               : 12px;
-    color                   : #cbe8e8;
+    color                   : var(--tk-tv-meta, #cbe8e8);
     font-variant-numeric    : tabular-nums;
 }
 
@@ -1149,7 +1428,7 @@ img#running_mate_pic {
 .tk-tv-prog-fill {
     height      : 100%;
     width       : 0%;
-    background  : #006464;
+    background  : var(--tk-base, #006464);
     transition  : width 0.45s ease;
 }
 
@@ -1177,10 +1456,10 @@ img#running_mate_pic {
     width           : 36px;
     height          : 36px;
     border-radius   : 5px;
-    border          : 2px solid #5f9696;
+    border          : 2px solid var(--tk-border, #5f9696);
     object-fit      : cover;
     object-position : top center;
-    background      : #0c2628;
+    background      : var(--tk-tv-avatar-bg, #0c2628);
     display         : flex;
     align-items     : center;
     justify-content : center;
@@ -1222,7 +1501,7 @@ img#running_mate_pic {
 
 .tk-tv-party {
     font-size       : 11px;
-    color           : #9cc6c6;
+    color           : var(--tk-tv-sub, #9cc6c6);
     white-space     : nowrap;
     overflow        : hidden;
     text-overflow   : ellipsis;
@@ -1232,8 +1511,8 @@ img#running_mate_pic {
     display         : none;
     align-items     : center;
     justify-content : center;
-    background      : #005757;
-    border          : 1px solid #4aa3a3;
+    background      : var(--tk-header-mid, #005757);
+    border          : 1px solid var(--tk-tooltip-border, #4aa3a3);
     color           : #ffffff;
     font-size       : 10.5px;
     font-weight     : 700;
@@ -1277,7 +1556,7 @@ img#running_mate_pic {
 
 .tk-tv-votes {
     font-size   : 11px;
-    color       : #9cc6c6;
+    color       : var(--tk-tv-sub, #9cc6c6);
 }
 
 .tk-tv-ticker {
@@ -1286,10 +1565,10 @@ img#running_mate_pic {
     justify-content : space-between;
     gap             : 10px;
     padding         : 6px 14px;
-    background      : rgba(0, 14, 18, 0.72);
+    background      : var(--tk-tv-ticker-bg, rgba(0, 14, 18, 0.72));
     border-top      : 1px solid rgba(255, 255, 255, 0.1);
     font-size       : 12px;
-    color           : #c6e6e6;
+    color           : var(--tk-tv-ticker-fg, #c6e6e6);
     white-space     : nowrap;
     overflow        : hidden;
     text-overflow   : ellipsis;
@@ -1305,7 +1584,7 @@ img#running_mate_pic {
     border              : none          !important;
     box-shadow          : none          !important;
     color               : #ffffff       !important;
-    text-shadow         : 0 1px 2px rgba(0, 0, 0, 0.65);
+    text-shadow         : none          !important;
 }
 
 #state_info                                                                                                                 {margin-top : 16px !important}
@@ -1335,7 +1614,7 @@ img#running_mate_pic {
     font-size   : 16px          !important;
     margin      : 0 0 16px 0    !important;
     text-align  : left          !important;
-    text-shadow : 0 1px 2px rgba(0, 0, 0, 0.65);
+    text-shadow : none          !important;
 }
 
 #state_info ul, #state_result_data_summary ul {
@@ -1346,23 +1625,23 @@ img#running_mate_pic {
 }
 
 #state_info li, #state_result_data_summary li {
-    color       : #e4f5f5   !important;
-    font-size   : 13.5px    !important;
-    line-height : 1.28      !important;
-    padding     : 0         !important;
-    margin      : 0         !important;
+    color       : var(--tk-ink-light-bright, #e4f5f5)   !important;
+    font-size   : 13.5px                                !important;
+    line-height : 1.28                                  !important;
+    padding     : 0                                     !important;
+    margin      : 0                                     !important;
 }
 
 #state_info .tooltip, #state_result_data_summary .tooltip {
-    display         : inline                !important;
-    background      : transparent           !important;
-    border          : none                  !important;
-    border-bottom   : 1.5px dotted #8ad8d8  !important;
-    color           : #ffffff               !important;
-    font-weight     : 600                   !important;
-    cursor          : help                  !important;
-    padding         : 0                     !important;
-    text-decoration : none                  !important;
+    display         : inline                                                !important;
+    background      : transparent                                           !important;
+    border          : none                                                  !important;
+    border-bottom   : 1.5px dotted var(--tk-map-tooltip-underline, #8ad8d8) !important;
+    color           : #ffffff                                               !important;
+    font-weight     : 600                                                   !important;
+    cursor          : help                                                  !important;
+    padding         : 0                                                     !important;
+    text-decoration : none                                                  !important;
 }
 
 #state_info .tooltip .tooltiptext, #state_result_data_summary .tooltip .tooltiptext {display: none !important}
@@ -1393,17 +1672,17 @@ img#running_mate_pic {
 #results_container > br, #overall_vote_statistics br {display: none !important}
 
 #results_container img.person_image {
-    float           : left                                      !important;
-    width           : 205px                                     !important;
-    height          : auto                                      !important;
-    max-height      : 245px                                     !important;
-    margin          : 4px 18px 10px 0                           !important;
-    border          : 2px solid var(--tk-teal-base, #006464)    !important;
-    border-radius   : 5px                                       !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)            !important;
-    background      : #ffffff                                   !important;
-    object-fit      : contain                                   !important;
-    box-sizing      : border-box                                !important;
+    float           : left                              !important;
+    width           : 205px                             !important;
+    height          : auto                              !important;
+    max-height      : 245px                             !important;
+    margin          : 4px 18px 10px 0                   !important;
+    border          : 2px solid var(--tk-base, #006464) !important;
+    border-radius   : 5px                               !important;
+    box-shadow      : none                              !important;
+    background      : #ffffff                           !important;
+    object-fit      : contain                           !important;
+    box-sizing      : border-box                        !important;
 }
 
 #final_results_description {
@@ -1414,13 +1693,13 @@ img#running_mate_pic {
 }
 
 #final_results_description h3 {
-    color           : #ffffff                       !important;
-    font-size       : 1.45em                        !important;
-    font-weight     : 700                           !important;
-    text-align      : center                        !important;
-    margin          : 0 0 10px 0                    !important;
-    padding         : 0                             !important;
-    text-shadow     : 0 1px 3px rgba(0, 0, 0, 0.5)  !important;
+    color           : #ffffff       !important;
+    font-size       : 1.45em        !important;
+    font-weight     : 700           !important;
+    text-align      : center        !important;
+    margin          : 0 0 10px 0    !important;
+    padding         : 0             !important;
+    text-shadow     : none          !important;
 }
 
 #final_results_description p {
@@ -1452,43 +1731,43 @@ img#running_mate_pic {
 }
 
 table.takafuji-styled-table {
-    border-collapse : separate                                                                                          !important;
-    border-spacing  : 0                                                                                                 !important;
-    margin          : 8px auto 6px auto                                                                                 !important;
-    width           : auto                                                                                              !important;
-    min-width       : 0                                                                                                 !important;
-    max-width       : 92%                                                                                               !important;
-    background      : linear-gradient(180deg, var(--tk-surface-top, #ffffff) 0%, var(--tk-surface-bot, #f2f8f8) 100%)   !important;
-    border          : 1.5px solid var(--tk-border, #5f9696)                                                             !important;
-    border-radius   : 6px                                                                                               !important;
-    overflow        : hidden                                                                                            !important;
-    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.28)                                                                    !important;
-    color           : var(--tk-ink, #142828)                                                                            !important;
-    text-shadow     : none                                                                                              !important;
+    border-collapse : separate                              !important;
+    border-spacing  : 0                                     !important;
+    margin          : 8px auto 6px auto                     !important;
+    width           : auto                                  !important;
+    min-width       : 0                                     !important;
+    max-width       : 92%                                   !important;
+    background      : var(--tk-surface-bot, #f2f8f8)        !important;
+    border          : 1.5px solid var(--tk-border, #5f9696) !important;
+    border-radius   : 6px                                   !important;
+    overflow        : hidden                                !important;
+    box-shadow      : none                                  !important;
+    color           : var(--tk-ink, #142828)                !important;
+    text-shadow     : none                                  !important;
 }
 
 table.takafuji-styled-table *, table.takafuji-styled-table th, table.takafuji-styled-table td, table.takafuji-styled-table span {text-shadow: none !important}
 
 table.takafuji-styled-table th {
-    background      : linear-gradient(to bottom, var(--tk-head-top, #e6f4f4), var(--tk-head-bot, #d2eaea))  !important;
-    color           : var(--tk-ink-strong, #0b3a3a)                                                         !important;
-    border          : none                                                                                  !important;
-    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)                                              !important;
-    font-weight     : 600                                                                                   !important;
-    font-size       : 13.5px                                                                                !important;
-    padding         : 7px 16px                                                                              !important;
-    text-align      : center                                                                                !important;
+    background      : var(--tk-head-bot, #d2eaea)               !important;
+    color           : var(--tk-ink-strong, #0b3a3a)             !important;
+    border          : none                                      !important;
+    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)  !important;
+    font-weight     : 600                                       !important;
+    font-size       : 13.5px                                    !important;
+    padding         : 7px 16px                                  !important;
+    text-align      : center                                    !important;
 }
 
 table.takafuji-styled-table td {
-    background      : transparent               !important;
-    color           : var(--tk-ink, #142828)    !important;
-    border          : none                      !important;
-    border-bottom   : 1px solid #dceaea         !important;
-    font-size       : 13.5px                    !important;
-    padding         : 6px 16px                  !important;
-    text-align      : center                    !important;
-    vertical-align  : middle                    !important;
+    background      : transparent                               !important;
+    color           : var(--tk-ink, #142828)                    !important;
+    border          : none                                      !important;
+    border-bottom   : 1px solid var(--tk-border-row, #dceaea)   !important;
+    font-size       : 13.5px                                    !important;
+    padding         : 6px 16px                                  !important;
+    text-align      : center                                    !important;
+    vertical-align  : middle                                    !important;
 }
 
 table.takafuji-styled-table td:first-child {
@@ -1496,8 +1775,8 @@ table.takafuji-styled-table td:first-child {
     padding-left    : 10px !important;
 }
 
-table.takafuji-styled-table tr:nth-child(even)  td {background      : #f5fbfb   !important}
-table.takafuji-styled-table tr:last-child       td {border-bottom   : none      !important}
+table.takafuji-styled-table tr:nth-child(even)  td {background      : var(--tk-surface-alt, #f5fbfb)    !important}
+table.takafuji-styled-table tr:last-child       td {border-bottom   : none                              !important}
 
 table.takafuji-styled-table .takafuji-table-swatch {
     display         : inline-block                  !important;
@@ -1567,48 +1846,48 @@ table.takafuji-styled-table .takafuji-table-swatch {
 }
 
 .takafuji-load-btn {
-    display         : inline-flex                                                                                       !important;
-    align-items     : center                                                                                            !important;
-    justify-content : center                                                                                            !important;
-    background      : linear-gradient(to bottom, var(--tk-surface-top, #ffffff) 0%, var(--tk-btn-bot, #e7f0f0) 100%)    !important;
-    border          : 1.5px solid var(--tk-border, #5f9696)                                                             !important;
-    border-radius   : 5px                                                                                               !important;
-    color           : var(--tk-ink-btn, #0d2b2b)                                                                        !important;
-    cursor          : pointer                                                                                           !important;
-    font-weight     : normal                                                                                            !important;
-    font-size       : 13.5px                                                                                            !important;
-    height          : 30px                                                                                              !important;
-    line-height     : 26px                                                                                              !important;
-    padding         : 0 14px                                                                                            !important;
-    box-sizing      : border-box                                                                                        !important;
-    box-shadow      : 0 1px 2px rgba(0, 0, 0, 0.14)                                                                     !important;
-    text-decoration : none                                                                                              !important;
-    margin          : 0                                                                                                 !important;
-    text-shadow     : none                                                                                              !important;
+    display         : inline-flex                           !important;
+    align-items     : center                                !important;
+    justify-content : center                                !important;
+    background      : var(--tk-btn-bot, #e7f0f0)            !important;
+    border          : 1.5px solid var(--tk-border, #5f9696) !important;
+    border-radius   : 5px                                   !important;
+    color           : var(--tk-ink-btn, #0d2b2b)            !important;
+    cursor          : pointer                               !important;
+    font-weight     : normal                                !important;
+    font-size       : 13.5px                                !important;
+    height          : 30px                                  !important;
+    line-height     : 26px                                  !important;
+    padding         : 0 14px                                !important;
+    box-sizing      : border-box                            !important;
+    box-shadow      : none                                  !important;
+    text-decoration : none                                  !important;
+    margin          : 0                                     !important;
+    text-shadow     : none                                  !important;
 }
 
 .takafuji-load-btn:hover {
-    background      : linear-gradient(to bottom, var(--tk-surface-top, #ffffff) 0%, var(--tk-btn-hover, #d4e8e8) 100%)  !important;
-    border-color    : var(--tk-teal-base, #006464)                                                                      !important;
-    box-shadow      : 0 2px 5px rgba(0, 64, 64, 0.24)                                                                   !important;
+    background      : var(--tk-btn-hover,   #d4e8e8)    !important;
+    border-color    : var(--tk-base,        #006464)    !important;
+    box-shadow      : none                              !important;
 }
 
 #recommended_reading_box {
-    background      : rgba(0, 38, 38, 0.5)                  !important;
-    border          : 1px solid rgba(255, 255, 255, 0.22)   !important;
-    border-radius   : 6px                                   !important;
-    padding         : 12px 16px                             !important;
-    margin          : 10px auto                             !important;
-    color           : #ffffff                               !important;
+    background      : var(--tk-ref-box-bg, rgba(0, 38, 38, 0.5))    !important;
+    border          : 1px solid rgba(255, 255, 255, 0.22)           !important;
+    border-radius   : 6px                                           !important;
+    padding         : 12px 16px                                     !important;
+    margin          : 10px auto                                     !important;
+    color           : #ffffff                                       !important;
 }
 
 .takafuji-ref-box, .takafuji-ref-box h3, .takafuji-ref-box p, .takafuji-ref-box a {
-    color       : #ffffff !important;
-    text-shadow : 0 1px 2px rgba(0, 0, 0, 0.55);
+    color       : #ffffff   !important;
+    text-shadow : none      !important;
 }
 
-.takafuji-ref-box a         {text-decoration    : underline !important}
-.takafuji-ref-box a:hover   {color              : #b8f2f2   !important}
+.takafuji-ref-box a         {text-decoration    : underline                             !important}
+.takafuji-ref-box a:hover   {color              : var(--tk-link-hover-dark, #b8f2f2)    !important}
 
 @keyframes tkEqBar1 {
     0%, 100%    {height: 4px}
@@ -1631,12 +1910,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
     width           : 100%;
     box-sizing      : border-box;
     margin          : 0 auto 0.35em;
-    background      : linear-gradient(180deg, rgba(0, 44, 46, 0.96) 0%, rgba(0, 26, 28, 0.98) 100%);
+    background      : var(--tk-mp-bg-top, rgba(0, 44, 46, 0.96));
     border          : 1px solid rgba(255, 255, 255, 0.24);
-    border-top      : 2px solid var(--tk-teal-bright, #007777);
+    border-top      : 2px solid var(--tk-bright, #007777);
     border-radius   : 6px;
-    box-shadow      : 0 6px 20px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.14);
-    color           : #eef9f9;
+    box-shadow      : none;
+    color           : var(--tk-tv-text, #eef9f9);
     font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
     overflow        : hidden;
     user-select     : none;
@@ -1651,7 +1930,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     justify-content : space-between;
     gap             : 12px;
     padding         : 8px 14px 7px;
-    background      : linear-gradient(90deg, rgba(0, 87, 87, 0.55) 0%, rgba(0, 52, 54, 0.35) 100%);
+    background      : var(--tk-mp-top-2, rgba(0, 52, 54, 0.35));
     border-bottom   : 1px solid rgba(255, 255, 255, 0.11);
 }
 
@@ -1669,11 +1948,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
     gap                     : 6px;
     padding                 : 2px 8px;
     border-radius           : 4px;
-    background              : rgba(0, 20, 22, 0.55);
-    border                  : 1px solid rgba(110, 195, 195, 0.3);
+    background              : var(--tk-mp-badge-bg, rgba(0, 20, 22, 0.55));
+    border                  : 1px solid var(--tk-mp-badge-border, rgba(110, 195, 195, 0.3));
     font-size               : 11px;
     font-weight             : 600;
-    color                   : #a9dede;
+    color                   : var(--tk-mp-badge-fg, #a9dede);
     font-variant-numeric    : tabular-nums;
     flex                    : 0 0 auto;
     letter-spacing          : 0.4px;
@@ -1692,7 +1971,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     width           : 2.5px;
     height          : 4px;
     border-radius   : 1px;
-    background      : #6fd3d3;
+    background      : var(--tk-mp-eq, #6fd3d3);
     transition      : height 0.18s ease, opacity 0.18s ease;
     opacity         : 0.55;
 }
@@ -1723,14 +2002,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
 }
 
 .tk-mp-sep {
-    color       : rgba(169, 222, 222, 0.5);
+    color       : var(--tk-mp-sep, rgba(169, 222, 222, 0.5));
     font-size   : 12px;
     flex        : 0 0 auto;
 }
 
 .tk-mp-artist {
     font-size       : 12.5px;
-    color           : #a6d4d4;
+    color           : var(--tk-mp-artist, #a6d4d4);
     white-space     : nowrap;
     overflow        : hidden;
     text-overflow   : ellipsis;
@@ -1769,7 +2048,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     border          : 1px solid transparent;
     border-radius   : 5px;
     background      : transparent;
-    color           : #cdeaea;
+    color           : var(--tk-mp-btn-fg, #cdeaea);
     cursor          : pointer;
     transition      : background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease, transform 0.1s ease;
     box-sizing      : border-box;
@@ -1778,15 +2057,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 .tk-mp-btn:hover {
     background      : rgba(255, 255, 255, 0.11);
-    border-color    : rgba(140, 215, 215, 0.28);
+    border-color    : var(--tk-mp-btn-hover-border, rgba(140, 215, 215, 0.28));
     color           : #ffffff;
 }
 
-.tk-mp-btn:active {transform: scale(0.94)}
+.tk-mp-btn:active {transform: none}
 
 .tk-mp-btn:focus-visible {
-    border-color    : #7ee0e0;
-    box-shadow      : 0 0 0 2px rgba(126, 224, 224, 0.3);
+    border-color    : var(--tk-mp-btn-focus-border, #7ee0e0);
+    box-shadow      : none;
 }
 
 .tk-mp-btn svg {
@@ -1797,8 +2076,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
 }
 
 .tk-mp-btn.is-active {
-    background      : rgba(0, 128, 128, 0.45);
-    border-color    : rgba(111, 211, 211, 0.55);
+    background      : var(--tk-mp-btn-active-bg, rgba(0, 128, 128, 0.45));
+    border-color    : var(--tk-mp-btn-active-border, rgba(111, 211, 211, 0.55));
     color           : #ffffff;
 }
 
@@ -1806,15 +2085,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
     width           : 34px;
     height          : 34px;
     border-radius   : 50%;
-    background      : linear-gradient(180deg, #008282 0%, #005b5b 100%);
-    border          : 1.5px solid rgba(152, 232, 232, 0.52);
+    background      : var(--tk-mp-play-bot, #005b5b);
+    border          : 1.5px solid var(--tk-mp-play-border, rgba(152, 232, 232, 0.52));
     color           : #ffffff;
-    box-shadow      : 0 2px 8px rgba(0, 0, 0, 0.35);
+    box-shadow      : none;
 }
 
 .tk-mp-btn.tk-mp-play:hover {
-    background      : linear-gradient(180deg, #009494 0%, #006a6a 100%);
-    border-color    : rgba(190, 245, 245, 0.78);
+    background      : var(--tk-mp-play-hover-bot, #006a6a);
+    border-color    : var(--tk-mp-play-hover-border, rgba(190, 245, 245, 0.78));
 }
 
 .tk-mp-btn.tk-mp-play svg {
@@ -1832,7 +2111,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 .tk-mp-time {
     font-size               : 11px;
-    color                   : #a4d1d1;
+    color                   : var(--tk-mp-time, #a4d1d1);
     min-width               : 34px;
     text-align              : center;
     font-variant-numeric    : tabular-nums;
@@ -1862,7 +2141,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 .tk-mp-bar-buf {
     position            : absolute;
     inset               : 0;
-    background          : rgba(154, 224, 224, 0.26);
+    background          : var(--tk-mp-buf, rgba(154, 224, 224, 0.26));
     transform-origin    : left center;
     transform           : scaleX(0);
     pointer-events      : none;
@@ -1871,7 +2150,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 .tk-mp-bar-fill {
     position            : absolute;
     inset               : 0;
-    background          : #4dc8c8;
+    background          : var(--tk-mp-fill, #4dc8c8);
     transform-origin    : left center;
     transform           : scaleX(0);
     pointer-events      : none;
@@ -1884,9 +2163,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
     height          : 12px;
     margin-left     : -6px;
     border-radius   : 50%;
-    background      : #eafafa;
-    border          : 2px solid #006464;
-    box-shadow      : 0 1px 4px rgba(0, 0, 0, 0.45);
+    background      : var(--tk-mp-thumb-bg, #eafafa);
+    border          : 2px solid var(--tk-base, #006464);
+    box-shadow      : none;
     pointer-events  : none;
     transform       : translate3d(0, 0, 0);
     box-sizing      : border-box;
@@ -1940,7 +2219,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 .tk-mp-vol-fill {
     position            : absolute;
     inset               : 0;
-    background          : #4dc8c8;
+    background          : var(--tk-mp-fill, #4dc8c8);
     transform-origin    : left center;
     transform           : scaleX(0.25);
     pointer-events      : none;
@@ -1953,9 +2232,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
     height          : 11px;
     margin-left     : -5.5px;
     border-radius   : 50%;
-    background      : #eafafa;
-    border          : 1.5px solid #005757;
-    box-shadow      : 0 1px 3px rgba(0, 0, 0, 0.4);
+    background      : var(--tk-mp-thumb-bg, #eafafa);
+    border          : 1.5px solid var(--tk-header-mid, #005757);
+    box-shadow      : none;
     pointer-events  : none;
     box-sizing      : border-box;
 }
@@ -1974,7 +2253,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 .tk-mp-vol-pct {
     font-size               : 11px;
-    color                   : #a4d1d1;
+    color                   : var(--tk-mp-time, #a4d1d1);
     min-width               : 30px;
     text-align              : right;
     font-variant-numeric    : tabular-nums;
@@ -2051,8 +2330,38 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (box) box.style.display = "none";
         }
 
+        function syncTooltipImageHeight(box) {
+            const img   = box.querySelector(".tk-tooltip-img");
+            const txtEl = box.querySelector(".tk-tooltip-text");
+
+            if (!img || !txtEl || img.style.display === "none") return;
+            const h = txtEl.getBoundingClientRect().height;
+
+            if (h > 0) {
+                img.style.height    = h.toFixed(2) + "px";
+                img.style.width     = "auto";
+            }
+        }
+
+        function positionTooltip(target, box) {
+            syncTooltipImageHeight(box);
+
+            const rect  = target.getBoundingClientRect();
+            const bw    = box.offsetWidth   || 300;
+            const bh    = box.offsetHeight  || 80;
+            let top     = rect.bottom + 8;
+
+            if (top + bh > window.innerHeight - 12 && rect.top - bh - 8 > 12) top = rect.top - bh - 8;
+
+            let left        = rect.left         + rect.width / 2 - bw / 2;
+            left            = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
+            box.style.top   = Math.round(top)   + "px";
+            box.style.left  = Math.round(left)  + "px";
+        }
+
         function showTooltipFor(target) {
-            let text = target.getAttribute("data-tip");
+            let text    = target.getAttribute("data-tip");
+            let imgUrl  = target.getAttribute("data-tip-img");
 
             if (!text && target.classList.contains("tooltip")) {
                 const tt = target.querySelector(".tooltiptext");
@@ -2067,20 +2376,39 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             activeTooltipTarget = target;
-            box.textContent     = text;
-            box.style.display   = "block";
+            box.textContent     = "";
 
-            const rect  = target.getBoundingClientRect();
-            const bw    = box.offsetWidth   || 300;
-            const bh    = box.offsetHeight  || 80;
-            let top     = rect.bottom + 8;
+            box.classList.toggle("has-img", Boolean(imgUrl));
 
-            if (top + bh > window.innerHeight - 12 && rect.top - bh - 8 > 12) top = rect.top - bh - 8;
+            const bodyEl        = document.createElement("div");
+            bodyEl.className    = "tk-tooltip-body";
 
-            let left        = rect.left + rect.width / 2 - bw / 2;
-            left            = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
-            box.style.top   = Math.round(top)   + "px";
-            box.style.left  = Math.round(left)  + "px";
+            if (imgUrl) {
+                const img       = document.createElement("img");
+                img.className   = "tk-tooltip-img";
+                img.alt         = "";
+                img.src         = imgUrl;
+
+                img.addEventListener("load", function () {if (activeTooltipTarget === target && box.style.display !== "none") positionTooltip(target, box)});
+
+                img.addEventListener("error", function () {
+                    img.style.display = "none";
+                    box.classList.remove("has-img");
+                    if (activeTooltipTarget === target && box.style.display !== "none") positionTooltip(target, box);
+                });
+
+                bodyEl.appendChild(img);
+            }
+
+            const txtEl         = document.createElement("div");
+            txtEl.className     = "tk-tooltip-text";
+            txtEl.textContent   = text;
+
+            bodyEl  .appendChild(txtEl);
+            box     .appendChild(bodyEl);
+
+            box.style.display = "block";
+            positionTooltip(target, box);
         }
 
         document.addEventListener("mouseover", function (ev) {
@@ -2335,7 +2663,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     const escapedTerms = (typeof tooltipList !== "undefined" ? tooltipList : []).map(t => t.searchString.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).filter(Boolean);
 
     const termLookup = {};
-    for (const t of (typeof tooltipList !== "undefined" ? tooltipList : [])) {termLookup[t.searchString.toLowerCase()] = t.explanationText}
+    for (const t of (typeof tooltipList !== "undefined" ? tooltipList : [])) {termLookup[t.searchString.toLowerCase()] = {text: t.explanationText, image: t.imageUrl || ""}}
 
     const termRegex = escapedTerms.length ? new RegExp("\\b(" + escapedTerms.join("|") + ")\\b", "g") : null;
 
@@ -2372,13 +2700,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 while ((m = termRegex.exec(txt)) !== null) {
                     if (m.index > lastIdx) {frag.appendChild(document.createTextNode(txt.slice(lastIdx, m.index)))}
 
+                    const entry         = termLookup[m[0].toLowerCase()] || {text: "", image: ""};
                     const span          = document.createElement("span");
                     span.className      = "mytooltip";
                     span.textContent    = m[0];
 
-                    span.setAttribute   ("data-tip", termLookup[m[0].toLowerCase()] || "");
-                    frag.appendChild    (span);
+                    span.setAttribute("data-tip", entry.text || "");
+                    if (entry.image) span.setAttribute("data-tip-img", entry.image);
 
+                    frag.appendChild(span);
                     lastIdx = m.index + m[0].length;
                 }
 
@@ -5884,6 +6214,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
     player_pk                                   = 1001 if mode == "yuuki" else 1002
     q_json, a_json, fb_json, sg_json, si_json   = build_initial_slots(default_q_ids, bank, player_pk)
     usmap_shapes, usmap_labels                  = build_usmap_shapes()
+    theme_data                                  = build_theme_from_hex(CHARACTER_COLOR_HEX[mode])
 
     if mode == "yuuki": ticket_header = [
         'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp";',
@@ -5901,6 +6232,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
 
     chunks = [
         f"// Takafuji Campaign Trail: Code 2 ({mode.capitalize()}), auto-generated by build.py", "", *ticket_header, "",
+        f"const TAKAFUJI_THEME = {json                                  .dumps(theme_data,                                      indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_STATE_SHAPES = {json                           .dumps(usmap_shapes,                                    indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_MAP_LABELS = {json                             .dumps(usmap_labels,                                    indent = 4, ensure_ascii = False)};", "",
         f"campaignTrail_temp.states_json = {json                        .dumps(build_states_json                        (),     indent = 4, ensure_ascii = False)};", "",

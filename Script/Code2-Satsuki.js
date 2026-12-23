@@ -5,6 +5,136 @@ campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W
 campaignTrail_temp.candidate_last_name     = "Satsuki";
 campaignTrail_temp.running_mate_last_name  = "Functional Groups";
 
+const TAKAFUJI_THEME = {
+    "color_hex": "#326496",
+    "coloring_title": "#2c5783",
+    "coloring_window": "#234568",
+    "coloring_container": "#1b3651",
+    "vars": {
+        "--tk-deepest": "#172e46",
+        "--tk-container-solid": "#1b3651",
+        "--tk-dark": "#1e3b59",
+        "--tk-container-top": "#214364",
+        "--tk-window-solid": "#234568",
+        "--tk-header-bot": "#204060",
+        "--tk-header-mid": "#29527b",
+        "--tk-header-solid": "#2c5783",
+        "--tk-window-top": "#285077",
+        "--tk-modal-head-bot": "#29527b",
+        "--tk-modal-head-top": "#326496",
+        "--tk-base": "#326496",
+        "--tk-bright": "#306ba6",
+        "--tk-header-top": "#326496",
+        "--tk-active-hover-top": "#376ea5",
+        "--tk-active-hover-bot": "#2d5a87",
+        "--tk-active-hover-border": "#214364",
+        "--tk-scrollbar-thumb": "#4d759d",
+        "--tk-border": "#547fab",
+        "--tk-border-soft": "#a6bdd3",
+        "--tk-border-subtle": "#b7c9dc",
+        "--tk-border-dashed": "#c5d4e2",
+        "--tk-border-row": "#d6e0eb",
+        "--tk-surface-top": "#ffffff",
+        "--tk-surface-bot": "#f2f5f8",
+        "--tk-surface-alt": "#f5f7fa",
+        "--tk-surface-overlay": "#f3f6f9",
+        "--tk-head-top": "#e7edf3",
+        "--tk-head-bot": "#d3dee8",
+        "--tk-ach-label": "#d7e0ea",
+        "--tk-btn-bot": "#f5f7fa",
+        "--tk-btn-hover": "#dae3ec",
+        "--tk-btn-active-top": "#dae3ec",
+        "--tk-btn-active-bot": "#eef2f6",
+        "--tk-hover-bg": "#eef2f6",
+        "--tk-checked-bg": "#dde6ee",
+        "--tk-select-bg": "#f5f7fa",
+        "--tk-select-bot": "#e7edf3",
+        "--tk-select-hover-bot": "#dae3ec",
+        "--tk-select-opt-hover": "#cdd9e5",
+        "--tk-input-focus-bg": "#f8fafc",
+        "--tk-saved-item-bg": "#ebf0f5",
+        "--tk-ink": "#112132",
+        "--tk-ink-strong": "#14293d",
+        "--tk-ink-btn": "#122436",
+        "--tk-ink-checked": "#0f1f2e",
+        "--tk-ink-muted": "#395774",
+        "--tk-tooltip-link": "#24476b",
+        "--tk-ink-light": "#dae6f1",
+        "--tk-ink-light-dim": "#b4c9df",
+        "--tk-ink-light-bright": "#e5edf5",
+        "--tk-witty-quote": "#dde8f3",
+        "--tk-link-hover-dark": "#c0d6ed",
+        "--tk-tooltip-bg": "#111f2d",
+        "--tk-tooltip-fg": "#f5f7fa",
+        "--tk-tooltip-border": "#518fcd",
+        "--tk-map-tooltip-underline": "#90b8df",
+        "--tk-glass-bg": "rgba(13, 25, 38, 0.92)",
+        "--tk-glass-footer": "rgba(17, 33, 50, 0.72)",
+        "--tk-glass-track": "rgba(13, 25, 38, 0.6)",
+        "--tk-ref-box-bg": "rgba(14, 28, 42, 0.5)",
+        "--tk-card-border-alpha": "rgba(38, 76, 115, 0.32)",
+        "--tk-focus-ring": "rgba(46, 102, 158, 0.24)",
+        "--tk-btn-hover-shadow": "rgba(28, 56, 84, 0.24)",
+        "--tk-btn-active-shadow": "rgba(28, 56, 84, 0.18)",
+        "--tk-select-shadow": "rgba(28, 56, 84, 0.14)",
+        "--tk-desc-inset": "rgba(25, 51, 77, 0.06)",
+        "--tk-credits-underline": "rgba(218, 230, 241, 0.45)",
+        "--tk-select-arrow": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%231f3d5c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+        "--tk-select-arrow-hover": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23162b41' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+        "--tk-tv-bg-top": "rgba(13, 25, 38, 0.96)",
+        "--tk-tv-bg-bot": "rgba(9, 18, 27, 0.98)",
+        "--tk-tv-border": "rgba(113, 163, 214, 0.36)",
+        "--tk-tv-head-1": "#19334d",
+        "--tk-tv-head-2": "#122436",
+        "--tk-tv-head-3": "#0d1926",
+        "--tk-tv-text": "#f5f7fa",
+        "--tk-tv-meta": "#c9d9e9",
+        "--tk-tv-sub": "#9db8d2",
+        "--tk-tv-avatar-bg": "#0f1f2e",
+        "--tk-tv-ticker-bg": "rgba(8, 15, 23, 0.74)",
+        "--tk-tv-ticker-fg": "#c5d6e7",
+        "--tk-mp-bg-top": "rgba(15, 31, 46, 0.96)",
+        "--tk-mp-bg-bot": "rgba(10, 20, 31, 0.98)",
+        "--tk-mp-top-1": "rgba(31, 61, 92, 0.55)",
+        "--tk-mp-top-2": "rgba(20, 41, 61, 0.35)",
+        "--tk-mp-badge-bg": "rgba(9, 18, 27, 0.55)",
+        "--tk-mp-badge-border": "rgba(113, 163, 214, 0.3)",
+        "--tk-mp-badge-fg": "#aec7e0",
+        "--tk-mp-eq": "#75a6d7",
+        "--tk-mp-sep": "rgba(174, 199, 224, 0.5)",
+        "--tk-mp-artist": "#a8c2dc",
+        "--tk-mp-btn-fg": "#ccdbeb",
+        "--tk-mp-btn-hover-border": "rgba(136, 178, 221, 0.28)",
+        "--tk-mp-btn-focus-border": "#90b8df",
+        "--tk-mp-btn-focus-ring": "rgba(144, 184, 223, 0.3)",
+        "--tk-mp-btn-active-bg": "rgba(41, 82, 122, 0.48)",
+        "--tk-mp-btn-active-border": "rgba(117, 166, 215, 0.55)",
+        "--tk-mp-play-top": "#326496",
+        "--tk-mp-play-bot": "#29527b",
+        "--tk-mp-play-border": "rgba(156, 191, 226, 0.52)",
+        "--tk-mp-play-hover-top": "#376ea5",
+        "--tk-mp-play-hover-bot": "#2d5a87",
+        "--tk-mp-play-hover-border": "rgba(196, 217, 238, 0.78)",
+        "--tk-mp-time": "#a4bfda",
+        "--tk-mp-buf": "rgba(152, 189, 225, 0.26)",
+        "--tk-mp-fill": "#6199d1",
+        "--tk-mp-thumb-bg": "#eef2f6"
+    },
+    "modBoxTheme": {
+        "header_color": "#2c5783",
+        "header_text_color": "#ffffff",
+        "description_text_color": "#112132",
+        "description_background_color": "#f2f5f8",
+        "main_color": "#234568",
+        "secondary_color": "#326496",
+        "secondary_hover_color": "#376ea5",
+        "ui_text_color": "#ffffff",
+        "image_border": "2px solid #326496",
+        "scrollbar_color": "#547fab #1e3b59",
+        "scrollbar_width": "thin"
+    }
+};
+
 const TAKAFUJI_STATE_SHAPES = {
     "Y1": "M334,290Q334,286 338,286L444,286Q448,286 448,282L448,258Q448,254 452,254L622,254Q626,254 626,258L626,334Q626,338 622,338L338,338Q334,338 334,334Z",
     "Y2": "M220,354Q220,350 224,350L508,350Q512,350 512,354L512,430Q512,434 508,434L440,434Q436,434 436,438L436,462Q436,466 432,466L300,466Q296,466 296,462L296,438Q296,434 292,434L224,434Q220,434 220,430Z",
@@ -39,7 +169,7 @@ const TAKAFUJI_MAP_LABELS = [
         "name": "2nd-Year Wing",
         "students": 447,
         "cx": 366,
-        "cy": 408
+        "cy": 392
     },
     {
         "abbr": "Y3",
@@ -66,8 +196,8 @@ const TAKAFUJI_MAP_LABELS = [
         "abbr": "CA",
         "name": "Cultural Annex",
         "students": 314,
-        "cx": 222,
-        "cy": 101
+        "cx": 233,
+        "cy": 104
     },
     {
         "abbr": "MH",
@@ -87,14 +217,14 @@ const TAKAFUJI_MAP_LABELS = [
         "abbr": "AF",
         "name": "Athletic Field",
         "students": 364,
-        "cx": 461,
+        "cx": 404,
         "cy": 88
     },
     {
         "abbr": "GY",
         "name": "Gymnasium",
         "students": 287,
-        "cx": 727,
+        "cx": 689,
         "cy": 72
     },
     {
@@ -102,7 +232,7 @@ const TAKAFUJI_MAP_LABELS = [
         "name": "Treasury HQ",
         "students": 243,
         "cx": 879,
-        "cy": 344
+        "cy": 360
     },
     {
         "abbr": "GA",
@@ -151,7 +281,7 @@ const TAKAFUJI_MAP_LABELS = [
         "name": "Dormitories",
         "students": 306,
         "cx": 879,
-        "cy": 136
+        "cy": 184
     }
 ];
 
@@ -5189,7 +5319,8 @@ tooltipList = [
     },
     {
         "searchString": "Non-chan",
-        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and enjoying a good slice of Oojima Roll. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club."
+        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and enjoying a good slice of Oojima Roll. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Non-chan.webp"
     },
     {
         "searchString": "Security",
@@ -5209,7 +5340,8 @@ tooltipList = [
     },
     {
         "searchString": "Chisato",
-        "explanationText": "Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket. Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign. While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high."
+        "explanationText": "Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket. Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign. While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Chisato.webp"
     },
     {
         "searchString": "Kirsche",
@@ -5217,11 +5349,13 @@ tooltipList = [
     },
     {
         "searchString": "Michiru",
-        "explanationText": "Morishita Michiru is a quiet, cat-like first-year student who joins the CRC right as election season begins. Taciturn, aloof, and rarely displaying emotion, she mostly keeps to herself while observing the club's chaotic daily activities. Despite her unassuming appearance and quiet demeanor, she has an uncanny habit of showing up in unexpected places around campus."
+        "explanationText": "Morishita Michiru is a quiet, cat-like first-year student who joins the CRC right as election season begins. Taciturn, aloof, and rarely displaying emotion, she mostly keeps to herself while observing the club's chaotic daily activities. Despite her unassuming appearance and quiet demeanor, she has an uncanny habit of showing up in unexpected places around campus.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Michiru.webp"
     },
     {
         "searchString": "Moheiji",
-        "explanationText": "Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major candidate in the presidential election. Instantly recognizable by the eccentric mask he constantly wears, Moheiji presents himself as a friendly, populist champion of the average student. Behind this colorful, approachable facade, however, rivals view him as a shrewd political strategist skilled at leveraging General Affairs' vast campus network."
+        "explanationText": "Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major candidate in the presidential election. Instantly recognizable by the eccentric mask he constantly wears, Moheiji presents himself as a friendly, populist champion of the average student. Behind this colorful, approachable facade, however, rivals view him as a shrewd political strategist skilled at leveraging General Affairs' vast campus network.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Moheiji.webp"
     },
     {
         "searchString": "Monkeys",
@@ -5237,7 +5371,8 @@ tooltipList = [
     },
     {
         "searchString": "Satsuki",
-        "explanationText": "Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President. Widely respected for her brilliant mind, unwavering composure, and strict fiscal discipline, Satsuki governs through raw numbers and administrative precision. Her flagship Club Reform Plan—aimed at defunding unproductive student groups—makes her the central political rival to the CRC, setting up a sharp ideological clash between cold corporate austerity and grassroots student life."
+        "explanationText": "Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President. Widely respected for her brilliant mind, unwavering composure, and strict fiscal discipline, Satsuki governs through raw numbers and administrative precision. Her flagship Club Reform Plan—aimed at defunding unproductive student groups—makes her the central political rival to the CRC, setting up a sharp ideological clash between cold corporate austerity and grassroots student life.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
     },
     {
         "searchString": "Scandal",
@@ -5245,7 +5380,8 @@ tooltipList = [
     },
     {
         "searchString": "Asougi",
-        "explanationText": "Takafuji’s primary student-run news, media, and broadcasting network. Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus. While officially neutral, its reporters frequently weaponize loaded interview questions, conduct rapid-fire gotcha profiles, and dictate narratives."
+        "explanationText": "Takafuji’s primary student-run news, media, and broadcasting network. Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus. While officially neutral, its reporters frequently weaponize loaded interview questions, conduct rapid-fire gotcha profiles, and dictate narratives.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Asougi.webp"
     },
     {
         "searchString": "FinAid",
@@ -5253,11 +5389,13 @@ tooltipList = [
     },
     {
         "searchString": "Hazuki",
-        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC. Despite her position as an educator, she carries lingering personal baggage and often resorts to heavy drinking to cope with her burdens. Her late-night antics and complicated history with the academy's administration occasionally create awkward situations for the club."
+        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC. Despite her position as an educator, she carries lingering personal baggage and often resorts to heavy drinking to cope with her burdens. Her late-night antics and complicated history with the academy's administration occasionally create awkward situations for the club.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hazuki.webp"
     },
     {
         "searchString": "Mifuyu",
-        "explanationText": "Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC. Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits. Quietly supportive and fiercely loyal behind the scenes, her meticulous organization provides the calm anchor balancing Chisato's fiery energy."
+        "explanationText": "Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC. Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits. Quietly supportive and fiercely loyal behind the scenes, her meticulous organization provides the calm anchor balancing Chisato's fiery energy.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mifuyu.webp"
     },
     {
         "searchString": "Oosawa",
@@ -5273,15 +5411,18 @@ tooltipList = [
     },
     {
         "searchString": "Isara",
-        "explanationText": "Aomi Isara is a quiet, timid FinAid student who works part-time around campus to support her family. Frequently targeted by campus bullies due to her FinAid badge, her daily struggles highlight the human cost of Takafuji's institutional classism."
+        "explanationText": "Aomi Isara is a quiet, timid FinAid student who works part-time around campus to support her family. Frequently targeted by campus bullies due to her FinAid badge, her daily struggles highlight the human cost of Takafuji's institutional classism.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Isara.webp"
     },
     {
         "searchString": "Mouri",
-        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri maintains control over campus policing, surveillance, and administrative infrastructure. A master strategist with a calm, unshakeable demeanor, he operates behind the scenes to safeguard institutional order and protect Security's administrative legacy."
+        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri maintains control over campus policing, surveillance, and administrative infrastructure. A master strategist with a calm, unshakeable demeanor, he operates behind the scenes to safeguard institutional order and protect Security's administrative legacy.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mouri.webp"
     },
     {
         "searchString": "Oboro",
-        "explanationText": "Yumeshima Oboro is a loyal, upbeat member of the CRC and a close friend to Yuuki. Energetic and eager to help, Oboro frequently steps up to handle grueling physical labor as one of the only two boys in the club. He also supplies the club with virtually unlimited stock of Yaoi Sticks. His uninhibited, overly affectionate behavior towards Yuuki often leads to hilarious misunderstandings."
+        "explanationText": "Yumeshima Oboro is a loyal, upbeat member of the CRC and a close friend to Yuuki. Energetic and eager to help, Oboro frequently steps up to handle grueling physical labor as one of the only two boys in the club. He also supplies the club with virtually unlimited stock of Yaoi Sticks. His uninhibited, overly affectionate behavior towards Yuuki often leads to hilarious misunderstandings.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
     },
     {
         "searchString": "Takos",
@@ -5289,7 +5430,8 @@ tooltipList = [
     },
     {
         "searchString": "Yuuki",
-        "explanationText": "Oojima Yuuki is the protagonist and Independent candidate for Student Council President, running under the CRC banner. Originally an ordinary student who simply wanted to enjoy snacks with his friends, Yuuki is thrust into the political spotlight when Satsuki's Club Reform Plan threatens to disband his club. Driven by a desire to protect his friends' home, Yuuki’s grassroots run evolves into a major political force that challenges the long-standing oligopoly of Takafuji’s established political machines. Within his club, he's also known for making delicious Oojima Rolls, a soft, fluffy pound cake with whipping cream and tropical fruits for filling."
+        "explanationText": "Oojima Yuuki is the protagonist and Independent candidate for Student Council President, running under the CRC banner. Originally an ordinary student who simply wanted to enjoy snacks with his friends, Yuuki is thrust into the political spotlight when Satsuki's Club Reform Plan threatens to disband his club. Driven by a desire to protect his friends' home, Yuuki’s grassroots run evolves into a major political force that challenges the long-standing oligopoly of Takafuji’s established political machines. Within his club, he's also known for making delicious Oojima Rolls, a soft, fluffy pound cake with whipping cream and tropical fruits for filling.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp"
     },
     {
         "searchString": "CRC",
@@ -5297,11 +5439,13 @@ tooltipList = [
     },
     {
         "searchString": "Kii",
-        "explanationText": "Monzennaka Kii is a boisterous, energetic CRC member and one half of the club's infamous \"Monkeys\" duo alongside Sarue Ai. Frequently bickering or grandstanding in the clubroom, she still lends a hand with legwork, bicycle runs, and booth prep when the campaign needs bodies."
+        "explanationText": "Monzennaka Kii is a boisterous, energetic CRC member and one half of the club's infamous \"Monkeys\" duo alongside Sarue Ai. Frequently bickering or grandstanding in the clubroom, she still lends a hand with legwork, bicycle runs, and booth prep when the campaign needs bodies.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Kii.webp"
     },
     {
         "searchString": "Ai",
-        "explanationText": "Sarue Ai is a loud, hyperactive CRC member and one half of the club's infamous \"Monkeys\" duo alongside Monzennaka Kii. Known for her constant complaining and chaotic energy, she nonetheless pitches in with physical errands and event setups when properly motivated."
+        "explanationText": "Sarue Ai is a loud, hyperactive CRC member and one half of the club's infamous \"Monkeys\" duo alongside Monzennaka Kii. Known for her constant complaining and chaotic energy, she nonetheless pitches in with physical errands and event setups when properly motivated.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ai.webp"
     }
 ];
 
@@ -8627,14 +8771,55 @@ const TAKAFUJI_ELECTION_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Mu
 const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/22.mp3";
 
 (function initTakafujiUI() {
+    if (typeof TAKAFUJI_THEME !== "undefined" && TAKAFUJI_THEME) {
+        if (typeof document !== "undefined" && document.head && TAKAFUJI_THEME.vars) {
+            let tst = document.getElementById("takafuji_theme_css");
+
+            if (!tst) {
+                tst     = document.createElement("style");
+                tst.id  = "takafuji_theme_css";
+
+                document.head.appendChild(tst);
+            }
+
+            const decls     = Object.keys(TAKAFUJI_THEME.vars).map(function (k) {return "    " + k + ": " + TAKAFUJI_THEME.vars[k] + ";"}).join("\n");
+            tst.textContent = ":root {\n" + decls + "\n}";
+        }
+
+        try {if (typeof nct_stuff !== "undefined" && nct_stuff && nct_stuff.themes && nct_stuff.themes[nct_stuff.selectedTheme]) {
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_title        = TAKAFUJI_THEME.coloring_title;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_window       = TAKAFUJI_THEME.coloring_window;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_container    = TAKAFUJI_THEME.coloring_container;
+        }} catch (e) {}
+
+        try {if (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && TAKAFUJI_THEME.modBoxTheme) {
+            campaignTrail_temp.modBoxTheme = Object.assign({}, campaignTrail_temp.modBoxTheme || {}, TAKAFUJI_THEME.modBoxTheme);
+        }} catch (e) {}
+
+        if (typeof document !== "undefined") {
+            const gameHeaderEl = document.getElementsByClassName("game_header")[0];
+            if (gameHeaderEl) gameHeaderEl.style.backgroundColor = TAKAFUJI_THEME.coloring_title;
+
+            const gameWindowEl = document.getElementById("game_window");
+            if (gameWindowEl) gameWindowEl.style.backgroundColor = TAKAFUJI_THEME.coloring_window;
+
+            const containerEl = document.querySelector(".container");
+            if (containerEl) containerEl.style.backgroundColor = TAKAFUJI_THEME.coloring_container;
+
+            const themeMeta = document.querySelector('meta[name="theme-color"]');
+            if (themeMeta) themeMeta.setAttribute("content", TAKAFUJI_THEME.coloring_window);
+        }
+    }
+
     if (typeof document !== "undefined" && document.head && !document.getElementById("takafuji_ui_css")) {
-        const st        = document.createElement("style");
-        st.id           = "takafuji_ui_css";
-        st.textContent  = `
+        const st    = document.createElement("style");
+        st.id       = "takafuji_ui_css";
+
+        st.textContent = `
 .mytooltip {
     display         : inline;
-    border-bottom   : 1.5px dotted var(--tk-teal-base, #006464);
-    color           : #004d4d;
+    border-bottom   : 1.5px dotted var(--tk-base, #006464);
+    color           : var(--tk-tooltip-link, #004d4d);
     cursor          : help;
     font-weight     : 600;
 }
@@ -8643,34 +8828,66 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     position            : fixed;
     z-index             : 999999;
     max-width           : 320px;
-    background-color    : #122828;
-    color               : #f4fafa;
+    background-color    : var(--tk-tooltip-bg, #122828);
+    color               : var(--tk-tooltip-fg, #f4fafa);
     text-align          : left;
     font-family         : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
     font-weight         : normal;
     font-size           : 13px;
     line-height         : 1.45;
     border-radius       : 6px;
-    border              : 1.5px solid #4aa3a3;
+    border              : 1.5px solid var(--tk-tooltip-border, #4aa3a3);
     padding             : 9px 12px;
-    box-shadow          : 0 6px 18px rgba(0, 0, 0, 0.42);
+    box-shadow          : none;
     pointer-events      : none;
     display             : none;
 }
 
+#takafuji_floating_tooltip.has-img {max-width: calc(100vw - 24px)}
+
+#takafuji_floating_tooltip .tk-tooltip-body {
+    display     : flex;
+    align-items : flex-start;
+    gap         : 10px;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-img {
+    display         : block;
+    flex            : 0 0 auto;
+    width           : auto;
+    max-width       : none;
+    object-fit      : contain;
+    border-radius   : 4px;
+    border          : 1px solid var(--tk-tooltip-border, #4aa3a3);
+    background      : rgba(255, 255, 255, 0.06);
+    box-sizing      : border-box;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-text {
+    display     : block;
+    flex        : 1 1 auto;
+    min-width   : 0;
+}
+
+#takafuji_floating_tooltip.has-img .tk-tooltip-text {
+    flex        : 0 0 auto;
+    width       : 296px;
+    max-width   : calc(100vw - 48px);
+}
+
 .inner_window_question {
-    background      : linear-gradient(180deg, var(--tk-surface-top, #ffffff) 0%, var(--tk-surface-bot, #f2f8f8) 100%)   !important;
-    border          : 1px solid rgba(0, 100, 100, 0.32)                                                                 !important;
-    border-radius   : 6px                                                                                               !important;
-    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.22)                                                                    !important;
-    margin          : 16px 16px 0 16px                                                                                  !important;
-    padding         : 0 0 12px 0                                                                                        !important;
-    color           : var(--tk-ink, #142828)                                                                            !important;
-    height          : auto                                                                                              !important;
-    min-height      : 0                                                                                                 !important;
-    max-height      : none                                                                                              !important;
-    overflow        : visible                                                                                           !important;
-    box-sizing      : border-box                                                                                        !important;
+    background      : var(--tk-surface-bot, #f2f8f8)                                    !important;
+    border          : 1px solid var(--tk-card-border-alpha, rgba(0, 100, 100, 0.32))    !important;
+    border-radius   : 6px                                                               !important;
+    box-shadow      : none                                                              !important;
+    margin          : 16px 16px 0 16px                                                  !important;
+    padding         : 0 0 12px 0                                                        !important;
+    color           : var(--tk-ink, #142828)                                            !important;
+    height          : auto                                                              !important;
+    min-height      : 0                                                                 !important;
+    max-height      : none                                                              !important;
+    overflow        : visible                                                           !important;
+    box-sizing      : border-box                                                        !important;
 }
 
 .inner_window_question > .inner_inner_window {
@@ -8680,18 +8897,18 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
 }
 
 .inner_window_question h3 {
-    background      : linear-gradient(to bottom, var(--tk-head-top, #e6f4f4), var(--tk-head-bot, #d2eaea))  !important;
-    border          : none                                                                                  !important;
-    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)                                              !important;
-    border-radius   : 5px 5px 0 0                                                                           !important;
-    color           : var(--tk-ink-strong, #0b3a3a)                                                         !important;
-    font-size       : 1.04em                                                                                !important;
-    font-weight     : 600                                                                                   !important;
-    line-height     : 1.44                                                                                  !important;
-    margin          : 0 0 8px 0                                                                             !important;
-    padding         : 10px 16px                                                                             !important;
-    box-sizing      : border-box                                                                            !important;
-    text-transform  : none                                                                                  !important;
+    background      : var(--tk-head-bot, #d2eaea)               !important;
+    border          : none                                      !important;
+    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)  !important;
+    border-radius   : 5px 5px 0 0                               !important;
+    color           : var(--tk-ink-strong, #0b3a3a)             !important;
+    font-size       : 1.04em                                    !important;
+    font-weight     : 600                                       !important;
+    line-height     : 1.44                                      !important;
+    margin          : 0 0 8px 0                                 !important;
+    padding         : 10px 16px                                 !important;
+    box-sizing      : border-box                                !important;
+    text-transform  : none                                      !important;
 }
 
 #question_form {
@@ -8713,10 +8930,10 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
 }
 
 #question_form input[type="radio"] {
-    grid-column     : 1                             !important;
-    margin          : 6px 4px 0 2px                 !important;
-    cursor          : pointer                       !important;
-    accent-color    : var(--tk-teal-base, #006464)  !important;
+    grid-column     : 1                         !important;
+    margin          : 6px 4px 0 2px             !important;
+    cursor          : pointer                   !important;
+    accent-color    : var(--tk-base, #006464)   !important;
 }
 
 #question_form input[type="radio"] + label {
@@ -8728,7 +8945,7 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     font-weight     : 400                                                   !important;
     line-height     : 1.38                                                  !important;
     color           : var(--tk-ink, #142828)                                !important;
-    border-bottom   : 1px dashed #c7dddd                                    !important;
+    border-bottom   : 1px dashed var(--tk-border-dashed, #c7dddd)           !important;
     border-radius   : 4px                                                   !important;
     cursor          : pointer                                               !important;
     transition      : background-color 0.14s ease, border-color 0.14s ease  !important;
@@ -8737,17 +8954,17 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
 #question_form form > input[type="radio"]:last-of-type + label {border-bottom: none !important}
 
 #question_form input[type="radio"] + label:hover {
-    background-color    : #eef7f7   !important;
-    font-size           : 14px      !important;
-    font-weight         : 400       !important;
+    background-color    : var(--tk-hover-bg, #eef7f7)   !important;
+    font-size           : 14px                          !important;
+    font-weight         : 400                           !important;
 }
 
 #question_form input[type="radio"]:checked + label {
-    background-color    : #dff0f0                       !important;
-    border-bottom-color : var(--tk-teal-base, #006464)  !important;
-    color               : #062b2b                       !important;
-    font-size           : 14px                          !important;
-    font-weight         : 400                           !important;
+    background-color    : var(--tk-checked-bg,  #dff0f0)    !important;
+    border-bottom-color : var(--tk-base,        #006464)    !important;
+    color               : var(--tk-ink-checked, #062b2b)    !important;
+    font-size           : 14px                              !important;
+    font-weight         : 400                               !important;
 }
 
 .inner_window_question p:has(#answer_select_button), .inner_window_question p:last-of-type:has(button) {
@@ -8773,16 +8990,16 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
 }
 
 img#candidate_pic, img#running_mate_pic {
-    border          : 2px solid var(--tk-teal-base, #006464)    !important;
-    border-radius   : 5px                                       !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)            !important;
-    background      : #ffffff                                   !important;
-    object-fit      : contain                                   !important;
-    padding         : 0                                         !important;
-    width           : 170px                                     !important;
-    height          : 170px                                     !important;
-    box-sizing      : border-box                                !important;
-    flex            : 0 0 auto                                  !important;
+    border          : 2px solid var(--tk-base, #006464) !important;
+    border-radius   : 5px                               !important;
+    box-shadow      : none                              !important;
+    background      : #ffffff                           !important;
+    object-fit      : contain                           !important;
+    padding         : 0                                 !important;
+    width           : 170px                             !important;
+    height          : 170px                             !important;
+    box-sizing      : border-box                        !important;
+    flex            : 0 0 auto                          !important;
 }
 
 img#candidate_pic {
@@ -8843,16 +9060,16 @@ img#running_mate_pic {
 }
 
 #campaign_sign img.takafuji-banner-img {
-    display         : block                                     !important;
-    height          : 170px                                     !important;
-    width           : auto                                      !important;
-    max-width       : 380px                                     !important;
-    border          : 2px solid var(--tk-teal-base, #006464)    !important;
-    border-radius   : 5px                                       !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)            !important;
-    box-sizing      : border-box                                !important;
-    margin          : 0                                         !important;
-    padding         : 0                                         !important;
+    display         : block                             !important;
+    height          : 170px                             !important;
+    width           : auto                              !important;
+    max-width       : 380px                             !important;
+    border          : 2px solid var(--tk-base, #006464) !important;
+    border-radius   : 5px                               !important;
+    box-shadow      : none                              !important;
+    box-sizing      : border-box                        !important;
+    margin          : 0                                 !important;
+    padding         : 0                                 !important;
 }
 
 #campaign_sign p {
@@ -8960,12 +9177,12 @@ img#running_mate_pic {
 #takafuji_tv_broadcast {
     width           : 100%;
     box-sizing      : border-box;
-    background      : linear-gradient(180deg, rgba(0, 32, 36, 0.96) 0%, rgba(0, 20, 24, 0.98) 100%);
-    border          : 1.5px solid rgba(110, 195, 195, 0.36);
-    border-top      : 3px solid #006464;
+    background      : var(--tk-tv-bg-top, rgba(0, 32, 36, 0.96));
+    border          : 1.5px solid var(--tk-tv-border, rgba(110, 195, 195, 0.36));
+    border-top      : 3px solid var(--tk-base, #006464);
     border-radius   : 7px;
-    box-shadow      : 0 8px 22px rgba(0, 0, 0, 0.42);
-    color           : #f2fafa;
+    box-shadow      : none;
+    color           : var(--tk-tv-text, #f2fafa);
     overflow        : hidden;
     font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
     text-align      : left;
@@ -8977,7 +9194,7 @@ img#running_mate_pic {
     justify-content : space-between;
     gap             : 12px;
     padding         : 7px 14px;
-    background      : linear-gradient(90deg, #004e52 0%, #00353a 60%, #00272b 100%);
+    background      : var(--tk-tv-head-2, #00353a);
     border-bottom   : 1px solid rgba(255, 255, 255, 0.14);
 }
 
@@ -9020,7 +9237,7 @@ img#running_mate_pic {
     align-items             : center;
     gap                     : 10px;
     font-size               : 12px;
-    color                   : #cbe8e8;
+    color                   : var(--tk-tv-meta, #cbe8e8);
     font-variant-numeric    : tabular-nums;
 }
 
@@ -9043,7 +9260,7 @@ img#running_mate_pic {
 .tk-tv-prog-fill {
     height      : 100%;
     width       : 0%;
-    background  : #006464;
+    background  : var(--tk-base, #006464);
     transition  : width 0.45s ease;
 }
 
@@ -9071,10 +9288,10 @@ img#running_mate_pic {
     width           : 36px;
     height          : 36px;
     border-radius   : 5px;
-    border          : 2px solid #5f9696;
+    border          : 2px solid var(--tk-border, #5f9696);
     object-fit      : cover;
     object-position : top center;
-    background      : #0c2628;
+    background      : var(--tk-tv-avatar-bg, #0c2628);
     display         : flex;
     align-items     : center;
     justify-content : center;
@@ -9116,7 +9333,7 @@ img#running_mate_pic {
 
 .tk-tv-party {
     font-size       : 11px;
-    color           : #9cc6c6;
+    color           : var(--tk-tv-sub, #9cc6c6);
     white-space     : nowrap;
     overflow        : hidden;
     text-overflow   : ellipsis;
@@ -9126,8 +9343,8 @@ img#running_mate_pic {
     display         : none;
     align-items     : center;
     justify-content : center;
-    background      : #005757;
-    border          : 1px solid #4aa3a3;
+    background      : var(--tk-header-mid, #005757);
+    border          : 1px solid var(--tk-tooltip-border, #4aa3a3);
     color           : #ffffff;
     font-size       : 10.5px;
     font-weight     : 700;
@@ -9171,7 +9388,7 @@ img#running_mate_pic {
 
 .tk-tv-votes {
     font-size   : 11px;
-    color       : #9cc6c6;
+    color       : var(--tk-tv-sub, #9cc6c6);
 }
 
 .tk-tv-ticker {
@@ -9180,10 +9397,10 @@ img#running_mate_pic {
     justify-content : space-between;
     gap             : 10px;
     padding         : 6px 14px;
-    background      : rgba(0, 14, 18, 0.72);
+    background      : var(--tk-tv-ticker-bg, rgba(0, 14, 18, 0.72));
     border-top      : 1px solid rgba(255, 255, 255, 0.1);
     font-size       : 12px;
-    color           : #c6e6e6;
+    color           : var(--tk-tv-ticker-fg, #c6e6e6);
     white-space     : nowrap;
     overflow        : hidden;
     text-overflow   : ellipsis;
@@ -9199,7 +9416,7 @@ img#running_mate_pic {
     border              : none          !important;
     box-shadow          : none          !important;
     color               : #ffffff       !important;
-    text-shadow         : 0 1px 2px rgba(0, 0, 0, 0.65);
+    text-shadow         : none          !important;
 }
 
 #state_info                                                                                                                 {margin-top : 16px !important}
@@ -9229,7 +9446,7 @@ img#running_mate_pic {
     font-size   : 16px          !important;
     margin      : 0 0 16px 0    !important;
     text-align  : left          !important;
-    text-shadow : 0 1px 2px rgba(0, 0, 0, 0.65);
+    text-shadow : none          !important;
 }
 
 #state_info ul, #state_result_data_summary ul {
@@ -9240,23 +9457,23 @@ img#running_mate_pic {
 }
 
 #state_info li, #state_result_data_summary li {
-    color       : #e4f5f5   !important;
-    font-size   : 13.5px    !important;
-    line-height : 1.28      !important;
-    padding     : 0         !important;
-    margin      : 0         !important;
+    color       : var(--tk-ink-light-bright, #e4f5f5)   !important;
+    font-size   : 13.5px                                !important;
+    line-height : 1.28                                  !important;
+    padding     : 0                                     !important;
+    margin      : 0                                     !important;
 }
 
 #state_info .tooltip, #state_result_data_summary .tooltip {
-    display         : inline                !important;
-    background      : transparent           !important;
-    border          : none                  !important;
-    border-bottom   : 1.5px dotted #8ad8d8  !important;
-    color           : #ffffff               !important;
-    font-weight     : 600                   !important;
-    cursor          : help                  !important;
-    padding         : 0                     !important;
-    text-decoration : none                  !important;
+    display         : inline                                                !important;
+    background      : transparent                                           !important;
+    border          : none                                                  !important;
+    border-bottom   : 1.5px dotted var(--tk-map-tooltip-underline, #8ad8d8) !important;
+    color           : #ffffff                                               !important;
+    font-weight     : 600                                                   !important;
+    cursor          : help                                                  !important;
+    padding         : 0                                                     !important;
+    text-decoration : none                                                  !important;
 }
 
 #state_info .tooltip .tooltiptext, #state_result_data_summary .tooltip .tooltiptext {display: none !important}
@@ -9287,17 +9504,17 @@ img#running_mate_pic {
 #results_container > br, #overall_vote_statistics br {display: none !important}
 
 #results_container img.person_image {
-    float           : left                                      !important;
-    width           : 205px                                     !important;
-    height          : auto                                      !important;
-    max-height      : 245px                                     !important;
-    margin          : 4px 18px 10px 0                           !important;
-    border          : 2px solid var(--tk-teal-base, #006464)    !important;
-    border-radius   : 5px                                       !important;
-    box-shadow      : 0 3px 10px rgba(0, 0, 0, 0.32)            !important;
-    background      : #ffffff                                   !important;
-    object-fit      : contain                                   !important;
-    box-sizing      : border-box                                !important;
+    float           : left                              !important;
+    width           : 205px                             !important;
+    height          : auto                              !important;
+    max-height      : 245px                             !important;
+    margin          : 4px 18px 10px 0                   !important;
+    border          : 2px solid var(--tk-base, #006464) !important;
+    border-radius   : 5px                               !important;
+    box-shadow      : none                              !important;
+    background      : #ffffff                           !important;
+    object-fit      : contain                           !important;
+    box-sizing      : border-box                        !important;
 }
 
 #final_results_description {
@@ -9308,13 +9525,13 @@ img#running_mate_pic {
 }
 
 #final_results_description h3 {
-    color           : #ffffff                       !important;
-    font-size       : 1.45em                        !important;
-    font-weight     : 700                           !important;
-    text-align      : center                        !important;
-    margin          : 0 0 10px 0                    !important;
-    padding         : 0                             !important;
-    text-shadow     : 0 1px 3px rgba(0, 0, 0, 0.5)  !important;
+    color           : #ffffff       !important;
+    font-size       : 1.45em        !important;
+    font-weight     : 700           !important;
+    text-align      : center        !important;
+    margin          : 0 0 10px 0    !important;
+    padding         : 0             !important;
+    text-shadow     : none          !important;
 }
 
 #final_results_description p {
@@ -9346,43 +9563,43 @@ img#running_mate_pic {
 }
 
 table.takafuji-styled-table {
-    border-collapse : separate                                                                                          !important;
-    border-spacing  : 0                                                                                                 !important;
-    margin          : 8px auto 6px auto                                                                                 !important;
-    width           : auto                                                                                              !important;
-    min-width       : 0                                                                                                 !important;
-    max-width       : 92%                                                                                               !important;
-    background      : linear-gradient(180deg, var(--tk-surface-top, #ffffff) 0%, var(--tk-surface-bot, #f2f8f8) 100%)   !important;
-    border          : 1.5px solid var(--tk-border, #5f9696)                                                             !important;
-    border-radius   : 6px                                                                                               !important;
-    overflow        : hidden                                                                                            !important;
-    box-shadow      : 0 4px 14px rgba(0, 0, 0, 0.28)                                                                    !important;
-    color           : var(--tk-ink, #142828)                                                                            !important;
-    text-shadow     : none                                                                                              !important;
+    border-collapse : separate                              !important;
+    border-spacing  : 0                                     !important;
+    margin          : 8px auto 6px auto                     !important;
+    width           : auto                                  !important;
+    min-width       : 0                                     !important;
+    max-width       : 92%                                   !important;
+    background      : var(--tk-surface-bot, #f2f8f8)        !important;
+    border          : 1.5px solid var(--tk-border, #5f9696) !important;
+    border-radius   : 6px                                   !important;
+    overflow        : hidden                                !important;
+    box-shadow      : none                                  !important;
+    color           : var(--tk-ink, #142828)                !important;
+    text-shadow     : none                                  !important;
 }
 
 table.takafuji-styled-table *, table.takafuji-styled-table th, table.takafuji-styled-table td, table.takafuji-styled-table span {text-shadow: none !important}
 
 table.takafuji-styled-table th {
-    background      : linear-gradient(to bottom, var(--tk-head-top, #e6f4f4), var(--tk-head-bot, #d2eaea))  !important;
-    color           : var(--tk-ink-strong, #0b3a3a)                                                         !important;
-    border          : none                                                                                  !important;
-    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)                                              !important;
-    font-weight     : 600                                                                                   !important;
-    font-size       : 13.5px                                                                                !important;
-    padding         : 7px 16px                                                                              !important;
-    text-align      : center                                                                                !important;
+    background      : var(--tk-head-bot, #d2eaea)               !important;
+    color           : var(--tk-ink-strong, #0b3a3a)             !important;
+    border          : none                                      !important;
+    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf)  !important;
+    font-weight     : 600                                       !important;
+    font-size       : 13.5px                                    !important;
+    padding         : 7px 16px                                  !important;
+    text-align      : center                                    !important;
 }
 
 table.takafuji-styled-table td {
-    background      : transparent               !important;
-    color           : var(--tk-ink, #142828)    !important;
-    border          : none                      !important;
-    border-bottom   : 1px solid #dceaea         !important;
-    font-size       : 13.5px                    !important;
-    padding         : 6px 16px                  !important;
-    text-align      : center                    !important;
-    vertical-align  : middle                    !important;
+    background      : transparent                               !important;
+    color           : var(--tk-ink, #142828)                    !important;
+    border          : none                                      !important;
+    border-bottom   : 1px solid var(--tk-border-row, #dceaea)   !important;
+    font-size       : 13.5px                                    !important;
+    padding         : 6px 16px                                  !important;
+    text-align      : center                                    !important;
+    vertical-align  : middle                                    !important;
 }
 
 table.takafuji-styled-table td:first-child {
@@ -9390,8 +9607,8 @@ table.takafuji-styled-table td:first-child {
     padding-left    : 10px !important;
 }
 
-table.takafuji-styled-table tr:nth-child(even)  td {background      : #f5fbfb   !important}
-table.takafuji-styled-table tr:last-child       td {border-bottom   : none      !important}
+table.takafuji-styled-table tr:nth-child(even)  td {background      : var(--tk-surface-alt, #f5fbfb)    !important}
+table.takafuji-styled-table tr:last-child       td {border-bottom   : none                              !important}
 
 table.takafuji-styled-table .takafuji-table-swatch {
     display         : inline-block                  !important;
@@ -9461,48 +9678,48 @@ table.takafuji-styled-table .takafuji-table-swatch {
 }
 
 .takafuji-load-btn {
-    display         : inline-flex                                                                                       !important;
-    align-items     : center                                                                                            !important;
-    justify-content : center                                                                                            !important;
-    background      : linear-gradient(to bottom, var(--tk-surface-top, #ffffff) 0%, var(--tk-btn-bot, #e7f0f0) 100%)    !important;
-    border          : 1.5px solid var(--tk-border, #5f9696)                                                             !important;
-    border-radius   : 5px                                                                                               !important;
-    color           : var(--tk-ink-btn, #0d2b2b)                                                                        !important;
-    cursor          : pointer                                                                                           !important;
-    font-weight     : normal                                                                                            !important;
-    font-size       : 13.5px                                                                                            !important;
-    height          : 30px                                                                                              !important;
-    line-height     : 26px                                                                                              !important;
-    padding         : 0 14px                                                                                            !important;
-    box-sizing      : border-box                                                                                        !important;
-    box-shadow      : 0 1px 2px rgba(0, 0, 0, 0.14)                                                                     !important;
-    text-decoration : none                                                                                              !important;
-    margin          : 0                                                                                                 !important;
-    text-shadow     : none                                                                                              !important;
+    display         : inline-flex                           !important;
+    align-items     : center                                !important;
+    justify-content : center                                !important;
+    background      : var(--tk-btn-bot, #e7f0f0)            !important;
+    border          : 1.5px solid var(--tk-border, #5f9696) !important;
+    border-radius   : 5px                                   !important;
+    color           : var(--tk-ink-btn, #0d2b2b)            !important;
+    cursor          : pointer                               !important;
+    font-weight     : normal                                !important;
+    font-size       : 13.5px                                !important;
+    height          : 30px                                  !important;
+    line-height     : 26px                                  !important;
+    padding         : 0 14px                                !important;
+    box-sizing      : border-box                            !important;
+    box-shadow      : none                                  !important;
+    text-decoration : none                                  !important;
+    margin          : 0                                     !important;
+    text-shadow     : none                                  !important;
 }
 
 .takafuji-load-btn:hover {
-    background      : linear-gradient(to bottom, var(--tk-surface-top, #ffffff) 0%, var(--tk-btn-hover, #d4e8e8) 100%)  !important;
-    border-color    : var(--tk-teal-base, #006464)                                                                      !important;
-    box-shadow      : 0 2px 5px rgba(0, 64, 64, 0.24)                                                                   !important;
+    background      : var(--tk-btn-hover,   #d4e8e8)    !important;
+    border-color    : var(--tk-base,        #006464)    !important;
+    box-shadow      : none                              !important;
 }
 
 #recommended_reading_box {
-    background      : rgba(0, 38, 38, 0.5)                  !important;
-    border          : 1px solid rgba(255, 255, 255, 0.22)   !important;
-    border-radius   : 6px                                   !important;
-    padding         : 12px 16px                             !important;
-    margin          : 10px auto                             !important;
-    color           : #ffffff                               !important;
+    background      : var(--tk-ref-box-bg, rgba(0, 38, 38, 0.5))    !important;
+    border          : 1px solid rgba(255, 255, 255, 0.22)           !important;
+    border-radius   : 6px                                           !important;
+    padding         : 12px 16px                                     !important;
+    margin          : 10px auto                                     !important;
+    color           : #ffffff                                       !important;
 }
 
 .takafuji-ref-box, .takafuji-ref-box h3, .takafuji-ref-box p, .takafuji-ref-box a {
-    color       : #ffffff !important;
-    text-shadow : 0 1px 2px rgba(0, 0, 0, 0.55);
+    color       : #ffffff   !important;
+    text-shadow : none      !important;
 }
 
-.takafuji-ref-box a         {text-decoration    : underline !important}
-.takafuji-ref-box a:hover   {color              : #b8f2f2   !important}
+.takafuji-ref-box a         {text-decoration    : underline                             !important}
+.takafuji-ref-box a:hover   {color              : var(--tk-link-hover-dark, #b8f2f2)    !important}
 
 @keyframes tkEqBar1 {
     0%, 100%    {height: 4px}
@@ -9525,12 +9742,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
     width           : 100%;
     box-sizing      : border-box;
     margin          : 0 auto 0.35em;
-    background      : linear-gradient(180deg, rgba(0, 44, 46, 0.96) 0%, rgba(0, 26, 28, 0.98) 100%);
+    background      : var(--tk-mp-bg-top, rgba(0, 44, 46, 0.96));
     border          : 1px solid rgba(255, 255, 255, 0.24);
-    border-top      : 2px solid var(--tk-teal-bright, #007777);
+    border-top      : 2px solid var(--tk-bright, #007777);
     border-radius   : 6px;
-    box-shadow      : 0 6px 20px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.14);
-    color           : #eef9f9;
+    box-shadow      : none;
+    color           : var(--tk-tv-text, #eef9f9);
     font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
     overflow        : hidden;
     user-select     : none;
@@ -9545,7 +9762,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     justify-content : space-between;
     gap             : 12px;
     padding         : 8px 14px 7px;
-    background      : linear-gradient(90deg, rgba(0, 87, 87, 0.55) 0%, rgba(0, 52, 54, 0.35) 100%);
+    background      : var(--tk-mp-top-2, rgba(0, 52, 54, 0.35));
     border-bottom   : 1px solid rgba(255, 255, 255, 0.11);
 }
 
@@ -9563,11 +9780,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
     gap                     : 6px;
     padding                 : 2px 8px;
     border-radius           : 4px;
-    background              : rgba(0, 20, 22, 0.55);
-    border                  : 1px solid rgba(110, 195, 195, 0.3);
+    background              : var(--tk-mp-badge-bg, rgba(0, 20, 22, 0.55));
+    border                  : 1px solid var(--tk-mp-badge-border, rgba(110, 195, 195, 0.3));
     font-size               : 11px;
     font-weight             : 600;
-    color                   : #a9dede;
+    color                   : var(--tk-mp-badge-fg, #a9dede);
     font-variant-numeric    : tabular-nums;
     flex                    : 0 0 auto;
     letter-spacing          : 0.4px;
@@ -9586,7 +9803,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     width           : 2.5px;
     height          : 4px;
     border-radius   : 1px;
-    background      : #6fd3d3;
+    background      : var(--tk-mp-eq, #6fd3d3);
     transition      : height 0.18s ease, opacity 0.18s ease;
     opacity         : 0.55;
 }
@@ -9617,14 +9834,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
 }
 
 .tk-mp-sep {
-    color       : rgba(169, 222, 222, 0.5);
+    color       : var(--tk-mp-sep, rgba(169, 222, 222, 0.5));
     font-size   : 12px;
     flex        : 0 0 auto;
 }
 
 .tk-mp-artist {
     font-size       : 12.5px;
-    color           : #a6d4d4;
+    color           : var(--tk-mp-artist, #a6d4d4);
     white-space     : nowrap;
     overflow        : hidden;
     text-overflow   : ellipsis;
@@ -9663,7 +9880,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     border          : 1px solid transparent;
     border-radius   : 5px;
     background      : transparent;
-    color           : #cdeaea;
+    color           : var(--tk-mp-btn-fg, #cdeaea);
     cursor          : pointer;
     transition      : background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease, transform 0.1s ease;
     box-sizing      : border-box;
@@ -9672,15 +9889,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 .tk-mp-btn:hover {
     background      : rgba(255, 255, 255, 0.11);
-    border-color    : rgba(140, 215, 215, 0.28);
+    border-color    : var(--tk-mp-btn-hover-border, rgba(140, 215, 215, 0.28));
     color           : #ffffff;
 }
 
-.tk-mp-btn:active {transform: scale(0.94)}
+.tk-mp-btn:active {transform: none}
 
 .tk-mp-btn:focus-visible {
-    border-color    : #7ee0e0;
-    box-shadow      : 0 0 0 2px rgba(126, 224, 224, 0.3);
+    border-color    : var(--tk-mp-btn-focus-border, #7ee0e0);
+    box-shadow      : none;
 }
 
 .tk-mp-btn svg {
@@ -9691,8 +9908,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
 }
 
 .tk-mp-btn.is-active {
-    background      : rgba(0, 128, 128, 0.45);
-    border-color    : rgba(111, 211, 211, 0.55);
+    background      : var(--tk-mp-btn-active-bg, rgba(0, 128, 128, 0.45));
+    border-color    : var(--tk-mp-btn-active-border, rgba(111, 211, 211, 0.55));
     color           : #ffffff;
 }
 
@@ -9700,15 +9917,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
     width           : 34px;
     height          : 34px;
     border-radius   : 50%;
-    background      : linear-gradient(180deg, #008282 0%, #005b5b 100%);
-    border          : 1.5px solid rgba(152, 232, 232, 0.52);
+    background      : var(--tk-mp-play-bot, #005b5b);
+    border          : 1.5px solid var(--tk-mp-play-border, rgba(152, 232, 232, 0.52));
     color           : #ffffff;
-    box-shadow      : 0 2px 8px rgba(0, 0, 0, 0.35);
+    box-shadow      : none;
 }
 
 .tk-mp-btn.tk-mp-play:hover {
-    background      : linear-gradient(180deg, #009494 0%, #006a6a 100%);
-    border-color    : rgba(190, 245, 245, 0.78);
+    background      : var(--tk-mp-play-hover-bot, #006a6a);
+    border-color    : var(--tk-mp-play-hover-border, rgba(190, 245, 245, 0.78));
 }
 
 .tk-mp-btn.tk-mp-play svg {
@@ -9726,7 +9943,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 .tk-mp-time {
     font-size               : 11px;
-    color                   : #a4d1d1;
+    color                   : var(--tk-mp-time, #a4d1d1);
     min-width               : 34px;
     text-align              : center;
     font-variant-numeric    : tabular-nums;
@@ -9756,7 +9973,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 .tk-mp-bar-buf {
     position            : absolute;
     inset               : 0;
-    background          : rgba(154, 224, 224, 0.26);
+    background          : var(--tk-mp-buf, rgba(154, 224, 224, 0.26));
     transform-origin    : left center;
     transform           : scaleX(0);
     pointer-events      : none;
@@ -9765,7 +9982,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 .tk-mp-bar-fill {
     position            : absolute;
     inset               : 0;
-    background          : #4dc8c8;
+    background          : var(--tk-mp-fill, #4dc8c8);
     transform-origin    : left center;
     transform           : scaleX(0);
     pointer-events      : none;
@@ -9778,9 +9995,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
     height          : 12px;
     margin-left     : -6px;
     border-radius   : 50%;
-    background      : #eafafa;
-    border          : 2px solid #006464;
-    box-shadow      : 0 1px 4px rgba(0, 0, 0, 0.45);
+    background      : var(--tk-mp-thumb-bg, #eafafa);
+    border          : 2px solid var(--tk-base, #006464);
+    box-shadow      : none;
     pointer-events  : none;
     transform       : translate3d(0, 0, 0);
     box-sizing      : border-box;
@@ -9834,7 +10051,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 .tk-mp-vol-fill {
     position            : absolute;
     inset               : 0;
-    background          : #4dc8c8;
+    background          : var(--tk-mp-fill, #4dc8c8);
     transform-origin    : left center;
     transform           : scaleX(0.25);
     pointer-events      : none;
@@ -9847,9 +10064,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
     height          : 11px;
     margin-left     : -5.5px;
     border-radius   : 50%;
-    background      : #eafafa;
-    border          : 1.5px solid #005757;
-    box-shadow      : 0 1px 3px rgba(0, 0, 0, 0.4);
+    background      : var(--tk-mp-thumb-bg, #eafafa);
+    border          : 1.5px solid var(--tk-header-mid, #005757);
+    box-shadow      : none;
     pointer-events  : none;
     box-sizing      : border-box;
 }
@@ -9868,7 +10085,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 .tk-mp-vol-pct {
     font-size               : 11px;
-    color                   : #a4d1d1;
+    color                   : var(--tk-mp-time, #a4d1d1);
     min-width               : 30px;
     text-align              : right;
     font-variant-numeric    : tabular-nums;
@@ -9945,8 +10162,38 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (box) box.style.display = "none";
         }
 
+        function syncTooltipImageHeight(box) {
+            const img   = box.querySelector(".tk-tooltip-img");
+            const txtEl = box.querySelector(".tk-tooltip-text");
+
+            if (!img || !txtEl || img.style.display === "none") return;
+            const h = txtEl.getBoundingClientRect().height;
+
+            if (h > 0) {
+                img.style.height    = h.toFixed(2) + "px";
+                img.style.width     = "auto";
+            }
+        }
+
+        function positionTooltip(target, box) {
+            syncTooltipImageHeight(box);
+
+            const rect  = target.getBoundingClientRect();
+            const bw    = box.offsetWidth   || 300;
+            const bh    = box.offsetHeight  || 80;
+            let top     = rect.bottom + 8;
+
+            if (top + bh > window.innerHeight - 12 && rect.top - bh - 8 > 12) top = rect.top - bh - 8;
+
+            let left        = rect.left         + rect.width / 2 - bw / 2;
+            left            = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
+            box.style.top   = Math.round(top)   + "px";
+            box.style.left  = Math.round(left)  + "px";
+        }
+
         function showTooltipFor(target) {
-            let text = target.getAttribute("data-tip");
+            let text    = target.getAttribute("data-tip");
+            let imgUrl  = target.getAttribute("data-tip-img");
 
             if (!text && target.classList.contains("tooltip")) {
                 const tt = target.querySelector(".tooltiptext");
@@ -9961,20 +10208,39 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             activeTooltipTarget = target;
-            box.textContent     = text;
-            box.style.display   = "block";
+            box.textContent     = "";
 
-            const rect  = target.getBoundingClientRect();
-            const bw    = box.offsetWidth   || 300;
-            const bh    = box.offsetHeight  || 80;
-            let top     = rect.bottom + 8;
+            box.classList.toggle("has-img", Boolean(imgUrl));
 
-            if (top + bh > window.innerHeight - 12 && rect.top - bh - 8 > 12) top = rect.top - bh - 8;
+            const bodyEl        = document.createElement("div");
+            bodyEl.className    = "tk-tooltip-body";
 
-            let left        = rect.left + rect.width / 2 - bw / 2;
-            left            = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
-            box.style.top   = Math.round(top)   + "px";
-            box.style.left  = Math.round(left)  + "px";
+            if (imgUrl) {
+                const img       = document.createElement("img");
+                img.className   = "tk-tooltip-img";
+                img.alt         = "";
+                img.src         = imgUrl;
+
+                img.addEventListener("load", function () {if (activeTooltipTarget === target && box.style.display !== "none") positionTooltip(target, box)});
+
+                img.addEventListener("error", function () {
+                    img.style.display = "none";
+                    box.classList.remove("has-img");
+                    if (activeTooltipTarget === target && box.style.display !== "none") positionTooltip(target, box);
+                });
+
+                bodyEl.appendChild(img);
+            }
+
+            const txtEl         = document.createElement("div");
+            txtEl.className     = "tk-tooltip-text";
+            txtEl.textContent   = text;
+
+            bodyEl  .appendChild(txtEl);
+            box     .appendChild(bodyEl);
+
+            box.style.display = "block";
+            positionTooltip(target, box);
         }
 
         document.addEventListener("mouseover", function (ev) {
@@ -10229,7 +10495,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     const escapedTerms = (typeof tooltipList !== "undefined" ? tooltipList : []).map(t => t.searchString.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).filter(Boolean);
 
     const termLookup = {};
-    for (const t of (typeof tooltipList !== "undefined" ? tooltipList : [])) {termLookup[t.searchString.toLowerCase()] = t.explanationText}
+    for (const t of (typeof tooltipList !== "undefined" ? tooltipList : [])) {termLookup[t.searchString.toLowerCase()] = {text: t.explanationText, image: t.imageUrl || ""}}
 
     const termRegex = escapedTerms.length ? new RegExp("\\b(" + escapedTerms.join("|") + ")\\b", "g") : null;
 
@@ -10266,13 +10532,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 while ((m = termRegex.exec(txt)) !== null) {
                     if (m.index > lastIdx) {frag.appendChild(document.createTextNode(txt.slice(lastIdx, m.index)))}
 
+                    const entry         = termLookup[m[0].toLowerCase()] || {text: "", image: ""};
                     const span          = document.createElement("span");
                     span.className      = "mytooltip";
                     span.textContent    = m[0];
 
-                    span.setAttribute   ("data-tip", termLookup[m[0].toLowerCase()] || "");
-                    frag.appendChild    (span);
+                    span.setAttribute("data-tip", entry.text || "");
+                    if (entry.image) span.setAttribute("data-tip-img", entry.image);
 
+                    frag.appendChild(span);
                     lastIdx = m.index + m[0].length;
                 }
 

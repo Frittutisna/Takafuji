@@ -240,7 +240,7 @@ However, FinAid students—unused to candidates seeking their support—quietly 
 It puts you on Security’s radar, but it establishes your campaign as a genuine voice for the marginalized)
 {FinAid -= 3, Gov -= 2, Poll -= 1}
 
-Q10A. [Primary] Heading out the campus gate for CRC curry ingredients, you're suddenly shadowed by Michiru.
+Q10A. [Primary] Heading out the campus gate for curry ingredients, you're suddenly shadowed by Michiru.
 When you ask why she's following you to the grocery store, she deadpans and produces an order slip bearing Mouri's seal:
 Close Protection and Operations Monitoring Detail.
 Mouri didn't just fund you—he assigned a bodyguard to keep you safe and loyal.
