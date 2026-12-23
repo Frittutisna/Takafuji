@@ -8602,7 +8602,9 @@ const TAKAFUJI_MUSIC_TRACKS = [
     }
 ];
 
-const TAKAFUJI_ELECTION_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/31.mp3";
+const TAKAFUJI_ELECTION_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/21.mp3";
+
+const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/22.mp3";
 
 (function initTakafujiUI() {
     if (typeof document !== "undefined" && document.head && !document.getElementById("takafuji_ui_css")) {
@@ -8901,7 +8903,11 @@ img#running_mate_pic {
     align-items     : stretch       !important;
     justify-content : flex-start    !important;
     gap             : 4px           !important;
+    padding         : 12px 14px 4px !important;
 }
+
+#game_window:has(#final_result_button), #game_window:has(#main_content_area.takafuji-election-night)                            {padding-bottom : 6px   !important}
+#game_window:has(#final_result_button) #map_footer, #game_window:has(#main_content_area.takafuji-election-night) #map_footer    {display        : none  !important}
 
 #game_window:has(#final_result_button) #map_container, #main_content_area.takafuji-election-night #map_container {
     margin      : 0         !important;
@@ -9493,12 +9499,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
     70%         {height: 3px}
 }
 
-@keyframes tkHeartPop {
-    0%      {transform: scale(1)}
-    45%     {transform: scale(1.28)}
-    100%    {transform: scale(1)}
-}
-
 #takafuji_music_player {
     width           : 100%;
     box-sizing      : border-box;
@@ -9569,10 +9569,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
     opacity         : 0.55;
 }
 
-#takafuji_music_player.is-playing .tk-mp-eq span                    {opacity: 1}
-#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(1)       {animation: tkEqBar1 0.85s ease-in-out infinite}
-#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(2)       {animation: tkEqBar2 0.72s ease-in-out infinite}
-#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(3)       {animation: tkEqBar3 0.94s ease-in-out infinite}
+#takafuji_music_player.is-playing .tk-mp-eq span                    {opacity    : 1}
+#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(1)       {animation  : tkEqBar1 0.85s ease-in-out infinite}
+#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(2)       {animation  : tkEqBar2 0.72s ease-in-out infinite}
+#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(3)       {animation  : tkEqBar3 0.94s ease-in-out infinite}
 
 .tk-mp-track-text {
     display         : flex;
@@ -9693,8 +9693,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
     width   : 17px;
     height  : 17px;
 }
-
-.tk-mp-btn.tk-mp-fav.is-popping svg {animation: tkHeartPop 0.28s ease-out}
 
 .tk-mp-scrub {
     display     : flex;
@@ -9995,7 +9993,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const ns    = "http://www.w3.org/2000/svg";
         const svg   = document.createElementNS(ns, "svg");
 
-        svg.setAttribute("viewBox", "0 0 960 560");
+        svg.setAttribute("viewBox",             "24 24 912 512");
         svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
 
         svg.style.width         = "100%";
@@ -11296,6 +11294,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const winTarget     = (ct.election_json && ct.election_json[0] && ct.election_json[0].fields && ct.election_json[0].fields.winning_electoral_vote_number) || 3001;
         const leader        = rowsData[0] || null;
         const runnerUp      = rowsData[1] || null;
+        const maxVotes      = (leader && leader.votes > 0) ? leader.votes : 0;
         const winnerCalled  = Boolean(leader && (leader.votes >= winTarget || (reportPct >= 100 && leader.votes > 0)));
 
         rowsData.forEach(function (d, idx) {
@@ -11341,8 +11340,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const pctEl     = row.querySelector(".tk-tv-pct");
             const votesEl   = row.querySelector(".tk-tv-votes");
             const stampEl   = row.querySelector(".tk-tv-stamp");
+            const barPct    = maxVotes > 0 ? (d.votes / maxVotes) * 100 : 0;
 
-            if (barEl)      barEl.style.width   = Math.min(100, d.share).toFixed(2) + "%";
+            if (barEl)      barEl.style.width   = Math.min(100, barPct).toFixed(2)  + "%";
             if (pctEl)      pctEl.textContent   = d.share.toFixed(2)                + "%";
             if (votesEl)    votesEl.textContent = d.votes.toLocaleString()          + " votes";
             if (stampEl)    stampEl.classList.toggle("is-called", idx === 0 && winnerCalled);
@@ -11391,17 +11391,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
     let syncMusicPlayerMode = function () {};
 
     (function initTakafujiMusicPlayer() {
-        if (typeof document === "undefined" || typeof window === "undefined") return;
+        if (typeof document === "undefined" || typeof window === "undefined")                                                       return;
         if (typeof TAKAFUJI_MUSIC_TRACKS === "undefined" || !Array.isArray(TAKAFUJI_MUSIC_TRACKS) || !TAKAFUJI_MUSIC_TRACKS.length) return;
-
-        if (typeof window._takafujiMusicCleanup === "function") {
-            try {window._takafujiMusicCleanup()} catch (e) {}
-        }
+        if (typeof window._takafujiMusicCleanup === "function")                                                                     try {window._takafujiMusicCleanup()} catch (e) {}
 
         const STORAGE_KEY       = "takafuji_music_state_v2";
-        const ELECTION_BG_URL   = (typeof TAKAFUJI_ELECTION_MUSIC_URL !== "undefined" && TAKAFUJI_ELECTION_MUSIC_URL)
-            ? TAKAFUJI_ELECTION_MUSIC_URL
-            : "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/31.mp3";
+        const ELECTION_BG_URL   = (typeof TAKAFUJI_ELECTION_MUSIC_URL   !== "undefined" && TAKAFUJI_ELECTION_MUSIC_URL) ? TAKAFUJI_ELECTION_MUSIC_URL   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/21.mp3";
+        const ENDING_BG_URL     = (typeof TAKAFUJI_ENDING_MUSIC_URL     !== "undefined" && TAKAFUJI_ENDING_MUSIC_URL)   ? TAKAFUJI_ENDING_MUSIC_URL     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/22.mp3";
 
         const SVG = {
             play        : '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>',
@@ -11412,7 +11408,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
             repeat      : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>',
             repeatOne   : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/><path d="M12.3 9.2v5.6M10.8 10.4L12.3 9.2" stroke-width="1.8"/></svg>',
             heart       : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
-            heartOn     : '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
             volHigh     : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>',
             volMute     : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>'
         };
@@ -11458,9 +11453,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const baseTracks    = TAKAFUJI_MUSIC_TRACKS.slice();
         let isShuffle       = Boolean(saved.shuffle);
         let repeatMode      = ["all", "one", "none"].includes(saved.repeatMode) ? saved.repeatMode : "all";
-        let volume          = (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 1) ? saved.volume : 0.25;
+        let volume          = (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 1) ? saved.volume : 0.1;
         let isMuted         = Boolean(saved.muted);
-        let lastNonZeroVol  = volume > 0 ? volume : 0.25;
+        let lastNonZeroVol  = volume > 0 ? volume : 0.1;
         let likedIds        = new Set(Array.isArray(saved.favorites) ? saved.favorites : []);
         let order           = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
         let currentIndex    = 0;
@@ -11472,18 +11467,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         const mainAudio     = new Audio();
         mainAudio.preload   = "metadata";
-
-        const electionAudio     = new Audio();
-        electionAudio.preload   = "none";
-        electionAudio.loop      = true;
-        electionAudio.src       = ELECTION_BG_URL;
-
-        let isSeeking               = false;
-        let rafId                   = 0;
-        let barWidth                = 0;
-        let inElectionCoverage      = false;
-        let resumeAfterElection     = false;
-        let pendingElectionRetry    = false;
+        const bgAudio       = new Audio();
+        bgAudio.preload     = "none";
+        bgAudio.loop        = true;
+        let isSeeking       = false;
+        let rafId           = 0;
+        let barWidth        = 0;
+        let currentMode     = "normal";
+        let resumeAfterBg   = false;
+        let pendingBgRetry  = false;
 
         const oldEl = document.getElementById("takafuji_music_player");
         if (oldEl) oldEl.remove();
@@ -11491,6 +11483,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const root      = document.createElement("div");
         root.id         = "takafuji_music_player";
         root.tabIndex   = 0;
+
         root.setAttribute("role",       "region");
         root.setAttribute("aria-label", "Soundtrack Player");
 
@@ -11544,60 +11537,59 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         const gw = document.getElementById("game_window");
 
-        if (gw && gw.parentNode) gw.parentNode.insertBefore(root, gw.nextSibling);
-        else if (document.body)  document.body.appendChild(root);
+        if      (gw && gw.parentNode)   gw.parentNode.insertBefore(root, gw.nextSibling);
+        else if (document.body)         document.body.appendChild(root);
 
-        const idxEl         = root.querySelector(".tk-mp-idx");
-        const titleEl       = root.querySelector(".tk-mp-title");
-        const sepEl         = root.querySelector(".tk-mp-sep");
-        const artistEl      = root.querySelector(".tk-mp-artist");
-        const favBtn        = root.querySelector(".tk-mp-fav");
-        const shufBtn       = root.querySelector(".tk-mp-shuffle");
-        const repBtn        = root.querySelector(".tk-mp-repeat");
-        const prevBtn       = root.querySelector(".tk-mp-prev");
-        const playBtn       = root.querySelector(".tk-mp-play");
-        const nextBtn       = root.querySelector(".tk-mp-next");
-        const curEl         = root.querySelector(".tk-mp-cur");
-        const durEl         = root.querySelector(".tk-mp-dur");
-        const barWrap       = root.querySelector(".tk-mp-bar-wrap");
-        const barBuf        = root.querySelector(".tk-mp-bar-buf");
-        const barFill       = root.querySelector(".tk-mp-bar-fill");
-        const barThumb      = root.querySelector(".tk-mp-bar-thumb");
-        const seeker        = root.querySelector(".tk-mp-seeker");
-        const muteBtn       = root.querySelector(".tk-mp-mute");
-        const volFill       = root.querySelector(".tk-mp-vol-fill");
-        const volThumb      = root.querySelector(".tk-mp-vol-thumb");
-        const volSlider     = root.querySelector(".tk-mp-vol-slider");
-        const volPctEl      = root.querySelector(".tk-mp-vol-pct");
+        const idxEl     = root.querySelector(".tk-mp-idx");
+        const titleEl   = root.querySelector(".tk-mp-title");
+        const sepEl     = root.querySelector(".tk-mp-sep");
+        const artistEl  = root.querySelector(".tk-mp-artist");
+        const favBtn    = root.querySelector(".tk-mp-fav");
+        const shufBtn   = root.querySelector(".tk-mp-shuffle");
+        const repBtn    = root.querySelector(".tk-mp-repeat");
+        const prevBtn   = root.querySelector(".tk-mp-prev");
+        const playBtn   = root.querySelector(".tk-mp-play");
+        const nextBtn   = root.querySelector(".tk-mp-next");
+        const curEl     = root.querySelector(".tk-mp-cur");
+        const durEl     = root.querySelector(".tk-mp-dur");
+        const barWrap   = root.querySelector(".tk-mp-bar-wrap");
+        const barBuf    = root.querySelector(".tk-mp-bar-buf");
+        const barFill   = root.querySelector(".tk-mp-bar-fill");
+        const barThumb  = root.querySelector(".tk-mp-bar-thumb");
+        const seeker    = root.querySelector(".tk-mp-seeker");
+        const muteBtn   = root.querySelector(".tk-mp-mute");
+        const volFill   = root.querySelector(".tk-mp-vol-fill");
+        const volThumb  = root.querySelector(".tk-mp-vol-thumb");
+        const volSlider = root.querySelector(".tk-mp-vol-slider");
+        const volPctEl  = root.querySelector(".tk-mp-vol-pct");
 
         function currentTrack() {return order[currentIndex] || order[0]}
 
         function applyVolume() {
-            const effVol            = isMuted ? 0 : volume;
-            const pct               = Math.round(effVol * 100);
-            mainAudio.volume        = effVol;
-            mainAudio.muted         = isMuted;
-            electionAudio.volume    = effVol;
-            electionAudio.muted     = isMuted;
-
+            const effVol                = isMuted ? 0 : volume;
+            const pct                   = Math.round(effVol * 100);
+            mainAudio.volume            = effVol;
+            mainAudio.muted             = isMuted;
+            bgAudio.volume              = effVol;
+            bgAudio.muted               = isMuted;
             volSlider.value             = String(effVol);
             volFill.style.transform     = "scaleX(" + effVol.toFixed(4) + ")";
             volThumb.style.left         = pct + "%";
             volPctEl.textContent        = pct + "%";
+            muteBtn.innerHTML           = (isMuted || effVol === 0) ? SVG.volMute : SVG.volHigh;
+            muteBtn.title               = (isMuted || effVol === 0) ? "Unmute" : "Mute";
 
-            muteBtn.innerHTML = (isMuted || effVol === 0) ? SVG.volMute : SVG.volHigh;
-            muteBtn.title     = (isMuted || effVol === 0) ? "Unmute" : "Mute";
             muteBtn.setAttribute("aria-label", muteBtn.title);
         }
 
         function updateProgressUI(pct, bufPct) {
-            const ratio     = Math.max(0, Math.min(1, pct / 100));
-            const bufRatio  = Math.max(0, Math.min(1, bufPct / 100));
+            const ratio     = Math.max(0, Math.min(1, pct       / 100));
+            const bufRatio  = Math.max(0, Math.min(1, bufPct    / 100));
             const w         = barWidth || barWrap.clientWidth || 0;
 
-            barFill.style.transform     = "scaleX(" + ratio.toFixed(4) + ")";
-            barBuf.style.transform      = "scaleX(" + bufRatio.toFixed(4) + ")";
-            barThumb.style.transform    = "translate3d(" + (w * ratio).toFixed(2) + "px, 0, 0)";
+            barFill     .style.transform = "scaleX("        + ratio         .toFixed(4) + ")";
+            barBuf      .style.transform = "scaleX("        + bufRatio      .toFixed(4) + ")";
+            barThumb    .style.transform = "translate3d("   + (w * ratio)   .toFixed(2) + "px, 0, 0)";
         }
 
         function getBufferedPct() {
@@ -11612,8 +11604,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
         function syncPlayStateUI() {
             const playing = !mainAudio.paused && !mainAudio.ended;
             root.classList.toggle("is-playing", playing);
-            playBtn.innerHTML = playing ? SVG.pause : SVG.play;
-            playBtn.title     = playing ? "Pause" : "Play";
+
+            playBtn.innerHTML   = playing ? SVG.pause   : SVG.play;
+            playBtn.title       = playing ? "Pause"     : "Play";
+
             playBtn.setAttribute("aria-label", playBtn.title);
         }
 
@@ -11622,7 +11616,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const liked = Boolean(tr && likedIds.has(tr.id));
 
             favBtn.classList.toggle("is-active", liked);
-            favBtn.innerHTML = liked ? SVG.heartOn : SVG.heart;
             favBtn.setAttribute("aria-pressed", String(liked));
             favBtn.title = liked ? "Unfavorite" : "Favorite";
 
@@ -11631,8 +11624,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
             shufBtn.title = isShuffle ? "Shuffle: On" : "Shuffle: Off";
 
             repBtn.classList.toggle("is-active", repeatMode !== "none");
-            repBtn.innerHTML = repeatMode === "one" ? SVG.repeatOne : SVG.repeat;
-            repBtn.title = repeatMode === "one" ? "Repeat: One" : (repeatMode === "all" ? "Repeat: All" : "Repeat: Off");
+
+            repBtn.innerHTML    = repeatMode === "one" ? SVG.repeatOne : SVG.repeat;
+            repBtn.title        = repeatMode === "one" ? "Repeat: One" : (repeatMode === "all" ? "Repeat: All" : "Repeat: Off");
+
             repBtn.setAttribute("aria-label", repBtn.title);
         }
 
@@ -11658,15 +11653,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         function tickProgress() {
-            if (mainAudio.paused || mainAudio.ended || inElectionCoverage) {
+            if (mainAudio.paused || mainAudio.ended || currentMode !== "normal") {
                 rafId = 0;
                 return;
             }
 
             if (!isSeeking && isFinite(mainAudio.duration) && mainAudio.duration > 0) {
-                const pct = (mainAudio.currentTime / mainAudio.duration) * 100;
+                const pct           = (mainAudio.currentTime / mainAudio.duration) * 100;
                 seeker.value        = pct.toFixed(2);
                 curEl.textContent   = fmtTime(mainAudio.currentTime);
+
                 updateProgressUI(pct, getBufferedPct());
             }
 
@@ -11674,27 +11670,29 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         function startRaf() {
-            if (!rafId && !mainAudio.paused && !inElectionCoverage) rafId = requestAnimationFrame(tickProgress);
+            if (!rafId && !mainAudio.paused && currentMode === "normal") rafId = requestAnimationFrame(tickProgress);
         }
 
         function loadTrack(idx, autoPlay) {
             if (!order.length) return;
 
-            currentIndex = ((idx % order.length) + order.length) % order.length;
-            const tr     = currentTrack();
+            currentIndex    = ((idx % order.length) + order.length) % order.length;
+            const tr        = currentTrack();
 
             stopRaf();
-            mainAudio.src       = tr.url;
+
+            mainAudio.src = tr.url;
             mainAudio.load();
 
             seeker.value        = "0";
             curEl.textContent   = "0:00";
             durEl.textContent   = "--:--";
-            updateProgressUI(0, 0);
-            syncTrackInfoUI();
-            saveState({lastTrackId: tr.id});
 
-            if (autoPlay && !inElectionCoverage) {
+            updateProgressUI    (0, 0);
+            syncTrackInfoUI     ();
+            saveState           ({lastTrackId: tr.id});
+
+            if (autoPlay && currentMode === "normal") {
                 const p = mainAudio.play();
                 if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
             }
@@ -11703,7 +11701,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         function togglePlay() {
-            if (inElectionCoverage) return;
+            if (currentMode !== "normal") return;
 
             if (mainAudio.paused || mainAudio.ended) {
                 const p = mainAudio.play();
@@ -11718,8 +11716,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         function playPrev() {
             if (mainAudio.currentTime > 3) {
-                mainAudio.currentTime = 0;
-                curEl.textContent     = "0:00";
+                mainAudio.currentTime   = 0;
+                curEl.textContent       = "0:00";
+
                 updateProgressUI(0, getBufferedPct());
                 return;
             }
@@ -11735,16 +11734,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const tr = currentTrack();
             if (!tr) return;
 
-            if (likedIds.has(tr.id)) likedIds.delete(tr.id);
-            else {
-                likedIds.add(tr.id);
-                favBtn.classList.remove("is-popping");
-                void favBtn.offsetWidth;
-                favBtn.classList.add("is-popping");
-            }
+            if (likedIds.has(tr.id))    likedIds.delete (tr.id);
+            else                        likedIds.add    (tr.id);
 
-            saveState({favorites: Array.from(likedIds)});
-            syncModesUI();
+            saveState   ({favorites: Array.from(likedIds)});
+            syncModesUI ();
         });
 
         shufBtn.addEventListener("click", function () {
@@ -11753,33 +11747,33 @@ table.takafuji-styled-table .takafuji-table-swatch {
             order       = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
 
             if (tr) {
-                const nextIdx = order.findIndex(function (x) {return x.id === tr.id});
-                currentIndex  = nextIdx >= 0 ? nextIdx : 0;
+                const nextIdx   = order.findIndex(function (x) {return x.id === tr.id});
+                currentIndex    = nextIdx >= 0 ? nextIdx : 0;
             }
 
-            saveState({shuffle: isShuffle});
-            syncTrackInfoUI();
+            saveState       ({shuffle: isShuffle});
+            syncTrackInfoUI ();
         });
 
         repBtn.addEventListener("click", function () {
             const modes = ["all", "one", "none"];
             repeatMode  = modes[(modes.indexOf(repeatMode) + 1) % modes.length];
 
-            saveState({repeatMode: repeatMode});
-            syncModesUI();
+            saveState   ({repeatMode: repeatMode});
+            syncModesUI ();
         });
 
         muteBtn.addEventListener("click", function () {
             if (isMuted || volume === 0) {
                 isMuted = false;
-                if (volume === 0) volume = lastNonZeroVol || 0.25;
+                if (volume === 0) volume = lastNonZeroVol || 0.1;
             } else {
                 lastNonZeroVol  = volume;
                 isMuted         = true;
             }
 
-            applyVolume();
-            saveState({volume: volume, muted: isMuted});
+            applyVolume ();
+            saveState   ({volume: volume, muted: isMuted});
         });
 
         volSlider.addEventListener("input", function () {
@@ -11788,24 +11782,27 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             volume  = Math.max(0, Math.min(1, v));
             isMuted = volume === 0;
+
             if (volume > 0) lastNonZeroVol = volume;
 
-            applyVolume();
-            saveState({volume: volume, muted: isMuted});
+            applyVolume ();
+            saveState   ({volume: volume, muted: isMuted});
         });
 
         seeker.addEventListener("pointerdown", function () {isSeeking = true});
+
         seeker.addEventListener("input", function () {
             isSeeking = true;
             const pct = parseFloat(seeker.value) || 0;
+
             updateProgressUI(pct, getBufferedPct());
             if (isFinite(mainAudio.duration) && mainAudio.duration > 0) curEl.textContent = fmtTime((pct / 100) * mainAudio.duration);
         });
 
         function commitSeek() {
             if (!isSeeking) return;
-            isSeeking = false;
 
+            isSeeking = false;
             const pct = parseFloat(seeker.value) || 0;
 
             if (isFinite(mainAudio.duration) && mainAudio.duration > 0) {
@@ -11816,8 +11813,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             updateProgressUI(pct, getBufferedPct());
         }
 
-        seeker.addEventListener("change",    commitSeek);
-        seeker.addEventListener("pointerup", commitSeek);
+        seeker.addEventListener("change",       commitSeek);
+        seeker.addEventListener("pointerup",    commitSeek);
 
         mainAudio.addEventListener("loadedmetadata", function () {
             durEl.textContent = fmtTime(mainAudio.duration);
@@ -11826,53 +11823,56 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         mainAudio.addEventListener("progress", function () {
             if (isSeeking) return;
+
             const pct = (isFinite(mainAudio.duration) && mainAudio.duration > 0) ? (mainAudio.currentTime / mainAudio.duration) * 100 : 0;
             updateProgressUI(pct, getBufferedPct());
         });
 
         mainAudio.addEventListener("play", function () {
-            syncPlayStateUI();
-            startRaf();
+            syncPlayStateUI ();
+            startRaf        ();
         });
 
         mainAudio.addEventListener("pause", function () {
-            syncPlayStateUI();
-            stopRaf();
+            syncPlayStateUI ();
+            stopRaf         ();
         });
 
         mainAudio.addEventListener("ended", function () {
             stopRaf();
-            if (inElectionCoverage) return;
+            if (currentMode !== "normal") return;
 
             if (repeatMode === "one") {
                 mainAudio.currentTime = 0;
+
                 const p = mainAudio.play();
                 if (p && typeof p.catch === "function") p.catch(function () {});
+
                 return;
             }
 
             if (repeatMode === "all" || currentIndex < order.length - 1) loadTrack(currentIndex + 1, true);
             else {
-                updateProgressUI(100, 100);
-                syncPlayStateUI();
+                updateProgressUI    (100, 100);
+                syncPlayStateUI     ();
             }
         });
 
         mainAudio.addEventListener("error", function () {
-            stopRaf();
-            syncPlayStateUI();
+            stopRaf         ();
+            syncPlayStateUI ();
         });
 
         root.addEventListener("keydown", function (ev) {
             const tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
             if (tag === "input" || tag === "textarea" || tag === "select") return;
 
-            if      (ev.key === " " || ev.key === "k" || ev.key === "K")    {ev.preventDefault(); togglePlay()}
-            else if (ev.key === "m" || ev.key === "M")                      {ev.preventDefault(); muteBtn.click()}
-            else if (ev.key === "s" || ev.key === "S")                      {ev.preventDefault(); shufBtn.click()}
-            else if (ev.key === "r" || ev.key === "R")                      {ev.preventDefault(); repBtn.click()}
-            else if (ev.key === "n" || ev.key === "N")                      {ev.preventDefault(); playNext(!mainAudio.paused)}
-            else if (ev.key === "p" || ev.key === "P")                      {ev.preventDefault(); playPrev()}
+            if      (ev.key === " " || ev.key === "k" || ev.key === "K")    {ev.preventDefault(); togglePlay    ()}
+            else if (ev.key === "m" || ev.key === "M")                      {ev.preventDefault(); muteBtn.click ()}
+            else if (ev.key === "s" || ev.key === "S")                      {ev.preventDefault(); shufBtn.click ()}
+            else if (ev.key === "r" || ev.key === "R")                      {ev.preventDefault(); repBtn.click  ()}
+            else if (ev.key === "n" || ev.key === "N")                      {ev.preventDefault(); playNext      (!mainAudio.paused)}
+            else if (ev.key === "p" || ev.key === "P")                      {ev.preventDefault(); playPrev      ()}
         });
 
         let ro = null;
@@ -11888,20 +11888,27 @@ table.takafuji-styled-table .takafuji-table-swatch {
             ro.observe(barWrap);
         }
 
-        function tryStartElectionAudio() {
-            if (!inElectionCoverage) return;
+        function isEndingScreen() {
+            const gw = document.getElementById("game_window");
+            if (!gw) return false;
 
-            const p = electionAudio.play();
+            return Boolean(gw.querySelector("#results_container, #final_results_description, #play_again_button, .final_menu_button, .takafuji-end-nav"));
+        }
+
+        function tryStartBgAudio() {
+            if (currentMode === "normal") return;
+            const p = bgAudio.play();
 
             if (p && typeof p.catch === "function") {
                 p.catch(function () {
-                    if (pendingElectionRetry) return;
-                    pendingElectionRetry = true;
+                    if (pendingBgRetry) return;
+                    pendingBgRetry = true;
 
                     const retry = function () {
-                        pendingElectionRetry = false;
-                        if (inElectionCoverage && electionAudio.paused) {
-                            const r = electionAudio.play();
+                        pendingBgRetry = false;
+
+                        if (currentMode !== "normal" && bgAudio.paused) {
+                            const r = bgAudio.play();
                             if (r && typeof r.catch === "function") r.catch(function () {});
                         }
                     };
@@ -11913,41 +11920,55 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         syncMusicPlayerMode = function () {
-            const isElection = isElectionNightReveal();
+            const nextMode = isElectionNightReveal() ? "election" : (isEndingScreen() ? "ending" : "normal");
+            if (nextMode === currentMode) return;
 
-            if (isElection && !inElectionCoverage) {
-                inElectionCoverage  = true;
-                resumeAfterElection = !mainAudio.paused && !mainAudio.ended;
+            const prevMode  = currentMode;
+            currentMode     = nextMode;
 
-                mainAudio.pause();
-                stopRaf();
-                root.classList.add("tk-mp-hidden");
+            if (nextMode === "normal") {
+                bgAudio.pause();
+                bgAudio.currentTime = 0;
 
-                electionAudio.currentTime = 0;
-                applyVolume();
-                tryStartElectionAudio();
-            } else if (!isElection && inElectionCoverage) {
-                inElectionCoverage = false;
-
-                electionAudio.pause();
-                electionAudio.currentTime = 0;
                 root.classList.remove("tk-mp-hidden");
 
-                if (resumeAfterElection) {
+                if (resumeAfterBg) {
                     const p = mainAudio.play();
                     if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
                 }
 
                 syncPlayStateUI();
+                return;
             }
+
+            if (prevMode === "normal") {
+                resumeAfterBg = !mainAudio.paused && !mainAudio.ended;
+
+                mainAudio.pause ();
+                stopRaf         ();
+            }
+
+            root.classList.add("tk-mp-hidden");
+            const targetUrl = nextMode === "ending" ? ENDING_BG_URL : ELECTION_BG_URL;
+            bgAudio.pause();
+
+            if (bgAudio.getAttribute("src") !== targetUrl) {
+                bgAudio.src = targetUrl;
+                bgAudio.load();
+            }
+
+            bgAudio.currentTime = 0;
+
+            applyVolume     ();
+            tryStartBgAudio ();
         };
 
         function cleanupMusicPlayer() {
             stopRaf();
             if (ro) {try {ro.disconnect()} catch (e) {} ro = null;}
 
-            try {mainAudio.pause();     mainAudio.src       = ""} catch (e) {}
-            try {electionAudio.pause(); electionAudio.src   = ""} catch (e) {}
+            try {mainAudio  .pause(); mainAudio .src = ""} catch (e) {}
+            try {bgAudio    .pause(); bgAudio   .src = ""} catch (e) {}
 
             if (root && root.parentNode) root.parentNode.removeChild(root);
         }
@@ -11958,9 +11979,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const exitBtn = document.getElementById("goBackButton");
         if (exitBtn) exitBtn.addEventListener("click", cleanupMusicPlayer, {once: true});
 
-        applyVolume();
-        loadTrack(currentIndex, true);
-        syncMusicPlayerMode();
+        applyVolume         ();
+        loadTrack           (currentIndex, true);
+        syncMusicPlayerMode ();
     })();
 
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
@@ -12326,12 +12347,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (eff.op === "add" && ISSUE_KEY_TO_PK[eff.var]) {
                 campaignTrail_temp.answer_score_issue_json.push({
                     model   : "campaign_trail.answer_score_issue",
-                    pk:      takafujiState.nextSiPk++,
+                    pk      : takafujiState.nextSiPk++,
                     fields  : {
                         answer              : aPk,
                         issue               : ISSUE_KEY_TO_PK[eff.var],
-                        issue_score         : Math.max(-1, Math.min(1, +(eff.val * 0.25).toFixed(3))),
-                        issue_importance    : Math.min(3, +(Math.abs(eff.val) * 0.6).toFixed(2))
+                        issue_score         : Math.max(-1,  Math.min(1, +(eff.val * 0.25)   .toFixed(3))),
+                        issue_importance    : Math.min(3,   +(Math.abs(eff.val) * 0.6)      .toFixed(2))
                     }
                 });
             }
