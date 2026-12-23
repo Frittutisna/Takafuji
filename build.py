@@ -5611,7 +5611,7 @@ function finalizeTakafujiPrimary() {
         [1002, "PS"],
         [1003, "PM"],
         [1001, "PY"],
-        [1004, "PAY"]
+        [1004, "PK"]
     ];
 
     let majorityEnding = null;
@@ -5805,7 +5805,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     const isVeryEasy = Number(campaignTrail_temp.difficulty_level_id) === 1 || Number(campaignTrail_temp.difficulty_level_multiplier) >= 1.15;
     const isVeryHard = Number(campaignTrail_temp.difficulty_level_id) === 5 || Number(campaignTrail_temp.difficulty_level_multiplier) <= 0.85;
 
-    if (["PY", "PAY", "PX", "PS", "PM"].includes(code)) {
+    if (["PY", "PK", "PX", "PS", "PM"].includes(code)) {
         unlock("Frenzy MAX");
         return;
     }

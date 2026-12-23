@@ -8,6 +8,10 @@ Ai:
 Sarue Ai is a loud, hyperactive CRC member and one half of the club's infamous "Monkeys" duo alongside Monzennaka Kii.
 Known for her constant complaining and chaotic energy, she nonetheless pitches in with physical errands and event setups when properly motivated.
 
+Ami:
+Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seems to sit right on her nose,
+she's a defender of the Treasury way in the most traditional meaning of the word.
+
 Asougi:
 Takafuji’s primary student-run news, media, and broadcasting network.
 Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus.
@@ -23,21 +27,27 @@ The collective term for the three dominant administrative and political departme
 Together, they control campus policy, club allocations, policing, and logistics.
 Their entrenched oligopoly—and heavy campaign subsidies—make running a successful Independent ticket against their political machine an almost-impossible feat.
 
+Chisato:
+Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket.
+Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign.
+While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.
+
 Club Reform Plan:
 The flagship policy proposal of Head Treasurer Shinonome Satsuki’s presidential manifesto.
 Driven by strict data-oriented austerity, the plan enforces rigorous financial audits to defund or outright dissolve non-performing, bloated, or unproductive student organizations.
 While praised by fiscal conservatives and high-achieving sports teams, it places smaller hobby clubs—most notably the CRC—top-line on the administrative chopping block.
+
+Contract with Takafuji:
+Manifesto published by the Security-aligned Yuuki campaign.
+The contract details actions that the campaign promised to take if Yuuki becomes President.
+Most of its policy ideas originated from Mouri's wing of Security.
+It includes a list of eight reforms and ten bills they promised to bring to floor debate and votes.
 
 CRC:
 A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket.
 Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Roll),
 the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment.
 Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run.
-
-Chisato:
-Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket.
-Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign.
-While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.
 
 Election Committee:
 The ostensibly neutral student body responsible for overseeing Takafuji's Student Council Presidential Election.
@@ -91,8 +101,9 @@ Quietly supportive and fiercely loyal behind the scenes, her meticulous organiza
 
 Moheiji:
 Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major candidate in the presidential election.
-Instantly recognizable by the eccentric mask he constantly wears, Moheiji presents himself as a friendly, populist champion of the average student.
-Behind this colorful, approachable facade, however, rivals view him as a shrewd political strategist skilled at leveraging General Affairs' vast campus network.
+Instantly recognizable by the eccentric mask he constantly wears, Moheiji is genuinely funny, warm, and approachable to ordinary students
+the kind of guy who always has a joke and a friendly wave ready in the hallways.
+Behind that folksy charm, however, rivals know him as a slick, opportunistic operator skilled at cutting backroom deals through General Affairs' vast campus network.
 
 Monkeys:
 The humorous, affectionate nickname within the CRC for the hyperactive, joined-at-the-hip duo of Monzennaka Kii and Sarue Ai.
@@ -101,8 +112,9 @@ Despite their loud behavior and frequent complaining, they occasionally assist w
 
 Mouri:
 Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President.
-Taking power following the fallout of the Oosawa Scandal, Mouri maintains control over campus policing, surveillance, and administrative infrastructure.
-A master strategist with a calm, unshakeable demeanor, he operates behind the scenes to safeguard institutional order and protect Security's administrative legacy.
+Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure.
+A shrewd, cunning strategist with a calm, courteous demeanor,
+he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama.
 
 Non-chan:
 Edagawa Nozomi is a third-year student and former President of the CRC.
@@ -134,10 +146,11 @@ The first round of the Student Council Presidential Election, which doubles as T
 Featuring over 100 candidates, the Primary requires contenders to secure at least 10% of the vote to advance to the runoff.
 Campaigns man dedicated festival booths across the quad—a tradition originally created for candidates to raise campaign funds,
 though it has largely evolved into a venue for fringe groups and joke candidates to secure booth space for the festival.
+No candidates have won the Primary outright since 1994.
 
 Runoff:
-The second round of the Student Council Presidential Election, contested exclusively between candidates who cleared the 10% primary threshold.
-Unlike the chaotic, crowded primary festival, the runoff is a grueling, multi-way battle involving formal town hall debates, high-profile campus rallies, and intense press coverage.
+The second round of the Student Council Presidential Election, contested exclusively between candidates who cleared the 10% Primary threshold.
+Unlike the chaotic, crowded Primary festival, the runoff is a grueling, multi-way battle involving formal town hall debates, high-profile campus rallies, and intense press coverage.
 It tests each campaign's long-term endurance, policy vision, and ground game before the entire student body casts their final ballots.
 No candidates from outside the Big Three have made the runoff in 7 years.
 
@@ -163,14 +176,14 @@ Shinonome:
 The prominent, influential family name shared by two key figures in Takafuji Academy: Head Treasurer Satsuki and faculty advisor Hazuki.
 The family name carries deep weight within the school's administrative history, though the two rarely speak publicly about their personal relationship.
 
-Supporters' Association:
-An official student coalition formed by friendly clubs and volunteers to back a presidential ticket with manpower, flyers, and grassroots ground-game logistics during the election.
-
 Student Council:
 The highest governing administrative body representing north of 6,000 students within Takafuji.
 Composed of executive officers and led by the Student Council President,
 the council holds absolute authority over budget distribution, club permits, welfare allocations, and campus regulations.
 Securing the Council Presidency is the ultimate prize of the election, granting its holder the power to either enforce strict austerity or fundamentally rewrite the school's policies.
+
+Supporters' Association:
+An official student coalition formed by friendly clubs and volunteers to back a presidential ticket with manpower, flyers, and grassroots ground-game logistics during the election.
 
 Takos:
 The primary campus grocery store and general goods supplier frequented by Takafuji students.
@@ -185,9 +198,9 @@ the academy is administratively divided between the dominant Big Three and a vas
 Beneath its polished academic reputation lies deep political rivalries, rigid administrative red tape, and systemic class divisions between standard students and FinAid recipients.
 
 That Guy:
-A derogatory campus moniker frequently used by students and rivals to refer to Tatsumi Moheiji, the Head of General Affairs.
-Born out of his unsettling, unmoving mask and his reputation for shady backroom dealings,
-the nickname reflects the general unease and distaste regular students feel toward his opportunistic brand of machine politics.
+A wry, exasperated nickname used by rivals, critics, and political insiders to refer to Tatsumi Moheiji, the Head of General Affairs.
+While regular students find his jokes and easygoing demeanor genuinely likable,
+opponents who have been on the receiving end of his slick backroom maneuvers use the moniker to capture their frustration with his shameless opportunism.
 
 Treasury:
 One of Takafuji's Big Three, led by front-runner Shinonome Satsuki.
