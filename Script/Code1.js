@@ -1326,9 +1326,10 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     border-radius   : 5px 5px 0 0 !important;
     width           : 100% !important;
     box-sizing      : border-box !important;
-    padding         : 8px 14px !important;
+    padding         : 4px !important;
     margin          : 0 0 8px 0 !important;
     font-size       : 16px !important;
+    line-height     : 1.25 !important;
     font-weight     : 600 !important;
     text-transform  : none !important;
 }
