@@ -43,23 +43,23 @@ ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
 # PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, (Label Col, Label Row)
 PRECINCTS = [
     (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, (13.5,  8.5)),
-    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, ( 9.0, 11.5)),
+    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, ( 9.0, 12.0)),
     (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (16.2, 11.4)),
     (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, ( 9.5,  6.5)),
     (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 1.5,  2.5)),
     (106, "CA", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 5.2,  2.4)),
     (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (16.5,  5.5)),
-    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (18.2,  8.4)),
-    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (11.2,  2.4)),
-    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (18.5,  1.8)),
-    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (22.0, 10.5)),
+    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (18.0,  8.5)),
+    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (11.5,  2.0)),
+    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (18.5,  1.5)),
+    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (22.5, 10.0)),
     (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (19.0, 14.6)),
     (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, ( 6.5,  8.5)),
     (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 3.5,  7.5)),
     (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, ( 9.0, 15.0)),
     (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, ( 3.5, 13.5)),
     (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, ( 1.0,  9.0)),
-    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (22.2,  4.2)),
+    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (22.5,  3.5)),
 ]
 
 # 24-by-16 interlocking campus partition
@@ -297,10 +297,10 @@ def parse_endings(filepath):
                             if sub == "PD": filtered.append(p[3:].strip().lstrip("(").rstrip(")"))
                         else: filtered.append(p)
 
-                    html            = f"<h3>{sub_title}</h3>" + "".join(f"<p>{p}</p>" for p in filtered if p)
+                    html            = f"<h3>{sub}: {sub_title}</h3>" + "".join(f"<p>{p}</p>" for p in filtered if p)
                     endings[sub]    = {"title": sub_title, "html": html}
             else:
-                html                = f"<h3>{cur_title}</h3>" + "".join(f"<p>{p}</p>" for p in cur_paras if p)
+                html                = f"<h3>{cur_code}: {cur_title}</h3>" + "".join(f"<p>{p}</p>" for p in cur_paras if p)
                 endings[cur_code]   = {"title": cur_title, "html": html}
 
     for line in lines:
@@ -987,9 +987,9 @@ img#running_mate_pic {
 
 #main_content_area:has(#map_container):not([style*="display: none"]) {
     display     : flex          !important;
-    align-items : stretch       !important;
-    gap         : 12px          !important;
-    padding     : 12px 14px     !important;
+    align-items : flex-start    !important;
+    gap         : 4px           !important;
+    padding     : 10px 12px 4px !important;
     box-sizing  : border-box    !important;
 }
 
@@ -1015,7 +1015,7 @@ img#running_mate_pic {
     display             : flex          !important;
     flex-direction      : column        !important;
     gap                 : 0             !important;
-    padding             : 4px 6px       !important;
+    padding             : 4px 4px 4px 0 !important;
     color               : #ffffff       !important;
     flex                : 0 0 22%       !important;
     width               : auto          !important;
@@ -1328,11 +1328,11 @@ img#running_mate_pic {
 #main_content_area:has(#map_container) #state_result, #main_content_area:has(#map_container) #state_result_data_summary {display: none !important}
 
 .takafuji-map-place-name {
-    color       : #ffffff   !important;
-    font-weight : 700       !important;
-    font-size   : 16px      !important;
-    margin      : 0 0 6px 0 !important;
-    text-align  : left      !important;
+    color       : #ffffff       !important;
+    font-weight : 700           !important;
+    font-size   : 16px          !important;
+    margin      : 0 0 16px 0    !important;
+    text-align  : left          !important;
     text-shadow : 0 1px 2px rgba(0, 0, 0, 0.65);
 }
 
@@ -1371,13 +1371,13 @@ img#running_mate_pic {
     align-items     : center        !important;
     flex-wrap       : wrap          !important;
     gap             : 10px          !important;
-    padding         : 10px 14px 2px !important;
+    padding         : 4px 14px 2px  !important;
     margin          : 0             !important;
 }
 
 #results_container {
     height      : auto          !important;
-    padding     : 12px 20px 4px !important;
+    padding     : 12px 20px 2px !important;
     box-sizing  : border-box    !important;
     color       : #ffffff       !important;
 }
@@ -1437,7 +1437,7 @@ img#running_mate_pic {
     align-items     : center        !important;
     flex-wrap       : wrap          !important;
     gap             : 8px           !important;
-    margin          : 16px auto 2px !important;
+    margin          : 6px auto 2px  !important;
     padding         : 0             !important;
 }
 
@@ -1445,14 +1445,14 @@ img#running_mate_pic {
 
 #map_footer.takafuji-end-nav {
     gap     : 8px           !important;
-    padding : 12px 14px 2px !important;
+    padding : 6px 14px 2px  !important;
     margin  : 0             !important;
 }
 
 table.takafuji-styled-table {
     border-collapse : separate                                                                                          !important;
     border-spacing  : 0                                                                                                 !important;
-    margin          : 8px auto 18px auto                                                                                !important;
+    margin          : 8px auto 6px auto                                                                                 !important;
     width           : auto                                                                                              !important;
     min-width       : 0                                                                                                 !important;
     max-width       : 92%                                                                                               !important;
@@ -2123,7 +2123,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
 
         svg.style.width         = "100%";
-        svg.style.height        = "100%";
+        svg.style.height        = "auto";
         svg.style.display       = "block";
         svg.style.userSelect    = "none";
 

@@ -613,7 +613,7 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
 
 #credits {
     margin      : 0         !important;
-    padding     : 10px 0    !important;
+    padding     : 18px 0    !important;
     font-size   : 13px      !important;
 }
 
@@ -681,7 +681,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     line-height : 1.48      !important;
 }
 
-#inner_window_4 {padding-bottom: 14px !important}
+#inner_window_4 {padding-bottom: 12px !important}
 
 #opponent_selection_id_button_p, #inner_window_4 p:has(#opponent_selection_id_button), #inner_window_4 p:has(#opponent_selection_id_back) {
     margin-top      : 8px       !important;
@@ -690,6 +690,11 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     justify-content : center    !important;
     align-items     : center    !important;
     gap             : 10px      !important;
+}
+
+#opponent_selection_id_button_p:empty {
+    display : none  !important;
+    margin  : 0     !important;
 }
 
 #candidate_image img, #running_mate_image img {
@@ -916,18 +921,17 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 }
 
 .footer {
-    border          : none !important;
-    border-top      : 1px solid rgba(255, 255, 255, 0.16) !important;
-    margin          : 10px 0 0 0 !important;
+    border          : none          !important;
+    margin          : 10px 0 0 0    !important;
     padding         : 12px 12px 6px !important;
-    font-size       : 13.5px !important;
-    text-align      : center !important;
-    display         : flex !important;
-    flex-wrap       : wrap !important;
-    justify-content : center !important;
-    align-items     : center !important;
-    gap             : 8px 10px !important;
-    clear           : both !important;
+    font-size       : 13.5px        !important;
+    text-align      : center        !important;
+    display         : flex          !important;
+    flex-wrap       : wrap          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    gap             : 8px 10px      !important;
+    clear           : both          !important;
 }
 
 .footer > br {display: none !important}
@@ -1871,7 +1875,11 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 if (oppNext) row.appendChild(oppNext);
 
                 topWrap.appendChild(row);
-                if (oldBtnParent && oldBtnParent !== row && !oldBtnParent.textContent.trim() && !oldBtnParent.querySelector("button, select, input")) oldBtnParent.style.display = "none";
+
+                if (oldBtnParent && oldBtnParent !== row && !oldBtnParent.textContent.trim() && !oldBtnParent.querySelector("button, select, input")) {
+                    oldBtnParent.innerHTML = "";
+                    oldBtnParent.style.setProperty("display", "none", "important");
+                }
 
                 const diffForm = document.getElementById("difficulty_level");
                 if (diffForm && !diffForm.querySelector("select, input, button")) diffForm.style.display = "none";
