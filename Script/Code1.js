@@ -773,10 +773,13 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 .custom_theme_menu .load-btn,
 #cts-import-apply-btn:not(:disabled),
 #customAlertOkBtn, #customConfirmOkBtn, #saveEditModBtn,
-#variableChangesButton  [aria-pressed="true"],
-#takafujiCheatToggle    [aria-pressed="true"],
-#mobileModeButton       [aria-pressed="true"],
-#game_window button     [aria-pressed="true"] {
+#variableChangesButton[aria-pressed="true"],
+#takafujiCheatToggle[aria-pressed="true"],
+#takafujiBenefitBtn[aria-pressed="true"],
+#takafujiConsoleBtn[aria-pressed="true"],
+#mobileModeButton[aria-pressed="true"],
+.footer button[aria-pressed="true"],
+#game_window button[aria-pressed="true"] {
     background      : linear-gradient(to bottom, #007777 0%, #005757 100%) !important;
     border-color    : #003e3e !important;
     color           : #ffffff !important;
@@ -789,12 +792,17 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 #customAlertOkBtn:hover, #customConfirmOkBtn:hover, #saveEditModBtn:hover,
 #variableChangesButton[aria-pressed="true"]:hover,
 #takafujiCheatToggle[aria-pressed="true"]:hover,
+#takafujiBenefitBtn[aria-pressed="true"]:hover,
+#takafujiConsoleBtn[aria-pressed="true"]:hover,
 #mobileModeButton[aria-pressed="true"]:hover,
+.footer button[aria-pressed="true"]:hover,
 #game_window button[aria-pressed="true"]:hover {
     background      : linear-gradient(to bottom, #008888 0%, #006464 100%) !important;
     border-color    : #004747 !important;
     color           : #ffffff !important;
 }
+
+._answer_container ._answer_container_tooltip {display: none !important}
 
 .custom_theme_menu .delete-btn {
     background      : linear-gradient(to bottom, #fff5f5 0%, #f7d9d9 100%) !important;
@@ -845,15 +853,15 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     background-image    : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23003d3d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E"), linear-gradient(to bottom, #ffffff, #d9eded) !important;
 }
 
-#game_window    select  :focus,
-.footer         select  :focus,
-#themePicker            :focus,
-#election_id            :focus,
-#candidate_id           :focus,
-#game_type_id           :focus,
-#difficulty_level_id    :focus,
-#sort_tab               :focus,
-#state_tab              :focus {
+#game_window select:focus,
+.footer select:focus,
+#themePicker:focus,
+#election_id:focus,
+#candidate_id:focus,
+#game_type_id:focus,
+#difficulty_level_id:focus,
+#sort_tab:focus,
+#state_tab:focus {
     border-color    : var(--tk-teal-base) !important;
     box-shadow      : 0 0 0 2px rgba(0, 100, 100, 0.22) !important;
 }
@@ -896,12 +904,12 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     transition      : border-color 0.14s ease, box-shadow 0.14s ease !important;
 }
 
-#cheatMenu          input[type="number"]    :focus, #autoplayMenu       textarea    :focus,
-#modloaddiv         input[type="text"]      :focus, #modloaddiv         textarea    :focus,
-.ach-search-input                           :focus,
-.custom_theme_menu  input[type="text"]      :focus, .custom_theme_menu  .hex-input  :focus,
-.cts-transfer-textarea                      :focus,
-#customModEditModal input[type="text"]      :focus, #customModEditModal textarea    :focus {
+#cheatMenu input[type="number"]:focus, #autoplayMenu textarea:focus,
+#modloaddiv input[type="text"]:focus, #modloaddiv textarea:focus,
+.ach-search-input:focus,
+.custom_theme_menu input[type="text"]:focus, .custom_theme_menu .hex-input:focus,
+.cts-transfer-textarea:focus,
+#customModEditModal input[type="text"]:focus, #customModEditModal textarea:focus {
     border-color    : var(--tk-teal-base) !important;
     background      : #f7fcfc !important;
     box-shadow      : 0 0 0 2px rgba(0, 100, 100, 0.22) !important;
@@ -1935,6 +1943,26 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         mobileBtn.setAttribute("aria-pressed", String(isEnabled));
     }
 
+    function syncBenefitButton() {
+        const btn = document.getElementById("takafujiBenefitBtn");
+        if (!btn) return;
+
+        const bw        = document.getElementById("benefitwindow");
+        const isOpen    = Boolean(bw && bw.style.display !== "none" && getComputedStyle(bw).display !== "none");
+
+        btn.setAttribute("aria-pressed", String(isOpen));
+    }
+
+    function syncConsoleButton() {
+        const btn = document.getElementById("takafujiConsoleBtn");
+        if (!btn) return;
+
+        const term      = document.querySelector(".terminal-container");
+        const isOpen    = Boolean(term && term.style.display !== "none" && getComputedStyle(term).display !== "none");
+
+        btn.setAttribute("aria-pressed", String(isOpen));
+    }
+
     if (typeof window !== "undefined") {
         window.updateMobileModeButtonText = function (enabled) {syncMobileModeLabel(Boolean(enabled))};
 
@@ -1961,6 +1989,15 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
     }, true);
 
     function patchBenefitCheckerWindow() {
+        const bw = document.getElementById("benefitwindow");
+
+        if (bw && !bw.dataset.takafujiBenefitVisObserved && typeof MutationObserver !== "undefined") {
+            bw.dataset.takafujiBenefitVisObserved = "1";
+            new MutationObserver(syncBenefitButton).observe(bw, {attributes: true, attributeFilter: ["style", "class"]});
+        }
+
+        syncBenefitButton();
+
         const closeBtn = document.getElementById("benefitclose");
         if (closeBtn && closeBtn.textContent.trim() !== "✕") closeBtn.textContent = "✕";
 
@@ -2018,7 +2055,9 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
             closeBtn.addEventListener("click", function (ev) {
                 ev.stopPropagation();
+
                 container.style.display = "none";
+                syncConsoleButton();
             });
 
             header.appendChild(closeBtn);
@@ -2112,7 +2151,13 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             }).observe(body, {childList: true});
         }
 
-        centerFloatingWindowOnce(container, 520, 320);
+        if (!container.dataset.takafujiTermVisObserved && typeof MutationObserver !== "undefined") {
+            container.dataset.takafujiTermVisObserved = "1";
+            new MutationObserver(syncConsoleButton).observe(container, {attributes: true, attributeFilter: ["style", "class"]});
+        }
+
+        syncConsoleButton           ();
+        centerFloatingWindowOnce    (container, 520, 320);
 
         window.toggleCampaignTerminal = function () {
             const isHidden          = container.style.display === "none";
@@ -2120,6 +2165,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
             container.classList.remove("minimized");
             if (isHidden) centerFloatingWindowOnce(container, 520, 320);
+            syncConsoleButton();
 
             return isHidden;
         };
@@ -2306,16 +2352,15 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                         el.style.removeProperty("--tk-hint-bg-active");
                     });
 
-                    if (it.label) it.label.removeAttribute("title");
+                    if (it.inp)     it.inp      .removeAttribute("title");
+                    if (it.label)   it.label    .removeAttribute("title");
                 });
 
                 return;
             }
 
-            const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
-            const candId    = ct ? ct.candidate_id : null;
-            let minScore    = Infinity;
-            let maxScore    = -Infinity;
+            let minScore = Infinity;
+            let maxScore = -Infinity;
 
             items.forEach(function (it) {
                 if (it.score < minScore) minScore = it.score;
@@ -2343,25 +2388,9 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                     el.style.setProperty("--tk-hint-bg",        bg);
                     el.style.setProperty("--tk-hint-bg-hover",  bgHover);
                     el.style.setProperty("--tk-hint-bg-active", bgActive);
+
+                    el.removeAttribute("title");
                 });
-
-                if (ct && it.label) {
-                    const fbObj     = (ct.answer_feedback_json || []).find(function (f) {return Number(f.fields.answer) === it.aPk && (!f.fields.candidate || f.fields.candidate == candId)});
-                    const tipParts  = [];
-
-                    if (fbObj && fbObj.fields.answer_feedback) tipParts.push("Feedback: " + fbObj.fields.answer_feedback);
-
-                    (ct.answer_score_issue_json || []).forEach(function (iss) {
-                        if (Number(iss.fields.answer) !== it.aPk) return;
-
-                        const issObj    = (ct.issues_json || []).find(function (x) {return x.pk === iss.fields.issue});
-                        const issName   = issObj ? issObj.fields.name : ("Issue #" + iss.fields.issue);
-
-                        tipParts.push(issName + ": score " + iss.fields.issue_score + ", importance " + iss.fields.issue_importance);
-                    });
-
-                    if (tipParts.length) it.label.title = tipParts.join("\n");
-                }
             });
         } finally {takafujiCheatsMutating = false}
     }
@@ -2380,7 +2409,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                     cheatRaf = false;
                     applyTakafujiQuestionCheats();
                 });
-            }).observe(gw, {childList: true, subtree: true});
+            }).observe(gw, {childList: true, subtree: true, attributes: true, attributeFilter: ["title"]});
         }
     }
 
@@ -2396,13 +2425,15 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 patchConsoleWindow(term);
             }
 
+            syncConsoleButton();
             return;
         }
 
         const isHidden      = term.style.display === "none";
         term.style.display  = isHidden ? "flex" : "none";
 
-        patchConsoleWindow(term);
+        patchConsoleWindow  (term);
+        syncConsoleButton   ();
     }
 
     function patchFooterAndCredits() {
@@ -2436,6 +2467,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             benefitBtn.id           = "takafujiBenefitBtn";
             benefitBtn.textContent  = "Benefit Checker";
 
+            benefitBtn.setAttribute("aria-pressed", "false");
+
             benefitBtn.addEventListener("click", function () {
                 const bw = document.getElementById("benefitwindow");
 
@@ -2449,6 +2482,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                     patchBenefitCheckerWindow   ();
                     centerFloatingWindowOnce    (bw, 360, 260);
                 }
+
+                syncBenefitButton();
             });
 
             const consoleBtn        = document.createElement("button");
@@ -2456,7 +2491,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             consoleBtn.id           = "takafujiConsoleBtn";
             consoleBtn.textContent  = "Console";
 
-            consoleBtn.addEventListener("click", toggleConsoleWindow);
+            consoleBtn.setAttribute     ("aria-pressed",    "false");
+            consoleBtn.addEventListener ("click",           toggleConsoleWindow);
 
             cheatBar.appendChild(benefitBtn);
             cheatBar.appendChild(consoleBtn);
@@ -2537,8 +2573,12 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         const goBackBtn = document.getElementById("goBackButton");
         if (goBackBtn && goBackBtn.textContent.trim() !== "Exit Mod") goBackBtn.textContent = "Exit Mod";
 
-        syncMobileModeLabel         ();
-        patchBenefitCheckerWindow   ();
+        syncMobileModeLabel ();
+        syncBenefitButton   ();
+        syncConsoleButton   ();
+
+        if (typeof window.syncVariableChangesButton === "function") window.syncVariableChangesButton();
+        patchBenefitCheckerWindow();
 
         const term = document.querySelector(".terminal-container");
         if (term) patchConsoleWindow(term);

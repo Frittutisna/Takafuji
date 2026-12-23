@@ -13711,8 +13711,8 @@ const TAKAFUJI_MUSIC_TRACKS = [
     },
     {
         "id": "08",
-        "title": "My Soul, Your Beats!",
-        "artist": "Lia",
+        "title": "Ai to, Yuuki o.",
+        "artist": "Golden Breeze",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/08.mp3"
     },
     {
@@ -13754,7 +13754,7 @@ const TAKAFUJI_MUSIC_TRACKS = [
     {
         "id": "15",
         "title": "PAPERMOON",
-        "artist": "Tommy heavenly",
+        "artist": "Tommy heavenly6",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/15.mp3"
     },
     {
@@ -13778,7 +13778,7 @@ const TAKAFUJI_MUSIC_TRACKS = [
     {
         "id": "19",
         "title": "Lonely in Gorgeous",
-        "artist": "Tommy february",
+        "artist": "Tommy february6",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/19.mp3"
     },
     {
@@ -16080,14 +16080,49 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         const headers   = Array.from(headerRow.children);
         const hideCols  = [];
+        let pvColIdx    = -1;
 
         headers.forEach(function (th, idx) {
             const txt = (th.textContent || "").trim();
 
             if      (/electoral\s*vote|^ev$/i.test(txt))    hideCols.push(idx);
             else if (omitPercent && /%|percent/i.test(txt)) hideCols.push(idx);
-            else if (/^Popular\s+Votes$/i.test(txt))        th.textContent = "Popular Vote";
+            else if (/^Popular\s+Votes?$/i.test(txt)) {
+                if (txt !== "Popular Vote") th.textContent = "Popular Vote";
+                pvColIdx = idx;
+            }
         });
+
+        const allRows = Array.from(tbl.querySelectorAll("tr"));
+
+        if (pvColIdx !== -1 && allRows.length > 2) {
+            const dataRows  = allRows.slice(1);
+            const rowParent = dataRows[0].parentNode;
+
+            const decorated = dataRows.map(function (tr, idx) {
+                const cell  = tr.children[pvColIdx];
+                const raw   = cell ? (cell.textContent || "").replace(/[^0-9.\-]/g, "") : "";
+                const num   = parseFloat(raw);
+
+                return {tr: tr, idx: idx, val: Number.isFinite(num) ? num : -Infinity};
+            });
+
+            const sorted = decorated.slice().sort(function (a, b) {
+                if (b.val !== a.val) return b.val - a.val;
+                return a.idx - b.idx;
+            });
+
+            let needsReorder = false;
+
+            for (let i = 0; i < sorted.length; i++) {
+                if (sorted[i].tr !== dataRows[i]) {
+                    needsReorder = true;
+                    break;
+                }
+            }
+
+            if (needsReorder && rowParent) sorted.forEach(function (item) {rowParent.appendChild(item.tr)});
+        }
 
         tbl.querySelectorAll("tr").forEach(function (tr, rowIdx) {
             hideCols.forEach(function (idx) {if (tr.children[idx] && tr.children[idx].style.display !== "none") tr.children[idx].style.display = "none"});
@@ -16244,6 +16279,46 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 }
             }
         } else allTables.forEach(function (tbl) {styleResultsTable(tbl, true)});
+
+        const sortTab = root.querySelector("#sort_tab");
+
+        if (sortTab && !sortTab.dataset.takafujiSortPatched) {
+            sortTab.dataset.takafujiSortPatched = "1";
+
+            const curVal    = sortTab.value;
+            const allowed   = new Set(["moheiji", "satsuki", "yuuki"]);
+            const kept      = [];
+
+            Array.from(sortTab.options).forEach(function (opt) {
+                const txt = (opt.textContent || "").trim();
+
+                if (/^Most\s+Electoral\s+Votes$/i.test(txt)) {
+                    opt.textContent = "Most Popular Votes";
+                    kept.push(opt);
+                } else if (/^Closest\s+States$/i.test(txt)) {
+                    opt.textContent = "Closest Precincts";
+                    kept.push(opt);
+                } else if (/^Closest\s+.+\s+Wins$/i.test(txt)) {
+                    opt.remove();
+                } else {
+                    const hm = txt.match(/^Highest\s+(.+?)\s*(?:%|Share)$/i);
+
+                    if (hm) {
+                        const name = hm[1].trim();
+
+                        if (allowed.has(name.toLowerCase())) {
+                            opt.textContent = "Highest " + name + " Share";
+                            kept.push(opt);
+                        } else opt.remove();
+                    } else kept.push(opt);
+                }
+            });
+
+            kept.sort       (function (a, b)    {return (a.textContent || "").trim().localeCompare((b.textContent || "").trim(), undefined, {sensitivity: "base"})});
+            kept.forEach    (function (opt)     {sortTab.appendChild(opt)});
+
+            if (kept.some(function (opt) {return opt.value === curVal})) sortTab.value = curVal;
+        }
 
         const stateSelects = Array.from(root.querySelectorAll("select")).filter(function (s) {
             return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.offsetParent !== null;
