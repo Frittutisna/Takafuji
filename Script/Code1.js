@@ -313,7 +313,7 @@ jet_data = {
     "windowColor"           : "#006464",
     "containerColor"        : "#003838",
     "innerWindowColor"      : "#ffffff",
-    "bannerImageUrl"        : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Banner.jpeg",
+    "bannerImageUrl"        : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Header.jpeg",
     "backgroundImageUrl"    : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Background.png",
     "endingTextColor"       : "#FFFFFF",
     "customQuote"           : "\"It's Oo-JI-ma, not Ooshima!\"—Ooshima Yuuki, whenever people mispronounce his name",
