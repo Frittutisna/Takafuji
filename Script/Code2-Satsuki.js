@@ -8387,7 +8387,7 @@ const takafujiEndings = {
     },
     "C2": {
         "title": "Voice of the Unheard",
-        "html": "<h3>C2: Voice of the Unheard</h3><p>The final tally drops onto the screen: You hold a fierce, undeniably close 2nd place, finishing just a hair behind the winning ticket. While the ticker marks a technical defeat, inside the CRC room, there is no grief—only an overwhelming sense of pride and awe. You ran a true Independent campaign with zero establishment money, zero police backing, and zero corporate machinery, yet you pushed the front-runner to the absolute brink. You didn't just participate in the election; you completely dictated the national dialogue of Takafuji Academy.</p><p>Before the night is even over, representatives from the winning cabinet arrive at your door. Knowing they cannot govern an energized student body without acknowledging the massive, passionate voting bloc you mobilized, they offer major, binding policy concessions: any notion of club disbandment is completely shelved in favor of a fair audit system, and FinAid reform is given top priority on the Council’s legislative agenda.</p><p>Chisato walks up beside you, wiping a small tear from her eye with a warm, triumphant smile. You didn't take the top seat in the office, but you achieved everything you set out to do. You proved that regular students have a voice, you built an impenetrable shield around your friends, and you forced the establishment to answer to the people. You walk out of HQ with your head held high, knowing your campaign permanently changed Takafuji for the better.</p>"
+        "html": "<h3>C2: Voice of the Unheard</h3><p>The final tally drops onto the screen: You hold a fierce, undeniably close 2nd place, finishing just a hair behind the winning ticket. While the ticker marks a technical defeat, inside the CRC room, there is no grief—only an overwhelming sense of pride and awe. You ran a true Independent campaign with zero establishment money, zero police backing, and zero corporate machinery, yet you pushed the front-runner to the absolute brink. You didn't just participate in the election; you completely dictated the dialogue within Takafuji Academy.</p><p>Before the night is even over, representatives from the winning cabinet arrive at your door. Knowing they cannot govern an energized student body without acknowledging the massive, passionate voting bloc you mobilized, they offer major, binding policy concessions: any notion of club disbandment is completely shelved in favor of a fair audit system, and FinAid reform is given top priority on the Council’s legislative agenda.</p><p>Chisato walks up beside you, wiping a small tear from her eye with a warm, triumphant smile. You didn't take the top seat in the office, but you achieved everything you set out to do. You proved that regular students have a voice, you built an impenetrable shield around your friends, and you forced the establishment to answer to the people. You walk out of HQ with your head held high, knowing your campaign permanently changed Takafuji for the better.</p>"
     },
     "C3": {
         "title": "Unbroken Light",
@@ -8867,7 +8867,7 @@ img#running_mate_pic {
     box-sizing  : border-box    !important;
 }
 
-#game_window:has(#map_container) {padding-bottom: 10px !important}
+#game_window:has(#map_container), #game_window:has(#results_container) {padding-bottom: 10px !important}
 
 #map_container {
     background          : transparent   !important;
@@ -9504,7 +9504,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 #takafuji_music_player {
     width           : 100%;
     box-sizing      : border-box;
-    margin          : 0 auto 0.75em;
+    margin          : 0 auto 0.35em;
     background      : linear-gradient(180deg, rgba(0, 44, 46, 0.96) 0%, rgba(0, 26, 28, 0.98) 100%);
     border          : 1px solid rgba(255, 255, 255, 0.24);
     border-top      : 2px solid var(--tk-teal-bright, #007777);

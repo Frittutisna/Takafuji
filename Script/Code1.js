@@ -976,7 +976,7 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     height      : 0 !important;
     border      : none !important;
     border-top  : 1px solid rgba(255, 255, 255, 0.16) !important;
-    margin      : 6px 0 0 0 !important;
+    margin      : 2px 0 0 0 !important;
     display     : none !important;
 }
 
@@ -2167,6 +2167,20 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             }).observe(body, {childList: true});
         }
 
+        if (body && !body.dataset.takafujiHeightLocked) {
+            requestAnimationFrame(function () {
+                if (body.dataset.takafujiHeightLocked) return;
+                const h = body.scrollHeight;
+
+                if (h > 0) {
+                    body.dataset.takafujiHeightLocked = "1";
+
+                    body.style.setProperty("height",        h + "px", "important");
+                    body.style.setProperty("max-height",    h + "px", "important");
+                }
+            });
+        }
+
         if (!container.dataset.takafujiTermVisObserved && typeof MutationObserver !== "undefined") {
             container.dataset.takafujiTermVisObserved = "1";
             new MutationObserver(syncConsoleButton).observe(container, {attributes: true, attributeFilter: ["style", "class"]});
@@ -2187,9 +2201,31 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         };
     }
 
-    let takafujiAnswerHintsEnabled  = false;
-    let takafujiSortAnswersEnabled  = false;
-    let takafujiCheatsMutating      = false;
+    let takafujiAnswerHintsEnabled      = false;
+    let takafujiSortAnswersEnabled      = false;
+    let takafujiCheatsMutating          = false;
+    let takafujiReachedFirstQuestion    = false;
+
+    function syncCheatAvailability() {
+        const cheatToggleBtn = document.getElementById("takafujiCheatToggle");
+        if (!cheatToggleBtn) return;
+
+        if      (document.querySelector("#question_form"))                                                      takafujiReachedFirstQuestion = true;
+        else if (document.querySelector("#inner_window_1, #inner_window_2, #inner_window_3, #inner_window_4"))  takafujiReachedFirstQuestion = false;
+
+        cheatToggleBtn.disabled = !takafujiReachedFirstQuestion;
+
+        if (!takafujiReachedFirstQuestion && cheatToggleBtn.getAttribute("aria-pressed") === "true") {
+            cheatToggleBtn.setAttribute("aria-pressed", "false");
+
+            const footer    = document.querySelector(".footer");
+            const hr        = footer ? footer.querySelector(":scope > hr") : null;
+            const cheatBar  = document.getElementById("takafujiCheatBar");
+
+            if (hr)         hr          .classList.remove("is-open");
+            if (cheatBar)   cheatBar    .classList.remove("is-open");
+        }
+    }
 
     function lerpHintRgb(n) {
         const clamped = Math.max(0, Math.min(1, n));
@@ -2418,6 +2454,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             let cheatRaf = false;
 
             new MutationObserver(function () {
+                syncCheatAvailability();
+
                 if (takafujiCheatsMutating || (!takafujiAnswerHintsEnabled && !takafujiSortAnswersEnabled) || cheatRaf) return;
                 cheatRaf = true;
 
@@ -2546,10 +2584,11 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             cheatToggleBtn.textContent  = "Cheat";
 
             cheatToggleBtn.setAttribute("aria-pressed", "false");
-            let cheatOn = false;
 
             cheatToggleBtn.addEventListener("click", function () {
-                cheatOn = !cheatOn;
+                if (cheatToggleBtn.disabled) return;
+
+                const cheatOn = cheatToggleBtn.getAttribute("aria-pressed") !== "true";
                 cheatToggleBtn.setAttribute("aria-pressed", String(cheatOn));
 
                 hr          .classList.toggle("is-open", cheatOn);
@@ -2589,9 +2628,10 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         const goBackBtn = document.getElementById("goBackButton");
         if (goBackBtn && goBackBtn.textContent.trim() !== "Exit Mod") goBackBtn.textContent = "Exit Mod";
 
-        syncMobileModeLabel ();
-        syncBenefitButton   ();
-        syncConsoleButton   ();
+        syncMobileModeLabel     ();
+        syncBenefitButton       ();
+        syncConsoleButton       ();
+        syncCheatAvailability   ();
 
         if (typeof window.syncVariableChangesButton === "function") window.syncVariableChangesButton();
         patchBenefitCheckerWindow();

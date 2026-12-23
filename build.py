@@ -993,7 +993,7 @@ img#running_mate_pic {
     box-sizing  : border-box    !important;
 }
 
-#game_window:has(#map_container) {padding-bottom: 10px !important}
+#game_window:has(#map_container), #game_window:has(#results_container) {padding-bottom: 10px !important}
 
 #map_container {
     background          : transparent   !important;
@@ -1630,7 +1630,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 #takafuji_music_player {
     width           : 100%;
     box-sizing      : border-box;
-    margin          : 0 auto 0.75em;
+    margin          : 0 auto 0.35em;
     background      : linear-gradient(180deg, rgba(0, 44, 46, 0.96) 0%, rgba(0, 26, 28, 0.98) 100%);
     border          : 1px solid rgba(255, 255, 255, 0.24);
     border-top      : 2px solid var(--tk-teal-bright, #007777);
