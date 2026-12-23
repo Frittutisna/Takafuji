@@ -1639,7 +1639,6 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     font-size       : 10.5px;
     font-weight     : 600;
     letter-spacing  : 0.4px;
-    text-transform  : uppercase;
     color           : var(--tk-mp-eq);
     line-height     : 1.2;
 }
