@@ -255,9 +255,7 @@ def build_theme_from_hex(color_hex):
     s_light         = min(0.54, max(0.28, sat * 0.64))
     s_accent        = min(0.84, max(0.55, sat * 1.08))
 
-    l_top = min(lit, 0.42)
-    while l_top > 0.22 and _contrast_white(_hsl_hex(hue, s_dark, l_top)) < 5.5: l_top -= 0.01
-
+    l_top       = min(lit,  0.56)
     l_mid       = max(0.18, l_top - 0.07)
     l_win_top   = max(0.19, l_top - 0.08)
     l_win_solid = max(0.15, l_top - 0.12)
@@ -276,7 +274,7 @@ def build_theme_from_hex(color_hex):
     modal_head_bot  = _hsl_hex(hue, s_dark,         l_mid)
     modal_head_top  = _hsl_hex(hue, s_dark,         l_top)
     header_top      = _hsl_hex(hue, s_dark,         l_top)
-    active_hov_top  = _hsl_hex(hue, s_dark,         min(0.46, l_top + 0.04))
+    active_hov_top  = _hsl_hex(hue, s_dark,         min(0.60, l_top + 0.04))
     active_hov_bot  = _hsl_hex(hue, s_dark,         l_mid + 0.03)
     border          = _hsl_hex(hue, s_border,       0.50)
     surface_bot     = _hsl_hex(hue, s_light,        0.96)
