@@ -1318,6 +1318,16 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     color           : var(--tk-ink)             !important;
 }
 
+#feedback_window {
+    width           : fit-content       !important;
+    min-width       : 260px             !important;
+    max-width       : min(560px, 90%)   !important;
+    left            : 0                 !important;
+    right           : 0                 !important;
+    margin-left     : auto              !important;
+    margin-right    : auto              !important;
+}
+
 .overlay_window h3, #visit_window h3, #feedback_window h3, #election_night_window h3, #new_game_window h3, #confirm_info h3, #election_winner_window h3 {
     background      : var(--tk-modal-head-bot) !important;
     color           : #ffffff !important;
