@@ -42,24 +42,24 @@ ISSUE_KEY_TO_PK = {i["key"]: i["pk"] for i in ISSUES}
 
 # PK, Abbreviation, Name, Students, Clubs, FinAid, Gov, Econ, Optics, Weights, Poll Closing Time, (Label Col, Label Row)
 PRECINCTS = [
-    (101, "Y1", "1st-Year Wing",            450, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, (13.5,  8.5)),
-    (102, "Y2", "2nd-Year Wing",            450, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, ( 9.0, 12.0)),
-    (103, "Y3", "3rd-Year Wing",            450,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (16.2, 11.4)),
-    (104, "LB", "Library",                  350,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, ( 9.5,  6.5)),
-    (105, "AH", "Arts and Hobbies Wing",    350, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 1.5,  2.5)),
-    (106, "CA", "Cultural Annex",           300, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 5.2,  2.4)),
-    (107, "MH", "Main Hall",                400, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (16.5,  5.5)),
-    (108, "CN", "Main Canteen",             400, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (18.0,  8.5)),
-    (109, "AF", "Athletic Field",           350,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (11.5,  2.0)),
-    (110, "GY", "Gymnasium",                300,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (18.5,  1.5)),
-    (111, "TR", "Treasury HQ",              250,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (22.5, 10.0)),
-    (112, "GA", "General Affairs HQ",       250, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (19.0, 14.6)),
-    (113, "SC", "Security HQ",              200,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, ( 6.5,  8.5)),
-    (114, "AS", "Asougi Office",            150,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 3.5,  7.5)),
-    (115, "FA", "FinAid Office",            300, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, ( 9.0, 15.0)),
-    (116, "TK", "Takos",                    300, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, ( 3.5, 13.5)),
-    (117, "MS", "Metro Station",            450, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, ( 1.0,  9.0)),
-    (118, "DM", "Dormitories",              300, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (22.5,  3.5)),
+    (101, "Y1", "1st-Year Wing",            463, -0.2, -0.1, -0.2,  0.0, -0.2, (1.0, 0.9, 1.0, 0.8, 1.3), 25, (13.5,  8.5)),
+    (102, "Y2", "2nd-Year Wing",            447, -0.3,  0.0, -0.1,  0.0, -0.2, (1.1, 0.9, 1.0, 0.9, 1.1), 30, ( 9.0, 12.0)),
+    (103, "Y3", "3rd-Year Wing",            438,  0.3,  0.2,  0.4,  0.3,  0.4, (1.0, 0.8, 1.1, 1.1, 1.2), 35, (16.2, 11.4)),
+    (104, "LB", "Library",                  342,  0.6,  0.2,  0.4,  0.6,  0.7, (1.1, 0.8, 1.0, 1.3, 1.4), 40, ( 9.5,  6.5)),
+    (105, "AH", "Arts and Hobbies Wing",    359, -0.9, -0.3, -0.7, -0.6, -0.6, (1.6, 1.0, 1.3, 1.2, 1.1), 20, ( 1.5,  2.5)),
+    (106, "CA", "Cultural Annex",           314, -0.5, -0.2, -0.2, -0.3, -0.1, (1.4, 0.9, 1.0, 1.0, 1.0), 45, ( 5.2,  2.4)),
+    (107, "MH", "Main Hall",                412, -0.1,  0.0,  0.0,  0.0,  0.0, (1.1, 1.1, 1.1, 1.0, 1.3), 60, (16.5,  5.5)),
+    (108, "CN", "Main Canteen",             389, -0.2, -0.1, -0.2, -0.1, -0.3, (1.1, 1.0, 1.0, 1.2, 1.1), 50, (18.0,  8.5)),
+    (109, "AF", "Athletic Field",           364,  0.2,  0.5,  0.2, -0.1,  0.1, (1.4, 1.2, 0.9, 1.0, 0.9), 55, (11.5,  2.0)),
+    (110, "GY", "Gymnasium",                287,  0.4,  0.4,  0.5,  0.2,  0.4, (1.3, 1.1, 1.1, 0.9, 1.0), 65, (18.5,  1.5)),
+    (111, "TR", "Treasury HQ",              243,  0.9,  0.6,  0.9,  0.9,  0.9, (1.3, 1.0, 1.4, 1.5, 1.3), 70, (22.5, 10.0)),
+    (112, "GA", "General Affairs HQ",       261, -0.5,  0.3,  0.5, -0.4, -0.2, (1.2, 1.1, 1.4, 1.2, 0.9), 75, (19.0, 14.6)),
+    (113, "SC", "Security HQ",              194,  0.2,  0.3,  0.9,  0.6,  0.6, (0.9, 1.0, 1.6, 1.2, 1.1), 80, ( 6.5,  8.5)),
+    (114, "AS", "Asougi Office",            146,  0.0, -0.2, -0.3,  0.0,  0.2, (0.9, 1.0, 1.2, 0.9, 1.6), 45, ( 3.5,  7.5)),
+    (115, "FA", "FinAid Office",            291, -0.3, -1.0, -0.6, -0.4, -0.4, (1.0, 1.8, 1.3, 1.1, 0.9), 85, ( 9.0, 15.0)),
+    (116, "TK", "Takos",                    308, -0.2,  0.0,  0.1,  0.7,  0.0, (1.0, 0.8, 0.9, 1.7, 0.9), 60, ( 3.5, 13.5)),
+    (117, "MS", "Metro Station",            436, -0.1, -0.1, -0.1, -0.1, -0.2, (1.1, 1.1, 1.1, 1.1, 1.1), 90, ( 1.0,  9.0)),
+    (118, "DM", "Dormitories",              306, -0.2, -0.2,  0.0,  0.0, -0.1, (1.0, 1.1, 1.0, 0.9, 1.2), 75, (22.5,  3.5)),
 ]
 
 # 24-by-16 interlocking campus partition
@@ -989,9 +989,11 @@ img#running_mate_pic {
     display     : flex          !important;
     align-items : flex-start    !important;
     gap         : 4px           !important;
-    padding     : 10px 12px 4px !important;
+    padding     : 10px 12px 0   !important;
     box-sizing  : border-box    !important;
 }
+
+#game_window:has(#map_container) {padding-bottom: 10px !important}
 
 #map_container {
     background          : transparent   !important;
@@ -1371,13 +1373,13 @@ img#running_mate_pic {
     align-items     : center        !important;
     flex-wrap       : wrap          !important;
     gap             : 10px          !important;
-    padding         : 4px 14px 2px  !important;
+    padding         : 4px 14px 0    !important;
     margin          : 0             !important;
 }
 
 #results_container {
     height      : auto          !important;
-    padding     : 12px 20px 2px !important;
+    padding     : 6px 20px 2px  !important;
     box-sizing  : border-box    !important;
     color       : #ffffff       !important;
 }
@@ -1416,7 +1418,7 @@ img#running_mate_pic {
     font-size       : 1.45em                        !important;
     font-weight     : 700                           !important;
     text-align      : center                        !important;
-    margin          : 4px 0 10px 0                  !important;
+    margin          : 0 0 10px 0                    !important;
     padding         : 0                             !important;
     text-shadow     : 0 1px 3px rgba(0, 0, 0, 0.5)  !important;
 }
@@ -1549,7 +1551,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     width           : 100%              !important;
     float           : none              !important;
     clear           : both              !important;
-    margin          : 10px auto 12px    !important;
+    margin          : 2px auto 10px     !important;
     padding         : 0                 !important;
     box-sizing      : border-box        !important;
 }
@@ -2039,12 +2041,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
     }
 
     if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
-        document._takafujiTooltipBound = true;
+        document._takafujiTooltipBound  = true;
+        let activeTooltipTarget         = null;
 
-        document.addEventListener("mouseover", function (ev) {
-            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
-            if (!target) return;
+        function hideTooltip() {
+            activeTooltipTarget = null;
 
+            const box = document.getElementById("takafuji_floating_tooltip");
+            if (box) box.style.display = "none";
+        }
+
+        function showTooltipFor(target) {
             let text = target.getAttribute("data-tip");
 
             if (!text && target.classList.contains("tooltip")) {
@@ -2053,8 +2060,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             const box = getTooltipPortal();
-            if (!text || !box) return;
 
+            if (!text || !box) {
+                hideTooltip();
+                return;
+            }
+
+            activeTooltipTarget = target;
             box.textContent     = text;
             box.style.display   = "block";
 
@@ -2069,15 +2081,44 @@ table.takafuji-styled-table .takafuji-table-swatch {
             left            = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
             box.style.top   = Math.round(top)   + "px";
             box.style.left  = Math.round(left)  + "px";
+        }
+
+        document.addEventListener("mouseover", function (ev) {
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
+
+            if (!target) {
+                if (activeTooltipTarget) hideTooltip();
+                return;
+            }
+
+            if (target !== activeTooltipTarget) showTooltipFor(target);
         });
+
+        document.addEventListener("pointermove", function (ev) {
+            if (!activeTooltipTarget) return;
+
+            if (!activeTooltipTarget.isConnected) {
+                hideTooltip();
+                return;
+            }
+
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
+            if (!target) hideTooltip();
+        }, {passive: true});
 
         document.addEventListener("mouseout", function (ev) {
-            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
-            if (!target) return;
+            if (!activeTooltipTarget) return;
 
-            const box = document.getElementById("takafuji_floating_tooltip");
-            if (box) box.style.display = "none";
+            const next = ev.relatedTarget && ev.relatedTarget.closest ? ev.relatedTarget.closest(".mytooltip, .tooltip") : null;
+            if (!next) hideTooltip();
         });
+
+        document.addEventListener("pointerdown",    hideTooltip, true);
+        document.addEventListener("click",          hideTooltip, true);
+        document.addEventListener("scroll",         hideTooltip, true);
+        window.addEventListener("blur",             hideTooltip);
+
+        if (document.documentElement) document.documentElement.addEventListener("mouseleave", hideTooltip);
     }
 
     function getContrastTextColor(color) {

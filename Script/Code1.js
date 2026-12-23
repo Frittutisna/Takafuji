@@ -430,7 +430,7 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
 
 .content_single {
     border      : none                  !important;
-    padding     : 0.55em 0.75em 0.9em   !important;
+    padding     : 0.55em 0.75em 0.45em  !important;
     box-sizing  : border-box            !important;
 }
 
@@ -462,7 +462,7 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
     border          : 1px solid rgba(255, 255, 255, 0.28) !important;
     border-radius   : 6px !important;
     box-shadow      : 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
-    margin          : 0.5em auto 0.75em !important;
+    margin          : 0.5em auto 0.35em !important;
     height          : auto !important;
     min-height      : 0 !important;
     padding-bottom  : 16px !important;
@@ -922,8 +922,8 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 
 .footer {
     border          : none          !important;
-    margin          : 10px 0 0 0    !important;
-    padding         : 12px 12px 6px !important;
+    margin          : 4px 0 0 0     !important;
+    padding         : 4px 12px 2px  !important;
     font-size       : 13.5px        !important;
     text-align      : center        !important;
     display         : flex          !important;
@@ -1481,6 +1481,14 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     border              : 2px solid var(--tk-teal-base) !important;
     border-radius       : 7px !important;
     box-shadow          : 0 10px 30px rgba(0, 0, 0, 0.45) !important;
+    height              : auto !important;
+    max-height          : 360px !important;
+}
+
+.terminal-body {
+    flex-grow   : 0     !important;
+    max-height  : 260px !important;
+    overflow-y  : auto  !important;
 }
 
 .terminal-header {

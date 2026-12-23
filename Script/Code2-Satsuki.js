@@ -30,126 +30,126 @@ const TAKAFUJI_MAP_LABELS = [
     {
         "abbr": "Y1",
         "name": "1st-Year Wing",
-        "students": 450,
+        "students": 463,
         "cx": 537,
         "cy": 296
     },
     {
         "abbr": "Y2",
         "name": "2nd-Year Wing",
-        "students": 450,
+        "students": 447,
         "cx": 366,
         "cy": 408
     },
     {
         "abbr": "Y3",
         "name": "3rd-Year Wing",
-        "students": 450,
+        "students": 438,
         "cx": 640,
         "cy": 389
     },
     {
         "abbr": "LB",
         "name": "Library",
-        "students": 350,
+        "students": 342,
         "cx": 385,
         "cy": 232
     },
     {
         "abbr": "AH",
         "name": "Arts and Hobbies Wing",
-        "students": 350,
+        "students": 359,
         "cx": 81,
         "cy": 104
     },
     {
         "abbr": "CA",
         "name": "Cultural Annex",
-        "students": 300,
+        "students": 314,
         "cx": 222,
         "cy": 101
     },
     {
         "abbr": "MH",
         "name": "Main Hall",
-        "students": 400,
+        "students": 412,
         "cx": 651,
         "cy": 200
     },
     {
         "abbr": "CN",
         "name": "Main Canteen",
-        "students": 400,
+        "students": 389,
         "cx": 708,
         "cy": 296
     },
     {
         "abbr": "AF",
         "name": "Athletic Field",
-        "students": 350,
+        "students": 364,
         "cx": 461,
         "cy": 88
     },
     {
         "abbr": "GY",
         "name": "Gymnasium",
-        "students": 300,
+        "students": 287,
         "cx": 727,
         "cy": 72
     },
     {
         "abbr": "TR",
         "name": "Treasury HQ",
-        "students": 250,
+        "students": 243,
         "cx": 879,
         "cy": 344
     },
     {
         "abbr": "GA",
         "name": "General Affairs HQ",
-        "students": 250,
+        "students": 261,
         "cx": 746,
         "cy": 491
     },
     {
         "abbr": "SC",
         "name": "Security HQ",
-        "students": 200,
+        "students": 194,
         "cx": 271,
         "cy": 296
     },
     {
         "abbr": "AS",
         "name": "Asougi Office",
-        "students": 150,
+        "students": 146,
         "cx": 157,
         "cy": 264
     },
     {
         "abbr": "FA",
         "name": "FinAid Office",
-        "students": 300,
+        "students": 291,
         "cx": 366,
         "cy": 504
     },
     {
         "abbr": "TK",
         "name": "Takos",
-        "students": 300,
+        "students": 308,
         "cx": 157,
         "cy": 456
     },
     {
         "abbr": "MS",
         "name": "Metro Station",
-        "students": 450,
+        "students": 436,
         "cx": 62,
         "cy": 312
     },
     {
         "abbr": "DM",
         "name": "Dormitories",
-        "students": 300,
+        "students": 306,
         "cx": 879,
         "cy": 136
     }
@@ -162,8 +162,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "1st-Year Wing",
             "abbr": "Y1",
-            "electoral_votes": 450,
-            "popular_votes": 450,
+            "electoral_votes": 463,
+            "popular_votes": 463,
             "poll_closing_time": 25,
             "winner_take_all_flg": 0,
             "election": 20
@@ -175,8 +175,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "2nd-Year Wing",
             "abbr": "Y2",
-            "electoral_votes": 450,
-            "popular_votes": 450,
+            "electoral_votes": 447,
+            "popular_votes": 447,
             "poll_closing_time": 30,
             "winner_take_all_flg": 0,
             "election": 20
@@ -188,8 +188,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "3rd-Year Wing",
             "abbr": "Y3",
-            "electoral_votes": 450,
-            "popular_votes": 450,
+            "electoral_votes": 438,
+            "popular_votes": 438,
             "poll_closing_time": 35,
             "winner_take_all_flg": 0,
             "election": 20
@@ -201,8 +201,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Library",
             "abbr": "LB",
-            "electoral_votes": 350,
-            "popular_votes": 350,
+            "electoral_votes": 342,
+            "popular_votes": 342,
             "poll_closing_time": 40,
             "winner_take_all_flg": 0,
             "election": 20
@@ -214,8 +214,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Arts and Hobbies Wing",
             "abbr": "AH",
-            "electoral_votes": 350,
-            "popular_votes": 350,
+            "electoral_votes": 359,
+            "popular_votes": 359,
             "poll_closing_time": 20,
             "winner_take_all_flg": 0,
             "election": 20
@@ -227,8 +227,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Cultural Annex",
             "abbr": "CA",
-            "electoral_votes": 300,
-            "popular_votes": 300,
+            "electoral_votes": 314,
+            "popular_votes": 314,
             "poll_closing_time": 45,
             "winner_take_all_flg": 0,
             "election": 20
@@ -240,8 +240,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Main Hall",
             "abbr": "MH",
-            "electoral_votes": 400,
-            "popular_votes": 400,
+            "electoral_votes": 412,
+            "popular_votes": 412,
             "poll_closing_time": 60,
             "winner_take_all_flg": 0,
             "election": 20
@@ -253,8 +253,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Main Canteen",
             "abbr": "CN",
-            "electoral_votes": 400,
-            "popular_votes": 400,
+            "electoral_votes": 389,
+            "popular_votes": 389,
             "poll_closing_time": 50,
             "winner_take_all_flg": 0,
             "election": 20
@@ -266,8 +266,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Athletic Field",
             "abbr": "AF",
-            "electoral_votes": 350,
-            "popular_votes": 350,
+            "electoral_votes": 364,
+            "popular_votes": 364,
             "poll_closing_time": 55,
             "winner_take_all_flg": 0,
             "election": 20
@@ -279,8 +279,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Gymnasium",
             "abbr": "GY",
-            "electoral_votes": 300,
-            "popular_votes": 300,
+            "electoral_votes": 287,
+            "popular_votes": 287,
             "poll_closing_time": 65,
             "winner_take_all_flg": 0,
             "election": 20
@@ -292,8 +292,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Treasury HQ",
             "abbr": "TR",
-            "electoral_votes": 250,
-            "popular_votes": 250,
+            "electoral_votes": 243,
+            "popular_votes": 243,
             "poll_closing_time": 70,
             "winner_take_all_flg": 0,
             "election": 20
@@ -305,8 +305,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "General Affairs HQ",
             "abbr": "GA",
-            "electoral_votes": 250,
-            "popular_votes": 250,
+            "electoral_votes": 261,
+            "popular_votes": 261,
             "poll_closing_time": 75,
             "winner_take_all_flg": 0,
             "election": 20
@@ -318,8 +318,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Security HQ",
             "abbr": "SC",
-            "electoral_votes": 200,
-            "popular_votes": 200,
+            "electoral_votes": 194,
+            "popular_votes": 194,
             "poll_closing_time": 80,
             "winner_take_all_flg": 0,
             "election": 20
@@ -331,8 +331,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Asougi Office",
             "abbr": "AS",
-            "electoral_votes": 150,
-            "popular_votes": 150,
+            "electoral_votes": 146,
+            "popular_votes": 146,
             "poll_closing_time": 45,
             "winner_take_all_flg": 0,
             "election": 20
@@ -344,8 +344,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "FinAid Office",
             "abbr": "FA",
-            "electoral_votes": 300,
-            "popular_votes": 300,
+            "electoral_votes": 291,
+            "popular_votes": 291,
             "poll_closing_time": 85,
             "winner_take_all_flg": 0,
             "election": 20
@@ -357,8 +357,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Takos",
             "abbr": "TK",
-            "electoral_votes": 300,
-            "popular_votes": 300,
+            "electoral_votes": 308,
+            "popular_votes": 308,
             "poll_closing_time": 60,
             "winner_take_all_flg": 0,
             "election": 20
@@ -370,8 +370,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Metro Station",
             "abbr": "MS",
-            "electoral_votes": 450,
-            "popular_votes": 450,
+            "electoral_votes": 436,
+            "popular_votes": 436,
             "poll_closing_time": 90,
             "winner_take_all_flg": 0,
             "election": 20
@@ -383,8 +383,8 @@ campaignTrail_temp.states_json = [
         "fields": {
             "name": "Dormitories",
             "abbr": "DM",
-            "electoral_votes": 300,
-            "popular_votes": 300,
+            "electoral_votes": 306,
+            "popular_votes": 306,
             "poll_closing_time": 75,
             "winner_take_all_flg": 0,
             "election": 20
@@ -8863,9 +8863,11 @@ img#running_mate_pic {
     display     : flex          !important;
     align-items : flex-start    !important;
     gap         : 4px           !important;
-    padding     : 10px 12px 4px !important;
+    padding     : 10px 12px 0   !important;
     box-sizing  : border-box    !important;
 }
+
+#game_window:has(#map_container) {padding-bottom: 10px !important}
 
 #map_container {
     background          : transparent   !important;
@@ -9245,13 +9247,13 @@ img#running_mate_pic {
     align-items     : center        !important;
     flex-wrap       : wrap          !important;
     gap             : 10px          !important;
-    padding         : 4px 14px 2px  !important;
+    padding         : 4px 14px 0    !important;
     margin          : 0             !important;
 }
 
 #results_container {
     height      : auto          !important;
-    padding     : 12px 20px 2px !important;
+    padding     : 6px 20px 2px  !important;
     box-sizing  : border-box    !important;
     color       : #ffffff       !important;
 }
@@ -9290,7 +9292,7 @@ img#running_mate_pic {
     font-size       : 1.45em                        !important;
     font-weight     : 700                           !important;
     text-align      : center                        !important;
-    margin          : 4px 0 10px 0                  !important;
+    margin          : 0 0 10px 0                    !important;
     padding         : 0                             !important;
     text-shadow     : 0 1px 3px rgba(0, 0, 0, 0.5)  !important;
 }
@@ -9423,7 +9425,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     width           : 100%              !important;
     float           : none              !important;
     clear           : both              !important;
-    margin          : 10px auto 12px    !important;
+    margin          : 2px auto 10px     !important;
     padding         : 0                 !important;
     box-sizing      : border-box        !important;
 }
@@ -9913,12 +9915,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
     }
 
     if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
-        document._takafujiTooltipBound = true;
+        document._takafujiTooltipBound  = true;
+        let activeTooltipTarget         = null;
 
-        document.addEventListener("mouseover", function (ev) {
-            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
-            if (!target) return;
+        function hideTooltip() {
+            activeTooltipTarget = null;
 
+            const box = document.getElementById("takafuji_floating_tooltip");
+            if (box) box.style.display = "none";
+        }
+
+        function showTooltipFor(target) {
             let text = target.getAttribute("data-tip");
 
             if (!text && target.classList.contains("tooltip")) {
@@ -9927,8 +9934,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             const box = getTooltipPortal();
-            if (!text || !box) return;
 
+            if (!text || !box) {
+                hideTooltip();
+                return;
+            }
+
+            activeTooltipTarget = target;
             box.textContent     = text;
             box.style.display   = "block";
 
@@ -9943,15 +9955,44 @@ table.takafuji-styled-table .takafuji-table-swatch {
             left            = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
             box.style.top   = Math.round(top)   + "px";
             box.style.left  = Math.round(left)  + "px";
+        }
+
+        document.addEventListener("mouseover", function (ev) {
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
+
+            if (!target) {
+                if (activeTooltipTarget) hideTooltip();
+                return;
+            }
+
+            if (target !== activeTooltipTarget) showTooltipFor(target);
         });
+
+        document.addEventListener("pointermove", function (ev) {
+            if (!activeTooltipTarget) return;
+
+            if (!activeTooltipTarget.isConnected) {
+                hideTooltip();
+                return;
+            }
+
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
+            if (!target) hideTooltip();
+        }, {passive: true});
 
         document.addEventListener("mouseout", function (ev) {
-            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
-            if (!target) return;
+            if (!activeTooltipTarget) return;
 
-            const box = document.getElementById("takafuji_floating_tooltip");
-            if (box) box.style.display = "none";
+            const next = ev.relatedTarget && ev.relatedTarget.closest ? ev.relatedTarget.closest(".mytooltip, .tooltip") : null;
+            if (!next) hideTooltip();
         });
+
+        document.addEventListener("pointerdown",    hideTooltip, true);
+        document.addEventListener("click",          hideTooltip, true);
+        document.addEventListener("scroll",         hideTooltip, true);
+        window.addEventListener("blur",             hideTooltip);
+
+        if (document.documentElement) document.documentElement.addEventListener("mouseleave", hideTooltip);
     }
 
     function getContrastTextColor(color) {
