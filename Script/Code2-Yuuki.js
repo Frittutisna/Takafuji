@@ -15878,7 +15878,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (b.style.display === "none") return false;
 
             const t = (b.textContent || "").trim();
-            return /^(Go to Final Results|Go back to questions|Skip|Next)$/i.test(t) || b.id === "final_result_button" || b.id === "overlay_result_button";
+            return /^(Go to Final Results|Go back to questions|Skip)$/i.test(t) || b.id === "final_result_button" || b.id === "overlay_result_button";
         });
     }
 
