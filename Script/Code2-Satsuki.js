@@ -5292,7 +5292,7 @@ tooltipList = [
     },
     {
         "searchString": "Student Council",
-        "explanationText": "The highest governing administrative body representing north of 6,000 students within Takafuji. Composed of executive officers and led by the Student Council President, the council holds absolute authority over budget distribution, club permits, welfare allocations, and campus regulations. Securing the Council Presidency is the ultimate prize of the election, granting its holder the power to either enforce strict austerity or fundamentally rewrite the school's policies."
+        "explanationText": "The highest governing body representing north of 6,000 students within Takafuji. Composed of executive officers and led by the Student Council President, the council holds absolute authority over budget distribution, club permits, welfare allocations, and campus regulations. Securing the Council Presidency is the ultimate prize of the election, granting its holder the power to either enforce strict austerity or fundamentally rewrite the school's policies."
     },
     {
         "searchString": "Oojima Roll",
