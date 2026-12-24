@@ -5309,7 +5309,7 @@ function formatYuukiEndingHtml(code) {
             B2: [["Chisato smiles as she begins packing up the leftover flyers.", "Mifuyu offers a quiet smile as she begins packing up the leftover flyers—leaving you to wonder if you can still make things right with Chisato."]],
             B3: [["Chisato sits quietly at her desk, straightening a stack of leftover flyers in the dim clubroom.", "You sit quietly beside the empty desk Chisato left behind, straightening a stack of leftover flyers in the dim clubroom."]],
             C1: [
-                ["Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, and the rest of the team cheer themselves hoarse.", "Mifuyu, Non-chan, and the rest of the team cheer themselves hoarse—though the empty seat Chisato left behind lends a quiet ache to the celebration."],
+                ["Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro—nearly tackling you in a celebratory hug—and the rest of the team cheer themselves hoarse.", "Mifuyu, Non-chan, Oboro, and the rest of the team cheer themselves hoarse—though the empty seat Chisato left behind lends a quiet ache to the celebration."],
                 ["yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile—you know your term starts with a completely clean slate.", "yet as you hold the presidential seal, you know your term starts with a clean slate—and a bridge with Chisato you still hope to mend."]
             ],
             C2: [["Chisato steps beside you, wiping her eyes with a warm, proud smile.", "Mifuyu steps beside you with a quiet, proud smile, even as Chisato's absence lingers over the room."]],
@@ -5680,10 +5680,6 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q19C" && takafujiState.ayamePassed) promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
 
-    if (qid === "Q31BCD" && takafujiState.Route === "C" && ch.index === 3) {
-        previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos's exclusive campus contract.";
-    }
-
     if (qid === "Q35" && takafujiState.Route === "E") {
         promptText = promptText.replace(
             "You need to deploy your own team to make sure your performance gets fair play. How do you coordinate your surrogates?",
@@ -5762,6 +5758,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("rather than blowing up the partnership", "rather than picking a fight with Security");
                 if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("losing Security's backing leaves your team", "cutting off Security's informal channel leaves your team");
             }
+        }
+
+        if (qid === "Q31BCD" && (takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
+            previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos' exclusive campus contract.";
+            previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget");
         }
 
         if (qid === "Q35" && takafujiState.Route === "E" && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");

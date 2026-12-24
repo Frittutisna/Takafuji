@@ -17,7 +17,7 @@ Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and larg
 she's a fierce defender of "the Treasury way," in the most traditional meaning of the term.
 
 Asougi:
-Takafuji’s primary student-run news, media, and broadcasting network.
+Takafuji's primary student-run news, media, and broadcasting network.
 Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus.
 While officially neutral, its reporters frequently weaponize loaded interview questions, conduct rapid-fire gotcha profiles, and dictate narratives.
 
@@ -32,13 +32,13 @@ Together, they control campus policy, club allocations, policing, and logistics.
 Their entrenched oligopoly—and heavy campaign subsidies—make running a successful Independent ticket against their political machine an almost impossible feat.
 
 Chisato:
-Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket.
+Sumiyoshi Chisato is Candidate Oojima's devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket.
 She always seems to have a chocolate bar on her person, yet few ever see her eating one.
 Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign.
 While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.
 
 Club Reform Plan:
-The flagship policy proposal of Head Treasurer Shinonome Satsuki’s presidential manifesto.
+The flagship policy proposal of Head Treasurer Shinonome Satsuki's presidential manifesto.
 Driven by strict data-oriented austerity, the plan enforces rigorous financial audits to defund or outright dissolve non-performing, bloated, or unproductive student organizations.
 While praised by fiscal conservatives and high-achieving sports teams, it places smaller hobby clubs—most notably the CRC—top-line on the administrative chopping block.
 
@@ -52,11 +52,11 @@ CRC:
 A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket.
 Despite being Takafuji's premier snack club, chocolate is strictly banned from the clubroom.
 Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Rolls),
-the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment.
-Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run.
+the club is thrust into the center of campus politics when Satsuki's Club Reform Plan marks it for immediate disbandment.
+Saving the CRC's budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run.
 
 Dokkei256:
-Takafuji’s second-tier newspaper, more commonly read by policy wonks.
+Takafuji's second-tier newspaper, more commonly read by policy wonks.
 Known for their dry, by-the-numbers reporting, they shun Asougi's bombastic reporting for a calmer outlook.
 
 Election Committee:
@@ -171,7 +171,7 @@ No candidate has won the Primary outright since 1994.
 
 Reiji:
 Saga Reiji is the President of the Garage Kit Club, a key leader in Yuuki's Supporters' Association, as well as Yuuki's classmate.
-Since his club is also high on Satsuki’s chopping block, he's eager to help Yuuki's campaign.
+Since his club is also high on Satsuki's chopping block, he's eager to help Yuuki's campaign.
 
 Runoff:
 The second round of the Student Council Presidential Election, contested exclusively between candidates who cleared the 10% Primary threshold.
@@ -192,7 +192,7 @@ the fallout severely damaged student trust, deepened tensions around FinAid, and
 directly altering the political landscape of the election.
 
 Security:
-One of Takafuji’s Big Three, responsible for campus policing, administrative surveillance, and enforcing school order.
+One of Takafuji's Big Three, responsible for campus policing, administrative surveillance, and enforcing school order.
 Led by Mouri Yakumo following the fallout of the Oosawa Scandal, the department possesses extensive backend logistics and intelligence networks.
 While unable to publicly field a candidate under its own banner due to said scandal,
 Security remains a formidable power broker whose institutional reach and quiet backing are heavily coveted on the campaign trail.
@@ -240,5 +240,5 @@ Despite their eyebrow-raising name, they are a staple fixture of late-night stra
 Yuuki:
 Oojima Yuuki is the protagonist and Independent candidate for Student Council President, running under the CRC banner.
 Originally an ordinary student who simply wanted to enjoy snacks with his friends, Yuuki is thrust into the political spotlight when Satsuki's Club Reform Plan threatens to disband his club.
-Driven by a desire to protect his friends' home, Yuuki’s grassroots run evolves into a major political force that challenges the long-standing oligopoly of Takafuji’s established political machines.
+Driven by a desire to protect his friends' home, Yuuki's grassroots run evolves into a major political force that challenges the long-standing oligopoly of Takafuji's established political machines.
 Within his club, he's also known for making delicious Oojima Rolls, a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits.

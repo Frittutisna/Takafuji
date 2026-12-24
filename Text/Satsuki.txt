@@ -2,8 +2,8 @@ Q01. [Survey] You're walking through the cavernous campus halls when you're corn
 She thrusts a clipboard into your face, eager to get your thoughts for her latest campus profile.
 She demands to know when—and if—you will officially announce your candidacy for Student Council President.
 How do you respond to her line of questioning?
-[ ] I'm running. The Treasury’s record speaks for itself, and I intend to bring that same fiscal discipline to the Presidency
-(The reporter’s eyes widen as she hurries to scribble down your statement.
+[ ] I'm running. The Treasury's record speaks for itself, and I intend to bring that same fiscal discipline to the Presidency
+(The reporter's eyes widen as she hurries to scribble down your statement.
 Getting an early confirmation from the front-runner is a major scoop for her column.
 Your early declaration puts you ahead of the narrative and gives your numbers a solid lift, though it also gives rival camps more time to prepare their attacks)
 {Poll += 2, Poise += 1, Econ += 1, Optics += 1}
@@ -20,10 +20,10 @@ though coming off aloof costs you a bit of goodwill with casual voters)
 {Poll -= 1, Optics += 2, Gov += 1}
 
 Q02. [Survey] The reporter refuses to let you walk away without addressing the elephant in the room: President Mouri and the Oosawa Scandal.
-Oosawa’s testimony directly implicated the President, yet Mouri insists on waiting his term out despite stalling on his promised structural reforms.
-Given your close position within the administration as Head Treasurer, how do you frame Mouri’s complicated legacy?
+Oosawa's testimony directly implicated the President, yet Mouri insists on waiting his term out despite stalling on his promised structural reforms.
+Given your close position within the administration as Head Treasurer, how do you frame Mouri's complicated legacy?
 [ ] The Oosawa Scandal damaged trust in this academy. I believe he should step down immediately
-(The reporter’s pen flies across her clipboard as she catches the quote.
+(The reporter's pen flies across her clipboard as she catches the quote.
 Coming from the Head Treasurer, a public call for the President's resignation is a genuine shockwave for campus politics.
 You cleanly separate yourself from Mouri's stalled term and pick up strong support from voters looking for accountability,
 though Security loyalists won't forget you breaking ranks)
@@ -85,7 +85,7 @@ While your advisors press for various angles, the final decision rests entirely 
 What will be the primary focus of your manifesto?
 [ ] Club Reform Plan: Rigorous, data-driven financial audit to defund or dissolve unproductive student groups
 (Ami nods in firm agreement.
-Targeting inefficient clubs directly addresses Takafuji’s budget pressures and energizes your Treasury staff, who have been waiting for a decisive push.
+Targeting inefficient clubs directly addresses Takafuji's budget pressures and energizes your Treasury staff, who have been waiting for a decisive push.
 However, putting small hobby clubs on the chopping block immediately sparks pushback across campus, costing you a bit of general support out of the gate)
 {Clubs += 4, Econ += 2, Staff += 3, Poll -= 1}
 [ ] Fiscal Modernization: Streamline administrative overhead to guarantee long-term financial stability across all departments
@@ -122,7 +122,7 @@ Q07. [Primary] Election chatter is rampant in your class, but up to this point, 
 During morning homeroom, your teacher pauses the lesson and gives you the floor to formally present your candidacy and outline your platform to your classmates.
 This is a prime opportunity to lock down your home turf before Primary voting officially opens.
 How do you address your classmates?
-[ ] Deliver a structured breakdown of the Treasury’s economic model, outlining how fiscal discipline safeguards the school's long-term future
+[ ] Deliver a structured breakdown of the Treasury's economic model, outlining how fiscal discipline safeguards the school's long-term future
 (You deliver the presentation with crisp authority, laying out exact figures and budget projections.
 While the technical depth leaves some students glazing over, your competence makes a clear impression on policy-minded classmates.
 It reinforces your serious image and builds your confidence, though the boardroom tone doesn't expand your broader polling margin)
@@ -238,7 +238,7 @@ The moment the hallway is clear, you tell him to leave and warn him never to rep
 This is a strictly pragmatic, low-risk call: you keep your composure intact and avoid getting dragged into a messy scandal right after Primary Day)
 {Yuuki += 1, Poise += 1}
 
-Q11-1. [Hazuki] With Oojima’s sudden withdrawal following the late-night scandal,
+Q11-1. [Hazuki] With Oojima's sudden withdrawal following the late-night scandal,
 the Runoff is now a direct matchup between you and Moheiji.
 However, his exit has also left a volatile bloc of disaffected, anti-establishment, and Independent voters without a candidate.
 Moheiji is already working the crowd with his usual folksy charm and generous promises.
@@ -249,14 +249,14 @@ Replacing fear with clear rules reassures moderate Independents who just wanted 
 A few hardliners on your staff grumble at the softer tone, but the tradeoff clearly works in your favor)
 {Clubs -= 2, Optics -= 1, Staff -= 1, Poll += 2}
 [ ] Challenge Tatsumi's pitch directly, warning Independent voters that General Affairs' generous promises don't add up on paper
-(You turn your speech into a sharp, itemized critique of Tatsumi’s spending promises, calmly dismantling his numbers line by line.
+(You turn your speech into a sharp, itemized critique of Tatsumi's spending promises, calmly dismantling his numbers line by line.
 You remind the crowd that charm and freebies don't balance a school budget.
 The analytical pushback dents Moheiji's momentum with policy-minded fence-sitters, even if some ex-Oojima voters remain hesitant to fully embrace your platform)
 {Econ += 2, Gov += 1, MoheijiPoll -= 2, Poise += 1}
 [ ] Double down on fiscal discipline, refuse to soften my platform, and make it clear that stability requires hard choices
 (You deliver an uncompromising address, offering zero concessions to win over displaced voters.
 You make it plain that the Presidency runs on numbers and results, not crowd-pleasing compromises.
-Your traditionalist base respects your consistency, but the rigid delivery alienates disaffected Independents—sending them straight into Tatsumi’s welcoming arms)
+Your traditionalist base respects your consistency, but the rigid delivery alienates disaffected Independents—sending them straight into Tatsumi's welcoming arms)
 {Clubs += 2, Econ += 2, Gov += 2, Poll -= 1, MoheijiPoll += 2}
 
 Q12. [Town Hall] The debate stage is set for the Town Hall-style event in the Main Hall.
@@ -304,7 +304,7 @@ Kirsche from KitsuNews steps up to the microphone, grinning smugly:
 What do you have to say on the matter?"
 [ ] I don't allocate Treasury time or attention to unverified tabloid theories. Next question
 (You shut the question down with a cool, even tone without even glancing up from your notes.
-Kirsche’s smirk vanishes as she is forced to step back, completely denied the spectacle she wanted.
+Kirsche's smirk vanishes as she is forced to step back, completely denied the spectacle she wanted.
 Your composure and refusal to entertain nonsense earn quiet nods from serious voters, lifting your polling)
 {Optics += 2, Poise += 2, Poll += 1}
 [ ] President Mouri's record should be judged on his stalled reforms—not his birth registry. I'd rather keep this debate focused on real accountability
@@ -427,7 +427,7 @@ Faced with a shared target, the two briefly team up to poke at your Club Reform 
 Even so, holding the high ground on the budget gives your campaign a slight net lift)
 {Econ += 2, Clubs += 2, Poll += 1}
 [ ] Between leaning on FinAid labor and using welfare as a talking point, how can either of you talk about student dignity?
-(You try to draw a line between Tatsumi’s work programs and Oojima’s campaign rhetoric.
+(You try to draw a line between Tatsumi's work programs and Oojima's campaign rhetoric.
 While the point has substance, the tight debate clock forces you to cram a complex argument into a short soundbite.
 The crowd finds the double comparison a bit tangled, costing you a touch of momentum without moving the polls)
 {FinAid -= 1, Poise -= 1}
@@ -485,10 +485,10 @@ It highlights the friction inside your own team and makes you look dismissive, c
 {Optics += 3, Poise -= 2, Poll -= 4, Staff -= 2}
 
 Q19. [Debate] The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room.
-Moheiji’s affable PR reps and Yuuki's passionate club surrogates are already working the reporters to shape tomorrow's headlines.
+Moheiji's affable PR reps and Yuuki's passionate club surrogates are already working the reporters to shape tomorrow's headlines.
 As the Head Treasurer and front-runner, you need to coordinate your team to make sure your debate performance defines the coverage.
 How do you deploy your campaign surrogates?
-[ ] Send senior Treasury advisors to press our fiscal figures and highlight the holes in Moheiji’s budget math
+[ ] Send senior Treasury advisors to press our fiscal figures and highlight the holes in Moheiji's budget math
 (Your team heads into the Annex Hall armed with tidy binders of audited numbers.
 They calmly pick apart General Affairs' talking points, showing reporters that Moheiji's generous promises don't add up on paper.
 Your staff comes away energized, your polling rises, and Moheiji takes a clear hit in the next day's coverage)

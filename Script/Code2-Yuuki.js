@@ -3017,7 +3017,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1033,
         "fields": {
             "priority": 32,
-            "description": "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the metro station to hand out Yaoi Sticks. However, someone beat him to the punch—a FinAid worker handing out flyers for Satsuki’s campaign. A quick check of the class schedule reveals the student skipped class to reserve the spot; a clear violation of election bylaws. How do you handle this dispute?",
+            "description": "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the metro station to hand out Yaoi Sticks. However, someone beat him to the punch—a FinAid worker handing out flyers for Satsuki's campaign. A quick check of the class schedule reveals the student skipped class to reserve the spot; a clear violation of election bylaws. How do you handle this dispute?",
             "likelihood": 1.0
         }
     },
@@ -3506,7 +3506,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10047,
         "fields": {
             "question": 1016,
-            "description": "Try to recite Mifuyu’s original draft off the top of my head",
+            "description": "Try to recite Mifuyu's original draft off the top of my head",
             "_takafujiChoiceIndex": 1
         }
     },
@@ -4320,7 +4320,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10015,
             "candidate": 1001,
-            "answer_feedback": "This is a naive approach. Satsuki’s reform isn't a casual suggestion—it's a systematic push to cut low-output clubs. Trying to negotiate with her spreadsheets won't save the CRC, and your clubmates look frustrated that you aren't taking the threat seriously"
+            "answer_feedback": "This is a naive approach. Satsuki's reform isn't a casual suggestion—it's a systematic push to cut low-output clubs. Trying to negotiate with her spreadsheets won't save the CRC, and your clubmates look frustrated that you aren't taking the threat seriously"
         }
     },
     {
@@ -4374,7 +4374,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10021,
             "candidate": 1001,
-            "answer_feedback": "Images of Isara’s daily struggles flash through your mind. This is a principled stance that will resonate deeply with FinAid students, though some CRC members worry it pulls focus away from saving the club. Before anyone can debate the risk, a firm knock at the door silences the room"
+            "answer_feedback": "Images of Isara's daily struggles flash through your mind. This is a principled stance that will resonate deeply with FinAid students, though some CRC members worry it pulls focus away from saving the club. Before anyone can debate the risk, a firm knock at the door silences the room"
         }
     },
     {
@@ -4599,7 +4599,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10046,
             "candidate": 1001,
-            "answer_feedback": "Mouri quietly signs off on an allocation from Security’s discretionary budget. Overnight, 50,000 yen worth of printing supplies and campaign gear lands at your HQ, lifting your polling and wiping out your money worries. Of course, Mouri never gives anything for free—you are now firmly inside Security's orbit"
+            "answer_feedback": "Mouri quietly signs off on an allocation from Security's discretionary budget. Overnight, 50,000 yen worth of printing supplies and campaign gear lands at your HQ, lifting your polling and wiping out your money worries. Of course, Mouri never gives anything for free—you are now firmly inside Security's orbit"
         }
     },
     {
@@ -4779,7 +4779,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10066,
             "candidate": 1001,
-            "answer_feedback": "You help her all the way up the corridor and get her safely inside her room. As you step back into the hall, the elevator chimes open—and several girls spot you outside a female teacher's door at 2AM. Shouts erupt, setting off a frantic chase through the dorms as you dodge monitors. Running out of options, you slip through the first unlocked door you find—only to realize, as the latch clicks shut, that you've just barged into Satsuki’s room"
+            "answer_feedback": "You help her all the way up the corridor and get her safely inside her room. As you step back into the hall, the elevator chimes open—and several girls spot you outside a female teacher's door at 2AM. Shouts erupt, setting off a frantic chase through the dorms as you dodge monitors. Running out of options, you slip through the first unlocked door you find—only to realize, as the latch clicks shut, that you've just barged into Satsuki's room"
         }
     },
     {
@@ -4797,7 +4797,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10068,
             "candidate": 1001,
-            "answer_feedback": "This is a sturdy, principled slogan aimed at voters tired of Satsuki’s rigid spreadsheets and Moheiji’s slick backroom favors. It feels a touch formal for smaller clubs, but it gives your campaign a grown-up polish and lifts your polling modestly"
+            "answer_feedback": "This is a sturdy, principled slogan aimed at voters tired of Satsuki's rigid spreadsheets and Moheiji's slick backroom favors. It feels a touch formal for smaller clubs, but it gives your campaign a grown-up polish and lifts your polling modestly"
         }
     },
     {
@@ -6814,7 +6814,7 @@ tooltipList = [
     },
     {
         "searchString": "Club Reform Plan",
-        "explanationText": "The flagship policy proposal of Head Treasurer Shinonome Satsuki’s presidential manifesto. Driven by strict data-oriented austerity, the plan enforces rigorous financial audits to defund or outright dissolve non-performing, bloated, or unproductive student organizations. While praised by fiscal conservatives and high-achieving sports teams, it places smaller hobby clubs—most notably the CRC—top-line on the administrative chopping block."
+        "explanationText": "The flagship policy proposal of Head Treasurer Shinonome Satsuki's presidential manifesto. Driven by strict data-oriented austerity, the plan enforces rigorous financial audits to defund or outright dissolve non-performing, bloated, or unproductive student organizations. While praised by fiscal conservatives and high-achieving sports teams, it places smaller hobby clubs—most notably the CRC—top-line on the administrative chopping block."
     },
     {
         "searchString": "General Affairs",
@@ -6838,7 +6838,7 @@ tooltipList = [
     },
     {
         "searchString": "Dokkei256",
-        "explanationText": "Takafuji’s second-tier newspaper, more commonly read by policy wonks. Known for their dry, by-the-numbers reporting, they shun Asougi's bombastic reporting for a calmer outlook."
+        "explanationText": "Takafuji's second-tier newspaper, more commonly read by policy wonks. Known for their dry, by-the-numbers reporting, they shun Asougi's bombastic reporting for a calmer outlook."
     },
     {
         "searchString": "KitsuNews",
@@ -6867,7 +6867,7 @@ tooltipList = [
     },
     {
         "searchString": "Security",
-        "explanationText": "One of Takafuji’s Big Three, responsible for campus policing, administrative surveillance, and enforcing school order. Led by Mouri Yakumo following the fallout of the Oosawa Scandal, the department possesses extensive backend logistics and intelligence networks. While unable to publicly field a candidate under its own banner due to said scandal, Security remains a formidable power broker whose institutional reach and quiet backing are heavily coveted on the campaign trail."
+        "explanationText": "One of Takafuji's Big Three, responsible for campus policing, administrative surveillance, and enforcing school order. Led by Mouri Yakumo following the fallout of the Oosawa Scandal, the department possesses extensive backend logistics and intelligence networks. While unable to publicly field a candidate under its own banner due to said scandal, Security remains a formidable power broker whose institutional reach and quiet backing are heavily coveted on the campaign trail."
     },
     {
         "searchString": "Takafuji",
@@ -6883,7 +6883,7 @@ tooltipList = [
     },
     {
         "searchString": "Chisato",
-        "explanationText": "Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket. She always seems to have a chocolate bar on her person, yet few ever see her eating one. Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign. While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.",
+        "explanationText": "Sumiyoshi Chisato is Candidate Oojima's devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket. She always seems to have a chocolate bar on her person, yet few ever see her eating one. Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign. While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Chisato.webp"
     },
     {
@@ -6928,7 +6928,7 @@ tooltipList = [
     },
     {
         "searchString": "Asougi",
-        "explanationText": "Takafuji’s primary student-run news, media, and broadcasting network. Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus. While officially neutral, its reporters frequently weaponize loaded interview questions, conduct rapid-fire gotcha profiles, and dictate narratives."
+        "explanationText": "Takafuji's primary student-run news, media, and broadcasting network. Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus. While officially neutral, its reporters frequently weaponize loaded interview questions, conduct rapid-fire gotcha profiles, and dictate narratives."
     },
     {
         "searchString": "FinAid",
@@ -6978,7 +6978,7 @@ tooltipList = [
     },
     {
         "searchString": "Reiji",
-        "explanationText": "Saga Reiji is the President of the Garage Kit Club, a key leader in Yuuki's Supporters' Association, as well as Yuuki's classmate. Since his club is also high on Satsuki’s chopping block, he's eager to help Yuuki's campaign.",
+        "explanationText": "Saga Reiji is the President of the Garage Kit Club, a key leader in Yuuki's Supporters' Association, as well as Yuuki's classmate. Since his club is also high on Satsuki's chopping block, he's eager to help Yuuki's campaign.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
     },
     {
@@ -6987,7 +6987,7 @@ tooltipList = [
     },
     {
         "searchString": "Yuuki",
-        "explanationText": "Oojima Yuuki is the protagonist and Independent candidate for Student Council President, running under the CRC banner. Originally an ordinary student who simply wanted to enjoy snacks with his friends, Yuuki is thrust into the political spotlight when Satsuki's Club Reform Plan threatens to disband his club. Driven by a desire to protect his friends' home, Yuuki’s grassroots run evolves into a major political force that challenges the long-standing oligopoly of Takafuji’s established political machines. Within his club, he's also known for making delicious Oojima Rolls, a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits.",
+        "explanationText": "Oojima Yuuki is the protagonist and Independent candidate for Student Council President, running under the CRC banner. Originally an ordinary student who simply wanted to enjoy snacks with his friends, Yuuki is thrust into the political spotlight when Satsuki's Club Reform Plan threatens to disband his club. Driven by a desire to protect his friends' home, Yuuki's grassroots run evolves into a major political force that challenges the long-standing oligopoly of Takafuji's established political machines. Within his club, he's also known for making delicious Oojima Rolls, a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp"
     },
     {
@@ -6996,7 +6996,7 @@ tooltipList = [
     },
     {
         "searchString": "CRC",
-        "explanationText": "A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket. Despite being Takafuji's premier snack club, chocolate is strictly banned from the clubroom. Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Rolls), the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment. Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run."
+        "explanationText": "A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket. Despite being Takafuji's premier snack club, chocolate is strictly banned from the clubroom. Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Rolls), the club is thrust into the center of campus politics when Satsuki's Club Reform Plan marks it for immediate disbandment. Saving the CRC's budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run."
     },
     {
         "searchString": "Kii",
@@ -7418,7 +7418,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "This is a naive approach. Satsuki’s reform isn't a casual suggestion—it's a systematic push to cut low-output clubs. Trying to negotiate with her spreadsheets won't save the CRC, and your clubmates look frustrated that you aren't taking the threat seriously"
+                        "feedback": "This is a naive approach. Satsuki's reform isn't a casual suggestion—it's a systematic push to cut low-output clubs. Trying to negotiate with her spreadsheets won't save the CRC, and your clubmates look frustrated that you aren't taking the threat seriously"
                     }
                 ]
             }
@@ -7615,7 +7615,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Images of Isara’s daily struggles flash through your mind. This is a principled stance that will resonate deeply with FinAid students, though some CRC members worry it pulls focus away from saving the club. Before anyone can debate the risk, a firm knock at the door silences the room"
+                        "feedback": "Images of Isara's daily struggles flash through your mind. This is a principled stance that will resonate deeply with FinAid students, though some CRC members worry it pulls focus away from saving the club. Before anyone can debate the risk, a firm knock at the door silences the room"
                     }
                 ]
             }
@@ -8183,7 +8183,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "With Mouri politely shown the door, the reality of running a true Independent campaign hits immediately. Entering the Primary ballot is easy enough—alongside at least a hundred other optimistic nobodies whose posters crowd the courtyard walls. The real problem is visibility: without Security’s bulletin slots or equipment, your face is buried in a sea of joke candidates. How do you carve out an actual presence before the Primary vote?"
+        "prompt": "With Mouri politely shown the door, the reality of running a true Independent campaign hits immediately. Entering the Primary ballot is easy enough—alongside at least a hundred other optimistic nobodies whose posters crowd the courtyard walls. The real problem is visibility: without Security's bulletin slots or equipment, your face is buried in a sea of joke candidates. How do you carve out an actual presence before the Primary vote?"
     },
     "Q10A": {
         "id": "Q10A",
@@ -8796,7 +8796,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Quietly shift a chunk of the funds into the CRC’s general club budget for supplies and snacks",
+                "text": "Quietly shift a chunk of the funds into the CRC's general club budget for supplies and snacks",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8946,7 +8946,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Mouri quietly signs off on an allocation from Security’s discretionary budget. Overnight, 50,000 yen worth of printing supplies and campaign gear lands at your HQ, lifting your polling and wiping out your money worries. Of course, Mouri never gives anything for free—you are now firmly inside Security's orbit"
+                        "feedback": "Mouri quietly signs off on an allocation from Security's discretionary budget. Overnight, 50,000 yen worth of printing supplies and campaign gear lands at your HQ, lifting your polling and wiping out your money worries. Of course, Mouri never gives anything for free—you are now firmly inside Security's orbit"
                     },
                     {
                         "cond": "[Mouri < 1]",
@@ -8981,7 +8981,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Try to recite Mifuyu’s original draft off the top of my head",
+                "text": "Try to recite Mifuyu's original draft off the top of my head",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9216,7 +9216,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "8PM passes in heavy silence. Unlike the major campaign HQs where news crews are crammed wall-to-wall, no broadcast teams come knocking on the CRC’s door. Without the buzz to draw Asougi’s live cameras, your campaign is left completely out of the spotlight. In the small, quiet room, the weight of a near-certain Primary defeat hangs in the air. How do you spend these final hours before the official Primary tally drops?"
+        "prompt": "8PM passes in heavy silence. Unlike the major campaign HQs where news crews are crammed wall-to-wall, no broadcast teams come knocking on the CRC's door. Without the buzz to draw Asougi's live cameras, your campaign is left completely out of the spotlight. In the small, quiet room, the weight of a near-certain Primary defeat hangs in the air. How do you spend these final hours before the official Primary tally drops?"
     },
     "Q17": {
         "id": "Q17",
@@ -9968,7 +9968,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You help her all the way up the corridor and get her safely inside her room. As you step back into the hall, the elevator chimes open—and several girls spot you outside a female teacher's door at 2AM. Shouts erupt, setting off a frantic chase through the dorms as you dodge monitors. Running out of options, you slip through the first unlocked door you find—only to realize, as the latch clicks shut, that you've just barged into Satsuki’s room"
+                        "feedback": "You help her all the way up the corridor and get her safely inside her room. As you step back into the hall, the elevator chimes open—and several girls spot you outside a female teacher's door at 2AM. Shouts erupt, setting off a frantic chase through the dorms as you dodge monitors. Running out of options, you slip through the first unlocked door you find—only to realize, as the latch clicks shut, that you've just barged into Satsuki's room"
                     }
                 ]
             }
@@ -10097,7 +10097,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "This is a sturdy, principled slogan aimed at voters tired of Satsuki’s rigid spreadsheets and Moheiji’s slick backroom favors. It feels a touch formal for smaller clubs, but it gives your campaign a grown-up polish and lifts your polling modestly"
+                        "feedback": "This is a sturdy, principled slogan aimed at voters tired of Satsuki's rigid spreadsheets and Moheiji's slick backroom favors. It feels a touch formal for smaller clubs, but it gives your campaign a grown-up polish and lifts your polling modestly"
                     }
                 ]
             },
@@ -11342,7 +11342,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the metro station to hand out Yaoi Sticks. However, someone beat him to the punch—a FinAid worker handing out flyers for Satsuki’s campaign. A quick check of the class schedule reveals the student skipped class to reserve the spot; a clear violation of election bylaws. How do you handle this dispute?"
+        "prompt": "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the metro station to hand out Yaoi Sticks. However, someone beat him to the punch—a FinAid worker handing out flyers for Satsuki's campaign. A quick check of the class schedule reveals the student skipped class to reserve the spot; a clear violation of election bylaws. How do you handle this dispute?"
     },
     "Q33A": {
         "id": "Q33A",
@@ -11620,7 +11620,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You and Chisato take a walk through town to catch your breath. Along the way, you run into the old chapel staff member your mother used to work for. Desperate, he begs the two of you to step in as last-minute replacement models for a mock wedding ceremony. Chisato’s eyes light up with excitement, though as a Presidential candidate, getting spotted with your campaign manager in wedding attire could raise eyebrows. Do you agree to help?"
+        "prompt": "You and Chisato take a walk through town to catch your breath. Along the way, you run into the old chapel staff member your mother used to work for. Desperate, he begs the two of you to step in as last-minute replacement models for a mock wedding ceremony. Chisato's eyes light up with excitement, though as a Presidential candidate, getting spotted with your campaign manager in wedding attire could raise eyebrows. Do you agree to help?"
     },
     "Q33-3BCD": {
         "id": "Q33-3BCD",
@@ -12800,7 +12800,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "High-gloss smear flyers suddenly flood campus. Capitalizing on the tension around your 80% Rule stance, the headlines claim that Chisato’s father—who was friends with the founder of Takos before a bitter falling out— is using his daughter to wage a personal grudge aimed at shutting down Takos, the school's main grocery store. With students panicking over losing their favorite lunch stop, how do you counter this smear?"
+        "prompt": "High-gloss smear flyers suddenly flood campus. Capitalizing on the tension around your 80% Rule stance, the headlines claim that Chisato's father—who was friends with the founder of Takos before a bitter falling out— is using his daughter to wage a personal grudge aimed at shutting down Takos, the school's main grocery store. With students panicking over losing their favorite lunch stop, how do you counter this smear?"
     },
     "Q37E": {
         "id": "Q37E",
@@ -13676,7 +13676,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Election Day arrives. Because you're under Moheiji’s wing (or pretending to be), General Affairs escorts greet you at your door and guide you smoothly toward the Main Hall. Students in the hallway trade lingering looks—some disappointed, some bemused—assuming you've become Moheiji's sidekick. In the wings of the stage, Moheiji flashes you an easy, expectant thumbs-up. Satsuki watches you coolly from across the aisle."
+        "prompt": "Election Day arrives. Because you're under Moheiji's wing (or pretending to be), General Affairs escorts greet you at your door and guide you smoothly toward the Main Hall. Students in the hallway trade lingering looks—some disappointed, some bemused—assuming you've become Moheiji's sidekick. In the wings of the stage, Moheiji flashes you an easy, expectant thumbs-up. Satsuki watches you coolly from across the aisle."
     },
     "Q40ABCD": {
         "id": "Q40ABCD",
@@ -13974,19 +13974,19 @@ const takafujiBank = {
 const takafujiEndings = {
     "A1": {
         "title": "Iron Crown",
-        "html": "<h3>A1: Iron Crown</h3><p>The electronic ticker on the Asougi live broadcast freezes on the final, unlikely numbers before switching to a bright gold victory banner.</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN MAJOR UPSET</p><p>You have pulled off what few thought possible: an Independent ticket has won the Student Council Presidency of Takafuji Academy. In the packed Main Hall, a wave of surprised, enthusiastic applause breaks out. On paper, it looks like a classic underdog story—a small hobby club outlasting both the Treasury's organization and General Affairs' campus network.</p><p>Inside your campaign office, however, the celebration is muted. Mouri steps through the doorway, calm and unhurried, carrying a neat leather binder. He offers a polite, satisfied smile, sets the binder on top of your victory notes, and taps the cover lightly. Inside are pre-drafted committee appointments, budget priorities, and staffing recommendations—all quietly placing Security allies in key advisory posts across the new cabinet.</p><p>\"Congratulations, President Oojima,\" Mouri says evenly, his tone courteous and matter-of-fact. \"You ran a very effective race. Now let's make sure the transition goes smoothly.\" You glance over at Chisato and the rest of the CRC. Nobody is cheering anymore. They can see how much of the agenda is already written. You won the title, you protected the CRC’s budget, and you hold the President's chair—yet every major decision this term will pass through Mouri’s desk first. You saved your club, though the price was letting Security quietly steer your administration from behind the scenes.</p>"
+        "html": "<h3>A1: Iron Crown</h3><p>The electronic ticker on the Asougi live broadcast freezes on the final, unlikely numbers before switching to a bright gold victory banner.</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN MAJOR UPSET</p><p>You have pulled off what few thought possible: an Independent ticket has won the Student Council Presidency of Takafuji Academy. In the packed Main Hall, a wave of surprised, enthusiastic applause breaks out. On paper, it looks like a classic underdog story—a small hobby club outlasting both the Treasury's organization and General Affairs' campus network.</p><p>Inside your campaign office, however, the celebration is muted. Mouri steps through the doorway, calm and unhurried, carrying a neat leather binder. He offers a polite, satisfied smile, sets the binder on top of your victory notes, and taps the cover lightly. Inside are pre-drafted committee appointments, budget priorities, and staffing recommendations—all quietly placing Security allies in key advisory posts across the new cabinet.</p><p>\"Congratulations, President Oojima,\" Mouri says evenly, his tone courteous and matter-of-fact. \"You ran a very effective race. Now let's make sure the transition goes smoothly.\" You glance over at Chisato and the rest of the CRC. Nobody is cheering anymore. They can see how much of the agenda is already written. You won the title, you protected the CRC's budget, and you hold the President's chair—yet every major decision this term will pass through Mouri's desk first. You saved your club, though the price was letting Security quietly steer your administration from behind the scenes.</p>"
     },
     "A2": {
         "title": "Bass Player",
-        "html": "<h3>A2: Bass Player</h3><p>The final tally drops onto the screen: you finish in a solid, respectable 2nd place. To the student body, you ran a surprisingly strong campaign. You forced Satsuki to defend her club audits publicly, pushed student welfare into the spotlight, and put your little snack club on the map. Chisato lets out a quiet sigh of relief—even without the presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.</p><p>The real takeaway arrives ten minutes later in Mouri’s office. Mouri leans back in his chair, glancing over the precinct breakdown with a satisfied nod. He isn't disappointed at all. From Security's perspective, your 2nd-place finish did its job neatly: By drawing club and anti-establishment voters away from Moheiji, you blunted General Affairs' push and kept the campus balance of power right where Mouri wanted it.</p><p>\"Not a victory on paper, perhaps, yet a very tidy result,\" Mouri remarks, sliding a committee appointment form across the desk. In recognition of your cooperation, he offers you the Vice-Chair seat on the Student Oversight Committee. You didn't win the Presidency, and your club's budget is safe—yet as you head back to the CRC room, you can't shake the feeling that you spent the whole race playing backup for Security's agenda.</p>"
+        "html": "<h3>A2: Bass Player</h3><p>The final tally drops onto the screen: you finish in a solid, respectable 2nd place. To the student body, you ran a surprisingly strong campaign. You forced Satsuki to defend her club audits publicly, pushed student welfare into the spotlight, and put your little snack club on the map. Chisato lets out a quiet sigh of relief—even without the presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.</p><p>The real takeaway arrives ten minutes later in Mouri's office. Mouri leans back in his chair, glancing over the precinct breakdown with a satisfied nod. He isn't disappointed at all. From Security's perspective, your 2nd-place finish did its job neatly: By drawing club and anti-establishment voters away from Moheiji, you blunted General Affairs' push and kept the campus balance of power right where Mouri wanted it.</p><p>\"Not a victory on paper, perhaps, yet a very tidy result,\" Mouri remarks, sliding a committee appointment form across the desk. In recognition of your cooperation, he offers you the Vice-Chair seat on the Student Oversight Committee. You didn't win the Presidency, and your club's budget is safe—yet as you head back to the CRC room, you can't shake the feeling that you spent the whole race playing backup for Security's agenda.</p>"
     },
     "A3": {
         "title": "Empty Boxes",
-        "html": "<h3>A3: Empty Boxes</h3><p>The Asougi anchor reads the final numbers with a mild, sympathetic shrug: your campaign finishes in a distant 3rd place. The stiff, top-down canvassing, the obvious Security presence around your booth, and your heavy reliance on Mouri’s team undercut your outsider appeal. Students saw through the arrangement quickly, treating your ticket less like a grassroots club run and more like Security's stand-in. When ballots were cast, undecided voters stayed away.</p><p>Before the post-election panel even wraps up, the partnership winds down with brisk efficiency. Security aides arrive at the CRC room to pack up the borrowed monitors, unused flyers, and printing gear they had lent you. Mouri doesn't stop by in person; instead, a brief, polite memo thanks you for your efforts and closes out the arrangement.</p><p>Without Mouri's backing or a strong voter mandate to fall back on, the CRC's future is left exposed to the incoming administration. Chisato sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment. You gave up your independence and strained your friends' trust for institutional backing—and once the numbers came up short, the partnership ended as cleanly as it began.</p>"
+        "html": "<h3>A3: Empty Boxes</h3><p>The Asougi anchor reads the final numbers with a mild, sympathetic shrug: your campaign finishes in a distant 3rd place. The stiff, top-down canvassing, the obvious Security presence around your booth, and your heavy reliance on Mouri's team undercut your outsider appeal. Students saw through the arrangement quickly, treating your ticket less like a grassroots club run and more like Security's stand-in. When ballots were cast, undecided voters stayed away.</p><p>Before the post-election panel even wraps up, the partnership winds down with brisk efficiency. Security aides arrive at the CRC room to pack up the borrowed monitors, unused flyers, and printing gear they had lent you. Mouri doesn't stop by in person; instead, a brief, polite memo thanks you for your efforts and closes out the arrangement.</p><p>Without Mouri's backing or a strong voter mandate to fall back on, the CRC's future is left exposed to the incoming administration. Chisato sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment. You gave up your independence and strained your friends' trust for institutional backing—and once the numbers came up short, the partnership ended as cleanly as it began.</p>"
     },
     "B1": {
         "title": "Grand Bargain",
-        "html": "<h3>B1: Grand Bargain</h3><p>The Asougi broadcast ticker freezes, flashing your name in bold gold letters at the top of the final Runoff tally. A loud cheer breaks the quiet of the CRC room. Chisato throws her arms around you, laughing through tears, while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk. Oboro brings out the celebratory Yaoi Sticks that he's been stashing in the clubroom corner. Against long odds, an Independent ticket—built on grassroots footwork, steady nerves, and a careful alliance—has won the Student Council Presidency of Takafuji Academy. You threaded a narrow needle: you used Security’s logistical help to survive the Primary without handing over the wheel, and you challenged Satsuki’s rigid cuts without promising numbers you couldn't defend.</p><p>Once the first wave of celebration settles, a polite knock sounds at the door. Mouri steps in alone, wearing an amused, genuinely respectful smile. He isn't carrying a binder of pre-written orders or trying to dictate your cabinet. Instead, he offers a brief, formal nod of acknowledgment. \"Well played, President Oojima,\" Mouri says dryly. \"You took our support when you needed it and kept enough distance to win on your own terms. That's not easy to pull off.\"</p><p>You step out onto the Student Council balcony, looking over the lively courtyard below. The CRC is safe, FinAid students have a real voice in the upcoming term, and Satsuki’s Club Reform Plan is shelved. Governing won't be simple—balancing institutional stability with your supporters' expectations will take constant work— yet as Chisato hands you the presidential seal—and quietly presses half of a chocolate bar into your palm with a shy, tearful smile—you know the decisions ahead are truly yours to make.</p>"
+        "html": "<h3>B1: Grand Bargain</h3><p>The Asougi broadcast ticker freezes, flashing your name in bold gold letters at the top of the final Runoff tally. A loud cheer breaks the quiet of the CRC room. Chisato throws her arms around you, laughing through tears, while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk. Oboro brings out the celebratory Yaoi Sticks that he's been stashing in the clubroom corner. Against long odds, an Independent ticket—built on grassroots footwork, steady nerves, and a careful alliance—has won the Student Council Presidency of Takafuji Academy. You threaded a narrow needle: you used Security's logistical help to survive the Primary without handing over the wheel, and you challenged Satsuki's rigid cuts without promising numbers you couldn't defend.</p><p>Once the first wave of celebration settles, a polite knock sounds at the door. Mouri steps in alone, wearing an amused, genuinely respectful smile. He isn't carrying a binder of pre-written orders or trying to dictate your cabinet. Instead, he offers a brief, formal nod of acknowledgment. \"Well played, President Oojima,\" Mouri says dryly. \"You took our support when you needed it and kept enough distance to win on your own terms. That's not easy to pull off.\"</p><p>You step out onto the Student Council balcony, looking over the lively courtyard below. The CRC is safe, FinAid students have a real voice in the upcoming term, and Satsuki's Club Reform Plan is shelved. Governing won't be simple—balancing institutional stability with your supporters' expectations will take constant work— yet as Chisato hands you the presidential seal—and quietly presses half of a chocolate bar into your palm with a shy, tearful smile—you know the decisions ahead are truly yours to make.</p>"
     },
     "B2": {
         "title": "Pragmatic Shield",
@@ -13994,11 +13994,11 @@ const takafujiEndings = {
     },
     "B3": {
         "title": "Broken Equilibrium",
-        "html": "<h3>B3: Broken Equilibrium</h3><p>The Asougi anchor reads the final tally in an even, matter-of-fact tone: your campaign finishes in 3rd place. The careful balancing act you tried to maintain never quite held together in the Runoff. By trying to pair Mouri’s behind-the-scenes help with an independent message, you ended up caught in the middle. Mainstream voters wondered what strings Security had attached, while diehard anti-establishment students felt you'd compromised too soon. On Election Day, your coalition drifted apart.</p><p>The aftermath of a 3rd-place finish is swift and quiet. Mouri wraps up his support with a brief, pragmatic note—no hard feelings, just a clean end to an investment that didn't pan out. Meanwhile, the CRC's future is left in the hands of whoever won the presidency, and without a strong vote share, you have little leverage to push back.</p><p>Chisato sits quietly at her desk, straightening a stack of leftover flyers in the dim clubroom. You tried to play it safe and split the difference—and in the end, you didn't have enough momentum to move the status quo.</p>"
+        "html": "<h3>B3: Broken Equilibrium</h3><p>The Asougi anchor reads the final tally in an even, matter-of-fact tone: your campaign finishes in 3rd place. The careful balancing act you tried to maintain never quite held together in the Runoff. By trying to pair Mouri's behind-the-scenes help with an independent message, you ended up caught in the middle. Mainstream voters wondered what strings Security had attached, while diehard anti-establishment students felt you'd compromised too soon. On Election Day, your coalition drifted apart.</p><p>The aftermath of a 3rd-place finish is swift and quiet. Mouri wraps up his support with a brief, pragmatic note—no hard feelings, just a clean end to an investment that didn't pan out. Meanwhile, the CRC's future is left in the hands of whoever won the presidency, and without a strong vote share, you have little leverage to push back.</p><p>Chisato sits quietly at her desk, straightening a stack of leftover flyers in the dim clubroom. You tried to play it safe and split the difference—and in the end, you didn't have enough momentum to move the status quo.</p>"
     },
     "C1": {
         "title": "Unbought Horizon",
-        "html": "<h3>C1: Unbought Horizon</h3><p>The electronic ticker on the Asougi live broadcast freezes before switching to a bright gold banner across the screen:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>A huge cheer fills the cramped CRC room. Out in the hallway and across the courtyard, excited shouts ripple through the crowd. Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro— nearly tackling you in a celebratory hug—and the rest of the team cheer themselves hoarse. Against every early projection, on a shoestring budget, and without backing from any of the Big Three, a genuine Independent candidate—running on plain honesty, grassroots footwork, and sheer stubbornness—has won the Student Council Presidency of Takafuji Academy.</p><p>Nobody is waiting in your doorway with pre-written decrees. Mouri has no claim on your cabinet, and Moheiji has no backroom favors to call in. When Mouri passes your office later that evening, he pauses for a beat, gives you a quiet nod of genuine respect, and continues down the hall. You owe no institutional debts; every vote you received was earned out in the open.</p><p>You step out onto the balcony overlooking the crowded courtyard below, where club members, FinAid students, and classmates wave up at you. The CRC is safe, Satsuki’s Club Reform Plan is off the table, and FinAid reform finally has a real champion in the President's chair. It was the hardest road you could have taken— yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile—you know your term starts with a completely clean slate.</p>"
+        "html": "<h3>C1: Unbought Horizon</h3><p>The electronic ticker on the Asougi live broadcast freezes before switching to a bright gold banner across the screen:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>A huge cheer fills the cramped CRC room. Out in the hallway and across the courtyard, excited shouts ripple through the crowd. Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro—nearly tackling you in a celebratory hug—and the rest of the team cheer themselves hoarse. Against every early projection, on a shoestring budget, and without backing from any of the Big Three, a genuine Independent candidate—running on plain honesty, grassroots footwork, and sheer stubbornness—has won the Student Council Presidency of Takafuji Academy.</p><p>Nobody is waiting in your doorway with pre-written decrees. Mouri has no claim on your cabinet, and Moheiji has no backroom favors to call in. When Mouri passes your office later that evening, he pauses for a beat, gives you a quiet nod of genuine respect, and continues down the hall. You owe no institutional debts; every vote you received was earned out in the open.</p><p>You step out onto the balcony overlooking the crowded courtyard below, where club members, FinAid students, and classmates wave up at you. The CRC is safe, Satsuki's Club Reform Plan is off the table, and FinAid reform finally has a real champion in the President's chair. It was the hardest road you could have taken— yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile—you know your term starts with a completely clean slate.</p>"
     },
     "C2": {
         "title": "Voice of the Unheard",
@@ -14098,7 +14098,7 @@ const takafujiEndings = {
     },
     "XY": {
         "title": "System Failure",
-        "html": "<h3>XY: System Failure</h3><p>The electronic ticker on the Asougi live broadcast flickers erratically, the crisp graphical overlay suddenly breaking into a shower of garbled text and corrupted hexadecimal values.</p><p>[ERROR 0x000000FF: ROUTE_UNDEFINED_OR_CORRUPTED]</p><p>The broadcast anchor on screen freezes mid-sentence, his face looping continuously over a three-frame glitch while the audio hums with a low, mechanical buzzing noise. Inside the CRC room, the quiet tension drops into complete, surreal confusion. Chisato blinks, tilting her head as she taps the side of the television monitor. \"Wait... what just happened to the feed? Did the signal die?\" Mifuyu opens her laptop to check the official school election portal, but the screen immediately fills with endless lines of unhandled exceptions and missing variable flags.</p><p>RuntimeError: Critical Election State Corruption Detected. Variable $Route is Null or invalid. Execution halted to prevent logic cascade.</p><p>Non-chan takes a slow bite of her Oojima Rolls, chewing thoughtfully while staring at the static. \"Fascinating. It seems the fundamental laws of our reality have collapsed under the weight of an unhandled conditional branch.\" Outside the window, the campus quad stands unnaturally still. The campaign banners hanging from the balconies don't flutter in the wind, the clock tower hands are frozen between seconds, and Mouri’s Security detail remains locked in a static, looped walking animation against the brick wall.</p><p>You stand in the center of the room, looking down at your hands. You didn't win the presidency (or perhaps you did), you didn't lose the Primary (or perhaps you did), and you didn't even get kidnapped by a disgraced faction leader or blocked by General Affairs marshals (or perhaps you did). Through some bizarre, paradoxical twist of fate—or perhaps a single misplaced gear in the Takafuji Election Machine—your campaign managed to slip entirely outside the parameters of the simulation. \"Well,\" Chisato says softly, stepping up beside you and looking out at the frozen world. \"I guess... what do we do now?\" You have achieved the ultimate secret ending: transcending the political oligopoly, breaking the state variables, and marooning your campaign in the void between lines of code.</p><p>Developer Note: If you are reading this in-game, congratulations! You found a broken route flag or a missing variable check. Please report the choice sequence that brought you here so I can patch the script!</p>"
+        "html": "<h3>XY: System Failure</h3><p>The electronic ticker on the Asougi live broadcast flickers erratically, the crisp graphical overlay suddenly breaking into a shower of garbled text and corrupted hexadecimal values.</p><p>[ERROR 0x000000FF: ROUTE_UNDEFINED_OR_CORRUPTED]</p><p>The broadcast anchor on screen freezes mid-sentence, his face looping continuously over a three-frame glitch while the audio hums with a low, mechanical buzzing noise. Inside the CRC room, the quiet tension drops into complete, surreal confusion. Chisato blinks, tilting her head as she taps the side of the television monitor. \"Wait... what just happened to the feed? Did the signal die?\" Mifuyu opens her laptop to check the official school election portal, but the screen immediately fills with endless lines of unhandled exceptions and missing variable flags.</p><p>RuntimeError: Critical Election State Corruption Detected. Variable $Route is Null or invalid. Execution halted to prevent logic cascade.</p><p>Non-chan takes a slow bite of her Oojima Rolls, chewing thoughtfully while staring at the static. \"Fascinating. It seems the fundamental laws of our reality have collapsed under the weight of an unhandled conditional branch.\" Outside the window, the campus quad stands unnaturally still. The campaign banners hanging from the balconies don't flutter in the wind, the clock tower hands are frozen between seconds, and Mouri's Security detail remains locked in a static, looped walking animation against the brick wall.</p><p>You stand in the center of the room, looking down at your hands. You didn't win the presidency (or perhaps you did), you didn't lose the Primary (or perhaps you did), and you didn't even get kidnapped by a disgraced faction leader or blocked by General Affairs marshals (or perhaps you did). Through some bizarre, paradoxical twist of fate—or perhaps a single misplaced gear in the Takafuji Election Machine—your campaign managed to slip entirely outside the parameters of the simulation. \"Well,\" Chisato says softly, stepping up beside you and looking out at the frozen world. \"I guess... what do we do now?\" You have achieved the ultimate secret ending: transcending the political oligopoly, breaking the state variables, and marooning your campaign in the void between lines of code.</p><p>Developer Note: If you are reading this in-game, congratulations! You found a broken route flag or a missing variable check. Please report the choice sequence that brought you here so I can patch the script!</p>"
     },
     "Z1": {
         "title": "Empty Podium",
@@ -18580,7 +18580,7 @@ function formatYuukiEndingHtml(code) {
             B2: [["Chisato smiles as she begins packing up the leftover flyers.", "Mifuyu offers a quiet smile as she begins packing up the leftover flyers—leaving you to wonder if you can still make things right with Chisato."]],
             B3: [["Chisato sits quietly at her desk, straightening a stack of leftover flyers in the dim clubroom.", "You sit quietly beside the empty desk Chisato left behind, straightening a stack of leftover flyers in the dim clubroom."]],
             C1: [
-                ["Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, and the rest of the team cheer themselves hoarse.", "Mifuyu, Non-chan, and the rest of the team cheer themselves hoarse—though the empty seat Chisato left behind lends a quiet ache to the celebration."],
+                ["Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro—nearly tackling you in a celebratory hug—and the rest of the team cheer themselves hoarse.", "Mifuyu, Non-chan, Oboro, and the rest of the team cheer themselves hoarse—though the empty seat Chisato left behind lends a quiet ache to the celebration."],
                 ["yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile—you know your term starts with a completely clean slate.", "yet as you hold the presidential seal, you know your term starts with a clean slate—and a bridge with Chisato you still hope to mend."]
             ],
             C2: [["Chisato steps beside you, wiping her eyes with a warm, proud smile.", "Mifuyu steps beside you with a quiet, proud smile, even as Chisato's absence lingers over the room."]],
@@ -18951,10 +18951,6 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q19C" && takafujiState.ayamePassed) promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
 
-    if (qid === "Q31BCD" && takafujiState.Route === "C" && ch.index === 3) {
-        previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos's exclusive campus contract.";
-    }
-
     if (qid === "Q35" && takafujiState.Route === "E") {
         promptText = promptText.replace(
             "You need to deploy your own team to make sure your performance gets fair play. How do you coordinate your surrogates?",
@@ -19033,6 +19029,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("rather than blowing up the partnership", "rather than picking a fight with Security");
                 if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("losing Security's backing leaves your team", "cutting off Security's informal channel leaves your team");
             }
+        }
+
+        if (qid === "Q31BCD" && (takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
+            previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos' exclusive campus contract.";
+            previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget");
         }
 
         if (qid === "Q35" && takafujiState.Route === "E" && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");

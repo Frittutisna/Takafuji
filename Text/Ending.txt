@@ -18,7 +18,7 @@ Inside are pre-drafted committee appointments, budget priorities, and staffing r
 You glance over at Chisato and the rest of the CRC.
 Nobody is cheering anymore.
 They can see how much of the agenda is already written.
-You won the title, you protected the CRC’s budget, and you hold the President's chair—yet every major decision this term will pass through Mouri’s desk first.
+You won the title, you protected the CRC's budget, and you hold the President's chair—yet every major decision this term will pass through Mouri's desk first.
 You saved your club, though the price was letting Security quietly steer your administration from behind the scenes.
 
 A2: Bass Player
@@ -28,7 +28,7 @@ To the student body, you ran a surprisingly strong campaign.
 You forced Satsuki to defend her club audits publicly, pushed student welfare into the spotlight, and put your little snack club on the map.
 Chisato lets out a quiet sigh of relief—even without the presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.
 
-The real takeaway arrives ten minutes later in Mouri’s office.
+The real takeaway arrives ten minutes later in Mouri's office.
 Mouri leans back in his chair, glancing over the precinct breakdown with a satisfied nod.
 He isn't disappointed at all.
 From Security's perspective, your 2nd-place finish did its job neatly:
@@ -41,7 +41,7 @@ You didn't win the Presidency, and your club's budget is safe—yet as you head 
 A3: Empty Boxes
 
 The Asougi anchor reads the final numbers with a mild, sympathetic shrug: your campaign finishes in a distant 3rd place.
-The stiff, top-down canvassing, the obvious Security presence around your booth, and your heavy reliance on Mouri’s team undercut your outsider appeal.
+The stiff, top-down canvassing, the obvious Security presence around your booth, and your heavy reliance on Mouri's team undercut your outsider appeal.
 Students saw through the arrangement quickly, treating your ticket less like a grassroots club run and more like Security's stand-in.
 When ballots were cast, undecided voters stayed away.
 
@@ -60,8 +60,8 @@ A loud cheer breaks the quiet of the CRC room.
 Chisato throws her arms around you, laughing through tears, while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.
 Oboro brings out the celebratory Yaoi Sticks that he's been stashing in the clubroom corner.
 Against long odds, an Independent ticket—built on grassroots footwork, steady nerves, and a careful alliance—has won the Student Council Presidency of Takafuji Academy.
-You threaded a narrow needle: you used Security’s logistical help to survive the Primary without handing over the wheel,
-and you challenged Satsuki’s rigid cuts without promising numbers you couldn't defend.
+You threaded a narrow needle: you used Security's logistical help to survive the Primary without handing over the wheel,
+and you challenged Satsuki's rigid cuts without promising numbers you couldn't defend.
 
 Once the first wave of celebration settles, a polite knock sounds at the door.
 Mouri steps in alone, wearing an amused, genuinely respectful smile.
@@ -71,7 +71,7 @@ Instead, he offers a brief, formal nod of acknowledgment.
 "You took our support when you needed it and kept enough distance to win on your own terms. That's not easy to pull off."
 
 You step out onto the Student Council balcony, looking over the lively courtyard below.
-The CRC is safe, FinAid students have a real voice in the upcoming term, and Satsuki’s Club Reform Plan is shelved.
+The CRC is safe, FinAid students have a real voice in the upcoming term, and Satsuki's Club Reform Plan is shelved.
 Governing won't be simple—balancing institutional stability with your supporters' expectations will take constant work—
 yet as Chisato hands you the presidential seal—and quietly presses half of a chocolate bar into your palm with a shy, tearful smile—you know the decisions ahead are truly yours to make.
 
@@ -95,7 +95,7 @@ B3: Broken Equilibrium
 
 The Asougi anchor reads the final tally in an even, matter-of-fact tone: your campaign finishes in 3rd place.
 The careful balancing act you tried to maintain never quite held together in the Runoff.
-By trying to pair Mouri’s behind-the-scenes help with an independent message, you ended up caught in the middle.
+By trying to pair Mouri's behind-the-scenes help with an independent message, you ended up caught in the middle.
 Mainstream voters wondered what strings Security had attached, while diehard anti-establishment students felt you'd compromised too soon.
 On Election Day, your coalition drifted apart.
 
@@ -114,8 +114,7 @@ The electronic ticker on the Asougi live broadcast freezes before switching to a
 
 A huge cheer fills the cramped CRC room.
 Out in the hallway and across the courtyard, excited shouts ripple through the crowd.
-Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro—
-nearly tackling you in a celebratory hug—and the rest of the team cheer themselves hoarse.
+Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro—nearly tackling you in a celebratory hug—and the rest of the team cheer themselves hoarse.
 Against every early projection, on a shoestring budget, and without backing from any of the Big Three,
 a genuine Independent candidate—running on plain honesty, grassroots footwork, and sheer stubbornness—has won the Student Council Presidency of Takafuji Academy.
 
@@ -125,7 +124,7 @@ When Mouri passes your office later that evening, he pauses for a beat, gives yo
 You owe no institutional debts; every vote you received was earned out in the open.
 
 You step out onto the balcony overlooking the crowded courtyard below, where club members, FinAid students, and classmates wave up at you.
-The CRC is safe, Satsuki’s Club Reform Plan is off the table, and FinAid reform finally has a real champion in the President's chair.
+The CRC is safe, Satsuki's Club Reform Plan is off the table, and FinAid reform finally has a real champion in the President's chair.
 It was the hardest road you could have taken—
 yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile—you know your term starts with a completely clean slate.
 
@@ -649,7 +648,7 @@ Non-chan takes a slow bite of her Oojima Rolls, chewing thoughtfully while stari
 "Fascinating. It seems the fundamental laws of our reality have collapsed under the weight of an unhandled conditional branch."
 Outside the window, the campus quad stands unnaturally still.
 The campaign banners hanging from the balconies don't flutter in the wind, the clock tower hands are frozen between seconds,
-and Mouri’s Security detail remains locked in a static, looped walking animation against the brick wall.
+and Mouri's Security detail remains locked in a static, looped walking animation against the brick wall.
 
 You stand in the center of the room, looking down at your hands.
 You didn't win the presidency (or perhaps you did), you didn't lose the Primary (or perhaps you did),
