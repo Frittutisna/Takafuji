@@ -7094,7 +7094,7 @@ tooltipList = [
     },
     {
         "searchString": "Kii",
-        "explanationText": "Monzennaka Kii loud, hyperactive CRC member and one half of the club's infamous Monkeys duo alongside Sarue Ai. Known for her constant complaining and chaotic energy, she nonetheless pitches in with physical errands and event setups when properly motivated.",
+        "explanationText": "Monzennaka Kii is a loud, hyperactive CRC member and one half of the club's infamous Monkeys duo alongside Sarue Ai. Known for her constant complaining and chaotic energy, she nonetheless pitches in with physical errands and event setups when properly motivated.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Kii.webp"
     },
     {
