@@ -44,7 +44,7 @@ campaignTrail_temp.temp_election_list = [{
     "display_year"  : "2010TK"
 }]
 
-campaignTrail_temp.credits              = "@Frittutisna"
+campaignTrail_temp.credits              = "@Frittutisna with coding/English assistance by Gemini"
 campaignTrail_temp.recommended_reading  = "<p><a href=\"https://vndb.org/v4028\" target=\"_blank\" rel=\"noopener noreferrer\">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) — Visual Novel</a></p>"
 
 campaignTrail_temp.difficulty_level_json = [{
@@ -349,10 +349,6 @@ campaignTrail_temp.achievements = {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Don't back down from the 80% Rule repeal and win the Presidency"
     },
-    "Frankenstein Gambit": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Finish 2nd as Moheiji's lapdog"
-    },
     "Frenzy MAX": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "description": "Break the Primary so hard that the runoff refuses to load"
@@ -376,6 +372,10 @@ campaignTrail_temp.achievements = {
     "Long-Form Audit": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "description": "Roast the birther conspiracy with an audit joke"
+    },
+    "Offensive Coordinator": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Make Moheiji talk like one"
     },
     "Past the Line": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
@@ -2058,13 +2058,13 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
         const creditsEl = document.getElementById("credits");
 
-        if (creditsEl && /@Frittutisna\./.test(creditsEl.textContent || "")) {
+        if (creditsEl && /This scenario was made by\s+@Frittutisna/i.test(creditsEl.textContent || "")) {
             const tw = document.createTreeWalker(creditsEl, NodeFilter.SHOW_TEXT, null, false);
             let tn;
 
             while ((tn = tw.nextNode())) {
-                if (tn.nodeValue && /@Frittutisna\./.test(tn.nodeValue)) {
-                    tn.nodeValue = tn.nodeValue.replace(/@Frittutisna\./g, "@Frittutisna");
+                if (tn.nodeValue && /This scenario was made by\s+@Frittutisna/i.test(tn.nodeValue)) {
+                    tn.nodeValue = tn.nodeValue.replace(/This scenario was made by\s+@Frittutisna[^.]*\.?/i, "Made by @Frittutisna with coding and English assistance by Gemini");
                 }
             }
         }

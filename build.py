@@ -5843,7 +5843,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
         C1: "Unbought Horizon",
         D1: "Shadow Minister",
         E1: "Ashes and Rust",
-        E2: "Frankenstein Gambit"
+        E2: "Offensive Coordinator"
     };
 
     if (endingAchMap[code]) unlock(endingAchMap[code]);
