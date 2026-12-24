@@ -6507,7 +6507,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "pivots to Yuuki's push to repeal the mandate—and a brewing scandal implicating Chisato's father."
         );
     } else if (qid === "Q21" && yuukiOut) {
-        promptText = "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos's campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
+        promptText = "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
     }
 
 

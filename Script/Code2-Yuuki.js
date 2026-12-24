@@ -6973,7 +6973,7 @@ tooltipList = [
     },
     {
         "searchString": "Asahara",
-        "explanationText": "A dry, glasses-adjusting student reporter for Dokkei256. Known for pressing candidates on flat club budgets and raw fiscal figures, Asahara cares far more about balance sheets than campus gossip."
+        "explanationText": "Asahara Tomoki is a dry, stoic student reporter for Dokkei256. He seems to actively enjoy drilling down the numbers, though few would ever associate his face with \"enjoy.\" Known for pressing candidates on flat club budgets and raw fiscal figures, he cares far more about balance sheets than campus gossip."
     },
     {
         "searchString": "Chisato",
@@ -6982,7 +6982,7 @@ tooltipList = [
     },
     {
         "searchString": "Kirsche",
-        "explanationText": "An eccentric, sharp-tongued student reporter for KitsuNews. Notorious for her theatrical flair and smug grin, Kirsche specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates."
+        "explanationText": "Kirsche Verstahl is an eccentric, sharp-tongued student reporter for KitsuNews. Born in Dusseldorf, Germany, she spent most of her early years there before moving to Japan. Notorious for her theatrical flair and smug grin, she specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates."
     },
     {
         "searchString": "Michiru",

@@ -2837,7 +2837,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1013,
         "fields": {
             "priority": 12,
-            "description": "Asahara from Dokkei256 steps up to the microphone, adjusting his glasses before addressing you directly: Over the past several years, overall club allocations have remained essentially flat. These minor adjustments haven't kept pace with inflation, let alone our growing student headcount. Every single year, active clubs submit formal requests for budget increases to cover rising costs—and every year, the Treasury turns them down. How do you justify freezing funding for groups that are actively expanding?",
+            "description": "Asahara from Dokkei256 steps up to the microphone: Over the past several years, overall club allocations have remained essentially flat. These minor adjustments haven't kept pace with inflation, let alone our growing student headcount. Every single year, active clubs submit formal requests for budget increases to cover rising costs—and every year, the Treasury turns them down. How do you justify freezing funding for groups that are actively expanding?",
             "likelihood": 1.0
         }
     },
@@ -3398,7 +3398,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10051,
         "fields": {
             "question": 1017,
-            "description": "Counter her deal: agree to sit down and hear her out, but insist she get real help for her drinking either way",
+            "description": "Counter her deal: agree to sit down and hear her out, but insist her to get professional help for her drinking either way",
             "_takafujiChoiceIndex": 3
         }
     },
@@ -5422,7 +5422,7 @@ tooltipList = [
     },
     {
         "searchString": "Asahara",
-        "explanationText": "A dry, glasses-adjusting student reporter for Dokkei256. Known for pressing candidates on flat club budgets and raw fiscal figures, Asahara cares far more about balance sheets than campus gossip."
+        "explanationText": "Asahara Tomoki is a dry, stoic student reporter for Dokkei256. He seems to actively enjoy drilling down the numbers, though few would ever associate his face with \"enjoy.\" Known for pressing candidates on flat club budgets and raw fiscal figures, he cares far more about balance sheets than campus gossip."
     },
     {
         "searchString": "Chisato",
@@ -5431,7 +5431,7 @@ tooltipList = [
     },
     {
         "searchString": "Kirsche",
-        "explanationText": "An eccentric, sharp-tongued student reporter for KitsuNews. Notorious for her theatrical flair and smug grin, Kirsche specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates."
+        "explanationText": "Kirsche Verstahl is an eccentric, sharp-tongued student reporter for KitsuNews. Born in Dusseldorf, Germany, she spent most of her early years there before moving to Japan. Notorious for her theatrical flair and smug grin, she specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates."
     },
     {
         "searchString": "Michiru",
@@ -6979,7 +6979,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Asahara from Dokkei256 steps up to the microphone, adjusting his glasses before addressing you directly: Over the past several years, overall club allocations have remained essentially flat. These minor adjustments haven't kept pace with inflation, let alone our growing student headcount. Every single year, active clubs submit formal requests for budget increases to cover rising costs—and every year, the Treasury turns them down. How do you justify freezing funding for groups that are actively expanding?"
+        "prompt": "Asahara from Dokkei256 steps up to the microphone: Over the past several years, overall club allocations have remained essentially flat. These minor adjustments haven't kept pace with inflation, let alone our growing student headcount. Every single year, active clubs submit formal requests for budget increases to cover rising costs—and every year, the Treasury turns them down. How do you justify freezing funding for groups that are actively expanding?"
     },
     "Q14": {
         "id": "Q14",
@@ -7347,7 +7347,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Counter her deal: agree to sit down and hear her out, but insist she get real help for her drinking either way",
+                "text": "Counter her deal: agree to sit down and hear her out, but insist her to get professional help for her drinking either way",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13413,7 +13413,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "pivots to Yuuki's push to repeal the mandate—and a brewing scandal implicating Chisato's father."
         );
     } else if (qid === "Q21" && yuukiOut) {
-        promptText = "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos's campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
+        promptText = "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
     }
 
 
