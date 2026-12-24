@@ -2765,7 +2765,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1005,
         "fields": {
             "priority": 4,
-            "description": "Back in the Treasury HQ, your core advisory team gathers to finalize the core thesis of your upcoming election manifesto. The flagship proposal will define your entire Presidential campaign. While your advisors press for various angles, the final decision rests entirely on your vision. What will be the primary focus of your manifesto?",
+            "description": "Back in the Treasury HQ, your core advisory team gathers to finalize the layout of your upcoming election manifesto. All three of the Treasury's flagship proposals—the Club Reform Plan, administrative modernization, and FinAid loan conversions—are already in the white paper, but whichever plank goes on the front cover will define how the campus reads your campaign. Which plank do you put front and center?",
             "likelihood": 1.0
         }
     },
@@ -3618,7 +3618,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10002,
             "candidate": 1002,
-            "answer_feedback": "The reporter deflates slightly, letting out an annoyed sigh at your polished, bureaucratic deflection. She jots down a brief note about your non-committal stance, clearly disappointed at missing out on a headline. This is a textbook PR response that keeps your options open and protects your composure, though it doesn't move the needle in the polls yet"
+            "answer_feedback": "The reporter deflates slightly, letting out an annoyed sigh at your polished, bureaucratic deflection. She jots down a brief note about your non-committal stance, clearly disappointed at missing out on a headline. You keep your options open and your composure intact, though the safe answer doesn't move the needle in the polls yet"
         }
     },
     {
@@ -3645,7 +3645,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10005,
             "candidate": 1002,
-            "answer_feedback": "She pauses, her expression souring into mild disappointment. While she notes your acknowledgment of the scandal, your focus on administrative continuity denies her the dramatic headline she wanted. This is a measured, institutional answer that reassures traditionalist voters without shifting your overall standing much"
+            "answer_feedback": "She pauses, her expression souring into mild disappointment. While she notes your acknowledgment of the scandal, your focus on administrative continuity denies her the dramatic headline she wanted. Reassuring traditionalist voters keeps your floor steady without shifting your overall standing much"
         }
     },
     {
@@ -3735,7 +3735,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10015,
             "candidate": 1002,
-            "answer_feedback": "A heavy silence falls over the room before Ami nods slowly. This is a hardline economic proposal aimed at plugging leaks in the welfare budget, and even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
+            "answer_feedback": "A heavy silence falls over the room before Ami nods slowly. Plugging leaks in the welfare budget excites fiscal hawks, yet even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
         }
     },
     {
@@ -3762,7 +3762,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10018,
             "candidate": 1002,
-            "answer_feedback": "You authorize a controlled leak of select proposals to Asougi journalists. The resulting headlines spark immediate campus chatter, lifting your visibility and polling while letting your team fine-tune your messaging before the full launch. This is a shrewd piece of political maneuvering, even if a few observers note how carefully orchestrated it feels"
+            "answer_feedback": "You authorize a controlled leak of select proposals to Asougi journalists. The resulting headlines spark immediate campus chatter, lifting your visibility and polling while letting your team fine-tune your messaging before the full launch. You set the campus conversation on your own terms, even if a few sharp-eyed observers note how carefully orchestrated the scoop feels"
         }
     },
     {
@@ -3807,7 +3807,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10023,
             "candidate": 1002,
-            "answer_feedback": "You sidestep the personal jab and reframe your budget rules as protection for active students. Hidaka nods along, forced to respect the clean pivot. This is a disciplined, media-savvy answer that blunts Asougi's attempt to paint you as heartless and gives your polling a small boost"
+            "answer_feedback": "You sidestep the personal jab and reframe your budget rules as protection for active students. Hidaka nods along, forced to respect the clean pivot. You blunt Asougi's attempt to paint you as heartless and walk away with a small boost in the polls"
         }
     },
     {
@@ -3897,7 +3897,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10033,
             "candidate": 1002,
-            "answer_feedback": "You let him duck out of sight until the footsteps pass, refusing to get pulled into personal drama. The moment the hallway is clear, you tell him to leave and warn him never to repeat a stunt like this. This is a strictly pragmatic, low-risk call: you keep your composure intact and avoid getting dragged into a messy scandal right after Primary Day"
+            "answer_feedback": "You let him duck out of sight until the footsteps pass, refusing to get pulled into personal drama. The moment the hallway is clear, you tell him to leave and warn him never to repeat a stunt like this. You keep your composure intact and stay cleanly out of a messy dorm scandal right after Primary Day"
         }
     },
     {
@@ -3969,7 +3969,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10041,
             "candidate": 1002,
-            "answer_feedback": "You smoothly pivot the absurd question into a disciplined critique of Mouri's governance. Steering the room away from conspiracy fluff and back to concrete policy reasserts your command of the stage. This is a sharp piece of debate management that leaves Kirsche empty-handed and gives your polling a strong lift"
+            "answer_feedback": "You smoothly pivot the absurd question into a disciplined critique of Mouri's governance. Steering the room away from conspiracy fluff and back to concrete policy reasserts your command of the stage. Kirsche is left empty-handed at the mic while your polling takes a strong lift"
         }
     },
     {
@@ -3996,7 +3996,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10044,
             "candidate": 1002,
-            "answer_feedback": "You reframe austerity as sustainability, presenting the loan conversion as a way to expand opportunity rather than shrink it. Showing how recycled funds keep the safety net solvent for future classes makes a clear, rational case. This is a strong pivot that blunts their framing and lifts your polling"
+            "answer_feedback": "You reframe austerity as sustainability, presenting the loan conversion as a way to expand opportunity rather than shrink it. Showing how recycled funds keep the safety net solvent for future classes makes a clear, rational case. The pivot blunts their framing on the spot and lifts your polling"
         }
     },
     {
@@ -4041,7 +4041,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10049,
             "candidate": 1002,
-            "answer_feedback": "You agree to her terms and sit down for the match. Steadier and better prepared, you defeat her in a tense game of shogi. True to her word, a tearful Hazuki finally opens up in private about her lingering guilt over your mother's past. You make real progress healing your family rift, though the late-night emotional drain leaves you slightly worn down on the campaign trail"
+            "answer_feedback": "You sit across from her under the dim lamp, matching her reckless sacrifices piece for piece until her hand hovers, trembling, over her cornered King. When the wooden tile finally tips with a quiet clack, the sharp sarcasm drains out of her all at once. True to her word, a tearful Hazuki stays at the table and finally talks—about your mother, the weight of the Shinonome name, and the guilt she's been drowning for years. You make real progress healing the rift between you, though the sleepless night leaves you slightly worn down on the campaign trail"
         }
     },
     {
@@ -4140,7 +4140,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1002,
-            "answer_feedback": "This is a quiet, practical gesture of goodwill. Kept away from Asougi's cameras to avoid rumors of collusion, the temporary workspace lets Yuuki's team get back on their feet. It deepens private trust between you, though keeping it quiet means it doesn't shift your public polling"
+            "answer_feedback": "No press releases, no photo-ops—just a spare room key slid across the desk. Kept away from Asougi's cameras to avoid rumors of collusion, the temporary workspace lets Yuuki's team get back on their feet. It deepens private trust between you, though keeping it quiet means it doesn't shift your public polling"
         }
     },
     {
@@ -5610,7 +5610,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "The reporter deflates slightly, letting out an annoyed sigh at your polished, bureaucratic deflection. She jots down a brief note about your non-committal stance, clearly disappointed at missing out on a headline. This is a textbook PR response that keeps your options open and protects your composure, though it doesn't move the needle in the polls yet"
+                        "feedback": "The reporter deflates slightly, letting out an annoyed sigh at your polished, bureaucratic deflection. She jots down a brief note about your non-committal stance, clearly disappointed at missing out on a headline. You keep your options open and your composure intact, though the safe answer doesn't move the needle in the polls yet"
                     }
                 ]
             },
@@ -5696,7 +5696,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "She pauses, her expression souring into mild disappointment. While she notes your acknowledgment of the scandal, your focus on administrative continuity denies her the dramatic headline she wanted. This is a measured, institutional answer that reassures traditionalist voters without shifting your overall standing much"
+                        "feedback": "She pauses, her expression souring into mild disappointment. While she notes your acknowledgment of the scandal, your focus on administrative continuity denies her the dramatic headline she wanted. Reassuring traditionalist voters keeps your floor steady without shifting your overall standing much"
                     }
                 ]
             },
@@ -6027,12 +6027,12 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "A heavy silence falls over the room before Ami nods slowly. This is a hardline economic proposal aimed at plugging leaks in the welfare budget, and even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
+                        "feedback": "A heavy silence falls over the room before Ami nods slowly. Plugging leaks in the welfare budget excites fiscal hawks, yet even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
                     }
                 ]
             }
         ],
-        "prompt": "Back in the Treasury HQ, your core advisory team gathers to finalize the core thesis of your upcoming election manifesto. The flagship proposal will define your entire Presidential campaign. While your advisors press for various angles, the final decision rests entirely on your vision. What will be the primary focus of your manifesto?"
+        "prompt": "Back in the Treasury HQ, your core advisory team gathers to finalize the layout of your upcoming election manifesto. All three of the Treasury's flagship proposals—the Club Reform Plan, administrative modernization, and FinAid loan conversions—are already in the white paper, but whichever plank goes on the front cover will define how the campus reads your campaign. Which plank do you put front and center?"
     },
     "Q06": {
         "id": "Q06",
@@ -6123,7 +6123,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You authorize a controlled leak of select proposals to Asougi journalists. The resulting headlines spark immediate campus chatter, lifting your visibility and polling while letting your team fine-tune your messaging before the full launch. This is a shrewd piece of political maneuvering, even if a few observers note how carefully orchestrated it feels"
+                        "feedback": "You authorize a controlled leak of select proposals to Asougi journalists. The resulting headlines spark immediate campus chatter, lifting your visibility and polling while letting your team fine-tune your messaging before the full launch. You set the campus conversation on your own terms, even if a few sharp-eyed observers note how carefully orchestrated the scoop feels"
                     }
                 ]
             }
@@ -6287,7 +6287,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You sidestep the personal jab and reframe your budget rules as protection for active students. Hidaka nods along, forced to respect the clean pivot. This is a disciplined, media-savvy answer that blunts Asougi's attempt to paint you as heartless and gives your polling a small boost"
+                        "feedback": "You sidestep the personal jab and reframe your budget rules as protection for active students. Hidaka nods along, forced to respect the clean pivot. You blunt Asougi's attempt to paint you as heartless and walk away with a small boost in the polls"
                     }
                 ]
             },
@@ -6666,7 +6666,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You let him duck out of sight until the footsteps pass, refusing to get pulled into personal drama. The moment the hallway is clear, you tell him to leave and warn him never to repeat a stunt like this. This is a strictly pragmatic, low-risk call: you keep your composure intact and avoid getting dragged into a messy scandal right after Primary Day"
+                        "feedback": "You let him duck out of sight until the footsteps pass, refusing to get pulled into personal drama. The moment the hallway is clear, you tell him to leave and warn him never to repeat a stunt like this. You keep your composure intact and stay cleanly out of a messy dorm scandal right after Primary Day"
                     }
                 ]
             }
@@ -7042,7 +7042,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You smoothly pivot the absurd question into a disciplined critique of Mouri's governance. Steering the room away from conspiracy fluff and back to concrete policy reasserts your command of the stage. This is a sharp piece of debate management that leaves Kirsche empty-handed and gives your polling a strong lift"
+                        "feedback": "You smoothly pivot the absurd question into a disciplined critique of Mouri's governance. Steering the room away from conspiracy fluff and back to concrete policy reasserts your command of the stage. Kirsche is left empty-handed at the mic while your polling takes a strong lift"
                     }
                 ]
             },
@@ -7143,7 +7143,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You reframe austerity as sustainability, presenting the loan conversion as a way to expand opportunity rather than shrink it. Showing how recycled funds keep the safety net solvent for future classes makes a clear, rational case. This is a strong pivot that blunts their framing and lifts your polling"
+                        "feedback": "You reframe austerity as sustainability, presenting the loan conversion as a way to expand opportunity rather than shrink it. Showing how recycled funds keep the safety net solvent for future classes makes a clear, rational case. The pivot blunts their framing on the spot and lifts your polling"
                     }
                 ]
             },
@@ -7312,7 +7312,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You agree to her terms and sit down for the match. Steadier and better prepared, you defeat her in a tense game of shogi. True to her word, a tearful Hazuki finally opens up in private about her lingering guilt over your mother's past. You make real progress healing your family rift, though the late-night emotional drain leaves you slightly worn down on the campaign trail"
+                        "feedback": "You sit across from her under the dim lamp, matching her reckless sacrifices piece for piece until her hand hovers, trembling, over her cornered King. When the wooden tile finally tips with a quiet clack, the sharp sarcasm drains out of her all at once. True to her word, a tearful Hazuki stays at the table and finally talks—about your mother, the weight of the Shinonome name, and the guilt she's been drowning for years. You make real progress healing the rift between you, though the sleepless night leaves you slightly worn down on the campaign trail"
                     }
                 ]
             },
@@ -8228,7 +8228,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "This is a quiet, practical gesture of goodwill. Kept away from Asougi's cameras to avoid rumors of collusion, the temporary workspace lets Yuuki's team get back on their feet. It deepens private trust between you, though keeping it quiet means it doesn't shift your public polling"
+                        "feedback": "No press releases, no photo-ops—just a spare room key slid across the desk. Kept away from Asougi's cameras to avoid rumors of collusion, the temporary workspace lets Yuuki's team get back on their feet. It deepens private trust between you, though keeping it quiet means it doesn't shift your public polling"
                     }
                 ]
             },
@@ -8639,7 +8639,7 @@ const takafujiEndings = {
     },
     "C3": {
         "title": "Unbroken Light",
-        "html": "<h3>C3: Unbroken Light</h3><p>The Asougi anchor reads the final numbers in a warm, respectful tone: your campaign finishes in a hard-fought 3rd place. Running a completely unbacked Independent campaign against two well-funded departmental machines was always going to be an uphill climb. Yet as the numbers settle, a quiet warmth fills the CRC room. There are no bitter arguments, no regrets over shady deals, and no compromised principles to look back on.</p><p>Chisato steps over and squeezes your hand with a grateful, proud smile. Mifuyu gently closes her laptop, Oboro passes around a fresh box of Yaoi Sticks, and Non-chan hands out slices of leftover Oojima Rolls. You stepped onto the Main Hall stage without a handler's script, spoke plainly, and made sure ordinary students and FinAid peers were heard. You didn't win the Presidency, yet you proved a clean grassroots run still matters at Takafuji.</p><p>The clubroom stays bright and full of laughter late into the evening. Satsuki or Moheiji may hold the title, yet they never shook the friendship that carried your team to the finish line. You lost the vote, yet you kept your integrity—and your club's spirit—completely intact.</p>"
+        "html": "<h3>C3: Unbroken Light</h3><p>The Asougi anchor reads the final numbers with genuine respect: your campaign finishes in a hard-fought 3rd place. You didn't take the gavel, yet you did what no unbacked Independent had pulled off in 7 years—you broke into the Runoff, stood shoulder-to-shoulder with Treasury and General Affairs under the Main Hall spotlights, and forced both machines to answer questions they would rather have ducked.</p><p>Out in the corridor, a handful of FinAid students and club captains stop by the open doorway to thank you before heading home. Inside the CRC room, there are no bitter post-mortems, no shady deals to hide, and no compromised principles to explain away. Chisato steps over and squeezes your hand with a grateful, proud smile. On the whiteboard, your Runoff debate notes still sit beneath a crooked banner—proof that a tiny snack club held the main stage on its own terms without a handler's script.</p><p>Tomorrow, Satsuki or Moheiji will take the President's chair, and the CRC will have to fight their next battle from the floor. Yet as the applause from the live broadcast fades and your friends start planning next week's menu, nobody in the room feels defeated. You lost the final vote, yet you broke the Big Three's monopoly on the stage and walked off with your integrity completely intact.</p>"
     },
     "D1": {
         "title": "Shadow Minister",
@@ -8655,7 +8655,7 @@ const takafujiEndings = {
     },
     "E1": {
         "title": "Ashes and Rust",
-        "html": "<h3>E1: Ashes and Rust</h3><p>The electronic ticker on the Asougi live broadcast pauses for a beat before locking onto the final, improbable numbers:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN SHOCKING UPSET</p><p>A stunned hush falls over General Affairs headquarters. In the Main Hall, confused, scattered applause gradually builds—nobody, from the campus press to the student pollsters, saw this coming. Moheiji brought you into his camp to play the foil: soften Satsuki up on stage, take the heat, and let General Affairs glide into the Presidency.</p><p>Instead, you won the whole thing. In the wings of the stage, Moheiji stands unusually still. For once, his easygoing, joking banter is completely gone. You didn't just surge ahead; you wrecked his own path to victory.</p><p>Moheiji walks over slowly, his mask hiding his expression, though the tight edge in his voice gives him away. \"Well, well—color me impressed,\" he says with a dry, bitter chuckle, the warmth in his tone noticeably strained. \"I toss you a lifeline when your club's sinking, hand you a stage, and you turn around and walk off with the whole prize. Guess I underestimated how quick you learn, kid.\"</p><p>He claps your shoulder a little too firmly and walks off without another joke. You stand holding the presidential seal, yet the victory feels strangely hollow. Back at the CRC room, the chairs are mostly empty. Non-chan quit when you made the deal, Reiji and Ariake walked away, and Chisato watches you with quiet, aching disappointment— unsure how the friend she knew turned into someone who beat Moheiji at his own game. You won the Presidency, yet the victory tastes bitter—starting your term with few allies and a clubroom that doesn't feel like home anymore.</p>"
+        "html": "<h3>E1: Ashes and Rust</h3><p>The electronic ticker on the Asougi live broadcast pauses for a beat before locking onto the final, improbable numbers:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN SHOCKING UPSET</p><p>A stunned hush falls over General Affairs headquarters. In the Main Hall, confused, scattered applause gradually builds—nobody, from the campus press to the student pollsters, saw this coming. Moheiji brought you into his camp to play the foil: soften Satsuki up on stage, take the heat, and let General Affairs glide into the Presidency.</p><p>Instead, you won the whole thing. In the wings of the stage, Moheiji stands unusually still. For once, his easygoing, joking banter is completely gone. You didn't just surge ahead; you wrecked his own path to victory.</p><p>Moheiji walks over slowly, his mask hiding his expression, though the tight edge in his voice gives him away. \"Well, well—color me impressed,\" he says with a dry, bitter chuckle, the warmth in his tone noticeably strained. \"I toss you a lifeline when your club's sinking, hand you a stage, and you turn around and walk off with the whole prize. Guess I underestimated how quick you learn, kid.\"</p><p>He claps your shoulder a little too firmly and walks off without another joke. You stand holding the presidential seal, yet the victory feels strangely hollow. Back at the CRC room, the chairs are mostly empty. Non-chan quit when you made the deal, Reiji and Ariake walked away, and Chisato watches you with quiet, aching disappointment—unsure how the friend she knew turned into someone who beat Moheiji at his own game. You won the Presidency, yet the victory tastes bitter—starting your term with few allies and a clubroom that doesn't feel like home anymore.</p>"
     },
     "E2": {
         "title": "Frankenstein Gambit",
@@ -8671,11 +8671,11 @@ const takafujiEndings = {
     },
     "PB": {
         "title": "Steady Operating State",
-        "html": "<h3>PB: Steady Operating State</h3><p>The broadcast screen settles into its final tally, and the tiny gap separating you from the 10% cutoff stays stubbornly fixed. It's the kind of loss that stings precisely because it was so close. You had real momentum, hardworking friends, and a sensible middle ground that almost broke through. Yet when the last precinct reported, the Primary math came up just short.</p><p>Looking back, the balancing act was simply a little too cautious. Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence— a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.</p><p>Chisato lets out a long, tired breath and starts neatly stacking the unused flyers on the table. Mifuyu closes her spotless accounting binder and sets her red pen aside. There are no angry outbursts in the CRC room—just honest exhaustion. Everyone gave it their best shot, pulling late nights, baking roll cakes, and working the courtyard in rough weather. You gave two major campus machines a real scare, even if you came up a few votes shy.</p><p>What comes next settles in with a quiet ache. Without a Runoff spot to challenge Satsuki's platform, the Club Reform Plan moves forward unopposed, leaving the CRC's future uncertain. You did everything you could with the hand you had, yet the campus wasn't quite ready to break the lock this year.</p><p>The campaign ends quietly, not in scandal, just in the bittersweet hush of a cutoff you barely missed. On television, the anchors are already breaking down the head-to-head race between Satsuki and Moheiji. Looking around at the tired, fond faces of your friends, you realize that while the election is over, the bond that carried you here is still completely intact.)</p><p>The campaign ends quietly, in the bittersweet hush of a threshold you barely missed. Looking around at the tired, supportive faces of your friends, you take comfort in the bond you built together, even as you quietly wonder what Mouri and Security will do next.)</p>"
+        "html": "<h3>PB: Steady Operating State</h3><p>The broadcast screen settles into its final tally, and the tiny gap separating you from the 10% cutoff stays stubbornly fixed. It's the kind of loss that stings precisely because it was so close. You had real momentum, hardworking friends, and a sensible middle ground that almost broke through. Yet when the last precinct reported, the Primary math came up just short.</p><p>Looking back, the balancing act was simply a little too cautious. Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.</p><p>Chisato lets out a long, tired breath and starts neatly stacking the unused flyers on the table. Mifuyu closes her spotless accounting binder and sets her red pen aside. There are no angry outbursts in the CRC room—just honest exhaustion. Everyone gave it their best shot, pulling late nights, baking roll cakes, and working the courtyard in rough weather. You gave two major campus machines a real scare, even if you came up a few votes shy.</p><p>What comes next settles in with a quiet ache. Without a Runoff spot to challenge Satsuki's platform, the Club Reform Plan moves forward unopposed, leaving the CRC's future uncertain. You did everything you could with the hand you had, yet the campus wasn't quite ready to break the lock this year.</p><p>The campaign ends quietly, not in scandal, just in the bittersweet hush of a cutoff you barely missed. On television, the anchors are already breaking down the head-to-head race between Satsuki and Moheiji. Looking around at the tired, fond faces of your friends, you realize that while the election is over, the bond that carried you here is still completely intact.)</p><p>The campaign ends quietly, in the bittersweet hush of a threshold you barely missed. Looking around at the tired, supportive faces of your friends, you take comfort in the bond you built together, even as you quietly wonder what Mouri and Security will do next.)</p>"
     },
     "PD": {
         "title": "Faint Echo",
-        "html": "<h3>PD: Faint Echo</h3><p>The broadcast screen settles into its final tally, and the tiny gap separating you from the 10% cutoff stays stubbornly fixed. It's the kind of loss that stings precisely because it was so close. You had real momentum, hardworking friends, and a sensible middle ground that almost broke through. Yet when the last precinct reported, the Primary math came up just short.</p><p>Looking back, the balancing act was simply a little too cautious. Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence— a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.</p><p>Chisato lets out a long, tired breath and starts neatly stacking the unused flyers on the table. Mifuyu closes her spotless accounting binder and sets her red pen aside. There are no angry outbursts in the CRC room—just honest exhaustion. Everyone gave it their best shot, pulling late nights, baking roll cakes, and working the courtyard in rough weather. You gave two major campus machines a real scare, even if you came up a few votes shy.</p><p>The campaign ends quietly, not in scandal, just in the bittersweet hush of a cutoff you barely missed. On television, the anchors are already breaking down the head-to-head race between Satsuki and Moheiji. Looking around at the tired, fond faces of your friends, you realize that while the election is over, the bond that carried you here is still completely intact.)</p><p>Still, gazing out the window at the quiet campus quad, a faint unease lingers beneath the disappointment. Ever since you turned around in that hallway and caught sight of Michiru, you've sensed that there's more going on behind Takafuji's student council than club budgets and campaign flyers. You missed the Primary cutoff, and the broadcast has already moved on to Satsuki and Moheiji— yet you can't quite shake the feeling that you only caught a brief glimpse of the gears turning behind the scenes.</p><p>The campaign ends quietly, in the bittersweet hush of a threshold you barely missed. Looking around at the tired, supportive faces of your friends, you take comfort in the bond you built together, even as you quietly wonder what Mouri and Security will do next.)</p>"
+        "html": "<h3>PD: Faint Echo</h3><p>The broadcast screen settles into its final tally, and the tiny gap separating you from the 10% cutoff stays stubbornly fixed. It's the kind of loss that stings precisely because it was so close. You had real momentum, hardworking friends, and a sensible middle ground that almost broke through. Yet when the last precinct reported, the Primary math came up just short.</p><p>Looking back, the balancing act was simply a little too cautious. Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.</p><p>Chisato lets out a long, tired breath and starts neatly stacking the unused flyers on the table. Mifuyu closes her spotless accounting binder and sets her red pen aside. There are no angry outbursts in the CRC room—just honest exhaustion. Everyone gave it their best shot, pulling late nights, baking roll cakes, and working the courtyard in rough weather. You gave two major campus machines a real scare, even if you came up a few votes shy.</p><p>The campaign ends quietly, not in scandal, just in the bittersweet hush of a cutoff you barely missed. On television, the anchors are already breaking down the head-to-head race between Satsuki and Moheiji. Looking around at the tired, fond faces of your friends, you realize that while the election is over, the bond that carried you here is still completely intact.)</p><p>Still, gazing out the window at the quiet campus quad, a faint unease lingers beneath the disappointment. Ever since you turned around in that hallway and caught sight of Michiru, you've sensed that there's more going on behind Takafuji's student council than club budgets and campaign flyers. You missed the Primary cutoff, and the broadcast has already moved on to Satsuki and Moheiji— yet you can't quite shake the feeling that you only caught a brief glimpse of the gears turning behind the scenes.</p><p>The campaign ends quietly, in the bittersweet hush of a threshold you barely missed. Looking around at the tired, supportive faces of your friends, you take comfort in the bond you built together, even as you quietly wonder what Mouri and Security will do next.)</p>"
     },
     "PC": {
         "title": "Unbowed and Unbroken",
@@ -13379,6 +13379,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const F         = takafujiState.flags || {};
     let promptText  = q.prompt;
 
+    if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) {
+        promptText = promptText.replace(
+            "Late at night, a heavily intoxicated Hazuki calls you.",
+            "Not long after you return from a quiet, off-campus evening in Ginji-cho—coffee, chocolate, and an unexpectedly warm date with Yuuki—a heavily intoxicated Hazuki calls you late at night."
+        );
+    }
+
     if (qid === "Q18" && !yuukiOut && takafujiState.Yuuki >= 3) {
         promptText = promptText.replace(
             "Who will you target with your first attack?",
@@ -13405,7 +13412,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "pivots to a brewing scandal implicating Chisato's father.",
             "pivots to Yuuki's push to repeal the mandate—and a brewing scandal implicating Chisato's father."
         );
+    } else if (qid === "Q21" && yuukiOut) {
+        promptText = "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos's campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
     }
+
 
     if (!campaignTrail_temp.questions_json[slotIdx]) {
         campaignTrail_temp.questions_json.push({

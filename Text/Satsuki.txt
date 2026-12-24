@@ -10,7 +10,7 @@ Your early declaration puts you ahead of the narrative and gives your numbers a 
 [ ] The Treasury is currently focused on finishing the mid-year budget audit. Any official announcements will come in due time
 (The reporter deflates slightly, letting out an annoyed sigh at your polished, bureaucratic deflection.
 She jots down a brief note about your non-committal stance, clearly disappointed at missing out on a headline.
-This is a textbook PR response that keeps your options open and protects your composure, though it doesn't move the needle in the polls yet)
+You keep your options open and your composure intact, though the safe answer doesn't move the needle in the polls yet)
 {Optics += 1, Poise += 1}
 [ ] Speculating on the election right now is premature and a distraction from my student government duties. Please excuse me
 (You try to brush past her, though she still manages to block your path.
@@ -31,7 +31,7 @@ though Security loyalists won't forget you breaking ranks)
 [ ] While the allegations are deeply concerning, destabilizing the executive branch weeks before an election doesn't benefit anyone
 (She pauses, her expression souring into mild disappointment.
 While she notes your acknowledgment of the scandal, your focus on administrative continuity denies her the dramatic headline she wanted.
-This is a measured, institutional answer that reassures traditionalist voters without shifting your overall standing much)
+Reassuring traditionalist voters keeps your floor steady without shifting your overall standing much)
 {Optics += 1, Gov += 1}
 [ ] I'd rather focus on systemic solutions than personal political drama; we prove that strong institutions outlast individual missteps
 (She sighs and rolls her eyes as you steer the conversation back to Treasury achievements.
@@ -79,10 +79,10 @@ You avoid a messy hallway confrontation and Ami appreciates your caution,
 but turning a blind eye to open harassment hurts your standing with empathetic voters and deepens your cold reputation on FinAid)
 {FinAid += 3, Staff += 1, Poll -= 1}
 
-Q05. [Manifesto] Back in the Treasury HQ, your core advisory team gathers to finalize the core thesis of your upcoming election manifesto.
-The flagship proposal will define your entire Presidential campaign.
-While your advisors press for various angles, the final decision rests entirely on your vision.
-What will be the primary focus of your manifesto?
+Q05. [Manifesto] Back in the Treasury HQ, your core advisory team gathers to finalize the layout of your upcoming election manifesto.
+All three of the Treasury's flagship proposals—the Club Reform Plan, administrative modernization, and FinAid loan conversions—are already in the white paper,
+but whichever plank goes on the front cover will define how the campus reads your campaign.
+Which plank do you put front and center?
 [ ] Club Reform Plan: Rigorous, data-driven financial audit to defund or dissolve unproductive student groups
 (Ami nods in firm agreement.
 Targeting inefficient clubs directly addresses Takafuji's budget pressures and energizes your Treasury staff, who have been waiting for a decisive push.
@@ -95,7 +95,7 @@ This gives your polling a steady early bump, even if it isn't as headline-grabbi
 {Econ += 2, Gov += 2, Optics += 2, Staff += 2, Poll += 1}
 [ ] FinAid Grant Conversion: Turn non-performing FinAid grants into structured, interest-bearing loans to enforce accountability
 (A heavy silence falls over the room before Ami nods slowly.
-This is a hardline economic proposal aimed at plugging leaks in the welfare budget, and even some of your own staff look uneasy about the backlash it will invite.
+Plugging leaks in the welfare budget excites fiscal hawks, yet even some of your own staff look uneasy about the backlash it will invite.
 While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling)
 {FinAid += 5, Econ += 3, Staff -= 1, Poll -= 3}
 
@@ -115,7 +115,7 @@ Still, staying quiet leaves a vacuum for rumors to fill, trimming your polling s
 [ ] Leak key highlights strategically through Asougi press channels to gauge student reaction before the formal release
 (You authorize a controlled leak of select proposals to Asougi journalists.
 The resulting headlines spark immediate campus chatter, lifting your visibility and polling while letting your team fine-tune your messaging before the full launch.
-This is a shrewd piece of political maneuvering, even if a few observers note how carefully orchestrated it feels)
+You set the campus conversation on your own terms, even if a few sharp-eyed observers note how carefully orchestrated the scoop feels)
 {Poll += 2, Gov += 2, Optics += 1}
 
 Q07. [Primary] Election chatter is rampant in your class, but up to this point, your peers have only observed your campaign through official Treasury announcements.
@@ -153,7 +153,7 @@ a message that resonates with traditionalist voters and nudges your numbers upwa
 [ ] My platform is built on fairness and accountability. Students who contribute to Takafuji have nothing to fear from a transparent Treasury
 (You sidestep the personal jab and reframe your budget rules as protection for active students.
 Hidaka nods along, forced to respect the clean pivot.
-This is a disciplined, media-savvy answer that blunts Asougi's attempt to paint you as heartless and gives your polling a small boost)
+You blunt Asougi's attempt to paint you as heartless and walk away with a small boost in the polls)
 {Clubs += 1, Econ += 2, Poise += 1, Poll += 1}
 [ ] I think Asougi would do better to report actual policy metrics instead of repeating vague rumors. Good day
 (You dismiss Hidaka's framing with a cool look and walk away without giving them another second.
@@ -235,7 +235,7 @@ You keep a clean policy rival in the race and earn his quiet gratitude, though l
 [ ] Hide him briefly, get only the bare minimum explanation needed, and send him out the back exit
 (You let him duck out of sight until the footsteps pass, refusing to get pulled into personal drama.
 The moment the hallway is clear, you tell him to leave and warn him never to repeat a stunt like this.
-This is a strictly pragmatic, low-risk call: you keep your composure intact and avoid getting dragged into a messy scandal right after Primary Day)
+You keep your composure intact and stay cleanly out of a messy dorm scandal right after Primary Day)
 {Yuuki += 1, Poise += 1}
 
 Q11-1. [Hazuki] With Oojima's sudden withdrawal following the late-night scandal,
@@ -310,7 +310,7 @@ Your composure and refusal to entertain nonsense earn quiet nods from serious vo
 [ ] President Mouri's record should be judged on his stalled reforms—not his birth registry. I'd rather keep this debate focused on real accountability
 (You smoothly pivot the absurd question into a disciplined critique of Mouri's governance.
 Steering the room away from conspiracy fluff and back to concrete policy reasserts your command of the stage.
-This is a sharp piece of debate management that leaves Kirsche empty-handed and gives your polling a strong lift)
+Kirsche is left empty-handed at the mic while your polling takes a strong lift)
 {Gov -= 1, Optics += 1, Poise += 2, Poll += 2}
 [ ] If KitsuNews wants to audit administrative records, I suggest they start with their own journalistic standards
 (You lean into the microphone and deliver a dry, deadpan retort aimed straight at the paper.
@@ -329,7 +329,7 @@ Fiscal conservatives nod along, but a bitter murmur spreads through the FinAid s
 [ ] My model expands access—recycling low-interest repayments lets us fund twice as many incoming students as current grants allow
 (You reframe austerity as sustainability, presenting the loan conversion as a way to expand opportunity rather than shrink it.
 Showing how recycled funds keep the safety net solvent for future classes makes a clear, rational case.
-This is a strong pivot that blunts their framing and lifts your polling)
+The pivot blunts their framing on the spot and lifts your polling)
 {FinAid += 1, Econ += 2, Poise += 2, Poll += 2}
 [ ] I'm open to high-achievement waivers and income-contingent repayment caps so no student is ever burdened beyond their means after graduation
 (You offer a practical concession that takes the sharpest edge off the loan proposal.
@@ -362,10 +362,10 @@ if she loses, she'll drop the cold facade and finally tell you why she's cutting
 If she wins, you drop out of the Presidential race immediately.
 Do you take the deal?
 [ ] Accept her challenge. Resolving my family's broken past is worth the risk
-(You agree to her terms and sit down for the match.
-Steadier and better prepared, you defeat her in a tense game of shogi.
-True to her word, a tearful Hazuki finally opens up in private about her lingering guilt over your mother's past.
-You make real progress healing your family rift, though the late-night emotional drain leaves you slightly worn down on the campaign trail)
+(You sit across from her under the dim lamp, matching her reckless sacrifices piece for piece until her hand hovers, trembling, over her cornered King.
+When the wooden tile finally tips with a quiet clack, the sharp sarcasm drains out of her all at once.
+True to her word, a tearful Hazuki stays at the table and finally talks—about your mother, the weight of the Shinonome name, and the guilt she's been drowning for years.
+You make real progress healing the rift between you, though the sleepless night leaves you slightly worn down on the campaign trail)
 {Hazuki += 5, Poise -= 1, Poll -= 1}
 [ ] Reject her drunken ultimatum. I'm not gambling the Treasury's future on a personal vendetta
 (You decline the wager evenly, telling her the election belongs to the student body, not your family's private grievances.
@@ -546,7 +546,7 @@ How does your campaign react to this unprecedented escalation?
 Framing the attack as an unacceptable breach of student safety reassures neutral voters and faculty alike, lifting your polling)
 {Gov += 2, Optics += 2, Poise += 2, Poll += 2}
 [ ] Quietly offer Yuuki the use of a spare Treasury room to rebuild his campaign materials away from the cameras
-(This is a quiet, practical gesture of goodwill.
+(No press releases, no photo-ops—just a spare room key slid across the desk.
 Kept away from Asougi's cameras to avoid rumors of collusion, the temporary workspace lets Yuuki's team get back on their feet.
 It deepens private trust between you, though keeping it quiet means it doesn't shift your public polling)
 {Yuuki += 3, Optics -= 1, Poise += 1}

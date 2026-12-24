@@ -5269,15 +5269,19 @@ function formatYuukiEndingHtml(code) {
 
     if (code === "PD" && F["mouriRejected"]) {
         html = html.replace(
-            "Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence— a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.",
+            "Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.",
             "Running without departmental backing while trying to stay clear of Security's quiet shadow left your campaign stretched thin."
         );
     }
 
     if (code === "E1" && F["Q37E-2"] && !chisatoLeft) {
+        const e1ChisatoLine = F["Q38E-1"]
+            ? "Chisato steps over and punches your shoulder lightly through watery, relieved laughter—still rattled by how long you kept her in the dark, yet unmistakably proud that you blew Moheiji's trap sky-high on live television."
+            : "Chisato offers a tired, relieved smile—still shaken by how far you had to push to beat Moheiji at his own game, yet grateful you didn't let him buy you.";
+
         html = html.replace(
-            "Chisato watches you with quiet, aching disappointment— unsure how the friend she knew turned into someone who beat Moheiji at his own game.",
-            "Chisato offers a tired, relieved smile—still shaken by how far you had to push to beat Moheiji at his own game, yet grateful you didn't let him buy you."
+            "Chisato watches you with quiet, aching disappointment—unsure how the friend she knew turned into someone who beat Moheiji at his own game.",
+            e1ChisatoLine
         );
     }
 
@@ -5317,7 +5321,7 @@ function formatYuukiEndingHtml(code) {
             D1: [["Chisato stands near the doorway, watching you with a quiet, worried expression.", "The doorway stands empty—Chisato walked out weeks ago, and the distance feels wider than ever."]],
             D2: [["Chisato sits at her desk, looking quietly at the floor.", "Chisato's empty desk sits in the corner, a quiet reminder of what this race cost."]],
             D3: [["while Chisato slowly folds leftover banners that already feel like relics from another week.", "while Mifuyu slowly folds leftover banners that already feel like relics from another week."]],
-            E1: [["and Chisato watches you with quiet, aching disappointment— unsure how the friend she knew turned into someone who beat Moheiji at his own game.", "and Chisato's chair sits empty, a quiet reminder of how much you burned down to beat Moheiji at his own game."]],
+            E1: [["and Chisato watches you with quiet, aching disappointment—unsure how the friend she knew turned into someone who beat Moheiji at his own game.", "and Chisato's chair sits empty, a quiet reminder of how much you burned down to beat Moheiji at his own game."]],
             E3: [
                 ["and Chisato sits quietly at her desk in the dim light, staring at the draft withdrawal speech she found on your clipboard.", "and Chisato's empty desk sits in the dim light, a quiet reminder of everything this race cost."],
                 ["and Chisato sits quietly at her desk in the dim light, staring at the empty chairs around her.", "and Chisato's empty desk sits in the dim light, a quiet reminder of everything this race cost."],
@@ -6469,6 +6473,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const F         = takafujiState.flags || {};
     let promptText  = q.prompt;
 
+    if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) {
+        promptText = promptText.replace(
+            "Late at night, a heavily intoxicated Hazuki calls you.",
+            "Not long after you return from a quiet, off-campus evening in Ginji-cho—coffee, chocolate, and an unexpectedly warm date with Yuuki—a heavily intoxicated Hazuki calls you late at night."
+        );
+    }
+
     if (qid === "Q18" && !yuukiOut && takafujiState.Yuuki >= 3) {
         promptText = promptText.replace(
             "Who will you target with your first attack?",
@@ -6495,7 +6506,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "pivots to a brewing scandal implicating Chisato's father.",
             "pivots to Yuuki's push to repeal the mandate—and a brewing scandal implicating Chisato's father."
         );
+    } else if (qid === "Q21" && yuukiOut) {
+        promptText = "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos's campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
     }
+
 
     if (!campaignTrail_temp.questions_json[slotIdx]) {
         campaignTrail_temp.questions_json.push({
