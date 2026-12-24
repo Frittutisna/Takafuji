@@ -779,7 +779,7 @@ Traditionalists grumble about extra committee work, yet the pitch reinforces you
 [ ] Skip unfunded hikes and abolish the 80% Rule right away so clubs can stretch their budgets shopping off-campus
 (You bypass school budget hikes entirely and target the restrictive purchasing rule instead.
 Pointing out that letting clubs shop freely on the open market stretches their yen without costing the school a cent is a sharp, practical argument.
-The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look, and Chisato shifts uneasily at the mention of Takos)
+The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look, and Chisato shifts uneasily at the mention of the 80% Rule)
 {Mouri -= 3, Poll += 2, Clubs -= 2, Econ -= 2, Optics += 1, Eighty += 1}
 
 Q29. [Town Hall] The Town Hall takes a turn for the absurd as Kirsche from KitsuNews steps to the mic, grinning smugly:

@@ -5325,6 +5325,7 @@ function formatYuukiEndingHtml(code) {
             ],
             Z1: [
                 ["You and Chisato stumble into the aisle, chests heaving and legs burning from a dead sprint across campus.", "You stumble into the aisle, chest heaving and legs burning from a dead sprint across campus after getting Chisato to safety."],
+                ["He doesn't ask where you were or why Chisato is still catching her breath beside you.", "He doesn't ask where you were or why you're still catching your breath."],
                 ["Chisato sinks onto the edge of an empty chair, burying her face in her hands.", "You sink onto the edge of an empty chair, burying your face in your hands."]
             ],
             Z2: [["\"I'm sorry...\" Chisato whispers finally, her voice trembling. \"You went through all of that for me... and we lost the whole campaign.\"", "\"I'm sorry...\" Chisato whispers finally, her voice trembling—even after walking away from the campaign, the guilt in her eyes is unmistakable. \"You still came for me... and you lost the whole election.\""]],
@@ -5758,6 +5759,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("rather than blowing up the partnership", "rather than picking a fight with Security");
                 if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("losing Security's backing leaves your team", "cutting off Security's informal channel leaves your team");
             }
+        }
+
+        if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) {
+            previewOut.feedback = previewOut.feedback.replace(", and Chisato shifts uneasily at the mention of the 80% Rule", "");
         }
 
         if (qid === "Q31BCD" && (takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
