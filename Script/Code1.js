@@ -351,7 +351,7 @@ campaignTrail_temp.achievements = {
     },
     "Frenzy MAX": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
-        "description": "Break the Primary so hard that the runoff refuses to load"
+        "description": "Break the Primary so hard that the Runoff refuses to load"
     },
     "Heart of the Hobbyists": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",

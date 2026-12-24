@@ -239,7 +239,7 @@ This is a strictly pragmatic, low-risk call: you keep your composure intact and 
 {Yuuki += 1, Poise += 1}
 
 Q11-1. [Hazuki] With Oojima’s sudden withdrawal following the late-night scandal,
-the runoff is now a direct matchup between you and Moheiji.
+the Runoff is now a direct matchup between you and Moheiji.
 However, his exit has also left a volatile bloc of disaffected, anti-establishment, and Independent voters without a candidate.
 Moheiji is already working the crowd with his usual folksy charm and generous promises.
 At your first rally since the incident, how do you address this rudderless voter bloc?
@@ -460,7 +460,7 @@ While you technically deny the electioneering claim, your tight-lipped delivery 
 {Poise -= 1, Poll -= 1, Optics += 1}
 [Yuuki >= 3] Come clean about the date and relationship with Yuuki
 (You take a calm breath, look straight toward the hall, and state plainly that you were in Ginji-cho with Yuuki—
-not for backroom deals, but on a private date as a couple.
+not for backroom deals, but on a private date as a couple, having a lovely time over coffee and chocolate.
 A wave of stunned gasps turns into warm cheers and applause across the auditorium.
 Being completely candid defuses Moheiji's playful ambush on the spot and makes his prying look nosy and petty,
 giving your polling a major surge while knocking him down—though your stunned campaign staff backstage is clearly rattled by the unscripted reveal)
@@ -530,7 +530,7 @@ Your composure reassures your remaining staff and gives your polling a strong bo
 [ ] Take full responsibility for the internal chaos, apologize to the student body, and withdraw from the race
 (Concluding that the leaks and staff infighting have compromised the dignity of the Treasury's campaign, you call a quiet press briefing.
 You offer a composed apology to the student body for letting internal drama overshadow the election, suspend your campaign, and formally withdraw.
-The sudden resignation stuns Takafuji Academy, leaving the runoff entirely to Moheiji and Yuuki)
+The sudden resignation stuns Takafuji Academy, leaving the Runoff entirely to Moheiji and Yuuki)
 {Poll -= 100, Poise += 2, Ending: SX}
 
 Q20. [Crisis] Returning to the campaign trail after a grueling day of policy briefs,
@@ -548,6 +548,7 @@ It deepens private trust between you, though keeping it quiet means it doesn't s
 {Yuuki += 3, Optics -= 1, Poise += 1}
 [ ] Pause the campaign temporarily and visit the CRC room in person to check on Yuuki and his team
 (Setting aside your schedule, you walk over to the damaged clubroom to make sure Yuuki and his friends are unharmed.
+You brought them a small, neatly wrapped box of chocolates as a polite gesture—only for Yuuki to awkwardly hide it behind his back before Chisato sees it.
 Your advisors wince at the unscripted gesture and grumble about lost campaign hours, but your genuine concern moves Yuuki and softens your reputation with the press.
 Seeing a warmer side beneath your strict exterior wins over undecided voters and gives your polling a strong boost)
 {Yuuki += 5, Optics -= 3, Poll += 3, Staff -= 2}

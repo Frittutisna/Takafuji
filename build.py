@@ -3859,7 +3859,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const enP = document.querySelector("#election_night_content p");
 
             if (enP && /One of many election nights/i.test(enP.textContent || "")) {
-                enP.textContent = "Primary polls have closed across Takafuji Academy. Returns are now coming in—candidates must get 10% of the campus-wide popular vote to advance to the runoff.";
+                enP.textContent = "Primary polls have closed across Takafuji Academy. Returns are now coming in—candidates must get 10% of the campus-wide popular vote to advance to the Runoff.";
             }
         }
 
@@ -4099,7 +4099,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     setTicker('<span>Asougi projects <strong>' + majorityWinner.name + '</strong> wins an outright primary majority!</span><span>' + totalV.toLocaleString() + ' counted</span>');
                 } else if (reportPct >= 100) {
                     if (passedCands.length) {
-                        setTicker('<span>Primary complete—Advancing to the runoff: <strong>' + passedCands.map(function (c) {return c.name}).join(", ") + '</strong></span><span>' + totalV.toLocaleString() + ' counted</span>');
+                        setTicker('<span>Primary complete—Advancing to the Runoff: <strong>' + passedCands.map(function (c) {return c.name}).join(", ") + '</strong></span><span>' + totalV.toLocaleString() + ' counted</span>');
                     } else {
                         setTicker('<span>Primary complete—No candidate cleared the 10% threshold</span><span>' + totalV.toLocaleString() + ' counted</span>');
                     }
@@ -4365,7 +4365,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     '<div class="overlay_window_content" id="election_night_content">' +
                         '<h3>Advisor Feedback</h3>' +
                         '<img src="' + (electionObj.advisor_url || "") + '" width="208" height="128"/>' +
-                        '<p>' + (isGeneral ? (ct.ElectionPopup || "") : 'Primary Night is here. You need 10% of the popular vote to make the runoff') + '</p>' +
+                        '<p>' + (isGeneral ? (ct.ElectionPopup || "") : 'Primary Night is here. You need 10% of the popular vote to make the Runoff') + '</p>' +
                     '</div>' +
                     '<div class="overlay_buttons" id="election_night_buttons">' +
                         '<button id="ok_button">OK</button><br>' +
@@ -5753,7 +5753,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q19BD") {
             if (!takafujiState.ayamePassed && ch.index === 1) {
-                previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame. It clears the runoff field,", "Within hours, Security quietly disciplines the Katagiri officers behind the failed spoiler run,");
+                previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame. It clears the Runoff field,", "Within hours, Security quietly disciplines the Katagiri officers behind the failed spoiler run,");
             }
 
             if (takafujiState.Route === "D" && F["mouriRejected"]) {
