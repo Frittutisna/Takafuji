@@ -541,8 +541,7 @@ Mouri appreciates you holding the line, and traditionalist voters respect the st
 However, defending a rival's convenient disqualification makes you look overly cozy with Security, costing you a slight dip in general polling)
 {Mouri += 2, Optics += 2, Gov += 3, Clubs += 2, Poll -= 1}
 [ ] Distance ourselves from the drama: internal Security disputes aren't our campaign's concern, so pivot straight back to our platform
-(You refuse to give Asougi the quote they're fishing for.
-You refuse to take Asougi's bait, steering every question right back to student clubs and campus issues.
+(You refuse to give Asougi the quote they're fishing for, steering every question right back to student clubs and campus issues.
 Mouri appreciates you keeping his dirty laundry out of the headlines, and staying focused lifts your polling)
 {Poise += 1, Poll += 1, Optics += 1}
 [ ] Express quiet sympathy for Ayame's student volunteers while saying the campaign has to move forward

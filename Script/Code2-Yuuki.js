@@ -9614,7 +9614,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You refuse to give Asougi the quote they're fishing for. You refuse to take Asougi's bait, steering every question right back to student clubs and campus issues. Mouri appreciates you keeping his dirty laundry out of the headlines, and staying focused lifts your polling"
+                        "feedback": "You refuse to give Asougi the quote they're fishing for, steering every question right back to student clubs and campus issues. Mouri appreciates you keeping his dirty laundry out of the headlines, and staying focused lifts your polling"
                     }
                 ]
             },

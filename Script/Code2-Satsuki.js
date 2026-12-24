@@ -3735,7 +3735,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10015,
             "candidate": 1002,
-            "answer_feedback": "A heavy silence falls over the room before Ami nods slowly. Plugging leaks in the welfare budget excites fiscal hawks, yet even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
+            "answer_feedback": "A heavy silence falls over the room before Ami nods slowly. Plugging leaks in the welfare budget excites fiscal hawks, yet even some of your own staff look uneasy about the backlash it will invite. Even so, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
         }
     },
     {
@@ -6027,7 +6027,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "A heavy silence falls over the room before Ami nods slowly. Plugging leaks in the welfare budget excites fiscal hawks, yet even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
+                        "feedback": "A heavy silence falls over the room before Ami nods slowly. Plugging leaks in the welfare budget excites fiscal hawks, yet even some of your own staff look uneasy about the backlash it will invite. Even so, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
                     }
                 ]
             }

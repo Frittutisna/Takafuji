@@ -96,7 +96,7 @@ This gives your polling a steady early bump, even if it isn't as headline-grabbi
 [ ] FinAid Grant Conversion: Turn non-performing FinAid grants into structured, interest-bearing loans to enforce accountability
 (A heavy silence falls over the room before Ami nods slowly.
 Plugging leaks in the welfare budget excites fiscal hawks, yet even some of your own staff look uneasy about the backlash it will invite.
-While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling)
+Even so, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling)
 {FinAid += 5, Econ += 3, Staff -= 1, Poll -= 3}
 
 Q06. [Manifesto] With the content of your manifesto established, Ami raises a crucial tactical question: timing.
