@@ -334,7 +334,7 @@ This is a strong pivot that blunts their framing and lifts your polling)
 [ ] I'm open to high-achievement waivers and income-contingent repayment caps so no student is ever burdened beyond their means after graduation
 (You offer a practical concession that takes the sharpest edge off the loan proposal.
 Promising safeguards for low-income and high-performing students softens your image and reassures moderate voters,
-giving your polling a solid boost—even if a few hardliners on your staff wish you hadn't budged)
+giving your polling a solid boost—though backstage, Ami's jaw tightens in visible alarm at how easily you're bending Treasury orthodoxy)
 {FinAid -= 2, Optics -= 2, Staff -= 1, Poll += 2}
 
 Q16. [Runoff] Ami sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch.
@@ -348,7 +348,8 @@ Traditionalists respect your adherence to the rules, but your field captains sca
 [ ] Step in personally to mediate the spat and offer to share the space so neither side loses their shift
 (You head over and calmly defuse the argument, working out a shared schedule for the metro station.
 Relieved that you stepped in and protected him from a disciplinary mark,
-your FinAid worker quietly spreads word of your fairness among his peers—earning you genuine goodwill and a solid polling boost)
+your FinAid worker quietly spreads word of your fairness among his peers—earning you genuine goodwill and a solid polling boost.
+Back at HQ, Ami pushes her slipping glasses up and mutters that coddling bylaw violators makes the Treasury look soft—her voice carrying a sharp, possessive edge)
 {FinAid -= 3, Optics -= 2, Poll += 2}
 [ ] Order the team to stand down and relocate quietly
 (You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk.
@@ -437,7 +438,7 @@ The moderator cuts your microphone and issues a firm reminder about candidate co
 The awkward reprimand breaks your composure and makes you look imperious in the next day's coverage)
 {Optics += 2, Poise -= 3, Poll -= 5}
 
-Q18-1-A. [Debate, Q18-1] Moheiji adjusts his mask with an easygoing chuckle, sidestepping your budget question entirely.
+Q18-1-A. [Debate, Q18-1 or Q18-3] Moheiji adjusts his mask with an easygoing chuckle, sidestepping your budget question entirely.
 "Now, now, Head Treasurer—budgets are great, but let's talk about something folks actually care about," he says with a playful, conversational warmth into the mic.
 "Just out of friendly curiosity, where were you yesterday from 7PM to 9PM, and who were you with?
 My ears aren't the best, but I heard that two rival candidates were spotted having a cozy chat off-campus in Ginji-cho."
@@ -536,6 +537,8 @@ The sudden resignation stuns Takafuji Academy, leaving the Runoff entirely to Mo
 Q20. [Crisis] Returning to the campaign trail after a grueling day of policy briefs,
 shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack.
 A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake.
+At the Treasury desk, Mifuyu calmly files the CRC's damage inventory in spotless handwriting,
+while Oboro sweeps scorched flyers out of the corridor—a quiet reminder that Yuuki's club is more than a line item.
 Rumors swirl around a half-burned warning note found near the debris, though Security keeps the details under wraps.
 How does your campaign react to this unprecedented escalation?
 [ ] Issue a firm official Treasury statement condemning the attack and ask Security to protect all candidates

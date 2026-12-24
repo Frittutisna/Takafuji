@@ -231,7 +231,7 @@ FinAid students—unused to candidates seeking their votes—quietly take your h
 It earns you genuine credibility on FinAid and anti-establishment issues, though focusing on a smaller niche trims your polling slightly)
 {FinAid -= 3, Gov -= 2, Poll -= 1}
 
-Q10A. [Primary] Heading out the campus gate for curry ingredients, you're suddenly shadowed by Michiru.
+Q10A. [Primary] Heading to Takos for curry ingredients, you're suddenly shadowed by Michiru.
 When you ask why she's following you to the grocery store, she deadpans and produces an order slip bearing Mouri's seal:
 Close Protection and Operations Monitoring Detail.
 Mouri didn't just fund you—he assigned a quiet minder to keep you safe and keep tabs on you.
@@ -253,8 +253,10 @@ She doesn't spill any secrets, but her guarded reaction confirms Mouri is keepin
 {Gov -= 1}
 
 Q10BC. [Black] Ever since you announced your candidacy, a faint unease has lingered whenever you're out in public—a nagging feeling that someone's trailing you.
-While stepping out to the nearby grocery store to pick up ingredients for dinner, that exact sensation returns.
-You catch a subtle shadow out of the corner of your eye; what do you do?
+While heading to Takos for curry ingredients, the shopkeeper rings you up with a worn, anxious sigh—
+murmuring that off-campus discounters are squeezing her margins and the 80% Rule is the only thing keeping the store afloat,
+before tensing slightly when you talk about Chisato.
+On the walk back, that nagging sensation of being watched returns, and you catch a subtle shadow out of the corner of your eye; what do you do?
 [ ] Turn around immediately and confront whoever's there
 (You whip around to face your shadow, only to find Michiru staring blankly back at you.
 Without a trace of embarrassment, she plainly admits to following you.
@@ -729,6 +731,7 @@ Losing your chief organizer right before the Runoff sends shockwaves through HQ,
 Q26. [Runoff] Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the station—
 a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies.
 Standing behind the microphone, you look out at a crowd that isn't just curious anymore; they expect a real candidate for President.
+At the far edge of the park, you briefly catch sight of Oosawa—the girl from the Scandal; supposedly on probation—watching your stage with a cold, bitter stare before slipping into the crowd.
 How do you address the crowd for your first Runoff appearance?
 [ ] Pitch ourselves as the authentic outsider, calling out Satsuki's rigid spreadsheets and Moheiji's slick backroom favors
 (You go straight after the status quo, framing the election as a choice between real student representation and entrenched departmental machines.
@@ -779,7 +782,8 @@ Traditionalists grumble about extra committee work, yet the pitch reinforces you
 [ ] Skip unfunded hikes and abolish the 80% Rule right away so clubs can stretch their budgets shopping off-campus
 (You bypass school budget hikes entirely and target the restrictive purchasing rule instead.
 Pointing out that letting clubs shop freely on the open market stretches their yen without costing the school a cent is a sharp, practical argument.
-The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look, and Chisato shifts uneasily at the mention of the 80% Rule)
+The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look,
+and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder)
 {Mouri -= 3, Poll += 2, Clubs -= 2, Econ -= 2, Optics += 1, Eighty += 1}
 
 Q29. [Town Hall] The Town Hall takes a turn for the absurd as Kirsche from KitsuNews steps to the mic, grinning smugly:

@@ -2909,7 +2909,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1021,
         "fields": {
             "priority": 20,
-            "description": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. Rumors swirl around a half-burned warning note found near the debris, though Security keeps the details under wraps. How does your campaign react to this unprecedented escalation?",
+            "description": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. At the Treasury desk, Mifuyu calmly files the CRC's damage inventory in spotless handwriting, while Oboro sweeps scorched flyers out of the corridor—a quiet reminder that Yuuki's club is more than a line item. Rumors swirl around a half-burned warning note found near the debris, though Security keeps the details under wraps. How does your campaign react to this unprecedented escalation?",
             "likelihood": 1.0
         }
     },
@@ -4005,7 +4005,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10045,
             "candidate": 1002,
-            "answer_feedback": "You offer a practical concession that takes the sharpest edge off the loan proposal. Promising safeguards for low-income and high-performing students softens your image and reassures moderate voters, giving your polling a solid boost—even if a few hardliners on your staff wish you hadn't budged"
+            "answer_feedback": "You offer a practical concession that takes the sharpest edge off the loan proposal. Promising safeguards for low-income and high-performing students softens your image and reassures moderate voters, giving your polling a solid boost—though backstage, Ami's jaw tightens in visible alarm at how easily you're bending Treasury orthodoxy"
         }
     },
     {
@@ -4023,7 +4023,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10047,
             "candidate": 1002,
-            "answer_feedback": "You head over and calmly defuse the argument, working out a shared schedule for the metro station. Relieved that you stepped in and protected him from a disciplinary mark, your FinAid worker quietly spreads word of your fairness among his peers—earning you genuine goodwill and a solid polling boost"
+            "answer_feedback": "You head over and calmly defuse the argument, working out a shared schedule for the metro station. Relieved that you stepped in and protected him from a disciplinary mark, your FinAid worker quietly spreads word of your fairness among his peers—earning you genuine goodwill and a solid polling boost. Back at HQ, Ami pushes her slipping glasses up and mutters that coddling bylaw violators makes the Treasury look soft—her voice carrying a sharp, possessive edge"
         }
     },
     {
@@ -7176,7 +7176,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You offer a practical concession that takes the sharpest edge off the loan proposal. Promising safeguards for low-income and high-performing students softens your image and reassures moderate voters, giving your polling a solid boost—even if a few hardliners on your staff wish you hadn't budged"
+                        "feedback": "You offer a practical concession that takes the sharpest edge off the loan proposal. Promising safeguards for low-income and high-performing students softens your image and reassures moderate voters, giving your polling a solid boost—though backstage, Ami's jaw tightens in visible alarm at how easily you're bending Treasury orthodoxy"
                     }
                 ]
             }
@@ -7244,7 +7244,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You head over and calmly defuse the argument, working out a shared schedule for the metro station. Relieved that you stepped in and protected him from a disciplinary mark, your FinAid worker quietly spreads word of your fairness among his peers—earning you genuine goodwill and a solid polling boost"
+                        "feedback": "You head over and calmly defuse the argument, working out a shared schedule for the metro station. Relieved that you stepped in and protected him from a disciplinary mark, your FinAid worker quietly spreads word of your fairness among his peers—earning you genuine goodwill and a solid polling boost. Back at HQ, Ami pushes her slipping glasses up and mutters that coddling bylaw violators makes the Treasury look soft—her voice carrying a sharp, possessive edge"
                     }
                 ]
             },
@@ -7690,7 +7690,7 @@ const takafujiBank = {
     },
     "Q18-1-A": {
         "id": "Q18-1-A",
-        "tag": "[Debate, Q18-1]",
+        "tag": "[Debate, Q18-1 or Q18-3]",
         "choices": [
             {
                 "index": 1,
@@ -8266,7 +8266,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. Rumors swirl around a half-burned warning note found near the debris, though Security keeps the details under wraps. How does your campaign react to this unprecedented escalation?"
+        "prompt": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. At the Treasury desk, Mifuyu calmly files the CRC's damage inventory in spotless handwriting, while Oboro sweeps scorched flyers out of the corridor—a quiet reminder that Yuuki's club is more than a line item. Rumors swirl around a half-burned warning note found near the debris, though Security keeps the details under wraps. How does your campaign react to this unprecedented escalation?"
     },
     "Q21": {
         "id": "Q21",
@@ -8703,11 +8703,11 @@ const takafujiEndings = {
     },
     "S1": {
         "title": "Iron Ledger",
-        "html": "<h3>S1: Iron Ledger</h3><p>The electronic ticker on the Asougi live broadcast freezes, locking into a crisp navy-blue banner across the bottom of the screen:</p><p>[BREAKING NEWS] HEAD TREASURER SHINONOME SATSUKI ELECTED STUDENT COUNCIL PRESIDENT</p><p>Across the packed Main Hall, orderly, respectful applause fills the room. There is no wild cheering or tearful commotion—just the quiet recognition that the numbers held up. You ran on fiscal discipline, clear rules, and strict accountability, and the student body gave you the mandate to carry it out.</p><p>Within days of taking office, the Treasury's plan moves ahead without a hitch. The Club Reform Plan is implemented as written. Low-output hobby clubs—including the Culinary Research Club—receive formal disbandment notices bearing your seal, their budgets redirected into competitive athletic programs, academic grants, and school reserves. The deficit closes cleanly before the end of the term, and faculty advisors commend your crisp efficiency.</p><p>Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet. Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw. Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gifting went stale weeks ago. Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.</p>"
+        "html": "<h3>S1: Iron Ledger</h3><p>The electronic ticker on the Asougi live broadcast freezes, locking into a crisp navy-blue banner across the bottom of the screen:</p><p>[BREAKING NEWS] HEAD TREASURER SHINONOME SATSUKI ELECTED STUDENT COUNCIL PRESIDENT</p><p>Across the packed Main Hall, orderly, respectful applause fills the room. There is no wild cheering or tearful commotion—just the quiet recognition that the numbers held up. You ran on fiscal discipline, clear rules, and strict accountability, and the student body gave you the mandate to carry it out.</p><p>Within days of taking office, the Treasury's plan moves ahead without a hitch. The Club Reform Plan is implemented as written. Low-output hobby clubs—including the Culinary Research Club—receive formal disbandment notices bearing your seal, their budgets redirected into competitive athletic programs, academic grants, and school reserves. The deficit closes cleanly before the end of the term, and faculty advisors commend your crisp efficiency. Outside your door, Ami runs your outer office with brisk, satisfied precision, guarding your schedule—and the Treasury way—like a vault.</p><p>Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet. Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw. Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gifting went stale weeks ago. Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.</p>"
     },
     "S2": {
         "title": "Balanced Books",
-        "html": "<h3>S2: Balanced Books</h3><p>The electronic ticker on the Asougi live broadcast freezes before switching to a bright navy-blue victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI CLAIMS PRESIDENCY IN BROAD-COALITION VICTORY</p><p>Warm, genuine applause sweeps across the Main Hall—not just from honors students and Treasury staff in the front rows, but from moderate club officers, undecided voters, and even pockets of the FinAid section. You entered this race known as the strict, untouchable Head Treasurer; you leave it having shown that fiscal discipline doesn't have to lack empathy.</p><p>Your first weeks in office set a steady, practical tone for Takafuji Academy. Instead of swinging a blunt axe at student clubs, you roll out a transparent audit system with clear probation and recovery steps for struggling groups, paired with merit waivers that keep vulnerable FinAid students from falling into debt. Even Yuuki—stopping by the Student Council hallway to drop off a revised club charter—offers you a wry smile and a nod of real respect. You didn't give up your spreadsheets; you just made room in them for the students behind the numbers.</p><p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced—both for Takafuji, and for your own peace of mind.</p>"
+        "html": "<h3>S2: Balanced Books</h3><p>The electronic ticker on the Asougi live broadcast freezes before switching to a bright navy-blue victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI CLAIMS PRESIDENCY IN BROAD-COALITION VICTORY</p><p>Warm, genuine applause sweeps across the Main Hall—not just from honors students and Treasury staff in the front rows, but from moderate club officers, undecided voters, and even pockets of the FinAid section. You entered this race known as the strict, untouchable Head Treasurer; you leave it having shown that fiscal discipline doesn't have to lack empathy.</p><p>Your first weeks in office set a steady, practical tone for Takafuji Academy. Instead of swinging a blunt axe at student clubs, you roll out a transparent audit system with clear probation and recovery steps for struggling groups, paired with merit waivers that keep vulnerable FinAid students from falling into debt. Even Yuuki—stopping by the Student Council hallway to drop off a revised club charter—offers you a wry smile and a nod of real respect. You didn't give up your spreadsheets; you just made room in them for the students behind the numbers. Ami tendered a stiff, formal transfer request back to pure auditing rather than serve a softer cabinet—a parting you accepted without regret.</p><p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced—both for Takafuji, and for your own peace of mind.</p>"
     },
     "S3": {
         "title": "Queen of Hearts",
@@ -8715,7 +8715,7 @@ const takafujiEndings = {
     },
     "SM": {
         "title": "Deficit Spending",
-        "html": "<h3>SM: Deficit Spending</h3><p>The electronic ticker on the Asougi live broadcast flashes a bright crimson banner across the screen:</p><p>[BREAKING NEWS] TATSUMI MOHEIJI ELECTED STUDENT COUNCIL PRESIDENT</p><p>Inside Treasury HQ, the air goes chilly. Across the courtyard, cheerful music and loud applause drift over from General Affairs' celebration, nearly drowning out Asougi's surprised studio commentary. Your careful costings, budget warnings, and institutional rigor couldn't outlast Moheiji's easygoing charm, crowd-pleasing promises, and savvy campus networking.</p><p>The shift begins almost immediately. Within days of taking office, Moheiji flashes his usual winning grin and signs off on generous, loosely budgeted grants for the clubs and groups that rallied behind him. Maintenance contracts get handed out with friendly handshakes, FinAid work shifts quietly expand to cover the extra workload, and the Club Reform Plan is cheerfully shelved for the foreseeable future.</p><p>Standing by the Treasury office window, you watch Moheiji wave warmly to passing students across the quad, joking with reporters like he hasn't a care in the world. Your aides look deflated, bracing for a messy fiscal year—yet your posture stays straight. You open a fresh audit binder and uncap your red pen. Moheiji may have won the crowd, yet even the best charmer in the world can't balance a ledger by himself. Every uncosted yen leaves a trail, and when the bills come due, the Treasury will be ready with the math.</p>"
+        "html": "<h3>SM: Deficit Spending</h3><p>The electronic ticker on the Asougi live broadcast flashes a bright crimson banner across the screen:</p><p>[BREAKING NEWS] TATSUMI MOHEIJI ELECTED STUDENT COUNCIL PRESIDENT</p><p>Inside Treasury HQ, the air goes chilly. Across the courtyard, cheerful music and loud applause drift over from General Affairs' celebration, nearly drowning out Asougi's surprised studio commentary. Your careful costings, budget warnings, and institutional rigor couldn't outlast Moheiji's easygoing charm, crowd-pleasing promises, and savvy campus networking.</p><p>The shift begins almost immediately. Within days of taking office, Moheiji flashes his usual winning grin and signs off on generous, loosely budgeted grants for the clubs and groups that rallied behind him. Maintenance contracts get handed out with friendly handshakes, FinAid work shifts quietly expand to cover the extra workload, and the Club Reform Plan is cheerfully shelved for the foreseeable future.</p><p>Standing by the Treasury office window, you watch Moheiji wave warmly to passing students across the quad, joking with reporters like he hasn't a care in the world. Your aides look deflated, bracing for a messy fiscal year—yet your posture stays straight. Beside you, Ami adjusts her glasses with a sharp, vindicated nod, already compiling a list of General Affairs' uncosted promises as you open a fresh audit binder and uncap your red pen. Moheiji may have won the crowd, yet even the best charmer in the world can't balance a ledger by himself. Every uncosted yen leaves a trail, and when the bills come due, the Treasury will be ready with the math.</p>"
     },
     "SX": {
         "title": "Voluntary Audit",
@@ -8723,7 +8723,7 @@ const takafujiEndings = {
     },
     "SY": {
         "title": "Margin of Error",
-        "html": "<h3>SY: Margin of Error</h3><p>The electronic ticker on the Asougi live broadcast clicks to its final, surprising result:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS IN HISTORIC UPSET</p><p>A quiet hush settles over Treasury campaign headquarters, followed by the soft click of pens being set down on clipboards. Your advisors stare at the precinct tables in disbelief, muttering about turnout swings and undecided voters. Every projection, every endorsement, and every budget sheet pointed to a comfortable Treasury win—yet somehow, an ordinary second-year from a snack club closed the gap on sheer sincerity.</p><p>You shut your binder with a crisp, composed snap, refusing to let a trace of bitterness show. There will be no petty recount fights, no backroom stalling, and no sour leaks to Asougi. Ten minutes later, you walk out to the lively crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean, formal handshake in front of the cameras. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him evenly, catching the brief flicker of nerves in his eyes. \"Try not to bankrupt the school in your first month.\"</p><p>Walking back down the quiet evening corridor toward the Treasury office, an unexpected sense of calm settles over you. You lost the Presidency, yet you kept your principles intact—and General Affairs didn't walk away with the gavel either. As Head Treasurer, you'll still be right there keeping Yuuki's idealism anchored to reality. For once in your carefully planned life, a margin of error doesn't feel like a disaster at all.</p>"
+        "html": "<h3>SY: Margin of Error</h3><p>The electronic ticker on the Asougi live broadcast clicks to its final, surprising result:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS IN HISTORIC UPSET</p><p>A quiet hush settles over Treasury campaign headquarters, followed by the soft click of pens being set down on clipboards. Your advisors stare at the precinct tables in disbelief, muttering about turnout swings and undecided voters. Every projection, every endorsement, and every budget sheet pointed to a comfortable Treasury win—yet somehow, an ordinary second-year from a snack club closed the gap on sheer sincerity.</p><p>You shut your binder with a crisp, composed snap, refusing to let a trace of bitterness show. There will be no petty recount fights, no backroom stalling, and no sour leaks to Asougi. Ten minutes later, you walk out to the lively crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean, formal handshake in front of the cameras. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him evenly, catching the brief flicker of nerves in his eyes. \"Try not to bankrupt the school in your first month.\"</p><p>Walking back down the quiet evening corridor toward the Treasury office, an unexpected sense of calm settles over you. You lost the Presidency, yet you kept your principles intact—and General Affairs didn't walk away with the gavel either. Back at Treasury HQ, Ami is already drafting an aggressive opposition memo, though you quietly set it aside—as Head Treasurer, you'll keep Yuuki's idealism anchored to reality without sabotaging him out of spite. For once in your carefully planned life, a margin of error doesn't feel like a disaster at all.</p>"
     },
     "XS": {
         "title": "Bongcloud Opening",
@@ -13180,6 +13180,22 @@ function formatSatsukiEndingHtml(code) {
         }
     }
 
+    if (takafujiState.flags["AmiDismissed"]) {
+        if (code === "SM") {
+            html = html.replace(
+                "Beside you, Ami adjusts her glasses with a sharp, vindicated nod, already compiling a list of General Affairs' uncosted promises as you open a fresh audit binder and uncap your red pen.",
+                "Even after dismissing Ami and rebuilding your inner circle from scratch, your remaining staff falls into step beside you as you open a fresh audit binder and uncap your red pen."
+            );
+        }
+
+        if (code === "SY") {
+            html = html.replace(
+                "Back at Treasury HQ, Ami is already drafting an aggressive opposition memo, though you quietly set it aside—as Head Treasurer, you'll keep Yuuki's idealism anchored to reality without sabotaging him out of spite.",
+                "With Ami's old guard gone from Treasury HQ, there's no one left pushing you to sabotage him out of spite—as Head Treasurer, you'll simply keep Yuuki's idealism anchored to reality."
+            );
+        }
+    }
+
     return html;
 }
 
@@ -13310,7 +13326,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q17") return yuukiOut           ? "Q18-1" : "Q18";
     if (curQid === "Q18") return choiceIdx === 1    ? "Q18-1" : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
 
-    if (curQid === "Q18-1") {
+    if (curQid === "Q18-1" || curQid === "Q18-3") {
         if (!yuukiOut) {
             F["MoheijiRumors"] = true;
             return "Q18-1-A";
@@ -13319,15 +13335,23 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
         return "Q19";
     }
 
-    if (curQid === "Q18-2" || curQid === "Q18-3")   return "Q19";
+    if (curQid === "Q18-2") return "Q19";
 
     if (curQid === "Q18-1-A") {
         if (choiceIdx === 3) F["DateRevealed"] = true;
         return "Q19";
     }
 
-    if (curQid === "Q19")       return F["DateRevealed"]    ? "Q18-1-A-3"   : "Q20";
-    if (curQid === "Q18-1-A-3") return choiceIdx === 1      ? "Q18-1-A-3-1" : "Q20";
+    if (curQid === "Q19") return F["DateRevealed"] ? "Q18-1-A-3" : "Q20";
+
+    if (curQid === "Q18-1-A-3") {
+        if (choiceIdx === 1) {
+            F["AmiDismissed"] = true;
+            return "Q18-1-A-3-1";
+        }
+
+        return "Q20";
+    }
 
     if (curQid === "Q18-1-A-3-1") {
         if (choiceIdx === 3) {
@@ -13354,6 +13378,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const yuukiOut  = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
     const F         = takafujiState.flags || {};
     let promptText  = q.prompt;
+
+    if (qid === "Q18" && !yuukiOut && takafujiState.Yuuki >= 3) {
+        promptText = promptText.replace(
+            "Who will you target with your first attack?",
+            "Across the stage, Moheiji flashes you an unusually knowing wave—making you briefly wonder if he knows something you don't. Who will you target with your first attack?"
+        );
+    }
 
     if (qid === "Q19" && yuukiOut) {
         promptText = promptText.replace(

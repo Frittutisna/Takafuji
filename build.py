@@ -6270,6 +6270,22 @@ function formatSatsukiEndingHtml(code) {
         }
     }
 
+    if (takafujiState.flags["AmiDismissed"]) {
+        if (code === "SM") {
+            html = html.replace(
+                "Beside you, Ami adjusts her glasses with a sharp, vindicated nod, already compiling a list of General Affairs' uncosted promises as you open a fresh audit binder and uncap your red pen.",
+                "Even after dismissing Ami and rebuilding your inner circle from scratch, your remaining staff falls into step beside you as you open a fresh audit binder and uncap your red pen."
+            );
+        }
+
+        if (code === "SY") {
+            html = html.replace(
+                "Back at Treasury HQ, Ami is already drafting an aggressive opposition memo, though you quietly set it aside—as Head Treasurer, you'll keep Yuuki's idealism anchored to reality without sabotaging him out of spite.",
+                "With Ami's old guard gone from Treasury HQ, there's no one left pushing you to sabotage him out of spite—as Head Treasurer, you'll simply keep Yuuki's idealism anchored to reality."
+            );
+        }
+    }
+
     return html;
 }
 
@@ -6400,7 +6416,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q17") return yuukiOut           ? "Q18-1" : "Q18";
     if (curQid === "Q18") return choiceIdx === 1    ? "Q18-1" : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
 
-    if (curQid === "Q18-1") {
+    if (curQid === "Q18-1" || curQid === "Q18-3") {
         if (!yuukiOut) {
             F["MoheijiRumors"] = true;
             return "Q18-1-A";
@@ -6409,15 +6425,23 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
         return "Q19";
     }
 
-    if (curQid === "Q18-2" || curQid === "Q18-3")   return "Q19";
+    if (curQid === "Q18-2") return "Q19";
 
     if (curQid === "Q18-1-A") {
         if (choiceIdx === 3) F["DateRevealed"] = true;
         return "Q19";
     }
 
-    if (curQid === "Q19")       return F["DateRevealed"]    ? "Q18-1-A-3"   : "Q20";
-    if (curQid === "Q18-1-A-3") return choiceIdx === 1      ? "Q18-1-A-3-1" : "Q20";
+    if (curQid === "Q19") return F["DateRevealed"] ? "Q18-1-A-3" : "Q20";
+
+    if (curQid === "Q18-1-A-3") {
+        if (choiceIdx === 1) {
+            F["AmiDismissed"] = true;
+            return "Q18-1-A-3-1";
+        }
+
+        return "Q20";
+    }
 
     if (curQid === "Q18-1-A-3-1") {
         if (choiceIdx === 3) {
@@ -6444,6 +6468,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const yuukiOut  = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
     const F         = takafujiState.flags || {};
     let promptText  = q.prompt;
+
+    if (qid === "Q18" && !yuukiOut && takafujiState.Yuuki >= 3) {
+        promptText = promptText.replace(
+            "Who will you target with your first attack?",
+            "Across the stage, Moheiji flashes you an unusually knowing wave—making you briefly wonder if he knows something you don't. Who will you target with your first attack?"
+        );
+    }
 
     if (qid === "Q19" && yuukiOut) {
         promptText = promptText.replace(
