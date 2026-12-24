@@ -26,7 +26,7 @@ A2: Bass Player
 The final tally drops onto the screen: you finish in a solid, respectable 2nd place.
 To the student body, you ran a surprisingly strong campaign.
 You forced Satsuki to defend her club audits publicly, pushed student welfare into the spotlight, and put your little snack club on the map.
-Chisato lets out a quiet sigh of relief—even without the presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.
+Chisato lets out a quiet sigh of relief—even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.
 
 The real takeaway arrives ten minutes later in Mouri's office.
 Mouri leans back in his chair, glancing over the precinct breakdown with a satisfied nod.
@@ -79,7 +79,7 @@ B2: Pragmatic Shield
 
 The final tally drops onto the screen—close enough to sting, yet still just out of reach.
 A quiet hush settles over the room, followed by a collective sigh of exhaustion.
-You fell short of the presidency by a slim margin.
+You fell short of the Presidency by a slim margin.
 Even so, there are no bitter tears in HQ.
 Looking at the precinct totals, your campaign pulled off something real: you turned a small club's protest into a serious campus coalition.
 
@@ -101,7 +101,7 @@ On Election Day, your coalition drifted apart.
 
 The aftermath of a 3rd-place finish is swift and quiet.
 Mouri wraps up his support with a brief, pragmatic note—no hard feelings, just a clean end to an investment that didn't pan out.
-Meanwhile, the CRC's future is left in the hands of whoever won the presidency, and without a strong vote share, you have little leverage to push back.
+Meanwhile, the CRC's future is left in the hands of whoever won the Presidency, and without a strong vote share, you have little leverage to push back.
 
 Chisato sits quietly at her desk, straightening a stack of leftover flyers in the dim clubroom.
 You tried to play it safe and split the difference—and in the end, you didn't have enough momentum to move the status quo.
@@ -150,9 +150,9 @@ Yet as the numbers settle, a quiet warmth fills the CRC room.
 There are no bitter arguments, no regrets over shady deals, and no compromised principles to look back on.
 
 Chisato steps over and squeezes your hand with a grateful, proud smile.
-ifuyu gently closes her laptop, Oboro passes around a fresh box of Yaoi Sticks, and Non-chan hands out slices of leftover Oojima Rolls.
+Mifuyu gently closes her laptop, Oboro passes around a fresh box of Yaoi Sticks, and Non-chan hands out slices of leftover Oojima Rolls.
 You stepped onto the Main Hall stage without a handler's script, spoke plainly, and made sure ordinary students and FinAid peers were heard.
-You didn't win the presidency, yet you proved a clean grassroots run still matters at Takafuji.
+You didn't win the Presidency, yet you proved a clean grassroots run still matters at Takafuji.
 
 The clubroom stays bright and full of laughter late into the evening.
 Satsuki or Moheiji may hold the title, yet they never shook the friendship that carried your team to the finish line.
@@ -169,15 +169,15 @@ On paper, it's an underdog miracle: an Independent beating both Treasury and Gen
 Inside the President's office, though, the mood is cool and quiet.
 You didn't win this race on idealism alone;
 you won it by digging into the Katagiri–General Affairs mess, trading on sensitive files,
-and using Security's quiet leverage to undercut your rivals when it counted.
+and using Security's leverage to undercut your rivals when it counted.
 
 The office door clicks open, and Mouri steps inside, dropping his usual polite distance.
 He looks at you not like a rookie club president, but like a fellow strategist who just outmaneuvered the board.
-"Congratulations, President Oojima," Mouri says evenly, his voice carrying a quiet note of respect.
+"Congratulations, President Oojima," Mouri says evenly, his voice carrying a note of respect.
 "You pulled on the right threads until the whole board tipped your way.
 But don't kid yourself into thinking you dismantled the game—you just took over the best seat at the table."
 
-He sets a thick folder on your desk—not club petitions, but the quiet off-book accounts, departmental memos, and back-channel contacts that keep Security's influence running smoothly.
+He sets a thick folder on your desk—not club petitions, but the off-book accounts, departmental memos, and back-channel contacts that keep Security's influence running smoothly.
 Chisato stands near the doorway, watching you with a quiet, worried expression.
 The CRC is safe, Satsuki's audits are paused, and FinAid's immediate threat is held off—yet the victory tastes strangely bitter,
 and the easy, carefree snack club you started with feels further away than ever.
@@ -193,7 +193,7 @@ To most students, you're the scrappy Independent who nearly pulled off an upset.
 You know better: 2nd place was the safest landing spot you could have asked for.
 After what you uncovered about the Katagiri Faction and Security's quiet accounting, sitting in the President's chair would have put you right in the middle of a mess you couldn't easily contain.
 
-Ten minutes after the call, Mouri and a quiet representative from the incoming cabinet stop by the room.
+Ten minutes after the call, Mouri and a representative from the incoming cabinet stop by the room.
 There's no fanfare—just a brisk, matter-of-fact understanding.
 "Second place gives everyone room to breathe," Mouri says calmly, setting a sealed envelope on the table.
 "You keep the Katagiri records and Kana's arrangement out of the papers, and in return, your club's budget and status stay completely off the chopping block."
@@ -212,12 +212,12 @@ By stepping away from the campaign trail to chase down Security's internal cover
 you picked a fight with people who knew every rule of campus administration better than you did.
 Mouri didn't need to attack you publicly—his office simply tightened the screws on logistics, permits, and schedules until your ground game ran out of steam.
 
-Inside the CRC room, the mood is quiet and drained.
+Inside the CRC room, the mood is depressing.
 Michiru stands near the corner, looking down with quiet guilt,
 while Chisato slowly folds leftover banners that already feel like relics from another week.
 
 Before the broadcast wraps up, two Security aides stop by to collect the files and copies tied to Mouri's internal investigation.
-They don't raise their voices—just a brisk, thorough sweep that leaves your desk bare.
+They don't raise their voices—just a quick, thorough sweep that leaves your desk bare.
 Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that the matter is closed.
 
 The race is over, the CRC is left hoping for leniency from the new council, and your leverage is gone.
@@ -245,7 +245,7 @@ Moheiji walks over slowly, his mask hiding his expression, though the tight edge
 He claps your shoulder a little too firmly and walks off without another joke.
 You stand holding the presidential seal, yet the victory feels strangely hollow.
 Back at the CRC room, the chairs are mostly empty.
-Non-chan quit when you made the deal, the Supporters' Association walked away, and Chisato watches you with quiet, aching disappointment—
+Non-chan quit when you made the deal, Reiji and Ariake walked away, and Chisato watches you with quiet, aching disappointment—
 unsure how the friend she knew turned into someone who beat Moheiji at his own game.
 You won the Presidency, yet the victory tastes bitter—starting your term with few allies and a clubroom that doesn't feel like home anymore.
 
@@ -280,7 +280,7 @@ You walk back to the CRC room alone.
 Inside, the room is painfully quiet.
 The posters are down, the snacks are packed away—save for a single untouched chocolate bar left on the corner of the table—
 and the lively energy that started this whole run is gone.
-Non-chan left weeks ago, the Supporters' Association broke up,
+Non-chan left weeks ago, Reiji and Ariake broke up the Supporters' Association,
 and Chisato sits quietly at her desk in the dim light, staring at the draft withdrawal speech she found on your clipboard.
 
 "Was it worth it?" she asks softly, not even looking up.
@@ -379,7 +379,7 @@ In the CRC room, Chisato blinks slowly at the television. "Who on Earth is this 
 
 No one answers.
 In any unedited reality of Takafuji Academy, Ayame winning an outright Primary majority is mathematically impossible—which means someone has been tampering with the Dominion voting machines.
-The Runoff is cancelled, the script is thoroughly derailed, and Takafuji now belongs to the Katagiri Faction's most unexpected landslide in history.
+The Runoff is canceled, the script is thoroughly derailed, and Takafuji now belongs to the Katagiri Faction's most unexpected landslide in history.
 
 PM: General Landslide
 
@@ -474,7 +474,7 @@ The deficit closes cleanly before the end of the term, and faculty advisors comm
 
 Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet.
 Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw.
-Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gifting had expired for weeks.
+Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gifting had gone stale weeks ago.
 Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.
 
 S2: Balanced Books
@@ -651,7 +651,7 @@ The campaign banners hanging from the balconies don't flutter in the wind, the c
 and Mouri's Security detail remains locked in a static, looped walking animation against the brick wall.
 
 You stand in the center of the room, looking down at your hands.
-You didn't win the presidency (or perhaps you did), you didn't lose the Primary (or perhaps you did),
+You didn't win the Presidency (or perhaps you did), you didn't lose the Primary (or perhaps you did),
 and you didn't even get kidnapped by a disgraced faction leader or blocked by General Affairs marshals (or perhaps you did).
 Through some bizarre, paradoxical twist of fate—or perhaps a single misplaced gear in the Takafuji Election Machine—your campaign managed to slip entirely outside the parameters of the simulation.
 "Well," Chisato says softly, stepping up beside you and looking out at the frozen world. "I guess... what do we do now?"
@@ -683,7 +683,7 @@ You untangled the wild goose chase and got Chisato back safe—yet the clock ran
 By now, Satsuki and Moheiji have already wrapped up their remarks, and the media took no time in framing your absence as a rookie no-show.
 
 Chisato sinks onto the edge of an empty chair, burying her face in her hands.
-All the late nights, the roll cakes, and the grassroots work didn't end in a big debate clash—just the quiet click of an official timer.
+Your story didn't end in a big debate clash—just the quiet click of an official timer.
 You walk up the steps and rest a hand on the empty wooden podium.
 You saved the person who mattered most, even if your closing speech never got to be heard.
 

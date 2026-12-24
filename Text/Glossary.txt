@@ -9,8 +9,8 @@ Sarue Ai is a loud, hyperactive CRC member and one half of the club's infamous M
 Known for her constant complaining and chaotic energy, she nonetheless pitches in with physical errands and event setups when properly motivated.
 
 Ariake:
-Ariake Mieru is the President of the Doujin Club, a key leader in Yuuki's Supporters' Association, as well as his classmate
-When she's not rallying behind Yuuki, she's often busy with gossips and yaoi doujins.
+Ariake Mieru is the President of the Doujin Club, a key leader in Yuuki's Supporters' Association, as well as Yuuki's classmate.
+When she's not rallying behind Yuuki, she's often busy with gossip and yaoi doujins.
 
 Ami:
 Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seem to sit right on her nose,
@@ -57,7 +57,7 @@ Saving the CRC's budget line and preserving its members' home on campus is the s
 
 Dokkei256:
 Takafuji's second-tier newspaper, more commonly read by policy wonks.
-Known for their dry, by-the-numbers reporting, they shun Asougi's bombastic reporting for a calmer outlook.
+Known for their dry, by-the-numbers reporting, they shun Asougi's sensationalism for a calmer outlook.
 
 Election Committee:
 The ostensibly neutral student body responsible for overseeing Takafuji's Student Council Presidential Election.
@@ -91,21 +91,13 @@ The Katagiri Faction is a hardline rogue faction within Security.
 Rumored to operate independently of President Mouri's direct oversight, whispers of their unauthorized involvement in campus politics
 make them a volatile wildcard during the presidential election cycle.
 
-KitsuNews:
-Takafuji's tabloid. Few ever see anyone actually reading them, yet they always manage to keep their lights on by selling "supplements."
-If there's a media outlet that garners even more hate than Asougi, it would be them.
-
 Kii:
 Monzennaka Kii is a boisterous, energetic CRC member and one half of the club's infamous Monkeys duo alongside Sarue Ai.
 Frequently bickering or grandstanding in the clubroom, she still lends a hand with legwork, bicycle runs, and booth prep when the campaign needs bodies.
 
-Kirsche:
-An eccentric, sharp-tongued student reporter for KitsuNews.
-Notorious for her theatrical flair and smug grin, Kirsche specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates.
-
 KitsuNews:
-A sensationalist student-run campus news outlet and tabloid rival to mainstream Asougi coverage.
-Infamous for rumor-mongering, eccentric reporters, and ambush interviews, KitsuNews thrives on turning minor campaign missteps into campus-wide spectacles.
+Takafuji's tabloid. Few ever see anyone actually reading them, yet they always manage to keep their lights on by selling "supplements."
+If there's a media outlet that garners even more hate than Asougi, it would be them.
 
 Michiru:
 Morishita Michiru is a quiet, cat-like first-year student who joins the CRC right as election season begins.
@@ -137,7 +129,7 @@ Non-chan may look like his polar opposite, but they actually know each other wel
 
 Non-chan:
 Edagawa Nozomi is a third-year student and former President of the CRC.
-Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life.
+Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook on life.
 Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and munching down Oojima Rolls.
 Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club.
 Mouri may look like her polar opposite, but they actually know each other well.
@@ -220,7 +212,7 @@ Takafuji:
 Takafuji Academy is the prestigious, highly structured high school of more than 6,000 students that serves as the setting for the election.
 Driven by intense academic competition and a powerful student self-governance model,
 the academy is administratively divided between the dominant Big Three and a vast web of student clubs.
-Beneath its polished academic reputation lies deep political rivalries, rigid administrative red tape, and systemic class divisions between standard students and FinAid recipients.
+Beneath its polished academic reputation lie deep political rivalries, rigid administrative red tape, and systemic class divisions between standard students and FinAid recipients.
 
 That Guy:
 A wry, exasperated nickname used by rivals, critics, and political insiders to refer to Tatsumi Moheiji, the Head of General Affairs.

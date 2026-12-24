@@ -138,7 +138,7 @@ Your straightforward, practical approach is genuinely appreciated by a class tha
 By treating your peers like reasonable adults rather than a rally crowd, you soften your stiff image and earn a strong bump in support)
 {Poll += 2, Optics -= 1, Poise += 1}
 
-Q08. [Primary] While crossing the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier—
+Q08. [Primary] While walking through the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier—
 except... she appears to be wearing a male uniform today, apparently to keep Asougi's press-club headcount rules satisfied?
 Ignoring the elephant in the room, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper.
 They open with a loaded question:
@@ -146,18 +146,18 @@ Candidate Shinonome, rumors are swirling that character issues—specifically yo
 How do you respond?
 [ ] Governance is not a popularity contest. True leadership means making difficult, fiscally responsible decisions that keep the academy stable
 (You maintain steady eye contact and answer without hesitation.
-The reporter scribbles down your quote, unable to rattle your composure.
+Hidaka scribbles down your quote, unable to rattle your composure.
 The published profile frames you as a disciplined, principled leader who puts the school's budget above easy charm—
 a message that resonates with traditionalist voters and nudges your numbers upward)
 {Optics += 2, Gov += 1, Poise += 1, Poll += 1}
 [ ] My platform is built on fairness and accountability. Students who contribute to Takafuji have nothing to fear from a transparent Treasury
 (You sidestep the personal jab and reframe your budget rules as protection for active students.
-The reporter nods along, forced to respect the clean pivot.
+Hidaka nods along, forced to respect the clean pivot.
 This is a disciplined, media-savvy answer that blunts Asougi's attempt to paint you as heartless and gives your polling a small boost)
 {Clubs += 1, Econ += 2, Poise += 1, Poll += 1}
 [ ] I think Asougi would do better to report actual policy metrics instead of repeating vague rumors. Good day
-(You dismiss the reporter's framing with a cool look and walk away without giving them another second.
-Irritated at being brushed off, the reporter publishes a prickly piece describing you as distant and unapproachable.
+(You dismiss Hidaka's framing with a cool look and walk away without giving them another second.
+Irritated at being brushed off, they publish a prickly piece describing you as distant and unapproachable.
 Ami appreciates you refusing to play into tabloid traps, but the icy exit costs you noticeable support among undecided voters)
 {Poll -= 3, Optics += 2, Staff += 2}
 
@@ -318,7 +318,7 @@ A wave of amused laughter and applause breaks out across the hall at Kirsche's e
 Showing a rare flash of wit humanizes you to undecided voters and gives your numbers a nice lift, even if KitsuNews will be grumpy in tomorrow's issue)
 {Optics -= 2, Poise += 1, Poll += 1}
 
-Q15. [Town Hall] The same persistent Asougi reporter steps up to the microphone, shifting the debate to the campus's most volatile social issue:
+Q15. [Town Hall] Hidaka steps up to the microphone, shifting the debate to the campus's most volatile social issue:
 Systemic economic inequality and the FinAid program remain major flashpoints on campus.
 You have publicly proposed converting non-performing FinAid grants into interest-bearing student loans.
 How do you respond to critics who claim this turns a vital welfare safety net into a debt trap for struggling students?
@@ -329,7 +329,7 @@ Fiscal conservatives nod along, but a bitter murmur spreads through the FinAid s
 [ ] My model expands access—recycling low-interest repayments lets us fund twice as many incoming students as current grants allow
 (You reframe austerity as sustainability, presenting the loan conversion as a way to expand opportunity rather than shrink it.
 Showing how recycled funds keep the safety net solvent for future classes makes a clear, rational case.
-This is a strong pivot that blunts the reporter's framing and lifts your polling)
+This is a strong pivot that blunts their framing and lifts your polling)
 {FinAid += 1, Econ += 2, Poise += 2, Poll += 2}
 [ ] I'm open to high-achievement waivers and income-contingent repayment caps so no student is ever burdened beyond their means after graduation
 (You offer a practical concession that takes the sharpest edge off the loan proposal.
@@ -585,7 +585,7 @@ Without unanimous consent, the moderator begrudgingly denies your request.
 Even though you couldn't buy Yuuki more time, your willingness to try earns you genuine respect and a solid polling lift,
 while voters see straight through Moheiji's convenient stickling for the rules)
 {Yuuki += 1, Optics -= 1, Poll += 2, MoheijiPoll -= 2}
-[ ] Use my authority as the Head Treasurer to request a brief procedural recess
+[ ] Use my authority as Head Treasurer to request a brief procedural recess
 (You step up to the podium and calmly invoke an emergency recess clause, having Treasury officers coordinate with Security backstage.
 Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume.
 The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost)

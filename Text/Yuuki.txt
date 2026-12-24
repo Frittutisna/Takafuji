@@ -299,12 +299,12 @@ It's an avoidable black mark right before the Primary, taking a clear bite out o
 {Poll -= 3, Poise -= 1}
 [ ] Ignore the botched name and stay on message
 (You swallow your pride and stick to your talking points.
-The reporter nods, jotting down your quotes with surprising fairness.
+Hidaka nods, jotting down your quotes with surprising fairness.
 They still print your name as Ooshima in the final column, which is annoying, but staying composed gets your core message across and nudges your polling up)
 {Poll += 1, Poise += 1, Optics += 1}
 [ ] It's Oo-JI-ma. Firmly correct them and make sure they get my name right before we discuss any policy
 (You burn most of your brief interview slot aggressively correcting their pronunciation.
-The reporter sighs, rolls their eyes, and jots down a quick note.
+Hidaka sighs, rolls their eyes, and jots down a quick note.
 The next morning, Asougi profiles you as a thin-skinned candidate whose main platform is pedantic spelling, costing you in the polls)
 {Poll -= 2, Poise -= 2, Optics -= 2}
 
@@ -426,7 +426,7 @@ The hall grows restless as you cut your remarks short to stop the bleeding, taki
 {Poise -= 3, Poll -= 5, Optics -= 2}
 
 Q16. [Primary, ExitPoll >= 5] Right at 8PM, a loud knock hits the club room door.
-It's the same Asougi reporter—now hauling a camera, tripod, and full broadcast rig.
+It's Hidaka again—now hauling a camera, tripod, and full broadcast rig.
 Asougi only sends live crews to candidates with a real shot to make the Runoff, and they want to film your live reactions.
 Do you let them in?
 [ ] Open the doors wide. As much as I dislike Asougi, tonight deserves the spotlight
@@ -435,7 +435,7 @@ They scramble for camera angles while your friends try to look natural.
 Having live lenses in the room cranks up the nerves and stresses out the club slightly, but the free campus-wide coverage gives your polling a solid boost—assuming you actually make the cut)
 {Poll += 2, CRC -= 1}
 [ ] Bar the door. They'll ruin the atmosphere and turn a private moment into a media circus
-(You politely but firmly shut the door, ignoring the reporter's indignant huffs outside.
+(You politely but firmly shut the door, ignoring their indignant huffs outside.
 Chisato and the rest of the club let out a collective sigh of relief as the room settles back into a warm, quiet space.
 Turning away free airtime costs you a small dip in polling, but keeping the moment private lifts your team's spirits)
 {Poll -= 1, CRC += 1}
@@ -478,7 +478,7 @@ He promises he's handling her disqualification imminently—how do you respond?
 [ ] Take his word for it and stick with Security's backing: let Mouri clean up his own mess so we can focus on Satsuki
 (Mouri gives a dry, approving nod, glad to see you thinking like a realist.
 Within hours, Security's administrative office moves to clear Ayame off the board, giving your Runoff numbers a modest bump and keeping your campaign on track.
-Still, leaning this hard on Mouri's cleanup crew makes your clubmates uneasy—and the Katagiri faction won't stay quiet for long)
+Still, leaning this hard on Mouri's cleanup crew makes your clubmates uneasy—and the Katagiri Faction won't stay quiet for long)
 {Mouri += 3, Poise += 1, Poll += 1, CRC -= 2, Gov += 2}
 [ ] Reject him on the spot and declare the relationship over
 (Mouri's easy composure turns cool and unreadable.
@@ -490,7 +490,7 @@ Chisato and the CRC beam with pride and your confidence surges, though the reali
 Q18BD. [Primary]
 Common: Against all odds, you made the Runoff alongside Satsuki and Moheiji!
 Lone Independent: Better yet, you're the only Independent left standing.
-Most anti-establishment voters should break your way, setting up a clean three-way clash for the presidency.
+Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency.
 Before the celebration can truly begin,
 Two Independents: But as the initial wave of joy hits the room, a heavy cloud settles over the CRC.
 Against all odds, a second Independent candidate has also cleared the 10% cut.
@@ -512,7 +512,7 @@ Setting a firm boundary mildly annoys Mouri, but keeping the night for your frie
 Q18C. [Primary]
 Common: Against all odds, you made the Runoff alongside Satsuki and Moheiji!
 Lone Independent: Better yet, you're the only Independent left standing.
-Most anti-establishment voters should break your way, setting up a clean three-way clash for the presidency.
+Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency.
 As the others try to take in the momentous night,
 Two Independents: But as the initial wave of joy hits the room, a heavy cloud settles over the CRC.
 Against all odds, a second Independent candidate has also cleared the 10% cut.
@@ -624,7 +624,7 @@ spending political capital there right now could cost you the election before yo
 You walk away empty-handed, and pushing an impractical ask dims Mouri's view of your political instincts)
 {Mouri -= 2, FinAid += 2, Gov -= 1}
 [ ] Keep FinAid quietly on our agenda to address from the Student Council office once we win
-(You reassure Isara that you've heard her, explaining that winning the presidency first is the surest way to stop Satsuki's loan plan.
+(You reassure Isara that you've heard her, explaining that winning the Presidency first is the surest way to stop Satsuki's loan plan.
 Chisato agrees with the practical approach, and Isara visibly relaxes knowing she won't be put in the spotlight.
 Keeping the campaign focused lifts club morale, though staying quiet on the campaign trail softens your pull with FinAid voters)
 {CRC += 2, FinAid += 1, Gov += 2, Optics += 1}
@@ -804,7 +804,7 @@ Still, picking a fight with the campus tabloid invites snarky follow-up coverage
 It safely avoids giving Kirsche a soundbite and keeps Mouri happy, though looking stiff and evasive costs you a small dip in polling)
 {Poll -= 1, Mouri += 1, Optics += 2}
 
-Q30. [Town Hall] That Asougi reporter now has the microphone, and they ask:
+Q30. [Town Hall] Hidaka now has the microphone, and they ask:
 "Tell us how, in terms of concrete structural reform, you plan to solve the acute FinAid issue."
 Satsuki calmly restates her loan conversion program, while Moheiji follows with an upbeat, folksy spin: more FinAid students means more helping hands around campus.
 What is your structural fix?
@@ -947,7 +947,7 @@ Who do you choose to spend the day off with?
 [Still a member] Chisato
 [Still a member] Mifuyu
 (You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle.
-You brought up the mistaken envelope and her cheeks turned red in embarrassment.
+You bring up the mistaken envelope and her cheeks turn red in embarrassment.
 Between organizing voter notes and grabbing lunch at a quiet cafe, she drops her usual formal reserve and tells you quietly how much working beside you means to her.
 This is a calm, grounding afternoon that lifts club morale and steadies your nerves)
 {CRC += 1, Poise += 1}
@@ -1260,7 +1260,7 @@ You stay on the ballot with your footing intact, though the sleepless night wear
 
 Q38E. [GA-Puppet, Q37E-[12]] You return late at night to the CRC HQ.
 Since you aligned with General Affairs, the room has been practically deserted—
-Non-chan quit, the Supporters' Association disbanded, and the energy from the Primary is gone.
+Non-chan quit, Reiji and Ariake disbanded your Supporters' Association, and the energy from the Primary is gone.
 You find Chisato sitting alone at her desk in the dim light.
 She spotted the withdrawal speech draft that Moheiji wrote for you on your clipboard.
 With tears welling in her eyes, she asks if you really sold out everything you stood for just to play politics with Moheiji.
@@ -1361,7 +1361,7 @@ She slashes wildly, grazing your sleeve, yet you knock her clear of Chisato and 
 Chisato breaks free in tears just as the Monkeys skid up on their bicycles.
 You get Chisato onto a bike, jump on the back pegs, and tear toward the Main Hall, giving your polling a major surge)
 {Poise += 2, Poll += 3, Gov -= 3, CRC += 2}
-[Fail]: (You rush forward, and the shopkeeper panics at your speed. In a reflex swipe, she cuts Chisato across the shoulder before catching your arm as you tackle her.
+[Fail]: (You rush forward, and the shopkeeper panics at your speed. In a reflex swipe, she cuts Chisato across the arm before catching yours as you tackle her.
 You disarm her, yet by the time the Monkeys roll up, both of you are bleeding and in shock.
 There is no speech today—the bikes haul you both straight to the clinic, forcing you to forfeit the election)
 {Ending: Z2}

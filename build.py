@@ -4094,7 +4094,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const passedCands       = anyoneFinalMajority ? [] : rowsData.filter(function (d) {return d.pk !== 1005 && ((bigTwoImmediatePass && (d.pk === 1002 || d.pk === 1003)) || d.votes >= passTarget || (reportPct >= 100 && d.share >= 10))});
 
                 if (majorityWinner) {
-                    setTicker('<span>Asougi projects <strong>' + majorityWinner.name + '</strong> wins an outright primary majority!</span><span>' + totalV.toLocaleString() + ' counted</span>');
+                    setTicker('<span>Asougi projects <strong>' + majorityWinner.name + '</strong> wins an outright Primary majority!</span><span>' + totalV.toLocaleString() + ' counted</span>');
                 } else if (reportPct >= 100) {
                     if (passedCands.length) {
                         setTicker('<span>Primary complete—Advancing to the Runoff: <strong>' + passedCands.map(function (c) {return c.name}).join(", ") + '</strong></span><span>' + totalV.toLocaleString() + ' counted</span>');
@@ -5300,7 +5300,7 @@ function formatYuukiEndingHtml(code) {
     if (chisatoLeft) {
         const swaps = {
             A1: [["You glance over at Chisato and the rest of the CRC.", "You glance over at the rest of the CRC—and the empty chair where Chisato used to sit."]],
-            A2: [["Chisato lets out a quiet sigh of relief—even without the presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.", "Mifuyu lets out a quiet sigh of relief—even without the presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet."]],
+            A2: [["Chisato lets out a quiet sigh of relief—even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.", "Mifuyu lets out a quiet sigh of relief—even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet."]],
             A3: [["Chisato sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment.", "Mifuyu sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment."]],
             B1: [
                 ["Chisato throws her arms around you, laughing through tears, while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.", "Mifuyu, Non-chan, and Hazuki clap and crowd around the desk, though the empty chair where Chisato used to sit keeps the celebration bittersweet."],
@@ -5345,7 +5345,7 @@ function formatYuukiEndingHtml(code) {
             );
         } else if (code === "B3") {
             html = html.replace(
-                "Meanwhile, the CRC's future is left in the hands of whoever won the presidency, and without a strong vote share, you have little leverage to push back.",
+                "Meanwhile, the CRC's future is left in the hands of whoever won the Presidency, and without a strong vote share, you have little leverage to push back.",
                 "Without a strong vote share, you expected the CRC to be first on the chopping block—yet a week later, a crisp Treasury memo from Shinonome Satsuki quietly clears the club through next year's audits."
             );
         } else if (code === "D3") {

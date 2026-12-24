@@ -395,7 +395,7 @@ campaignTrail_temp.achievements = {
     },
     "Sponsored by BetterHelp": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
-        "description": "Stop Hazuki from drinking her woes"
+        "description": "Stop Hazuki from drinking away her woes"
     },
     "Takafuji Legend": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
