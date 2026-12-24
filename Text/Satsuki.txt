@@ -139,7 +139,7 @@ By treating your peers like reasonable adults rather than a rally crowd, you sof
 {Poll += 2, Optics -= 1, Poise += 1}
 
 Q08. [Primary] While walking through the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier—
-except... she appears to be wearing a male uniform today, apparently to keep Asougi's press-club headcount rules satisfied?
+except... she appears to be wearing a male uniform today, apparently to keep Asougi's headcount rules satisfied?
 Ignoring the elephant in the room, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper.
 They open with a loaded question:
 Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead.

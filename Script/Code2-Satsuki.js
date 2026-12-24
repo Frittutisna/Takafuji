@@ -2792,7 +2792,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1008,
         "fields": {
             "priority": 7,
-            "description": "While walking through the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier— except... she appears to be wearing a male uniform today, apparently to keep Asougi's press-club headcount rules satisfied? Ignoring the elephant in the room, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper. They open with a loaded question: Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead. How do you respond?",
+            "description": "While walking through the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier— except... she appears to be wearing a male uniform today, apparently to keep Asougi's headcount rules satisfied? Ignoring the elephant in the room, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper. They open with a loaded question: Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead. How do you respond?",
             "likelihood": 1.0
         }
     },
@@ -6320,7 +6320,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "While walking through the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier— except... she appears to be wearing a male uniform today, apparently to keep Asougi's press-club headcount rules satisfied? Ignoring the elephant in the room, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper. They open with a loaded question: Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead. How do you respond?"
+        "prompt": "While walking through the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier— except... she appears to be wearing a male uniform today, apparently to keep Asougi's headcount rules satisfied? Ignoring the elephant in the room, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper. They open with a loaded question: Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead. How do you respond?"
     },
     "Q09": {
         "id": "Q09",

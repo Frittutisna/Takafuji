@@ -2837,7 +2837,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1013,
         "fields": {
             "priority": 12,
-            "description": "You're walking across the courtyard when you're ambushed by Hidaka, the exact same Asougi reporter who interrogated you earlier. Except... she's wearing a male uniform now—something about Asougi's press-club headcount rules? Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates. To make matters worse, they kick off the interview by introducing you as Candidate Ooshima. How do you handle this?",
+            "description": "You're walking across the courtyard when you're ambushed by Hidaka, the exact same Asougi reporter who interrogated you earlier. Except... she's wearing a male uniform now—something about Asougi's headcount rules? Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates. To make matters worse, they kick off the interview by introducing you as Candidate Ooshima. How do you handle this?",
             "likelihood": 1.0
         }
     },
@@ -8593,7 +8593,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You're walking across the courtyard when you're ambushed by Hidaka, the exact same Asougi reporter who interrogated you earlier. Except... she's wearing a male uniform now—something about Asougi's press-club headcount rules? Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates. To make matters worse, they kick off the interview by introducing you as Candidate Ooshima. How do you handle this?"
+        "prompt": "You're walking across the courtyard when you're ambushed by Hidaka, the exact same Asougi reporter who interrogated you earlier. Except... she's wearing a male uniform now—something about Asougi's headcount rules? Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates. To make matters worse, they kick off the interview by introducing you as Candidate Ooshima. How do you handle this?"
     },
     "Q13A": {
         "id": "Q13A",

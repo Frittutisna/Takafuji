@@ -290,7 +290,7 @@ The class offers polite, lukewarm applause while Satsuki's supporters in the bac
 {Poise -= 2, Poll -= 2, Clubs -= 1, Econ -= 2}
 
 Q12. [Primary] You're walking across the courtyard when you're ambushed by Hidaka, the exact same Asougi reporter who interrogated you earlier.
-Except... she's wearing a male uniform now—something about Asougi's press-club headcount rules?
+Except... she's wearing a male uniform now—something about Asougi's headcount rules?
 Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates.
 To make matters worse, they kick off the interview by introducing you as Candidate Ooshima.
 How do you handle this?
