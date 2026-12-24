@@ -1,8 +1,22 @@
-1. Build up Tomoshita Ami's betrayal & add non-romance closure (Satsuki.txt): Ami jumps abruptly from a cautious rule-follower to fabricating a malicious blackmail leak against her own boss (Q18-1-A-3-1), and vanishes outside the romance path; seed 1–2 earlier lines showing her rigid resentment or panic over Satsuki softening, plus a closing beat in S1, S2, SM, and SY.
-2. Make Satsuki's Ginji-cho ambush less missable: Because Q18-1-A only fires if Satsuki specifically targets Moheiji in Q18 and holds Yuuki >= 3, players can easily skip her strongest original arc; add either an alternate trigger (say, inside Q18-3) or clearer foreshadowing of the off-campus date before the debate.
-3. Cross-pollinate Satsuki.txt with the CRC: Outside Chisato and Isara's brief Q04 scene, Yuuki's clubmates are absent from Satsuki's campaign; adding one short CRC moment (such as Mifuyu submitting club paperwork or appearing after the Q20 bombing) would tie both campaigns into one shared campus.
-4. Re-pace Yuuki's crowded Runoff gauntlet: Between Q20 and Q39, Yuuki jumps rapidly across FinAid classism, a drunken dorm chase, a near-miss car crash, a mock wedding, a spy confession involving life support, a snap audit, and a kidnapping; spacing lighter and darker beats apart—or trimming minor transition filler—would give Chisato's grief and Michiru's guilt more room to land.
-5. Give Oosawa Yuina earlier footing: Unless players stay on Routes A or D, she barely exists beyond backstory; weaving one short earlier mention or hint into the Primary/Runoff makes her late phone call feel earned rather than obligatory.
-6. Overhaul the 80% Rule → bombing → Takos hostage arc: The biggest lift by far, because the box-cutter standoff (Q39BC-Alt) breaks the mod's grounded tone. Pick one direction:
-    1. Ground it: Replace the firework bombing and hostage crisis with a fitting institutional crisis (e.g., Takos cutting off club supply credit, forged receipts, or a coordinated Election Committee ambush) that keeps stakes high without pulp-thriller whiplash.
-    2. Earn it: Seed Chisato's dad's falling out with Takos and the shopkeeper's desperation early in both Yuuki.txt and Satsuki.txt so the late escalation feels foreshadowed rather than dropped in at the eleventh hour.
+1. Build up Tomoshita Ami's betrayal and add non-romance closure for Satsuki:
+Ami jumps abruptly from a cautious rule-follower to fabricating a malicious blackmail leak against her own boss, and vanishes outside the romance path;
+seed 1–2 earlier lines showing her rigid resentment or panic over Satsuki softening, plus a closing beat in S1, S2, SM, and SY.
+
+2. Make Satsuki's Ginji-cho ambush less missable:
+Because Q18-1-A only fires if Satsuki specifically targets Moheiji in Q18 and holds Yuuki >= 3, players can easily skip her strongest original arc;
+add either an alternate trigger (say, inside Q18-3) or clearer foreshadowing of the off-campus date before the debate.
+
+3. Cross-pollinate Satsuki.txt with the CRC:
+Outside Chisato and Isara's brief Q04 scene, Yuuki's clubmates are absent from Satsuki's campaign;
+adding one short CRC moment (such as Mifuyu submitting club paperwork or appearing after the Q20 bombing) would tie both campaigns into one shared campus.
+
+4. Give Oosawa Yuina earlier footing:
+Unless players stay on Routes A or D, she barely exists beyond backstory;
+weaving one short earlier mention or hint into the Primary/Runoff makes her late phone call feel earned rather than obligatory.
+
+5. Overhaul the 80% Rule > Bombing > Takos Hostage arc:
+The biggest lift by far, because the box-cutter standoff breaks the mod's grounded tone. Pick one direction:
+    1. Ground it: Replace the firework bombing and hostage crisis with a fitting institutional crisis
+    (e.g., Takos cutting off club supply credit, forged receipts, or a coordinated Election Committee ambush) that keeps stakes high without pulp-thriller whiplash.
+    2. Earn it: Seed Chisato's dad's falling out with Takos and the shopkeeper's desperation early in both routes,
+    so that the late escalation feels foreshadowed rather than dropped in at the eleventh hour.
