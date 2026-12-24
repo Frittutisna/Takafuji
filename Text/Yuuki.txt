@@ -263,8 +263,8 @@ Without a trace of embarrassment, she plainly admits to following you.
 When you ask why, she tilts her head and says she honestly doesn't know either.
 It's an oddly blunt answer, though knowing who's behind you takes some of the edge off)
 {Route = D}
-[ ] Ignore the feeling, buy the curry ingredients, and head straight back to HQ
-(You decide not to make a scene and press forward, focusing on getting the curry supplies back to the club.
+[ ] Ignore the feeling, keep walking, and head straight back to HQ
+(You decide not to make a scene and press forward, focusing on getting back to the club in one piece.
 As the distant footsteps fade behind you, a nagging unease lingers over the clubroom—leaving you wondering who was back there)
 {CRC -= 1}
 

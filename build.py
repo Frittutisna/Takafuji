@@ -5762,7 +5762,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) {
-            previewOut.feedback = previewOut.feedback.replace(", and Chisato shifts uneasily at the mention of the 80% Rule", "");
+            previewOut.feedback = previewOut.feedback.replace(", and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
         }
 
         if (qid === "Q31BCD" && (takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {

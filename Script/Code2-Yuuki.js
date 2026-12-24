@@ -3380,7 +3380,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10033,
         "fields": {
             "question": 1011,
-            "description": "Ignore the feeling, buy the curry ingredients, and head straight back to HQ",
+            "description": "Ignore the feeling, keep walking, and head straight back to HQ",
             "_takafujiChoiceIndex": 2
         }
     },
@@ -4482,7 +4482,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10033,
             "candidate": 1001,
-            "answer_feedback": "You decide not to make a scene and press forward, focusing on getting the curry supplies back to the club. As the distant footsteps fade behind you, a nagging unease lingers over the clubroom—leaving you wondering who was back there"
+            "answer_feedback": "You decide not to make a scene and press forward, focusing on getting back to the club in one piece. As the distant footsteps fade behind you, a nagging unease lingers over the clubroom—leaving you wondering who was back there"
         }
     },
     {
@@ -8286,7 +8286,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Ignore the feeling, buy the curry ingredients, and head straight back to HQ",
+                "text": "Ignore the feeling, keep walking, and head straight back to HQ",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8297,7 +8297,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You decide not to make a scene and press forward, focusing on getting the curry supplies back to the club. As the distant footsteps fade behind you, a nagging unease lingers over the clubroom—leaving you wondering who was back there"
+                        "feedback": "You decide not to make a scene and press forward, focusing on getting back to the club in one piece. As the distant footsteps fade behind you, a nagging unease lingers over the clubroom—leaving you wondering who was back there"
                     }
                 ]
             }
@@ -19033,7 +19033,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) {
-            previewOut.feedback = previewOut.feedback.replace(", and Chisato shifts uneasily at the mention of the 80% Rule", "");
+            previewOut.feedback = previewOut.feedback.replace(", and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
         }
 
         if (qid === "Q31BCD" && (takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
