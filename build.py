@@ -869,15 +869,15 @@ def build_candidate_state_multiplier_json(mode):
             if abbr == "SC"                 : base[1004] =  4.10
         else:
             base = {
-                1001: 0.420, # Yuuki                (~12-14%)
-                1002: 2.050, # Satsuki              (~44%)
-                1003: 0.900, # Moheiji              (~34-35%)
-                1004: 0.060, # Ayame                (~3%)
-                1005: 0.140, # Other Independents   (~5%)
+                1001: 0.504, # Yuuki                (~14%)
+                1002: 1.800, # Satsuki              (~43%)
+                1003: 1.086, # Moheiji              (~36%)
+                1004: 0.067, # Ayame                (~3%)
+                1005: 0.134, # Other Independents   (~4%)
             }
 
-            if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.18
-            if abbr in ("AH", "FA")         : base[1001] += 0.10
+            if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.16
+            if abbr in ("AH", "FA")         : base[1001] += 0.12
             if abbr == "AF"                 : base[1003] += 0.08
             if abbr == "GA"                 : base[1003] =  5.50
             if abbr == "SC"                 : base[1004] =  1.40
@@ -928,8 +928,9 @@ def build_initial_slots(default_q_ids, bank, player_pk):
                 "model"     : "campaign_trail.answer",
                 "pk"        : a_pk,
                 "fields"    : {
-                    "question"      : q_pk,
-                    "description"   : ch["text"],
+                    "question"              : q_pk,
+                    "description"           : ch["text"],
+                    "_takafujiChoiceIndex"  : ch["index"],
                 },
             })
 
@@ -5107,6 +5108,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 """
 
 YUUKI_CYOA_JS = r"""
+campaignTrail_temp.cyoa             = true;
 campaignTrail_temp.multiple_endings = true;
 campaignTrail_temp.primary          = false;
 campaignTrail_temp.primary_code     = null;
@@ -5266,17 +5268,26 @@ function syncCandidateEndingMessages() {
     yuuki.fields.electoral_loss_message         = e3;
 }
 
-function choiceAllowed(cond) {
+function choiceAllowed(cond, choiceText) {
     if (!cond) return true;
     const c = cond.trim();
 
     if (c === "Route = B")      return takafujiState.Route === "B";
     if (c === "Route = A")      return takafujiState.Route === "A";
     if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B";
-    if (c === "Still a member") return takafujiState.Chisato > -50 && takafujiState.CRC > -20;
-    if (c === "Q37E-1")         return !!takafujiState.flags["Q37E-1"];
-    if (c === "Q37E-2")         return !!takafujiState.flags["Q37E-2"];
-    if (c === "Q37E-3")         return !!takafujiState.flags["Q37E-3"];
+
+    if (c === "Still a member") {
+        if (takafujiState.Route === "E" || takafujiState.CRC <= -50) return false;
+
+        const txt = choiceText || "";
+        if (txt.includes("Chisato") && takafujiState.Chisato <= -50) return false;
+
+        return true;
+    }
+
+    if (c === "Q37E-1") return !!takafujiState.flags["Q37E-1"];
+    if (c === "Q37E-2") return !!takafujiState.flags["Q37E-2"];
+    if (c === "Q37E-3") return !!takafujiState.flags["Q37E-3"];
 
     return true;
 }
@@ -5284,6 +5295,18 @@ function choiceAllowed(cond) {
 function resolveOutcome(choice) {
     const outs = choice.outcomes || [];
     if (outs.length <= 1) return outs[0] || {feedback: "", effects: []};
+
+    if (outs.every(o => /^\d+%$/.test((o.cond || "").trim()))) {
+        const roll  = Math.random() * 100;
+        let acc     = 0;
+
+        for (const o of outs) {
+            acc += parseInt(o.cond.trim(), 10);
+            if (roll < acc) return o;
+        }
+
+        return outs[outs.length - 1];
+    }
 
     for (const o of outs) {
         const c = (o.cond || "").trim();
@@ -5361,7 +5384,7 @@ function applyEffects(effects) {
                     if (val > 0) {
                         const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.90 : 1.00)));
                         step            = val * 0.028 * routeGain;
-                    } else step         = val * 0.042;
+                    } else step         = val * 0.048;
                 }
 
                 adjustGlobal(1001, step);
@@ -5463,8 +5486,8 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q33E")                                                          return "Q34(-1ABCD/E)";
 
     if (curQid === "Q33BCD") {
-        if (choiceIdx === 1 && choiceAllowed("Still a member")) return "Q33-1BCD";
-        if (choiceIdx === 3)                                    return "Q33-3BCD";
+        if (choiceIdx === 1 && choiceAllowed("Still a member", "Chisato"))  return "Q33-1BCD";
+        if (choiceIdx === 3)                                                return "Q33-3BCD";
 
         return "Q34ABCD";
     }
@@ -5537,18 +5560,17 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     qObj.fields.description         = promptText;
     campaignTrail_temp.answers_json = campaignTrail_temp.answers_json.filter(a => a.fields.question !== qPk);
-    const validChoices              = q.choices.filter(ch => choiceAllowed(ch.cond));
+    const validChoices              = q.choices.filter(ch => choiceAllowed(ch.cond, ch.text));
 
     for (const ch of validChoices) {
-        const aPk = takafujiState.nextAnswerPk++;
+        const aPk           = takafujiState.nextAnswerPk++;
+        const previewOut    = resolveOutcome(ch);
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
             pk      : aPk,
-            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index}
+            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
         });
-
-        const previewOut = resolveOutcome(ch);
 
         if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
             model   : "campaign_trail.answer_feedback",
@@ -5723,7 +5745,7 @@ cyoAdventure = function (a) {
         if (takafujiState.currentQid === "Q33-1BCD" && choiceIdx === 1) unlockAch("Wedding Bells");
     }
 
-    const outcome = resolveOutcome(ch);
+    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
     applyEffects(outcome.effects);
 
     if (unlockAch && (prevRoute === "A" || prevRoute            === "B") && takafujiState.Route === "C")    unlockAch("Biting the Hand");
@@ -5886,6 +5908,7 @@ syncCandidateEndingMessages();
 """
 
 SATSUKI_CYOA_JS = r"""
+campaignTrail_temp.cyoa                                             = true;
 campaignTrail_temp.multiple_endings                                 = true;
 campaignTrail_temp.primary                                          = false;
 campaignTrail_temp.primary_code                                     = null;
@@ -6082,13 +6105,13 @@ function applyEffects(effects) {
         if (["Hazuki", "Yuuki", "Staff", "Poise"].includes(v))  takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
         else if (v === "Poll") {
             if (val <= -50) zeroCandidate(1002);
-            else            adjustGlobal(1002, val * 0.008);
+            else            adjustGlobal(1002, val * (val > 0 ? 0.010 : 0.045));
         } else if (v === "MoheijiPoll") {
             if (val <= -50) zeroCandidate(1003);
-            else            adjustGlobal(1003, val * 0.008);
+            else            adjustGlobal(1003, val * (val > 0 ? 0.032 : 0.015));
         } else if (v === "YuukiPoll") {
             if (val <= -50) zeroCandidate(1001);
-            else            adjustGlobal(1001, val * 0.008);
+            else            adjustGlobal(1001, val * (val > 0 ? 0.020 : 0.014));
         }
     }
 
@@ -6113,16 +6136,19 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
         return seq[idx + 1];
     }
 
-    if (curQid === "Q11")                           return choiceIdx === 1              ? "Q11-1"   : "Q12";
-    if (curQid === "Q11-1")                         return "Q12";
-    if (curQid === "Q12")                           return "Q13";
-    if (curQid === "Q13")                           return "Q14";
-    if (curQid === "Q14")                           return "Q15";
-    if (curQid === "Q15")                           return "Q16";
-    if (curQid === "Q16")                           return "Q17";
-    if (curQid === "Q17")                           return takafujiState.Yuuki  <=  -50 ? "Q18-1"   : "Q18";
-    if (curQid === "Q18")                           return choiceIdx            === 1   ? "Q18-1"   : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
-    if (curQid === "Q18-1")                         return takafujiState.Yuuki  >   -50 ? "Q18-1-A" : "Q19";
+    if (curQid === "Q11")   return choiceIdx === 1 ? "Q11-1" : "Q12";
+    if (curQid === "Q11-1") return "Q12";
+    if (curQid === "Q12")   return "Q13";
+    if (curQid === "Q13")   return "Q14";
+    if (curQid === "Q14")   return "Q15";
+    if (curQid === "Q15")   return "Q16";
+    if (curQid === "Q16")   return "Q17";
+
+    const yuukiOut = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
+
+    if (curQid === "Q17")                           return yuukiOut         ? "Q18-1"   : "Q18";
+    if (curQid === "Q18")                           return choiceIdx === 1  ? "Q18-1"   : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
+    if (curQid === "Q18-1")                         return !yuukiOut        ? "Q18-1-A" : "Q19";
     if (curQid === "Q18-2" || curQid === "Q18-3")   return "Q19";
 
     if (curQid === "Q18-1-A") {
@@ -6148,7 +6174,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q19") return "Q20";
     if (curQid === "Q20") return "Q21";
-    if (curQid === "Q21") return takafujiState.Yuuki <= -50 ? "Q23" : "Q22";
+    if (curQid === "Q21") return yuukiOut ? "Q23" : "Q22";
     if (curQid === "Q22") return "Q23";
 
     return null;
@@ -6176,15 +6202,14 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const validChoices              = q.choices.filter(ch => choiceAllowed(ch.cond));
 
     for (const ch of validChoices) {
-        const aPk = takafujiState.nextAnswerPk++;
+        const aPk           = takafujiState.nextAnswerPk++;
+        const previewOut    = resolveOutcome(ch);
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
             pk      : aPk,
-            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index}
+            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
         });
-
-        const previewOut = resolveOutcome(ch);
 
         if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
             model   : "campaign_trail.answer_feedback",
@@ -6232,7 +6257,7 @@ cyoAdventure = function (a) {
         if (takafujiState.currentQid === "Q17" && choiceIdx === 3) unlockAch("Sponsored by BetterHelp");
     }
 
-    const outcome = resolveOutcome(ch);
+    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
     applyEffects(outcome.effects);
 
     const fbText    = (outcome.feedback || "").trim();

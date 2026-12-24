@@ -148,7 +148,7 @@ Yet as the numbers settle, a quiet warmth fills the CRC room.
 There are no bitter arguments, no regrets over shady deals, and no compromised principles to look back on.
 
 Chisato steps over and squeezes your hand with a grateful, proud smile.
-Mifuyu gently closes her laptop, while Non-chan passes around slices of leftover Oojima Roll.
+Mifuyu gently closes her laptop, while Non-chan passes around slices of leftover Oojima Rolls.
 You stepped onto the Main Hall stage without a handler's script, spoke plainly, and made sure ordinary students and FinAid peers were heard.
 You didn't win the presidency, yet you proved a clean grassroots run still matters at Takafuji.
 
@@ -348,7 +348,7 @@ Getting as far as you did on sheer grit was already something to be proud of.
 Looking around at your clubmates gathered around the TV, there's no bitterness or finger-pointing.
 Chisato gives you a tired, proud smile and squeezes your shoulder warmly.
 Mifuyu quietly shuts her laptop, cutting off the broadcast chatter before the anchors can start talking down to the fringe candidates.
-Non-chan takes a cheerful bite of leftover Oojima Roll and gives you an approving nod.
+Non-chan takes a cheerful bite of leftover Oojima Rolls and gives you an approving nod.
 The mood isn't a funeral—it's the quiet satisfaction of a team that went down swinging.
 
 You stood on your own two feet, spoke without anyone's script, and made the campus spend two weeks talking about student clubs, FinAid fairness, and ordinary student life.
@@ -399,7 +399,7 @@ The electronic ticker on the Asougi live broadcast stalls for a beat, your gold 
 
 [BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS OUTRIGHT PRIMARY MAJORITY
 
-Inside the CRC room, Chisato drops her clipboard, Mifuyu's glasses nearly slide off her nose, and Non-chan freezes mid-bite over an Oojima Roll.
+Inside the CRC room, Chisato drops her clipboard, Mifuyu's glasses nearly slide off her nose, and Non-chan freezes mid-bite.
 Over a hundred candidates entered the Primary.
 You were a second-year from a tiny snack club polling in single digits two weeks ago—
 and you just cleared an absolute majority of the entire 6,000-student campus on Primary Night, cancelling the runoff before it even started.
@@ -515,7 +515,7 @@ RuntimeError: Critical Election State Corruption Detected.
 Variable $Route is Null or invalid.
 Execution halted to prevent logic cascade.
 
-Non-chan takes a slow bite of her Oojima Roll, chewing thoughtfully while staring at the static.
+Non-chan takes a slow bite of her Oojima Rolls, chewing thoughtfully while staring at the static.
 "Fascinating. It seems the fundamental laws of our reality have collapsed under the weight of an unhandled conditional branch."
 Outside the window, the campus quad stands unnaturally still.
 The campaign banners hanging from the balconies don't flutter in the wind, the clock tower hands are frozen between seconds,
@@ -665,7 +665,7 @@ and turn Moheiji's cheeky ambush back on General Affairs won over voters across 
 You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.
 
 Once the press crowd finally clears out of the Annex Hall, you step onto the quiet terrace overlooking the quad to catch your breath.
-Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh Oojima Roll.
+Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh batch of Oojima Rolls.
 "Congratulations, Madam President," he says lightly. "Try not to audit my baking budget on day one."
 A rare, unguarded smile crosses your face as you take the box.
 The budgets are intact, the Presidency is yours, and for the first time, you don't have to hide who you are to lead.

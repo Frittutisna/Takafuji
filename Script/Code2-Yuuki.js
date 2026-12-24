@@ -3092,7 +3092,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10001,
         "fields": {
             "question": 1001,
-            "description": "Sure, I guess I have a few minutes to spare"
+            "description": "Sure, I guess I have a few minutes to spare",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3100,7 +3101,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10002,
         "fields": {
             "question": 1001,
-            "description": "No, thanks. I'm not really interested in student politics"
+            "description": "No, thanks. I'm not really interested in student politics",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3108,7 +3110,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10003,
         "fields": {
             "question": 1002,
-            "description": "Absolutely. He's had plenty of time with little to show for it—he should step down now"
+            "description": "Absolutely. He's had plenty of time with little to show for it—he should step down now",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3116,7 +3119,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10004,
         "fields": {
             "question": 1002,
-            "description": "He's clearly flawed, but demanding a resignation weeks before an election is just political theater"
+            "description": "He's clearly flawed, but demanding a resignation weeks before an election is just political theater",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3124,7 +3128,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10005,
         "fields": {
             "question": 1002,
-            "description": "No. I want a proper investigation into the scandal, but I don't think one incident erases everything he's done"
+            "description": "No. I want a proper investigation into the scandal, but I don't think one incident erases everything he's done",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3132,7 +3137,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10006,
         "fields": {
             "question": 1003,
-            "description": "The brilliant, beautiful, and diplomatic Head Treasurer, Shinonome Satsuki, said to be the best candidate we've seen in a decade"
+            "description": "The brilliant, beautiful, and diplomatic Head Treasurer, Shinonome Satsuki, said to be the best candidate we've seen in a decade",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3140,7 +3146,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10007,
         "fields": {
             "question": 1003,
-            "description": "Tatsumi Moheiji, General Affairs"
+            "description": "Tatsumi Moheiji, General Affairs",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3148,7 +3155,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10008,
         "fields": {
             "question": 1003,
-            "description": "One of the Independent candidates"
+            "description": "One of the Independent candidates",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3156,7 +3164,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10009,
         "fields": {
             "question": 1003,
-            "description": "I'm still undecided"
+            "description": "I'm still undecided",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3164,7 +3173,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10010,
         "fields": {
             "question": 1004,
-            "description": "Step in and break it up. I'm not standing by for blatant bullying and classism"
+            "description": "Step in and break it up. I'm not standing by for blatant bullying and classism",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3172,7 +3182,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10011,
         "fields": {
             "question": 1004,
-            "description": "Raise my voice and threaten to call Security if they don't back off right now"
+            "description": "Raise my voice and threaten to call Security if they don't back off right now",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3180,7 +3191,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10012,
         "fields": {
             "question": 1004,
-            "description": "Keep walking and mind my own business"
+            "description": "Keep walking and mind my own business",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3188,7 +3200,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10013,
         "fields": {
             "question": 1005,
-            "description": "I don't trust a slick operator like Moheiji, and we can't let Satsuki shut us down. We need another option"
+            "description": "I don't trust a slick operator like Moheiji, and we can't let Satsuki shut us down. We need another option",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3196,7 +3209,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10014,
         "fields": {
             "question": 1005,
-            "description": "If Moheiji's the only established candidate who can beat her, maybe we don't have a choice. We should reach out to his camp"
+            "description": "If Moheiji's the only established candidate who can beat her, maybe we don't have a choice. We should reach out to his camp",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3204,7 +3218,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10015,
         "fields": {
             "question": 1005,
-            "description": "Let's stay calm—maybe we can present our club's achievements and reason with the Treasury before she wins?"
+            "description": "Let's stay calm—maybe we can present our club's achievements and reason with the Treasury before she wins?",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3212,7 +3227,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10016,
         "fields": {
             "question": 1006,
-            "description": "I'll vote for myself. Challenging the Treasury takes nerve, and I'm ready to step up"
+            "description": "I'll vote for myself. Challenging the Treasury takes nerve, and I'm ready to step up",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3220,7 +3236,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10017,
         "fields": {
             "question": 1006,
-            "description": "I'll vote for Chisato. Her passion for keeping this club alive is stronger than anyone else's, and I think she's the heart of this fight"
+            "description": "I'll vote for Chisato. Her passion for keeping this club alive is stronger than anyone else's, and I think she's the heart of this fight",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3228,7 +3245,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10018,
         "fields": {
             "question": 1006,
-            "description": "I'll vote for Mifuyu. She's level-headed, organized, and exactly the steadying presence we need against Satsuki's machine"
+            "description": "I'll vote for Mifuyu. She's level-headed, organized, and exactly the steadying presence we need against Satsuki's machine",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3236,7 +3254,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10019,
         "fields": {
             "question": 1007,
-            "description": "Focus strictly on opposing Satsuki's Club Reform Plan"
+            "description": "Focus strictly on opposing Satsuki's Club Reform Plan",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3244,7 +3263,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10020,
         "fields": {
             "question": 1007,
-            "description": "Out-promise the opposition: pledge not just to save club budgets, but to double funding for all student organizations"
+            "description": "Out-promise the opposition: pledge not just to save club budgets, but to double funding for all student organizations",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3252,7 +3272,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10021,
         "fields": {
             "question": 1007,
-            "description": "Make anti-discrimination reform the cornerstone, pledging to tackle the systemic classism faced by FinAid students"
+            "description": "Make anti-discrimination reform the cornerstone, pledging to tackle the systemic classism faced by FinAid students",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3260,7 +3281,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10022,
         "fields": {
             "question": 1008,
-            "description": "Accept without hesitation. We need every advantage we can get, even if it means working closely with Mouri's team"
+            "description": "Accept without hesitation. We need every advantage we can get, even if it means working closely with Mouri's team",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3268,7 +3290,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10023,
         "fields": {
             "question": 1008,
-            "description": "Agree to a temporary alliance, but make it clear that he plays by our rules, not the other way around"
+            "description": "Agree to a temporary alliance, but make it clear that he plays by our rules, not the other way around",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3276,7 +3299,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10024,
         "fields": {
             "question": 1008,
-            "description": "Politely decline. We're running to save our club, not to be someone else's front"
+            "description": "Politely decline. We're running to save our club, not to be someone else's front",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3284,7 +3308,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10025,
         "fields": {
             "question": 1009,
-            "description": "Yes—we need hard commitments. Distribute Mouri's pledge cards and have our volunteers sign first"
+            "description": "Yes—we need hard commitments. Distribute Mouri's pledge cards and have our volunteers sign first",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3292,7 +3317,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10026,
         "fields": {
             "question": 1009,
-            "description": "Rebrand it like '92 Perot: collect grassroots petition signatures showing students want us in this fight"
+            "description": "Rebrand it like '92 Perot: collect grassroots petition signatures showing students want us in this fight",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3300,7 +3326,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10027,
         "fields": {
             "question": 1009,
-            "description": "No way. This is a high school election, not a recruitment drive—I won't ask classmates to sign loyalty pledges"
+            "description": "No way. This is a high school election, not a recruitment drive—I won't ask classmates to sign loyalty pledges",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3308,7 +3335,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10028,
         "fields": {
             "question": 1010,
-            "description": "He's not a girl, but why not bring Oboro along?"
+            "description": "He's not a girl, but why not bring Oboro along?",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3316,7 +3344,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10029,
         "fields": {
             "question": 1010,
-            "description": "Michiru"
+            "description": "Michiru",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3324,7 +3353,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10030,
         "fields": {
             "question": 1010,
-            "description": "Non-chan"
+            "description": "Non-chan",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3332,7 +3362,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10031,
         "fields": {
             "question": 1010,
-            "description": "One of the monkeys"
+            "description": "One of the monkeys",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3340,7 +3371,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10032,
         "fields": {
             "question": 1011,
-            "description": "Turn around immediately and confront whoever's trailing"
+            "description": "Turn around immediately and confront whoever's trailing",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3348,7 +3380,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10033,
         "fields": {
             "question": 1011,
-            "description": "Ignore the feeling, buy the curry ingredients, and head straight back to HQ"
+            "description": "Ignore the feeling, buy the curry ingredients, and head straight back to HQ",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3356,7 +3389,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10034,
         "fields": {
             "question": 1012,
-            "description": "Be blunt: Satsuki's reform will disband the CRC. It might sound small, but it matters to us—please back us"
+            "description": "Be blunt: Satsuki's reform will disband the CRC. It might sound small, but it matters to us—please back us",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3364,7 +3398,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10035,
         "fields": {
             "question": 1012,
-            "description": "Deliver a polished, sharp attack on Satsuki's Club Reform Plan, painting the Treasury as a joyless machine"
+            "description": "Deliver a polished, sharp attack on Satsuki's Club Reform Plan, painting the Treasury as a joyless machine",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3372,7 +3407,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10036,
         "fields": {
             "question": 1012,
-            "description": "Make a grand plea for school tradition and promise huge budget hikes for every club"
+            "description": "Make a grand plea for school tradition and promise huge budget hikes for every club",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3380,7 +3416,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10037,
         "fields": {
             "question": 1013,
-            "description": "Forget this. I'm not dealing with Asougi's tabloid games or whoever you are. No comment"
+            "description": "Forget this. I'm not dealing with Asougi's tabloid games or whoever you are. No comment",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3388,7 +3425,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10038,
         "fields": {
             "question": 1013,
-            "description": "Ignore the botched name and stay on message"
+            "description": "Ignore the botched name and stay on message",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3396,7 +3434,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10039,
         "fields": {
             "question": 1013,
-            "description": "It's Oo-JI-ma. Firmly correct them and make sure they get my name right before we discuss any policy"
+            "description": "It's Oo-JI-ma. Firmly correct them and make sure they get my name right before we discuss any policy",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3404,7 +3443,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10040,
         "fields": {
             "question": 1014,
-            "description": "Absolutely. If sharing a little booth space gets us a loyal, hardworking coalition, I'm more than happy to make that trade"
+            "description": "Absolutely. If sharing a little booth space gets us a loyal, hardworking coalition, I'm more than happy to make that trade",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3412,7 +3452,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10041,
         "fields": {
             "question": 1014,
-            "description": "I'll agree, but my campaign material has to stay front and center. I won't let our booth turn into a mini-Comiket"
+            "description": "I'll agree, but my campaign material has to stay front and center. I won't let our booth turn into a mini-Comiket",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3420,7 +3461,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10042,
         "fields": {
             "question": 1014,
-            "description": "No, thanks—I won't let our booth turn into a hobby stall and make my campaign look like a joke"
+            "description": "No, thanks—I won't let our booth turn into a hobby stall and make my campaign look like a joke",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3428,7 +3470,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10043,
         "fields": {
             "question": 1015,
-            "description": "Pass the hat to the CRC members and cover the 30,000 yen out of our own pockets"
+            "description": "Pass the hat to the CRC members and cover the 30,000 yen out of our own pockets",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3436,7 +3479,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10044,
         "fields": {
             "question": 1015,
-            "description": "Skip classes to bake and sell Non-chan's favorite Oojima Rolls at the Primary Day booth"
+            "description": "Skip classes to bake and sell Non-chan's favorite Oojima Rolls at the Primary Day booth",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3444,7 +3488,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10045,
         "fields": {
             "question": 1015,
-            "description": "Ask Hazuki for a personal loan"
+            "description": "Ask Hazuki for a personal loan",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3452,7 +3497,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10046,
         "fields": {
             "question": 1015,
-            "description": "Ask Security for backdoor emergency funding"
+            "description": "Ask Security for backdoor emergency funding",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3460,7 +3506,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10047,
         "fields": {
             "question": 1016,
-            "description": "Try to recite Mifuyu’s original draft off the top of my head"
+            "description": "Try to recite Mifuyu’s original draft off the top of my head",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3468,7 +3515,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10048,
         "fields": {
             "question": 1016,
-            "description": "Read whatever is inside the envelope out loud"
+            "description": "Read whatever is inside the envelope out loud",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3476,7 +3524,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10049,
         "fields": {
             "question": 1016,
-            "description": "Set the folder aside and wing the whole speech on the fly"
+            "description": "Set the folder aside and wing the whole speech on the fly",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3484,7 +3533,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10050,
         "fields": {
             "question": 1017,
-            "description": "Open the doors wide. As much as I dislike Asougi, tonight deserves the spotlight"
+            "description": "Open the doors wide. As much as I dislike Asougi, tonight deserves the spotlight",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3492,7 +3542,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10051,
         "fields": {
             "question": 1017,
-            "description": "Bar the door. They'll ruin the atmosphere and turn a private moment into a media circus"
+            "description": "Bar the door. They'll ruin the atmosphere and turn a private moment into a media circus",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3500,7 +3551,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10052,
         "fields": {
             "question": 1018,
-            "description": "..."
+            "description": "...",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3508,7 +3560,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10053,
         "fields": {
             "question": 1019,
-            "description": "Let her go. Mouri's backing helped get us into the runoff, and we can't afford to keep him waiting"
+            "description": "Let her go. Mouri's backing helped get us into the runoff, and we can't afford to keep him waiting",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3516,7 +3569,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10054,
         "fields": {
             "question": 1019,
-            "description": "Tell her to stay, and text Mouri that strategy can wait until morning—tonight is for celebrating as a team"
+            "description": "Tell her to stay, and text Mouri that strategy can wait until morning—tonight is for celebrating as a team",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3524,7 +3578,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10055,
         "fields": {
             "question": 1020,
-            "description": "Accept his apology, but demand he clean house quickly so we can focus on Satsuki"
+            "description": "Accept his apology, but demand he clean house quickly so we can focus on Satsuki",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3532,7 +3587,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10056,
         "fields": {
             "question": 1020,
-            "description": "Use his slip-up as leverage to demand full control over our campaign strategy and access to Security's resources without strings"
+            "description": "Use his slip-up as leverage to demand full control over our campaign strategy and access to Security's resources without strings",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3540,7 +3596,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10057,
         "fields": {
             "question": 1020,
-            "description": "Express deep disappointment and make it clear that we no longer trust his leadership or his department"
+            "description": "Express deep disappointment and make it clear that we no longer trust his leadership or his department",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3548,7 +3605,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10058,
         "fields": {
             "question": 1021,
-            "description": "Step in personally and firmly tell them to knock it off"
+            "description": "Step in personally and firmly tell them to knock it off",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3556,7 +3614,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10059,
         "fields": {
             "question": 1021,
-            "description": "Let Chisato handle them—she's the only one they'll actually listen to anyway"
+            "description": "Let Chisato handle them—she's the only one they'll actually listen to anyway",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3564,7 +3623,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10060,
         "fields": {
             "question": 1021,
-            "description": "Redirect their energy towards the huge stack of paperwork so they're too busy to complain"
+            "description": "Redirect their energy towards the huge stack of paperwork so they're too busy to complain",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3572,7 +3632,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10061,
         "fields": {
             "question": 1022,
-            "description": "Stand openly behind FinAid students and make their treatment a core plank of our campaign"
+            "description": "Stand openly behind FinAid students and make their treatment a core plank of our campaign",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3580,7 +3641,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10062,
         "fields": {
             "question": 1022,
-            "description": "Bring the issue privately to Mouri and ask if Security can quietly step in to protect FinAid students"
+            "description": "Bring the issue privately to Mouri and ask if Security can quietly step in to protect FinAid students",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3588,7 +3650,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10063,
         "fields": {
             "question": 1022,
-            "description": "Keep FinAid quietly on our agenda to address from the Student Council office once we win"
+            "description": "Keep FinAid quietly on our agenda to address from the Student Council office once we win",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3596,7 +3659,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10064,
         "fields": {
             "question": 1023,
-            "description": "Ignore it and head back to my room. She's an adult, and getting involved will only invite trouble"
+            "description": "Ignore it and head back to my room. She's an adult, and getting involved will only invite trouble",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3604,7 +3668,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10065,
         "fields": {
             "question": 1023,
-            "description": "Walk her to the entrance of the girls' wing and make sure she gets inside safely before heading back"
+            "description": "Walk her to the entrance of the girls' wing and make sure she gets inside safely before heading back",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3612,7 +3677,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10066,
         "fields": {
             "question": 1023,
-            "description": "Escort her all the way up the stairs to make sure she doesn't pass out on the way"
+            "description": "Escort her all the way up the stairs to make sure she doesn't pass out on the way",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3620,7 +3686,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10067,
         "fields": {
             "question": 1024,
-            "description": "Fight for Unity"
+            "description": "Fight for Unity",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3628,7 +3695,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10068,
         "fields": {
             "question": 1024,
-            "description": "Together We Stand"
+            "description": "Together We Stand",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3636,7 +3704,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10069,
         "fields": {
             "question": 1024,
-            "description": "Vote Outside The Box"
+            "description": "Vote Outside The Box",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3644,7 +3713,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10070,
         "fields": {
             "question": 1024,
-            "description": "Yes We Can"
+            "description": "Yes We Can",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3652,7 +3722,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10071,
         "fields": {
             "question": 1025,
-            "description": "..."
+            "description": "...",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3660,7 +3731,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10072,
         "fields": {
             "question": 1026,
-            "description": "Comfort her, apologize for scaring her, and let her stay"
+            "description": "Comfort her, apologize for scaring her, and let her stay",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3668,7 +3740,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10073,
         "fields": {
             "question": 1026,
-            "description": "Set a gentle boundary: thank her for caring, but tell her moving in is too extreme and she should head home"
+            "description": "Set a gentle boundary: thank her for caring, but tell her moving in is too extreme and she should head home",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3676,7 +3749,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10074,
         "fields": {
             "question": 1026,
-            "description": "Reprimand her for making my near-death scare all about her own baggage"
+            "description": "Reprimand her for making my near-death scare all about her own baggage",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3684,7 +3758,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10075,
         "fields": {
             "question": 1027,
-            "description": "Pitch ourselves as the authentic outsider, calling out Satsuki's rigid spreadsheets and Moheiji's slick backroom favors"
+            "description": "Pitch ourselves as the authentic outsider, calling out Satsuki's rigid spreadsheets and Moheiji's slick backroom favors",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3692,7 +3767,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10076,
         "fields": {
             "question": 1027,
-            "description": "Focus on practical compromise, offering a balanced vision that protects clubs while keeping realistic budget standards"
+            "description": "Focus on practical compromise, offering a balanced vision that protects clubs while keeping realistic budget standards",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3700,7 +3776,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10077,
         "fields": {
             "question": 1027,
-            "description": "Make a personal, grassroots appeal and share why the CRC matters to us and to ordinary student life"
+            "description": "Make a personal, grassroots appeal and share why the CRC matters to us and to ordinary student life",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3708,7 +3785,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10078,
         "fields": {
             "question": 1027,
-            "description": "Put the spotlight directly on the FinAid crisis, pledging to tackle campus classism and block the loan conversion plan"
+            "description": "Put the spotlight directly on the FinAid crisis, pledging to tackle campus classism and block the loan conversion plan",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3716,7 +3794,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10079,
         "fields": {
             "question": 1028,
-            "description": "The biggest problem facing Takafuji Academy isn't a shortage of funds or club budgets—it's institutional complacency"
+            "description": "The biggest problem facing Takafuji Academy isn't a shortage of funds or club budgets—it's institutional complacency",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3724,7 +3803,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10080,
         "fields": {
             "question": 1029,
-            "description": "Triple Lock on club funding: annual increases matching inflation, headcount growth, or 2.5%—whichever is highest"
+            "description": "Triple Lock on club funding: annual increases matching inflation, headcount growth, or 2.5%—whichever is highest",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3732,7 +3812,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10081,
         "fields": {
             "question": 1029,
-            "description": "End Treasury freezes with a participatory budgeting council where club reps vote directly on surplus funds"
+            "description": "End Treasury freezes with a participatory budgeting council where club reps vote directly on surplus funds",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3740,7 +3821,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10082,
         "fields": {
             "question": 1029,
-            "description": "Skip unfunded hikes and abolish the 80% Rule right away so clubs can stretch their budgets shopping off-campus"
+            "description": "Skip unfunded hikes and abolish the 80% Rule right away so clubs can stretch their budgets shopping off-campus",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3748,7 +3830,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10083,
         "fields": {
             "question": 1030,
-            "description": "Reject the premise: Mouri's stalled reforms are right in front of us, no birth certificate needed"
+            "description": "Reject the premise: Mouri's stalled reforms are right in front of us, no birth certificate needed",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3756,7 +3839,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10084,
         "fields": {
             "question": 1030,
-            "description": "Lean into the joke: we should audit Security's budget receipts before we start auditing birth registries"
+            "description": "Lean into the joke: we should audit Security's budget receipts before we start auditing birth registries",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3764,7 +3848,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10085,
         "fields": {
             "question": 1030,
-            "description": "Tell KitsuNews to check their own sources before wasting everyone's time with tabloid rumors"
+            "description": "Tell KitsuNews to check their own sources before wasting everyone's time with tabloid rumors",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3772,7 +3857,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10086,
         "fields": {
             "question": 1030,
-            "description": "No comment"
+            "description": "No comment",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3780,7 +3866,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10087,
         "fields": {
             "question": 1031,
-            "description": "Commission a full investigation into FinAid discrimination and expand the HR Department by cutting election subsidies for the Big Three"
+            "description": "Commission a full investigation into FinAid discrimination and expand the HR Department by cutting election subsidies for the Big Three",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3788,7 +3875,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10088,
         "fields": {
             "question": 1031,
-            "description": "The answer isn't loan traps nor unpaid shifts—it's to repeal the mandatory labor requirement and fold FinAid students into standard grants"
+            "description": "The answer isn't loan traps nor unpaid shifts—it's to repeal the mandatory labor requirement and fold FinAid students into standard grants",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3796,7 +3884,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10089,
         "fields": {
             "question": 1031,
-            "description": "Reform the oversight committee first—without fixing how funds are managed, big promises are empty talk"
+            "description": "Reform the oversight committee first—without fixing how funds are managed, big promises are empty talk",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3804,7 +3893,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10090,
         "fields": {
             "question": 1031,
-            "description": "Strictly enforce anti-bullying rules to protect FinAid students; every dropout is lost tuition, and those saved funds will go straight to club budgets"
+            "description": "Strictly enforce anti-bullying rules to protect FinAid students; every dropout is lost tuition, and those saved funds will go straight to club budgets",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3812,7 +3902,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10091,
         "fields": {
             "question": 1032,
-            "description": "Call out his backroom wheeling and dealing at our next rally, framing it as proof General Affairs just buys loyalty"
+            "description": "Call out his backroom wheeling and dealing at our next rally, framing it as proof General Affairs just buys loyalty",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3820,7 +3911,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10092,
         "fields": {
             "question": 1032,
-            "description": "Meet with Association club leaders privately to reaffirm our shared vision and offer realistic budget protections once elected"
+            "description": "Meet with Association club leaders privately to reaffirm our shared vision and offer realistic budget protections once elected",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3828,7 +3920,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10093,
         "fields": {
             "question": 1032,
-            "description": "Counter his pitch by promising to abolish the 80% Rule so clubs can spend their budgets off-campus freely"
+            "description": "Counter his pitch by promising to abolish the 80% Rule so clubs can spend their budgets off-campus freely",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3836,7 +3929,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10094,
         "fields": {
             "question": 1032,
-            "description": "Ignore the rumors and keep focused on reaching everyday voters across campus"
+            "description": "Ignore the rumors and keep focused on reaching everyday voters across campus",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3844,7 +3938,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10095,
         "fields": {
             "question": 1033,
-            "description": "Have Security step in to cite the violation and clear the spot without involving our own team"
+            "description": "Have Security step in to cite the violation and clear the spot without involving our own team",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3852,7 +3947,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10096,
         "fields": {
             "question": 1033,
-            "description": "File a formal complaint with the Election Committee and demand Satsuki's campaign forfeit the spot"
+            "description": "File a formal complaint with the Election Committee and demand Satsuki's campaign forfeit the spot",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3860,7 +3956,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10097,
         "fields": {
             "question": 1033,
-            "description": "Offer a peaceful compromise, realizing he's a FinAid student under pressure from Satsuki's team"
+            "description": "Offer a peaceful compromise, realizing he's a FinAid student under pressure from Satsuki's team",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3868,7 +3965,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10098,
         "fields": {
             "question": 1033,
-            "description": "Drop the issue and set up elsewhere—reporting a student pressured into breaking rules only hurts him"
+            "description": "Drop the issue and set up elsewhere—reporting a student pressured into breaking rules only hurts him",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3876,7 +3974,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10099,
         "fields": {
             "question": 1034,
-            "description": "Chisato"
+            "description": "Chisato",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3884,7 +3983,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10100,
         "fields": {
             "question": 1034,
-            "description": "Mifuyu"
+            "description": "Mifuyu",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3892,7 +3992,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10101,
         "fields": {
             "question": 1034,
-            "description": "Michiru"
+            "description": "Michiru",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3900,7 +4001,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10102,
         "fields": {
             "question": 1034,
-            "description": "Isara"
+            "description": "Isara",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3908,7 +4010,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10103,
         "fields": {
             "question": 1035,
-            "description": "Satsuki"
+            "description": "Satsuki",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3916,7 +4019,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10104,
         "fields": {
             "question": 1035,
-            "description": "Moheiji"
+            "description": "Moheiji",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3924,7 +4028,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10105,
         "fields": {
             "question": 1035,
-            "description": "Both"
+            "description": "Both",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3932,7 +4037,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10106,
         "fields": {
             "question": 1036,
-            "description": "Doesn't your Club Reform Plan strip away campus culture and reduce student life to a cold spreadsheet?"
+            "description": "Doesn't your Club Reform Plan strip away campus culture and reduce student life to a cold spreadsheet?",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3940,7 +4046,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10107,
         "fields": {
             "question": 1036,
-            "description": "How can you talk about fiscal fairness when your FinAid loan conversion traps struggling students in debt just to stay in school?"
+            "description": "How can you talk about fiscal fairness when your FinAid loan conversion traps struggling students in debt just to stay in school?",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3948,7 +4055,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10108,
         "fields": {
             "question": 1036,
-            "description": "Why do you insist on enforcing the 80% Rule instead of letting student clubs shop on the open market?"
+            "description": "Why do you insist on enforcing the 80% Rule instead of letting student clubs shop on the open market?",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3956,7 +4064,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10109,
         "fields": {
             "question": 1037,
-            "description": "Send Chisato in to highlight our outsider energy and contrast it with Satsuki's stiff delivery"
+            "description": "Send Chisato in to highlight our outsider energy and contrast it with Satsuki's stiff delivery",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3964,7 +4073,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10110,
         "fields": {
             "question": 1037,
-            "description": "Have Mifuyu talk quietly with broadsheet reporters to walk through our club audit compromise and show we're serious on policy"
+            "description": "Have Mifuyu talk quietly with broadsheet reporters to walk through our club audit compromise and show we're serious on policy",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3972,7 +4082,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10111,
         "fields": {
             "question": 1037,
-            "description": "I'm not playing spin-room games. My debate answers speak for themselves, so let's pack up and head home"
+            "description": "I'm not playing spin-room games. My debate answers speak for themselves, so let's pack up and head home",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3980,7 +4091,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10112,
         "fields": {
             "question": 1037,
-            "description": "Why send surrogates? I'm the candidate—I'll walk into the spin room and answer reporters' questions myself"
+            "description": "Why send surrogates? I'm the candidate—I'll walk into the spin room and answer reporters' questions myself",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3988,7 +4100,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10113,
         "fields": {
             "question": 1038,
-            "description": "Launch an all-out flyer blitz across busy hubs like the metro station and main cafeteria"
+            "description": "Launch an all-out flyer blitz across busy hubs like the metro station and main cafeteria",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3996,7 +4109,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10114,
         "fields": {
             "question": 1038,
-            "description": "Reach out to neutral, mid-sized groups like the Track Team and Debate Club to earn their endorsements"
+            "description": "Reach out to neutral, mid-sized groups like the Track Team and Debate Club to earn their endorsements",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -4004,7 +4118,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10115,
         "fields": {
             "question": 1038,
-            "description": "Hold an open-mic rally in the central courtyard to keep the pressure on Satsuki and Moheiji"
+            "description": "Hold an open-mic rally in the central courtyard to keep the pressure on Satsuki and Moheiji",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -4012,7 +4127,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10116,
         "fields": {
             "question": 1039,
-            "description": "Thank everyone from the heart and remind them that whatever happens tomorrow, what we built together was worth it"
+            "description": "Thank everyone from the heart and remind them that whatever happens tomorrow, what we built together was worth it",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -4020,7 +4136,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10117,
         "fields": {
             "question": 1039,
-            "description": "Keep everyone focused and warn them that Satsuki and Moheiji will pull out all the stops in the final hours"
+            "description": "Keep everyone focused and warn them that Satsuki and Moheiji will pull out all the stops in the final hours",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -4028,7 +4145,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10118,
         "fields": {
             "question": 1039,
-            "description": "Spend the evening going over turnout targets, precinct notes, and poll-watching assignments"
+            "description": "Spend the evening going over turnout targets, precinct notes, and poll-watching assignments",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -4036,7 +4154,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10119,
         "fields": {
             "question": 1040,
-            "description": "Call Mouri and ask Security's legal team to step in and assert jurisdiction over the Committee"
+            "description": "Call Mouri and ask Security's legal team to step in and assert jurisdiction over the Committee",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -4044,7 +4163,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10120,
         "fields": {
             "question": 1040,
-            "description": "Hand over our financial ledger right away and let Mifuyu dismantle their claims with spotless accounting"
+            "description": "Hand over our financial ledger right away and let Mifuyu dismantle their claims with spotless accounting",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -4052,7 +4172,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10121,
         "fields": {
             "question": 1040,
-            "description": "Make a public scene and call the audit Moheiji's attempt to rig the race"
+            "description": "Make a public scene and call the audit Moheiji's attempt to rig the race",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -4060,7 +4181,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10122,
         "fields": {
             "question": 1040,
-            "description": "Stay up all night auditing every receipt with the team so our books are airtight by morning"
+            "description": "Stay up all night auditing every receipt with the team so our books are airtight by morning",
+            "_takafujiChoiceIndex": 4
         }
     }
 ];
@@ -4459,7 +4581,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10044,
             "candidate": 1001,
-            "answer_feedback": "This is a grueling, exhausting gamble. You skip several classes to bake batch after batch of roll cakes, taking yourself off the trail at a busy moment—but the booth brings in 50,000 yen in profit. You fill the war chest without touching anyone's allowance, lift club morale, and score a charming organic PR bump as students line up for the Oojima Roll"
+            "answer_feedback": "This is a grueling, exhausting gamble. You skip several classes to bake batch after batch of roll cakes, taking yourself off the trail at a busy moment—but the booth brings in 50,000 yen in profit. You fill the war chest without touching anyone's allowance, lift club morale, and score a charming organic PR bump as students line up for the Oojima Rolls"
         }
     },
     {
@@ -6703,7 +6825,7 @@ tooltipList = [
         "explanationText": "The highest governing body representing north of 6,000 students within Takafuji. Composed of executive officers and led by the Student Council President, the council holds absolute authority over budget distribution, club permits, welfare allocations, and campus regulations. Securing the Council Presidency is the ultimate prize of the election, granting its holder the power to either enforce strict austerity or fundamentally rewrite the school's policies."
     },
     {
-        "searchString": "Oojima Roll",
+        "searchString": "Oojima Rolls",
         "explanationText": "Yuuki's signature homemade dessert—a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits. A beloved staple of CRC clubroom gatherings, it occasionally doubles as an unlikely goodwill ambassador for the Oojima campaign."
     },
     {
@@ -6732,7 +6854,7 @@ tooltipList = [
     },
     {
         "searchString": "Non-chan",
-        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and enjoying a good slice of Oojima Roll. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club.",
+        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and munching down Oojima Rolls. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Non-chan.webp"
     },
     {
@@ -6852,7 +6974,7 @@ tooltipList = [
     },
     {
         "searchString": "CRC",
-        "explanationText": "A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket. Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Roll), the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment. Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run."
+        "explanationText": "A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket. Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Rolls), the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment. Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run."
     },
     {
         "searchString": "Kii",
@@ -8731,7 +8853,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "This is a grueling, exhausting gamble. You skip several classes to bake batch after batch of roll cakes, taking yourself off the trail at a busy moment—but the booth brings in 50,000 yen in profit. You fill the war chest without touching anyone's allowance, lift club morale, and score a charming organic PR bump as students line up for the Oojima Roll"
+                        "feedback": "This is a grueling, exhausting gamble. You skip several classes to bake batch after batch of roll cakes, taking yourself off the trail at a busy moment—but the booth brings in 50,000 yen in profit. You fill the war chest without touching anyone's allowance, lift club morale, and score a charming organic PR bump as students line up for the Oojima Rolls"
                     }
                 ]
             },
@@ -8810,7 +8932,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -4
                             }
                         ],
                         "feedback": "The moment Security tries to move funds into your ledger, Asougi auditors catch wind of the paper trail. Ever the pragmatist, Mouri cuts his losses on the spot—canceling the transfer, denying involvement, and quietly pulling Security's backing. Left with no extra cash, no allies, and an ugly rumor hanging over HQ, your polling takes a sharp hit"
@@ -8943,7 +9065,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -4
+                                "val": -5
                             },
                             {
                                 "var": "Optics",
@@ -9992,7 +10114,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             },
                             {
                                 "var": "Poise",
@@ -10108,7 +10230,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -5
                             }
                         ],
                         "feedback": "Exhausted and rattled, you pull away and reprimand her for crowding your space and turning your accident into a crisis about her and her late brother. Hurt pride takes over fast—fighting back tears, she declares she \"obviously isn't needed here,\" grabs her bag, and quits as your campaign manager on the spot. Losing your chief organizer right before the runoff sends shockwaves through HQ, taking a steep toll on club morale and your polling"
@@ -10587,7 +10709,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -4
+                                "val": -10
                             }
                         ],
                         "feedback": "You lay out a sweeping plan to strip Big Three campaign subsidies and pour the funds into an expanded campus HR office. In the moment, the hall cheers loudly—taking cash from the big departments sounds like a populist slam dunk. Once the dust settles, however, the backlash hits from every angle. Asougi runs a sharp editorial warning that an empowered HR board could police student speech, while Mouri calmly tears the proposal apart in private— pointing out that hallway teasing leaves no paper trail, meaning unchecked HR authority would turn FinAid complaints into an administrative minefield. Your team is shaken, Mouri is livid, and your polling takes a heavy hit"
@@ -10926,7 +11048,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             },
                             {
                                 "var": "Clubs",
@@ -11876,7 +11998,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -4
                             },
                             {
                                 "var": "Poise",
@@ -11977,7 +12099,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -4
                             }
                         ],
                         "feedback": "You lead your team out the back exit, leaving the Annex Hall entirely to Treasury and General Affairs. With nobody pushing back on their framing, morning coverage paints your platform as half-baked, causing a sharp drop in polling"
@@ -12026,7 +12148,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -4
                             },
                             {
                                 "var": "Optics",
@@ -12227,7 +12349,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -5
                             },
                             {
                                 "var": "Gov",
@@ -12543,7 +12665,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -5
                             },
                             {
                                 "var": "Poise",
@@ -12968,7 +13090,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -4
                             }
                         ],
                         "feedback": "The reality of taking on a big department with zero gear hits all at once. Facing tomorrow's stage with nothing left feels hopeless, and Chisato quietly wraps an arm around your shoulder as club spirits and momentum sag"
@@ -13605,7 +13727,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": 4
+                                "val": 8
                             },
                             {
                                 "var": "MoheijiPoll",
@@ -13636,7 +13758,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": 3
+                                "val": 6
                             },
                             {
                                 "var": "MoheijiPoll",
@@ -13679,7 +13801,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": 4
+                                "val": 5
                             },
                             {
                                 "var": "SatsukiPoll",
@@ -13731,7 +13853,7 @@ const takafujiEndings = {
     },
     "C3": {
         "title": "Unbroken Light",
-        "html": "<h3>C3: Unbroken Light</h3><p>The Asougi anchor reads the final numbers in a warm, respectful tone: your campaign finishes in a hard-fought 3rd place. Running a completely unbacked Independent campaign against two well-funded departmental machines was always going to be an uphill climb. Yet as the numbers settle, a quiet warmth fills the CRC room. There are no bitter arguments, no regrets over shady deals, and no compromised principles to look back on.</p><p>Chisato steps over and squeezes your hand with a grateful, proud smile. Mifuyu gently closes her laptop, while Non-chan passes around slices of leftover Oojima Roll. You stepped onto the Main Hall stage without a handler's script, spoke plainly, and made sure ordinary students and FinAid peers were heard. You didn't win the presidency, yet you proved a clean grassroots run still matters at Takafuji.</p><p>The clubroom stays bright and full of laughter late into the evening. Satsuki or Moheiji may hold the title, yet they never shook the friendship that carried your team to the finish line. You lost the vote, yet you kept your integrity—and your club's spirit—completely intact.</p>"
+        "html": "<h3>C3: Unbroken Light</h3><p>The Asougi anchor reads the final numbers in a warm, respectful tone: your campaign finishes in a hard-fought 3rd place. Running a completely unbacked Independent campaign against two well-funded departmental machines was always going to be an uphill climb. Yet as the numbers settle, a quiet warmth fills the CRC room. There are no bitter arguments, no regrets over shady deals, and no compromised principles to look back on.</p><p>Chisato steps over and squeezes your hand with a grateful, proud smile. Mifuyu gently closes her laptop, while Non-chan passes around slices of leftover Oojima Rolls. You stepped onto the Main Hall stage without a handler's script, spoke plainly, and made sure ordinary students and FinAid peers were heard. You didn't win the presidency, yet you proved a clean grassroots run still matters at Takafuji.</p><p>The clubroom stays bright and full of laughter late into the evening. Satsuki or Moheiji may hold the title, yet they never shook the friendship that carried your team to the finish line. You lost the vote, yet you kept your integrity—and your club's spirit—completely intact.</p>"
     },
     "D1": {
         "title": "Shadow Minister",
@@ -13771,7 +13893,7 @@ const takafujiEndings = {
     },
     "PC": {
         "title": "Unbowed and Unbroken",
-        "html": "<h3>PC: Unbowed and Unbroken</h3><p>The final tally drops onto the screen, and a quiet, gentle stillness settles over the cramped CRC room. You didn't clear the 10% threshold—a result everyone in the room, deep down, knew was the likeliest outcome the moment you politely turned Mouri down. Watching the ticker stop doesn't feel like a shock so much as the weight of the odds catching up.</p><p>Running a true Independent campaign with no departmental backing, no big budget, and no organized machine was an uphill battle from day one. You were a small snack club taking on two entrenched campus departments with hand-painted banners, courtyard speeches, and homemade roll cakes. Getting as far as you did on sheer grit was already something to be proud of.</p><p>Looking around at your clubmates gathered around the TV, there's no bitterness or finger-pointing. Chisato gives you a tired, proud smile and squeezes your shoulder warmly. Mifuyu quietly shuts her laptop, cutting off the broadcast chatter before the anchors can start talking down to the fringe candidates. Non-chan takes a cheerful bite of leftover Oojima Roll and gives you an approving nod. The mood isn't a funeral—it's the quiet satisfaction of a team that went down swinging.</p><p>You stood on your own two feet, spoke without anyone's script, and made the campus spend two weeks talking about student clubs, FinAid fairness, and ordinary student life. You didn't make the runoff, and you couldn't stop Satsuki's spreadsheets on your own, yet you proved regular students can still raise their voices without selling out.</p><p>As you help Chisato pack up the leftover flyers, a genuine sense of relief washes over you. The election is over, yet your friendships are intact and the CRC is still standing for now—and you finished the race completely on your own terms.</p>"
+        "html": "<h3>PC: Unbowed and Unbroken</h3><p>The final tally drops onto the screen, and a quiet, gentle stillness settles over the cramped CRC room. You didn't clear the 10% threshold—a result everyone in the room, deep down, knew was the likeliest outcome the moment you politely turned Mouri down. Watching the ticker stop doesn't feel like a shock so much as the weight of the odds catching up.</p><p>Running a true Independent campaign with no departmental backing, no big budget, and no organized machine was an uphill battle from day one. You were a small snack club taking on two entrenched campus departments with hand-painted banners, courtyard speeches, and homemade roll cakes. Getting as far as you did on sheer grit was already something to be proud of.</p><p>Looking around at your clubmates gathered around the TV, there's no bitterness or finger-pointing. Chisato gives you a tired, proud smile and squeezes your shoulder warmly. Mifuyu quietly shuts her laptop, cutting off the broadcast chatter before the anchors can start talking down to the fringe candidates. Non-chan takes a cheerful bite of leftover Oojima Rolls and gives you an approving nod. The mood isn't a funeral—it's the quiet satisfaction of a team that went down swinging.</p><p>You stood on your own two feet, spoke without anyone's script, and made the campus spend two weeks talking about student clubs, FinAid fairness, and ordinary student life. You didn't make the runoff, and you couldn't stop Satsuki's spreadsheets on your own, yet you proved regular students can still raise their voices without selling out.</p><p>As you help Chisato pack up the leftover flyers, a genuine sense of relief washes over you. The election is over, yet your friendships are intact and the CRC is still standing for now—and you finished the race completely on your own terms.</p>"
     },
     "PS": {
         "title": "First-Round Audit",
@@ -13783,7 +13905,7 @@ const takafujiEndings = {
     },
     "PY": {
         "title": "Veritas Girls",
-        "html": "<h3>PY: Veritas Girls</h3><p>The electronic ticker on the Asougi live broadcast stalls for a beat, your gold bar rocketing past Satsuki, past Moheiji, and straight through the 50% ceiling before breaking the studio graphics:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Inside the CRC room, Chisato drops her clipboard, Mifuyu's glasses nearly slide off her nose, and Non-chan freezes mid-bite over an Oojima Roll. Over a hundred candidates entered the Primary. You were a second-year from a tiny snack club polling in single digits two weeks ago— and you just cleared an absolute majority of the entire 6,000-student campus on Primary Night, cancelling the runoff before it even started.</p><p>On television, the Asougi anchor nervously loosens his collar, squinting at the precinct returns as if expecting them to rearrange themselves. Satsuki is speechless at Treasury HQ, Moheiji's mask practically radiates confusion, and Mouri quietly closes his dossier in the back of the Security office, muttering something about \"statistically impossible variables.\" Nobody in Takafuji Academy can explain how a grassroots snack club outvoted every political machine on campus combined in the first round.</p><p>...Of course, you know exactly how it happened. Somewhere just beyond the fourth wall, another clubroom's window leaks monitor light and whiffs of Frenzy MAX energy drinks in the dark of night. Whether they juiced the multipliers or rewrote the laws of campus arithmetic by hand, congratulations: The Primary broke, the game skipped its second half, and you speedran your way straight into the Presidency.</p>"
+        "html": "<h3>PY: Veritas Girls</h3><p>The electronic ticker on the Asougi live broadcast stalls for a beat, your gold bar rocketing past Satsuki, past Moheiji, and straight through the 50% ceiling before breaking the studio graphics:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Inside the CRC room, Chisato drops her clipboard, Mifuyu's glasses nearly slide off her nose, and Non-chan freezes mid-bite. Over a hundred candidates entered the Primary. You were a second-year from a tiny snack club polling in single digits two weeks ago— and you just cleared an absolute majority of the entire 6,000-student campus on Primary Night, cancelling the runoff before it even started.</p><p>On television, the Asougi anchor nervously loosens his collar, squinting at the precinct returns as if expecting them to rearrange themselves. Satsuki is speechless at Treasury HQ, Moheiji's mask practically radiates confusion, and Mouri quietly closes his dossier in the back of the Security office, muttering something about \"statistically impossible variables.\" Nobody in Takafuji Academy can explain how a grassroots snack club outvoted every political machine on campus combined in the first round.</p><p>...Of course, you know exactly how it happened. Somewhere just beyond the fourth wall, another clubroom's window leaks monitor light and whiffs of Frenzy MAX energy drinks in the dark of night. Whether they juiced the multipliers or rewrote the laws of campus arithmetic by hand, congratulations: The Primary broke, the game skipped its second half, and you speedran your way straight into the Presidency.</p>"
     },
     "PK": {
         "title": "N21C-03-257",
@@ -13799,7 +13921,7 @@ const takafujiEndings = {
     },
     "XY": {
         "title": "System Failure",
-        "html": "<h3>XY: System Failure</h3><p>The electronic ticker on the Asougi live broadcast flickers erratically, the crisp graphical overlay suddenly breaking into a shower of garbled text and corrupted hexadecimal values.</p><p>[ERROR 0x000000FF: ROUTE_UNDEFINED_OR_CORRUPTED]</p><p>The broadcast anchor on screen freezes mid-sentence, his face looping continuously over a three-frame glitch while the audio hums with a low, mechanical buzzing noise. Inside the CRC room, the quiet tension drops into complete, surreal confusion. Chisato blinks, tilting her head as she taps the side of the television monitor. \"Wait... what just happened to the feed? Did the signal die?\" Mifuyu opens her laptop to check the official school election portal, but the screen immediately fills with endless lines of unhandled exceptions and missing variable flags.</p><p>RuntimeError: Critical Election State Corruption Detected. Variable $Route is Null or invalid. Execution halted to prevent logic cascade.</p><p>Non-chan takes a slow bite of her Oojima Roll, chewing thoughtfully while staring at the static. \"Fascinating. It seems the fundamental laws of our reality have collapsed under the weight of an unhandled conditional branch.\" Outside the window, the campus quad stands unnaturally still. The campaign banners hanging from the balconies don't flutter in the wind, the clock tower hands are frozen between seconds, and Mouri’s Security detail remains locked in a static, looped walking animation against the brick wall.</p><p>You stand in the center of the room, looking down at your hands. You didn't win the presidency (or perhaps you did), you didn't lose the Primary (or perhaps you did), and you didn't even get kidnapped by a disgraced faction leader or blocked by General Affairs marshals (or perhaps you did). Through some bizarre, paradoxical twist of fate—or perhaps a single misplaced gear in the Takafuji Election Machine—your campaign managed to slip entirely outside the parameters of the simulation. \"Well,\" Chisato says softly, stepping up beside you and looking out at the frozen world. \"I guess... what do we do now?\" You have achieved the ultimate secret ending: transcending the political oligopoly, breaking the state variables, and marooning your campaign in the void between lines of code.</p><p>Developer Note: If you are reading this in-game, congratulations! You found a broken route flag or a missing variable check. Please report the choice sequence that brought you here so I can patch the script!</p>"
+        "html": "<h3>XY: System Failure</h3><p>The electronic ticker on the Asougi live broadcast flickers erratically, the crisp graphical overlay suddenly breaking into a shower of garbled text and corrupted hexadecimal values.</p><p>[ERROR 0x000000FF: ROUTE_UNDEFINED_OR_CORRUPTED]</p><p>The broadcast anchor on screen freezes mid-sentence, his face looping continuously over a three-frame glitch while the audio hums with a low, mechanical buzzing noise. Inside the CRC room, the quiet tension drops into complete, surreal confusion. Chisato blinks, tilting her head as she taps the side of the television monitor. \"Wait... what just happened to the feed? Did the signal die?\" Mifuyu opens her laptop to check the official school election portal, but the screen immediately fills with endless lines of unhandled exceptions and missing variable flags.</p><p>RuntimeError: Critical Election State Corruption Detected. Variable $Route is Null or invalid. Execution halted to prevent logic cascade.</p><p>Non-chan takes a slow bite of her Oojima Rolls, chewing thoughtfully while staring at the static. \"Fascinating. It seems the fundamental laws of our reality have collapsed under the weight of an unhandled conditional branch.\" Outside the window, the campus quad stands unnaturally still. The campaign banners hanging from the balconies don't flutter in the wind, the clock tower hands are frozen between seconds, and Mouri’s Security detail remains locked in a static, looped walking animation against the brick wall.</p><p>You stand in the center of the room, looking down at your hands. You didn't win the presidency (or perhaps you did), you didn't lose the Primary (or perhaps you did), and you didn't even get kidnapped by a disgraced faction leader or blocked by General Affairs marshals (or perhaps you did). Through some bizarre, paradoxical twist of fate—or perhaps a single misplaced gear in the Takafuji Election Machine—your campaign managed to slip entirely outside the parameters of the simulation. \"Well,\" Chisato says softly, stepping up beside you and looking out at the frozen world. \"I guess... what do we do now?\" You have achieved the ultimate secret ending: transcending the political oligopoly, breaking the state variables, and marooning your campaign in the void between lines of code.</p><p>Developer Note: If you are reading this in-game, congratulations! You found a broken route flag or a missing variable check. Please report the choice sequence that brought you here so I can patch the script!</p>"
     },
     "Z1": {
         "title": "Empty Podium",
@@ -13823,7 +13945,7 @@ const takafujiEndings = {
     },
     "S3": {
         "title": "Queen of Hearts",
-        "html": "<h3>S3: Queen of Hearts</h3><p>The electronic ticker on the Asougi live broadcast pauses before flashing a bright navy-and-gold victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI WINS AMID RECORD TURNOUT</p><p>The Main Hall breaks into loud cheers, camera flashes, and applause from every section. Asougi's student commentators look completely stunned. By every conventional rule of campus politics, admitting live on stage that you were dating your Independent rival— and weathering a staff leak right afterward—should have sunk your lead overnight.</p><p>Instead, your plain honesty threw the usual script out the window. Watching the normally guarded Head Treasurer refuse to lie about her personal life, answer a retaliatory smear head-on, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.</p><p>Once the press crowd finally clears out of the Annex Hall, you step onto the quiet terrace overlooking the quad to catch your breath. Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh Oojima Roll. \"Congratulations, Madam President,\" he says lightly. \"Try not to audit my baking budget on day one.\" A rare, unguarded smile crosses your face as you take the box. The budgets are intact, the Presidency is yours, and for the first time, you don't have to hide who you are to lead.</p>"
+        "html": "<h3>S3: Queen of Hearts</h3><p>The electronic ticker on the Asougi live broadcast pauses before flashing a bright navy-and-gold victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI WINS AMID RECORD TURNOUT</p><p>The Main Hall breaks into loud cheers, camera flashes, and applause from every section. Asougi's student commentators look completely stunned. By every conventional rule of campus politics, admitting live on stage that you were dating your Independent rival— and weathering a staff leak right afterward—should have sunk your lead overnight.</p><p>Instead, your plain honesty threw the usual script out the window. Watching the normally guarded Head Treasurer refuse to lie about her personal life, answer a retaliatory smear head-on, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.</p><p>Once the press crowd finally clears out of the Annex Hall, you step onto the quiet terrace overlooking the quad to catch your breath. Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh batch of Oojima Rolls. \"Congratulations, Madam President,\" he says lightly. \"Try not to audit my baking budget on day one.\" A rare, unguarded smile crosses your face as you take the box. The budgets are intact, the Presidency is yours, and for the first time, you don't have to hide who you are to lead.</p>"
     },
     "S4": {
         "title": "Margin of Error",
@@ -18102,6 +18224,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     }
 })();
 
+campaignTrail_temp.cyoa             = true;
 campaignTrail_temp.multiple_endings = true;
 campaignTrail_temp.primary          = false;
 campaignTrail_temp.primary_code     = null;
@@ -18261,17 +18384,26 @@ function syncCandidateEndingMessages() {
     yuuki.fields.electoral_loss_message         = e3;
 }
 
-function choiceAllowed(cond) {
+function choiceAllowed(cond, choiceText) {
     if (!cond) return true;
     const c = cond.trim();
 
     if (c === "Route = B")      return takafujiState.Route === "B";
     if (c === "Route = A")      return takafujiState.Route === "A";
     if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B";
-    if (c === "Still a member") return takafujiState.Chisato > -50 && takafujiState.CRC > -20;
-    if (c === "Q37E-1")         return !!takafujiState.flags["Q37E-1"];
-    if (c === "Q37E-2")         return !!takafujiState.flags["Q37E-2"];
-    if (c === "Q37E-3")         return !!takafujiState.flags["Q37E-3"];
+
+    if (c === "Still a member") {
+        if (takafujiState.Route === "E" || takafujiState.CRC <= -50) return false;
+
+        const txt = choiceText || "";
+        if (txt.includes("Chisato") && takafujiState.Chisato <= -50) return false;
+
+        return true;
+    }
+
+    if (c === "Q37E-1") return !!takafujiState.flags["Q37E-1"];
+    if (c === "Q37E-2") return !!takafujiState.flags["Q37E-2"];
+    if (c === "Q37E-3") return !!takafujiState.flags["Q37E-3"];
 
     return true;
 }
@@ -18279,6 +18411,18 @@ function choiceAllowed(cond) {
 function resolveOutcome(choice) {
     const outs = choice.outcomes || [];
     if (outs.length <= 1) return outs[0] || {feedback: "", effects: []};
+
+    if (outs.every(o => /^\d+%$/.test((o.cond || "").trim()))) {
+        const roll  = Math.random() * 100;
+        let acc     = 0;
+
+        for (const o of outs) {
+            acc += parseInt(o.cond.trim(), 10);
+            if (roll < acc) return o;
+        }
+
+        return outs[outs.length - 1];
+    }
 
     for (const o of outs) {
         const c = (o.cond || "").trim();
@@ -18356,7 +18500,7 @@ function applyEffects(effects) {
                     if (val > 0) {
                         const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.90 : 1.00)));
                         step            = val * 0.028 * routeGain;
-                    } else step         = val * 0.042;
+                    } else step         = val * 0.048;
                 }
 
                 adjustGlobal(1001, step);
@@ -18458,8 +18602,8 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q33E")                                                          return "Q34(-1ABCD/E)";
 
     if (curQid === "Q33BCD") {
-        if (choiceIdx === 1 && choiceAllowed("Still a member")) return "Q33-1BCD";
-        if (choiceIdx === 3)                                    return "Q33-3BCD";
+        if (choiceIdx === 1 && choiceAllowed("Still a member", "Chisato"))  return "Q33-1BCD";
+        if (choiceIdx === 3)                                                return "Q33-3BCD";
 
         return "Q34ABCD";
     }
@@ -18532,18 +18676,17 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     qObj.fields.description         = promptText;
     campaignTrail_temp.answers_json = campaignTrail_temp.answers_json.filter(a => a.fields.question !== qPk);
-    const validChoices              = q.choices.filter(ch => choiceAllowed(ch.cond));
+    const validChoices              = q.choices.filter(ch => choiceAllowed(ch.cond, ch.text));
 
     for (const ch of validChoices) {
-        const aPk = takafujiState.nextAnswerPk++;
+        const aPk           = takafujiState.nextAnswerPk++;
+        const previewOut    = resolveOutcome(ch);
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
             pk      : aPk,
-            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index}
+            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
         });
-
-        const previewOut = resolveOutcome(ch);
 
         if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
             model   : "campaign_trail.answer_feedback",
@@ -18718,7 +18861,7 @@ cyoAdventure = function (a) {
         if (takafujiState.currentQid === "Q33-1BCD" && choiceIdx === 1) unlockAch("Wedding Bells");
     }
 
-    const outcome = resolveOutcome(ch);
+    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
     applyEffects(outcome.effects);
 
     if (unlockAch && (prevRoute === "A" || prevRoute            === "B") && takafujiState.Route === "C")    unlockAch("Biting the Hand");

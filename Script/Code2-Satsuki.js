@@ -1917,7 +1917,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 101,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -1926,7 +1926,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 101,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -1935,7 +1935,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 101,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -1944,7 +1944,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 101,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -1953,7 +1953,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 101,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -1962,7 +1962,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 102,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -1971,7 +1971,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 102,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -1980,7 +1980,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 102,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -1989,7 +1989,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 102,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -1998,7 +1998,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 102,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2007,7 +2007,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 103,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2016,7 +2016,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 103,
-            "state_multiplier": 2.23
+            "state_multiplier": 1.96
         }
     },
     {
@@ -2025,7 +2025,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 103,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2034,7 +2034,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 103,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2043,7 +2043,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 103,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2052,7 +2052,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 104,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2061,7 +2061,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 104,
-            "state_multiplier": 2.23
+            "state_multiplier": 1.96
         }
     },
     {
@@ -2070,7 +2070,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 104,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2079,7 +2079,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 104,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2088,7 +2088,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 104,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2097,7 +2097,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 105,
-            "state_multiplier": 0.52
+            "state_multiplier": 0.624
         }
     },
     {
@@ -2106,7 +2106,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 105,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2115,7 +2115,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 105,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2124,7 +2124,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 105,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2133,7 +2133,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 105,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2142,7 +2142,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 106,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2151,7 +2151,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 106,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2160,7 +2160,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 106,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2169,7 +2169,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 106,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2178,7 +2178,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 106,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2187,7 +2187,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 107,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2196,7 +2196,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 107,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2205,7 +2205,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 107,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2214,7 +2214,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 107,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2223,7 +2223,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 107,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2232,7 +2232,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 108,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2241,7 +2241,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 108,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2250,7 +2250,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 108,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2259,7 +2259,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 108,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2268,7 +2268,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 108,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2277,7 +2277,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 109,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2286,7 +2286,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 109,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2295,7 +2295,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 109,
-            "state_multiplier": 0.98
+            "state_multiplier": 1.166
         }
     },
     {
@@ -2304,7 +2304,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 109,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2313,7 +2313,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 109,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2322,7 +2322,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 110,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2331,7 +2331,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 110,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2340,7 +2340,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 110,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2349,7 +2349,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 110,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2358,7 +2358,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 110,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2367,7 +2367,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 111,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2376,7 +2376,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 111,
-            "state_multiplier": 2.23
+            "state_multiplier": 1.96
         }
     },
     {
@@ -2385,7 +2385,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 111,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2394,7 +2394,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 111,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2403,7 +2403,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 111,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2412,7 +2412,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 112,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2421,7 +2421,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 112,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2439,7 +2439,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 112,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2448,7 +2448,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 112,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2457,7 +2457,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 113,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2466,7 +2466,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 113,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2475,7 +2475,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 113,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2493,7 +2493,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 113,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2502,7 +2502,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 114,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2511,7 +2511,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 114,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2520,7 +2520,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 114,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2529,7 +2529,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 114,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2538,7 +2538,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 114,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2547,7 +2547,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 115,
-            "state_multiplier": 0.52
+            "state_multiplier": 0.624
         }
     },
     {
@@ -2556,7 +2556,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 115,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2565,7 +2565,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 115,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2574,7 +2574,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 115,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2583,7 +2583,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 115,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2592,7 +2592,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 116,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2601,7 +2601,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 116,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2610,7 +2610,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 116,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2619,7 +2619,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 116,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2628,7 +2628,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 116,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2637,7 +2637,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 117,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2646,7 +2646,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 117,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2655,7 +2655,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 117,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2664,7 +2664,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 117,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2673,7 +2673,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 117,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     },
     {
@@ -2682,7 +2682,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 118,
-            "state_multiplier": 0.42
+            "state_multiplier": 0.504
         }
     },
     {
@@ -2691,7 +2691,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 118,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.8
         }
     },
     {
@@ -2700,7 +2700,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 118,
-            "state_multiplier": 0.9
+            "state_multiplier": 1.086
         }
     },
     {
@@ -2709,7 +2709,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 118,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.067
         }
     },
     {
@@ -2718,7 +2718,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 118,
-            "state_multiplier": 0.14
+            "state_multiplier": 0.134
         }
     }
 ];
@@ -2948,7 +2948,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10001,
         "fields": {
             "question": 1001,
-            "description": "I'm running. The Treasury’s record speaks for itself, and I intend to bring that same fiscal discipline to the Presidency"
+            "description": "I'm running. The Treasury’s record speaks for itself, and I intend to bring that same fiscal discipline to the Presidency",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -2956,7 +2957,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10002,
         "fields": {
             "question": 1001,
-            "description": "The Treasury is currently focused on finishing the mid-year budget audit. Any official announcements will come in due time"
+            "description": "The Treasury is currently focused on finishing the mid-year budget audit. Any official announcements will come in due time",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -2964,7 +2966,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10003,
         "fields": {
             "question": 1001,
-            "description": "Speculating on the election right now is premature and a distraction from my student government duties. Please excuse me"
+            "description": "Speculating on the election right now is premature and a distraction from my student government duties. Please excuse me",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -2972,7 +2975,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10004,
         "fields": {
             "question": 1002,
-            "description": "The Oosawa Scandal damaged trust in this academy. I believe he should step down immediately"
+            "description": "The Oosawa Scandal damaged trust in this academy. I believe he should step down immediately",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -2980,7 +2984,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10005,
         "fields": {
             "question": 1002,
-            "description": "While the allegations are deeply concerning, destabilizing the executive branch weeks before an election doesn't benefit anyone"
+            "description": "While the allegations are deeply concerning, destabilizing the executive branch weeks before an election doesn't benefit anyone",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -2988,7 +2993,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10006,
         "fields": {
             "question": 1002,
-            "description": "I'd rather focus on systemic solutions than personal political drama; we prove that strong institutions outlast individual missteps"
+            "description": "I'd rather focus on systemic solutions than personal political drama; we prove that strong institutions outlast individual missteps",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -2996,7 +3002,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10007,
         "fields": {
             "question": 1003,
-            "description": "General Affairs relies on backroom favors and crowd-pleasing promises we can't afford. I don't think this campus can run on charm and shaky math"
+            "description": "General Affairs relies on backroom favors and crowd-pleasing promises we can't afford. I don't think this campus can run on charm and shaky math",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3004,7 +3011,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10008,
         "fields": {
             "question": 1003,
-            "description": "I respect the enthusiasm, but Independents lack the experience needed to run a school of 6,000 students"
+            "description": "I respect the enthusiasm, but Independents lack the experience needed to run a school of 6,000 students",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3012,7 +3020,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10009,
         "fields": {
             "question": 1003,
-            "description": "I welcome an open debate on fiscal reality, administrative merit, and proven track records"
+            "description": "I welcome an open debate on fiscal reality, administrative merit, and proven track records",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3020,7 +3029,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10010,
         "fields": {
             "question": 1004,
-            "description": "Step in immediately and invoke Student Council bylaws to disperse the bullies on the spot"
+            "description": "Step in immediately and invoke Student Council bylaws to disperse the bullies on the spot",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3028,7 +3038,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10011,
         "fields": {
             "question": 1004,
-            "description": "Call Security and request an immediate patrol to clear the hallway"
+            "description": "Call Security and request an immediate patrol to clear the hallway",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3036,7 +3047,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10012,
         "fields": {
             "question": 1004,
-            "description": "Note their identities for a future budget review, but stay out of sight to avoid making a public scene"
+            "description": "Note their identities for a future budget review, but stay out of sight to avoid making a public scene",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3044,7 +3056,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10013,
         "fields": {
             "question": 1005,
-            "description": "Club Reform Plan: Rigorous, data-driven financial audit to defund or dissolve unproductive student groups"
+            "description": "Club Reform Plan: Rigorous, data-driven financial audit to defund or dissolve unproductive student groups",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3052,7 +3065,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10014,
         "fields": {
             "question": 1005,
-            "description": "Fiscal Modernization: Streamline administrative overhead to guarantee long-term financial stability across all departments"
+            "description": "Fiscal Modernization: Streamline administrative overhead to guarantee long-term financial stability across all departments",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3060,7 +3074,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10015,
         "fields": {
             "question": 1005,
-            "description": "FinAid Grant Conversion: Turn non-performing FinAid grants into structured, interest-bearing loans to enforce accountability"
+            "description": "FinAid Grant Conversion: Turn non-performing FinAid grants into structured, interest-bearing loans to enforce accountability",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3068,7 +3083,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10016,
         "fields": {
             "question": 1006,
-            "description": "Release it immediately. A front-runner leads from the front; let the opposition react on our terms"
+            "description": "Release it immediately. A front-runner leads from the front; let the opposition react on our terms",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3076,7 +3092,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10017,
         "fields": {
             "question": 1006,
-            "description": "Hold the manifesto until Primary Day to maximize impact and leave rivals no time to counter"
+            "description": "Hold the manifesto until Primary Day to maximize impact and leave rivals no time to counter",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3084,7 +3101,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10018,
         "fields": {
             "question": 1006,
-            "description": "Leak key highlights strategically through Asougi press channels to gauge student reaction before the formal release"
+            "description": "Leak key highlights strategically through Asougi press channels to gauge student reaction before the formal release",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3092,7 +3110,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10019,
         "fields": {
             "question": 1007,
-            "description": "Deliver a structured breakdown of the Treasury’s economic model, outlining how fiscal discipline safeguards the school's long-term future"
+            "description": "Deliver a structured breakdown of the Treasury’s economic model, outlining how fiscal discipline safeguards the school's long-term future",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3100,7 +3119,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10020,
         "fields": {
             "question": 1007,
-            "description": "Frame the Club Reform Plan as a fair measure to ensure active, hard-working students aren't subsidizing unproductive groups"
+            "description": "Frame the Club Reform Plan as a fair measure to ensure active, hard-working students aren't subsidizing unproductive groups",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3108,7 +3128,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10021,
         "fields": {
             "question": 1007,
-            "description": "Keep it brief: thank them for their support, point to my record, and urge them to vote"
+            "description": "Keep it brief: thank them for their support, point to my record, and urge them to vote",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3116,7 +3137,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10022,
         "fields": {
             "question": 1008,
-            "description": "Governance is not a popularity contest. True leadership means making difficult, fiscally responsible decisions that keep the academy stable"
+            "description": "Governance is not a popularity contest. True leadership means making difficult, fiscally responsible decisions that keep the academy stable",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3124,7 +3146,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10023,
         "fields": {
             "question": 1008,
-            "description": "My platform is built on fairness and accountability. Students who contribute to Takafuji have nothing to fear from a transparent Treasury"
+            "description": "My platform is built on fairness and accountability. Students who contribute to Takafuji have nothing to fear from a transparent Treasury",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3132,7 +3155,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10024,
         "fields": {
             "question": 1008,
-            "description": "I think Asougi would do better to report actual policy metrics instead of repeating vague rumors. Good day"
+            "description": "I think Asougi would do better to report actual policy metrics instead of repeating vague rumors. Good day",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3140,7 +3164,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10025,
         "fields": {
             "question": 1009,
-            "description": "Approve the cover photo as-is. If an eye-catching visual gets more students to actually read the policy text, it serves its purpose"
+            "description": "Approve the cover photo as-is. If an eye-catching visual gets more students to actually read the policy text, it serves its purpose",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3148,7 +3173,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10026,
         "fields": {
             "question": 1009,
-            "description": "Swap the photo for a standard, dignified Treasury portrait. We're running a Presidential campaign, not marketing a Visual Novel"
+            "description": "Swap the photo for a standard, dignified Treasury portrait. We're running a Presidential campaign, not marketing a Visual Novel",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3156,7 +3182,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10027,
         "fields": {
             "question": 1009,
-            "description": "Scrap the photograph entirely. The manifesto should rely strictly on the merit of its economic data and structural policy"
+            "description": "Scrap the photograph entirely. The manifesto should rely strictly on the merit of its economic data and structural policy",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3164,7 +3191,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10028,
         "fields": {
             "question": 1010,
-            "description": "Pull Hazuki aside immediately for a face-to-face talk. Some things matter more than political timing"
+            "description": "Pull Hazuki aside immediately for a face-to-face talk. Some things matter more than political timing",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3172,7 +3200,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10029,
         "fields": {
             "question": 1010,
-            "description": "Ignore her presence for now and focus entirely on the stage. Personal matters have to wait until the Primary is over"
+            "description": "Ignore her presence for now and focus entirely on the stage. Personal matters have to wait until the Primary is over",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3180,7 +3209,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10030,
         "fields": {
             "question": 1010,
-            "description": "Pull out the phone and send her a brief reply"
+            "description": "Pull out the phone and send her a brief reply",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3188,7 +3218,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10031,
         "fields": {
             "question": 1011,
-            "description": "Expose him immediately. A boy lurking in the girls' wing at 2AM is a clear violation, and I won't cover for him"
+            "description": "Expose him immediately. A boy lurking in the girls' wing at 2AM is a clear violation, and I won't cover for him",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3196,7 +3227,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10032,
         "fields": {
             "question": 1011,
-            "description": "Lock the door and hear him out. Demand every detail about his connection to Hazuki in exchange for my silence"
+            "description": "Lock the door and hear him out. Demand every detail about his connection to Hazuki in exchange for my silence",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3204,7 +3236,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10033,
         "fields": {
             "question": 1011,
-            "description": "Hide him briefly, get only the bare minimum explanation needed, and send him out the back exit"
+            "description": "Hide him briefly, get only the bare minimum explanation needed, and send him out the back exit",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3212,7 +3245,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10034,
         "fields": {
             "question": 1012,
-            "description": "Fiscal discipline isn't ideology—it's survival. My record proves structure and accountability deliver real results"
+            "description": "Fiscal discipline isn't ideology—it's survival. My record proves structure and accountability deliver real results",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3220,7 +3254,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10035,
         "fields": {
             "question": 1012,
-            "description": "My platform isn't about tearing down student life, but protecting it so active, productive organizations get the resources they deserve"
+            "description": "My platform isn't about tearing down student life, but protecting it so active, productive organizations get the resources they deserve",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3228,7 +3263,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10036,
         "fields": {
             "question": 1012,
-            "description": "Takafuji Academy stands at a crossroads between modernization and outdated machine politics. I'm asking students to choose transparent governance over backroom deals"
+            "description": "Takafuji Academy stands at a crossroads between modernization and outdated machine politics. I'm asking students to choose transparent governance over backroom deals",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3236,7 +3272,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10037,
         "fields": {
             "question": 1013,
-            "description": "Budget allocations aren't participation trophies. I expect clubs to demonstrate real results before asking for more money"
+            "description": "Budget allocations aren't participation trophies. I expect clubs to demonstrate real results before asking for more money",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3244,7 +3281,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10038,
         "fields": {
             "question": 1013,
-            "description": "Our current model is bloated. My Club Reform Plan will free up wasted funds and redirect them to high-performing groups"
+            "description": "Our current model is bloated. My Club Reform Plan will free up wasted funds and redirect them to high-performing groups",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3252,7 +3290,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10039,
         "fields": {
             "question": 1013,
-            "description": "Under my administration, the Treasury will explore performance-based grant programs so growing clubs can apply for supplemental funding"
+            "description": "Under my administration, the Treasury will explore performance-based grant programs so growing clubs can apply for supplemental funding",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3260,7 +3299,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10040,
         "fields": {
             "question": 1014,
-            "description": "I don't allocate Treasury time or attention to unverified tabloid theories. Next question"
+            "description": "I don't allocate Treasury time or attention to unverified tabloid theories. Next question",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3268,7 +3308,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10041,
         "fields": {
             "question": 1014,
-            "description": "President Mouri's record should be judged on his stalled reforms—not his birth registry. I'd rather keep this debate focused on real accountability"
+            "description": "President Mouri's record should be judged on his stalled reforms—not his birth registry. I'd rather keep this debate focused on real accountability",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3276,7 +3317,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10042,
         "fields": {
             "question": 1014,
-            "description": "If KitsuNews wants to audit administrative records, I suggest they start with their own journalistic standards"
+            "description": "If KitsuNews wants to audit administrative records, I suggest they start with their own journalistic standards",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3284,7 +3326,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10043,
         "fields": {
             "question": 1015,
-            "description": "Unchecked welfare is an unsustainable leak; I believe structured loans instill accountability and keep the program solvent"
+            "description": "Unchecked welfare is an unsustainable leak; I believe structured loans instill accountability and keep the program solvent",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3292,7 +3335,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10044,
         "fields": {
             "question": 1015,
-            "description": "My model expands access—recycling low-interest repayments lets us fund twice as many incoming students as current grants allow"
+            "description": "My model expands access—recycling low-interest repayments lets us fund twice as many incoming students as current grants allow",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3300,7 +3344,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10045,
         "fields": {
             "question": 1015,
-            "description": "I'm open to high-achievement waivers and income-contingent repayment caps so no student is ever burdened beyond their means after graduation"
+            "description": "I'm open to high-achievement waivers and income-contingent repayment caps so no student is ever burdened beyond their means after graduation",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3308,7 +3353,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10046,
         "fields": {
             "question": 1016,
-            "description": "Enforce strict compliance: report the violation to the Election Committee and forfeit the spot to uphold the rules"
+            "description": "Enforce strict compliance: report the violation to the Election Committee and forfeit the spot to uphold the rules",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3316,7 +3362,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10047,
         "fields": {
             "question": 1016,
-            "description": "Step in personally to mediate the spat and offer to share the space so neither side loses their shift"
+            "description": "Step in personally to mediate the spat and offer to share the space so neither side loses their shift",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3324,7 +3371,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10048,
         "fields": {
             "question": 1016,
-            "description": "Order the team to stand down and relocate quietly"
+            "description": "Order the team to stand down and relocate quietly",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3332,7 +3380,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10049,
         "fields": {
             "question": 1017,
-            "description": "Accept her challenge. Resolving my family's broken past is worth the risk"
+            "description": "Accept her challenge. Resolving my family's broken past is worth the risk",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3340,7 +3389,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10050,
         "fields": {
             "question": 1017,
-            "description": "Reject her drunken ultimatum. I'm not gambling the Treasury's future on a personal vendetta"
+            "description": "Reject her drunken ultimatum. I'm not gambling the Treasury's future on a personal vendetta",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3348,7 +3398,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10051,
         "fields": {
             "question": 1017,
-            "description": "Counter her deal: agree to sit down and hear her out, but insist she get real help for her drinking either way"
+            "description": "Counter her deal: agree to sit down and hear her out, but insist she get real help for her drinking either way",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3356,7 +3407,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10052,
         "fields": {
             "question": 1018,
-            "description": "Moheiji"
+            "description": "Moheiji",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3364,7 +3416,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10053,
         "fields": {
             "question": 1018,
-            "description": "Yuuki"
+            "description": "Yuuki",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3372,7 +3425,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10054,
         "fields": {
             "question": 1018,
-            "description": "Both"
+            "description": "Both",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3380,7 +3434,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10055,
         "fields": {
             "question": 1019,
-            "description": "Your budget increases require massive capital, yet General Affairs has provided zero costings. How exactly do you intend to fund these programs?"
+            "description": "Your budget increases require massive capital, yet General Affairs has provided zero costings. How exactly do you intend to fund these programs?",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3388,7 +3443,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10056,
         "fields": {
             "question": 1019,
-            "description": "Isn't your plan to expand club budgets subsidized by leaning on unpaid student labor?"
+            "description": "Isn't your plan to expand club budgets subsidized by leaning on unpaid student labor?",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3396,7 +3452,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10057,
         "fields": {
             "question": 1019,
-            "description": "Do you care to explain why General Affairs treats election bylaws like optional suggestions?"
+            "description": "Do you care to explain why General Affairs treats election bylaws like optional suggestions?",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3404,7 +3461,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10058,
         "fields": {
             "question": 1020,
-            "description": "Send senior Treasury advisors to press our fiscal figures and highlight the holes in Moheiji’s budget math"
+            "description": "Send senior Treasury advisors to press our fiscal figures and highlight the holes in Moheiji’s budget math",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3412,7 +3470,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10059,
         "fields": {
             "question": 1020,
-            "description": "Send a quiet, diplomatic representative to walk broadsheet reporters through our high-achievement waiver compromises"
+            "description": "Send a quiet, diplomatic representative to walk broadsheet reporters through our high-achievement waiver compromises",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3420,7 +3479,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10060,
         "fields": {
             "question": 1020,
-            "description": "Skip the spin room: the Treasury platform speaks for itself, so order the team back to HQ"
+            "description": "Skip the spin room: the Treasury platform speaks for itself, so order the team back to HQ",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3428,7 +3488,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10061,
         "fields": {
             "question": 1020,
-            "description": "Surrogates are unnecessary: walk into the press pool myself and answer reporters' questions directly"
+            "description": "Surrogates are unnecessary: walk into the press pool myself and answer reporters' questions directly",
+            "_takafujiChoiceIndex": 4
         }
     },
     {
@@ -3436,7 +3497,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10062,
         "fields": {
             "question": 1021,
-            "description": "Issue a firm official Treasury statement condemning the attack and ask Security to protect all candidates"
+            "description": "Issue a firm official Treasury statement condemning the attack and ask Security to protect all candidates",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3444,7 +3506,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10063,
         "fields": {
             "question": 1021,
-            "description": "Quietly offer Yuuki the use of a spare Treasury room to rebuild his campaign materials away from the cameras"
+            "description": "Quietly offer Yuuki the use of a spare Treasury room to rebuild his campaign materials away from the cameras",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3452,7 +3515,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10064,
         "fields": {
             "question": 1021,
-            "description": "Pause the campaign temporarily and visit the CRC room in person to check on Yuuki and his team"
+            "description": "Pause the campaign temporarily and visit the CRC room in person to check on Yuuki and his team",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3460,7 +3524,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10065,
         "fields": {
             "question": 1022,
-            "description": "Propose a transparent open-bidding model for all future campus supply contracts, including Takos"
+            "description": "Propose a transparent open-bidding model for all future campus supply contracts, including Takos",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3468,7 +3533,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10066,
         "fields": {
             "question": 1022,
-            "description": "Maintain the status quo and defend existing Treasury supplier contracts to preserve stability"
+            "description": "Maintain the status quo and defend existing Treasury supplier contracts to preserve stability",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3476,7 +3542,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10067,
         "fields": {
             "question": 1022,
-            "description": "Open an immediate Treasury audit into Takos' past ledgers to settle the matter once and for all"
+            "description": "Open an immediate Treasury audit into Takos' past ledgers to settle the matter once and for all",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3484,7 +3551,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10068,
         "fields": {
             "question": 1023,
-            "description": "Formally ask the Election Committee to swap turns with Yuuki, buying him time to get back"
+            "description": "Formally ask the Election Committee to swap turns with Yuuki, buying him time to get back",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3492,7 +3560,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10069,
         "fields": {
             "question": 1023,
-            "description": "Use the authority as Head Treasurer to request a brief procedural recess"
+            "description": "Use the authority as Head Treasurer to request a brief procedural recess",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3500,7 +3569,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10070,
         "fields": {
             "question": 1023,
-            "description": "Follow the bylaws as written and simply wait to take the stage"
+            "description": "Follow the bylaws as written and simply wait to take the stage",
+            "_takafujiChoiceIndex": 3
         }
     },
     {
@@ -3508,7 +3578,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10071,
         "fields": {
             "question": 1024,
-            "description": "Deliver a balanced pitch that pairs strict fiscal discipline with practical safety nets"
+            "description": "Deliver a balanced pitch that pairs strict fiscal discipline with practical safety nets",
+            "_takafujiChoiceIndex": 1
         }
     },
     {
@@ -3516,7 +3587,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10072,
         "fields": {
             "question": 1024,
-            "description": "Double down on strict austerity and tell the student body that hard sacrifices are necessary for long-term survival"
+            "description": "Double down on strict austerity and tell the student body that hard sacrifices are necessary for long-term survival",
+            "_takafujiChoiceIndex": 2
         }
     },
     {
@@ -3524,7 +3596,8 @@ campaignTrail_temp.answers_json = [
         "pk": 10073,
         "fields": {
             "question": 1024,
-            "description": "Pivot to a personal address, speaking candidly about growth, family, and hope for a united campus"
+            "description": "Pivot to a personal address, speaking candidly about growth, family, and hope for a united campus",
+            "_takafujiChoiceIndex": 3
         }
     }
 ];
@@ -5295,7 +5368,7 @@ tooltipList = [
         "explanationText": "The highest governing body representing north of 6,000 students within Takafuji. Composed of executive officers and led by the Student Council President, the council holds absolute authority over budget distribution, club permits, welfare allocations, and campus regulations. Securing the Council Presidency is the ultimate prize of the election, granting its holder the power to either enforce strict austerity or fundamentally rewrite the school's policies."
     },
     {
-        "searchString": "Oojima Roll",
+        "searchString": "Oojima Rolls",
         "explanationText": "Yuuki's signature homemade dessert—a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits. A beloved staple of CRC clubroom gatherings, it occasionally doubles as an unlikely goodwill ambassador for the Oojima campaign."
     },
     {
@@ -5324,7 +5397,7 @@ tooltipList = [
     },
     {
         "searchString": "Non-chan",
-        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and enjoying a good slice of Oojima Roll. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club.",
+        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and munching down Oojima Rolls. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Non-chan.webp"
     },
     {
@@ -5444,7 +5517,7 @@ tooltipList = [
     },
     {
         "searchString": "CRC",
-        "explanationText": "A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket. Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Roll), the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment. Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run."
+        "explanationText": "A small, humble hobby club at Takafuji that serves as the central operational hub and campaign headquarters for the Oojima ticket. Originally dedicated to tasting and making gourmet snacks (such as the famous Oojima Rolls), the club is thrust into the center of campus politics when Satsuki’s Club Reform Plan marks it for immediate disbandment. Saving the CRC’s budget line and preserving its members' home on campus is the spark behind Candidate Oojima's presidential run."
     },
     {
         "searchString": "Kii",
@@ -5929,7 +6002,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             }
                         ],
                         "feedback": "A heavy silence falls over the room before your senior strategist nods slowly. This is a hardline economic proposal aimed at plugging leaks in the welfare budget, and even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
@@ -6207,7 +6280,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             },
                             {
                                 "var": "Optics",
@@ -6308,7 +6381,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             }
                         ],
                         "feedback": "A heavy silence falls over the campaign office. Stripping the pamphlet down to pure text and tables turns it into an intimidating wall of data that casual students skim right past. You uphold your strict standards, but your polling takes a clear hit and your design team is thoroughly demoralized by having their work tossed out"
@@ -6354,7 +6427,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             },
                             {
                                 "var": "Poise",
@@ -6375,7 +6448,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -4
+                                "val": -6
                             },
                             {
                                 "var": "Poise",
@@ -6780,7 +6853,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             }
                         ],
                         "feedback": "You try to pitch yourself as a force for structural reform, but the line falls flat. Coming from the Head Treasurer who sits at the center of student government, lecturing the hall about machine politics sounds tone-deaf to skeptical voters. Worse, as you wrap up, you glance up at the hall clock to hit your mark to the exact second—a stiff, overly rehearsed habit that drains your momentum"
@@ -7012,7 +7085,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             }
                         ],
                         "feedback": "You offer an unyielding economic defense, arguing that FinAid should function as an investment in student responsibility rather than an open-ended drain. Fiscal conservatives nod along, but a bitter murmur spreads through the FinAid section and moderate students recoil at the harsh tone, costing you noticeable ground in the polls"
@@ -7381,12 +7454,12 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             },
                             {
                                 "var": "MoheijiPoll",
                                 "op": "add",
-                                "val": 2
+                                "val": 3
                             }
                         ],
                         "feedback": "Your unprovoked jab misses the policy mark. Moheiji tilts his head with an easy, joking chuckle and playfully turns the spotlight right back onto your own campaign's metro station spat. The crowd laughs along with him while murmuring at your sharpness, costing you polling while handing Moheiji an easy bounce"
@@ -7492,12 +7565,12 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             },
                             {
                                 "var": "YuukiPoll",
                                 "op": "add",
-                                "val": 3
+                                "val": 4
                             }
                         ],
                         "feedback": "The sharp elitism in your phrasing backfires immediately. Rather than rattling him, your condescension triggers a wave of sympathy from the crowd for the underdog candidate. He answers earnestly about representing regular students rather than spreadsheets, drawing warm applause that dents your polling while giving Yuuki a strong lift"
@@ -7583,7 +7656,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -5
                             }
                         ],
                         "feedback": "Your blunt dismissal of your opponents crosses the line of debate decorum. The moderator cuts your microphone and issues a firm reminder about candidate conduct. The awkward reprimand breaks your composure and makes you look imperious in the next day's coverage"
@@ -7639,12 +7712,12 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -4
                             },
                             {
                                 "var": "MoheijiPoll",
                                 "op": "add",
-                                "val": 2
+                                "val": 3
                             }
                         ],
                         "feedback": "You refuse to answer and call on the moderator to step in. However, the moderator hesitates, noting that questions about off-campus candidate meetings touch on election transparency. Your stiff refusal makes you look guarded and slightly rattled, letting Moheiji smile and shrug at the crowd. Undecided voters read your silence as an evasion, costing you polling while giving Moheiji a boost"
@@ -7801,7 +7874,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -4
                             },
                             {
                                 "var": "Staff",
@@ -7902,7 +7975,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -4
                             },
                             {
                                 "var": "Staff",
@@ -7956,7 +8029,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -3
+                                "val": -4
                             }
                         ],
                         "feedback": "You step directly into the press pool without a buffer. Sensing an opening, Asougi reporters crowd in with rapid-fire questions about the debate and the rumors Moheiji raised. Tired from the stage, your replies come out curt and defensive, and a brief flash of irritation gets caught on camera. That clip runs all morning, costing you a noticeable chunk of support"
@@ -8259,7 +8332,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             }
                         ],
                         "feedback": "You bring the full weight of a Treasury audit down on the store right before Election Day. Rather than calming the rumor mill, the sudden investigation alarms small campus vendors and makes you look heavy-handed, costing you noticeable support in the polls"
@@ -8386,7 +8459,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             }
                         ],
                         "feedback": "You stay seated in quiet composure while the hall murmurs over the empty first slot. Moheiji delivers his warm, breezy second address, and you follow on schedule. Procedurally, you did nothing wrong, but sitting silently through a rival's sudden disappearance reinforces the stereotype that you are cold and rigid, costing you noticeable support"
@@ -8464,7 +8537,7 @@ const takafujiBank = {
                             {
                                 "var": "Poll",
                                 "op": "add",
-                                "val": -2
+                                "val": -3
                             }
                         ],
                         "feedback": "You deliver an unyielding, textbook fiscal lecture with zero concessions to crowd-pleasing rhetoric. Faculty and strict traditionalists admire your consistency, but the chilly tone alienates everyday students. Your closing pitch lands more like a stern budget memo than a Presidential address, costing you support right before the ballots open"
@@ -8544,7 +8617,7 @@ const takafujiEndings = {
     },
     "C3": {
         "title": "Unbroken Light",
-        "html": "<h3>C3: Unbroken Light</h3><p>The Asougi anchor reads the final numbers in a warm, respectful tone: your campaign finishes in a hard-fought 3rd place. Running a completely unbacked Independent campaign against two well-funded departmental machines was always going to be an uphill climb. Yet as the numbers settle, a quiet warmth fills the CRC room. There are no bitter arguments, no regrets over shady deals, and no compromised principles to look back on.</p><p>Chisato steps over and squeezes your hand with a grateful, proud smile. Mifuyu gently closes her laptop, while Non-chan passes around slices of leftover Oojima Roll. You stepped onto the Main Hall stage without a handler's script, spoke plainly, and made sure ordinary students and FinAid peers were heard. You didn't win the presidency, yet you proved a clean grassroots run still matters at Takafuji.</p><p>The clubroom stays bright and full of laughter late into the evening. Satsuki or Moheiji may hold the title, yet they never shook the friendship that carried your team to the finish line. You lost the vote, yet you kept your integrity—and your club's spirit—completely intact.</p>"
+        "html": "<h3>C3: Unbroken Light</h3><p>The Asougi anchor reads the final numbers in a warm, respectful tone: your campaign finishes in a hard-fought 3rd place. Running a completely unbacked Independent campaign against two well-funded departmental machines was always going to be an uphill climb. Yet as the numbers settle, a quiet warmth fills the CRC room. There are no bitter arguments, no regrets over shady deals, and no compromised principles to look back on.</p><p>Chisato steps over and squeezes your hand with a grateful, proud smile. Mifuyu gently closes her laptop, while Non-chan passes around slices of leftover Oojima Rolls. You stepped onto the Main Hall stage without a handler's script, spoke plainly, and made sure ordinary students and FinAid peers were heard. You didn't win the presidency, yet you proved a clean grassroots run still matters at Takafuji.</p><p>The clubroom stays bright and full of laughter late into the evening. Satsuki or Moheiji may hold the title, yet they never shook the friendship that carried your team to the finish line. You lost the vote, yet you kept your integrity—and your club's spirit—completely intact.</p>"
     },
     "D1": {
         "title": "Shadow Minister",
@@ -8584,7 +8657,7 @@ const takafujiEndings = {
     },
     "PC": {
         "title": "Unbowed and Unbroken",
-        "html": "<h3>PC: Unbowed and Unbroken</h3><p>The final tally drops onto the screen, and a quiet, gentle stillness settles over the cramped CRC room. You didn't clear the 10% threshold—a result everyone in the room, deep down, knew was the likeliest outcome the moment you politely turned Mouri down. Watching the ticker stop doesn't feel like a shock so much as the weight of the odds catching up.</p><p>Running a true Independent campaign with no departmental backing, no big budget, and no organized machine was an uphill battle from day one. You were a small snack club taking on two entrenched campus departments with hand-painted banners, courtyard speeches, and homemade roll cakes. Getting as far as you did on sheer grit was already something to be proud of.</p><p>Looking around at your clubmates gathered around the TV, there's no bitterness or finger-pointing. Chisato gives you a tired, proud smile and squeezes your shoulder warmly. Mifuyu quietly shuts her laptop, cutting off the broadcast chatter before the anchors can start talking down to the fringe candidates. Non-chan takes a cheerful bite of leftover Oojima Roll and gives you an approving nod. The mood isn't a funeral—it's the quiet satisfaction of a team that went down swinging.</p><p>You stood on your own two feet, spoke without anyone's script, and made the campus spend two weeks talking about student clubs, FinAid fairness, and ordinary student life. You didn't make the runoff, and you couldn't stop Satsuki's spreadsheets on your own, yet you proved regular students can still raise their voices without selling out.</p><p>As you help Chisato pack up the leftover flyers, a genuine sense of relief washes over you. The election is over, yet your friendships are intact and the CRC is still standing for now—and you finished the race completely on your own terms.</p>"
+        "html": "<h3>PC: Unbowed and Unbroken</h3><p>The final tally drops onto the screen, and a quiet, gentle stillness settles over the cramped CRC room. You didn't clear the 10% threshold—a result everyone in the room, deep down, knew was the likeliest outcome the moment you politely turned Mouri down. Watching the ticker stop doesn't feel like a shock so much as the weight of the odds catching up.</p><p>Running a true Independent campaign with no departmental backing, no big budget, and no organized machine was an uphill battle from day one. You were a small snack club taking on two entrenched campus departments with hand-painted banners, courtyard speeches, and homemade roll cakes. Getting as far as you did on sheer grit was already something to be proud of.</p><p>Looking around at your clubmates gathered around the TV, there's no bitterness or finger-pointing. Chisato gives you a tired, proud smile and squeezes your shoulder warmly. Mifuyu quietly shuts her laptop, cutting off the broadcast chatter before the anchors can start talking down to the fringe candidates. Non-chan takes a cheerful bite of leftover Oojima Rolls and gives you an approving nod. The mood isn't a funeral—it's the quiet satisfaction of a team that went down swinging.</p><p>You stood on your own two feet, spoke without anyone's script, and made the campus spend two weeks talking about student clubs, FinAid fairness, and ordinary student life. You didn't make the runoff, and you couldn't stop Satsuki's spreadsheets on your own, yet you proved regular students can still raise their voices without selling out.</p><p>As you help Chisato pack up the leftover flyers, a genuine sense of relief washes over you. The election is over, yet your friendships are intact and the CRC is still standing for now—and you finished the race completely on your own terms.</p>"
     },
     "PS": {
         "title": "First-Round Audit",
@@ -8596,7 +8669,7 @@ const takafujiEndings = {
     },
     "PY": {
         "title": "Veritas Girls",
-        "html": "<h3>PY: Veritas Girls</h3><p>The electronic ticker on the Asougi live broadcast stalls for a beat, your gold bar rocketing past Satsuki, past Moheiji, and straight through the 50% ceiling before breaking the studio graphics:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Inside the CRC room, Chisato drops her clipboard, Mifuyu's glasses nearly slide off her nose, and Non-chan freezes mid-bite over an Oojima Roll. Over a hundred candidates entered the Primary. You were a second-year from a tiny snack club polling in single digits two weeks ago— and you just cleared an absolute majority of the entire 6,000-student campus on Primary Night, cancelling the runoff before it even started.</p><p>On television, the Asougi anchor nervously loosens his collar, squinting at the precinct returns as if expecting them to rearrange themselves. Satsuki is speechless at Treasury HQ, Moheiji's mask practically radiates confusion, and Mouri quietly closes his dossier in the back of the Security office, muttering something about \"statistically impossible variables.\" Nobody in Takafuji Academy can explain how a grassroots snack club outvoted every political machine on campus combined in the first round.</p><p>...Of course, you know exactly how it happened. Somewhere just beyond the fourth wall, another clubroom's window leaks monitor light and whiffs of Frenzy MAX energy drinks in the dark of night. Whether they juiced the multipliers or rewrote the laws of campus arithmetic by hand, congratulations: The Primary broke, the game skipped its second half, and you speedran your way straight into the Presidency.</p>"
+        "html": "<h3>PY: Veritas Girls</h3><p>The electronic ticker on the Asougi live broadcast stalls for a beat, your gold bar rocketing past Satsuki, past Moheiji, and straight through the 50% ceiling before breaking the studio graphics:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Inside the CRC room, Chisato drops her clipboard, Mifuyu's glasses nearly slide off her nose, and Non-chan freezes mid-bite. Over a hundred candidates entered the Primary. You were a second-year from a tiny snack club polling in single digits two weeks ago— and you just cleared an absolute majority of the entire 6,000-student campus on Primary Night, cancelling the runoff before it even started.</p><p>On television, the Asougi anchor nervously loosens his collar, squinting at the precinct returns as if expecting them to rearrange themselves. Satsuki is speechless at Treasury HQ, Moheiji's mask practically radiates confusion, and Mouri quietly closes his dossier in the back of the Security office, muttering something about \"statistically impossible variables.\" Nobody in Takafuji Academy can explain how a grassroots snack club outvoted every political machine on campus combined in the first round.</p><p>...Of course, you know exactly how it happened. Somewhere just beyond the fourth wall, another clubroom's window leaks monitor light and whiffs of Frenzy MAX energy drinks in the dark of night. Whether they juiced the multipliers or rewrote the laws of campus arithmetic by hand, congratulations: The Primary broke, the game skipped its second half, and you speedran your way straight into the Presidency.</p>"
     },
     "PK": {
         "title": "N21C-03-257",
@@ -8612,7 +8685,7 @@ const takafujiEndings = {
     },
     "XY": {
         "title": "System Failure",
-        "html": "<h3>XY: System Failure</h3><p>The electronic ticker on the Asougi live broadcast flickers erratically, the crisp graphical overlay suddenly breaking into a shower of garbled text and corrupted hexadecimal values.</p><p>[ERROR 0x000000FF: ROUTE_UNDEFINED_OR_CORRUPTED]</p><p>The broadcast anchor on screen freezes mid-sentence, his face looping continuously over a three-frame glitch while the audio hums with a low, mechanical buzzing noise. Inside the CRC room, the quiet tension drops into complete, surreal confusion. Chisato blinks, tilting her head as she taps the side of the television monitor. \"Wait... what just happened to the feed? Did the signal die?\" Mifuyu opens her laptop to check the official school election portal, but the screen immediately fills with endless lines of unhandled exceptions and missing variable flags.</p><p>RuntimeError: Critical Election State Corruption Detected. Variable $Route is Null or invalid. Execution halted to prevent logic cascade.</p><p>Non-chan takes a slow bite of her Oojima Roll, chewing thoughtfully while staring at the static. \"Fascinating. It seems the fundamental laws of our reality have collapsed under the weight of an unhandled conditional branch.\" Outside the window, the campus quad stands unnaturally still. The campaign banners hanging from the balconies don't flutter in the wind, the clock tower hands are frozen between seconds, and Mouri’s Security detail remains locked in a static, looped walking animation against the brick wall.</p><p>You stand in the center of the room, looking down at your hands. You didn't win the presidency (or perhaps you did), you didn't lose the Primary (or perhaps you did), and you didn't even get kidnapped by a disgraced faction leader or blocked by General Affairs marshals (or perhaps you did). Through some bizarre, paradoxical twist of fate—or perhaps a single misplaced gear in the Takafuji Election Machine—your campaign managed to slip entirely outside the parameters of the simulation. \"Well,\" Chisato says softly, stepping up beside you and looking out at the frozen world. \"I guess... what do we do now?\" You have achieved the ultimate secret ending: transcending the political oligopoly, breaking the state variables, and marooning your campaign in the void between lines of code.</p><p>Developer Note: If you are reading this in-game, congratulations! You found a broken route flag or a missing variable check. Please report the choice sequence that brought you here so I can patch the script!</p>"
+        "html": "<h3>XY: System Failure</h3><p>The electronic ticker on the Asougi live broadcast flickers erratically, the crisp graphical overlay suddenly breaking into a shower of garbled text and corrupted hexadecimal values.</p><p>[ERROR 0x000000FF: ROUTE_UNDEFINED_OR_CORRUPTED]</p><p>The broadcast anchor on screen freezes mid-sentence, his face looping continuously over a three-frame glitch while the audio hums with a low, mechanical buzzing noise. Inside the CRC room, the quiet tension drops into complete, surreal confusion. Chisato blinks, tilting her head as she taps the side of the television monitor. \"Wait... what just happened to the feed? Did the signal die?\" Mifuyu opens her laptop to check the official school election portal, but the screen immediately fills with endless lines of unhandled exceptions and missing variable flags.</p><p>RuntimeError: Critical Election State Corruption Detected. Variable $Route is Null or invalid. Execution halted to prevent logic cascade.</p><p>Non-chan takes a slow bite of her Oojima Rolls, chewing thoughtfully while staring at the static. \"Fascinating. It seems the fundamental laws of our reality have collapsed under the weight of an unhandled conditional branch.\" Outside the window, the campus quad stands unnaturally still. The campaign banners hanging from the balconies don't flutter in the wind, the clock tower hands are frozen between seconds, and Mouri’s Security detail remains locked in a static, looped walking animation against the brick wall.</p><p>You stand in the center of the room, looking down at your hands. You didn't win the presidency (or perhaps you did), you didn't lose the Primary (or perhaps you did), and you didn't even get kidnapped by a disgraced faction leader or blocked by General Affairs marshals (or perhaps you did). Through some bizarre, paradoxical twist of fate—or perhaps a single misplaced gear in the Takafuji Election Machine—your campaign managed to slip entirely outside the parameters of the simulation. \"Well,\" Chisato says softly, stepping up beside you and looking out at the frozen world. \"I guess... what do we do now?\" You have achieved the ultimate secret ending: transcending the political oligopoly, breaking the state variables, and marooning your campaign in the void between lines of code.</p><p>Developer Note: If you are reading this in-game, congratulations! You found a broken route flag or a missing variable check. Please report the choice sequence that brought you here so I can patch the script!</p>"
     },
     "Z1": {
         "title": "Empty Podium",
@@ -8636,7 +8709,7 @@ const takafujiEndings = {
     },
     "S3": {
         "title": "Queen of Hearts",
-        "html": "<h3>S3: Queen of Hearts</h3><p>The electronic ticker on the Asougi live broadcast pauses before flashing a bright navy-and-gold victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI WINS AMID RECORD TURNOUT</p><p>The Main Hall breaks into loud cheers, camera flashes, and applause from every section. Asougi's student commentators look completely stunned. By every conventional rule of campus politics, admitting live on stage that you were dating your Independent rival— and weathering a staff leak right afterward—should have sunk your lead overnight.</p><p>Instead, your plain honesty threw the usual script out the window. Watching the normally guarded Head Treasurer refuse to lie about her personal life, answer a retaliatory smear head-on, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.</p><p>Once the press crowd finally clears out of the Annex Hall, you step onto the quiet terrace overlooking the quad to catch your breath. Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh Oojima Roll. \"Congratulations, Madam President,\" he says lightly. \"Try not to audit my baking budget on day one.\" A rare, unguarded smile crosses your face as you take the box. The budgets are intact, the Presidency is yours, and for the first time, you don't have to hide who you are to lead.</p>"
+        "html": "<h3>S3: Queen of Hearts</h3><p>The electronic ticker on the Asougi live broadcast pauses before flashing a bright navy-and-gold victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI WINS AMID RECORD TURNOUT</p><p>The Main Hall breaks into loud cheers, camera flashes, and applause from every section. Asougi's student commentators look completely stunned. By every conventional rule of campus politics, admitting live on stage that you were dating your Independent rival— and weathering a staff leak right afterward—should have sunk your lead overnight.</p><p>Instead, your plain honesty threw the usual script out the window. Watching the normally guarded Head Treasurer refuse to lie about her personal life, answer a retaliatory smear head-on, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.</p><p>Once the press crowd finally clears out of the Annex Hall, you step onto the quiet terrace overlooking the quad to catch your breath. Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh batch of Oojima Rolls. \"Congratulations, Madam President,\" he says lightly. \"Try not to audit my baking budget on day one.\" A rare, unguarded smile crosses your face as you take the box. The budgets are intact, the Presidency is yours, and for the first time, you don't have to hide who you are to lead.</p>"
     },
     "S4": {
         "title": "Margin of Error",
@@ -12915,6 +12988,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     }
 })();
 
+campaignTrail_temp.cyoa                                             = true;
 campaignTrail_temp.multiple_endings                                 = true;
 campaignTrail_temp.primary                                          = false;
 campaignTrail_temp.primary_code                                     = null;
@@ -13111,13 +13185,13 @@ function applyEffects(effects) {
         if (["Hazuki", "Yuuki", "Staff", "Poise"].includes(v))  takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
         else if (v === "Poll") {
             if (val <= -50) zeroCandidate(1002);
-            else            adjustGlobal(1002, val * 0.008);
+            else            adjustGlobal(1002, val * (val > 0 ? 0.010 : 0.045));
         } else if (v === "MoheijiPoll") {
             if (val <= -50) zeroCandidate(1003);
-            else            adjustGlobal(1003, val * 0.008);
+            else            adjustGlobal(1003, val * (val > 0 ? 0.032 : 0.015));
         } else if (v === "YuukiPoll") {
             if (val <= -50) zeroCandidate(1001);
-            else            adjustGlobal(1001, val * 0.008);
+            else            adjustGlobal(1001, val * (val > 0 ? 0.020 : 0.014));
         }
     }
 
@@ -13142,16 +13216,19 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
         return seq[idx + 1];
     }
 
-    if (curQid === "Q11")                           return choiceIdx === 1              ? "Q11-1"   : "Q12";
-    if (curQid === "Q11-1")                         return "Q12";
-    if (curQid === "Q12")                           return "Q13";
-    if (curQid === "Q13")                           return "Q14";
-    if (curQid === "Q14")                           return "Q15";
-    if (curQid === "Q15")                           return "Q16";
-    if (curQid === "Q16")                           return "Q17";
-    if (curQid === "Q17")                           return takafujiState.Yuuki  <=  -50 ? "Q18-1"   : "Q18";
-    if (curQid === "Q18")                           return choiceIdx            === 1   ? "Q18-1"   : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
-    if (curQid === "Q18-1")                         return takafujiState.Yuuki  >   -50 ? "Q18-1-A" : "Q19";
+    if (curQid === "Q11")   return choiceIdx === 1 ? "Q11-1" : "Q12";
+    if (curQid === "Q11-1") return "Q12";
+    if (curQid === "Q12")   return "Q13";
+    if (curQid === "Q13")   return "Q14";
+    if (curQid === "Q14")   return "Q15";
+    if (curQid === "Q15")   return "Q16";
+    if (curQid === "Q16")   return "Q17";
+
+    const yuukiOut = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
+
+    if (curQid === "Q17")                           return yuukiOut         ? "Q18-1"   : "Q18";
+    if (curQid === "Q18")                           return choiceIdx === 1  ? "Q18-1"   : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
+    if (curQid === "Q18-1")                         return !yuukiOut        ? "Q18-1-A" : "Q19";
     if (curQid === "Q18-2" || curQid === "Q18-3")   return "Q19";
 
     if (curQid === "Q18-1-A") {
@@ -13177,7 +13254,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q19") return "Q20";
     if (curQid === "Q20") return "Q21";
-    if (curQid === "Q21") return takafujiState.Yuuki <= -50 ? "Q23" : "Q22";
+    if (curQid === "Q21") return yuukiOut ? "Q23" : "Q22";
     if (curQid === "Q22") return "Q23";
 
     return null;
@@ -13205,15 +13282,14 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const validChoices              = q.choices.filter(ch => choiceAllowed(ch.cond));
 
     for (const ch of validChoices) {
-        const aPk = takafujiState.nextAnswerPk++;
+        const aPk           = takafujiState.nextAnswerPk++;
+        const previewOut    = resolveOutcome(ch);
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
             pk      : aPk,
-            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index}
+            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
         });
-
-        const previewOut = resolveOutcome(ch);
 
         if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
             model   : "campaign_trail.answer_feedback",
@@ -13261,7 +13337,7 @@ cyoAdventure = function (a) {
         if (takafujiState.currentQid === "Q17" && choiceIdx === 3) unlockAch("Sponsored by BetterHelp");
     }
 
-    const outcome = resolveOutcome(ch);
+    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
     applyEffects(outcome.effects);
 
     const fbText    = (outcome.feedback || "").trim();
