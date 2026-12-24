@@ -17395,7 +17395,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 votes   : votes,
                 share   : share,
             };
-        }).filter(function (d) {return d.votes > 0 || d.pk === 1001 || d.pk === 1002 || d.pk === 1003 || (isPrimary && (d.pk === 1004 || d.pk === 1005))});
+        }).filter(function (d) {
+            const isNuked = typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[d.pk];
+            return !isNuked && (d.votes > 0 || d.pk === 1001 || d.pk === 1002 || d.pk === 1003 || (isPrimary && (d.pk === 1004 || d.pk === 1005)));
+        });
 
         rowsData.sort(function (a, b) {return b.votes - a.votes || a.pk - b.pk});
 
@@ -17532,7 +17535,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     const stRevTot  = revRows.reduce(function (a, b) {return a + b.votes}, 0);
                     const pctIn     = frac >= 1 ? 100 : Math.min(99, Math.max(1, Math.round(frac * 100)));
 
-                    const top3 = revRows.slice().sort(function (a, b) {return b.votes - a.votes}).slice(0, 3).map(function (r) {
+                    const top3 = revRows.filter(function (r) {
+                        const isNuked = typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[Number(r.candidate)];
+                        return !isNuked && r.votes > 0;
+                    }).sort(function (a, b) {return b.votes - a.votes}).slice(0, 3).map(function (r) {
                         const cf = candMap.get(Number(r.candidate)) || {};
                         const ln = cf.last_name || ("#" + r.candidate);
                         const sp = stRevTot > 0 ? ((r.votes / stRevTot) * 100).toFixed(2) : "0.00";
