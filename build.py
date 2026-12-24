@@ -616,7 +616,7 @@ def parse_script(filepath):
     q_re = re.compile(r"^(Q[0-9A-Za-z\-()/]+)\.\s*(\[(?:[^\[\]]|\[[^\]]*\])*\])?\s*(.*)$")
     c_re = re.compile(r"^\[([^\]]*)\]\s*(.*)$")
 
-    outcome_prefix_re = re.compile(r"^(\[[^\]]+\]|\(Route\s*=\s*[A-Z]\)|\(Q30-1\)|Q14BCD-3|Q38E-[12]|\d+%|Else)\s*:\s*(\(.*)$")
+    outcome_prefix_re = re.compile(r"^(\[[^\]]+\]|\(Route\s*=\s*[A-Z]\)|\(Q30-1\)|Q14BCD-3|Q14A-3|Q38E-[12]|\d+%|Else)\s*:\s*(\(.*)$")
 
     questions   = {}
     q_order     = []
@@ -856,10 +856,10 @@ def build_candidate_state_multiplier_json(mode):
         if mode == "yuuki":
             base = {
                 1001: 0.155, # Yuuki                (~6%)
-                1002: 2.460, # Satsuki              (~42%)
-                1003: 0.840, # Moheiji              (~37%)
-                1004: 0.175, # Ayame                (~7%)
-                1005: 0.235, # Other Independents   (~8%)
+                1002: 2.050, # Satsuki              (~44%)
+                1003: 0.840, # Moheiji              (~33%)
+                1004: 0.175, # Ayame                (~8%)
+                1005: 0.235, # Other Independents   (~9%)
             }
 
             if abbr in ("AH", "Y2", "CA")   : base[1001] += 0.06
@@ -3945,18 +3945,37 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         rowsData.sort(function (a, b) {return b.votes - a.votes || a.pk - b.pk});
 
-        const winTarget     = (ct.election_json && ct.election_json[0] && ct.election_json[0].fields && ct.election_json[0].fields.winning_electoral_vote_number) || 3001;
-        const leader        = rowsData[0] || null;
-        const runnerUp      = rowsData[1] || null;
-        const maxVotes      = (leader && leader.votes > 0) ? leader.votes : 0;
-        const winnerCalled  = Boolean(leader && (leader.votes >= winTarget || (reportPct >= 100 && leader.votes > 0)));
+        const winTarget         = (ct.election_json && ct.election_json[0] && ct.election_json[0].fields && ct.election_json[0].fields.winning_electoral_vote_number) || 3001;
+        const leader            = rowsData[0] || null;
+        const runnerUp          = rowsData[1] || null;
+        const maxVotes          = (leader && leader.votes > 0) ? leader.votes : 0;
+        const winnerCalled      = Boolean(leader && (leader.votes >= winTarget || (reportPct >= 100 && leader.votes > 0)));
+        const finalVotesByCand  = {};
+        let finalTotalV         = 0;
 
-        const finalTotalV = (Array.isArray(ct.final_state_results) && ct.final_state_results.length)
-            ? ct.final_state_results.reduce(function (sum, st) {return sum + (Array.isArray(st.result) ? st.result.reduce(function (s, r) {return s + (Number(r.votes) || 0)}, 0) : 0)}, 0)
-            : 6000;
+        if (Array.isArray(ct.final_state_results) && ct.final_state_results.length) {
+            ct.final_state_results.forEach(function (st) {
+                if (!Array.isArray(st.result)) return;
 
-        const passTarget        = finalTotalV * 0.10;
-        const majorityTarget    = finalTotalV / 2;
+                st.result.forEach(function (r) {
+                    const pk    = Number(r.candidate);
+                    const v     = Number(r.votes) || 0;
+
+                    finalVotesByCand[pk]    =   (finalVotesByCand[pk] || 0) + v;
+                    finalTotalV             +=  v;
+                });
+            });
+        }
+
+        if (finalTotalV <= 0) finalTotalV = 6000;
+
+        const finalShareByCand = {};
+        Object.keys(finalVotesByCand).forEach(function (k) {finalShareByCand[Number(k)] = (finalVotesByCand[Number(k)] / finalTotalV) * 100});
+
+        const anyoneFinalMajority   = Object.keys(finalShareByCand).some(function (k) {return Number(k) !== 1005 && finalShareByCand[Number(k)] > 50});
+        const bigTwoImmediatePass   = isPrimary && !anyoneFinalMajority && (finalShareByCand[1002] || 0) > 20 && (finalShareByCand[1003] || 0) > 20;
+        const passTarget            = finalTotalV * 0.10;
+        const majorityTarget        = finalTotalV / 2;
 
         rowsData.forEach(function (d, idx) {
             let row = rowsWrap.querySelector('.tk-tv-row[data-cand-pk="' + d.pk + '"]');
@@ -4013,8 +4032,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (stampEl) {
                 if (isPrimary) {
                     const isRealCand    = d.pk !== 1005;
-                    const primaryWin    = isRealCand && (d.votes > majorityTarget   || (reportPct >= 100 && d.share >   50));
-                    const primaryPass   = isRealCand && (d.votes >= passTarget      || (reportPct >= 100 && d.share >=  10)) && !primaryWin;
+                    const primaryWin    = isRealCand && (d.votes > majorityTarget || (reportPct >= 100 && d.share > 50));
+                    const primaryPass   = !anyoneFinalMajority && isRealCand && ((bigTwoImmediatePass && (d.pk === 1002 || d.pk === 1003)) || d.votes >= passTarget || (reportPct >= 100 && d.share >= 10)) && !primaryWin;
 
                     if (primaryWin) {
                         if (stampEl.textContent !== "Win") stampEl.textContent = "Win";
@@ -4073,8 +4092,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             if (isPrimary) {
-                const majorityWinner    = rowsData.find     (function (d) {return d.pk !== 1005 && (d.votes >   majorityTarget  || (reportPct >= 100 && d.share >   50))});
-                const passedCands       = rowsData.filter   (function (d) {return d.pk !== 1005 && (d.votes >=  passTarget      || (reportPct >= 100 && d.share >=  10))});
+                const majorityWinner    = rowsData.find(function (d) {return d.pk !== 1005 && (d.votes > majorityTarget || (reportPct >= 100 && d.share > 50))});
+                const passedCands       = anyoneFinalMajority ? [] : rowsData.filter(function (d) {return d.pk !== 1005 && ((bigTwoImmediatePass && (d.pk === 1002 || d.pk === 1003)) || d.votes >= passTarget || (reportPct >= 100 && d.share >= 10))});
 
                 if (majorityWinner) {
                     setTicker('<span>Asougi projects <strong>' + majorityWinner.name + '</strong> wins an outright primary majority!</span><span>' + totalV.toLocaleString() + ' counted</span>');
@@ -5124,7 +5143,6 @@ const takafujiState = {
     Chisato             : 0,
     Budget              : 1,
     Poise               : 0,
-    Satsuki             : 0,
     flags               : {},
     nuked               : {},
     lastProcessedLen    : 0,
@@ -5242,6 +5260,87 @@ function zeroCandidate(candPk) {
     }
 }
 
+function formatYuukiEndingHtml(code) {
+    const end = takafujiEndings[code] || takafujiEndings["XY"];
+    if (!end) return "";
+
+    let html            = end.html;
+    const chisatoLeft   = takafujiState.Chisato <= -50;
+    const F             = takafujiState.flags || {};
+
+    if (code === "PD" && F["mouriRejected"]) {
+        html = html.replace(
+            "Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence— a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.",
+            "Running without departmental backing while trying to stay clear of Security's quiet shadow left your campaign stretched thin."
+        );
+    }
+
+    if (code === "E1" && F["Q37E-2"] && !chisatoLeft) {
+        html = html.replace(
+            "Chisato watches you with quiet, aching disappointment— unsure how the friend she knew turned into someone who beat Moheiji at his own game.",
+            "Chisato offers a tired, relieved smile—still shaken by how far you had to push to beat Moheiji at his own game, yet grateful you didn't let him buy you."
+        );
+    }
+
+    if (code === "E3" && (F["Q37E-2"] || F["Q37E-3"])) {
+        const rep = F["Q37E-2"]
+            ? "Even after tearing up his script live on stage, the damage from aligning with General Affairs was already done—your comeback fell short of the votes you needed."
+            : "Even after refusing his ultimatum to his face, General Affairs' last-minute purge left your campaign with too little time and too few votes to recover.";
+
+        html = html.replace(
+            "There was no surprise comeback nor clever double-cross—you read Moheiji's lines, absorbed Satsuki's pushback, and watched your own support quietly evaporate.",
+            rep
+        );
+
+        html = html.replace(
+            "and Chisato sits quietly at her desk in the dim light, staring at the draft withdrawal speech she found on your clipboard.",
+            "and Chisato sits quietly at her desk in the dim light, staring at the empty chairs around her."
+        );
+    }
+
+    if (chisatoLeft) {
+        const swaps = {
+            A1: [["You glance over at Chisato and the rest of the CRC.", "You glance over at the rest of the CRC—and the empty chair where Chisato used to sit."]],
+            A2: [["Chisato lets out a quiet sigh of relief—even without the presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.", "Mifuyu lets out a quiet sigh of relief—even without the presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet."]],
+            A3: [["Chisato sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment.", "Mifuyu sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment."]],
+            B1: [
+                ["Chisato throws her arms around you, laughing through tears, while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.", "Mifuyu, Non-chan, and Hazuki clap and crowd around the desk, though the empty chair where Chisato used to sit keeps the celebration bittersweet."],
+                ["yet as Chisato hands you the presidential seal, you know the decisions ahead are truly yours to make.", "yet as you hold the presidential seal, you know the decisions ahead are truly yours to make—even if repairing things with Chisato will take time."]
+            ],
+            B2: [["Chisato smiles as she begins packing up the leftover flyers.", "Mifuyu offers a quiet smile as she begins packing up the leftover flyers—leaving you to wonder if you can still make things right with Chisato."]],
+            B3: [["Chisato sits quietly at her desk, straightening a stack of leftover flyers in the dim clubroom.", "You sit quietly beside the empty desk Chisato left behind, straightening a stack of leftover flyers in the dim clubroom."]],
+            C1: [
+                ["Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, and the rest of the team cheer themselves hoarse.", "Mifuyu, Non-chan, and the rest of the team cheer themselves hoarse—though the empty seat Chisato left behind lends a quiet ache to the celebration."],
+                ["yet as Chisato hands you the presidential seal with a bright, relieved smile, you know your term starts with a completely clean slate.", "yet as you hold the presidential seal, you know your term starts with a clean slate—and a bridge with Chisato you still hope to mend."]
+            ],
+            C2: [["Chisato steps beside you, wiping her eyes with a warm, proud smile.", "Mifuyu steps beside you with a quiet, proud smile, even as Chisato's absence lingers over the room."]],
+            C3: [["Chisato steps over and squeezes your hand with a grateful, proud smile.", "Even with Chisato's chair still empty, your remaining friends gather close around the table."]],
+            D1: [["Chisato stands near the doorway, watching you with a quiet, worried expression.", "The doorway stands empty—Chisato walked out weeks ago, and the distance feels wider than ever."]],
+            D2: [["Chisato sits at her desk, looking quietly at the floor.", "Chisato's empty desk sits in the corner, a quiet reminder of what this race cost."]],
+            D3: [["while Chisato slowly folds leftover banners that already feel like relics from another week.", "while Mifuyu slowly folds leftover banners that already feel like relics from another week."]],
+            E1: [["and Chisato watches you with quiet, aching disappointment— unsure how the friend she knew turned into someone who beat Moheiji at his own game.", "and Chisato's chair sits empty, a quiet reminder of how much you burned down to beat Moheiji at his own game."]],
+            E3: [
+                ["and Chisato sits quietly at her desk in the dim light, staring at the draft withdrawal speech she found on your clipboard.", "and Chisato's empty desk sits in the dim light, a quiet reminder of everything this race cost."],
+                ["and Chisato sits quietly at her desk in the dim light, staring at the empty chairs around her.", "and Chisato's empty desk sits in the dim light, a quiet reminder of everything this race cost."],
+                ["\"Was it worth it?\" she asks softly, not even looking up. ", ""]
+            ],
+            Z1: [
+                ["You and Chisato stumble into the aisle, chests heaving and legs burning from a dead sprint across campus.", "You stumble into the aisle, chest heaving and legs burning from a dead sprint across campus after getting Chisato to safety."],
+                ["Chisato sinks onto the edge of an empty chair, burying her face in her hands.", "You sink onto the edge of an empty chair, burying your face in your hands."]
+            ],
+            Z2: [["\"I'm sorry...\" Chisato whispers finally, her voice trembling. \"You went through all of that for me... and we lost the whole campaign.\"", "\"I'm sorry...\" Chisato whispers finally, her voice trembling—even after walking away from the campaign, the guilt in her eyes is unmistakable. \"You still came for me... and you lost the whole election.\""]],
+            Z3: [
+                ["Beside you, Chisato argues herself hoarse, demanding to know where this \"emergency accreditation review\" came from, yet the staffers only offer apologetic smiles and stall for time.", "You argue yourself hoarse demanding to know where this \"emergency accreditation review\" came from, yet the staffers only offer apologetic smiles and stall for time."],
+                ["Chisato walks slowly down the aisle and drops into an empty chair, staring quietly at the dark stage.", "You walk slowly down the aisle and drop into an empty chair, staring quietly at the dark stage."]
+            ]
+        };
+
+        for (const [from, to] of (swaps[code] || [])) html = html.replace(from, to);
+    }
+
+    return html;
+}
+
 function syncCandidateEndingMessages() {
     const cands = campaignTrail_temp.candidate_json || [];
 
@@ -5249,7 +5348,7 @@ function syncCandidateEndingMessages() {
     if (!yuuki) return;
 
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {
-        const html = takafujiEndings[takafujiState.forcedEnding].html;
+        const html = formatYuukiEndingHtml(takafujiState.forcedEnding);
 
         yuuki.fields.electoral_victory_message      = html;
         yuuki.fields.electoral_loss_message         = html;
@@ -5259,9 +5358,9 @@ function syncCandidateEndingMessages() {
     }
 
     const r     = ["A", "B", "C", "D", "E"].includes(takafujiState.Route) ? takafujiState.Route : "B";
-    const e1    = (takafujiEndings[r + "1"] || takafujiEndings["XY"]).html;
-    const e2    = (takafujiEndings[r + "2"] || takafujiEndings["XY"]).html;
-    const e3    = (takafujiEndings[r + "3"] || takafujiEndings["XY"]).html;
+    const e1    = formatYuukiEndingHtml(r + "1");
+    const e2    = formatYuukiEndingHtml(r + "2");
+    const e3    = formatYuukiEndingHtml(r + "3");
 
     yuuki.fields.electoral_victory_message      = e1;
     yuuki.fields.no_electoral_majority_message  = e2;
@@ -5317,6 +5416,7 @@ function resolveOutcome(choice) {
         if (c === "(Route = D)"     && takafujiState.Route ===  "D")                            return o;
         if (c === "(Q30-1)"         && takafujiState.flags["Q30-1"])                            return o;
         if (c === "Q14BCD-3"        && takafujiState.flags["Q14BCD-3"])                         return o;
+        if (c === "Q14A-3"          && takafujiState.flags["Q14A-3"])                           return o;
         if (c === "Q38E-1"          && takafujiState.flags["Q38E-1"])                           return o;
         if (c === "Q38E-2"          && takafujiState.flags["Q38E-2"])                           return o;
         if (c === "[Mouri >= 1]"    && takafujiState.Mouri >=   1)                              return o;
@@ -5364,8 +5464,8 @@ function applyEffects(effects) {
             continue;
         }
 
-        if      (v === "Route")                                                                     takafujiState.Route = val;
-        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v))   takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
+        if      (v === "Route")                                                         takafujiState.Route = val;
+        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise"].includes(v))  takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
         else if (v === "Poll") {
             if (val <= -50) zeroCandidate(1001);
             else {
@@ -5387,7 +5487,10 @@ function applyEffects(effects) {
                     } else step         = val * 0.048;
                 }
 
-                adjustGlobal(1001, step);
+                const b          = Math.max(0, Math.min(4, Number(takafujiState.Budget) || 0));
+                const budgetMult = val > 0 ? (1 + (b - 1) * 0.12) : (1 - (b - 1) * 0.06);
+
+                adjustGlobal(1001, step * budgetMult);
             }
         } else if (v === "MoheijiPoll") {
             if (val <= -50) zeroCandidate   (1003);
@@ -5429,7 +5532,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q07")                               return "Q08";
     if (curQid === "Q08")                               return R === "A"                            ? "Q09A"    : (R === "B" ? "Q09B" : "Q09C");
     if (curQid === "Q09A")                              return "Q10A";
-    if (curQid === "Q09B")                              return "Q09-2B";
+    if (curQid === "Q09B")                              return choiceIdx === 3 ? "Q10BC" : "Q09-2B";
     if (curQid === "Q09-2B" || curQid === "Q09C")       return "Q10BC";
     if (curQid === "Q10A"   || curQid === "Q10BC")      return "Q11";
     if (curQid === "Q11")                               return "Q12";
@@ -5442,16 +5545,16 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q17")                               return null;
 
     if (curQid === "Q18A") {
-        if (R !== "C") {
-            zeroCandidate(1004);
-            return "Q19A";
-        }
-
-        return "Q19C";
+        zeroCandidate(1004);
+        return R !== "C" ? "Q19A" : "Q19C";
     }
 
     if (curQid === "Q18BD") return "Q19BD";
-    if (curQid === "Q18C")  return "Q19C";
+
+    if (curQid === "Q18C") {
+        zeroCandidate(1004);
+        return "Q19C";
+    }
 
     if (curQid === "Q19A" || curQid === "Q19BD") {
         if (R !== "C") zeroCandidate(1004);
@@ -5543,7 +5646,49 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const q = takafujiBank[qid];
     if (!q) return;
 
-    const promptText = (takafujiState.ayamePassed && q.prompt_two_ind) ? q.prompt_two_ind : q.prompt;
+    let promptText  = (takafujiState.ayamePassed && q.prompt_two_ind) ? q.prompt_two_ind : q.prompt;
+    const F         = takafujiState.flags || {};
+
+    if (qid === "Q19A" && !takafujiState.ayamePassed) {
+        promptText = promptText.replace(
+            'news breaks that Ayame has been disqualified for "procedural violations."',
+            "news breaks that Security has quietly disciplined several Katagiri officers tied to Ayame's failed spoiler run."
+        );
+    }
+
+    if (qid === "Q19C" && takafujiState.ayamePassed) promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
+
+    if (qid === "Q35" && takafujiState.Route === "E") {
+        promptText = promptText.replace(
+            "You need to deploy your own team to make sure your performance gets fair play. How do you coordinate your surrogates?",
+            "With your team gone, you're on your own to make sure your performance gets fair play. How do you handle the spin room?"
+        );
+    }
+
+    if (qid === "Q38ABCD" && takafujiState.Route === "D" && takafujiState.Eighty > 0 && !F["Q36BCD-Alt-4"] && !F["Q37BCD-Alt-4"]) {
+        promptText = "Earlier that afternoon, Security quietly brings the Takos shopkeeper in for questioning over the firework incident, putting the vendor threat to rest. " + promptText;
+    }
+
+    if (qid === "Q38E" && takafujiState.Chisato <= -50) {
+        promptText = promptText.replace(
+            "You find Chisato sitting alone at her desk in the dim light.",
+            "Even after quitting as your campaign manager, Chisato still stopped by the empty clubroom, sitting alone at her desk in the dim light."
+        );
+    }
+
+    if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
+        promptText = promptText.replace(
+            "Chisato sits near the door, holding a single cardboard box of club items, her eyes red from fighting back tears.",
+            "Even after quitting as your campaign manager, Chisato still came by to salvage the club's things—sitting near the door with a single cardboard box, her eyes red from fighting back tears."
+        );
+    }
+
+    if (qid === "Q40E" && F["Q37E-3"]) {
+        promptText = promptText.replace(
+            "Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod.",
+            "Moheiji watches coolly from the wings, his mask tilted in wary silence after his marshals failed to keep you off the stage."
+        );
+    }
 
     if (!campaignTrail_temp.questions_json[slotIdx]) {
         campaignTrail_temp.questions_json.push({
@@ -5564,12 +5709,41 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     for (const ch of validChoices) {
         const aPk           = takafujiState.nextAnswerPk++;
-        const previewOut    = resolveOutcome(ch);
+        const rawOut        = resolveOutcome(ch);
+        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
+        let chText          = ch.text;
+
+        if (qid === "Q18A" && !takafujiState.ayamePassed && ch.index === 1) {
+            previewOut.feedback = previewOut.feedback.replace("moves to clear Ayame off the board", "moves to discipline the rogue Katagiri officers");
+        }
+
+        if (qid === "Q19A" && !takafujiState.ayamePassed) {
+            if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("defending a rival's convenient disqualification", "defending Mouri's internal housecleaning");
+            if (ch.index === 3) chText              = "Express quiet sympathy for the student volunteers caught in Security's internal power struggle";
+        }
+
+        if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"] && ch.index === 1) {
+            chText              = "Let her go. If Security's already been tailing us, we can't afford to ignore what Mouri knows";
+            previewOut.feedback = previewOut.feedback.replace("keeps Security's support warm and reliable", "keeps an uneasy line open with Security");
+        }
+
+        if (qid === "Q19BD") {
+            if (!takafujiState.ayamePassed && ch.index === 1) {
+                previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame. It clears the runoff field,", "Within hours, Security quietly disciplines the Katagiri officers behind the failed spoiler run,");
+            }
+
+            if (takafujiState.Route === "D" && F["mouriRejected"]) {
+                if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("rather than blowing up the partnership", "rather than picking a fight with Security");
+                if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("losing Security's backing leaves your team", "cutting off Security's informal channel leaves your team");
+            }
+        }
+
+        if (qid === "Q35" && takafujiState.Route === "E" && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
             pk      : aPk,
-            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
+            fields  : {question: qPk, description: chText, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
         });
 
         if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
@@ -5731,6 +5905,8 @@ cyoAdventure = function (a) {
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
 
+    if (takafujiState.currentQid === "Q08"          && choiceIdx === 3) takafujiState.flags["mouriRejected"]        = true;
+    if (takafujiState.currentQid === "Q14A"         && choiceIdx === 3) takafujiState.flags["Q14A-3"]               = true;
     if (takafujiState.currentQid === "Q14BCD"       && choiceIdx === 3) takafujiState.flags["Q14BCD-3"]             = true;
     if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"]         = true;
     if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
@@ -5813,8 +5989,10 @@ function resolveYuukiEndingCode(overall_results) {
 }
 
 function resolveYuukiEnding(overall_results) {
-    const code = resolveYuukiEndingCode(overall_results);
-    return takafujiEndings[code] || takafujiEndings["XY"];
+    const code  = resolveYuukiEndingCode(overall_results);
+    const end   = takafujiEndings[code] || takafujiEndings["XY"];
+
+    return {title: end.title, html: formatYuukiEndingHtml(code)};
 }
 
 function unlockYuukiEndingAchievements(code, overall_results) {
@@ -5875,6 +6053,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
 endingPicker = function (out, totv, aa, quickstats) {
     const code      = resolveYuukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XY"];
+    const html      = formatYuukiEndingHtml(code);
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
@@ -5882,9 +6061,9 @@ endingPicker = function (out, totv, aa, quickstats) {
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
-    campaignTrail_temp.pages    = [end.html];
+    campaignTrail_temp.pages    = [html];
 
-    return end.html;
+    return html;
 };
 
 campaignTrail_temp.ending_function = function (overall_results) {return resolveYuukiEnding(overall_results).html};
@@ -5899,7 +6078,7 @@ if (typeof window !== "undefined") {
         if (!end) return;
         unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
-        if (frd.textContent.trim().length < 20) {frd.innerHTML = end.html}
+        if (frd.textContent.trim().length < 20) {frd.innerHTML = formatYuukiEndingHtml(code)}
         frd.dataset.takafujiEndingDone = "1";
     };
 }
@@ -6037,6 +6216,31 @@ function zeroCandidate(candPk) {
     }
 }
 
+function formatSatsukiEndingHtml(code) {
+    const end = takafujiEndings[code] || takafujiEndings["XS"];
+    if (!end) return "";
+
+    let html = end.html;
+
+    if (code === "S2") {
+        if (takafujiState.Yuuki < 3) {
+            html = html.replace(
+                "Even Yuuki—stopping by the Student Council hallway to drop off a revised club charter—offers you a wry smile and a nod of real respect.",
+                "Even skeptical club officers—stopping by the Student Council hallway to drop off revised charters—offer you a polite nod of real respect."
+            );
+        }
+
+        if (takafujiState.Hazuki < 2) {
+            html = html.replace(
+                "<p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced—both for Takafuji, and for your own peace of mind.</p>",
+                "<p>Later that evening, your phone rests quietly beside your desk—the rift with Hazuki still hasn't thawed, a reminder that some ledgers take longer to balance than a school budget. Still, looking out over the lit courtyard below, you know you've started your term on firmer, fairer ground.</p>"
+            );
+        }
+    }
+
+    return html;
+}
+
 function syncCandidateEndingMessages() {
     const cands = campaignTrail_temp.candidate_json || [];
 
@@ -6044,7 +6248,7 @@ function syncCandidateEndingMessages() {
     if (!satsuki) return;
 
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {
-        const html = takafujiEndings[takafujiState.forcedEnding].html;
+        const html = formatSatsukiEndingHtml(takafujiState.forcedEnding);
 
         satsuki.fields.electoral_victory_message        = html;
         satsuki.fields.electoral_loss_message           = html;
@@ -6058,9 +6262,9 @@ function syncCandidateEndingMessages() {
     if      (takafujiState.flags["DateRevealed"])                   winCode = "S3";
     else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) winCode = "S2";
 
-    satsuki.fields.electoral_victory_message        = (takafujiEndings[winCode] || takafujiEndings["XS"]).html;
-    satsuki.fields.no_electoral_majority_message    = (takafujiEndings["SY"]    || takafujiEndings["XS"]).html;
-    satsuki.fields.electoral_loss_message           = (takafujiEndings["SM"]    || takafujiEndings["XS"]).html;
+    satsuki.fields.electoral_victory_message        = formatSatsukiEndingHtml(winCode);
+    satsuki.fields.no_electoral_majority_message    = formatSatsukiEndingHtml("SY");
+    satsuki.fields.electoral_loss_message           = formatSatsukiEndingHtml("SM");
 }
 
 function choiceAllowed(cond) {
@@ -6076,6 +6280,18 @@ function resolveOutcome(choice) {
     const outs = choice.outcomes || [];
     if (outs.length <= 1) return outs[0] || {feedback: "", effects: []};
 
+    if (outs.every(o => /^\d+%$/.test((o.cond || "").trim()))) {
+        const roll  = Math.random() * 100;
+        let acc     = 0;
+
+        for (const o of outs) {
+            acc += parseInt(o.cond.trim(), 10);
+            if (roll < acc) return o;
+        }
+
+        return outs[outs.length - 1];
+    }
+
     for (const o of outs) {
         const c = (o.cond || "").trim();
 
@@ -6084,8 +6300,6 @@ function resolveOutcome(choice) {
         if (c === "[Poise < 2]"                 && takafujiState.Poise      < 2)                                return o;
         if (c === "[Poise >= 4]"                && takafujiState.Poise      >= 4)                               return o;
         if (c === "[Poise < 4]"                 && takafujiState.Poise      < 4)                                return o;
-        if (c === "[Hazuki >= -1, else 50%]"    && (takafujiState.Hazuki    >= -1   || Math.random() < 0.5))    return o;
-        if (c === "[Fail, 50%]"                 && Math.random()            < 0.5)                              return o;
         if (c === "[Poise >= 3, else 50%]"      && (takafujiState.Poise     >= 3    || Math.random() < 0.5))    return o;
         if (c === "[Fail]") return o;
     }
@@ -6105,7 +6319,12 @@ function applyEffects(effects) {
         if (["Hazuki", "Yuuki", "Staff", "Poise"].includes(v))  takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
         else if (v === "Poll") {
             if (val <= -50) zeroCandidate(1002);
-            else            adjustGlobal(1002, val * (val > 0 ? 0.010 : 0.045));
+            else {
+                const staffClamped  = Math.max(-10, Math.min(10, Number(takafujiState.Staff) || 0));
+                const staffMult     = val > 0 ? (1 + staffClamped * 0.03) : (1 - staffClamped * 0.02);
+
+                adjustGlobal(1002, val * (val > 0 ? 0.010 : 0.045) * staffMult);
+            }
         } else if (v === "MoheijiPoll") {
             if (val <= -50) zeroCandidate(1003);
             else            adjustGlobal(1003, val * (val > 0 ? 0.032 : 0.015));
@@ -6146,33 +6365,39 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     const yuukiOut = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
 
-    if (curQid === "Q17")                           return yuukiOut         ? "Q18-1"   : "Q18";
-    if (curQid === "Q18")                           return choiceIdx === 1  ? "Q18-1"   : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
-    if (curQid === "Q18-1")                         return !yuukiOut        ? "Q18-1-A" : "Q19";
-    if (curQid === "Q18-2" || curQid === "Q18-3")   return "Q19";
+    if (curQid === "Q17") return yuukiOut           ? "Q18-1" : "Q18";
+    if (curQid === "Q18") return choiceIdx === 1    ? "Q18-1" : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
 
-    if (curQid === "Q18-1-A") {
-        if (choiceIdx === 3) {
-            F["DateRevealed"] = true;
-            return "Q18-1-A-3";
+    if (curQid === "Q18-1") {
+        if (!yuukiOut) {
+            F["MoheijiRumors"] = true;
+            return "Q18-1-A";
         }
 
         return "Q19";
     }
 
-    if (curQid === "Q18-1-A-3") return choiceIdx === 1 ? "Q18-1-A-3-1" : "Q19";
+    if (curQid === "Q18-2" || curQid === "Q18-3")   return "Q19";
+
+    if (curQid === "Q18-1-A") {
+        if (choiceIdx === 3) F["DateRevealed"] = true;
+        return "Q19";
+    }
+
+    if (curQid === "Q19")       return F["DateRevealed"]    ? "Q18-1-A-3"   : "Q20";
+    if (curQid === "Q18-1-A-3") return choiceIdx === 1      ? "Q18-1-A-3-1" : "Q20";
 
     if (curQid === "Q18-1-A-3-1") {
         if (choiceIdx === 3) {
             takafujiState.forcedEnding = "SX";
             syncCandidateEndingMessages();
+
             return null;
         }
 
-        return "Q19";
+        return "Q20";
     }
 
-    if (curQid === "Q19") return "Q20";
     if (curQid === "Q20") return "Q21";
     if (curQid === "Q21") return yuukiOut ? "Q23" : "Q22";
     if (curQid === "Q22") return "Q23";
@@ -6184,31 +6409,72 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const q = takafujiBank[qid];
     if (!q) return;
 
+    const yuukiOut  = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
+    const F         = takafujiState.flags || {};
+    let promptText  = q.prompt;
+
+    if (qid === "Q19" && yuukiOut) {
+        promptText = promptText.replace(
+            "Moheiji's affable PR reps and Yuuki's passionate club surrogates are already working the reporters",
+            "Moheiji's affable PR reps are already working the reporters"
+        );
+    }
+
+    if (qid === "Q20" && yuukiOut) {
+        promptText = promptText.replace(
+            "CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake.",
+            "CRC's clubroom was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled club in its wake."
+        );
+    }
+
     if (!campaignTrail_temp.questions_json[slotIdx]) {
         campaignTrail_temp.questions_json.push({
             model   : "campaign_trail.question",
             pk      : 1001 + slotIdx,
-            fields  : {priority: slotIdx, description: q.prompt, likelihood: 1.0}
+            fields  : {priority: slotIdx, description: promptText, likelihood: 1.0}
         });
 
         campaignTrail_temp.global_parameter_json[0].fields.question_count = campaignTrail_temp.questions_json.length;
     }
 
-    const qObj  = campaignTrail_temp.questions_json[slotIdx];
-    const qPk   = qObj.pk;
-
-    qObj.fields.description         = q.prompt;
+    const qObj                      = campaignTrail_temp.questions_json[slotIdx];
+    const qPk                       = qObj.pk;
+    qObj.fields.description         = promptText;
     campaignTrail_temp.answers_json = campaignTrail_temp.answers_json.filter(a => a.fields.question !== qPk);
     const validChoices              = q.choices.filter(ch => choiceAllowed(ch.cond));
 
     for (const ch of validChoices) {
         const aPk           = takafujiState.nextAnswerPk++;
-        const previewOut    = resolveOutcome(ch);
+        const rawOut        = resolveOutcome(ch);
+        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
+        let chText          = ch.text;
+
+        if (qid === "Q19") {
+            if (yuukiOut && ch.index === 3) {
+                previewOut.feedback = previewOut.feedback.replace("leaving the Annex Hall entirely to Moheiji and Yuuki.", "leaving the Annex Hall entirely to Moheiji.");
+            }
+
+            if (!F["MoheijiRumors"] && ch.index === 4) {
+                previewOut.feedback = previewOut.feedback.replace("about the debate and the rumors Moheiji raised.", "about the debate and your Club Reform Plan.");
+            }
+        }
+
+        if (qid === "Q20" && yuukiOut && ch.index === 2) {
+            chText              = "Quietly offer Yuuki the use of a spare Treasury room to serve as the temporary clubroom away from the cameras";
+            previewOut.feedback = previewOut.feedback.replace("the temporary workspace lets Yuuki's team get back on their feet.", "the temporary clubroom lets Yuuki and his clubmates get back on their feet.");
+        }
+
+        if (qid === "Q21" && yuukiOut && ch.index === 1) {
+            previewOut.feedback = previewOut.feedback.replace(
+                "borrowing a headline plank from Yuuki's platform, framing it as a late scramble. It calms some nerves over vendor contracts, but looking derivative trims your polling slightly and hands Yuuki a small boost",
+                "borrowing a fringe talking point, framing it as a late scramble. It calms some nerves over vendor contracts, but looking derivative trims your polling slightly"
+            );
+        }
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
             pk      : aPk,
-            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
+            fields  : {question: qPk, description: chText, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
         });
 
         if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
@@ -6310,8 +6576,10 @@ function resolveSatsukiEndingCode(overall_results) {
 }
 
 function resolveSatsukiEnding(overall_results) {
-    const code = resolveSatsukiEndingCode(overall_results);
-    return takafujiEndings[code] || takafujiEndings["XS"];
+    const code  = resolveSatsukiEndingCode(overall_results);
+    const end   = takafujiEndings[code] || takafujiEndings["XS"];
+
+    return {title: end.title, html: formatSatsukiEndingHtml(code)};
 }
 
 function unlockSatsukiEndingAchievements(code, overall_results) {
@@ -6365,6 +6633,7 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
 endingPicker = function (out, totv, aa, quickstats) {
     const code      = resolveSatsukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XS"];
+    const html      = formatSatsukiEndingHtml(code);
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
@@ -6372,9 +6641,9 @@ endingPicker = function (out, totv, aa, quickstats) {
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
-    campaignTrail_temp.pages    = [end.html];
+    campaignTrail_temp.pages    = [html];
 
-    return end.html;
+    return html;
 };
 
 campaignTrail_temp.ending_function = function (overall_results) {return resolveSatsukiEnding(overall_results).html};
@@ -6390,7 +6659,7 @@ if (typeof window !== "undefined") {
 
         unlockSatsukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
-        if (frd.textContent.trim().length < 20) frd.innerHTML = end.html;
+        if (frd.textContent.trim().length < 20) frd.innerHTML = formatSatsukiEndingHtml(code);
         frd.dataset.takafujiEndingDone = "1";
     };
 }

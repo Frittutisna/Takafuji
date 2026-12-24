@@ -54,7 +54,7 @@ Still, the remark comes across a little condescending to everyday students, cost
 [ ] I welcome an open debate on fiscal reality, administrative merit, and proven track records
 (The reporter lets out a disappointed sigh at your polite, front-runner diplomacy.
 Staying above the fray preserves your composure, but passing up the chance to draw a clear contrast leaves your campaign looking a bit passive.
-Your staff is mildly frustrated that you didn't land a punch, and your momentum dips slightly as a result)
+Ami is mildly frustrated that you didn't land a punch, and your momentum dips slightly as a result)
 {Poll -= 1, Staff -= 1, Optics += 1, Poise += 1}
 
 Q04. [Isara] Leaving the reporter behind, you head toward the Treasury office when you hear raised voices echoing near the lockers.
@@ -75,7 +75,7 @@ Handling it through proper administrative channels resolves the disturbance clea
 [ ] Note their identities for a future budget review, but stay out of sight to avoid making a public scene
 (You remain around the corner, mentally noting the faces and club affiliations of the aggressors for future review.
 The bullies eventually grow bored and wander off, leaving Isara to pick up her scattered books alone.
-You avoid a messy hallway confrontation and your staff appreciates your caution,
+You avoid a messy hallway confrontation and Ami appreciates your caution,
 but turning a blind eye to open harassment hurts your standing with empathetic voters and deepens your cold reputation on FinAid)
 {FinAid += 3, Staff += 1, Poll -= 1}
 
@@ -91,15 +91,15 @@ However, putting small hobby clubs on the chopping block immediately sparks push
 [ ] Fiscal Modernization: Streamline administrative overhead to guarantee long-term financial stability across all departments
 (Your team commends your disciplined approach.
 Focusing on broad administrative efficiency avoids picking an early fight with individual clubs while still projecting a serious, credible economic platform.
-It satisfies your staff and gives your polling a steady early bump, even if it isn't as headline-grabbing as a dramatic purge)
+This gives your polling a steady early bump, even if it isn't as headline-grabbing as a dramatic purge)
 {Econ += 2, Gov += 2, Optics += 2, Staff += 2, Poll += 1}
 [ ] FinAid Grant Conversion: Turn non-performing FinAid grants into structured, interest-bearing loans to enforce accountability
-(A heavy silence falls over the room before your senior strategist nods slowly.
+(A heavy silence falls over the room before Ami nods slowly.
 This is a hardline economic proposal aimed at plugging leaks in the welfare budget, and even some of your own staff look uneasy about the backlash it will invite.
 While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling)
 {FinAid += 5, Econ += 3, Staff -= 1, Poll -= 3}
 
-Q06. [Manifesto] With the content of your manifesto established, your campaign strategist raises a crucial tactical question: timing.
+Q06. [Manifesto] With the content of your manifesto established, Ami raises a crucial tactical question: timing.
 Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs—time to build an organized opposition.
 When do you choose to publish your manifesto?
 [ ] Release it immediately. A front-runner leads from the front; let the opposition react on our terms
@@ -108,7 +108,7 @@ The early drop puts your platform front and center and gives your polling a clea
 Your team is exhausted and grumpy over the rushed timeline, and smaller groups—like the Culinary Research Club—are already scrambling in panic)
 {Poll += 2, Staff -= 3, Clubs += 1, Poise += 1}
 [ ] Hold the manifesto until Primary Day to maximize impact and leave rivals no time to counter
-(Your strategist smiles in agreement, locking the finalized drafts into the safe.
+(Ami smiles in agreement, locking the finalized drafts into the safe.
 Giving your team extra prep time lifts morale around HQ and prevents rivals from picking apart your proposals early.
 Still, staying quiet leaves a vacuum for rumors to fill, trimming your polling slightly in the meantime)
 {Staff += 3, Poll -= 1, Optics += 1}
@@ -158,7 +158,7 @@ This is a disciplined, media-savvy answer that blunts Asougi's attempt to paint 
 [ ] I think Asougi would do better to report actual policy metrics instead of repeating vague rumors. Good day
 (You dismiss the reporter's framing with a cool look and walk away without giving them another second.
 Irritated at being brushed off, the reporter publishes a prickly piece describing you as distant and unapproachable.
-Your staff appreciates you refusing to play into tabloid traps, but the icy exit costs you noticeable support among undecided voters)
+Ami appreciates you refusing to play into tabloid traps, but the icy exit costs you noticeable support among undecided voters)
 {Poll -= 3, Optics += 2, Staff += 2}
 
 Q09. [Primary] Your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet.
@@ -187,16 +187,16 @@ Just as you join the speech queue, your phone buzzes—Hazuki curtly texts that 
 The rejection stings, and worse, you spot her across the venue milling near the CRC booth.
 With your turn at the podium approaching, how do you handle this?
 [ ] Pull Hazuki aside immediately for a face-to-face talk. Some things matter more than political timing
-[Hazuki >= -1, else 50%]: (You corner Hazuki, but her guarded demeanor refuses to budge under your questioning.
+50%: (You corner Hazuki, but her guarded demeanor refuses to budge under your questioning.
 The brief, tense exchange leaves the rift between you unresolved and weighing heavily on your mind.
 You break away just in time to take the stage, getting through your speech on sheer discipline while your composure takes a slight knock)
 {Hazuki -= 3, Poise -= 1}
-[Fail, 50%]: (You intercept Hazuki near the CRC booth, pressing her for an explanation.
+25%: (You intercept Hazuki near the CRC booth, pressing her for an explanation.
 The conversation turns sharp and strained, and in the middle of it, you fail to notice an Asougi photographer nearby—
 snapping crisp shots of the Head Treasurer in a visibly tense confrontation with a teacher right before her speech.
 You make it to the stage, but the argument resolves nothing and hands tomorrow's papers an awkward front-page photo)
 {Hazuki -= 4, Poll -= 3, Poise -= 2}
-[Fail, 50%]: (You pull Hazuki into a quiet hallway behind the booth, but neither of you is willing to give ground.
+25%: (You pull Hazuki into a quiet hallway behind the booth, but neither of you is willing to give ground.
 As the quiet standoff drags on, you lose track of the clock.
 By the time you hurry back to the Main Hall, the speech queue has already closed,
 leaving your campaign awkwardly absent from the broadcast and taking a serious toll on your polling)
@@ -337,7 +337,7 @@ Promising safeguards for low-income and high-performing students softens your im
 giving your polling a solid boost—even if a few hardliners on your staff wish you hadn't budged)
 {FinAid -= 2, Optics -= 2, Staff -= 1, Poll += 2}
 
-Q16. [Runoff] Your staff sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch.
+Q16. [Runoff] Ami sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch.
 To get there first, he skipped class—a clear bylaw violation.
 When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out.
 Word quickly reaches your desk; how do you resolve this situation?
@@ -493,7 +493,7 @@ How do you deploy your campaign surrogates?
 They calmly pick apart General Affairs' talking points, showing reporters that Moheiji's generous promises don't add up on paper.
 Your staff comes away energized, your polling rises, and Moheiji takes a clear hit in the next day's coverage)
 {Econ += 2, Optics += 1, Staff += 2, Poll += 2, MoheijiPoll -= 2}
-[ ] Send a quiet, diplomatic representative to walk broadsheet reporters through our high-achievement waiver compromises
+[ ] Send a quiet, diplomatic representative to walk broadsheet reporters through potential merit-based waiver safeguards
 (Your representative skips the noisy Asougi scrum to sit down with the Newspaper Club and serious campus columnists.
 They walk through the safety nets built into your FinAid plan, earning thoughtful, favorable write-ups in the academic papers.
 It gives your polling a modest boost among careful readers, even if the rival camps grab the flashier headlines)
@@ -531,7 +531,7 @@ Your composure reassures your remaining staff and gives your polling a strong bo
 (Concluding that the leaks and staff infighting have compromised the dignity of the Treasury's campaign, you call a quiet press briefing.
 You offer a composed apology to the student body for letting internal drama overshadow the election, suspend your campaign, and formally withdraw.
 The sudden resignation stuns Takafuji Academy, leaving the runoff entirely to Moheiji and Yuuki)
-{Poll -= 100, Poise += 2, Ending: SW}
+{Poll -= 100, Poise += 2, Ending: SX}
 
 Q20. [Crisis] Returning to the campaign trail after a grueling day of policy briefs,
 shockwaves ripple across campus as news breaks that CRC's Election HQ was targeted in a violent, late-night attack.
@@ -600,7 +600,7 @@ The burden rests entirely on you to frame your legacy and define the future of T
 How do you approach your final address?
 [ ] Deliver a balanced pitch that pairs strict fiscal discipline with practical safety nets
 (You deliver a sharp, grounded closing address that bridges economic reality and student welfare.
-Walking through clear budget targets alongside high-achievement waiver protections,
+Walking through clear budget targets alongside merit-based waiver safeguards,
 you show the hall that fiscal discipline is meant to keep Takafuji working for everyone, not just balance a sheet.
 The hall breaks into sustained applause, giving your polling a major final surge)
 {Econ += 2, FinAid -= 1, Optics -= 1, Poise += 2, Poll += 4}

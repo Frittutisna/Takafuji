@@ -2774,7 +2774,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1006,
         "fields": {
             "priority": 5,
-            "description": "With the content of your manifesto established, your campaign strategist raises a crucial tactical question: timing. Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs—time to build an organized opposition. When do you choose to publish your manifesto?",
+            "description": "With the content of your manifesto established, Ami raises a crucial tactical question: timing. Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs—time to build an organized opposition. When do you choose to publish your manifesto?",
             "likelihood": 1.0
         }
     },
@@ -2864,7 +2864,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1016,
         "fields": {
             "priority": 15,
-            "description": "Your staff sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch. To get there first, he skipped class—a clear bylaw violation. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?",
+            "description": "Ami sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch. To get there first, he skipped class—a clear bylaw violation. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?",
             "likelihood": 1.0
         }
     },
@@ -3470,7 +3470,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10059,
         "fields": {
             "question": 1020,
-            "description": "Send a quiet, diplomatic representative to walk broadsheet reporters through our high-achievement waiver compromises",
+            "description": "Send a quiet, diplomatic representative to walk broadsheet reporters through potential merit-based waiver safeguards",
             "_takafujiChoiceIndex": 2
         }
     },
@@ -3681,7 +3681,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10009,
             "candidate": 1002,
-            "answer_feedback": "The reporter lets out a disappointed sigh at your polite, front-runner diplomacy. Staying above the fray preserves your composure, but passing up the chance to draw a clear contrast leaves your campaign looking a bit passive. Your staff is mildly frustrated that you didn't land a punch, and your momentum dips slightly as a result"
+            "answer_feedback": "The reporter lets out a disappointed sigh at your polite, front-runner diplomacy. Staying above the fray preserves your composure, but passing up the chance to draw a clear contrast leaves your campaign looking a bit passive. Ami is mildly frustrated that you didn't land a punch, and your momentum dips slightly as a result"
         }
     },
     {
@@ -3708,7 +3708,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10012,
             "candidate": 1002,
-            "answer_feedback": "You remain around the corner, mentally noting the faces and club affiliations of the aggressors for future review. The bullies eventually grow bored and wander off, leaving Isara to pick up her scattered books alone. You avoid a messy hallway confrontation and your staff appreciates your caution, but turning a blind eye to open harassment hurts your standing with empathetic voters and deepens your cold reputation on FinAid"
+            "answer_feedback": "You remain around the corner, mentally noting the faces and club affiliations of the aggressors for future review. The bullies eventually grow bored and wander off, leaving Isara to pick up her scattered books alone. You avoid a messy hallway confrontation and Ami appreciates your caution, but turning a blind eye to open harassment hurts your standing with empathetic voters and deepens your cold reputation on FinAid"
         }
     },
     {
@@ -3726,7 +3726,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10014,
             "candidate": 1002,
-            "answer_feedback": "Your team commends your disciplined approach. Focusing on broad administrative efficiency avoids picking an early fight with individual clubs while still projecting a serious, credible economic platform. It satisfies your staff and gives your polling a steady early bump, even if it isn't as headline-grabbing as a dramatic purge"
+            "answer_feedback": "Your team commends your disciplined approach. Focusing on broad administrative efficiency avoids picking an early fight with individual clubs while still projecting a serious, credible economic platform. This gives your polling a steady early bump, even if it isn't as headline-grabbing as a dramatic purge"
         }
     },
     {
@@ -3735,7 +3735,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10015,
             "candidate": 1002,
-            "answer_feedback": "A heavy silence falls over the room before your senior strategist nods slowly. This is a hardline economic proposal aimed at plugging leaks in the welfare budget, and even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
+            "answer_feedback": "A heavy silence falls over the room before Ami nods slowly. This is a hardline economic proposal aimed at plugging leaks in the welfare budget, and even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
         }
     },
     {
@@ -3753,7 +3753,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10017,
             "candidate": 1002,
-            "answer_feedback": "Your strategist smiles in agreement, locking the finalized drafts into the safe. Giving your team extra prep time lifts morale around HQ and prevents rivals from picking apart your proposals early. Still, staying quiet leaves a vacuum for rumors to fill, trimming your polling slightly in the meantime"
+            "answer_feedback": "Ami smiles in agreement, locking the finalized drafts into the safe. Giving your team extra prep time lifts morale around HQ and prevents rivals from picking apart your proposals early. Still, staying quiet leaves a vacuum for rumors to fill, trimming your polling slightly in the meantime"
         }
     },
     {
@@ -3816,7 +3816,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10024,
             "candidate": 1002,
-            "answer_feedback": "You dismiss the reporter's framing with a cool look and walk away without giving them another second. Irritated at being brushed off, the reporter publishes a prickly piece describing you as distant and unapproachable. Your staff appreciates you refusing to play into tabloid traps, but the icy exit costs you noticeable support among undecided voters"
+            "answer_feedback": "You dismiss the reporter's framing with a cool look and walk away without giving them another second. Irritated at being brushed off, the reporter publishes a prickly piece describing you as distant and unapproachable. Ami appreciates you refusing to play into tabloid traps, but the icy exit costs you noticeable support among undecided voters"
         }
     },
     {
@@ -4212,7 +4212,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10071,
             "candidate": 1002,
-            "answer_feedback": "You deliver a sharp, grounded closing address that bridges economic reality and student welfare. Walking through clear budget targets alongside high-achievement waiver protections, you show the hall that fiscal discipline is meant to keep Takafuji working for everyone, not just balance a sheet. The hall breaks into sustained applause, giving your polling a major final surge"
+            "answer_feedback": "You deliver a sharp, grounded closing address that bridges economic reality and student welfare. Walking through clear budget targets alongside merit-based waiver safeguards, you show the hall that fiscal discipline is meant to keep Takafuji working for everyone, not just balance a sheet. The hall breaks into sustained applause, giving your polling a major final surge"
         }
     },
     {
@@ -5808,7 +5808,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "The reporter lets out a disappointed sigh at your polite, front-runner diplomacy. Staying above the fray preserves your composure, but passing up the chance to draw a clear contrast leaves your campaign looking a bit passive. Your staff is mildly frustrated that you didn't land a punch, and your momentum dips slightly as a result"
+                        "feedback": "The reporter lets out a disappointed sigh at your polite, front-runner diplomacy. Staying above the fray preserves your composure, but passing up the chance to draw a clear contrast leaves your campaign looking a bit passive. Ami is mildly frustrated that you didn't land a punch, and your momentum dips slightly as a result"
                     }
                 ]
             }
@@ -5894,7 +5894,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You remain around the corner, mentally noting the faces and club affiliations of the aggressors for future review. The bullies eventually grow bored and wander off, leaving Isara to pick up her scattered books alone. You avoid a messy hallway confrontation and your staff appreciates your caution, but turning a blind eye to open harassment hurts your standing with empathetic voters and deepens your cold reputation on FinAid"
+                        "feedback": "You remain around the corner, mentally noting the faces and club affiliations of the aggressors for future review. The bullies eventually grow bored and wander off, leaving Isara to pick up her scattered books alone. You avoid a messy hallway confrontation and Ami appreciates your caution, but turning a blind eye to open harassment hurts your standing with empathetic voters and deepens your cold reputation on FinAid"
                     }
                 ]
             }
@@ -5972,7 +5972,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Your team commends your disciplined approach. Focusing on broad administrative efficiency avoids picking an early fight with individual clubs while still projecting a serious, credible economic platform. It satisfies your staff and gives your polling a steady early bump, even if it isn't as headline-grabbing as a dramatic purge"
+                        "feedback": "Your team commends your disciplined approach. Focusing on broad administrative efficiency avoids picking an early fight with individual clubs while still projecting a serious, credible economic platform. This gives your polling a steady early bump, even if it isn't as headline-grabbing as a dramatic purge"
                     }
                 ]
             },
@@ -6005,7 +6005,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "A heavy silence falls over the room before your senior strategist nods slowly. This is a hardline economic proposal aimed at plugging leaks in the welfare budget, and even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
+                        "feedback": "A heavy silence falls over the room before Ami nods slowly. This is a hardline economic proposal aimed at plugging leaks in the welfare budget, and even some of your own staff look uneasy about the backlash it will invite. While fiscal hawks approve, the proposal immediately alienates moderate and FinAid voters, taking a noticeable bite out of your polling"
                     }
                 ]
             }
@@ -6073,7 +6073,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Your strategist smiles in agreement, locking the finalized drafts into the safe. Giving your team extra prep time lifts morale around HQ and prevents rivals from picking apart your proposals early. Still, staying quiet leaves a vacuum for rumors to fill, trimming your polling slightly in the meantime"
+                        "feedback": "Ami smiles in agreement, locking the finalized drafts into the safe. Giving your team extra prep time lifts morale around HQ and prevents rivals from picking apart your proposals early. Still, staying quiet leaves a vacuum for rumors to fill, trimming your polling slightly in the meantime"
                     }
                 ]
             },
@@ -6106,7 +6106,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "With the content of your manifesto established, your campaign strategist raises a crucial tactical question: timing. Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs—time to build an organized opposition. When do you choose to publish your manifesto?"
+        "prompt": "With the content of your manifesto established, Ami raises a crucial tactical question: timing. Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs—time to build an organized opposition. When do you choose to publish your manifesto?"
     },
     "Q07": {
         "id": "Q07",
@@ -6293,7 +6293,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You dismiss the reporter's framing with a cool look and walk away without giving them another second. Irritated at being brushed off, the reporter publishes a prickly piece describing you as distant and unapproachable. Your staff appreciates you refusing to play into tabloid traps, but the icy exit costs you noticeable support among undecided voters"
+                        "feedback": "You dismiss the reporter's framing with a cool look and walk away without giving them another second. Irritated at being brushed off, the reporter publishes a prickly piece describing you as distant and unapproachable. Ami appreciates you refusing to play into tabloid traps, but the icy exit costs you noticeable support among undecided voters"
                     }
                 ]
             }
@@ -6401,7 +6401,7 @@ const takafujiBank = {
                 "text": "Pull Hazuki aside immediately for a face-to-face talk. Some things matter more than political timing",
                 "outcomes": [
                     {
-                        "cond": "[Hazuki >= -1, else 50%]",
+                        "cond": "50%",
                         "effects": [
                             {
                                 "var": "Hazuki",
@@ -6417,7 +6417,7 @@ const takafujiBank = {
                         "feedback": "You corner Hazuki, but her guarded demeanor refuses to budge under your questioning. The brief, tense exchange leaves the rift between you unresolved and weighing heavily on your mind. You break away just in time to take the stage, getting through your speech on sheer discipline while your composure takes a slight knock"
                     },
                     {
-                        "cond": "[Fail, 50%]",
+                        "cond": "25%",
                         "effects": [
                             {
                                 "var": "Hazuki",
@@ -6438,7 +6438,7 @@ const takafujiBank = {
                         "feedback": "You intercept Hazuki near the CRC booth, pressing her for an explanation. The conversation turns sharp and strained, and in the middle of it, you fail to notice an Asougi photographer nearby— snapping crisp shots of the Head Treasurer in a visibly tense confrontation with a teacher right before her speech. You make it to the stage, but the argument resolves nothing and hands tomorrow's papers an awkward front-page photo"
                     },
                     {
-                        "cond": "[Fail, 50%]",
+                        "cond": "25%",
                         "effects": [
                             {
                                 "var": "Hazuki",
@@ -7260,7 +7260,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your staff sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch. To get there first, he skipped class—a clear bylaw violation. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?"
+        "prompt": "Ami sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch. To get there first, he skipped class—a clear bylaw violation. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?"
     },
     "Q17": {
         "id": "Q17",
@@ -7934,7 +7934,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Send a quiet, diplomatic representative to walk broadsheet reporters through our high-achievement waiver compromises",
+                "text": "Send a quiet, diplomatic representative to walk broadsheet reporters through potential merit-based waiver safeguards",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8135,7 +8135,7 @@ const takafujiBank = {
                             {
                                 "var": "Ending",
                                 "op": "ending",
-                                "val": "SW"
+                                "val": "SX"
                             }
                         ],
                         "feedback": "Concluding that the leaks and staff infighting have compromised the dignity of the Treasury's campaign, you call a quiet press briefing. You offer a composed apology to the student body for letting internal drama overshadow the election, suspend your campaign, and formally withdraw. The sudden resignation stuns Takafuji Academy, leaving the runoff entirely to Moheiji and Yuuki"
@@ -8507,7 +8507,7 @@ const takafujiBank = {
                                 "val": 4
                             }
                         ],
-                        "feedback": "You deliver a sharp, grounded closing address that bridges economic reality and student welfare. Walking through clear budget targets alongside high-achievement waiver protections, you show the hall that fiscal discipline is meant to keep Takafuji working for everyone, not just balance a sheet. The hall breaks into sustained applause, giving your polling a major final surge"
+                        "feedback": "You deliver a sharp, grounded closing address that bridges economic reality and student welfare. Walking through clear budget targets alongside merit-based waiver safeguards, you show the hall that fiscal discipline is meant to keep Takafuji working for everyone, not just balance a sheet. The hall breaks into sustained applause, giving your polling a major final surge"
                     }
                 ]
             },
@@ -11827,18 +11827,37 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         rowsData.sort(function (a, b) {return b.votes - a.votes || a.pk - b.pk});
 
-        const winTarget     = (ct.election_json && ct.election_json[0] && ct.election_json[0].fields && ct.election_json[0].fields.winning_electoral_vote_number) || 3001;
-        const leader        = rowsData[0] || null;
-        const runnerUp      = rowsData[1] || null;
-        const maxVotes      = (leader && leader.votes > 0) ? leader.votes : 0;
-        const winnerCalled  = Boolean(leader && (leader.votes >= winTarget || (reportPct >= 100 && leader.votes > 0)));
+        const winTarget         = (ct.election_json && ct.election_json[0] && ct.election_json[0].fields && ct.election_json[0].fields.winning_electoral_vote_number) || 3001;
+        const leader            = rowsData[0] || null;
+        const runnerUp          = rowsData[1] || null;
+        const maxVotes          = (leader && leader.votes > 0) ? leader.votes : 0;
+        const winnerCalled      = Boolean(leader && (leader.votes >= winTarget || (reportPct >= 100 && leader.votes > 0)));
+        const finalVotesByCand  = {};
+        let finalTotalV         = 0;
 
-        const finalTotalV = (Array.isArray(ct.final_state_results) && ct.final_state_results.length)
-            ? ct.final_state_results.reduce(function (sum, st) {return sum + (Array.isArray(st.result) ? st.result.reduce(function (s, r) {return s + (Number(r.votes) || 0)}, 0) : 0)}, 0)
-            : 6000;
+        if (Array.isArray(ct.final_state_results) && ct.final_state_results.length) {
+            ct.final_state_results.forEach(function (st) {
+                if (!Array.isArray(st.result)) return;
 
-        const passTarget        = finalTotalV * 0.10;
-        const majorityTarget    = finalTotalV / 2;
+                st.result.forEach(function (r) {
+                    const pk    = Number(r.candidate);
+                    const v     = Number(r.votes) || 0;
+
+                    finalVotesByCand[pk]    =   (finalVotesByCand[pk] || 0) + v;
+                    finalTotalV             +=  v;
+                });
+            });
+        }
+
+        if (finalTotalV <= 0) finalTotalV = 6000;
+
+        const finalShareByCand = {};
+        Object.keys(finalVotesByCand).forEach(function (k) {finalShareByCand[Number(k)] = (finalVotesByCand[Number(k)] / finalTotalV) * 100});
+
+        const anyoneFinalMajority   = Object.keys(finalShareByCand).some(function (k) {return Number(k) !== 1005 && finalShareByCand[Number(k)] > 50});
+        const bigTwoImmediatePass   = isPrimary && !anyoneFinalMajority && (finalShareByCand[1002] || 0) > 20 && (finalShareByCand[1003] || 0) > 20;
+        const passTarget            = finalTotalV * 0.10;
+        const majorityTarget        = finalTotalV / 2;
 
         rowsData.forEach(function (d, idx) {
             let row = rowsWrap.querySelector('.tk-tv-row[data-cand-pk="' + d.pk + '"]');
@@ -11895,8 +11914,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (stampEl) {
                 if (isPrimary) {
                     const isRealCand    = d.pk !== 1005;
-                    const primaryWin    = isRealCand && (d.votes > majorityTarget   || (reportPct >= 100 && d.share >   50));
-                    const primaryPass   = isRealCand && (d.votes >= passTarget      || (reportPct >= 100 && d.share >=  10)) && !primaryWin;
+                    const primaryWin    = isRealCand && (d.votes > majorityTarget || (reportPct >= 100 && d.share > 50));
+                    const primaryPass   = !anyoneFinalMajority && isRealCand && ((bigTwoImmediatePass && (d.pk === 1002 || d.pk === 1003)) || d.votes >= passTarget || (reportPct >= 100 && d.share >= 10)) && !primaryWin;
 
                     if (primaryWin) {
                         if (stampEl.textContent !== "Win") stampEl.textContent = "Win";
@@ -11955,8 +11974,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             if (isPrimary) {
-                const majorityWinner    = rowsData.find     (function (d) {return d.pk !== 1005 && (d.votes >   majorityTarget  || (reportPct >= 100 && d.share >   50))});
-                const passedCands       = rowsData.filter   (function (d) {return d.pk !== 1005 && (d.votes >=  passTarget      || (reportPct >= 100 && d.share >=  10))});
+                const majorityWinner    = rowsData.find(function (d) {return d.pk !== 1005 && (d.votes > majorityTarget || (reportPct >= 100 && d.share > 50))});
+                const passedCands       = anyoneFinalMajority ? [] : rowsData.filter(function (d) {return d.pk !== 1005 && ((bigTwoImmediatePass && (d.pk === 1002 || d.pk === 1003)) || d.votes >= passTarget || (reportPct >= 100 && d.share >= 10))});
 
                 if (majorityWinner) {
                     setTicker('<span>Asougi projects <strong>' + majorityWinner.name + '</strong> wins an outright primary majority!</span><span>' + totalV.toLocaleString() + ' counted</span>');
@@ -13117,6 +13136,31 @@ function zeroCandidate(candPk) {
     }
 }
 
+function formatSatsukiEndingHtml(code) {
+    const end = takafujiEndings[code] || takafujiEndings["XS"];
+    if (!end) return "";
+
+    let html = end.html;
+
+    if (code === "S2") {
+        if (takafujiState.Yuuki < 3) {
+            html = html.replace(
+                "Even Yuuki—stopping by the Student Council hallway to drop off a revised club charter—offers you a wry smile and a nod of real respect.",
+                "Even skeptical club officers—stopping by the Student Council hallway to drop off revised charters—offer you a polite nod of real respect."
+            );
+        }
+
+        if (takafujiState.Hazuki < 2) {
+            html = html.replace(
+                "<p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced—both for Takafuji, and for your own peace of mind.</p>",
+                "<p>Later that evening, your phone rests quietly beside your desk—the rift with Hazuki still hasn't thawed, a reminder that some ledgers take longer to balance than a school budget. Still, looking out over the lit courtyard below, you know you've started your term on firmer, fairer ground.</p>"
+            );
+        }
+    }
+
+    return html;
+}
+
 function syncCandidateEndingMessages() {
     const cands = campaignTrail_temp.candidate_json || [];
 
@@ -13124,7 +13168,7 @@ function syncCandidateEndingMessages() {
     if (!satsuki) return;
 
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) {
-        const html = takafujiEndings[takafujiState.forcedEnding].html;
+        const html = formatSatsukiEndingHtml(takafujiState.forcedEnding);
 
         satsuki.fields.electoral_victory_message        = html;
         satsuki.fields.electoral_loss_message           = html;
@@ -13138,9 +13182,9 @@ function syncCandidateEndingMessages() {
     if      (takafujiState.flags["DateRevealed"])                   winCode = "S3";
     else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) winCode = "S2";
 
-    satsuki.fields.electoral_victory_message        = (takafujiEndings[winCode] || takafujiEndings["XS"]).html;
-    satsuki.fields.no_electoral_majority_message    = (takafujiEndings["SY"]    || takafujiEndings["XS"]).html;
-    satsuki.fields.electoral_loss_message           = (takafujiEndings["SM"]    || takafujiEndings["XS"]).html;
+    satsuki.fields.electoral_victory_message        = formatSatsukiEndingHtml(winCode);
+    satsuki.fields.no_electoral_majority_message    = formatSatsukiEndingHtml("SY");
+    satsuki.fields.electoral_loss_message           = formatSatsukiEndingHtml("SM");
 }
 
 function choiceAllowed(cond) {
@@ -13156,6 +13200,18 @@ function resolveOutcome(choice) {
     const outs = choice.outcomes || [];
     if (outs.length <= 1) return outs[0] || {feedback: "", effects: []};
 
+    if (outs.every(o => /^\d+%$/.test((o.cond || "").trim()))) {
+        const roll  = Math.random() * 100;
+        let acc     = 0;
+
+        for (const o of outs) {
+            acc += parseInt(o.cond.trim(), 10);
+            if (roll < acc) return o;
+        }
+
+        return outs[outs.length - 1];
+    }
+
     for (const o of outs) {
         const c = (o.cond || "").trim();
 
@@ -13164,8 +13220,6 @@ function resolveOutcome(choice) {
         if (c === "[Poise < 2]"                 && takafujiState.Poise      < 2)                                return o;
         if (c === "[Poise >= 4]"                && takafujiState.Poise      >= 4)                               return o;
         if (c === "[Poise < 4]"                 && takafujiState.Poise      < 4)                                return o;
-        if (c === "[Hazuki >= -1, else 50%]"    && (takafujiState.Hazuki    >= -1   || Math.random() < 0.5))    return o;
-        if (c === "[Fail, 50%]"                 && Math.random()            < 0.5)                              return o;
         if (c === "[Poise >= 3, else 50%]"      && (takafujiState.Poise     >= 3    || Math.random() < 0.5))    return o;
         if (c === "[Fail]") return o;
     }
@@ -13185,7 +13239,12 @@ function applyEffects(effects) {
         if (["Hazuki", "Yuuki", "Staff", "Poise"].includes(v))  takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
         else if (v === "Poll") {
             if (val <= -50) zeroCandidate(1002);
-            else            adjustGlobal(1002, val * (val > 0 ? 0.010 : 0.045));
+            else {
+                const staffClamped  = Math.max(-10, Math.min(10, Number(takafujiState.Staff) || 0));
+                const staffMult     = val > 0 ? (1 + staffClamped * 0.03) : (1 - staffClamped * 0.02);
+
+                adjustGlobal(1002, val * (val > 0 ? 0.010 : 0.045) * staffMult);
+            }
         } else if (v === "MoheijiPoll") {
             if (val <= -50) zeroCandidate(1003);
             else            adjustGlobal(1003, val * (val > 0 ? 0.032 : 0.015));
@@ -13226,33 +13285,39 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     const yuukiOut = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
 
-    if (curQid === "Q17")                           return yuukiOut         ? "Q18-1"   : "Q18";
-    if (curQid === "Q18")                           return choiceIdx === 1  ? "Q18-1"   : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
-    if (curQid === "Q18-1")                         return !yuukiOut        ? "Q18-1-A" : "Q19";
-    if (curQid === "Q18-2" || curQid === "Q18-3")   return "Q19";
+    if (curQid === "Q17") return yuukiOut           ? "Q18-1" : "Q18";
+    if (curQid === "Q18") return choiceIdx === 1    ? "Q18-1" : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
 
-    if (curQid === "Q18-1-A") {
-        if (choiceIdx === 3) {
-            F["DateRevealed"] = true;
-            return "Q18-1-A-3";
+    if (curQid === "Q18-1") {
+        if (!yuukiOut) {
+            F["MoheijiRumors"] = true;
+            return "Q18-1-A";
         }
 
         return "Q19";
     }
 
-    if (curQid === "Q18-1-A-3") return choiceIdx === 1 ? "Q18-1-A-3-1" : "Q19";
+    if (curQid === "Q18-2" || curQid === "Q18-3")   return "Q19";
+
+    if (curQid === "Q18-1-A") {
+        if (choiceIdx === 3) F["DateRevealed"] = true;
+        return "Q19";
+    }
+
+    if (curQid === "Q19")       return F["DateRevealed"]    ? "Q18-1-A-3"   : "Q20";
+    if (curQid === "Q18-1-A-3") return choiceIdx === 1      ? "Q18-1-A-3-1" : "Q20";
 
     if (curQid === "Q18-1-A-3-1") {
         if (choiceIdx === 3) {
             takafujiState.forcedEnding = "SX";
             syncCandidateEndingMessages();
+
             return null;
         }
 
-        return "Q19";
+        return "Q20";
     }
 
-    if (curQid === "Q19") return "Q20";
     if (curQid === "Q20") return "Q21";
     if (curQid === "Q21") return yuukiOut ? "Q23" : "Q22";
     if (curQid === "Q22") return "Q23";
@@ -13264,31 +13329,72 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const q = takafujiBank[qid];
     if (!q) return;
 
+    const yuukiOut  = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
+    const F         = takafujiState.flags || {};
+    let promptText  = q.prompt;
+
+    if (qid === "Q19" && yuukiOut) {
+        promptText = promptText.replace(
+            "Moheiji's affable PR reps and Yuuki's passionate club surrogates are already working the reporters",
+            "Moheiji's affable PR reps are already working the reporters"
+        );
+    }
+
+    if (qid === "Q20" && yuukiOut) {
+        promptText = promptText.replace(
+            "CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake.",
+            "CRC's clubroom was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled club in its wake."
+        );
+    }
+
     if (!campaignTrail_temp.questions_json[slotIdx]) {
         campaignTrail_temp.questions_json.push({
             model   : "campaign_trail.question",
             pk      : 1001 + slotIdx,
-            fields  : {priority: slotIdx, description: q.prompt, likelihood: 1.0}
+            fields  : {priority: slotIdx, description: promptText, likelihood: 1.0}
         });
 
         campaignTrail_temp.global_parameter_json[0].fields.question_count = campaignTrail_temp.questions_json.length;
     }
 
-    const qObj  = campaignTrail_temp.questions_json[slotIdx];
-    const qPk   = qObj.pk;
-
-    qObj.fields.description         = q.prompt;
+    const qObj                      = campaignTrail_temp.questions_json[slotIdx];
+    const qPk                       = qObj.pk;
+    qObj.fields.description         = promptText;
     campaignTrail_temp.answers_json = campaignTrail_temp.answers_json.filter(a => a.fields.question !== qPk);
     const validChoices              = q.choices.filter(ch => choiceAllowed(ch.cond));
 
     for (const ch of validChoices) {
         const aPk           = takafujiState.nextAnswerPk++;
-        const previewOut    = resolveOutcome(ch);
+        const rawOut        = resolveOutcome(ch);
+        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
+        let chText          = ch.text;
+
+        if (qid === "Q19") {
+            if (yuukiOut && ch.index === 3) {
+                previewOut.feedback = previewOut.feedback.replace("leaving the Annex Hall entirely to Moheiji and Yuuki.", "leaving the Annex Hall entirely to Moheiji.");
+            }
+
+            if (!F["MoheijiRumors"] && ch.index === 4) {
+                previewOut.feedback = previewOut.feedback.replace("about the debate and the rumors Moheiji raised.", "about the debate and your Club Reform Plan.");
+            }
+        }
+
+        if (qid === "Q20" && yuukiOut && ch.index === 2) {
+            chText              = "Quietly offer Yuuki the use of a spare Treasury room to serve as the temporary clubroom away from the cameras";
+            previewOut.feedback = previewOut.feedback.replace("the temporary workspace lets Yuuki's team get back on their feet.", "the temporary clubroom lets Yuuki and his clubmates get back on their feet.");
+        }
+
+        if (qid === "Q21" && yuukiOut && ch.index === 1) {
+            previewOut.feedback = previewOut.feedback.replace(
+                "borrowing a headline plank from Yuuki's platform, framing it as a late scramble. It calms some nerves over vendor contracts, but looking derivative trims your polling slightly and hands Yuuki a small boost",
+                "borrowing a fringe talking point, framing it as a late scramble. It calms some nerves over vendor contracts, but looking derivative trims your polling slightly"
+            );
+        }
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
             pk      : aPk,
-            fields  : {question: qPk, description: ch.text, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
+            fields  : {question: qPk, description: chText, _takafujiChoiceIndex: ch.index, _takafujiResolvedOutcome: previewOut}
         });
 
         if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
@@ -13390,8 +13496,10 @@ function resolveSatsukiEndingCode(overall_results) {
 }
 
 function resolveSatsukiEnding(overall_results) {
-    const code = resolveSatsukiEndingCode(overall_results);
-    return takafujiEndings[code] || takafujiEndings["XS"];
+    const code  = resolveSatsukiEndingCode(overall_results);
+    const end   = takafujiEndings[code] || takafujiEndings["XS"];
+
+    return {title: end.title, html: formatSatsukiEndingHtml(code)};
 }
 
 function unlockSatsukiEndingAchievements(code, overall_results) {
@@ -13445,6 +13553,7 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
 endingPicker = function (out, totv, aa, quickstats) {
     const code      = resolveSatsukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XS"];
+    const html      = formatSatsukiEndingHtml(code);
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
@@ -13452,9 +13561,9 @@ endingPicker = function (out, totv, aa, quickstats) {
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
-    campaignTrail_temp.pages    = [end.html];
+    campaignTrail_temp.pages    = [html];
 
-    return end.html;
+    return html;
 };
 
 campaignTrail_temp.ending_function = function (overall_results) {return resolveSatsukiEnding(overall_results).html};
@@ -13470,7 +13579,7 @@ if (typeof window !== "undefined") {
 
         unlockSatsukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
-        if (frd.textContent.trim().length < 20) frd.innerHTML = end.html;
+        if (frd.textContent.trim().length < 20) frd.innerHTML = formatSatsukiEndingHtml(code);
         frd.dataset.takafujiEndingDone = "1";
     };
 }
