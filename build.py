@@ -241,8 +241,6 @@ def _rel_luminance(hex_color):
 
     return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
 
-def _contrast_white(hex_color): return 1.05 / (_rel_luminance(hex_color) + 0.05)
-
 def _select_arrow_url(hex_color):
     enc = "%23" + hex_color.lstrip("#")
     return f"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='{enc}' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")"
@@ -5681,6 +5679,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     }
 
     if (qid === "Q19C" && takafujiState.ayamePassed) promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
+
+    if (qid === "Q31BCD" && takafujiState.Route === "C" && ch.index === 3) {
+        previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos's exclusive campus contract.";
+    }
 
     if (qid === "Q35" && takafujiState.Route === "E") {
         promptText = promptText.replace(

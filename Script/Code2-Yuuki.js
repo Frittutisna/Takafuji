@@ -2738,7 +2738,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1002,
         "fields": {
             "priority": 1,
-            "description": "The Oosawa Scandal has cast a long shadow over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?",
+            "description": "The Oosawa Scandal has cast a long shadow over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists on riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?",
             "likelihood": 1.0
         }
     },
@@ -2792,7 +2792,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1008,
         "fields": {
             "priority": 7,
-            "description": "President Mouri steps into the room with a business-like proposition. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes. His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket. Do you accept his deal?",
+            "description": "President Mouri steps into the room with a business-like proposition. Non-chan gives him a brief, guarded nod—\"Yakkun\"—before stepping back to watch silently. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes. His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket. Do you accept his deal?",
             "likelihood": 1.0
         }
     },
@@ -2837,7 +2837,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1013,
         "fields": {
             "priority": 12,
-            "description": "You're walking across the courtyard when you're ambushed by the exact same Asougi reporter who interrogated you earlier. Except... she's now a boy? Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates. To make matters worse, they kick off the interview by introducing you as Candidate Ooshima. How do you handle this?",
+            "description": "You're walking across the courtyard when you're ambushed by Hidaka, the exact same Asougi reporter who interrogated you earlier. Except... she's wearing a male uniform now—something about Asougi's press-club headcount rules? Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates. To make matters worse, they kick off the interview by introducing you as Candidate Ooshima. How do you handle this?",
             "likelihood": 1.0
         }
     },
@@ -2846,7 +2846,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1014,
         "fields": {
             "priority": 13,
-            "description": "To get this campaign off the ground, you need a dedicated Supporters' Association to handle the grueling grassroots labor. You've reached out to your friends over at the Garage Kit and Doujin clubs to lead the charge. They are willing to mobilize their members, but they have a counter-offer: In exchange for their labor, they want permission to sell their club goods directly from your Primary festival booth. How do you respond?",
+            "description": "To get this campaign off the ground, you need a dedicated Supporters' Association to handle the grueling grassroots labor. You've reached out to your friends Reiji and Ariake over at the Garage Kit and Doujin clubs to lead the charge. They are willing to mobilize their members, but they have a counter-offer: In exchange for their labor, they want permission to sell their club goods directly from your Primary festival booth. How do you respond?",
             "likelihood": 1.0
         }
     },
@@ -2855,7 +2855,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1015,
         "fields": {
             "priority": 14,
-            "description": "Mifuyu sat you down on the state of the campaign coffers, and the math is sobering. To print flyers, hire basic sound equipment, and maintain a presence across campus, you need a bare minimum of 30,000 yen—and 50,000 yen if you want a comfortable safety margin. How do you raise the required funds?",
+            "description": "Mifuyu sits you down to go over the state of the campaign coffers, and the math is sobering. To print flyers, hire basic sound equipment, and maintain a presence across campus, you need a bare minimum of 30,000 yen—and 50,000 yen if you want a comfortable safety margin. How do you raise the required funds?",
             "likelihood": 1.0
         }
     },
@@ -3371,7 +3371,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10032,
         "fields": {
             "question": 1011,
-            "description": "Turn around immediately and confront whoever's trailing",
+            "description": "Turn around immediately and confront whoever's there",
             "_takafujiChoiceIndex": 1
         }
     },
@@ -3911,7 +3911,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10092,
         "fields": {
             "question": 1032,
-            "description": "Meet with volunteer club leaders privately to reaffirm our shared vision and offer realistic budget protections once elected",
+            "description": "Meet with Reiji, Ariake, and the other volunteer leaders privately to reaffirm our shared vision and offer realistic budget protections once elected",
             "_takafujiChoiceIndex": 2
         }
     },
@@ -4590,7 +4590,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10045,
             "candidate": 1001,
-            "answer_feedback": "Hazuki hesitates at first, reminding you that teachers are strictly barred from intervening in student elections. After checking the bylaws, she notes that a zero-interest personal loan isn't explicitly forbidden, and lends you 30,000 yen on the condition you pay it back after the Election. It keeps the lights on, but rumors of a teacher-backed campaign soon leak, drawing sharp criticism in Asougi and costing you ground in the polls"
+            "answer_feedback": "Hazuki hesitates at first, reminding you that teachers are strictly barred from intervening in student elections. After checking the bylaws, she notes that a zero-interest personal loan isn't explicitly forbidden, and lends you 30,000 yen on the condition you pay it back after the election. It keeps the lights on, but rumors of a teacher-backed campaign soon leak, drawing sharp criticism in Asougi and costing you ground in the polls"
         }
     },
     {
@@ -4968,7 +4968,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10087,
             "candidate": 1001,
-            "answer_feedback": "You lay out a sweeping plan to strip Big Three campaign subsidies and pour the funds into an expanded campus HR office. In the moment, the hall cheers loudly—taking cash from the big departments sounds like a populist slam dunk. Once the dust settles, however, the backlash hits from every angle. Asougi runs a sharp editorial warning that an empowered HR board could police student speech, while Mouri calmly tears the proposal apart in private— pointing out that hallway teasing leaves no paper trail, meaning unchecked HR authority would turn FinAid complaints into an administrative minefield. Your team is shaken, Mouri is livid, and your polling takes a heavy hit"
+            "answer_feedback": "You lay out a sweeping plan to strip Big Three campaign subsidies and pour the funds into an expanded campus HR office. In the moment, the hall cheers loudly—taking cash from the big departments sounds like a populist slam dunk. Once the dust settles, however, the backlash hits from every angle. Asougi runs a sharp front-page editorial warning that an empowered HR board would police student speech and defund campus groups for petty grievances, while Mouri calmly tears the proposal apart in private—pointing out that hallway teasing leaves no paper trail, meaning unchecked HR authority would turn FinAid complaints into an administrative minefield. Your team is shaken, Mouri is livid, and your polling takes a heavy hit"
         }
     },
     {
@@ -5076,7 +5076,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10100,
             "candidate": 1001,
-            "answer_feedback": "You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle. You brought up the mistaken envelope and her cheeks turned red in embarassment. Between organizing voter notes and grabbing lunch at a quiet cafe, she drops her usual formal reserve and tells you quietly how much working beside you means to her. This is a calm, grounding afternoon that lifts club morale and steadies your nerves"
+            "answer_feedback": "You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle. You brought up the mistaken envelope and her cheeks turned red in embarrassment. Between organizing voter notes and grabbing lunch at a quiet cafe, she drops her usual formal reserve and tells you quietly how much working beside you means to her. This is a calm, grounding afternoon that lifts club morale and steadies your nerves"
         }
     },
     {
@@ -6837,6 +6837,14 @@ tooltipList = [
         "explanationText": "The collective term for the three dominant administrative and political departments that run Takafuji: General Affairs, Security, and Treasury. Together, they control campus policy, club allocations, policing, and logistics. Their entrenched oligopoly—and heavy campaign subsidies—make running a successful Independent ticket against their political machine an almost impossible feat."
     },
     {
+        "searchString": "Dokkei256",
+        "explanationText": "Takafuji’s second-tier newspaper, more commonly read by policy wonks. Known for their dry, by-the-numbers reporting, they shun Asougi's bombastic reporting for a calmer outlook."
+    },
+    {
+        "searchString": "KitsuNews",
+        "explanationText": "Takafuji's tabloid. Few ever see anyone actually reading them, yet they always manage to keep their lights on by selling \"supplements.\" If there's a media outlet that garners even more hate than Asougi, it would be them."
+    },
+    {
         "searchString": "KitsuNews",
         "explanationText": "A sensationalist student-run campus news outlet and tabloid rival to mainstream Asougi coverage. Infamous for rumor-mongering, eccentric reporters, and ambush interviews, KitsuNews thrives on turning minor campaign missteps into campus-wide spectacles."
     },
@@ -6854,7 +6862,7 @@ tooltipList = [
     },
     {
         "searchString": "Non-chan",
-        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and munching down Oojima Rolls. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club.",
+        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and munching down Oojima Rolls. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club. Mouri may look like her polar opposite, but they actually know each other well.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Non-chan.webp"
     },
     {
@@ -6928,7 +6936,7 @@ tooltipList = [
     },
     {
         "searchString": "Hidaka",
-        "explanationText": "Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi. They seem to alternate between wearing male and female uniforms on campus.",
+        "explanationText": "Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi. They seem to alternate between wearing male and female uniforms on campus due to Asougi headcount rules.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
     },
     {
@@ -6960,7 +6968,7 @@ tooltipList = [
     },
     {
         "searchString": "Mouri",
-        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama.",
+        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama. Non-chan may look like his polar opposite, but they actually know each other well.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mouri.webp"
     },
     {
@@ -7124,7 +7132,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The Oosawa Scandal has cast a long shadow over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?"
+        "prompt": "The Oosawa Scandal has cast a long shadow over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists on riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?"
     },
     "Q03": {
         "id": "Q03",
@@ -7718,7 +7726,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "President Mouri steps into the room with a business-like proposition. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes. His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket. Do you accept his deal?"
+        "prompt": "President Mouri steps into the room with a business-like proposition. Non-chan gives him a brief, guarded nod—\"Yakkun\"—before stepping back to watch silently. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes. His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket. Do you accept his deal?"
     },
     "Q09A": {
         "id": "Q09A",
@@ -8142,7 +8150,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You make the rounds through the anime, gaming, and hobby rooms. The students inside are glad to see an Independent who isn't trying to audit them out of existence. They lend you supplies and help put up hand-painted banners that contrasts well against the standard flyers, boosting club morale and nudging your polling up"
+                        "feedback": "You make the rounds through the anime, gaming, and hobby rooms. The students inside are glad to see an Independent who isn't trying to audit them out of existence. They lend you supplies and help put up hand-painted banners that contrast well against the standard flyers, boosting club morale and nudging your polling up"
                     }
                 ]
             },
@@ -8260,7 +8268,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Turn around immediately and confront whoever's trailing",
+                "text": "Turn around immediately and confront whoever's there",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8491,7 +8499,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You're walking across the courtyard when you're ambushed by the exact same Asougi reporter who interrogated you earlier. Except... she's now a boy? Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates. To make matters worse, they kick off the interview by introducing you as Candidate Ooshima. How do you handle this?"
+        "prompt": "You're walking across the courtyard when you're ambushed by Hidaka, the exact same Asougi reporter who interrogated you earlier. Except... she's wearing a male uniform now—something about Asougi's press-club headcount rules? Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates. To make matters worse, they kick off the interview by introducing you as Candidate Ooshima. How do you handle this?"
     },
     "Q13A": {
         "id": "Q13A",
@@ -8703,7 +8711,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "To get this campaign off the ground, you need a dedicated Supporters' Association to handle the grueling grassroots labor. You've reached out to your friends over at the Garage Kit and Doujin clubs to lead the charge. They are willing to mobilize their members, but they have a counter-offer: In exchange for their labor, they want permission to sell their club goods directly from your Primary festival booth. How do you respond?"
+        "prompt": "To get this campaign off the ground, you need a dedicated Supporters' Association to handle the grueling grassroots labor. You've reached out to your friends Reiji and Ariake over at the Garage Kit and Doujin clubs to lead the charge. They are willing to mobilize their members, but they have a counter-offer: In exchange for their labor, they want permission to sell their club goods directly from your Primary festival booth. How do you respond?"
     },
     "Q14A": {
         "id": "Q14A",
@@ -8905,7 +8913,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Hazuki hesitates at first, reminding you that teachers are strictly barred from intervening in student elections. After checking the bylaws, she notes that a zero-interest personal loan isn't explicitly forbidden, and lends you 30,000 yen on the condition you pay it back after the Election. It keeps the lights on, but rumors of a teacher-backed campaign soon leak, drawing sharp criticism in Asougi and costing you ground in the polls"
+                        "feedback": "Hazuki hesitates at first, reminding you that teachers are strictly barred from intervening in student elections. After checking the bylaws, she notes that a zero-interest personal loan isn't explicitly forbidden, and lends you 30,000 yen on the condition you pay it back after the election. It keeps the lights on, but rumors of a teacher-backed campaign soon leak, drawing sharp criticism in Asougi and costing you ground in the polls"
                     }
                 ]
             },
@@ -8964,7 +8972,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Mifuyu sat you down on the state of the campaign coffers, and the math is sobering. To print flyers, hire basic sound equipment, and maintain a presence across campus, you need a bare minimum of 30,000 yen—and 50,000 yen if you want a comfortable safety margin. How do you raise the required funds?"
+        "prompt": "Mifuyu sits you down to go over the state of the campaign coffers, and the math is sobering. To print flyers, hire basic sound equipment, and maintain a presence across campus, you need a bare minimum of 30,000 yen—and 50,000 yen if you want a comfortable safety margin. How do you raise the required funds?"
     },
     "Q15": {
         "id": "Q15",
@@ -10745,7 +10753,7 @@ const takafujiBank = {
                                 "val": -10
                             }
                         ],
-                        "feedback": "You lay out a sweeping plan to strip Big Three campaign subsidies and pour the funds into an expanded campus HR office. In the moment, the hall cheers loudly—taking cash from the big departments sounds like a populist slam dunk. Once the dust settles, however, the backlash hits from every angle. Asougi runs a sharp editorial warning that an empowered HR board could police student speech, while Mouri calmly tears the proposal apart in private— pointing out that hallway teasing leaves no paper trail, meaning unchecked HR authority would turn FinAid complaints into an administrative minefield. Your team is shaken, Mouri is livid, and your polling takes a heavy hit"
+                        "feedback": "You lay out a sweeping plan to strip Big Three campaign subsidies and pour the funds into an expanded campus HR office. In the moment, the hall cheers loudly—taking cash from the big departments sounds like a populist slam dunk. Once the dust settles, however, the backlash hits from every angle. Asougi runs a sharp front-page editorial warning that an empowered HR board would police student speech and defund campus groups for petty grievances, while Mouri calmly tears the proposal apart in private—pointing out that hallway teasing leaves no paper trail, meaning unchecked HR authority would turn FinAid complaints into an administrative minefield. Your team is shaken, Mouri is livid, and your polling takes a heavy hit"
                     }
                 ]
             },
@@ -11017,7 +11025,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Meet with volunteer club leaders privately to reaffirm our shared vision and offer realistic budget protections once elected",
+                "text": "Meet with Reiji, Ariake, and the other volunteer leaders privately to reaffirm our shared vision and offer realistic budget protections once elected",
                 "outcomes": [
                     {
                         "cond": "",
@@ -11461,7 +11469,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle. You brought up the mistaken envelope and her cheeks turned red in embarassment. Between organizing voter notes and grabbing lunch at a quiet cafe, she drops her usual formal reserve and tells you quietly how much working beside you means to her. This is a calm, grounding afternoon that lifts club morale and steadies your nerves"
+                        "feedback": "You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle. You brought up the mistaken envelope and her cheeks turned red in embarrassment. Between organizing voter notes and grabbing lunch at a quiet cafe, she drops her usual formal reserve and tells you quietly how much working beside you means to her. This is a calm, grounding afternoon that lifts club morale and steadies your nerves"
                     }
                 ]
             },
@@ -11703,7 +11711,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Michiru confesses she was a Security plant, then bolts from the room in tears. Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri. There, Mouri lays his cards on the table without theatrics: Security quietly diverted funds to keep Michiru's friend Kana on life support after an investigation into the Katagiri–General Affairs deal went sideways. His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day. How do you respond?"
+        "prompt": "Recalling the shadow trailing you outside the grocery store, everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears. Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri. There, Mouri lays his cards on the table without theatrics: Security quietly diverted funds to keep Michiru's friend Kana on life support after an investigation into the Katagiri–General Affairs deal went sideways. His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day. How do you respond?"
     },
     "Q33E": {
         "id": "Q33E",
@@ -12792,7 +12800,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "High-gloss smear flyers suddenly flood campus. The headlines claim Chisato’s father—who was friends with the founder of Takos before a bitter falling out— is using his daughter to wage a personal grudge aimed at shutting down Takos, the school's main grocery store. With students panicking over losing their favorite lunch stop, how do you counter this smear?"
+        "prompt": "High-gloss smear flyers suddenly flood campus. Capitalizing on the tension around your 80% Rule stance, the headlines claim that Chisato’s father—who was friends with the founder of Takos before a bitter falling out— is using his daughter to wage a personal grudge aimed at shutting down Takos, the school's main grocery store. With students panicking over losing their favorite lunch stop, how do you counter this smear?"
     },
     "Q37E": {
         "id": "Q37E",
@@ -13137,7 +13145,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You return late at night to the CRC HQ. Since you aligned with General Affairs, the room has been practically deserted— Non-chan quit, the Supporters' Association disbanded, and the energy from the Primary is gone. You find Chisato sitting alone at her desk in the dim light. She spotted a draft of Moheiji's withdrawal speech on your clipboard. With tears welling in her eyes, she asks if you really sold out everything you stood for just to play politics with Moheiji."
+        "prompt": "You return late at night to the CRC HQ. Since you aligned with General Affairs, the room has been practically deserted— Non-chan quit, the Supporters' Association disbanded, and the energy from the Primary is gone. You find Chisato sitting alone at her desk in the dim light. She spotted the withdrawal speech draft that Moheiji wrote for you on your clipboard. With tears welling in her eyes, she asks if you really sold out everything you stood for just to play politics with Moheiji."
     },
     "Q38E-Alt": {
         "id": "Q38E-Alt",
@@ -13610,7 +13618,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "Your emotional plea only agitates her more. She shoves Chisato toward you and slashes wildly, catching you deep across the forearm. You keep Chisato safe as the shopkeeper flees, yet the shock and bleeding leave you unable to stand, let alone make it to the podium"
+                        "feedback": "Your emotional plea only agitates her more. She shoves Chisato aside—scraping her arm against the railing—and slashes wildly, catching you deep across the forearm. You disarm her as Kii and Ai skid up on their bikes, yet the shock and bleeding leave you headed straight for the clinic instead of the podium"
                     }
                 ]
             }
@@ -18942,6 +18950,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     }
 
     if (qid === "Q19C" && takafujiState.ayamePassed) promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
+
+    if (qid === "Q31BCD" && takafujiState.Route === "C" && ch.index === 3) {
+        previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos's exclusive campus contract.";
+    }
 
     if (qid === "Q35" && takafujiState.Route === "E") {
         promptText = promptText.replace(

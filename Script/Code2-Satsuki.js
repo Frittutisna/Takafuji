@@ -2792,7 +2792,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1008,
         "fields": {
             "priority": 7,
-            "description": "While crossing the central courtyard, you are cornered once again by the very same Asougi reporter who pestered you earlier— except... they appear to be wearing a male uniform today? Ignoring the press member’s peculiar personal choices, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper. They open with a loaded question: Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead. How do you respond?",
+            "description": "While crossing the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier— except... she appears to be wearing a male uniform today, apparently to keep Asougi's press-club headcount rules satisfied? Ignoring the elephant in the room, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper. They open with a loaded question: Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead. How do you respond?",
             "likelihood": 1.0
         }
     },
@@ -2909,7 +2909,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1021,
         "fields": {
             "priority": 20,
-            "description": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. How does your campaign react to this unprecedented escalation?",
+            "description": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. How does your campaign react to this unprecedented escalation?",
             "likelihood": 1.0
         }
     },
@@ -2927,7 +2927,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1023,
         "fields": {
             "priority": 22,
-            "description": "The Main Hall is packed for the final Presidential addresses. Minutes before his opening slot, Yuuki gets a horrifying call—Chisato has been lured into a kidnapping off-campus—and bolts from the waiting room to save her. With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his sudden absence?",
+            "description": "The Main Hall is packed for the final Presidential addresses. Minutes before his opening slot, Yuuki gets a horrifying call—Chisato has been kidnapped—and bolts from the waiting room to save her. With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his sudden absence?",
             "likelihood": 1.0
         }
     },
@@ -3560,7 +3560,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10069,
         "fields": {
             "question": 1023,
-            "description": "Use the authority as Head Treasurer to request a brief procedural recess",
+            "description": "Use my authority as the Head Treasurer to request a brief procedural recess",
             "_takafujiChoiceIndex": 2
         }
     },
@@ -4149,7 +4149,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10064,
             "candidate": 1002,
-            "answer_feedback": "Setting aside your schedule, you walk over to the damaged clubroom to make sure Yuuki and his friends are unharmed. You brought them a small, neatly wrapped box of chocolates as a polite gesture—only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your advisors wince at the unscripted gesture and grumble about lost campaign hours, but your genuine concern moves Yuuki and softens your reputation with the press. Seeing a warmer side beneath your strict exterior wins over undecided voters and gives your polling a strong boost"
+            "answer_feedback": "Setting aside your schedule, you walk over to the damaged clubroom to make sure Yuuki and his friends are unharmed. You bring them a small, neatly wrapped box of chocolates as a polite gesture—only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your advisors wince at the unscripted gesture and grumble about lost campaign hours, but your genuine concern moves Yuuki and softens your reputation with the press. Seeing a warmer side beneath your strict exterior wins over undecided voters and gives your polling a strong boost"
         }
     },
     {
@@ -5380,6 +5380,14 @@ tooltipList = [
         "explanationText": "The collective term for the three dominant administrative and political departments that run Takafuji: General Affairs, Security, and Treasury. Together, they control campus policy, club allocations, policing, and logistics. Their entrenched oligopoly—and heavy campaign subsidies—make running a successful Independent ticket against their political machine an almost impossible feat."
     },
     {
+        "searchString": "Dokkei256",
+        "explanationText": "Takafuji’s second-tier newspaper, more commonly read by policy wonks. Known for their dry, by-the-numbers reporting, they shun Asougi's bombastic reporting for a calmer outlook."
+    },
+    {
+        "searchString": "KitsuNews",
+        "explanationText": "Takafuji's tabloid. Few ever see anyone actually reading them, yet they always manage to keep their lights on by selling \"supplements.\" If there's a media outlet that garners even more hate than Asougi, it would be them."
+    },
+    {
         "searchString": "KitsuNews",
         "explanationText": "A sensationalist student-run campus news outlet and tabloid rival to mainstream Asougi coverage. Infamous for rumor-mongering, eccentric reporters, and ambush interviews, KitsuNews thrives on turning minor campaign missteps into campus-wide spectacles."
     },
@@ -5397,7 +5405,7 @@ tooltipList = [
     },
     {
         "searchString": "Non-chan",
-        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and munching down Oojima Rolls. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club.",
+        "explanationText": "Edagawa Nozomi is a third-year student and former President of the CRC. Affectionately called Non-chan by her clubmates, she exhibits a bright, exuberant outlook in life. Armed with a wild intellect, sharp wits, and bizarre talents, Non-chan dabbles in technical analysis, scientific creations, and munching down Oojima Rolls. Her kind, loving spirit makes her deeply sensitive to political compromise, acting as both the heart and the moral litmus test for her club. Mouri may look like her polar opposite, but they actually know each other well.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Non-chan.webp"
     },
     {
@@ -5471,7 +5479,7 @@ tooltipList = [
     },
     {
         "searchString": "Hidaka",
-        "explanationText": "Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi. They seem to alternate between wearing male and female uniforms on campus.",
+        "explanationText": "Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi. They seem to alternate between wearing male and female uniforms on campus due to Asougi headcount rules.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
     },
     {
@@ -5503,7 +5511,7 @@ tooltipList = [
     },
     {
         "searchString": "Mouri",
-        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama.",
+        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama. Non-chan may look like his polar opposite, but they actually know each other well.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mouri.webp"
     },
     {
@@ -6312,7 +6320,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "While crossing the central courtyard, you are cornered once again by the very same Asougi reporter who pestered you earlier— except... they appear to be wearing a male uniform today? Ignoring the press member’s peculiar personal choices, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper. They open with a loaded question: Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead. How do you respond?"
+        "prompt": "While crossing the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier— except... she appears to be wearing a male uniform today, apparently to keep Asougi's press-club headcount rules satisfied? Ignoring the elephant in the room, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper. They open with a loaded question: Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead. How do you respond?"
     },
     "Q09": {
         "id": "Q09",
@@ -7601,7 +7609,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Between crowd-pleasing favors and unfunded wishlists, neither of you has balanced a single yen. Why should students choose between two flavors of bankruptcies?",
+                "text": "Between crowd-pleasing favors and unfunded wishlists, neither of you has balanced a single yen. Why should students choose between two flavors of bankruptcy?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -7741,7 +7749,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Give the bare minimum: state that it was a private, personal business with an acquaintance",
+                "text": "Give the bare minimum: state that it was private, personal business with an acquaintance",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8253,12 +8261,12 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Setting aside your schedule, you walk over to the damaged clubroom to make sure Yuuki and his friends are unharmed. You brought them a small, neatly wrapped box of chocolates as a polite gesture—only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your advisors wince at the unscripted gesture and grumble about lost campaign hours, but your genuine concern moves Yuuki and softens your reputation with the press. Seeing a warmer side beneath your strict exterior wins over undecided voters and gives your polling a strong boost"
+                        "feedback": "Setting aside your schedule, you walk over to the damaged clubroom to make sure Yuuki and his friends are unharmed. You bring them a small, neatly wrapped box of chocolates as a polite gesture—only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your advisors wince at the unscripted gesture and grumble about lost campaign hours, but your genuine concern moves Yuuki and softens your reputation with the press. Seeing a warmer side beneath your strict exterior wins over undecided voters and gives your polling a strong boost"
                     }
                 ]
             }
         ],
-        "prompt": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. How does your campaign react to this unprecedented escalation?"
+        "prompt": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. How does your campaign react to this unprecedented escalation?"
     },
     "Q21": {
         "id": "Q21",
@@ -8422,7 +8430,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Use the authority as Head Treasurer to request a brief procedural recess",
+                "text": "Use my authority as the Head Treasurer to request a brief procedural recess",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8481,7 +8489,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The Main Hall is packed for the final Presidential addresses. Minutes before his opening slot, Yuuki gets a horrifying call—Chisato has been lured into a kidnapping off-campus—and bolts from the waiting room to save her. With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his sudden absence?"
+        "prompt": "The Main Hall is packed for the final Presidential addresses. Minutes before his opening slot, Yuuki gets a horrifying call—Chisato has been kidnapped—and bolts from the waiting room to save her. With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his sudden absence?"
     },
     "Q23": {
         "id": "Q23",

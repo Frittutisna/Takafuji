@@ -9,7 +9,7 @@ Do you want to take it?
 {Poll -= 1, Optics += 1}
 
 Q02. [Survey] The Oosawa Scandal has cast a long shadow over President Mouri, especially with Oosawa testifying that she was acting under his orders.
-Despite failing to pass the structural reforms he promised, he insists riding out the rest of his term.
+Despite failing to pass the structural reforms he promised, he insists on riding out the rest of his term.
 Given that record, do you think his legacy is ruined and he should resign immediately?
 [ ] Absolutely. He's had plenty of time with little to show for it—he should step down now
 (Her eyes light up, and she taps her pen eagerly against her clipboard as you speak.
@@ -127,6 +127,7 @@ Before anyone can debate the risk, a firm knock at the door silences the room)
 {CRC -= 2, FinAid -= 3, Econ -= 1, Gov -= 1}
 
 Q08. [Primary] President Mouri steps into the room with a business-like proposition.
+Non-chan gives him a brief, guarded nod—"Yakkun"—before stepping back to watch silently.
 Hamstrung by the Oosawa Scandal, Security can't field its own candidate.
 Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes.
 His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket.
@@ -222,7 +223,7 @@ Your plainspoken, megaphone-free pitch draws a curious crowd who respect you put
 [ ] Focus on the Arts and Hobbies Wing and rally the fringe clubs to make eye-catching custom banners
 (You make the rounds through the anime, gaming, and hobby rooms.
 The students inside are glad to see an Independent who isn't trying to audit them out of existence.
-They lend you supplies and help put up hand-painted banners that contrasts well against the standard flyers, boosting club morale and nudging your polling up)
+They lend you supplies and help put up hand-painted banners that contrast well against the standard flyers, boosting club morale and nudging your polling up)
 {Clubs -= 3, Gov -= 1, CRC += 2, Poll += 1}
 [ ] Hand out flyers directly outside the FinAid Office to reach students the mainstream posters ignore
 (Standing outside the FinAid Office draws cool, watchful looks from passing Security staff.
@@ -254,7 +255,7 @@ She doesn't spill any secrets, but her guarded reaction confirms Mouri is keepin
 Q10BC. [Black] Ever since you announced your candidacy, a faint unease has lingered whenever you're out in public—a nagging feeling that someone's trailing you.
 While stepping out to the nearby grocery store to pick up ingredients for dinner, that exact sensation returns.
 You catch a subtle shadow out of the corner of your eye; what do you do?
-[ ] Turn around immediately and confront whoever's trailing
+[ ] Turn around immediately and confront whoever's there
 (You whip around to face your shadow, only to find Michiru staring blankly back at you.
 Without a trace of embarrassment, she plainly admits to following you.
 When you ask why, she tilts her head and says she honestly doesn't know either.
@@ -286,8 +287,8 @@ Promising massive funding hikes to a room full of classmates who know the school
 The class offers polite, lukewarm applause while Satsuki's supporters in the back quietly snicker, costing you on your home turf)
 {Poise -= 2, Poll -= 2, Clubs -= 1, Econ -= 2}
 
-Q12. [Primary] You're walking across the courtyard when you're ambushed by the exact same Asougi reporter who interrogated you earlier.
-Except... she's now a boy?
+Q12. [Primary] You're walking across the courtyard when you're ambushed by Hidaka, the exact same Asougi reporter who interrogated you earlier.
+Except... she's wearing a male uniform now—something about Asougi's press-club headcount rules?
 Ignoring the elephant in the room, they shove a microphone into your face, stating that Asougi is doing a rapid-fire profile of all Presidential candidates.
 To make matters worse, they kick off the interview by introducing you as Candidate Ooshima.
 How do you handle this?
@@ -330,7 +331,7 @@ Asougi pokes fun at your oddball alliance, but the sheer novelty draws a big, cu
 {CRC += 2, Clubs -= 2, Optics -= 2, Poll += 2}
 
 Q13BCD. [Primary] To get this campaign off the ground, you need a dedicated Supporters' Association to handle the grueling grassroots labor.
-You've reached out to your friends over at the Garage Kit and Doujin clubs to lead the charge.
+You've reached out to your friends Reiji and Ariake over at the Garage Kit and Doujin clubs to lead the charge.
 They are willing to mobilize their members, but they have a counter-offer:
 In exchange for their labor, they want permission to sell their club goods directly from your Primary festival booth.
 How do you respond?
@@ -367,7 +368,7 @@ You avoid unwanted financial scrutiny and still pick up a slight polling bump, t
 Your clubmates are thrilled and morale shoots up, though Mouri isn't pleased to see campaign funds diverted—and Mifuyu warns the paper trail could come back to bite you)
 {CRC += 4, Mouri -= 2, Gov += 1, Budget = 2}
 
-Q14BCD. [Primary] Mifuyu sat you down on the state of the campaign coffers, and the math is sobering.
+Q14BCD. [Primary] Mifuyu sits you down to go over the state of the campaign coffers, and the math is sobering.
 To print flyers, hire basic sound equipment, and maintain a presence across campus, you need a bare minimum of 30,000 yen—and 50,000 yen if you want a comfortable safety margin.
 How do you raise the required funds?
 [ ] Pass the hat to the CRC members and cover the 30,000 yen out of our own pockets
@@ -382,7 +383,7 @@ You fill the war chest without touching anyone's allowance, lift club morale, an
 {CRC += 3, Poll += 1, Optics -= 2, Budget = 2}
 [ ] Ask Hazuki for a personal loan
 (Hazuki hesitates at first, reminding you that teachers are strictly barred from intervening in student elections.
-After checking the bylaws, she notes that a zero-interest personal loan isn't explicitly forbidden, and lends you 30,000 yen on the condition you pay it back after the Election.
+After checking the bylaws, she notes that a zero-interest personal loan isn't explicitly forbidden, and lends you 30,000 yen on the condition you pay it back after the election.
 It keeps the lights on, but rumors of a teacher-backed campaign soon leak, drawing sharp criticism in Asougi and costing you ground in the polls)
 {Poll -= 2, CRC -= 1, Budget = 1}
 [Route = B] Ask Security for backdoor emergency funding
@@ -811,8 +812,9 @@ What is your structural fix?
 (You lay out a sweeping plan to strip Big Three campaign subsidies and pour the funds into an expanded campus HR office.
 In the moment, the hall cheers loudly—taking cash from the big departments sounds like a populist slam dunk.
 Once the dust settles, however, the backlash hits from every angle.
-Asougi runs a sharp editorial warning that an empowered HR board could police student speech, while Mouri calmly tears the proposal apart in private—
-pointing out that hallway teasing leaves no paper trail, meaning unchecked HR authority would turn FinAid complaints into an administrative minefield.
+Asougi runs a sharp front-page editorial warning that an empowered HR board would police student speech and defund campus groups for petty grievances,
+while Mouri calmly tears the proposal apart in private—pointing out that hallway teasing leaves no paper trail,
+meaning unchecked HR authority would turn FinAid complaints into an administrative minefield.
 Your team is shaken, Mouri is livid, and your polling takes a heavy hit)
 {CRC -= 25, Mouri -= 25, Gov -= 5, FinAid -= 4, Poll -= 10}
 [ ] The answer isn't loan traps nor unpaid shifts—it's to repeal the mandatory labor requirement and fold FinAid students into standard grants
@@ -858,7 +860,7 @@ What will you do about this attempted poaching?
 (Calling out Moheiji's slick favors fits your outsider image and chips slightly into his polling.
 Still, going negative without hard proof pulls the race into the mud without directly lifting your own numbers)
 {Poise -= 1, Gov -= 2, MoheijiPoll -= 1}
-[ ] Meet with volunteer club leaders privately to reaffirm our shared vision and offer realistic budget protections once elected
+[ ] Meet with Reiji, Ariake, and the other volunteer leaders privately to reaffirm our shared vision and offer realistic budget protections once elected
 (This is a calm, disciplined response.
 Sitting down face-to-face with the courted clubs reassures them that your platform offers real stability rather than Moheiji's smooth promises.
 You keep your volunteer base intact and lift club morale without picking a messy public fight)
@@ -945,7 +947,7 @@ Who do you choose to spend the day off with?
 [Still a member] Chisato
 [Still a member] Mifuyu
 (You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle.
-You brought up the mistaken envelope and her cheeks turned red in embarassment.
+You brought up the mistaken envelope and her cheeks turned red in embarrassment.
 Between organizing voter notes and grabbing lunch at a quiet cafe, she drops her usual formal reserve and tells you quietly how much working beside you means to her.
 This is a calm, grounding afternoon that lifts club morale and steadies your nerves)
 {CRC += 1, Poise += 1}
@@ -988,7 +990,8 @@ Chisato still treasures the afternoon, yet Satsuki's supporters poke fun at the 
 You avoid any tabloid risk, though turning down the favor leaves the rest of your walk a little quieter and dampens club spirits slightly)
 {Chisato -= 1, CRC -= 1, Optics += 1}
 
-Q33-3BCD. [Black] Michiru confesses she was a Security plant, then bolts from the room in tears.
+Q33-3BCD. [Black] Recalling the shadow trailing you outside the grocery store,
+everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears.
 Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri.
 There, Mouri lays his cards on the table without theatrics: Security quietly diverted funds to keep Michiru's friend Kana on life support after an investigation into the Katagiri–General Affairs deal went sideways.
 His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day.
@@ -1185,7 +1188,7 @@ It isn't sentimental, yet the thorough prep keeps you sharp and gives your final
 {Poise += 1, Optics += 2, Poll += 1}
 
 Q37BCD-Alt. [Crisis, Q36BCD-Alt-[123]] High-gloss smear flyers suddenly flood campus.
-The headlines claim Chisato’s father—who was friends with the founder of Takos before a bitter falling out—
+Capitalizing on the tension around your 80% Rule stance, the headlines claim that Chisato’s father—who was friends with the founder of Takos before a bitter falling out—
 is using his daughter to wage a personal grudge aimed at shutting down Takos, the school's main grocery store.
 With students panicking over losing their favorite lunch stop, how do you counter this smear?
 [ ] Pivot to policy and adopt Chisato's dad's idea to replace closed-door vendor exclusives with open, competitive bidding
@@ -1259,7 +1262,7 @@ Q38E. [GA-Puppet, Q37E-[12]] You return late at night to the CRC HQ.
 Since you aligned with General Affairs, the room has been practically deserted—
 Non-chan quit, the Supporters' Association disbanded, and the energy from the Primary is gone.
 You find Chisato sitting alone at her desk in the dim light.
-She spotted a draft of Moheiji's withdrawal speech on your clipboard.
+She spotted the withdrawal speech draft that Moheiji wrote for you on your clipboard.
 With tears welling in her eyes, she asks if you really sold out everything you stood for just to play politics with Moheiji.
 [ ] Tell her the blunt truth: principles don't save club budgets, leverage does. This was the only way to protect our home
 (Chisato looks at you like she barely recognizes you.
@@ -1375,8 +1378,8 @@ You tackle her, yet the medical emergency burns through your remaining minutes, 
 She hesitates long enough for a tense, clumsy scramble over the cutter—you wrench Chisato free unharmed just as the Monkeys ride up, and race for the stage with seconds to spare)
 {Poise += 2, Poll += 2, CRC += 3, Gov -= 1}
 [Fail]: (Your emotional plea only agitates her more.
-She shoves Chisato toward you and slashes wildly, catching you deep across the forearm.
-You keep Chisato safe as the shopkeeper flees, yet the shock and bleeding leave you unable to stand, let alone make it to the podium)
+She shoves Chisato aside—scraping her arm against the railing—and slashes wildly, catching you deep across the forearm.
+You disarm her as Kii and Ai skid up on their bikes, yet the shock and bleeding leave you headed straight for the clinic instead of the podium)
 {Ending: Z2}
 
 Q39E. [GA-Puppet, Q37E-[12]] Election Day arrives.

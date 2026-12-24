@@ -138,9 +138,9 @@ Your straightforward, practical approach is genuinely appreciated by a class tha
 By treating your peers like reasonable adults rather than a rally crowd, you soften your stiff image and earn a strong bump in support)
 {Poll += 2, Optics -= 1, Poise += 1}
 
-Q08. [Primary] While crossing the central courtyard, you are cornered once again by the very same Asougi reporter who pestered you earlier—
-except... they appear to be wearing a male uniform today?
-Ignoring the press member’s peculiar personal choices, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper.
+Q08. [Primary] While crossing the hallways, you are cornered once again by Hidaka, the very same Asougi reporter who pestered you earlier—
+except... she appears to be wearing a male uniform today, apparently to keep Asougi's press-club headcount rules satisfied?
+Ignoring the elephant in the room, they thrust a microphone into your face to conduct a rapid-fire candidate profile for the evening paper.
 They open with a loaded question:
 Candidate Shinonome, rumors are swirling that character issues—specifically your cold outlook—may hurt your current polling lead.
 How do you respond?
@@ -421,7 +421,7 @@ He answers earnestly about representing regular students rather than spreadsheet
 
 Q18-3. [Debate, Q11-[23]] You step to the center of the podium, taking a composed breath before addressing both opponents at once.
 How do you press them together?
-[ ] Between crowd-pleasing favors and unfunded wishlists, neither of you has balanced a single yen. Why should students choose between two flavors of bankruptcies?
+[ ] Between crowd-pleasing favors and unfunded wishlists, neither of you has balanced a single yen. Why should students choose between two flavors of bankruptcy?
 (You strike a clean blow for fiscal responsibility, framing yourself as the only candidate doing real math.
 Faced with a shared target, the two briefly team up to poke at your Club Reform Plan as overly rigid.
 Even so, holding the high ground on the budget gives your campaign a slight net lift)
@@ -453,7 +453,7 @@ However, the moderator hesitates, noting that questions about off-campus candida
 Your stiff refusal makes you look guarded and slightly rattled, letting Moheiji smile and shrug at the crowd.
 Undecided voters read your silence as an evasion, costing you polling while giving Moheiji a boost)
 {Poise -= 2, Poll -= 4, MoheijiPoll += 3}
-[ ] Give the bare minimum: state that it was a private, personal business with an acquaintance
+[ ] Give the bare minimum: state that it was private, personal business with an acquaintance
 (You keep your tone clipped and formal, stating that you were briefly in Ginji-cho on personal business with an acquaintance,
 and that no campaign or Student Council matters were discussed.
 While you technically deny the electioneering claim, your tight-lipped delivery leaves a lingering question mark hanging over the hall, trimming a bit off your polling)
@@ -534,7 +534,7 @@ The sudden resignation stuns Takafuji Academy, leaving the Runoff entirely to Mo
 {Poll -= 100, Poise += 2, Ending: SX}
 
 Q20. [Crisis] Returning to the campaign trail after a grueling day of policy briefs,
-shockwaves ripple across campus as news breaks that CRC's Election HQ was targeted in a violent, late-night attack.
+shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack.
 A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake.
 How does your campaign react to this unprecedented escalation?
 [ ] Issue a firm official Treasury statement condemning the attack and ask Security to protect all candidates
@@ -548,7 +548,7 @@ It deepens private trust between you, though keeping it quiet means it doesn't s
 {Yuuki += 3, Optics -= 1, Poise += 1}
 [ ] Pause the campaign temporarily and visit the CRC room in person to check on Yuuki and his team
 (Setting aside your schedule, you walk over to the damaged clubroom to make sure Yuuki and his friends are unharmed.
-You brought them a small, neatly wrapped box of chocolates as a polite gesture—only for Yuuki to awkwardly hide it behind his back before Chisato sees it.
+You bring them a small, neatly wrapped box of chocolates as a polite gesture—only for Yuuki to awkwardly hide it behind his back before Chisato sees it.
 Your advisors wince at the unscripted gesture and grumble about lost campaign hours, but your genuine concern moves Yuuki and softens your reputation with the press.
 Seeing a warmer side beneath your strict exterior wins over undecided voters and gives your polling a strong boost)
 {Yuuki += 5, Optics -= 3, Poll += 3, Staff -= 2}
@@ -573,7 +573,7 @@ Rather than calming the rumor mill, the sudden investigation alarms small campus
 {Econ += 1, Gov += 3, Optics += 2, Poll -= 3}
 
 Q22. [Crisis] The Main Hall is packed for the final Presidential addresses.
-Minutes before his opening slot, Yuuki gets a horrifying call—Chisato has been lured into a kidnapping off-campus—and bolts from the waiting room to save her.
+Minutes before his opening slot, Yuuki gets a horrifying call—Chisato has been kidnapped—and bolts from the waiting room to save her.
 With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his sudden absence?
 [ ] Formally ask the Election Committee to swap turns with Yuuki, buying him time to get back
 [Poise >= 3, else 50%]: (Moheiji shrugs with an easygoing grin, confident his crowd-pleasing speech will carry the hall either way, and agrees to the swap.
@@ -585,7 +585,7 @@ Without unanimous consent, the moderator begrudgingly denies your request.
 Even though you couldn't buy Yuuki more time, your willingness to try earns you genuine respect and a solid polling lift,
 while voters see straight through Moheiji's convenient stickling for the rules)
 {Yuuki += 1, Optics -= 1, Poll += 2, MoheijiPoll -= 2}
-[ ] Use the authority as Head Treasurer to request a brief procedural recess
+[ ] Use my authority as the Head Treasurer to request a brief procedural recess
 (You step up to the podium and calmly invoke an emergency recess clause, having Treasury officers coordinate with Security backstage.
 Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume.
 The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost)
