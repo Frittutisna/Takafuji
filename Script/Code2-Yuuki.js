@@ -4923,7 +4923,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10082,
             "candidate": 1001,
-            "answer_feedback": "You bypass school budget hikes entirely and target the restrictive purchasing rule instead. Pointing out that letting clubs shop freely on the open market stretches their yen without costing the school a cent is a sharp, practical argument. The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look"
+            "answer_feedback": "You bypass school budget hikes entirely and target the restrictive purchasing rule instead. Pointing out that letting clubs shop freely on the open market stretches their yen without costing the school a cent is a sharp, practical argument. The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look, and Chisato shifts uneasily at the mention of Takos"
         }
     },
     {
@@ -5022,7 +5022,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10093,
             "candidate": 1001,
-            "answer_feedback": "Creative clubs love the idea of open-market shopping, yet you've just crossed a major line with Mouri. The 80% Rule ties directly into the campus vendor structure Security helps oversee. Deciding you're too unpredictable to keep backing, Mouri calmly cuts ties and pulls Security's support—leaving you to run the rest of the race as a true Independent"
+            "answer_feedback": "Creative clubs love the idea of open-market shopping, yet you've just crossed a major line with Mouri. The 80% Rule ties directly into Takos' exclusive campus contract, which Security helps oversee. Deciding you're too unpredictable to keep backing, Mouri calmly cuts ties and pulls Security's support—leaving you to run the rest of the race as a true Independent"
         }
     },
     {
@@ -5139,7 +5139,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10110,
             "candidate": 1001,
-            "answer_feedback": "Mifuyu skips the noisy Asougi scrum and sits down with the Newspaper Club and smaller campus papers. With calm focus and clear notes, she walks them through your alternative audit framework, earning thoughtful write-ups that lift your credibility and polling"
+            "answer_feedback": "Mifuyu skips the noisy Asougi scrum and sits down with Asahara. With calm focus and clear notes, she walks him through your alternative audit framework, earning a thoughtful write-up that lifts your credibility and polling"
         }
     },
     {
@@ -6878,9 +6878,17 @@ tooltipList = [
         "explanationText": "One of Takafuji's Big Three, led by front-runner Shinonome Satsuki. Responsible for auditing, budget distribution, and overall financial stewardship across all student organizations, the Treasury operates on principles of strict economic discipline and data-driven management. Its willingness to enforce austerity and defund non-essential activities makes it the primary institutional force driving the controversial Club Reform Plan."
     },
     {
+        "searchString": "Asahara",
+        "explanationText": "A dry, glasses-adjusting student reporter for Dokkei256. Known for pressing candidates on flat club budgets and raw fiscal figures, Asahara cares far more about balance sheets than campus gossip."
+    },
+    {
         "searchString": "Chisato",
         "explanationText": "Sumiyoshi Chisato is Candidate Oojima's devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket. She always seems to have a chocolate bar on her person, yet few ever see her eating one. Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign. While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Chisato.webp"
+    },
+    {
+        "searchString": "Kirsche",
+        "explanationText": "An eccentric, sharp-tongued student reporter for KitsuNews. Notorious for her theatrical flair and smug grin, Kirsche specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates."
     },
     {
         "searchString": "Michiru",
@@ -10576,7 +10584,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You bypass school budget hikes entirely and target the restrictive purchasing rule instead. Pointing out that letting clubs shop freely on the open market stretches their yen without costing the school a cent is a sharp, practical argument. The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look"
+                        "feedback": "You bypass school budget hikes entirely and target the restrictive purchasing rule instead. Pointing out that letting clubs shop freely on the open market stretches their yen without costing the school a cent is a sharp, practical argument. The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look, and Chisato shifts uneasily at the mention of Takos"
                     }
                 ]
             }
@@ -11071,7 +11079,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Creative clubs love the idea of open-market shopping, yet you've just crossed a major line with Mouri. The 80% Rule ties directly into the campus vendor structure Security helps oversee. Deciding you're too unpredictable to keep backing, Mouri calmly cuts ties and pulls Security's support—leaving you to run the rest of the race as a true Independent"
+                        "feedback": "Creative clubs love the idea of open-market shopping, yet you've just crossed a major line with Mouri. The 80% Rule ties directly into Takos' exclusive campus contract, which Security helps oversee. Deciding you're too unpredictable to keep backing, Mouri calmly cuts ties and pulls Security's support—leaving you to run the rest of the race as a true Independent"
                     }
                 ]
             },
@@ -11579,7 +11587,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "A KitsuNews reporter spots you at the altar and splashes a cheeky headline across the front page: \"Conflict of Interest or Wedding Bells? Candidate Plays Dress-Up With Campaign Manager!\" Chisato still treasures the afternoon, yet Satsuki's supporters poke fun at the optics, costing you a bit of polling as you put out the PR fire"
+                        "feedback": "Kirsche from KitsuNews spots you at the altar and splashes a cheeky headline across the front page: \"Conflict of Interest or Wedding Bells? Candidate Plays Dress-Up With Campaign Manager!\" Chisato still treasures the afternoon, yet Satsuki's supporters poke fun at the optics, costing you a bit of polling as you put out the PR fire"
                     }
                 ]
             },
@@ -12157,7 +12165,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Mifuyu skips the noisy Asougi scrum and sits down with the Newspaper Club and smaller campus papers. With calm focus and clear notes, she walks them through your alternative audit framework, earning thoughtful write-ups that lift your credibility and polling"
+                        "feedback": "Mifuyu skips the noisy Asougi scrum and sits down with Asahara. With calm focus and clear notes, she walks him through your alternative audit framework, earning a thoughtful write-up that lifts your credibility and polling"
                     }
                 ]
             },
@@ -13566,7 +13574,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "You try to stall, yet your unsteady voice gives you away. Realizing your plan, she shoves Chisato down and slashes out in panic, cutting Chisato's arm. You tackle her, yet the medical emergency burns through your remaining minutes, leaving you unable to reach the Main Hall before the stage closes"
+                        "feedback": "You try to stall, yet your unsteady voice gives you away. Realizing your plan, she shoves Chisato down and slashes out in panic, cutting Chisato's arm before catching yours as you tackle her. You disarm her, yet the medical emergency burns through your remaining minutes, leaving you unable to reach the Main Hall before the stage closes"
                     }
                 ]
             },
@@ -13801,7 +13809,7 @@ const takafujiBank = {
     },
     "Q40E": {
         "id": "Q40E",
-        "tag": "[GA-Puppet, Q39E or Q39E-Alt-Success]",
+        "tag": "[GA-Puppet, Q39E or Q39(BC/E-Alt)-Success]",
         "choices": [
             {
                 "index": 1,
@@ -14062,7 +14070,7 @@ const takafujiEndings = {
     },
     "S1": {
         "title": "Iron Ledger",
-        "html": "<h3>S1: Iron Ledger</h3><p>The electronic ticker on the Asougi live broadcast freezes, locking into a crisp navy-blue banner across the bottom of the screen:</p><p>[BREAKING NEWS] HEAD TREASURER SHINONOME SATSUKI ELECTED STUDENT COUNCIL PRESIDENT</p><p>Across the packed Main Hall, orderly, respectful applause fills the room. There is no wild cheering or tearful commotion—just the quiet recognition that the numbers held up. You ran on fiscal discipline, clear rules, and strict accountability, and the student body gave you the mandate to carry it out.</p><p>Within days of taking office, the Treasury's plan moves ahead without a hitch. The Club Reform Plan is implemented as written. Low-output hobby clubs—including the Culinary Research Club—receive formal disbandment notices bearing your seal, their budgets redirected into competitive athletic programs, academic grants, and school reserves. The deficit closes cleanly before the end of the term, and faculty advisors commend your crisp efficiency.</p><p>Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet. Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw. Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gifting had gone stale weeks ago. Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.</p>"
+        "html": "<h3>S1: Iron Ledger</h3><p>The electronic ticker on the Asougi live broadcast freezes, locking into a crisp navy-blue banner across the bottom of the screen:</p><p>[BREAKING NEWS] HEAD TREASURER SHINONOME SATSUKI ELECTED STUDENT COUNCIL PRESIDENT</p><p>Across the packed Main Hall, orderly, respectful applause fills the room. There is no wild cheering or tearful commotion—just the quiet recognition that the numbers held up. You ran on fiscal discipline, clear rules, and strict accountability, and the student body gave you the mandate to carry it out.</p><p>Within days of taking office, the Treasury's plan moves ahead without a hitch. The Club Reform Plan is implemented as written. Low-output hobby clubs—including the Culinary Research Club—receive formal disbandment notices bearing your seal, their budgets redirected into competitive athletic programs, academic grants, and school reserves. The deficit closes cleanly before the end of the term, and faculty advisors commend your crisp efficiency.</p><p>Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet. Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw. Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gifting went stale weeks ago. Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.</p>"
     },
     "S2": {
         "title": "Balanced Books",
@@ -14102,7 +14110,7 @@ const takafujiEndings = {
     },
     "Z3": {
         "title": "Closed Door Policy",
-        "html": "<h3>Z3: Closed Door Policy</h3><p>The heavy doors to the Main Hall stay firmly shut, giving back a dull thud when you knock. Out in the quiet foyer, a polite wall of General Affairs marshals stands between you and the candidate entrance, checking clipboards and watches with infuriating calm. Beside you, Chisato argues herself hoarse, demanding to know where this \"emergency accreditation review\" came from, yet the staffers only offer apologetic smiles and stall for time. They didn't need threats or drama—just a tidy wall of paperwork and polite bureaucracy to keep you in the lobby until the bell rang.</p><p>A soft chime sounds from inside the auditorium, followed by the muffled voice of the moderator over the PA: \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\" Right on cue, the General Affairs marshals snap their clipboards shut and step aside with a cheerful, breezy gesture toward the doors. \"All cleared up now, Candidate!\" one of them says smoothly. \"Feel free to head on in.\"</p><p>You push through into the Main Hall just as the house lights brighten. Up on the stage, technicians are already packing away the microphones while students file toward the exits—murmuring that the Independent candidate must have chickened out at the last minute.</p><p>Chisato walks slowly down the aisle and drops into an empty chair, staring quietly at the dark stage. All the late nights, the cardboard signs, and turning down Moheiji's deal didn't end in a dramatic showdown—just a locked door and a stopwatch. Across the hall, Moheiji steps briefly out from the wings, gives you a jaunty, half-apologetic wave beneath his mask, and strolls off chatting with his staff. You stood your ground, yet they never even gave you the microphone.</p>"
+        "html": "<h3>Z3: Closed Door Policy</h3><p>The heavy doors to the Main Hall stay firmly shut, giving back a dull thud when you knock. Out in the quiet foyer, a polite wall of General Affairs marshals stands between you and the candidate entrance, checking clipboards and watches with infuriating calm. Beside you, Chisato argues herself hoarse, demanding to know where this \"emergency accreditation review\" came from, yet the staffers only offer apologetic smiles and stall for time. They didn't need threats or drama—just a tidy wall of paperwork and polite bureaucracy to keep you in the lobby until the bell rang.</p><p>A soft chime sounds from inside the auditorium, followed by the muffled voice of the moderator over the PA: \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\" Right on cue, the General Affairs marshals snap their clipboards shut and step aside with a cheerful, breezy gesture toward the doors. \"All cleared up now, Candidate!\" one of them says smoothly. \"Feel free to head on in.\"</p><p>You push through into the Main Hall just as the house lights brighten. Up on the stage, technicians are already packing away the microphones while students file toward the exits—murmuring that the Independent candidate must have chickened out at the last minute.</p><p>Chisato walks slowly down the aisle and drops into an empty chair, staring quietly at the dark stage. Your story didn't end in a dramatic showdown—just a locked door and a stopwatch. Across the hall, Moheiji steps briefly out from the wings, gives you a jaunty, half-apologetic wave beneath his mask, and strolls off chatting with his staff. You stood your ground, yet they never even gave you the microphone.</p>"
     }
 };
 

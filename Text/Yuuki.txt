@@ -779,7 +779,7 @@ Traditionalists grumble about extra committee work, yet the pitch reinforces you
 [ ] Skip unfunded hikes and abolish the 80% Rule right away so clubs can stretch their budgets shopping off-campus
 (You bypass school budget hikes entirely and target the restrictive purchasing rule instead.
 Pointing out that letting clubs shop freely on the open market stretches their yen without costing the school a cent is a sharp, practical argument.
-The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look)
+The hall nods in approval and your polling climbs—though Mouri watches you from the front row with a noticeably cool, calculating look, and Chisato shifts uneasily at the mention of Takos)
 {Mouri -= 3, Poll += 2, Clubs -= 2, Econ -= 2, Optics += 1, Eighty += 1}
 
 Q29. [Town Hall] The Town Hall takes a turn for the absurd as Kirsche from KitsuNews steps to the mic, grinning smugly:
@@ -867,7 +867,7 @@ You keep your volunteer base intact and lift club morale without picking a messy
 {CRC += 1, Optics += 1}
 [ ] Counter his pitch by promising to abolish the 80% Rule so clubs can spend their budgets off-campus freely
 (Creative clubs love the idea of open-market shopping, yet you've just crossed a major line with Mouri.
-The 80% Rule ties directly into the campus vendor structure Security helps oversee.
+The 80% Rule ties directly into Takos' exclusive campus contract, which Security helps oversee.
 Deciding you're too unpredictable to keep backing, Mouri calmly cuts ties and pulls Security's support—leaving you to run the rest of the race as a true Independent)
 {Route = C, Budget = 1, Clubs -= 2, Econ -= 2, Eighty += 1}
 [ ] Ignore the rumors and keep focused on reaching everyday voters across campus
@@ -981,7 +981,7 @@ The photos turn out great and Chisato is beaming; it's a wonderful day off that 
 Luckily, Asougi frames it as a charming, wholesome bit of community volunteering.
 Students find the chemistry endearing, deepening your bond with Chisato and giving your polling a surprise boost)
 {Chisato += 5, Poll += 2, Optics -= 1}
-25%: (A KitsuNews reporter spots you at the altar and splashes a cheeky headline across the front page:
+25%: (Kirsche from KitsuNews spots you at the altar and splashes a cheeky headline across the front page:
 "Conflict of Interest or Wedding Bells? Candidate Plays Dress-Up With Campaign Manager!"
 Chisato still treasures the afternoon, yet Satsuki's supporters poke fun at the optics, costing you a bit of polling as you put out the PR fire)
 {Chisato += 3, Poll -= 2, Optics -= 1}
@@ -1090,8 +1090,8 @@ How do you coordinate your surrogates?
 Her sharp, energetic defense lifts club morale and gives your post-debate polling a solid boost)
 {CRC += 2, Poll += 2, Optics -= 1, Satsuki -= 1}
 [Still a member] Have Mifuyu talk quietly with broadsheet reporters to walk through our club audit compromise and show we're serious on policy
-(Mifuyu skips the noisy Asougi scrum and sits down with the Newspaper Club and smaller campus papers.
-With calm focus and clear notes, she walks them through your alternative audit framework, earning thoughtful write-ups that lift your credibility and polling)
+(Mifuyu skips the noisy Asougi scrum and sits down with Asahara.
+With calm focus and clear notes, she walks him through your alternative audit framework, earning a thoughtful write-up that lifts your credibility and polling)
 {CRC += 1, Poll += 2, Optics += 2, Satsuki += 1}
 [ ] I'm not playing spin-room games. My debate answers speak for themselves, so let's pack up and head home
 (You lead your team out the back exit, leaving the Annex Hall entirely to Treasury and General Affairs.
@@ -1370,8 +1370,9 @@ There is no speech today—the bikes haul you both straight to the clinic, forci
 The instant her grip loosens, you lunge in, pull Chisato clear, and put yourself between them.
 Right on cue, Kii and Ai skid to a stop on their bikes, and you both hop on and race toward the Main Hall)
 {Poise += 2, Poll += 2, Gov -= 2, CRC += 1}
-[Fail]: (You try to stall, yet your unsteady voice gives you away. Realizing your plan, she shoves Chisato down and slashes out in panic, cutting Chisato's arm.
-You tackle her, yet the medical emergency burns through your remaining minutes, leaving you unable to reach the Main Hall before the stage closes)
+[Fail]: (You try to stall, yet your unsteady voice gives you away.
+Realizing your plan, she shoves Chisato down and slashes out in panic, cutting Chisato's arm before catching yours as you tackle her.
+You disarm her, yet the medical emergency burns through your remaining minutes, leaving you unable to reach the Main Hall before the stage closes)
 {Ending: Z2}
 [ ] Appeal to her better nature and remind her of all the years she's known the CRC and the school
 [CRC >= 5, else 70%]: (You remind her of all the quiet afternoons and snack runs, asking if throwing her life away over an old grudge is really worth it.
@@ -1419,7 +1420,7 @@ Staying this poised after everything that just happened impresses even skeptical
 The FinAid section rises in loud applause, rallying strong turnout from your core reform base and giving your polling a solid final boost)
 {Poll += 2, FinAid -= 5, Gov -= 2}
 
-Q40E. [GA-Puppet, Q39E or Q39E-Alt-Success] The debate moderator introduces you, and thousands of eyes in the packed auditorium turn toward the podium.
+Q40E. [GA-Puppet, Q39E or Q39(BC/E-Alt)-Success] The debate moderator introduces you, and thousands of eyes in the packed auditorium turn toward the podium.
 Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod.
 Satsuki waits in silence across the aisle.
 The student body holds its breath, waiting to hear what the Independent candidate has to say.

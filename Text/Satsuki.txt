@@ -494,7 +494,7 @@ They calmly pick apart General Affairs' talking points, showing reporters that M
 Your staff comes away energized, your polling rises, and Moheiji takes a clear hit in the next day's coverage)
 {Econ += 2, Optics += 1, Staff += 2, Poll += 2, MoheijiPoll -= 2}
 [ ] Send a quiet, diplomatic representative to walk broadsheet reporters through potential merit-based waiver safeguards
-(Your representative skips the noisy Asougi scrum to sit down with the Newspaper Club and serious campus columnists.
+(Your representative skips the noisy Asougi scrum to sit down with Asahara and other serious campus columnists.
 They walk through the safety nets built into your FinAid plan, earning thoughtful, favorable write-ups in the academic papers.
 It gives your polling a modest boost among careful readers, even if the rival camps grab the flashier headlines)
 {FinAid -= 1, Optics += 1, Poll += 1}
@@ -536,6 +536,7 @@ The sudden resignation stuns Takafuji Academy, leaving the Runoff entirely to Mo
 Q20. [Crisis] Returning to the campaign trail after a grueling day of policy briefs,
 shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack.
 A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake.
+Rumors swirl around a half-burned warning note found near the debris, though Security keeps the details under wraps.
 How does your campaign react to this unprecedented escalation?
 [ ] Issue a firm official Treasury statement condemning the attack and ask Security to protect all candidates
 (You take the high road with steady composure, refusing to treat campus violence as a political opening.
@@ -553,8 +554,8 @@ Your advisors wince at the unscripted gesture and grumble about lost campaign ho
 Seeing a warmer side beneath your strict exterior wins over undecided voters and gives your polling a strong boost)
 {Yuuki += 5, Optics -= 3, Poll += 3, Staff -= 2}
 
-Q21. [Crisis] With Asougi's ever-fleeting sensationalism now redirected toward a brewing scandal implicating Chisato's father,
-the volatile issue of campus supplier contracts has suddenly thrust its way into the conversation at the last minute.
+Q21. [Crisis] After exhausting the air out of the 80% Rule debate,
+Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father.
 Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily.
 As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem.
 How do you handle this unexpected development?

@@ -16,6 +16,10 @@ Ami:
 Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seem to sit right on her nose,
 she's a fierce defender of "the Treasury way," in the most traditional meaning of the term.
 
+Asahara:
+A dry, glasses-adjusting student reporter for Dokkei256.
+Known for pressing candidates on flat club budgets and raw fiscal figures, Asahara cares far more about balance sheets than campus gossip.
+
 Asougi:
 Takafuji's primary student-run news, media, and broadcasting network.
 Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus.
@@ -94,6 +98,10 @@ make them a volatile wildcard during the presidential election cycle.
 Kii:
 Monzennaka Kii is a boisterous, energetic CRC member and one half of the club's infamous Monkeys duo alongside Sarue Ai.
 Frequently bickering or grandstanding in the clubroom, she still lends a hand with legwork, bicycle runs, and booth prep when the campaign needs bodies.
+
+Kirsche:
+An eccentric, sharp-tongued student reporter for KitsuNews.
+Notorious for her theatrical flair and smug grin, Kirsche specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates.
 
 KitsuNews:
 Takafuji's tabloid. Few ever see anyone actually reading them, yet they always manage to keep their lights on by selling "supplements."

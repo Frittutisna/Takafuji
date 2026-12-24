@@ -2909,7 +2909,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1021,
         "fields": {
             "priority": 20,
-            "description": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. How does your campaign react to this unprecedented escalation?",
+            "description": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. Rumors swirl around a half-burned warning note found near the debris, though Security keeps the details under wraps. How does your campaign react to this unprecedented escalation?",
             "likelihood": 1.0
         }
     },
@@ -2918,7 +2918,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "With Asougi's ever-fleeting sensationalism now redirected toward a brewing scandal implicating Chisato's father, the volatile issue of campus supplier contracts has suddenly thrust its way into the conversation at the last minute. Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?",
+            "description": "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father. Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?",
             "likelihood": 1.0
         }
     },
@@ -4104,7 +4104,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10059,
             "candidate": 1002,
-            "answer_feedback": "Your representative skips the noisy Asougi scrum to sit down with the Newspaper Club and serious campus columnists. They walk through the safety nets built into your FinAid plan, earning thoughtful, favorable write-ups in the academic papers. It gives your polling a modest boost among careful readers, even if the rival camps grab the flashier headlines"
+            "answer_feedback": "Your representative skips the noisy Asougi scrum to sit down with Asahara and other serious campus columnists. They walk through the safety nets built into your FinAid plan, earning thoughtful, favorable write-ups in the academic papers. It gives your polling a modest boost among careful readers, even if the rival camps grab the flashier headlines"
         }
     },
     {
@@ -5421,9 +5421,17 @@ tooltipList = [
         "explanationText": "One of Takafuji's Big Three, led by front-runner Shinonome Satsuki. Responsible for auditing, budget distribution, and overall financial stewardship across all student organizations, the Treasury operates on principles of strict economic discipline and data-driven management. Its willingness to enforce austerity and defund non-essential activities makes it the primary institutional force driving the controversial Club Reform Plan."
     },
     {
+        "searchString": "Asahara",
+        "explanationText": "A dry, glasses-adjusting student reporter for Dokkei256. Known for pressing candidates on flat club budgets and raw fiscal figures, Asahara cares far more about balance sheets than campus gossip."
+    },
+    {
         "searchString": "Chisato",
         "explanationText": "Sumiyoshi Chisato is Candidate Oojima's devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket. She always seems to have a chocolate bar on her person, yet few ever see her eating one. Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign. While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Chisato.webp"
+    },
+    {
+        "searchString": "Kirsche",
+        "explanationText": "An eccentric, sharp-tongued student reporter for KitsuNews. Notorious for her theatrical flair and smug grin, Kirsche specializes in ambushing candidates with bizarre, loaded, or sensationalist questions during public forums and debates."
     },
     {
         "searchString": "Michiru",
@@ -7969,7 +7977,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Your representative skips the noisy Asougi scrum to sit down with the Newspaper Club and serious campus columnists. They walk through the safety nets built into your FinAid plan, earning thoughtful, favorable write-ups in the academic papers. It gives your polling a modest boost among careful readers, even if the rival camps grab the flashier headlines"
+                        "feedback": "Your representative skips the noisy Asougi scrum to sit down with Asahara and other serious campus columnists. They walk through the safety nets built into your FinAid plan, earning thoughtful, favorable write-ups in the academic papers. It gives your polling a modest boost among careful readers, even if the rival camps grab the flashier headlines"
                     }
                 ]
             },
@@ -8258,7 +8266,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. How does your campaign react to this unprecedented escalation?"
+        "prompt": "Returning to the campaign trail after a grueling day of policy briefs, shockwaves ripple across campus as news breaks that the CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake. Rumors swirl around a half-burned warning note found near the debris, though Security keeps the details under wraps. How does your campaign react to this unprecedented escalation?"
     },
     "Q21": {
         "id": "Q21",
@@ -8354,7 +8362,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "With Asougi's ever-fleeting sensationalism now redirected toward a brewing scandal implicating Chisato's father, the volatile issue of campus supplier contracts has suddenly thrust its way into the conversation at the last minute. Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?"
+        "prompt": "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father. Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?"
     },
     "Q22": {
         "id": "Q22",
@@ -8695,7 +8703,7 @@ const takafujiEndings = {
     },
     "S1": {
         "title": "Iron Ledger",
-        "html": "<h3>S1: Iron Ledger</h3><p>The electronic ticker on the Asougi live broadcast freezes, locking into a crisp navy-blue banner across the bottom of the screen:</p><p>[BREAKING NEWS] HEAD TREASURER SHINONOME SATSUKI ELECTED STUDENT COUNCIL PRESIDENT</p><p>Across the packed Main Hall, orderly, respectful applause fills the room. There is no wild cheering or tearful commotion—just the quiet recognition that the numbers held up. You ran on fiscal discipline, clear rules, and strict accountability, and the student body gave you the mandate to carry it out.</p><p>Within days of taking office, the Treasury's plan moves ahead without a hitch. The Club Reform Plan is implemented as written. Low-output hobby clubs—including the Culinary Research Club—receive formal disbandment notices bearing your seal, their budgets redirected into competitive athletic programs, academic grants, and school reserves. The deficit closes cleanly before the end of the term, and faculty advisors commend your crisp efficiency.</p><p>Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet. Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw. Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gifting had gone stale weeks ago. Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.</p>"
+        "html": "<h3>S1: Iron Ledger</h3><p>The electronic ticker on the Asougi live broadcast freezes, locking into a crisp navy-blue banner across the bottom of the screen:</p><p>[BREAKING NEWS] HEAD TREASURER SHINONOME SATSUKI ELECTED STUDENT COUNCIL PRESIDENT</p><p>Across the packed Main Hall, orderly, respectful applause fills the room. There is no wild cheering or tearful commotion—just the quiet recognition that the numbers held up. You ran on fiscal discipline, clear rules, and strict accountability, and the student body gave you the mandate to carry it out.</p><p>Within days of taking office, the Treasury's plan moves ahead without a hitch. The Club Reform Plan is implemented as written. Low-output hobby clubs—including the Culinary Research Club—receive formal disbandment notices bearing your seal, their budgets redirected into competitive athletic programs, academic grants, and school reserves. The deficit closes cleanly before the end of the term, and faculty advisors commend your crisp efficiency.</p><p>Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet. Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw. Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gifting went stale weeks ago. Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.</p>"
     },
     "S2": {
         "title": "Balanced Books",
@@ -8735,7 +8743,7 @@ const takafujiEndings = {
     },
     "Z3": {
         "title": "Closed Door Policy",
-        "html": "<h3>Z3: Closed Door Policy</h3><p>The heavy doors to the Main Hall stay firmly shut, giving back a dull thud when you knock. Out in the quiet foyer, a polite wall of General Affairs marshals stands between you and the candidate entrance, checking clipboards and watches with infuriating calm. Beside you, Chisato argues herself hoarse, demanding to know where this \"emergency accreditation review\" came from, yet the staffers only offer apologetic smiles and stall for time. They didn't need threats or drama—just a tidy wall of paperwork and polite bureaucracy to keep you in the lobby until the bell rang.</p><p>A soft chime sounds from inside the auditorium, followed by the muffled voice of the moderator over the PA: \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\" Right on cue, the General Affairs marshals snap their clipboards shut and step aside with a cheerful, breezy gesture toward the doors. \"All cleared up now, Candidate!\" one of them says smoothly. \"Feel free to head on in.\"</p><p>You push through into the Main Hall just as the house lights brighten. Up on the stage, technicians are already packing away the microphones while students file toward the exits—murmuring that the Independent candidate must have chickened out at the last minute.</p><p>Chisato walks slowly down the aisle and drops into an empty chair, staring quietly at the dark stage. All the late nights, the cardboard signs, and turning down Moheiji's deal didn't end in a dramatic showdown—just a locked door and a stopwatch. Across the hall, Moheiji steps briefly out from the wings, gives you a jaunty, half-apologetic wave beneath his mask, and strolls off chatting with his staff. You stood your ground, yet they never even gave you the microphone.</p>"
+        "html": "<h3>Z3: Closed Door Policy</h3><p>The heavy doors to the Main Hall stay firmly shut, giving back a dull thud when you knock. Out in the quiet foyer, a polite wall of General Affairs marshals stands between you and the candidate entrance, checking clipboards and watches with infuriating calm. Beside you, Chisato argues herself hoarse, demanding to know where this \"emergency accreditation review\" came from, yet the staffers only offer apologetic smiles and stall for time. They didn't need threats or drama—just a tidy wall of paperwork and polite bureaucracy to keep you in the lobby until the bell rang.</p><p>A soft chime sounds from inside the auditorium, followed by the muffled voice of the moderator over the PA: \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\" Right on cue, the General Affairs marshals snap their clipboards shut and step aside with a cheerful, breezy gesture toward the doors. \"All cleared up now, Candidate!\" one of them says smoothly. \"Feel free to head on in.\"</p><p>You push through into the Main Hall just as the house lights brighten. Up on the stage, technicians are already packing away the microphones while students file toward the exits—murmuring that the Independent candidate must have chickened out at the last minute.</p><p>Chisato walks slowly down the aisle and drops into an empty chair, staring quietly at the dark stage. Your story didn't end in a dramatic showdown—just a locked door and a stopwatch. Across the hall, Moheiji steps briefly out from the wings, gives you a jaunty, half-apologetic wave beneath his mask, and strolls off chatting with his staff. You stood your ground, yet they never even gave you the microphone.</p>"
     }
 };
 
@@ -13358,6 +13366,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         promptText = promptText.replace(
             "CRC's Election HQ was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled campaign team in its wake.",
             "CRC's clubroom was targeted in a violent, late-night attack. A live firework explosive was detonated inside their room, leaving singed debris, damaged property, and a thoroughly rattled club in its wake."
+        );
+    }
+
+    if (qid === "Q21" && !yuukiOut) {
+        promptText = promptText.replace(
+            "pivots to a brewing scandal implicating Chisato's father.",
+            "pivots to Yuuki's push to repeal the mandate—and a brewing scandal implicating Chisato's father."
         );
     }
 

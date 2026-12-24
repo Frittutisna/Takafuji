@@ -6454,6 +6454,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
+    if (qid === "Q21" && !yuukiOut) {
+        promptText = promptText.replace(
+            "pivots to a brewing scandal implicating Chisato's father.",
+            "pivots to Yuuki's push to repeal the mandate—and a brewing scandal implicating Chisato's father."
+        );
+    }
+
     if (!campaignTrail_temp.questions_json[slotIdx]) {
         campaignTrail_temp.questions_json.push({
             model   : "campaign_trail.question",
