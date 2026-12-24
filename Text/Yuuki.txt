@@ -31,7 +31,7 @@ Choose from the following options she gave you:
 She circles Satsuki's name with an enthusiastic flourish, making zero effort to hide her obvious favoritism for the Head Treasurer.
 Playing along with campus consensus nudges your general standing up slightly, though your clubmates would cringe if they heard you.
 Lucky you that they're too busy eating Oojima Rolls and Yaoi Sticks...)
-{Poll += 1, Gov += 2, Optics += 1, CRC -= 1}
+{Poll += 1, Gov += 2, Optics += 1, CRC -= 1, Satsuki += 1}
 [ ] Tatsumi Moheiji, General Affairs
 (Her expression sours, her nose wrinkling as she slowly jots down Moheiji's name.
 Plenty of students find his folksy routine charming, which only annoys her more—she glares at you as if she can't believe you're falling for That Guy's act)
@@ -279,7 +279,7 @@ you win over classmates who normally tune elections out—giving your polling a 
 (You deliver the speech cleanly, but the reaction from your classmates is lukewarm.
 A few politically minded students nod, yet the heavy-handed rhetoric feels weirdly stiff for morning homeroom.
 Your classmates have known you for over a year; suddenly sounding like a rehearsed operative feels off, costing you a touch of polling numbers)
-{Poise -= 1, Poll -= 1, Clubs += 1, Optics += 2}
+{Poise -= 1, Poll -= 1, Clubs += 1, Optics += 2, Satsuki -= 1}
 [ ] Make a grand plea for school tradition and promise huge budget hikes for every club
 (You swing for the fences, and the pitch lands flat.
 Promising massive funding hikes to a room full of classmates who know the school's budget limits just makes you sound naive.
@@ -648,6 +648,7 @@ This is a clean, considerate choice: you keep her safe without crossing any line
 As you step back into the hall, the elevator chimes open—and several girls spot you outside a female teacher's door at 2AM.
 Shouts erupt, setting off a frantic chase through the dorms as you dodge monitors.
 Running out of options, you slip through the first unlocked door you find—only to realize, as the latch clicks shut, that you've just barged into Satsuki’s room)
+{Satsuki -= 1}
 
 Q22-3. [Runoff] Satsuki freezes for a split second before her composure snaps back.
 Outside, searching footsteps and hushed voices sweep past her door.
@@ -658,14 +659,17 @@ How do you handle her interrogation?
 (Eager to stay hidden, you lay out the whole timeline—including the late-night talks, the emotional baggage, and the fact that you two kissed.
 Satsuki listens in tight silence, her expression growing icier with every word.
 She honors her word and lets you wait out the search, but learning how close you've gotten to Hazuki puts a deep freeze between you and Satsuki going forward)
+{Satsuki -= 100}
 [ ] Explain the situation honestly, but leave out the most intimate moments
 (You give her a clear, sincere account of your connection to Hazuki—her burdens, her drinking, and why you were helping her tonight—while carefully omitting the romantic moment.
 Satsuki studies your face closely, weighing every word.
 Satisfied that you're telling the truth that matters, she lets you stay until the hall clears, leaving you with a surprising measure of quiet trust between you)
+{Satsuki += 3}
 [ ] Give her the bare minimum required to satisfy her condition and keep it strictly business
 (You offer a stiff, bare-bones summary: you ran into an intoxicated teacher, tried to help her home, and got caught in a misunderstanding.
 Satsuki's eyes narrow, clearly sensing you're holding back.
 She keeps her end of the bargain and lets you wait until the coast is clear, though your tight-lipped answer leaves her eyeing you with cool suspicion)
+{Satsuki -= 1}
 
 Q23. [Runoff] Through gritted teeth, Kii and Ai have surprisingly put real effort into the main campaign poster, and the visual design is practically done.
 All that's left is picking the final slogan to print across the top banner.
@@ -729,12 +733,12 @@ How do you address the crowd for your first runoff appearance?
 (You go straight after the status quo, framing the election as a choice between real student representation and entrenched departmental machines.
 You critique Satsuki's spreadsheet-first approach while pointing out that Moheiji's friendly jokes hide plenty of backroom strings.
 The crowd—weary of polished PR and smooth talk—cheers loudly, giving your polling a major lift)
-{Poise += 2, Poll += 3, Clubs -= 2, Gov -= 4}
+{Poise += 2, Poll += 3, Clubs -= 2, Gov -= 4, Satsuki -= 1}
 [ ] Focus on practical compromise, offering a balanced vision that protects clubs while keeping realistic budget standards
 (You take a measured tone, acknowledging that Satsuki's budget concerns aren't totally baseless while arguing that dissolving clubs wholesale goes way too far.
 You lay out fair, transparent audit rules that give clubs room to thrive without reckless spending.
 It isn't as fiery as an attack speech, yet undecided students in the crowd nod with genuine respect—lifting your polling while making you look ready to govern)
-{Poise += 1, Poll += 2, Clubs -= 1, Econ += 2, Optics += 2}
+{Poise += 1, Poll += 2, Clubs -= 1, Econ += 2, Optics += 2, Satsuki += 2}
 [ ] Make a personal, grassroots appeal and share why the CRC matters to us and to ordinary student life
 (You step away from your notes and talk plainly about what the CRC gave you: real friends, a place to unwind, and a home on campus.
 You remind the crowd that high school isn't just grades, ledgers, and council titles—it's the memories built in the quiet corners between classes.
@@ -765,7 +769,7 @@ As an Independent running to save student organizations, how will you handle clu
 (A ripple of surprised murmurs turns into loud cheers from club officers across the hall.
 This is a bold, crowd-pleasing guarantee that gives your polling a solid boost.
 Still, Satsuki immediately starts jotting notes to tear your math apart, and winging such an expensive pledge makes you look a bit reckless)
-{Poise -= 1, Poll += 2, Clubs -= 4, Econ -= 3}
+{Poise -= 1, Poll += 2, Clubs -= 4, Econ -= 3, Satsuki -= 1}
 [ ] End Treasury freezes with a participatory budgeting council where club reps vote directly on surplus funds
 (You pitch a democratic overhaul that gives student clubs a real voice in allocating surplus budgets.
 The idea lands cleanly with independent-minded voters tired of top-down Treasury decisions.
@@ -819,12 +823,12 @@ It cements your reformist reputation without shifting your overall polling much 
 [ ] Reform the oversight committee first—without fixing how funds are managed, big promises are empty talk
 (You sidestep ideological slogans and pitch a practical, process-first fix: an independent audit of how Security and Treasury administer FinAid budgets.
 The measured proposal lands well with moderate, policy-minded students, earning respectful applause and a modest bump in polling)
-{Optics += 2, Econ += 1, Gov += 1, FinAid -= 1, Poll += 1}
+{Optics += 2, Econ += 1, Gov += 1, FinAid -= 1, Poll += 1, Satsuki += 1}
 [ ] Strictly enforce anti-bullying rules to protect FinAid students; every dropout is lost tuition, and those saved funds will go straight to club budgets
 (You pair empathy with plain budget math, arguing that preventing FinAid dropouts preserves tuition revenue that can support campus clubs.
 The hall responds with warm applause, lifting your polling among club and moderate voters alike.
 Unfortunately, putting bullies in the spotlight sparks petty retaliation in the hallways, making day-to-day life slightly tenser for FinAid students)
-{Poise += 1, Poll += 2, FinAid += 1, Clubs -= 3, Econ += 1}
+{Poise += 1, Poll += 2, FinAid += 1, Clubs -= 3, Econ += 1, Satsuki += 1}
 
 Q31A. [S-Puppet] Mouri summons you and slides a tidy folder of notes and photos across his desk.
 Security caught Moheiji's lieutenants quietly offering your fringe club volunteers inflated budgets to switch sides.
@@ -900,21 +904,21 @@ How do you handle this dispute?
 (Uniformed Security officers arrive within minutes, citing the attendance rule and escorting Satsuki's worker off the plaza.
 Using Security's authority locks down the prime spot cleanly and pleases Mouri.
 Still, watching officers hustle a nervous FinAid student away leaves passersby uneasy and hurts your standing on FinAid issues)
-{Mouri += 1, Gov += 2, FinAid += 2, Clubs += 1, Budget = 3}
+{Mouri += 1, Gov += 2, FinAid += 2, Clubs += 1, Budget = 3, Satsuki -= 2}
 [ ] File a formal complaint with the Election Committee and demand Satsuki's campaign forfeit the spot
 (The committee rules in your favor, forcing Satsuki's team to give up the space and take a mild reprimand.
 Unfortunately, Satsuki's field captains blame the FinAid student and dock his shift pay.
 Your clubmates are glad to get the spot, yet Satsuki cools toward you and word of the docked pay hurts you with FinAid voters)
-{FinAid += 2, CRC += 1, Gov += 1}
+{FinAid += 2, Satsuki -= 2, CRC += 1, Gov += 1}
 [ ] Offer a peaceful compromise, realizing he's a FinAid student under pressure from Satsuki's team
 (When you talk to him quietly, the nervous student admits Satsuki's field captains warned his shift pay was on the line if he didn't hold the spot.
 Instead of reporting him, you offer to share the plaza so nobody gets in trouble.
 Relieved and grateful, the worker quietly spreads the word among his peers—earning you genuine FinAid goodwill, a slight nod of respect from Satsuki, and a modest polling bump)
-{FinAid -= 2, Poll += 1}
+{FinAid -= 2, Satsuki += 1, Poll += 1}
 [ ] Drop the issue and set up elsewhere—reporting a student pressured into breaking rules only hurts him
 (You pack up and move down the walkway rather than put a struggling student in the crosshairs.
 Giving up the busy station corner frustrates your volunteers and trims your polling slightly, yet your quiet decency earns respect from both FinAid students and Satsuki herself)
-{FinAid -= 2, CRC -= 2, Poll -= 1}
+{FinAid -= 2, Satsuki += 2, CRC -= 2, Poll -= 1}
 
 Q33A. [Runoff] You have a rare day off in the middle of the hectic campaign season.
 While you don't have to worry about campaign logistics thanks to Mouri's team running smoothly in the background,
@@ -1031,11 +1035,11 @@ Which line of questioning do you hit her with?
 [ ] Doesn't your Club Reform Plan strip away campus culture and reduce student life to a cold spreadsheet?
 (Your supporters nod sharply from the front row—painting Satsuki as overly rigid hits her biggest weak spot.
 Satsuki offers a crisp defense of budget discipline, yet your question puts her on the defensive, lifting your polling while chipping slightly at hers)
-{Clubs -= 3, Poll += 2, SatsukiPoll -= 1}
+{Clubs -= 3, Poll += 2, SatsukiPoll -= 1, Satsuki -= 2}
 [ ] How can you talk about fiscal fairness when your FinAid loan conversion traps struggling students in debt just to stay in school?
 (Satsuki's eyes narrow slightly, and she calmly repeats that structured loans keep the aid program solvent.
 FinAid supporters applaud your blunt challenge, while cautious moderates sit quietly—making the exchange a wash in overall polling even as it strengthens your FinAid stance)
-{FinAid -= 3, Gov -= 1, Econ -= 1}
+{FinAid -= 3, Gov -= 1, Econ -= 1, Satsuki -= 1}
 [ ] Why do you insist on enforcing the 80% Rule instead of letting student clubs shop on the open market?
 (You press Satsuki on a narrow purchasing bylaw—right in her wheelhouse.
 She barely blinks, citing three separate procurement clauses and pointing out the existing vendor contracts.
@@ -1063,7 +1067,7 @@ How do you press them simultaneously?
 [ ] Between Satsuki's rigid cuts and Moheiji's backroom favors, isn't it obvious neither of you is listening to regular students?
 (This is a fiery populist line. Your diehard supporters cheer loudly and club spirits rise,
 yet both Satsuki and Moheiji easily team up to dismiss it as slogan-slinging without policy substance—blunting your momentum without shifting undecided voters)
-{CRC += 1, Poise -= 1, Optics -= 1}
+{CRC += 1, Poise -= 1, Optics -= 1, Satsuki -= 1}
 [ ] Between loan conversions and unpaid work shifts, why do both your platforms treat FinAid students like bargaining chips?
 (You try to link Satsuki's loan plan and Moheiji's labor shifts into one jab,
 yet the double comparison feels rushed and tangled under the debate clock.
@@ -1072,7 +1076,7 @@ Both rivals clarify their stances smoothly, leaving you down slightly in the pol
 [ ] Neither of you has a real plan for reform—why should students choose between a budget tyrant and a backroom fixer?
 (This is an overly aggressive swing. The personal name-calling crosses the line of debate decorum—
 the moderator cuts your mic to issue a sharp warning, and the hall murmurs in disapproval, costing you in the polls)
-{Poll -= 4, Poise -= 2, Gov -= 3, Optics -= 2}
+{Poll -= 4, Poise -= 2, Gov -= 3, Optics -= 2, Satsuki -= 3}
 
 Q35. [Debate] The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room.
 Satsuki's policy advisors and Moheiji's affable PR reps are already working the reporters to shape tomorrow's headlines.
@@ -1081,11 +1085,11 @@ How do you coordinate your surrogates?
 [Still a member] Send Chisato in to highlight our outsider energy and contrast it with Satsuki's stiff delivery
 (Chisato marches into the lobby with her clipboard ready and goes toe-to-toe with Treasury's aides, reminding reporters how poorly Satsuki connected with everyday students.
 Her sharp, energetic defense lifts club morale and gives your post-debate polling a solid boost)
-{CRC += 2, Poll += 2, Optics -= 1}
+{CRC += 2, Poll += 2, Optics -= 1, Satsuki -= 1}
 [Still a member] Have Mifuyu talk quietly with broadsheet reporters to walk through our club audit compromise and show we're serious on policy
 (Mifuyu skips the noisy Asougi scrum and sits down with the Newspaper Club and smaller campus papers.
 With calm focus and clear notes, she walks them through your alternative audit framework, earning thoughtful write-ups that lift your credibility and polling)
-{CRC += 1, Poll += 2, Optics += 2}
+{CRC += 1, Poll += 2, Optics += 2, Satsuki += 1}
 [ ] I'm not playing spin-room games. My debate answers speak for themselves, so let's pack up and head home
 (You lead your team out the back exit, leaving the Annex Hall entirely to Treasury and General Affairs.
 With nobody pushing back on their framing, morning coverage paints your platform as half-baked, causing a sharp drop in polling)
@@ -1153,15 +1157,15 @@ How do you carry out his plan on the campaign trail?
 (You head out and deliver Moheiji's talking points on cue.
 The steady barrage dents Satsuki's polling and boosts Moheiji, just as he wanted.
 Still, watching you read General Affairs' lines turns off undecided students, costing you in the polls)
-{MoheijiPoll += 2, SatsukiPoll -= 2, Gov += 3, Poise -= 2, Poll -= 2}
+{MoheijiPoll += 2, SatsukiPoll -= 2, Gov += 3, Poise -= 2, Poll -= 2, Satsuki -= 3}
 [ ] Soften the tone and blend his anti-Treasury points into our own message about saving student clubs
 (You deliver his critiques wrapped inside your original Save the Clubs pitch.
 It sounds far more natural to passing students, chipping slightly at Satsuki while giving Moheiji a mild lift—he chuckles at your improvisation, satisfied as long as it works)
-{Clubs -= 2, MoheijiPoll += 1, SatsukiPoll -= 1, Gov += 1}
+{Clubs -= 2, MoheijiPoll += 1, SatsukiPoll -= 1, Gov += 1, Satsuki -= 1}
 [ ] Drag my feet and give half-hearted speeches to limit the damage
 (You go through the motions, stumbling through the talking points with zero energy.
 You blunt the attack on Satsuki and chip a bit off Moheiji's momentum, yet his lieutenants notice immediately—and Moheiji sends a breezy text reminding you that General Affairs expects results)
-{MoheijiPoll -= 1, Poise -= 1, Gov -= 1}
+{MoheijiPoll -= 1, Poise -= 1, Gov -= 1, Satsuki += 2}
 
 Q37ABCD. [Runoff, Q36ABCD or Q36BCD-Alt-4] The final flyers have been stamped, campaign materials are locked up, and the campus quad has fallen into a stillness you haven't felt in weeks.
 Inside the quiet CRC room, you gather around the desk to share a simple, late-night dinner before turning in.
@@ -1405,7 +1409,7 @@ It's a sincere, disarming speech that visibly moves the crowd, boosting club mor
 [ ] Deliver a calm, focused policy address to prove intimidation can't rattle me
 (You straighten your collar, steady your voice, and deliver a crisp, composed speech laying out your plan for fair club audits, FinAid support, and open student governance.
 Staying this poised after everything that just happened impresses even skeptical voters, giving your final polling a strong lift)
-{Poll += 3, Optics += 3, FinAid -= 1, Clubs -= 1}
+{Poll += 3, Optics += 3, FinAid -= 1, Clubs -= 1, Satsuki += 1}
 [ ] Dedicate the final minutes to calling out the class divide over FinAid once and for all
 (You turn the podium into a direct call for fairness, challenging a campus culture that treats FinAid students like second-class citizens while everyone else argues over budgets.
 The FinAid section rises in loud applause, rallying strong turnout from your core reform base and giving your polling a solid final boost)
@@ -1421,7 +1425,7 @@ How do you close out your campaign?
 You announce your withdrawal and endorse General Affairs in the name of protecting student clubs.
 The hall responds with polite, awkward applause mixed with quiet boos from disappointed Independents.
 The CRC may be safe, yet your own candidacy is over, handing Moheiji a huge closing boost while leaving your reputation battered)
-{Poll -= 100, MoheijiPoll += 5, Gov += 10, Poise -= 5}
+{Poll -= 100, MoheijiPoll += 5, Gov += 10, Poise -= 5, Satsuki -= 3}
 [Q37E-2] Tear up Moheiji's script live on stage, expose his deal, and tell the hall neither machine deserves their vote
 Q38E-1: (Because you kept Chisato completely in the dark, no one had any inkling that a double-cross was coming.
 When you hold up his written withdrawal terms, rip them in half live on stage, and call out both departments,
@@ -1437,4 +1441,4 @@ The hall erupts in stunned uproar—Moheiji's numbers crater, Satsuki takes coll
 (Stripped of your office, gear, and backing, you stand at the mic in a rumpled uniform holding handwritten notes.
 You speak quietly and candidly about how hard it is for regular students to stand up to entrenched campus machines—asking the hall simply to vote with their eyes open.
 The sincere, understated speech draws warm, sustained applause; your own sympathy vote surges, and plenty of anti-Moheiji moderates swing toward Satsuki as well)
-{Gov -= 10, Poise += 5, CRC += 5, Poll += 5, SatsukiPoll += 3}
+{Gov -= 10, Poise += 5, CRC += 5, Poll += 5, SatsukiPoll += 3, Satsuki += 2}

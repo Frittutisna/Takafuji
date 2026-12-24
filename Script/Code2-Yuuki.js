@@ -7143,6 +7143,11 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "A huge smile breaks out across her face. She circles Satsuki's name with an enthusiastic flourish, making zero effort to hide her obvious favoritism for the Head Treasurer. Playing along with campus consensus nudges your general standing up slightly, though your clubmates would cringe if they heard you. Lucky you that they're too busy eating Oojima Rolls and Yaoi Sticks..."
@@ -8341,6 +8346,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "You deliver the speech cleanly, but the reaction from your classmates is lukewarm. A few politically minded students nod, yet the heavy-handed rhetoric feels weirdly stiff for morning homeroom. Your classmates have known you for over a year; suddenly sounding like a rehearsed operative feels off, costing you a touch of polling numbers"
@@ -9929,7 +9939,13 @@ const takafujiBank = {
                 "outcomes": [
                     {
                         "cond": "",
-                        "effects": [],
+                        "effects": [
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -1
+                            }
+                        ],
                         "feedback": "You help her all the way up the corridor and get her safely inside her room. As you step back into the hall, the elevator chimes open—and several girls spot you outside a female teacher's door at 2AM. Shouts erupt, setting off a frantic chase through the dorms as you dodge monitors. Running out of options, you slip through the first unlocked door you find—only to realize, as the latch clicks shut, that you've just barged into Satsuki’s room"
                     }
                 ]
@@ -9948,7 +9964,13 @@ const takafujiBank = {
                 "outcomes": [
                     {
                         "cond": "",
-                        "effects": [],
+                        "effects": [
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -100
+                            }
+                        ],
                         "feedback": "Eager to stay hidden, you lay out the whole timeline—including the late-night talks, the emotional baggage, and the fact that you two kissed. Satsuki listens in tight silence, her expression growing icier with every word. She honors her word and lets you wait out the search, but learning how close you've gotten to Hazuki puts a deep freeze between you and Satsuki going forward"
                     }
                 ]
@@ -9960,7 +9982,13 @@ const takafujiBank = {
                 "outcomes": [
                     {
                         "cond": "",
-                        "effects": [],
+                        "effects": [
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": 3
+                            }
+                        ],
                         "feedback": "You give her a clear, sincere account of your connection to Hazuki—her burdens, her drinking, and why you were helping her tonight—while carefully omitting the romantic moment. Satsuki studies your face closely, weighing every word. Satisfied that you're telling the truth that matters, she lets you stay until the hall clears, leaving you with a surprising measure of quiet trust between you"
                     }
                 ]
@@ -9972,7 +10000,13 @@ const takafujiBank = {
                 "outcomes": [
                     {
                         "cond": "",
-                        "effects": [],
+                        "effects": [
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -1
+                            }
+                        ],
                         "feedback": "You offer a stiff, bare-bones summary: you ran into an intoxicated teacher, tried to help her home, and got caught in a misunderstanding. Satsuki's eyes narrow, clearly sensing you're holding back. She keeps her end of the bargain and lets you wait until the coast is clear, though your tight-lipped answer leaves her eyeing you with cool suspicion"
                     }
                 ]
@@ -10241,6 +10275,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -4
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "You go straight after the status quo, framing the election as a choice between real student representation and entrenched departmental machines. You critique Satsuki's spreadsheet-first approach while pointing out that Moheiji's friendly jokes hide plenty of backroom strings. The crowd—weary of polished PR and smooth talk—cheers loudly, giving your polling a major lift"
@@ -10277,6 +10316,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Optics",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Satsuki",
                                 "op": "add",
                                 "val": 2
                             }
@@ -10435,6 +10479,11 @@ const takafujiBank = {
                                 "var": "Econ",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "A ripple of surprised murmurs turns into loud cheers from club officers across the hall. This is a bold, crowd-pleasing guarantee that gives your polling a solid boost. Still, Satsuki immediately starts jotting notes to tear your math apart, and winging such an expensive pledge makes you look a bit reckless"
@@ -10746,6 +10795,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You sidestep ideological slogans and pitch a practical, process-first fix: an independent audit of how Security and Treasury administer FinAid budgets. The measured proposal lands well with moderate, policy-minded students, earning respectful applause and a modest bump in polling"
@@ -10782,6 +10836,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Econ",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Satsuki",
                                 "op": "add",
                                 "val": 1
                             }
@@ -11155,6 +11214,11 @@ const takafujiBank = {
                                 "var": "Budget",
                                 "op": "set",
                                 "val": 3
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Uniformed Security officers arrive within minutes, citing the attendance rule and escorting Satsuki's worker off the plaza. Using Security's authority locks down the prime spot cleanly and pleases Mouri. Still, watching officers hustle a nervous FinAid student away leaves passersby uneasy and hurts your standing on FinAid issues"
@@ -11173,6 +11237,11 @@ const takafujiBank = {
                                 "var": "FinAid",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -2
                             },
                             {
                                 "var": "CRC",
@@ -11203,6 +11272,11 @@ const takafujiBank = {
                                 "val": -2
                             },
                             {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 1
@@ -11224,6 +11298,11 @@ const takafujiBank = {
                                 "var": "FinAid",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": 2
                             },
                             {
                                 "var": "CRC",
@@ -11726,6 +11805,11 @@ const takafujiBank = {
                                 "var": "SatsukiPoll",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Your supporters nod sharply from the front row—painting Satsuki as overly rigid hits her biggest weak spot. Satsuki offers a crisp defense of budget discipline, yet your question puts her on the defensive, lifting your polling while chipping slightly at hers"
@@ -11752,6 +11836,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Econ",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Satsuki",
                                 "op": "add",
                                 "val": -1
                             }
@@ -11903,6 +11992,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "This is a fiery populist line. Your diehard supporters cheer loudly and club spirits rise, yet both Satsuki and Moheiji easily team up to dismiss it as slogan-slinging without policy substance—blunting your momentum without shifting undecided voters"
@@ -11969,6 +12063,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -3
                             }
                         ],
                         "feedback": "This is an overly aggressive swing. The personal name-calling crosses the line of debate decorum— the moderator cuts your mic to issue a sharp warning, and the hall murmurs in disapproval, costing you in the polls"
@@ -12004,6 +12103,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Chisato marches into the lobby with her clipboard ready and goes toe-to-toe with Treasury's aides, reminding reporters how poorly Satsuki connected with everyday students. Her sharp, energetic defense lifts club morale and gives your post-debate polling a solid boost"
@@ -12032,6 +12136,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "Mifuyu skips the noisy Asougi scrum and sits down with the Newspaper Club and smaller campus papers. With calm focus and clear notes, she walks them through your alternative audit framework, earning thoughtful write-ups that lift your credibility and polling"
@@ -12381,6 +12490,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -3
                             }
                         ],
                         "feedback": "You head out and deliver Moheiji's talking points on cue. The steady barrage dents Satsuki's polling and boosts Moheiji, just as he wanted. Still, watching you read General Affairs' lines turns off undecided students, costing you in the polls"
@@ -12414,6 +12528,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "You deliver his critiques wrapped inside your original Save the Clubs pitch. It sounds far more natural to passing students, chipping slightly at Satsuki while giving Moheiji a mild lift—he chuckles at your improvisation, satisfied as long as it works"
@@ -12442,6 +12561,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "You go through the motions, stumbling through the talking points with zero energy. You blunt the attack on Satsuki and chip a bit off Moheiji's momentum, yet his lieutenants notice immediately—and Moheiji sends a breezy text reminding you that General Affairs expects results"
@@ -13619,6 +13743,11 @@ const takafujiBank = {
                                 "var": "Clubs",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You straighten your collar, steady your voice, and deliver a crisp, composed speech laying out your plan for fair club audits, FinAid support, and open student governance. Staying this poised after everything that just happened impresses even skeptical voters, giving your final polling a strong lift"
@@ -13687,6 +13816,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": -5
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -3
                             }
                         ],
                         "feedback": "You swallow your pride and read his script. You announce your withdrawal and endorse General Affairs in the name of protecting student clubs. The hall responds with polite, awkward applause mixed with quiet boos from disappointed Independents. The CRC may be safe, yet your own candidacy is over, handing Moheiji a huge closing boost while leaving your reputation battered"
@@ -13799,6 +13933,11 @@ const takafujiBank = {
                                 "var": "SatsukiPoll",
                                 "op": "add",
                                 "val": 3
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "Stripped of your office, gear, and backing, you stand at the mic in a rumpled uniform holding handwritten notes. You speak quietly and candidly about how hard it is for regular students to stand up to entrenched campus machines—asking the hall simply to vote with their eyes open. The sincere, understated speech draws warm, sustained applause; your own sympathy vote surges, and plenty of anti-Moheiji moderates swing toward Satsuki as well"
@@ -18251,6 +18390,7 @@ const takafujiState = {
     Chisato             : 0,
     Budget              : 1,
     Poise               : 0,
+    Satsuki             : 0,
     flags               : {},
     nuked               : {},
     lastProcessedLen    : 0,
@@ -18446,6 +18586,29 @@ function formatYuukiEndingHtml(code) {
         for (const [from, to] of (swaps[code] || [])) html = html.replace(from, to);
     }
 
+    if (takafujiState.Satsuki >= 4) {
+        if (code === "A3") {
+            html = html.replace(
+                "Without Mouri's backing or a strong voter mandate to fall back on, the CRC's future is left exposed to the incoming administration.",
+                "Without Mouri's backing or a strong voter mandate to fall back on, the CRC should have been first on the chopping block—yet a week later, a quiet Treasury memo signed by Shinonome Satsuki grants the club a formal probation waiver for the coming year."
+            );
+        } else if (code === "B3") {
+            html = html.replace(
+                "Meanwhile, the CRC's future is left in the hands of whoever won the presidency, and without a strong vote share, you have little leverage to push back.",
+                "Without a strong vote share, you expected the CRC to be first on the chopping block—yet a week later, a crisp Treasury memo from Shinonome Satsuki quietly clears the club through next year's audits."
+            );
+        } else if (code === "D3") {
+            html = html.replace(
+                "The race is over, the CRC is left hoping for leniency from the new council, and your leverage is gone.",
+                "The race is over and your leverage is gone—yet a week later, a quiet Treasury audit exemption bearing Shinonome Satsuki's seal ensures the CRC survives intact for next year anyway."
+            );
+        } else if (["C3", "E3", "Z1", "Z2", "Z3"].includes(code)) {
+            html += "<p>A week later, an unexpected notice from the Treasury lands in the CRC mailbox bearing Shinonome Satsuki's seal: citing the club's conduct and community standing, the Treasury has cleared the CRC's charter and budget through next year's audits.</p>";
+        } else if (["A2", "B2", "C2", "D2", "E2"].includes(code)) {
+            html += "<p>Better still, a quiet follow-up memo from Shinonome Satsuki's desk confirms the Treasury won't drag its feet on the paperwork—guaranteeing the CRC clears next year's audits without a hitch.</p>";
+        }
+    }
+
     return html;
 }
 
@@ -18572,8 +18735,8 @@ function applyEffects(effects) {
             continue;
         }
 
-        if      (v === "Route")                                                         takafujiState.Route = val;
-        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise"].includes(v))  takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
+        if      (v === "Route")                                                                     takafujiState.Route = val;
+        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v))   takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
         else if (v === "Poll") {
             if (val <= -50) zeroCandidate(1001);
             else {

@@ -5143,6 +5143,7 @@ const takafujiState = {
     Chisato             : 0,
     Budget              : 1,
     Poise               : 0,
+    Satsuki             : 0,
     flags               : {},
     nuked               : {},
     lastProcessedLen    : 0,
@@ -5338,6 +5339,29 @@ function formatYuukiEndingHtml(code) {
         for (const [from, to] of (swaps[code] || [])) html = html.replace(from, to);
     }
 
+    if (takafujiState.Satsuki >= 4) {
+        if (code === "A3") {
+            html = html.replace(
+                "Without Mouri's backing or a strong voter mandate to fall back on, the CRC's future is left exposed to the incoming administration.",
+                "Without Mouri's backing or a strong voter mandate to fall back on, the CRC should have been first on the chopping block—yet a week later, a quiet Treasury memo signed by Shinonome Satsuki grants the club a formal probation waiver for the coming year."
+            );
+        } else if (code === "B3") {
+            html = html.replace(
+                "Meanwhile, the CRC's future is left in the hands of whoever won the presidency, and without a strong vote share, you have little leverage to push back.",
+                "Without a strong vote share, you expected the CRC to be first on the chopping block—yet a week later, a crisp Treasury memo from Shinonome Satsuki quietly clears the club through next year's audits."
+            );
+        } else if (code === "D3") {
+            html = html.replace(
+                "The race is over, the CRC is left hoping for leniency from the new council, and your leverage is gone.",
+                "The race is over and your leverage is gone—yet a week later, a quiet Treasury audit exemption bearing Shinonome Satsuki's seal ensures the CRC survives intact for next year anyway."
+            );
+        } else if (["C3", "E3", "Z1", "Z2", "Z3"].includes(code)) {
+            html += "<p>A week later, an unexpected notice from the Treasury lands in the CRC mailbox bearing Shinonome Satsuki's seal: citing the club's conduct and community standing, the Treasury has cleared the CRC's charter and budget through next year's audits.</p>";
+        } else if (["A2", "B2", "C2", "D2", "E2"].includes(code)) {
+            html += "<p>Better still, a quiet follow-up memo from Shinonome Satsuki's desk confirms the Treasury won't drag its feet on the paperwork—guaranteeing the CRC clears next year's audits without a hitch.</p>";
+        }
+    }
+
     return html;
 }
 
@@ -5464,8 +5488,8 @@ function applyEffects(effects) {
             continue;
         }
 
-        if      (v === "Route")                                                         takafujiState.Route = val;
-        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise"].includes(v))  takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
+        if      (v === "Route")                                                                     takafujiState.Route = val;
+        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v))   takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
         else if (v === "Poll") {
             if (val <= -50) zeroCandidate(1001);
             else {
