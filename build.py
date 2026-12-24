@@ -5306,13 +5306,13 @@ function formatYuukiEndingHtml(code) {
             A3: [["Chisato sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment.", "Mifuyu sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment."]],
             B1: [
                 ["Chisato throws her arms around you, laughing through tears, while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.", "Mifuyu, Non-chan, and Hazuki clap and crowd around the desk, though the empty chair where Chisato used to sit keeps the celebration bittersweet."],
-                ["yet as Chisato hands you the presidential seal, you know the decisions ahead are truly yours to make.", "yet as you hold the presidential seal, you know the decisions ahead are truly yours to make—even if repairing things with Chisato will take time."]
+                ["yet as Chisato hands you the presidential seal—and quietly presses half of a chocolate bar into your palm with a shy, tearful smile—you know the decisions ahead are truly yours to make.", "yet as you hold the presidential seal, you know the decisions ahead are truly yours to make—even if repairing things with Chisato will take time."]
             ],
             B2: [["Chisato smiles as she begins packing up the leftover flyers.", "Mifuyu offers a quiet smile as she begins packing up the leftover flyers—leaving you to wonder if you can still make things right with Chisato."]],
             B3: [["Chisato sits quietly at her desk, straightening a stack of leftover flyers in the dim clubroom.", "You sit quietly beside the empty desk Chisato left behind, straightening a stack of leftover flyers in the dim clubroom."]],
             C1: [
                 ["Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, and the rest of the team cheer themselves hoarse.", "Mifuyu, Non-chan, and the rest of the team cheer themselves hoarse—though the empty seat Chisato left behind lends a quiet ache to the celebration."],
-                ["yet as Chisato hands you the presidential seal with a bright, relieved smile, you know your term starts with a completely clean slate.", "yet as you hold the presidential seal, you know your term starts with a clean slate—and a bridge with Chisato you still hope to mend."]
+                ["yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile—you know your term starts with a completely clean slate.", "yet as you hold the presidential seal, you know your term starts with a clean slate—and a bridge with Chisato you still hope to mend."]
             ],
             C2: [["Chisato steps beside you, wiping her eyes with a warm, proud smile.", "Mifuyu steps beside you with a quiet, proud smile, even as Chisato's absence lingers over the room."]],
             C3: [["Chisato steps over and squeezes your hand with a grateful, proud smile.", "Even with Chisato's chair still empty, your remaining friends gather close around the table."]],
