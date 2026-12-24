@@ -3644,7 +3644,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10013,
             "candidate": 1002,
-            "answer_feedback": "Your advisors nod in firm agreement. Targeting inefficient clubs directly addresses Takafuji’s budget pressures and energizes your Treasury staff, who have been waiting for a decisive push. However, putting small hobby clubs on the chopping block immediately sparks pushback across campus, costing you a bit of general support out of the gate"
+            "answer_feedback": "Ami nods in firm agreement. Targeting inefficient clubs directly addresses Takafuji’s budget pressures and energizes your Treasury staff, who have been waiting for a decisive push. However, putting small hobby clubs on the chopping block immediately sparks pushback across campus, costing you a bit of general support out of the gate"
         }
     },
     {
@@ -5440,7 +5440,7 @@ tooltipList = [
     },
     {
         "searchString": "Ami",
-        "explanationText": "Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seems to sit right on her nose, she's a defender of the Treasury way in the most traditional meaning of the word."
+        "explanationText": "Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seems to sit right on her nose, she's a fierce defender of \"the Treasury way,\" in the most traditional meaning of the term."
     },
     {
         "searchString": "CRC",
@@ -5861,7 +5861,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Your advisors nod in firm agreement. Targeting inefficient clubs directly addresses Takafuji’s budget pressures and energizes your Treasury staff, who have been waiting for a decisive push. However, putting small hobby clubs on the chopping block immediately sparks pushback across campus, costing you a bit of general support out of the gate"
+                        "feedback": "Ami nods in firm agreement. Targeting inefficient clubs directly addresses Takafuji’s budget pressures and energizes your Treasury staff, who have been waiting for a decisive push. However, putting small hobby clubs on the chopping block immediately sparks pushback across campus, costing you a bit of general support out of the gate"
                     }
                 ]
             },
@@ -7973,7 +7973,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Clean house immediately and remove every remaining staffer tied to the former advisor to lock down discipline",
+                "text": "Clean house immediately and remove every remaining staffer tied to Ami to lock down discipline",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8648,7 +8648,7 @@ const takafujiEndings = {
     },
     "SW": {
         "title": "Voluntary Audit",
-        "html": "<h3>SW: Voluntary Audit</h3><p>The cameras in the Annex Hall click in stunned silence as you step back from the microphone.</p><p>[BREAKING NEWS] SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING LEAK</p><p>There are no angry rebuttals, no messy finger-pointing, and no desperate spin to salvage polling after your former advisor's fabricated blackmail leak. Deciding that letting internal drama drag down the election would compromise the Treasury's standing, you made the hardest call of your campaign: you took responsibility for the chaos inside your own team, offered a crisp, dignified apology to the student body, and formally withdrew from the race.</p><p>Out in the hallways, students buzz in disbelief as campus pollsters scramble to recalculate a two-way runoff between Tatsumi Moheiji and Oojima Yuuki. Asougi's evening editorial—bracing for a defensive meltdown—ends up praising your rare composure and integrity. Even among your sharpest critics, a quiet respect settles over campus: you refused to cling to a campaign at the cost of your own standards.</p><p>Back in the quiet dusk of your dorm room, you drape your Treasury blazer neatly over a chair and pour a cup of tea. Your phone buzzes on the desk—two messages waiting side by side, one from Yuuki checking in to see if you're alright, and another from Hazuki simply reading: *Dinner tonight? My treat.* Your name won't be on the ballot tomorrow. Yet for the first time since the election began, the heavy expectation of perfection slips off your shoulders—leaving your integrity, and your future, entirely your own.</p>"
+        "html": "<h3>SW: Voluntary Audit</h3><p>The cameras in the Annex Hall click in stunned silence as you step back from the microphone.</p><p>[BREAKING NEWS] SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING LEAK</p><p>There are no angry rebuttals, no messy finger-pointing, and no desperate spin to salvage polling after Ami's fabricated blackmail leak. Deciding that letting internal drama drag down the election would compromise the Treasury's standing, you made the hardest call of your campaign: you took responsibility for the chaos inside your own team, offered a crisp, dignified apology to the student body, and formally withdrew from the race.</p><p>Out in the hallways, students buzz in disbelief as campus pollsters scramble to recalculate a two-way runoff between Tatsumi Moheiji and Oojima Yuuki. Asougi's evening editorial—bracing for a defensive meltdown—ends up praising your rare composure and integrity. Even among your sharpest critics, a quiet respect settles over campus: you refused to cling to a campaign at the cost of your own standards.</p><p>Back in the quiet dusk of your dorm room, you drape your Treasury blazer neatly over a chair and pour a cup of tea. Your phone buzzes on the desk—two messages waiting side by side, one from Yuuki checking in to see if you're alright, and another from Hazuki simply reading: *Dinner tonight? My treat.* Your name won't be on the ballot tomorrow. Yet for the first time since the election began, the heavy expectation of perfection slips off your shoulders—leaving your integrity, and your future, entirely your own.</p>"
     }
 };
 

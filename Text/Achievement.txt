@@ -8,7 +8,7 @@ Ashes and Rust [Yuuki.webp]
 Double-cross Moheiji and win the Presidency
 
 Behind Enemy Lines [Yuuki.webp]
-Carry the Treasury HQ on Election Day
+Carry the Treasury HQ
 
 Biting the Hand [Yuuki.webp]
 Burn the bridge with Mouri
@@ -20,7 +20,7 @@ Degree in Marketing [Satsuki.webp]
 Approve the gratuitous cover
 
 Den of Traitors [Satsuki.webp]
-Lose the Treasury HQ on Election Day
+Lose the Treasury HQ
 
 Election Newbie [Election.png]
 Lose on Very Easy difficulty
@@ -46,7 +46,7 @@ Get slashed
 Locked Down [Yuuki.webp]
 Get pulled deeper into Mouri's machine than you intended
 
-Long-Form Audit [Satsuki.webp]
+Long-Form Audit [Election.png]
 Roast the birther conspiracy with an audit joke
 
 Past the Line [Yuuki.webp]

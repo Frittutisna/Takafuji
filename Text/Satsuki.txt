@@ -84,7 +84,7 @@ The flagship proposal will define your entire Presidential campaign.
 While your advisors press for various angles, the final decision rests entirely on your vision.
 What will be the primary focus of your manifesto?
 [ ] Club Reform Plan: Rigorous, data-driven financial audit to defund or dissolve unproductive student groups
-(Your advisors nod in firm agreement.
+(Ami nods in firm agreement.
 Targeting inefficient clubs directly addresses Takafuji’s budget pressures and energizes your Treasury staff, who have been waiting for a decisive push.
 However, putting small hobby clubs on the chopping block immediately sparks pushback across campus, costing you a bit of general support out of the gate)
 {Clubs += 4, Econ += 2, Staff += 3, Poll -= 1}
@@ -518,7 +518,7 @@ Q18-1-A-3-1. [Debate] The fallout from revealing your relationship with Yuuki on
 Asougi runs a front-page bombshell claiming Yuuki blackmailed you into the relationship and coerced your confession on stage.
 It's pure fabrication—leaked directly by Ami in retaliation.
 With paranoia and distrust threatening to tear your remaining team apart from within, how do you handle the revolt?
-[ ] Clean house immediately and remove every remaining staffer tied to the former advisor to lock down discipline
+[ ] Clean house immediately and remove every remaining staffer tied to Ami to lock down discipline
 (You show zero tolerance for leaks, conducting a swift internal review and dismissing anyone tied to Ami.
 The purge restores tight control over HQ and stops the leaks cold, but it leaves your campaign severely shorthanded and costs you a slight dip in polling as rumors of internal turmoil linger)
 {Staff -= 4, Gov += 2, Optics += 2, Poll -= 1}

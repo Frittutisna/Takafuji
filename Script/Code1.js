@@ -323,7 +323,7 @@ campaignTrail_temp.achievements = {
     },
     "Behind Enemy Lines": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Carry the Treasury HQ on Election Day"
+        "description": "Carry the Treasury HQ"
     },
     "Biting the Hand": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
@@ -339,7 +339,7 @@ campaignTrail_temp.achievements = {
     },
     "Den of Traitors": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
-        "description": "Lose the Treasury HQ on Election Day"
+        "description": "Lose the Treasury HQ"
     },
     "Election Newbie": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
@@ -374,7 +374,7 @@ campaignTrail_temp.achievements = {
         "description": "Get pulled deeper into Mouri's machine than you intended"
     },
     "Long-Form Audit": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "description": "Roast the birther conspiracy with an audit joke"
     },
     "Past the Line": {
