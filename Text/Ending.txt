@@ -13,7 +13,7 @@ Mouri steps through the doorway, calm and unhurried, carrying a neat leather bin
 He offers a polite, satisfied smile, sets the binder on top of your victory notes, and taps the cover lightly.
 Inside are pre-drafted committee appointments, budget priorities, and staffing recommendations—all quietly placing Security allies in key advisory posts across the new cabinet.
 
-"Congratulations, President Oojima," Mouri says smoothly, his tone courteous and matter-of-fact.
+"Congratulations, President Oojima," Mouri says evenly, his tone courteous and matter-of-fact.
 "You ran a very effective race. Now let's make sure the transition goes smoothly."
 You glance over at Chisato and the rest of the CRC.
 Nobody is cheering anymore.
@@ -58,6 +58,7 @@ B1: Grand Bargain
 The Asougi broadcast ticker freezes, flashing your name in bold gold letters at the top of the final Runoff tally.
 A loud cheer breaks the quiet of the CRC room.
 Chisato throws her arms around you, laughing through tears, while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.
+Oboro brings out the celebratory Yaoi Sticks that he's been stashing in the clubroom corner.
 Against long odds, an Independent ticket—built on grassroots footwork, steady nerves, and a careful alliance—has won the Student Council Presidency of Takafuji Academy.
 You threaded a narrow needle: you used Security’s logistical help to survive the Primary without handing over the wheel,
 and you challenged Satsuki’s rigid cuts without promising numbers you couldn't defend.
@@ -85,7 +86,7 @@ Looking at the precinct totals, your campaign pulled off something real: you tur
 Within an hour, a liaison from the winning campaign stops by the CRC room to open coalition talks.
 Knowing it's much easier to govern with a strong 2nd-place bloc on board than fighting it all year, they offer concrete compromises:
 the CRC's budget line stays intact, club audits will follow fairer review rules, and FinAid concerns get a formal spot on the council agenda.
-Mouri stops by later that evening with a polite nod. "You didn't take the top seat, yet you made yourself too big to brush aside," he remarks smoothly.
+Mouri stops by later that evening with a polite nod. "You didn't take the top seat, yet you made yourself too big to brush aside," he remarks softly.
 
 Chisato smiles as she begins packing up the leftover flyers.
 You didn't win the President's chair, yet you built real protection for your friends and proved regular students can force the council to listen.
@@ -113,7 +114,8 @@ The electronic ticker on the Asougi live broadcast freezes before switching to a
 
 A huge cheer fills the cramped CRC room.
 Out in the hallway and across the courtyard, excited shouts ripple through the crowd.
-Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, and the rest of the team cheer themselves hoarse.
+Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro—
+nearly tackling you in a celebratory hug—and the rest of the team cheer themselves hoarse.
 Against every early projection, on a shoestring budget, and without backing from any of the Big Three,
 a genuine Independent candidate—running on plain honesty, grassroots footwork, and sheer stubbornness—has won the Student Council Presidency of Takafuji Academy.
 
@@ -149,7 +151,7 @@ Yet as the numbers settle, a quiet warmth fills the CRC room.
 There are no bitter arguments, no regrets over shady deals, and no compromised principles to look back on.
 
 Chisato steps over and squeezes your hand with a grateful, proud smile.
-Mifuyu gently closes her laptop, while Non-chan passes around slices of leftover Oojima Rolls.
+ifuyu gently closes her laptop, Oboro passes around a fresh box of Yaoi Sticks, and Non-chan hands out slices of leftover Oojima Rolls.
 You stepped onto the Main Hall stage without a handler's script, spoke plainly, and made sure ordinary students and FinAid peers were heard.
 You didn't win the presidency, yet you proved a clean grassroots run still matters at Takafuji.
 
@@ -172,7 +174,7 @@ and using Security's quiet leverage to undercut your rivals when it counted.
 
 The office door clicks open, and Mouri steps inside, dropping his usual polite distance.
 He looks at you not like a rookie club president, but like a fellow strategist who just outmaneuvered the board.
-"Congratulations, President Oojima," Mouri says evenly, his voice carrying a dry note of respect.
+"Congratulations, President Oojima," Mouri says evenly, his voice carrying a quiet note of respect.
 "You pulled on the right threads until the whole board tipped your way.
 But don't kid yourself into thinking you dismantled the game—you just took over the best seat at the table."
 
@@ -216,7 +218,7 @@ Michiru stands near the corner, looking down with quiet guilt,
 while Chisato slowly folds leftover banners that already feel like relics from another week.
 
 Before the broadcast wraps up, two Security aides stop by to collect the files and copies tied to Mouri's internal investigation.
-They don't raise their voices—just a polite, thorough sweep that leaves your desk bare.
+They don't raise their voices—just a brisk, thorough sweep that leaves your desk bare.
 Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that the matter is closed.
 
 The race is over, the CRC is left hoping for leniency from the new council, and your leverage is gone.
@@ -328,7 +330,7 @@ You did everything you could with the hand you had, yet the campus wasn't quite 
 
 The campaign ends quietly, not in scandal, just in the bittersweet hush of a cutoff you barely missed.
 On television, the anchors are already breaking down the head-to-head race between Satsuki and Moheiji.
-Looking around at the tired, fond faces of your friends, you realize that while the election is over, the bond that carried you here is still completely intact)
+Looking around at the tired, fond faces of your friends, you realize that while the election is over, the bond that carried you here is still completely intact.)
 
 PD: (Still, gazing out the window at the quiet campus quad, a faint unease lingers beneath the disappointment.
 Ever since you turned around in that hallway and caught sight of Michiru, you've sensed that there's more going on behind Takafuji's student council than club budgets and campaign flyers.
@@ -336,7 +338,7 @@ You missed the Primary cutoff, and the broadcast has already moved on to Satsuki
 yet you can't quite shake the feeling that you only caught a brief glimpse of the gears turning behind the scenes.
 
 The campaign ends quietly, in the bittersweet hush of a threshold you barely missed.
-Looking around at the tired, supportive faces of your friends, you take comfort in the bond you built together, even as you quietly wonder what Mouri and Security will do next)
+Looking around at the tired, supportive faces of your friends, you take comfort in the bond you built together, even as you quietly wonder what Mouri and Security will do next.)
 
 PC: Unbowed and Unbroken
 
@@ -377,7 +379,7 @@ and Mouri's dry composure finally cracks as the spoiler candidate inside his own
 In the CRC room, Chisato blinks slowly at the television. "Who on Earth is this girl?"
 
 No one answers.
-In any unedited reality of Takafuji Academy, Ayame winning an outright Primary majority is mathematically impossible—which means someone has been tampering the Dominion voting machines.
+In any unedited reality of Takafuji Academy, Ayame winning an outright Primary majority is mathematically impossible—which means someone has been tampering with the Dominion voting machines.
 The Runoff is cancelled, the script is thoroughly derailed, and Takafuji now belongs to the Katagiri Faction's most unexpected landslide in history.
 
 PM: General Landslide
@@ -473,7 +475,7 @@ The deficit closes cleanly before the end of the term, and faculty advisors comm
 
 Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet.
 Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw.
-Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gift had expired for weeks.
+Down the hall, the Arts and Hobbies Wing is dark, and the untouched box of chocolates you never got around to gifting had expired for weeks.
 Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.
 
 S2: Balanced Books
@@ -701,7 +703,7 @@ She doesn't say anything right away; she doesn't have to.
 On the wall opposite your bed, a small television plays on mute.
 The Asougi ticker scrolls quietly along the bottom:
 
-[BREAKING NEWS] INDEPENDENT CANDIDATE OOJIMA FORFEITS Runoff DUE TO MEDICAL EMERGENCY—MORE TO FOLLOW
+[BREAKING NEWS] INDEPENDENT CANDIDATE OOJIMA FORFEITS RUNOFF DUE TO MEDICAL EMERGENCY—MORE TO FOLLOW
 
 On screen, the debate moderator offers a brief, sober closing statement before wrapping up the program.
 With your podium empty, Satsuki and Moheiji divided the remaining time and moved straight into Election Day.

@@ -8,8 +8,12 @@ Ai:
 Sarue Ai is a loud, hyperactive CRC member and one half of the club's infamous Monkeys duo alongside Monzennaka Kii.
 Known for her constant complaining and chaotic energy, she nonetheless pitches in with physical errands and event setups when properly motivated.
 
+Ariake:
+Ariake Mieru is the President of the Doujin Club, a key leader in Yuuki's Supporters' Association, as well as his classmate
+When she's not rallying behind Yuuki, she's often busy with gossips and yaoi doujins.
+
 Ami:
-Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seems to sit right on her nose,
+Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seem to sit right on her nose,
 she's a fierce defender of "the Treasury way," in the most traditional meaning of the term.
 
 Asougi:
@@ -25,11 +29,11 @@ her presence makes clearing the 10% Primary threshold—and uniting Independent 
 Big Three:
 The collective term for the three dominant administrative and political departments that run Takafuji: General Affairs, Security, and Treasury.
 Together, they control campus policy, club allocations, policing, and logistics.
-Their entrenched oligopoly—and heavy campaign subsidies—make running a successful Independent ticket against their political machine an almost-impossible feat.
+Their entrenched oligopoly—and heavy campaign subsidies—make running a successful Independent ticket against their political machine an almost impossible feat.
 
 Chisato:
 Sumiyoshi Chisato is Candidate Oojima’s devoted childhood friend, the fiery manager of the CRC, as well as campaign manager for the Oojima ticket.
-She always seems to have a chocolate bar on her person, yet few ever saw her eating one.
+She always seems to have a chocolate bar on her person, yet few ever see her eating one.
 Driven by a deep, protective love for the club, Chisato acts as the emotional anchor and tireless organizer of the campaign.
 While her fierce passion keeps the team grounded, her deep personal investment in the club can sometimes make her emotions run high.
 
@@ -64,6 +68,10 @@ General Affairs:
 One of Takafuji's Big Three, led by the populist candidate Tatsumi Moheiji.
 Controlling campus logistics, maintenance oversight, and student work programs, General Affairs wields formidable organizational reach.
 Beneath its friendly, populist public facade, critics accuse the department of relying on backroom deals and entrenched machine politics to maintain its grasp on power.
+
+Hidaka:
+Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi.
+They seem to alternate between wearing male and female uniforms on campus.
 
 Isara:
 Aomi Isara is a quiet, timid FinAid student who works part-time around campus to support her family.
@@ -103,7 +111,7 @@ Quietly supportive and fiercely loyal behind the scenes, her meticulous organiza
 
 Moheiji:
 Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major candidate in the presidential election.
-Instantly recognizable by the eccentric mask he constantly wears, Moheiji is genuinely funny, warm, and approachable to ordinary students
+Instantly recognizable by the eccentric mask he constantly wears, Moheiji is genuinely funny, warm, and approachable to ordinary students—
 the kind of guy who always has a joke and a friendly wave ready in the hallways.
 Behind that folksy charm, however, rivals know him as a slick, opportunistic operator skilled at cutting backroom deals through General Affairs' vast campus network.
 
@@ -126,8 +134,8 @@ Her kind, loving spirit makes her deeply sensitive to political compromise, acti
 
 Oboro:
 Yumeshima Oboro is a loyal, upbeat member of the CRC and a close friend to Yuuki.
-Energetic and eager to help, Oboro frequently steps up to handle grueling physical labor as one of the only two boys in the club.
-He also supplies the club with virtually unlimited stock of Yaoi Sticks.
+Energetic and eager to help, he frequently steps up to handle grueling physical labor as one of the only two boys in the club.
+He also supplies the club with a virtually unlimited supply of Yaoi Sticks.
 His uninhibited, overly affectionate behavior towards Yuuki often leads to hilarious misunderstandings.
 
 Oojima Rolls:
@@ -149,13 +157,17 @@ The first round of the Student Council Presidential Election, which doubles as T
 Featuring over 100 candidates, the Primary requires contenders to secure at least 10% of the vote to advance to the Runoff.
 Campaigns man dedicated festival booths across the quad—a tradition originally created for candidates to raise campaign funds,
 though it has largely evolved into a venue for fringe groups and joke candidates to secure booth space for the festival.
-No candidates have won the Primary outright since 1994.
+No candidate has won the Primary outright since 1994.
+
+Reiji:
+Saga Reiji is the President of the Garage Kit Club, a key leader in Yuuki's Supporters' Association, as well as Yuuki's classmate.
+Since his club is also high on Satsuki’s chopping block, he's eager to help Yuuki's campaign.
 
 Runoff:
 The second round of the Student Council Presidential Election, contested exclusively between candidates who cleared the 10% Primary threshold.
 Unlike the chaotic, crowded Primary festival, the Runoff is a grueling, multi-way battle involving formal town hall debates, high-profile campus rallies, and intense press coverage.
 It tests each campaign's long-term endurance, policy vision, and ground game before the entire student body casts their final ballots.
-No candidates from outside the Big Three have made the Runoff in 7 years.
+No candidate from outside the Big Three has made the Runoff in 7 years.
 
 Satsuki:
 Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President.
@@ -219,4 +231,4 @@ Yuuki:
 Oojima Yuuki is the protagonist and Independent candidate for Student Council President, running under the CRC banner.
 Originally an ordinary student who simply wanted to enjoy snacks with his friends, Yuuki is thrust into the political spotlight when Satsuki's Club Reform Plan threatens to disband his club.
 Driven by a desire to protect his friends' home, Yuuki’s grassroots run evolves into a major political force that challenges the long-standing oligopoly of Takafuji’s established political machines.
-Within his club, he's also known for making delicious Oojima Rolls, a soft, fluffy pound cake with whipping cream and tropical fruits for filling.
+Within his club, he's also known for making delicious Oojima Rolls, a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits.

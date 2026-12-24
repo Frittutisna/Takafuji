@@ -212,7 +212,7 @@ def build_usmap_shapes():
     return shapes, labels
 
 IMAGE_BASE_URL          = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image"
-GLOSSARY_IMAGE_TERMS    = {"Ai", "Asougi", "Chisato", "Hazuki", "Isara", "Kii", "Michiru", "Mifuyu", "Moheiji", "Mouri", "Non-chan", "Oboro", "Satsuki", "Yuuki"}
+GLOSSARY_IMAGE_TERMS    = {"Ai", "Ariake", "Chisato", "Hazuki", "Hidaka", "Isara", "Kii", "Michiru", "Mifuyu", "Moheiji", "Mouri", "Non-chan", "Oboro", "Reiji", "Satsuki", "Yuuki"}
 CHARACTER_COLOR_HEX     = {"yuuki": "#d4882a", "satsuki": "#326496"}
 
 def _hex_to_hsl(hex_color):
