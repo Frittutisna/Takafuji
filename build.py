@@ -6058,9 +6058,9 @@ function syncCandidateEndingMessages() {
     if      (takafujiState.flags["DateRevealed"])                   winCode = "S3";
     else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) winCode = "S2";
 
-    satsuki.fields.electoral_victory_message        = (takafujiEndings[winCode] || takafujiEndings["XX"]).html;
-    satsuki.fields.no_electoral_majority_message    = (takafujiEndings["S4"]    || takafujiEndings["XX"]).html;
-    satsuki.fields.electoral_loss_message           = (takafujiEndings["S5"]    || takafujiEndings["XX"]).html;
+    satsuki.fields.electoral_victory_message        = (takafujiEndings[winCode] || takafujiEndings["XS"]).html;
+    satsuki.fields.no_electoral_majority_message    = (takafujiEndings["SY"]    || takafujiEndings["XS"]).html;
+    satsuki.fields.electoral_loss_message           = (takafujiEndings["SM"]    || takafujiEndings["XS"]).html;
 }
 
 function choiceAllowed(cond) {
@@ -6164,7 +6164,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q18-1-A-3-1") {
         if (choiceIdx === 3) {
-            takafujiState.forcedEnding = "SW";
+            takafujiState.forcedEnding = "SX";
             syncCandidateEndingMessages();
             return null;
         }
@@ -6304,14 +6304,14 @@ function resolveSatsukiEndingCode(overall_results) {
         if      (takafujiState.flags["DateRevealed"])                   return "S3";
         else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) return "S2";
         else                                                            return "S1";
-    } else if (winner === 1001) return "S4";
+    } else if (winner === 1001) return "SY";
 
-    return "S5";
+    return "SM";
 }
 
 function resolveSatsukiEnding(overall_results) {
     const code = resolveSatsukiEndingCode(overall_results);
-    return takafujiEndings[code] || takafujiEndings["XX"];
+    return takafujiEndings[code] || takafujiEndings["XS"];
 }
 
 function unlockSatsukiEndingAchievements(code, overall_results) {
@@ -6324,7 +6324,7 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
     const isVeryEasy = Number(campaignTrail_temp.difficulty_level_id) === 1 || Number(campaignTrail_temp.difficulty_level_multiplier) >= 1.15;
     const isVeryHard = Number(campaignTrail_temp.difficulty_level_id) === 5 || Number(campaignTrail_temp.difficulty_level_multiplier) <= 0.85;
 
-    if (code === "SW") {
+    if (code === "SX") {
         unlock("Voluntary Audit");
         if (isVeryEasy) unlock("Election Newbie");
 
@@ -6364,7 +6364,7 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
 
 endingPicker = function (out, totv, aa, quickstats) {
     const code      = resolveSatsukiEndingCode(aa);
-    const end       = takafujiEndings[code] || takafujiEndings["XX"];
+    const end       = takafujiEndings[code] || takafujiEndings["XS"];
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
@@ -6385,7 +6385,7 @@ if (typeof window !== "undefined") {
 
         const code = resolveSatsukiEndingCode(campaignTrail_temp.final_overall_results || []);
 
-        const end = takafujiEndings[code] || takafujiEndings["XX"];
+        const end = takafujiEndings[code] || takafujiEndings["XS"];
         if (!end) return;
 
         unlockSatsukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);

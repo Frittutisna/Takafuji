@@ -357,23 +357,25 @@ You didn't make the runoff, and you couldn't stop Satsuki's spreadsheets on your
 As you help Chisato pack up the leftover flyers, a genuine sense of relief washes over you.
 The election is over, yet your friendships are intact and the CRC is still standing for now—and you finished the race completely on your own terms.
 
-PS: First-Round Audit
+PK: N21C-03-257
 
-The electronic ticker on the Asougi live broadcast pauses mid-scroll, its navy-blue bar stretching past the halfway mark before flashing a rare headline across the screen:
+The electronic ticker on the Asougi live broadcast freezes in stunned silence, a deep violet bar swallowing more than half the screen before flashing an unthinkable headline:
 
-[BREAKING NEWS] SHINONOME SATSUKI WINS OUTRIGHT PRIMARY MAJORITY
+[BREAKING NEWS] INDEPENDENT SHIRAKAWA AYAME WINS OUTRIGHT PRIMARY MAJORITY
 
-Inside the CRC room, nobody even looks at your own percentage anymore.
-Whether you cleared 10% or fell short no longer matters—the runoff is over before it ever started.
-By winning an outright majority of all 6,000 ballots in a crowded Primary field, the Head Treasurer didn't just survive round one; she settled the election in a single evening.
+Nobody in the CRC room speaks.
+Nobody in the Asougi studio speaks.
+Even the live chat ticker at the bottom of the screen stops scrolling for a beat, struggling to process the fact that Shirakawa Ayame—
+a fringe independent no one outside the Katagiri Faction thought could even make the runoff—has somehow won an outright majority of Takafuji Academy on Primary Night.
 
-On television, the Asougi anchors flip through past records, noting that no candidate has bypassed the runoff since 1994.
-Satsuki's organized coalition of honors students, athletic clubs, and cautious moderates turned out cleanly while the anti-establishment vote scattered across dozens of minor tickets.
-Even Moheiji's General Affairs network is left watching from the sidelines, denied the runoff stage it counted on to wear her down.
+Across campus, the political order goes sideways all at once.
+Satsuki's Treasury spreadsheets are rendered moot, Moheiji's General Affairs team is left staring at an empty runoff calendar,
+and Mouri's dry composure finally cracks as the spoiler candidate inside his own ranks bypasses the entire election and walks straight into the Student Council Presidency.
+In the CRC room, Chisato blinks slowly at the television. "Who on Earth is this girl?"
 
-Chisato slowly sets down her clipboard, staring at the screen in quiet resignation.
-You never even got the chance to face her in the Main Hall, press her on FinAid, or make your case for the CRC in a real debate.
-Tomorrow morning, Shinonome Satsuki takes the Student Council Presidency with a clear majority—and the Club Reform Plan moves straight to the top of her desk.
+No one answers.
+In any unedited reality of Takafuji Academy, Ayame winning an outright Primary majority is mathematically impossible—which means someone has been tampering the Dominion voting machines.
+The runoff is cancelled, the script is thoroughly derailed, and Takafuji now belongs to the Katagiri Faction's most unexpected landslide in history.
 
 PM: General Landslide
 
@@ -392,6 +394,42 @@ Cutaway footage from Treasury HQ shows Satsuki standing unusually still behind h
 Inside the CRC room, Mifuyu closes her laptop with a quiet sigh.
 There will be no runoff campaign, no three-way debates, and no Independent surge to keep things balanced.
 Tatsumi Moheiji has won the Student Council Presidency in one clean sweep—leaving everyone else wondering how a guy in a funny mask just ran away with the whole school.
+
+PS: First-Round Audit
+
+The electronic ticker on the Asougi live broadcast pauses mid-scroll, its navy-blue bar stretching past the halfway mark before flashing a rare headline across the screen:
+
+[BREAKING NEWS] SHINONOME SATSUKI WINS OUTRIGHT PRIMARY MAJORITY
+
+Inside the CRC room, nobody even looks at your own percentage anymore.
+Whether you cleared 10% or fell short no longer matters—the runoff is over before it ever started.
+By winning an outright majority of all 6,000 ballots in a crowded Primary field, the Head Treasurer didn't just survive round one; she settled the election in a single evening.
+
+On television, the Asougi anchors flip through past records, noting that no candidate has bypassed the runoff since 1994.
+Satsuki's organized coalition of honors students, athletic clubs, and cautious moderates turned out cleanly while the anti-establishment vote scattered across dozens of minor tickets.
+Even Moheiji's General Affairs network is left watching from the sidelines, denied the runoff stage it counted on to wear her down.
+
+Chisato slowly sets down her clipboard, staring at the screen in quiet resignation.
+You never even got the chance to face her in the Main Hall, press her on FinAid, or make your case for the CRC in a real debate.
+Tomorrow morning, Shinonome Satsuki takes the Student Council Presidency with a clear majority—and the Club Reform Plan moves straight to the top of her desk.
+
+PX: Missing Piece
+
+The Asougi live broadcast ticker hits 100% reporting—and then just hangs there, the studio anchors flipping frantically through their binders in dead, awkward silence.
+
+[BREAKING NEWS] HISTORIC PRIMARY UPSET—BIG THREE ELIMINATED IN PRIMARY
+
+No candidate cleared 50%, which means Takafuji Academy is headed for a runoff.
+There is just one problem: the Big Three didn't survive the 10% cutoff.
+For the first time in the academy's modern history, the departments that defined every debate, backroom deal, and runoff ballot have been knocked out on Primary Night itself.
+
+In the CRC room, Mifuyu scrolls through the official precinct tables twice, then looks up with a bewildered frown.
+"This doesn't make any sense," she murmurs. "Every projection, every debate schedule, every contingency plan assumes both the Treasury and General Affairs are standing on that runoff stage."
+Chisato glances at the whiteboard covered in runoff strategies drafted specifically for a three-way clash against Satsuki and Moheiji—now completely obsolete before the ink has even dried.
+
+Truth be told, the campaign itself has no idea how to continue from here either.
+Without both Satsuki and Moheiji advancing out of the Primary—an outcome only reachable by bending the numbers—the entire runoff timeline collapses under its own contradictions.
+Consider this an unofficial victory over the Takafuji political simulation: you broke the establishment so thoroughly on Primary Night that the rest of the election refused to load.
 
 PY: Veritas Girls
 
@@ -414,45 +452,131 @@ Somewhere just beyond the fourth wall, another clubroom's window leaks monitor l
 Whether they juiced the multipliers or rewrote the laws of campus arithmetic by hand, congratulations:
 The Primary broke, the game skipped its second half, and you speedran your way straight into the Presidency.
 
-PK: N21C-03-257
+S1: Iron Ledger
 
-The electronic ticker on the Asougi live broadcast freezes in stunned silence, a deep violet bar swallowing more than half the screen before flashing an unthinkable headline:
+The electronic ticker on the Asougi live broadcast freezes, locking into a crisp navy-blue banner across the bottom of the screen:
 
-[BREAKING NEWS] INDEPENDENT SHIRAKAWA AYAME WINS OUTRIGHT PRIMARY MAJORITY
+[BREAKING NEWS] HEAD TREASURER SHINONOME SATSUKI ELECTED STUDENT COUNCIL PRESIDENT
 
-Nobody in the CRC room speaks.
-Nobody in the Asougi studio speaks.
-Even the live chat ticker at the bottom of the screen stops scrolling for a beat, struggling to process the fact that Shirakawa Ayame—
-a fringe independent no one outside the Katagiri Faction thought could even make the runoff—has somehow won an outright majority of Takafuji Academy on Primary Night.
+Across the packed Main Hall, orderly, respectful applause fills the room.
+There is no wild cheering or tearful commotion—just the quiet recognition that the numbers held up.
+You ran on fiscal discipline, clear rules, and strict accountability, and the student body gave you the mandate to carry it out.
 
-Across campus, the political order goes sideways all at once.
-Satsuki's Treasury spreadsheets are rendered moot, Moheiji's General Affairs team is left staring at an empty runoff calendar,
-and Mouri's dry composure finally cracks as the spoiler candidate inside his own ranks bypasses the entire election and walks straight into the Student Council Presidency.
-In the CRC room, Chisato blinks slowly at the television. "Who on Earth is this girl?"
+Within days of taking office, the Treasury's plan moves ahead without a hitch.
+The Club Reform Plan is implemented as written.
+Low-output hobby clubs—including the Culinary Research Club—receive formal disbandment notices bearing your seal,
+their budgets redirected into competitive athletic programs, academic grants, and school reserves.
+The deficit closes cleanly before the end of the term, and faculty advisors commend your crisp efficiency.
 
-No one answers.
-In any unedited reality of Takafuji Academy, Ayame winning an outright Primary majority is mathematically impossible—which means someone has been tampering the Dominion voting machines.
-The runoff is cancelled, the script is thoroughly derailed, and Takafuji now belongs to the Katagiri Faction's most unexpected landslide in history.
+Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet.
+Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw.
+Down the hall, the Arts and Hobbies Wing is dark.
+Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.
 
-PX: Missing Piece
+S2: Balanced Books
 
-The Asougi live broadcast ticker hits 100% reporting—and then just hangs there, the studio anchors flipping frantically through their binders in dead, awkward silence.
+The electronic ticker on the Asougi live broadcast freezes before switching to a bright navy-blue victory banner:
 
-[BREAKING NEWS] HISTORIC PRIMARY UPSET—BIG THREE ELIMINATED IN PRIMARY
+[BREAKING NEWS] SHINONOME SATSUKI CLAIMS PRESIDENCY IN BROAD-COALITION VICTORY
 
-No candidate cleared 50%, which means Takafuji Academy is headed for a runoff.
-There is just one problem: the Big Three didn't survive the 10% cutoff.
-For the first time in the academy's modern history, the departments that defined every debate, backroom deal, and runoff ballot have been knocked out on Primary Night itself.
+Warm, genuine applause sweeps across the Main Hall—not just from honors students and Treasury staff in the front rows,
+but from moderate club officers, undecided voters, and even pockets of the FinAid section.
+You entered this race known as the strict, untouchable Head Treasurer; you leave it having shown that fiscal discipline doesn't have to lack empathy.
 
-In the CRC room, Mifuyu scrolls through the official precinct tables twice, then looks up with a bewildered frown.
-"This doesn't make any sense," she murmurs. "Every projection, every debate schedule, every contingency plan assumes both the Treasury and General Affairs are standing on that runoff stage."
-Chisato glances at the whiteboard covered in runoff strategies drafted specifically for a three-way clash against Satsuki and Moheiji—now completely obsolete before the ink has even dried.
+Your first weeks in office set a steady, practical tone for Takafuji Academy.
+Instead of swinging a blunt axe at student clubs, you roll out a transparent audit system with clear probation and recovery steps for struggling groups,
+paired with merit waivers that keep vulnerable FinAid students from falling into debt.
+Even Yuuki—stopping by the Student Council hallway to drop off a revised club charter—offers you a wry smile and a nod of real respect.
+You didn't give up your spreadsheets; you just made room in them for the students behind the numbers.
 
-Truth be told, the campaign itself has no idea how to continue from here either.
-Without both Satsuki and Moheiji advancing out of the Primary—an outcome only reachable by bending the numbers—the entire runoff timeline collapses under its own contradictions.
-Consider this an unofficial victory over the Takafuji political simulation: you broke the establishment so thoroughly on Primary Night that the rest of the election refused to load.
+Later that evening, a quiet knock sounds at your office door.
+Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight.
+For the first time in years, there are no sharp deflections or unspoken walls between you.
+As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced—both for Takafuji, and for your own peace of mind.
 
-XX: Bongcloud Opening
+S3: Queen of Hearts
+
+The electronic ticker on the Asougi live broadcast pauses before flashing a bright navy-and-gold victory banner:
+
+[BREAKING NEWS] SHINONOME SATSUKI WINS AMID RECORD TURNOUT
+
+The Main Hall breaks into loud cheers, camera flashes, and applause from every section.
+Asougi's student commentators look completely stunned.
+By every conventional rule of campus politics, admitting live on stage that you were dating your Independent rival—
+and weathering a staff leak right afterward—should have sunk your lead overnight.
+
+Instead, your plain honesty threw the usual script out the window.
+Watching the normally guarded Head Treasurer refuse to lie about her personal life, answer a retaliatory smear head-on,
+and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus.
+You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.
+
+Once the press crowd finally clears out of the Annex Hall, you step onto the quiet terrace overlooking the quad to catch your breath.
+Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh batch of Oojima Rolls.
+"Congratulations, Madam President," he says lightly. "Try not to audit my baking budget on day one."
+A rare, unguarded smile crosses your face as you take the box.
+The budgets are intact, the Presidency is yours, and for the first time, you don't have to hide who you are to lead.
+
+SM: Deficit Spending
+
+The electronic ticker on the Asougi live broadcast flashes a bright crimson banner across the screen:
+
+[BREAKING NEWS] TATSUMI MOHEIJI ELECTED STUDENT COUNCIL PRESIDENT
+
+Inside Treasury HQ, the air goes chilly.
+Across the courtyard, cheerful music and loud applause drift over from General Affairs' celebration, nearly drowning out Asougi's surprised studio commentary.
+Your careful costings, budget warnings, and institutional rigor couldn't outlast Moheiji's easygoing charm, crowd-pleasing promises, and savvy campus networking.
+
+The shift begins almost immediately.
+Within days of taking office, Moheiji flashes his usual winning grin and signs off on generous, loosely budgeted grants for the clubs and groups that rallied behind him.
+Maintenance contracts get handed out with friendly handshakes, FinAid work shifts quietly expand to cover the extra workload,
+and the Club Reform Plan is cheerfully shelved for the foreseeable future.
+
+Standing by the Treasury office window, you watch Moheiji wave warmly to passing students across the quad, joking with reporters like he hasn't a care in the world.
+Your aides look deflated, bracing for a messy fiscal year—yet your posture stays straight.
+You open a fresh audit binder and uncap your red pen.
+Moheiji may have won the crowd, yet even the best charmer in the world can't balance a ledger by himself.
+Every uncosted yen leaves a trail, and when the bills come due, the Treasury will be ready with the math.
+
+SX: Voluntary Audit
+
+The cameras in the Annex Hall click in stunned silence as you step back from the microphone.
+
+[BREAKING NEWS] SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING LEAK
+
+There are no angry rebuttals, no messy finger-pointing, and no desperate spin to salvage polling after Ami's fabricated blackmail leak.
+Deciding that letting internal drama drag down the election would compromise the Treasury's standing, you made the hardest call of your campaign:
+you took responsibility for the chaos inside your own team, offered a crisp, dignified apology to the student body, and formally withdrew from the race.
+
+Out in the hallways, students buzz in disbelief as campus pollsters scramble to recalculate a two-way runoff between Tatsumi Moheiji and Oojima Yuuki.
+Asougi's evening editorial—bracing for a defensive meltdown—ends up praising your rare composure and integrity.
+Even among your sharpest critics, a quiet respect settles over campus: you refused to cling to a campaign at the cost of your own standards.
+
+Back in the quiet dusk of your dorm room, you drape your Treasury blazer neatly over a chair and pour a cup of tea.
+Your phone buzzes on the desk—two messages waiting side by side, one from Yuuki checking in to see if you're alright, and another from Hazuki simply reading: *Dinner tonight? My treat.*
+Your name won't be on the ballot tomorrow.
+Yet for the first time since the election began, the heavy expectation of perfection slips off your shoulders—leaving your integrity, and your future, entirely your own.
+
+SY: Margin of Error
+
+The electronic ticker on the Asougi live broadcast clicks to its final, surprising result:
+
+[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS IN HISTORIC UPSET
+
+A quiet hush settles over Treasury campaign headquarters, followed by the soft click of pens being set down on clipboards.
+Your advisors stare at the precinct tables in disbelief, muttering about turnout swings and undecided voters.
+Every projection, every endorsement, and every budget sheet pointed to a comfortable Treasury win—yet somehow, an ordinary second-year from a snack club closed the gap on sheer sincerity.
+
+You shut your binder with a crisp, composed snap, refusing to let a trace of bitterness show.
+There will be no petty recount fights, no backroom stalling, and no sour leaks to Asougi.
+Ten minutes later, you walk out to the lively crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean, formal handshake in front of the cameras.
+"The ledgers will be on your desk by eight tomorrow morning," you tell him evenly, catching the brief flicker of nerves in his eyes. "Try not to bankrupt the school in your first month."
+
+Walking back down the quiet evening corridor toward the Treasury office, an unexpected sense of calm settles over you.
+You lost the Presidency, yet you kept your principles intact—and General Affairs didn't walk away with the gavel either.
+As Head Treasurer, you'll still be right there keeping Yuuki's idealism anchored to reality.
+For once in your carefully planned life, a margin of error doesn't feel like a disaster at all.
+
+XS: Bongcloud Opening
 
 The shogi board sits between you and Hazuki, its wooden surface cluttered with captured pieces and emptied sake carafes.
 What was supposed to be a dignified, high-stakes battle for your family's future on one hand and Yuuki on the other has devolved into a complete, slurred disaster.
@@ -605,127 +729,3 @@ Chisato walks slowly down the aisle and drops into an empty chair, staring quiet
 All the late nights, the cardboard signs, and turning down Moheiji's deal didn't end in a dramatic showdown—just a locked door and a stopwatch.
 Across the hall, Moheiji steps briefly out from the wings, gives you a jaunty, half-apologetic wave beneath his mask, and strolls off chatting with his staff.
 You stood your ground, yet they never even gave you the microphone.
-
-S1: Iron Ledger
-
-The electronic ticker on the Asougi live broadcast freezes, locking into a crisp navy-blue banner across the bottom of the screen:
-
-[BREAKING NEWS] HEAD TREASURER SHINONOME SATSUKI ELECTED STUDENT COUNCIL PRESIDENT
-
-Across the packed Main Hall, orderly, respectful applause fills the room.
-There is no wild cheering or tearful commotion—just the quiet recognition that the numbers held up.
-You ran on fiscal discipline, clear rules, and strict accountability, and the student body gave you the mandate to carry it out.
-
-Within days of taking office, the Treasury's plan moves ahead without a hitch.
-The Club Reform Plan is implemented as written.
-Low-output hobby clubs—including the Culinary Research Club—receive formal disbandment notices bearing your seal,
-their budgets redirected into competitive athletic programs, academic grants, and school reserves.
-The deficit closes cleanly before the end of the term, and faculty advisors commend your crisp efficiency.
-
-Yet late at night, sitting alone behind the desk in the President's office, the silence feels heavier than any spreadsheet.
-Your phone rests face-down beside a neat stack of audit reports—no messages from Hazuki, no missed calls, only a polite distance that doesn't seem likely to thaw.
-Down the hall, the Arts and Hobbies Wing is dark.
-Takafuji's books are balanced and orderly—even if the view from the top feels a little colder than you expected.
-
-S2: Balanced Books
-
-The electronic ticker on the Asougi live broadcast freezes before switching to a bright navy-blue victory banner:
-
-[BREAKING NEWS] SHINONOME SATSUKI CLAIMS PRESIDENCY IN BROAD-COALITION VICTORY
-
-Warm, genuine applause sweeps across the Main Hall—not just from honors students and Treasury staff in the front rows,
-but from moderate club officers, undecided voters, and even pockets of the FinAid section.
-You entered this race known as the strict, untouchable Head Treasurer; you leave it having shown that fiscal discipline doesn't have to lack empathy.
-
-Your first weeks in office set a steady, practical tone for Takafuji Academy.
-Instead of swinging a blunt axe at student clubs, you roll out a transparent audit system with clear probation and recovery steps for struggling groups,
-paired with merit waivers that keep vulnerable FinAid students from falling into debt.
-Even Yuuki—stopping by the Student Council hallway to drop off a revised club charter—offers you a wry smile and a nod of real respect.
-You didn't give up your spreadsheets; you just made room in them for the students behind the numbers.
-
-Later that evening, a quiet knock sounds at your office door.
-Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight.
-For the first time in years, there are no sharp deflections or unspoken walls between you.
-As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced—both for Takafuji, and for your own peace of mind.
-
-S3: Queen of Hearts
-
-The electronic ticker on the Asougi live broadcast pauses before flashing a bright navy-and-gold victory banner:
-
-[BREAKING NEWS] SHINONOME SATSUKI WINS AMID RECORD TURNOUT
-
-The Main Hall breaks into loud cheers, camera flashes, and applause from every section.
-Asougi's student commentators look completely stunned.
-By every conventional rule of campus politics, admitting live on stage that you were dating your Independent rival—
-and weathering a staff leak right afterward—should have sunk your lead overnight.
-
-Instead, your plain honesty threw the usual script out the window.
-Watching the normally guarded Head Treasurer refuse to lie about her personal life, answer a retaliatory smear head-on,
-and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus.
-You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.
-
-Once the press crowd finally clears out of the Annex Hall, you step onto the quiet terrace overlooking the quad to catch your breath.
-Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh batch of Oojima Rolls.
-"Congratulations, Madam President," he says lightly. "Try not to audit my baking budget on day one."
-A rare, unguarded smile crosses your face as you take the box.
-The budgets are intact, the Presidency is yours, and for the first time, you don't have to hide who you are to lead.
-
-S4: Margin of Error
-
-The electronic ticker on the Asougi live broadcast clicks to its final, surprising result:
-
-[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS IN HISTORIC UPSET
-
-A quiet hush settles over Treasury campaign headquarters, followed by the soft click of pens being set down on clipboards.
-Your advisors stare at the precinct tables in disbelief, muttering about turnout swings and undecided voters.
-Every projection, every endorsement, and every budget sheet pointed to a comfortable Treasury win—yet somehow, an ordinary second-year from a snack club closed the gap on sheer sincerity.
-
-You shut your binder with a crisp, composed snap, refusing to let a trace of bitterness show.
-There will be no petty recount fights, no backroom stalling, and no sour leaks to Asougi.
-Ten minutes later, you walk out to the lively crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean, formal handshake in front of the cameras.
-"The ledgers will be on your desk by eight tomorrow morning," you tell him evenly, catching the brief flicker of nerves in his eyes. "Try not to bankrupt the school in your first month."
-
-Walking back down the quiet evening corridor toward the Treasury office, an unexpected sense of calm settles over you.
-You lost the Presidency, yet you kept your principles intact—and General Affairs didn't walk away with the gavel either.
-As Head Treasurer, you'll still be right there keeping Yuuki's idealism anchored to reality.
-For once in your carefully planned life, a margin of error doesn't feel like a disaster at all.
-
-S5: Deficit Spending
-
-The electronic ticker on the Asougi live broadcast flashes a bright crimson banner across the screen:
-
-[BREAKING NEWS] TATSUMI MOHEIJI ELECTED STUDENT COUNCIL PRESIDENT
-
-Inside Treasury HQ, the air goes chilly.
-Across the courtyard, cheerful music and loud applause drift over from General Affairs' celebration, nearly drowning out Asougi's surprised studio commentary.
-Your careful costings, budget warnings, and institutional rigor couldn't outlast Moheiji's easygoing charm, crowd-pleasing promises, and savvy campus networking.
-
-The shift begins almost immediately.
-Within days of taking office, Moheiji flashes his usual winning grin and signs off on generous, loosely budgeted grants for the clubs and groups that rallied behind him.
-Maintenance contracts get handed out with friendly handshakes, FinAid work shifts quietly expand to cover the extra workload,
-and the Club Reform Plan is cheerfully shelved for the foreseeable future.
-
-Standing by the Treasury office window, you watch Moheiji wave warmly to passing students across the quad, joking with reporters like he hasn't a care in the world.
-Your aides look deflated, bracing for a messy fiscal year—yet your posture stays straight.
-You open a fresh audit binder and uncap your red pen.
-Moheiji may have won the crowd, yet even the best charmer in the world can't balance a ledger by himself.
-Every uncosted yen leaves a trail, and when the bills come due, the Treasury will be ready with the math.
-
-SW: Voluntary Audit
-
-The cameras in the Annex Hall click in stunned silence as you step back from the microphone.
-
-[BREAKING NEWS] SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING LEAK
-
-There are no angry rebuttals, no messy finger-pointing, and no desperate spin to salvage polling after Ami's fabricated blackmail leak.
-Deciding that letting internal drama drag down the election would compromise the Treasury's standing, you made the hardest call of your campaign:
-you took responsibility for the chaos inside your own team, offered a crisp, dignified apology to the student body, and formally withdrew from the race.
-
-Out in the hallways, students buzz in disbelief as campus pollsters scramble to recalculate a two-way runoff between Tatsumi Moheiji and Oojima Yuuki.
-Asougi's evening editorial—bracing for a defensive meltdown—ends up praising your rare composure and integrity.
-Even among your sharpest critics, a quiet respect settles over campus: you refused to cling to a campaign at the cost of your own standards.
-
-Back in the quiet dusk of your dorm room, you drape your Treasury blazer neatly over a chair and pour a cup of tea.
-Your phone buzzes on the desk—two messages waiting side by side, one from Yuuki checking in to see if you're alright, and another from Hazuki simply reading: *Dinner tonight? My treat.*
-Your name won't be on the ballot tomorrow.
-Yet for the first time since the election began, the heavy expectation of perfection slips off your shoulders—leaving your integrity, and your future, entirely your own.
