@@ -7813,7 +7813,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Moheiji adjusts his mask with an easygoing chuckle, sidestepping your budget question entirely. \"Now, now, Head Treasurer—budgets are great, but let's talk about something folks actually care about,\" he says with a playful, conversational warmth into the mic. \"Just out of friendly curiosity, where were you yesterday from 7PM to 9PM, and who were you with? My ears aren't the best, but I heard that two rival candidates were spotted having a cozy chat off-campus in Ginji-cho.\" Whispers ripple across the hall at the cheeky insinuation of backroom electioneering with Yuuki. How do you respond?"
+        "prompt": "Moheiji adjusts his mask with an easygoing chuckle, sidestepping your question entirely. \"Now, now, Head Treasurer—budgets are great, but let's talk about something folks actually care about,\" he says with a playful, conversational warmth into the mic. \"Just out of friendly curiosity, where were you yesterday from 7PM to 9PM, and who were you with? My ears aren't the best, but I heard that two rival candidates were spotted having a cozy chat off-campus in Ginji-cho.\" Whispers ripple across the hall at the cheeky insinuation of backroom electioneering with Yuuki. How do you respond?"
     },
     "Q18-1-A-3": {
         "id": "Q18-1-A-3",
