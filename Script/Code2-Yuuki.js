@@ -18094,6 +18094,11 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     font-weight : 600;
 }
 
+.tk-tw-link {
+    color           : var(--tk-mp-eq, #6fd3d3);
+    text-decoration : underline;
+}
+
 .tk-tw-actions {
     display                 : flex;
     align-items             : center;
@@ -20755,7 +20760,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function formatTweetBodyHtml(text) {
         const escaped = escapeTweetHtml(text);
-        return escaped.replace(/(^|[\s(])([#@][A-Za-z0-9_]+)/g, '$1<span class="tk-tw-tag">$2</span>');
+        return escaped.replace(/(https?:\/\/[^\s<>"'()]+|www\.[^\s<>"'()]+)|(^|[\s(])([#@][A-Za-z0-9_]+)/g, function (_m, url, pre, tag) {
+            if (url) {
+                const trail = url.match(/[.,!?:]+$/);
+                const clean = trail ? url.slice(0, -trail[0].length) : url;
+
+                return '<span class="tk-tw-link">' + clean + '</span>' + (trail ? trail[0] : '');
+            }
+
+            return pre + '<span class="tk-tw-tag">' + tag + '</span>';
+        });
     }
 
     function getTweetInitials(name) {
