@@ -1838,7 +1838,7 @@ img#running_mate_pic {
     width           : 205px                             !important;
     height          : auto                              !important;
     max-height      : 245px                             !important;
-    margin          : 2px 10px 4px 0                    !important;
+    margin          : 2px 10px 0 0                      !important;
     border          : 2px solid var(--tk-base, #006464) !important;
     border-radius   : 5px                               !important;
     box-shadow      : none                              !important;
