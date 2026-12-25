@@ -4683,7 +4683,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10052,
             "candidate": 1001,
-            "answer_feedback": "Batch after batch drops onto the screen—600, 700, 800—climbing agonizingly slowly as the room holds its breath. Chisato grips your sleeve tightly while Hazuki and Mifuyu stare at the Asougi broadcast ticker. The anchors waffle on air about class margins and past comparisons to fill time until the final count comes in. Whether you clear the 10% threshold or fall short right here, the die is already cast. All you can do is wait for the final drop"
+            "answer_feedback": "Batch after batch drops onto the screen—600, 700, 800—climbing agonizingly slowly. The anchors waffle on air about exit polls, class margins, and past comparisons to fill time until the final count comes in. Whether you clear the 10% threshold or fall short right here, the die is already cast. All you can do is wait for the final drop"
         }
     },
     {
@@ -9327,7 +9327,7 @@ const takafujiBank = {
                     {
                         "cond": "",
                         "effects": [],
-                        "feedback": "Batch after batch drops onto the screen—600, 700, 800—climbing agonizingly slowly as the room holds its breath. Chisato grips your sleeve tightly while Hazuki and Mifuyu stare at the Asougi broadcast ticker. The anchors waffle on air about class margins and past comparisons to fill time until the final count comes in. Whether you clear the 10% threshold or fall short right here, the die is already cast. All you can do is wait for the final drop"
+                        "feedback": "Batch after batch drops onto the screen—600, 700, 800—climbing agonizingly slowly. The anchors waffle on air about exit polls, class margins, and past comparisons to fill time until the final count comes in. Whether you clear the 10% threshold or fall short right here, the die is already cast. All you can do is wait for the final drop"
                     }
                 ]
             }
