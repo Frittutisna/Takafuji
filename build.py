@@ -1130,6 +1130,13 @@ SHARED_UI_JS = r"""
     font-weight     : 600;
 }
 
+#results_container .mytooltip, #final_results_description .mytooltip {
+    color               : inherit                                   !important;
+    border-bottom-color : var(--tk-map-tooltip-underline, #8ad8d8)  !important;
+}
+
+#final_results_description h3 .mytooltip {font-weight: inherit}
+
 #takafuji_floating_tooltip {
     position            : fixed;
     z-index             : 999999;
@@ -1521,6 +1528,7 @@ SHARED_UI_JS = r"""
 .tk-tw-act-like     svg {color: #e85d75}
 .tk-tw-act-comment  svg {color: #4fb3e8}
 .tk-tw-act-repost   svg {color: #3ecf8e}
+.tk-tw-act-bookmark svg {color: #a970ff}
 
 .tk-tw-thread {
     display         : flex;
@@ -3521,7 +3529,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function decorateTooltips(root) {
         if (!termRegex || !root || typeof document === "undefined" || !document.createTreeWalker) return;
-        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p") : [];
+        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description h3, #final_results_description p") : [];
 
         targets.forEach(function (el) {
             if (el.dataset && el.dataset.takafujiTipped) return;
@@ -4152,6 +4160,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     const TW_ICON_LIKE          = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 13.8s-5.5-3.3-5.5-7A3.2 3.2 0 0 1 8 4.6a3.2 3.2 0 0 1 5.5 2.2c0 3.7-5.5 7-5.5 7z"/></svg>';
     const TW_ICON_COMMENT       = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M2.6 3h10.8A1.6 1.6 0 0 1 15 4.6v6a1.6 1.6 0 0 1-1.6 1.6H6.3L3.1 14.5a.45.45 0 0 1-.7-.37V12.2A1.6 1.6 0 0 1 1 10.6v-6A1.6 1.6 0 0 1 2.6 3z"/></svg>';
     const TW_ICON_REPOST        = '<svg viewBox="0 0 16 16" fill="none"><path d="M2.5 8V6.3A1.8 1.8 0 0 1 4.3 4.5h8.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M11.2 2 14.5 4.5 11.2 7V2z" fill="currentColor"/><path d="M13.5 8v1.7a1.8 1.8 0 0 1-1.8 1.8H3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4.8 14 1.5 11.5 4.8 9v5z" fill="currentColor"/></svg>';
+    const TW_ICON_BOOKMARK      = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.2A1.2 1.2 0 0 1 5.2 1h5.6A1.2 1.2 0 0 1 12 2.2v12.2a.45.45 0 0 1-.73.35L8 12.15l-3.27 2.6a.45.45 0 0 1-.73-.35V2.2z"/></svg>';
 
     function escapeTweetHtml(str) {return String(str == null ? "" : str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")}
 
@@ -4256,14 +4265,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const isMedia       = /@(asougi_news|dokkei256|kitsunews_tk|hidaka_asougi|kirsche_kn)/i.test(post.handle || "");
         const replyBoost    = (post.replies && post.replies.length >= 4) ? 2.1 : ((post.replies && post.replies.length > 0) ? 1.35 : 1.0);
         const tierMult      = (isMedia ? 2.4 : 1.0) * replyBoost;
-        const baseFav       = Math.round((14 + (seed % 38)) * tierMult);
-        const baseRepost    = Math.round((4  + ((seed >>> 6) % 16)) * tierMult);
-        const baseComment   = Math.round((2  + ((seed >>> 12) % 9)) * tierMult);
+        const subMult       = 0.55 * tierMult + 0.45;
+        const baseFav       = Math.round((14    + (seed     %   38))        * tierMult);
+        const baseRepost    = Math.round((1     + ((seed    >>> 6)  % 6))   * subMult);
+        const baseComment   = Math.round((1     + ((seed    >>> 12) % 4))   * subMult);
+        const baseBookmark  = Math.round((1     + ((seed    >>> 18) % 5))   * subMult);
 
         return {
             comments    : Math.round(baseComment    * cumScale) + visibleRepliesCount,
             reposts     : Math.round(baseRepost     * cumScale),
             favorites   : Math.round(baseFav        * cumScale),
+            bookmarks   : Math.round(baseBookmark   * cumScale),
         };
     }
 
@@ -4442,9 +4454,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 '</div>' +
                 '<div class="tk-tw-text">' + formatTweetBodyHtml(post.text) + '</div>' +
                 '<div class="tk-tw-actions">' +
-                    '<span class="tk-tw-act tk-tw-act-like" title="Likes">'       + TW_ICON_LIKE    + '<span>' + counts.favorites + '</span></span>' +
-                    '<span class="tk-tw-act tk-tw-act-comment" title="Comments">' + TW_ICON_COMMENT + '<span>' + counts.comments  + '</span></span>' +
-                    '<span class="tk-tw-act tk-tw-act-repost" title="Reposts">'   + TW_ICON_REPOST  + '<span>' + counts.reposts   + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-like" title="Likes">'         + TW_ICON_LIKE      + '<span>' + counts.favorites   + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-comment" title="Comments">'   + TW_ICON_COMMENT   + '<span>' + counts.comments    + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-repost" title="Reposts">'     + TW_ICON_REPOST    + '<span>' + counts.reposts     + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-bookmark" title="Bookmarks">' + TW_ICON_BOOKMARK  + '<span>' + counts.bookmarks   + '</span></span>' +
                 '</div>';
 
             main.appendChild(av);
@@ -7222,10 +7235,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 syncElectionNightBroadcast  ();
                 syncMusicPlayerMode         ();
                 rewriteVisitConfirmText     (gw);
-                decorateTooltips            (gw);
 
                 const frd = document.getElementById("final_results_description");
                 if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
+
+                decorateTooltips(gw);
             } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
         }
 

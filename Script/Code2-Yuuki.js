@@ -6983,7 +6983,7 @@ tooltipList = [
     },
     {
         "searchString": "Frenzy MAX",
-        "explanationText": "A suspiciously bright, hyper-caffeinated energy drink stocked in Takafuji's back-corridor vending machines and unofficially banned by the athletic coaches. Consumed heavily by exam crammers, students pulling all-nighters, and the nocturnal hackers of Veritas, its exact ingredient list is a mystery even the Treasury declines to audit."
+        "explanationText": "A suspiciously bright, hyper-caffeinated energy drink stocked in Takafuji's back-corridor vending machines and unofficially banned by the athletic coaches. Consumed heavily by exam crammers, students pulling all-nighters, and the nocturnal hackers of Veritas, its exact ingredient list is a mystery even the Treasury declines to audit. Takafuji is split down the middle on which is the \"better\" drink: Frenzy MAX or Kopiko."
     },
     {
         "searchString": "Track Team",
@@ -7111,7 +7111,7 @@ tooltipList = [
     },
     {
         "searchString": "Kopiko",
-        "explanationText": "A sweet drink made from coffee, pandan, condensed milk, and palm sugar. Students on a diet usually avoid its high sugar content, yet it remains popular at Takafuji. Reportedly, Moheiji keeps staff on payroll whose sole job is keeping his HQ stocked."
+        "explanationText": "A sweet drink made from coffee, pandan, condensed milk, and palm sugar. Students on a diet usually avoid its high sugar content, yet it remains popular at Takafuji. Reportedly, Moheiji keeps staff on payroll whose sole job is keeping his HQ stocked. Takafuji is split down the middle on which is the \"better\" drink: Kopiko or Frenzy MAX."
     },
     {
         "searchString": "Mifuyu",
@@ -14409,11 +14409,43 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 3,
+                "delay": 4,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Watch your mouth, smugleaf has aura",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 5,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "arguing starter viability when you can just grab the free elemental monkey in the dreamyard smh",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Library Sleeper",
                 "handle": "@quiet_stack_4f",
                 "text": "I heard there was another \"personal injury accident\"?",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Takafuji Commuter",
+                "handle": "@meijo_line_pain",
+                "text": "Yep, stalled us outside Ginji-cho for 25 minutes. Missed my morning Kopiko window too",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "Thoughts and prayers. Truly the darkest timeline",
                 "avatar": ""
             }
         ]
@@ -14426,7 +14458,56 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@asougi_news",
         "text": "BREAKING: Following Oosawa Yuina's resignation and probation, Security has confirmed it will NOT field an official candidate for #Takafuji2010",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "\"Official\" doing a lot of heavy lifting in that sentence",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "give mouri two weeks and he'll be running someone by remote control from the Security basement",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Unfounded speculation. Security has filed formal neutrality paperwork with the Election Committee",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "right, because security always follows paperwork to the letter",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "FinAid Student",
+                "handle": "@finaid_anon",
+                "text": "Probation is a slap on the wrist after what Oosawa did. Half the dorms still remember that hearing",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "DMs are open if anyone has on-the-record reactions for tomorrow's print column",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            }
+        ]
     },
     {
         "id": 2,
@@ -14436,7 +14517,48 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@dokkei256",
         "text": "Preliminary #Takafuji2010 model: Satsuki +4.4%, Moheiji close 2nd. The Runoff has not been cleared by a non-Big Three ticket since Daiki Santoso in 2003",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "+4.4% already? Wrap it up, Treasury sweep incoming",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "Note that Undecideds currently sit at 19%, heavily concentrated in the 1st-Year and Arts and Hobbies Wings. +4.4% is well within historical volatility",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "Nerd talk. Satsuki has the Main Hall locked down",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Calling it now, the Big Three are sleeping on how pissed off AHW is this year",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Dokkei256",
+                "handle": "@dokkei256",
+                "text": "Arts and Hobbies Wing represents 359 of 6,000 ballots (5.98%). Unilateral AHW consolidation is mathematically insufficient for the 10% Primary cutoff",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 3,
@@ -14446,7 +14568,32 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@quiet_stack_4f",
         "text": "Finally cooled down enough to walk from the Metro without melting. Can we like, not, with this heat?",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Takafuji Commuter",
+                "handle": "@meijo_line_pain",
+                "text": "Don't jinx it, it's gonna spike back to 33 degrees right when we switch to winter uniforms",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Meanwhile the Main Hall AC is cranked so high I can see my breath in assemblies",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Treasury hoards all the cold air for their spreadsheets",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 4,
@@ -14539,7 +14686,48 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@kitsunews_tk",
         "text": "EXCLUSIVE: Is the Ice Queen plotting to turn the AHW into a parking lot? Read our 12-page exposé—and try KitsuFocus® Exam Drops!",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "High school students aren't even allowed to drive to campus. What parking lot?!",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "A parking lot for Treasury's ego, obviously~ Buy KitsuFocus®!",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "You literally printed 12 pages and 11 of them are coupon inserts",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "Jealousy is so unbecoming of Asougi, Hidaka-chan~",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "Okay I know KitsuNews makes stuff up but ngl I'd still chain myself to the clubroom door just in case",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            }
+        ]
     },
     {
         "id": 6,
@@ -14605,6 +14793,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@ariake_doujin",
                 "text": "Bookmarking this tweet for Primary Night",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 4,
+                "delay": 5,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "Go ahead, I'll eat a chalk eraser if the pastry kid hits double digits",
+                "avatar": ""
             }
         ]
     },
@@ -14616,7 +14812,40 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@kopiko_addict",
         "text": "Takos is out of Kopiko AGAIN. Swear to god GA buys out the truck just to spite me",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Ginji-cho Regular",
+                "handle": "@ginjicho_eats",
+                "text": "Just grab a 6-pack in Little Jakarta on the way home, it's literally half the Takos price",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "That doesn't help me when I'm dying before 2nd period!!",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Saw two GA guys hauling three cardboard crates of it up the stairs to Moheiji's office at 7:45am",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "I KNEW IT. THIS IS IMPEACHMENT TERRITORY",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 8,
@@ -14626,7 +14855,40 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@veritas_0x00",
         "text": "twitter rolled out the new two-pane web ui and half of campus is still getting the fail whale on school wifi. also whoever is torrenting halo reach in the dorms please cap your upload",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Wait is THAT why my pages take 40 seconds to load?!",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "4th floor east wing. i can see your mac address, you have 10 minutes before i throttle your port to dial-up",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Bro really just threatened a dormmate on main",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Please don't stop, my study guide finally loaded after 20 minutes",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 9,
@@ -14652,6 +14914,38 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@reiji_gk",
                 "text": "Grown seniors crying in the hallway today, I saw it with my own eyes",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "YOU WERE TEARING UP TOO REIJI DON'T LIE",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "That was resin dust in my eyes!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "Bringing emergency Oojima Rolls to the Doujin Club room at lunch!! Hang in there!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "Oboro you are a literal angel",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
             }
         ]
     },
@@ -14663,7 +14957,40 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@canteen_curry",
         "text": "Can the Ginji-cho arcade stop playing Heavy Rotation every friggin time?",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "I WANT YOU!! I NEED YOU!! I LOVE YOU!!",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Blocked and reported",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Takafuji Commuter",
+                "handle": "@meijo_line_pain",
+                "text": "I hear that guitar riff in my nightmares. Even the claw machine plays a midi version of it",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Still better than the jingle Takos loops by the register",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 11,
@@ -14764,6 +15091,30 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@monkeys_crc",
                 "text": "bruh",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Appreciate Dokkei256 actually reading the appendices instead of screaming about \"parking lots\"",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "Oh, so you admit there ARE transition costs! What are you hiding, Treasury?!",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 5,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "Appendix D is a three-page table of chalk and printer toner depreciation. Please stop tagging me",
+                "avatar": ""
             }
         ]
     },
@@ -14791,6 +15142,38 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@hidaka_asougi",
                 "text": "DM me that screenshot immediately",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "what's the going rate for asougi exclusives these days?",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Look, I don't care who formatted the binder as long as my clubroom isn't getting bulldozed",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "FinAid Student",
+                "handle": "@finaid_anon",
+                "text": "Easy for you to say. Some of us remember what Security's \"help\" actually costs",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 5,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Eight reforms and ten bills from a club that couldn't keep track of its own flour receipts last week... yeah okay",
+                "avatar": ""
             }
         ]
     },
@@ -14802,7 +15185,32 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@dorm_304",
         "text": "Heard cigarettes are getting more expensive. Faculty lounge is gonna be a warzone next month",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Explains why my homeroom teacher looked like he was ready to fight the chalkboard this morning",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Meanwhile half the teachers are already hoarding cartons in their desks",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "Honestly if Sensei switches to chewing gum I'll count it as a win, the hallway outside smells like ashtray",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            }
+        ]
     },
     {
         "id": 15,
@@ -14812,7 +15220,56 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@hidaka_asougi",
         "text": "POLL: Why does Moheiji always look like that? Asking for a feature piece #Takafuji2010",
         "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Rumor says he lost a bet in middle school and just committed to the bit",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Nah, my cousin in GA swears he has three identical masks on rotation so he can wash them",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "Real journalists already know the answer! Wait for our next issue~ #KitsuNews",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "You don't know either, do you",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "Buy KitsuFocus® and unlock the truth!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Honestly? It works. Half my class couldn't name a single GA policy, they just call him \"the funny mask guy\"",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 16,
@@ -14822,7 +15279,56 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@finaid_anon",
         "text": "Track Team knocked my tray over in the canteen again and walked off laughing. Funny how nobody remembers their last trophy is from 1994",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "Cry about it, watch where you're walking next time",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Bro I was sitting two tables over and your teammate literally stuck his foot out. Grow up",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Classic Track Team. Sixteen years since a medal and they still act like they own the hallway",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 4,
+                "delay": 3,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "At least our club actually gets funded",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "Hey, if you're still hungry swing by the CRC room after 4th period! We always have extra rolls!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "FinAid Student",
+                "handle": "@finaid_anon",
+                "text": "Thanks! Nice to know someone on this campus isn't awful",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 17,
@@ -14839,6 +15345,30 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "Veritas",
                 "handle": "@veritas_0x00",
                 "text": "sucks to be them. ours is running just fine",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Because Veritas stole half the spare RAM sticks from the 2nd-Year Wing lab!!",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "\"reallocated underutilized hardware.\" we're basically treasury's favorite club",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Please return the DIMMs before Friday's inventory check, I'm begging you",
                 "avatar": ""
             }
         ]
@@ -14858,6 +15388,38 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "Library Sleeper",
                 "handle": "@quiet_stack_4f",
                 "text": "Please stop vibrating",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "NWEVWR!! TH EWP SMAPLES NAH RBVE COMMMMEM AN EOPSOTENSION DOM OD SOLS!!!!!!!!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "amateur hour. three cans is just our pre-midnight warm-up",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Pretty sure the Medical Annex has a dedicated bed just for Frenzy MAX casualties",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "That neon green stuff tastes like battery acid. Stick to Kopiko like civilized people",
                 "avatar": ""
             }
         ]
@@ -14896,11 +15458,27 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 4,
+                "delay": 4,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Wait hold on, check his left hand in the airport scene",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 3,
                 "author": "Asahara Tomoki",
                 "handle": "@asahara_256",
                 "text": "The ambiguity is the structural point of the final frame. Arguing the physics is unproductive",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 5,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "You must be a blast at movie night",
                 "avatar": ""
             }
         ]
@@ -14913,7 +15491,48 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@ariake_doujin",
         "text": "Primary booths are going up across the quad! Come to the CRC booth for Oojima Rolls and cosplay! #Takafuji2010 #WithYuuki",
         "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "Fresh batch coming out of the oven right now!! First fifty visitors get free Yaoi Sticks too!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Wait... free WHAT sticks?!",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "DO NOT ASK QUESTIONS JUST EAT THEM",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Line's already halfway to the Main Hall steps. If the rolls run out before 3rd period I'm voting Moheiji out of spite",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "WE'RE BAKING AS FAST AS WE CAN STOP YELLING!!",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 21,
@@ -14923,7 +15542,48 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@asougi_news",
         "text": "Primary Day tomorrow with over 100 registered candidates. Satsuki and Moheiji remain heavy favorites to make the Runoff; all eyes on whether an Independent can crack 10% #Takafuji2010",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Dokkei256",
+                "handle": "@dokkei256",
+                "text": "Reminder: 92 of those 100+ filings are single-issue festival booth permits. Only 4-5 tickets are actively campaigning for ballots",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Hey, the Curry-Up Friday Party has my undivided attention",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Voting opens at noon across all 18 precincts. Bring your student ID and vote for fiscal stability",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Translation: vote to let Treasury padlock half the Arts and Hobbies Wing",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "I just want to survive without getting hit by a megaphone...",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 22,
@@ -14951,12 +15611,36 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
             },
             {
+                "depth": 3,
+                "delay": 2,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "WHERE'S THAT CHALK ERASER @track_bench?! BON APPETIT!!",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "Primary is a popularity circus. Watch him fold the second the real debates start",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Dokkei256",
                 "handle": "@dokkei256",
                 "text": "Arts and Hobbies Wing voters heavily swung Independent at numbers not seen since Daiki Santoso",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "Treasury and GA staffers look like they just saw a ghost outside the Main Hall. We have a race, people!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
             }
         ]
     },
@@ -14968,7 +15652,40 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@ginjicho_eats",
         "text": "Grabbed cheap palm sugar and pandan rolls in Little Jakarta before catching the Meijo back. Why does Takos charge double for the exact same stuff?",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Takos Regular",
+                "handle": "@takos_loyalist",
+                "text": "Because Takos pays campus rent and stays open during 10-minute breaks? Try sprinting to Ginji-cho between classes",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Ginji-cho Regular",
+                "handle": "@ginjicho_eats",
+                "text": "Rent doesn't explain a 90% markup on a bag of sugar, man",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Thank you!! Try buying hobby supplies there; it's daylight robbery",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "FinAid Student",
+                "handle": "@finaid_anon",
+                "text": "Even their plain onigiri went up 30 yen from last month. What do you mean it costs 200 yen now?",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 24,
@@ -14978,7 +15695,40 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@quiet_stack_4f",
         "text": "Making a wish that midterms get canceled and the vending machine stops eating my 100-yen coins",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Which one? The one by the 2nd-Year stairs owes me at least 400 this year alone",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "That one!! Kick the bottom left corner and it just laughs at you",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "GA is supposed to maintain those machines. Maybe Moheiji should fix the coin slot before running for President",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 5,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Campaign platform I'd actually vote for: refund my 100 yen",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 25,
@@ -15063,7 +15813,32 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@canteen_curry",
         "text": "WHEN IS GTR5 ACTUALLY COMING OUT??? At this rate that stupid monorail will be done before the game is",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Delayed again?! Bro I preordered it in middle school",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "they're still modeling the lug nuts on 1,000 different skylines, give them another five years",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "If it slips past November I'm actually losing my mind",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 27,
@@ -15073,7 +15848,16 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@meijo_line_pain",
         "text": "Everyone is glued to their phones watching GeGeGe no Nyobo. Should I watch it too?",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "YES!! It's so good, even my grandma and I agree on something for once",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            }
+        ]
     },
     {
         "id": 28,
@@ -15083,7 +15867,40 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@hidaka_asougi",
         "text": "Town Hall coming up! Asougi, Dokkei256, and KitsuNews (ew) all have floor mics. Bring popcorns #Takafuji2010",
         "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "Ew?! That's libel, Hidaka-chan! Wait until you hear my opening question~",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "Let me guess: is it 90% product placement and 10% conspiracy theory?",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "80/20, actually. Standards matter!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "Dokkei256 has prepared fourteen fiscal tables and zero gimmicks. We request that the audience refrain from throwing popcorn at the press row",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 29,
@@ -15093,7 +15910,40 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@asahara_256",
         "text": "Town Hall recap: Fiscal questions received mostly rhetorical deflections. Full transcript and precinct-weighted issue scores imminently",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Satsuki gave exact yen figures on three separate questions; did we watch the same Town Hall?",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "She cited gross projections without net transition liabilities. Noted in footnote 14",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "respect the hater spirit",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Meanwhile Moheiji told two jokes, waved at the balcony, and somehow got the loudest applause",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 30,
@@ -15111,6 +15961,30 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@hidaka_asougi",
                 "text": "They were gasping because you spent two minutes plugging exam tonics before asking the question",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "Journalism isn't free, darling! Someone has to pay the print bill~",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "The moderator was two seconds away from cutting your mic",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 5,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Ngl it was still the funniest part of the whole Town Hall",
+                "avatar": ""
             }
         ]
     },
@@ -15138,6 +16012,30 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@reiji_gk",
                 "text": "Competitive bidding isn't \"killing\" anyone, it's telling a monopoly to compete",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Takos Regular",
+                "handle": "@takos_loyalist",
+                "text": "Easy to say when you don't work part-time shifts at the counter after class",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Ginji-cho Regular",
+                "handle": "@ginjicho_eats",
+                "text": "Finally a candidate who actually shops off campus and knows what things cost! #WithYuuki",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Dokkei256",
+                "handle": "@dokkei256",
+                "text": "Precinct data shows a sharp split: Takos (+18% anti-repeal) vs. Arts & Hobbies Wing (+24% pro-repeal)",
+                "avatar": ""
             }
         ]
     },
@@ -15149,7 +16047,32 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@kopiko_addict",
         "text": "Metro Station turnstiles were pure chaos this morning. Stop shoving flyers and just let me buy bread in peace!",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Takafuji Commuter",
+                "handle": "@meijo_line_pain",
+                "text": "Got handed four leaflets before I got to breath. Pretty sure two of them were from the same campaign",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "SORRY NOT SORRY!! READ THE FLYER!!",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "IT WAS YOU GUYS?! You nearly knocked my melonpan into the puddle!!",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 33,
@@ -15159,7 +16082,16 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@ariake_doujin",
         "text": "Fall season is stacked—Bakuman and Index II are already eating into my winter Comiket schedule. Send more Frenzy MAX",
         "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "Dropping off a fresh pack of Frenzy MAX after club hours! Don't pass out on your screentones!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            }
+        ]
     },
     {
         "id": 34,
@@ -15184,6 +16116,30 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "Kirsche Verstahl",
                 "handle": "@kirsche_kn",
                 "text": "CALLED IT!! Top 10 campus betrayals of the decade~ #KitsuNews",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "You've gotta be kidding me. After everything we built in AHW, he walks straight into That Guy's office?",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "meet the new boss, same as the old boss. grassroots was fun while it lasted",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "FinAid Student",
+                "handle": "@finaid_anon",
+                "text": "Moheiji always lands on his feet. Every single time",
                 "avatar": ""
             }
         ]
@@ -15214,6 +16170,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 3,
+                "delay": 2,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "I CAN HEAR PEOPLE SCREAMING THREE FLOORS DOWN IT'S NOT JUST ME!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
                 "depth": 1,
                 "delay": 0,
                 "author": "Kirsche Verstahl",
@@ -15223,10 +16187,26 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             },
             {
                 "depth": 1,
+                "delay": 1,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "Our entire front page layout just got shredded and rebuilt in ten minutes. My editor is hyperventilating",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 1,
                 "delay": 2,
                 "author": "Asahara Tomoki",
                 "handle": "@asahara_256",
                 "text": "Updating turnout variance model to account for... romance? I hate this job",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Nobody look at me. Nobody talk to me. I'm going to sit in the supply closet until Election Day",
                 "avatar": ""
             }
         ]
@@ -15239,7 +16219,40 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@asougi_news",
         "text": "With Independent Oojima Yuuki out of the race, the Runoff narrows to a fierce head-to-head clash between Treasury's Shinonome Satsuki and General Affairs' Tatsumi Moheiji #Takafuji2010",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Great. Back to picking between trash and garbage",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "AHW is in mourning today. We really thought this was the year",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Dokkei256",
+                "handle": "@dokkei256",
+                "text": "Key question now: do former Oojima voters break toward Moheiji's club protectionism or abstain outright?",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "Told you the snack club run was a fluke. Two-way race, Treasury takes it easily",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 37,
@@ -15249,7 +16262,40 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@hidaka_asougi",
         "text": "Annex Hall spin room after the final debate is an absolute zoo. Surrogates yelling over each other while cameras roll—this is why I live for election season #Takafuji2010",
         "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "Tell your cameraman to stop elbowing me out of the shot, Hidaka-chan!",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "Tell your microphone to stop hitting me in the ear",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Watching the campus stream from my bunk—did someone just trip over a power cord in the back?!",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "yeah, audio dropped for 12 seconds right when treasury's surrogate was mid-sentence. hilarious timing",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 38,
@@ -15267,6 +16313,38 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@veritas_0x00",
                 "text": "smelled like black powder in the stairwell. somebody crossed a serious line",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Wait, seriously?! Why hasn't Asougi posted anything about it yet?",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "We're trying to get confirmation from Mouri's office. Security isn't letting press past the stairwell doors",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "FinAid Student",
+                "handle": "@finaid_anon",
+                "text": "Security locking down an incident and refusing to comment... where have I heard this before?",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "Saw Medical Annex staff rushing past the dorm courtyard around midnight. Really hope nobody got hurt",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
             }
         ]
     },
@@ -15278,7 +16356,48 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@dokkei256",
         "text": "Final Runoff model: Satsuki +2.1, Library turnout crucial #Takafuji2010",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Every single vote in the Library and 3rd-Year Wing counts tomorrow. Do not stay home",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "Margin of error is ±2.8%. This election is a statistical toss-up; precinct-level ground game will decide it",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "+2.1 with a 2.8 margin of error is just a fancy way of saying \"we have no idea\"",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "Correct. Please vote",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Oh great, no pressure on us quiet 4th-floor folks or anything",
+                "avatar": ""
+            }
+        ]
     },
     {
         "id": 40,
@@ -15288,7 +16407,32 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "handle": "@asougi_news",
         "text": "Election Day tomorrow. Six thousand students, eighteen precincts—one Student Council President #Takafuji2010",
         "avatar": "",
-        "replies": []
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Finally. No more flyers at the turnstiles after tomorrow!",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "Amen to that. Just let me drink my coffee in peace",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "Whatever happens tomorrow, thank you to everyone who stopped by our booth and believed in us!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            }
+        ]
     }
 ];
 
@@ -15484,6 +16628,13 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     cursor          : help;
     font-weight     : 600;
 }
+
+#results_container .mytooltip, #final_results_description .mytooltip {
+    color               : inherit                                   !important;
+    border-bottom-color : var(--tk-map-tooltip-underline, #8ad8d8)  !important;
+}
+
+#final_results_description h3 .mytooltip {font-weight: inherit}
 
 #takafuji_floating_tooltip {
     position            : fixed;
@@ -15876,6 +17027,7 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
 .tk-tw-act-like     svg {color: #e85d75}
 .tk-tw-act-comment  svg {color: #4fb3e8}
 .tk-tw-act-repost   svg {color: #3ecf8e}
+.tk-tw-act-bookmark svg {color: #a970ff}
 
 .tk-tw-thread {
     display         : flex;
@@ -17876,7 +19028,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function decorateTooltips(root) {
         if (!termRegex || !root || typeof document === "undefined" || !document.createTreeWalker) return;
-        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p") : [];
+        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description h3, #final_results_description p") : [];
 
         targets.forEach(function (el) {
             if (el.dataset && el.dataset.takafujiTipped) return;
@@ -18507,6 +19659,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     const TW_ICON_LIKE          = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 13.8s-5.5-3.3-5.5-7A3.2 3.2 0 0 1 8 4.6a3.2 3.2 0 0 1 5.5 2.2c0 3.7-5.5 7-5.5 7z"/></svg>';
     const TW_ICON_COMMENT       = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M2.6 3h10.8A1.6 1.6 0 0 1 15 4.6v6a1.6 1.6 0 0 1-1.6 1.6H6.3L3.1 14.5a.45.45 0 0 1-.7-.37V12.2A1.6 1.6 0 0 1 1 10.6v-6A1.6 1.6 0 0 1 2.6 3z"/></svg>';
     const TW_ICON_REPOST        = '<svg viewBox="0 0 16 16" fill="none"><path d="M2.5 8V6.3A1.8 1.8 0 0 1 4.3 4.5h8.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M11.2 2 14.5 4.5 11.2 7V2z" fill="currentColor"/><path d="M13.5 8v1.7a1.8 1.8 0 0 1-1.8 1.8H3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4.8 14 1.5 11.5 4.8 9v5z" fill="currentColor"/></svg>';
+    const TW_ICON_BOOKMARK      = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.2A1.2 1.2 0 0 1 5.2 1h5.6A1.2 1.2 0 0 1 12 2.2v12.2a.45.45 0 0 1-.73.35L8 12.15l-3.27 2.6a.45.45 0 0 1-.73-.35V2.2z"/></svg>';
 
     function escapeTweetHtml(str) {return String(str == null ? "" : str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")}
 
@@ -18611,14 +19764,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const isMedia       = /@(asougi_news|dokkei256|kitsunews_tk|hidaka_asougi|kirsche_kn)/i.test(post.handle || "");
         const replyBoost    = (post.replies && post.replies.length >= 4) ? 2.1 : ((post.replies && post.replies.length > 0) ? 1.35 : 1.0);
         const tierMult      = (isMedia ? 2.4 : 1.0) * replyBoost;
-        const baseFav       = Math.round((14 + (seed % 38)) * tierMult);
-        const baseRepost    = Math.round((4  + ((seed >>> 6) % 16)) * tierMult);
-        const baseComment   = Math.round((2  + ((seed >>> 12) % 9)) * tierMult);
+        const subMult       = 0.55 * tierMult + 0.45;
+        const baseFav       = Math.round((14    + (seed     %   38))        * tierMult);
+        const baseRepost    = Math.round((1     + ((seed    >>> 6)  % 6))   * subMult);
+        const baseComment   = Math.round((1     + ((seed    >>> 12) % 4))   * subMult);
+        const baseBookmark  = Math.round((1     + ((seed    >>> 18) % 5))   * subMult);
 
         return {
             comments    : Math.round(baseComment    * cumScale) + visibleRepliesCount,
             reposts     : Math.round(baseRepost     * cumScale),
             favorites   : Math.round(baseFav        * cumScale),
+            bookmarks   : Math.round(baseBookmark   * cumScale),
         };
     }
 
@@ -18797,9 +19953,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 '</div>' +
                 '<div class="tk-tw-text">' + formatTweetBodyHtml(post.text) + '</div>' +
                 '<div class="tk-tw-actions">' +
-                    '<span class="tk-tw-act tk-tw-act-like" title="Likes">'       + TW_ICON_LIKE    + '<span>' + counts.favorites + '</span></span>' +
-                    '<span class="tk-tw-act tk-tw-act-comment" title="Comments">' + TW_ICON_COMMENT + '<span>' + counts.comments  + '</span></span>' +
-                    '<span class="tk-tw-act tk-tw-act-repost" title="Reposts">'   + TW_ICON_REPOST  + '<span>' + counts.reposts   + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-like" title="Likes">'         + TW_ICON_LIKE      + '<span>' + counts.favorites   + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-comment" title="Comments">'   + TW_ICON_COMMENT   + '<span>' + counts.comments    + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-repost" title="Reposts">'     + TW_ICON_REPOST    + '<span>' + counts.reposts     + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-bookmark" title="Bookmarks">' + TW_ICON_BOOKMARK  + '<span>' + counts.bookmarks   + '</span></span>' +
                 '</div>';
 
             main.appendChild(av);
@@ -21577,10 +22734,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 syncElectionNightBroadcast  ();
                 syncMusicPlayerMode         ();
                 rewriteVisitConfirmText     (gw);
-                decorateTooltips            (gw);
 
                 const frd = document.getElementById("final_results_description");
                 if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
+
+                decorateTooltips(gw);
             } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
         }
 
