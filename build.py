@@ -1499,7 +1499,7 @@ img#running_mate_pic {
     height          : 6px;
     border-radius   : 50%;
     background      : #ffffff;
-    animation       : tkLivePulse 1.3s ease-in-out infinite;
+    animation       : tkLivePulse 1s ease-in-out infinite;
 }
 
 .tk-tv-title {
@@ -1565,12 +1565,12 @@ img#running_mate_pic {
 
 .tk-tv-row.is-move-up {
     z-index     : 2;
-    animation   : tkF1MoveUp 3s ease-out;
+    animation   : tkF1MoveUp 2s ease-out;
 }
 
 .tk-tv-row.is-move-down {
     z-index     : 1;
-    animation   : tkF1MoveDown 3s ease-out;
+    animation   : tkF1MoveDown 2s ease-out;
 }
 
 .tk-tv-delta {
@@ -4798,7 +4798,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         deltaEl.classList.remove("is-up", "is-down");
                         deltaEl.textContent = "";
                     }
-                }, 3000);
+                }, 2000);
             });
         }
 
