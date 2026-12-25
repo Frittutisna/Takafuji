@@ -17941,7 +17941,7 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     flex            : 1 1 auto;
     overflow-y      : auto;
     overflow-x      : hidden;
-    padding         : 10px 12px 12px;
+    padding         : 0 12px 12px;
     max-height      : 470px;
     box-sizing      : border-box;
     scrollbar-width : thin;
@@ -17949,10 +17949,16 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
 }
 
 .tk-tw-stats-grid {
+    position                : sticky;
+    top                     : 0;
+    z-index                 : 2;
     display                 : grid;
     grid-template-columns   : repeat(2, minmax(0, 1fr));
     gap                     : 6px;
-    margin-bottom           : 10px;
+    margin                  : 0 -12px 10px -12px;
+    padding                 : 8px 12px 9px;
+    background              : var(--tk-container-solid, #002424);
+    border-bottom           : 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .tk-tw-stat-card {
