@@ -221,7 +221,7 @@ You eat plenty of dismissive glances and chuckles from students walking past, bu
 Your plainspoken, megaphone-free pitch draws a curious crowd who respect you putting yourself out there without a glossy PR team, lifting your polling numbers)
 {Poise += 2, Poll += 2, Gov -= 2, Optics -= 1, CRC += 1}
 [ ] Focus on the Arts and Hobbies Wing and rally the fringe clubs to make eye-catching custom banners
-(You make the rounds through the anime, gaming, and hobby rooms.
+(You make the rounds through the anime, gaming, and hobby rooms—even convincing the nocturnal techies of Veritas to run off extra flyers on their club printer.
 The students inside are glad to see an Independent who isn't trying to audit them out of existence.
 They lend you supplies and help put up hand-painted banners that contrast well against the standard flyers, boosting club morale and nudging your polling up)
 {Clubs -= 3, Gov -= 1, CRC += 2, Poll += 1}
@@ -384,7 +384,7 @@ You skip several classes to bake batch after batch of roll cakes, taking yoursel
 You fill the war chest without touching anyone's allowance, lift club morale, and score a charming organic PR bump as students line up for the Oojima Rolls)
 {CRC += 3, Poll += 1, Optics -= 2, Budget = 2}
 [ ] Ask Hazuki for a personal loan
-(Hazuki hesitates at first, reminding you that teachers are strictly barred from intervening in student elections.
+(Hazuki hesitates at first, reminding you that Clause 7-C strictly bars teachers from intervening in student elections.
 After checking the bylaws, she notes that a zero-interest personal loan isn't explicitly forbidden, and lends you 30,000 yen on the condition you pay it back after the election.
 It keeps the lights on, but rumors of a teacher-backed campaign soon leak, drawing sharp criticism in Asougi and costing you ground in the polls)
 {Poll -= 2, CRC -= 1, Budget = 1}
@@ -459,7 +459,7 @@ Your attempt to spare them falls flat and dents your confidence slightly, though
 {CRC += 1, Poise -= 1}
 
 Q17. [Primary] Asougi's live broadcast opens with Satsuki and Moheiji all but assured Runoff slots.
-Attention turns to the real question: will an Independent break into the Runoff for the first time in 7 years?
+Attention turns to the real question: will an Independent break into the Runoff for the first time since 2003?
 Whatever happens next is in the student body's hands now.
 [] ...
 (Batch after batch drops onto the screen—600, 700, 800—climbing agonizingly slowly.
@@ -671,7 +671,7 @@ Satsuki's eyes narrow, clearly sensing you're holding back.
 She keeps her end of the bargain and lets you wait until the coast is clear, though your tight-lipped answer leaves her eyeing you with cool suspicion)
 {Satsuki -= 1}
 
-Q23. [Runoff] Through gritted teeth, Kii and Ai have surprisingly put real effort into the main campaign poster, and the visual design is practically done.
+Q23. [Runoff] Through gritted teeth and three cans of Frenzy MAX apiece, Kii and Ai have surprisingly put real effort into the main campaign poster, and the visual design is practically done.
 All that's left is picking the final slogan to print across the top banner.
 Everyone on the team has pitched an idea, and the call is yours.
 Which slogan do you go with?
@@ -733,7 +733,7 @@ Hurt pride takes over fast—fighting back tears, she declares she "obviously is
 Losing your chief organizer right before the Runoff sends shockwaves through HQ, taking a steep toll on club morale and your polling)
 {Chisato -= 100, CRC -= 5, Poise -= 3, Poll -= 5}
 
-Q26. [Runoff] Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the metro station—
+Q26. [Runoff] Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the Metro Station—
 a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies.
 Standing behind the microphone, you look out at a crowd that isn't just curious anymore; they expect a real candidate for President.
 At the far edge of the park, you briefly catch sight of Oosawa—the girl from the Scandal; supposedly on probation—watching your stage with a cold, bitter stare before slipping into the crowd.
@@ -918,12 +918,12 @@ Moheiji chuckles good-naturedly, shrugs with a "can't blame a guy for trying," a
 Non-chan lets out a huge sigh of relief, visibly touched that you didn't sell out even with your back to the wall—steadying your nerves and keeping a spark of hope alive in HQ)
 {Poise += 1, CRC += 1, Gov -= 1}
 
-Q32. [Runoff] Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the metro station to hand out Yaoi Sticks.
+Q32. [Runoff] Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the Metro Station to hand out Yaoi Sticks.
 However, someone beat him to the punch—a FinAid worker handing out flyers for Satsuki's campaign.
-A quick check of the class schedule reveals the student skipped class to reserve the spot; a clear violation of election bylaws.
+A quick check of the class schedule reveals the student skipped class to reserve the spot; a clear violation of Clause 9-A.
 How do you handle this dispute?
 [Route = A] Have Security step in to cite the violation and clear the spot without involving our own team
-(Uniformed Security officers arrive within minutes, citing the attendance rule and escorting Satsuki's worker off the plaza.
+(Uniformed Security officers arrive within minutes, citing Clause 9-A and escorting Satsuki's worker off the plaza.
 Using Security's authority locks down the prime spot cleanly and pleases Mouri.
 Still, watching officers hustle a nervous FinAid student away leaves passersby uneasy and hurts your standing on FinAid issues)
 {Mouri += 1, Gov += 2, FinAid += 2, Clubs += 1, Budget = 3, Satsuki -= 2}
@@ -939,7 +939,7 @@ Relieved and grateful, the worker quietly spreads the word among his peers, earn
 {FinAid -= 2, Satsuki += 1, Poll += 1}
 [ ] Drop the issue and set up elsewhere—reporting a student pressured into breaking rules only hurts him
 (You pack up and move down the walkway rather than put a struggling student in the crosshairs.
-Giving up the busy metro station frustrates your volunteers and trims your polling slightly, yet your quiet decency earns respect from both FinAid students and Satsuki herself)
+Giving up the busy Metro Station frustrates your volunteers and trims your polling slightly, yet your quiet decency earns respect from both FinAid students and Satsuki herself)
 {FinAid -= 2, Satsuki += 2, CRC -= 2, Poll -= 1}
 
 Q33A. [Runoff] You have a rare day off in the middle of the hectic campaign season.
@@ -1130,7 +1130,7 @@ Tired from the stage, you stumble over a figure and snap back irritably on camer
 Q36ABCD. [Runoff, Route = A or (Route = B, C, D and Eighty = 0)] The morning after the Town Hall, Asougi broadcasts its final pre-election polling snapshot.
 Your campaign is hovering right on the edge of a breakthrough, yet plenty of casual, non-aligned students are still undecided.
 With less than 48 hours before the polls open, where do you direct your volunteers for one last push?
-[ ] Launch an all-out flyer blitz across busy hubs like the metro station and main cafeteria
+[ ] Launch an all-out flyer blitz across busy hubs like the Metro Station and main cafeteria
 (Your volunteers fan out across the main thoroughfares, handing out crisp summary pamphlets on your club protection plan.
 Staying visible to students rushing between classes gives your late-game polling a reliable boost)
 {Poll += 2, Clubs -= 2}
@@ -1247,7 +1247,7 @@ Standing up to him dents Moheiji's numbers, though it leaves your budget at zero
 
 Q38ABCD. [Crisis] As the clock strikes midnight, an emergency summon arrives from the Election Committee.
 General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility.
-They allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger.
+Citing Clause 12-C, they allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger.
 If you fail to clear your books by dawn, your campaign will be suspended and your name will be removed from the ballot.
 How do you survive this administrative ambush?
 [Route = A, B] Call Mouri and ask Security's legal team to step in and assert jurisdiction over the Election Committee
@@ -1257,7 +1257,7 @@ The threat disappears cleanly, though watching Security squash a civil audit mak
 {Mouri += 2, Gov += 4, Poise += 1, Optics += 1}
 [Still a member] Hand over our financial ledger right away and let Mifuyu dismantle their claims with spotless accounting
 Q14BCD-3: (Mifuyu's ledger is neat, yet when the Election Committee spots the 30,000 yen entry, they flag it as suspect faculty financing.
-To shield Hazuki from disciplinary trouble, Mifuyu has to scramble through bylaws to reclassify the loan.
+To shield Hazuki from a Clause 7-C disciplinary review, Mifuyu has to scramble through the bylaws to reclassify the loan.
 You stay on the ballot, yet the close call rattles the team and sparks whispers of faculty favoritism, costing you in the polls)
 {Poise -= 1, CRC -= 2, Poll -= 2, Optics -= 1}
 Q14A-3: (Mifuyu's ledger is neat, yet the Election Committee spots the irregular transfers where Security's campaign funds were diverted into CRC club supplies.
@@ -1273,7 +1273,7 @@ The clean sweep embarrasses your accusers and boosts both your club's morale and
 Asougi cameras capture the commotion, and wary of looking like General Affairs' tool, the Election Committee postpones the audit until after Election Day, giving your polling a strong boost)
 {Poise += 2, Gov -= 4, Poll += 2, Optics -= 2}
 [ ] Stay up all night auditing every receipt with the team so our books are airtight by morning
-(Your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line.
+(Running on cans of Frenzy MAX and a borrowed spreadsheet macro from Veritas, your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line.
 You turn in an airtight report at dawn, leaving the Election Committee no choice but to clear you.
 You stay on the ballot with your footing intact, though the sleepless night wears down club morale)
 {CRC -= 2, Poise += 1, Optics += 1}
@@ -1346,7 +1346,7 @@ She burns the remaining minutes taunting you before hanging up, leaving you too 
 
 Q39(BC/E-Alt). [Crisis/GA-Puppet, (Route = B, C and (Q37ABCD or Q36BCD-Alt-4 or Q37BCD-Alt-4)) or Q37E-3] On the morning of the final address,
 General Affairs tries one last procedural stall to keep you off the stage.
-Their marshals block you at the entrance, politely claiming your accreditation is under "emergency review."
+Their marshals block you at the entrance, politely citing Clause 11-D for an "emergency accreditation review."
 There isn't much time before the moderator calls your forfeiture; what do you do?
 [ ] Raise my voice and make a loud scene in the lobby so the press and students turn around
 [Poise >= 2, else 80%]: (You project your voice across the foyer, calling out General Affairs for physically blocking a candidate from the podium.

@@ -2777,7 +2777,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1006,
         "fields": {
             "priority": 5,
-            "description": "With the content of your manifesto established, Ami raises a crucial tactical question: timing. Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs—time to build an organized opposition. When do you choose to publish your manifesto?",
+            "description": "With the content of your manifesto established, Ami raises a crucial tactical question: timing. Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs like Veritas or the CRC—time to build an organized opposition. When do you choose to publish your manifesto?",
             "likelihood": 1.0
         }
     },
@@ -2804,7 +2804,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1009,
         "fields": {
             "priority": 8,
-            "description": "Your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?",
+            "description": "After a Frenzy MAX-fueled all-nighter, your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?",
             "likelihood": 1.0
         }
     },
@@ -2867,7 +2867,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1016,
         "fields": {
             "priority": 15,
-            "description": "Ami sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch. To get there first, he skipped class—a clear bylaw violation. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?",
+            "description": "Ami sent a FinAid worker to claim the prime campaign spot outside the Metro Station before lunch. To get there first, he skipped class—a clear violation of Clause 9-A. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?",
             "likelihood": 1.0
         }
     },
@@ -4026,7 +4026,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10047,
             "candidate": 1002,
-            "answer_feedback": "You head over and calmly defuse the argument, working out a shared schedule for the metro station. Relieved that you stepped in and protected him from a disciplinary mark, your FinAid worker quietly spreads word of your fairness among his peers, earning you genuine goodwill and a solid polling boost. Back at HQ, Ami pushes her slipping glasses up and mutters that coddling bylaw violators makes the Treasury look soft—her voice carrying a sharp, possessive edge"
+            "answer_feedback": "You head over and calmly defuse the argument, working out a shared schedule for the Metro Station. Relieved that you stepped in and protected him from a disciplinary mark, your FinAid worker quietly spreads word of your fairness among his peers, earning you genuine goodwill and a solid polling boost. Back at HQ, Ami pushes her slipping glasses up and mutters that coddling bylaw violators makes the Treasury look soft—her voice carrying a sharp, possessive edge"
         }
     },
     {
@@ -4035,7 +4035,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10048,
             "candidate": 1002,
-            "answer_feedback": "You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk. Your staff appreciates the clean handling, though giving up the busy metro station hurts your lunch-hour visibility and trims your polling slightly"
+            "answer_feedback": "You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk. Your staff appreciates the clean handling, though giving up the busy Metro Station hurts your lunch-hour visibility and trims your polling slightly"
         }
     },
     {
@@ -4089,7 +4089,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10057,
             "candidate": 1002,
-            "answer_feedback": "Your unprovoked jab misses the policy mark. Moheiji tilts his head with an easy, joking chuckle and playfully turns the spotlight right back onto your own campaign's metro station spat. The crowd laughs along with him while murmuring at your sharpness, costing you polling while handing Moheiji an easy bounce"
+            "answer_feedback": "Your unprovoked jab misses the policy mark. Moheiji tilts his head with an easy, joking chuckle and playfully turns the spotlight right back onto your own campaign's Metro Station spat. The crowd laughs along with him while murmuring at your sharpness, costing you polling while handing Moheiji an easy bounce"
         }
     },
     {
@@ -4197,7 +4197,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10069,
             "candidate": 1002,
-            "answer_feedback": "You step up to the podium and calmly invoke an emergency recess clause, having Treasury officers coordinate with Security backstage. Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume. The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost"
+            "answer_feedback": "You step up to the podium and calmly invoke Clause 14-A, having Treasury officers coordinate with Security backstage. Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume. The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost"
         }
     },
     {
@@ -5355,6 +5355,10 @@ tooltipList = [
         "explanationText": "Manifesto published by the Security-aligned Yuuki campaign. The contract details actions that the campaign promised to take if Yuuki becomes President. Most of its policy ideas originated from Mouri's wing of Security. It includes a list of eight reforms and ten bills they promised to bring to floor debate and votes."
     },
     {
+        "searchString": "Oversight Committee",
+        "explanationText": "A secondary Student Council panel nominally responsible for reviewing departmental budgets, FinAid administration, and procedural fairness. In practice, its seats are frequently handed out by the Big Three as polite consolation prizes to co-opt ambitious outsiders without ceding real executive power."
+    },
+    {
         "searchString": "Election Committee",
         "explanationText": "The ostensibly neutral student body responsible for overseeing Takafuji's Student Council Presidential Election. It enforces campaign bylaws, audits candidate spending, administers Primary and Runoff voting, and holds the authority to penalize or disqualify rule-breaking tickets."
     },
@@ -5367,16 +5371,64 @@ tooltipList = [
         "explanationText": "One of Takafuji's Big Three, led by the populist candidate Tatsumi Moheiji. Controlling campus logistics, maintenance oversight, and student work programs, General Affairs wields formidable organizational reach. Beneath its friendly, populist public facade, critics accuse the department of relying on backroom deals and entrenched machine politics to maintain its grasp on power."
     },
     {
+        "searchString": "River Lock Gate",
+        "explanationText": "An aging, seldom-visited floodgate along the quiet canal bordering the far edge of Takafuji's grounds. Far removed from the cameras of the Main Hall and Security's routine patrols, its secluded walkway is a favorite refuge for students to get some fresh air—and a dangerous place to be cornered."
+    },
+    {
         "searchString": "Student Council",
         "explanationText": "The highest governing body representing north of 6,000 students within Takafuji. Composed of executive officers and led by the Student Council President, the council holds absolute authority over budget distribution, club permits, welfare allocations, and campus regulations. Securing the Council Presidency is the ultimate prize of the election, granting its holder the power to either enforce strict austerity or fundamentally rewrite the school's policies."
     },
     {
+        "searchString": "HR Department",
+        "explanationText": "A minor, largely symbolic administrative body tucked beneath the Student Council, nominally tasked with mediating interpersonal disputes and student conduct complaints. Long sidelined by Security's policing authority, proposals to expand its jurisdiction regularly spark fears of heavy-handed campus speech policing."
+    },
+    {
+        "searchString": "Medical Annex",
+        "explanationText": "Takafuji Academy's dedicated campus infirmary and emergency clinic bay in the southeast corner of the Dormitories, staffed by licensed nurses to handle sports injuries, heatstroke, and the occasional election-season mishap."
+    },
+    {
+        "searchString": "Metro Station",
+        "explanationText": "The transit hub directly outside Takafuji's main gates, funneling thousands of commuting students through a single turnstile every morning and afternoon. Because it serves as the academy's highest-traffic bottleneck and the direct link to Ginji-cho, holding the prime spot outside its entrance is one of the fiercest turf battles of election season."
+    },
+    {
         "searchString": "Oojima Rolls",
-        "explanationText": "Yuuki's signature homemade dessert—a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits. It may also include other fillings like peanut butter, jelly, or condensed milk, but decidedly never chocolate. A beloved staple of CRC clubroom gatherings, it occasionally doubles as an unlikely goodwill ambassador for the Oojima campaign."
+        "explanationText": "Yuuki's signature homemade dessert—a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits. It may also include other fillings like palm sugar, agar, or condensed milk, which Yuuki often picks up cheaply from the Indonesian specialty grocers in Ginji-cho, though decidedly never chocolate. A beloved staple of CRC clubroom gatherings, it occasionally doubles as an unlikely goodwill ambassador for the Oojima campaign."
+    },
+    {
+        "searchString": "Clause 11-D",
+        "explanationText": "The Election Bylaw empowering campus marshals to pause a candidate's accreditation for an \"emergency review\" over paperwork or eligibility discrepancies. Intended as a last-resort safeguard against forged filings, General Affairs has a reputation for invoking it at the eleventh hour to burn a rival's clock."
+    },
+    {
+        "searchString": "Clause 12-C",
+        "explanationText": "The Election Bylaw authorizing the Election Committee to summon any campaign for an immediate snap audit following a formal allegation of off-book funding or ledger irregularities. Failure to clear the books before the 6AM deadline results in automatic ballot suspension, making spotless accounting a matter of survival."
+    },
+    {
+        "searchString": "Clause 14-A",
+        "explanationText": "The Election Bylaw permitting an executive officer or debate moderator to call a brief procedural recess during formal Main Hall proceedings in the event of an administrative emergency. While strictly capped in duration, invoking it buys precious minutes during late-breaking crises."
+    },
+    {
+        "searchString": "Clause 14-B",
+        "explanationText": "The strict forfeiture rule governing Takafuji's final Presidential addresses. Any candidate who fails to report to the Main Hall podium before the closing bell automatically forfeits their speaking slot—no extensions, no exceptions, regardless of what kept them away."
     },
     {
         "searchString": "Yaoi Sticks",
         "explanationText": "A bizarre, ubiquitous snack supplied to the CRC in seemingly endless quantities by Oboro. Despite their eyebrow-raising name, they are a staple fixture of late-night strategy sessions and clubroom gatherings, functioning as unofficial campaign fuel alongside Yuuki's Oojima Rolls."
+    },
+    {
+        "searchString": "Annex Hall",
+        "explanationText": "The smaller secondary auditorium within the Main Hall, reserved for press briefings, overflow seating, and Asougi's post-debate spin room. Once the stage spotlights go dark, campaign surrogates and reporters pack its marble foyer to fight over the next morning's headlines."
+    },
+    {
+        "searchString": "Clause 7-C",
+        "explanationText": "The Election Bylaw prohibiting Takafuji faculty members from endorsing candidates, donating funds, or intervening in student campaigns. Drafted to preserve student self-governance, its narrow wording leaves a quiet gray area around private, zero-interest personal loans—a loophole that rarely survives scrutiny once Asougi catches wind of a paper trail."
+    },
+    {
+        "searchString": "Clause 9-A",
+        "explanationText": "The Election Bylaw barring students from skipping scheduled classes to campaign, distribute flyers, or hold prime canvassing spots. Frequently cited during turf wars between rival field teams, enforcement tends to fall hardest on FinAid workers pressured by field captains."
+    },
+    {
+        "searchString": "Frenzy MAX",
+        "explanationText": "A suspiciously bright, hyper-caffeinated energy drink stocked in Takafuji's back-corridor vending machines and unofficially banned by the athletic coaches. Consumed heavily by exam crammers, students pulling all-nighters, and the nocturnal hackers of Veritas, its exact ingredient list is a mystery even the Treasury declines to audit."
     },
     {
         "searchString": "Big Three",
@@ -5384,7 +5436,7 @@ tooltipList = [
     },
     {
         "searchString": "Dokkei256",
-        "explanationText": "Takafuji's second-tier newspaper, more commonly read by policy wonks. Known for their dry, by-the-numbers reporting, they shun Asougi's sensationalism for a calmer outlook."
+        "explanationText": "Takafuji's second-tier broadsheet newspaper, founded by a splinter group of Math and Computer Club policy wonks who named it after two to the eighth power. Known for dry, by-the-numbers reporting that shuns Asougi's sensationalism for raw budget tables and turnout math, it has a tiny readership, though reportedly it's the only campus paper that Satsuki reads cover-to-cover."
     },
     {
         "searchString": "Ginji-cho",
@@ -5392,15 +5444,15 @@ tooltipList = [
     },
     {
         "searchString": "KitsuNews",
-        "explanationText": "Takafuji's tabloid. Few ever see anyone actually reading them, yet they always manage to keep their lights on by selling \"supplements.\" If there's a media outlet that garners even more hate than Asougi, it would be them."
+        "explanationText": "Takafuji's fringe tabloid. Few ever see anyone actually reading its print runs, yet the paper keeps its lights on by hawking dubious exam-focus tonics, mail-order wellness pills, and questionable energy supplements in its back pages. If there's a media outlet on campus that garners even more exasperation than Asougi, it would be them."
     },
     {
         "searchString": "Shinonome",
-        "explanationText": "The prominent, influential family name shared by two key figures in Takafuji Academy: Head Treasurer Satsuki and faculty advisor Hazuki. The family name carries deep weight within the school's administrative history, though the two rarely speak publicly about their personal relationship."
+        "explanationText": "The prominent, influential family name shared by two key figures in Takafuji Academy: Head Treasurer Satsuki and faculty advisor Hazuki. Backed by a multi-generational reputation for alumni patronage, spotless academic honors, and past Student Council leadership, the name carries heavy administrative expectations—though the two rarely speak publicly about their personal relationship."
     },
     {
         "searchString": "80% Rule",
-        "explanationText": "A restrictive purchasing mandate enforced by the Student Council requiring all registered campus clubs to spend a minimum of 80% of their allocated budget through official, school-sanctioned vendors (primarily Takos). While framed by the Treasury as a quality control and auditing measure, critics argue it artificially inflates student costs and restricts clubs from taking advantage of open-market pricing."
+        "explanationText": "A restrictive purchasing mandate enforced by the Student Council requiring all registered campus clubs to spend a minimum of 80% of their allocated budget through official, school-sanctioned vendors (primarily Takos). Originally drafted decades ago to standardize club receipts for Treasury audits, it has hardened into a controversial protectionist shield as Ginji-cho's big-box discounters undercut on-campus prices. Critics argue it artificially inflates student costs and traps hobby clubs inside a captive vendor monopoly."
     },
     {
         "searchString": "Katagiri",
@@ -5417,7 +5469,7 @@ tooltipList = [
     },
     {
         "searchString": "Takafuji",
-        "explanationText": "Takafuji Academy is the prestigious, highly structured high school of more than 6,000 students that serves as the setting for the election. Driven by intense academic competition and a powerful student self-governance model, the academy is administratively divided between the dominant Big Three and a vast web of student clubs. Beneath its polished academic reputation lie deep political rivalries, rigid administrative red tape, and systemic class divisions between standard students and FinAid recipients."
+        "explanationText": "Takafuji Academy is the prestigious, highly structured high school of more than 6,000 students that serves as the setting for the election. What began as a post-war faculty experiment in student self-governance snowballed as enrollment boomed, leaving the Student Council with near-municipal authority over budgets, policing, and campus commerce. Beneath its polished academic reputation lie fierce Big Three rivalries, rigid administrative red tape, and systemic class divisions between standard students and FinAid recipients."
     },
     {
         "searchString": "That Guy",
@@ -5472,27 +5524,31 @@ tooltipList = [
         "explanationText": "The Oosawa Scandal is a major administrative crisis that continues to cast a heavy shadow over Takafuji. Stemming from former Security Commissioner Oosawa Yuina's mishandling of a high-profile campus incident involving a FinAid student, the fallout severely damaged student trust, deepened tensions around FinAid, and left the Security Department unable to publicly field its own presidential candidate, directly altering the political landscape of the election."
     },
     {
+        "searchString": "Veritas",
+        "explanationText": "Takafuji's barely registered computer security and \"information research\" club, operating out of a dimly lit room in the Arts and Hobbies Wing. Sustained by server hum and crates of Frenzy MAX, its eccentric members are notorious for poking holes in campus firewalls, quietly tracking Big Three memos, and keeping their own charter off Treasury's chopping block through sheer technical leverage."
+    },
+    {
         "searchString": "Ariake",
         "explanationText": "Ariake Mieru is the President of the Doujin Club, a key leader in Yuuki's Supporters' Association, as well as Yuuki's classmate. When she's not rallying behind Yuuki, she's often busy with gossip and yaoi doujins.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
     },
     {
         "searchString": "Asougi",
-        "explanationText": "Takafuji's primary student-run news, media, and broadcasting network. Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus. While officially neutral, its reporters frequently weaponize loaded interview questions, conduct rapid-fire gotcha profiles, and dictate narratives."
+        "explanationText": "Takafuji's primary student-run news, media, and broadcasting network. Known for its aggressive journalism, live election coverage, and sensationalist press pool, Asougi holds massive influence over voter sentiment across campus. While officially neutral, its editorial board quietly favors Treasury's polished technocracy over General Affairs' populism, and its reporters frequently weaponize loaded questions, rapid-fire gotcha profiles, and maliciously compliant workarounds to the Election Committee's archaic gender-parity press quotas."
     },
     {
         "searchString": "FinAid",
-        "explanationText": "Short for Financial Aid, referring to the student demographic in Takafuji receiving subsidized tuition and welfare support. FinAid students face pervasive systemic classism and social stigma across campus, often being subjected to harassment, discriminatory accusations, and mandatory unpaid labor for school maintenance. Their welfare status becomes a major ideological battleground every election cycle."
-    },
-    {
-        "searchString": "Hidaka",
-        "explanationText": "Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi. They seem to alternate between wearing male and female uniforms on campus due to Asougi headcount rules.",
-        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+        "explanationText": "Short for Financial Aid, referring to the student demographic in Takafuji receiving subsidized tuition and welfare support. Originally issued as a mundane administrative ID to track subsidized meals and General Affairs' mandatory unpaid maintenance shifts, the distinct FinAid badge has devolved into a social scarlet letter. FinAid students face pervasive systemic classism, hallway harassment, and discriminatory accusations, turning their welfare status into a major ideological battleground every election cycle."
     },
     {
         "searchString": "Hazuki",
         "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC. Despite her position as an educator, she carries lingering personal baggage and often resorts to heavy drinking to cope with her burdens. Her late-night antics and complicated history with the academy's administration occasionally create awkward situations for the club.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hazuki.webp"
+    },
+    {
+        "searchString": "Hidaka",
+        "explanationText": "Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi. They seem to alternate between wearing male and female uniforms on campus due to Asougi headcount rules.",
+        "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
     },
     {
         "searchString": "Mifuyu",
@@ -5505,7 +5561,7 @@ tooltipList = [
     },
     {
         "searchString": "Runoff",
-        "explanationText": "The second round of the Student Council Presidential Election, contested exclusively between candidates who cleared the 10% Primary threshold. Unlike the chaotic, crowded Primary festival, the Runoff is a grueling, multi-way battle involving formal town hall debates, high-profile campus rallies, and intense press coverage. It tests each campaign's long-term endurance, policy vision, and ground game before the entire student body casts their final ballots. No candidate from outside the Big Three has made the Runoff in 7 years."
+        "explanationText": "The second round of the Student Council Presidential Election, contested exclusively between candidates who cleared the 10% Primary threshold. Unlike the chaotic, crowded Primary festival, the Runoff is a grueling, multi-way battle involving formal town hall debates, high-profile campus rallies, and intense press coverage. It tests each campaign's long-term endurance, policy vision, and ground game before the entire student body casts their final ballots. No candidate from outside the Big Three has made the Runoff since 2003."
     },
     {
         "searchString": "Ayame",
@@ -5533,12 +5589,20 @@ tooltipList = [
     },
     {
         "searchString": "Takos",
-        "explanationText": "The primary campus grocery store and general goods supplier frequented by Takafuji students. Run by a long-standing local vendor, Takos serves as the main beneficiary of the Student Council's strict 80% Rule. While a staple of daily student life for lunches and CRC snack supplies, its exclusive supply contract occasionally becomes a volatile flashpoint for debates on vendor monopolies, purchasing freedom, and supplier transparency."
+        "explanationText": "The primary campus grocery store and general goods supplier frequented by Takafuji students. Run by a long-standing local vendor, Takos serves as the main beneficiary of the Student Council's strict 80% Rule—a lifeline that keeps its doors open as off-campus malls and discounters in Ginji-cho squeeze its margins. While a staple of daily student life for lunches and CRC snack supplies, its exclusive supply contract frequently becomes a volatile flashpoint for debates on vendor monopolies, purchasing freedom, and supplier transparency."
     },
     {
         "searchString": "Yuuki",
         "explanationText": "Oojima Yuuki is the protagonist and Independent candidate for Student Council President, running under the CRC banner. Originally an ordinary student who simply wanted to enjoy snacks with his friends, Yuuki is thrust into the political spotlight when Satsuki's Club Reform Plan threatens to disband his club. Driven by a desire to protect his friends' home, Yuuki's grassroots run evolves into a major political force that challenges the long-standing oligopoly of Takafuji's established political machines. Within his club, he's also known for making delicious Oojima Rolls, a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp"
+    },
+    {
+        "searchString": "1994",
+        "explanationText": "The last election in which someone won an outright Primary majority. Hanyu Yuzuru doubled as Head Treasurer and an Olympic figure skater, taking home two gold medals in Lillehammer. His historic performance carried him to election stardom and 73% of the Primary vote."
+    },
+    {
+        "searchString": "2003",
+        "explanationText": "The last election in which someone from outside the Big Three cleared the 10% Primary threshold. Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest wave against the tripartisan poll tax proposal before being crushed by the Big Three—a cautionary tale that cemented their aura of invincibility."
     },
     {
         "searchString": "Ami",
@@ -6135,7 +6199,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "With the content of your manifesto established, Ami raises a crucial tactical question: timing. Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs—time to build an organized opposition. When do you choose to publish your manifesto?"
+        "prompt": "With the content of your manifesto established, Ami raises a crucial tactical question: timing. Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs like Veritas or the CRC—time to build an organized opposition. When do you choose to publish your manifesto?"
     },
     "Q07": {
         "id": "Q07",
@@ -6418,7 +6482,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?"
+        "prompt": "After a Frenzy MAX-fueled all-nighter, your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?"
     },
     "Q10": {
         "id": "Q10",
@@ -7251,7 +7315,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You head over and calmly defuse the argument, working out a shared schedule for the metro station. Relieved that you stepped in and protected him from a disciplinary mark, your FinAid worker quietly spreads word of your fairness among his peers, earning you genuine goodwill and a solid polling boost. Back at HQ, Ami pushes her slipping glasses up and mutters that coddling bylaw violators makes the Treasury look soft—her voice carrying a sharp, possessive edge"
+                        "feedback": "You head over and calmly defuse the argument, working out a shared schedule for the Metro Station. Relieved that you stepped in and protected him from a disciplinary mark, your FinAid worker quietly spreads word of your fairness among his peers, earning you genuine goodwill and a solid polling boost. Back at HQ, Ami pushes her slipping glasses up and mutters that coddling bylaw violators makes the Treasury look soft—her voice carrying a sharp, possessive edge"
                     }
                 ]
             },
@@ -7284,12 +7348,12 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk. Your staff appreciates the clean handling, though giving up the busy metro station hurts your lunch-hour visibility and trims your polling slightly"
+                        "feedback": "You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk. Your staff appreciates the clean handling, though giving up the busy Metro Station hurts your lunch-hour visibility and trims your polling slightly"
                     }
                 ]
             }
         ],
-        "prompt": "Ami sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch. To get there first, he skipped class—a clear bylaw violation. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?"
+        "prompt": "Ami sent a FinAid worker to claim the prime campaign spot outside the Metro Station before lunch. To get there first, he skipped class—a clear violation of Clause 9-A. When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out. Word quickly reaches your desk; how do you resolve this situation?"
     },
     "Q17": {
         "id": "Q17",
@@ -7491,7 +7555,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "Your unprovoked jab misses the policy mark. Moheiji tilts his head with an easy, joking chuckle and playfully turns the spotlight right back onto your own campaign's metro station spat. The crowd laughs along with him while murmuring at your sharpness, costing you polling while handing Moheiji an easy bounce"
+                        "feedback": "Your unprovoked jab misses the policy mark. Moheiji tilts his head with an easy, joking chuckle and playfully turns the spotlight right back onto your own campaign's Metro Station spat. The crowd laughs along with him while murmuring at your sharpness, costing you polling while handing Moheiji an easy bounce"
                     }
                 ]
             }
@@ -8463,7 +8527,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "You step up to the podium and calmly invoke an emergency recess clause, having Treasury officers coordinate with Security backstage. Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume. The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost"
+                        "feedback": "You step up to the podium and calmly invoke Clause 14-A, having Treasury officers coordinate with Security backstage. Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume. The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost"
                     }
                 ]
             },
@@ -8646,7 +8710,7 @@ const takafujiEndings = {
     },
     "C3": {
         "title": "Unbroken Light",
-        "html": "<h3>C3: Unbroken Light</h3><p>The Asougi anchor reads the final numbers with genuine respect: your campaign finishes in a hard-fought 3rd place. You didn't take the gavel, yet you did what no unbacked Independent had pulled off in 7 years—you broke into the Runoff, stood shoulder-to-shoulder with Treasury and General Affairs under the Main Hall spotlights, and forced both machines to answer questions they would rather have ducked.</p><p>Out in the corridor, a handful of FinAid students and club captains stop by the open doorway to thank you before heading home. Inside the CRC room, there are no bitter post-mortems, no shady deals to hide, and no compromised principles to explain away. Chisato steps over and squeezes your hand with a grateful, proud smile. On the whiteboard, your Runoff debate notes still sit beneath a crooked banner—proof that a tiny snack club held the main stage on its own terms without a handler's script.</p><p>Tomorrow, Satsuki or Moheiji will take the President's chair, and the CRC will have to fight their next battle from the floor. Yet as the applause from the live broadcast fades and your friends start planning next week's menu, nobody in the room feels defeated. You lost the final vote, yet you broke the Big Three's monopoly on the stage and walked off with your integrity completely intact.</p>"
+        "html": "<h3>C3: Unbroken Light</h3><p>The Asougi anchor reads the final numbers with genuine respect: your campaign finishes in a hard-fought 3rd place. You didn't take the gavel, yet you did what no unbacked Independent had pulled off since 2003—you broke into the Runoff, stood shoulder-to-shoulder with Treasury and General Affairs under the Main Hall spotlights, and forced both machines to answer questions they would rather have ducked.</p><p>Out in the corridor, a handful of FinAid students and club captains stop by the open doorway to thank you before heading home. Inside the CRC room, there are no bitter post-mortems, no shady deals to hide, and no compromised principles to explain away. Chisato steps over and squeezes your hand with a grateful, proud smile. On the whiteboard, your Runoff debate notes still sit beneath a crooked banner—proof that a tiny snack club held the main stage on its own terms without a handler's script.</p><p>Tomorrow, Satsuki or Moheiji will take the President's chair, and the CRC will have to fight their next battle from the floor. Yet as the applause from the live broadcast fades and your friends start planning next week's menu, nobody in the room feels defeated. You lost the final vote, yet you broke the Big Three's monopoly on the stage and walked off with your integrity completely intact.</p>"
     },
     "D1": {
         "title": "Shadow Minister",
@@ -8750,7 +8814,7 @@ const takafujiEndings = {
     },
     "Z3": {
         "title": "Closed Door Policy",
-        "html": "<h3>Z3: Closed Door Policy</h3><p>The heavy doors to the Main Hall stay firmly shut, giving back a dull thud when you knock. Out in the quiet foyer, a polite wall of General Affairs marshals stands between you and the candidate entrance, checking clipboards and watches with infuriating calm. Beside you, Chisato argues herself hoarse, demanding to know where this \"emergency accreditation review\" came from, yet the staffers only offer apologetic smiles and stall for time. They didn't need threats or drama, just a tidy wall of paperwork and polite bureaucracy to keep you in the lobby until the bell rang.</p><p>A soft chime sounds from inside the auditorium, followed by the muffled voice of the moderator over the PA: \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\" Right on cue, the General Affairs marshals snap their clipboards shut and step aside with a cheerful, breezy gesture toward the doors. \"All cleared up now, Candidate!\" one of them says smoothly. \"Feel free to head on in.\"</p><p>You push through into the Main Hall just as the house lights brighten. Up on the stage, technicians are already packing away the microphones while students file toward the exits—murmuring that the Independent candidate must have chickened out at the last minute.</p><p>Chisato walks slowly down the aisle and drops into an empty chair, staring quietly at the dark stage. Your story didn't end in a dramatic showdown, just a locked door and a stopwatch. Across the hall, Moheiji steps briefly out from the wings, gives you a jaunty, half-apologetic wave beneath his mask, and strolls off chatting with his staff. You stood your ground, yet they never even gave you the microphone.</p>"
+        "html": "<h3>Z3: Closed Door Policy</h3><p>The heavy doors to the Main Hall stay firmly shut, giving back a dull thud when you knock. Out in the quiet foyer, a polite wall of General Affairs marshals stands between you and the candidate entrance, checking clipboards and watches with infuriating calm. Beside you, Chisato argues herself hoarse, demanding to know where this \"Clause 11-D\" came from, yet the staffers only offer apologetic smiles and stall for time. They didn't need threats or drama, just a tidy wall of paperwork and polite bureaucracy to keep you in the lobby until the bell rang.</p><p>A soft chime sounds from inside the auditorium, followed by the muffled voice of the moderator over the PA: \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\" Right on cue, the General Affairs marshals snap their clipboards shut and step aside with a cheerful, breezy gesture toward the doors. \"All cleared up now, Candidate!\" one of them says smoothly. \"Feel free to head on in.\"</p><p>You push through into the Main Hall just as the house lights brighten. Up on the stage, technicians are already packing away the microphones while students file toward the exits—murmuring that the Independent candidate must have chickened out at the last minute.</p><p>Chisato walks slowly down the aisle and drops into an empty chair, staring quietly at the dark stage. Your story didn't end in a dramatic showdown, just a locked door and a stopwatch. Across the hall, Moheiji steps briefly out from the wings, gives you a jaunty, half-apologetic wave beneath his mask, and strolls off chatting with his staff. You stood your ground, yet they never even gave you the microphone.</p>"
     }
 };
 
@@ -14315,14 +14379,14 @@ function formatSatsukiEndingHtml(code) {
     if (code === "S2") {
         if (takafujiState.Yuuki < 3) {
             html = html.replace(
-                "Even Yuuki—stopping by the Student Council hallway to drop off a revised club charter—offers you a wry smile and a nod of real respect.",
+                "Even Yuuki, stopping by the Student Council hallway to drop off a revised club charter, offers you a wry smile and a nod of real respect.",
                 "Even skeptical club officers—stopping by the Student Council hallway to drop off revised charters—offer you a polite nod of real respect."
             );
         }
 
         if (takafujiState.Hazuki < 2) {
             html = html.replace(
-                "<p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced—both for Takafuji, and for your own peace of mind.</p>",
+                "<p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced, both for Takafuji, and for your own peace of mind.</p>",
                 "<p>Later that evening, your phone rests quietly beside your desk—the rift with Hazuki still hasn't thawed, a reminder that some ledgers take longer to balance than a school budget. Still, looking out over the lit courtyard below, you know you've started your term on firmer, fairer ground.</p>"
             );
         }
@@ -14691,35 +14755,6 @@ cyoAdventure = function (a) {
 };
 
 if (typeof window !== "undefined") {
-    const YUUKI_VISIT_QIDS = new Set([
-        "Q10A",
-        "Q10BC",
-        "Q12",
-        "Q14A",
-        "Q14BCD",
-        "Q15",
-        "Q22",
-        "Q24",
-        "Q26",
-        "Q31A",
-        "Q31BCD",
-        "Q32",
-        "Q34ABCD",
-        "Q36ABCD",
-        "Q36BCD-Alt",
-        "Q36E",
-        "Q37ABCD",
-        "Q37BCD-Alt",
-        "Q37E"
-    ]);
-
-    window.takafujiShouldVisitBefore = function (nextQid, prevQid) {
-        if (!nextQid)                                           return false;
-        if (nextQid === "Q34(-1ABCD/E)" && prevQid === "Q33E")  return true;
-
-        return YUUKI_VISIT_QIDS.has(nextQid);
-    };
-
     window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
 }
 

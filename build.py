@@ -6477,17 +6477,17 @@ function formatYuukiEndingHtml(code) {
     if (chisatoLeft) {
         const swaps = {
             A1: [["You glance over at Chisato and the rest of the CRC.", "You glance over at the rest of the CRC—and the empty chair where Chisato used to sit."]],
-            A2: [["Chisato lets out a quiet sigh of relief—even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.", "Mifuyu lets out a quiet sigh of relief—even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet."]],
+            A2: [["Chisato lets out a quiet sigh of relief, even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.", "Mifuyu lets out a quiet sigh of relief, even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet."]],
             A3: [["Chisato sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment.", "Mifuyu sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment."]],
             B1: [
                 ["Chisato throws her arms around you, laughing through tears, while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.", "Mifuyu, Non-chan, and Hazuki clap and crowd around the desk, though the empty chair where Chisato used to sit keeps the celebration bittersweet."],
-                ["yet as Chisato hands you the presidential seal—and quietly presses half of a chocolate bar into your palm with a shy, tearful smile—you know the decisions ahead are truly yours to make.", "yet as you hold the presidential seal, you know the decisions ahead are truly yours to make—even if repairing things with Chisato will take time."]
+                ["Yet as Chisato hands you the presidential seal and quietly presses half of a chocolate bar into your palm with a shy, tearful smile, you know the decisions ahead are truly yours to make.", "Yet as you hold the presidential seal, you know the decisions ahead are truly yours to make—even if repairing things with Chisato will take time."]
             ],
             B2: [["Chisato smiles as she begins packing up the leftover flyers.", "Mifuyu offers a quiet smile as she begins packing up the leftover flyers—leaving you to wonder if you can still make things right with Chisato."]],
             B3: [["Chisato sits quietly at her desk, straightening a stack of leftover flyers in the dim clubroom.", "You sit quietly beside the empty desk Chisato left behind, straightening a stack of leftover flyers in the dim clubroom."]],
             C1: [
-                ["Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro—nearly tackling you in a celebratory hug—and the rest of the team cheer themselves hoarse.", "Mifuyu, Non-chan, Oboro, and the rest of the team cheer themselves hoarse—though the empty seat Chisato left behind lends a quiet ache to the celebration."],
-                ["yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile—you know your term starts with a completely clean slate.", "yet as you hold the presidential seal, you know your term starts with a clean slate—and a bridge with Chisato you still hope to mend."]
+                ["Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse.", "Mifuyu, Non-chan, Oboro, and the rest of the team cheer themselves hoarse—though the empty seat Chisato left behind lends a quiet ache to the celebration."],
+                ["Yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile, you know your term starts with a completely clean slate.", "Yet as you hold the presidential seal, you know your term starts with a clean slate—and a bridge with Chisato you still hope to mend."]
             ],
             C2: [["Chisato steps beside you, wiping her eyes with a warm, proud smile.", "Mifuyu steps beside you with a quiet, proud smile, even as Chisato's absence lingers over the room."]],
             C3: [["Chisato steps over and squeezes your hand with a grateful, proud smile.", "Even with Chisato's chair still empty, your remaining friends gather close around the table."]],
@@ -6507,7 +6507,7 @@ function formatYuukiEndingHtml(code) {
             ],
             Z2: [["\"I'm sorry...\" Chisato whispers finally, her voice trembling. \"You went through all of that for me... and we lost the whole campaign.\"", "\"I'm sorry...\" Chisato whispers finally, her voice trembling—even after walking away from the campaign, the guilt in her eyes is unmistakable. \"You still came for me... and you lost the whole election.\""]],
             Z3: [
-                ["Beside you, Chisato argues herself hoarse, demanding to know where this \"emergency accreditation review\" came from, yet the staffers only offer apologetic smiles and stall for time.", "You argue yourself hoarse demanding to know where this \"emergency accreditation review\" came from, yet the staffers only offer apologetic smiles and stall for time."],
+                ["Beside you, Chisato argues herself hoarse, demanding to know where this \"Clause 11-D\" came from, yet the staffers only offer apologetic smiles and stall for time.", "You argue yourself hoarse demanding to know where this \"Clause 11-D\" came from, yet the staffers only offer apologetic smiles and stall for time."],
                 ["Chisato walks slowly down the aisle and drops into an empty chair, staring quietly at the dark stage.", "You walk slowly down the aisle and drop into an empty chair, staring quietly at the dark stage."]
             ]
         };
@@ -7304,40 +7304,18 @@ endingPicker = function (out, totv, aa, quickstats) {
 
 campaignTrail_temp.ending_function = function (overall_results) {return resolveYuukiEnding(overall_results).html};
 
-if (typeof window !== "undefined") {
-    const SATSUKI_VISIT_QIDS = new Set([
-        "Q07",
-        "Q08",
-        "Q09",
-        "Q12",
-        "Q16",
-        "Q17",
-        "Q18",
-        "Q20",
-        "Q21",
-        "Q22"
-    ]);
+if (typeof window !== "undefined") {window.takafujiRenderEndingIfNeeded = function (frd) {
+    if (!frd || frd.dataset.takafujiEndingDone) return;
 
-    window.takafujiShouldVisitBefore = function (nextQid, prevQid) {
-        if (!nextQid)                                   return false;
-        if (nextQid === "Q18-1" && prevQid === "Q17")   return true;
+    const code  = resolveYuukiEndingCode(campaignTrail_temp.final_overall_results || []);
+    const end   = takafujiEndings[code] || takafujiEndings["XY"];
 
-        return SATSUKI_VISIT_QIDS.has(nextQid);
-    };
+    if (!end) return;
+    unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
-    window.takafujiRenderEndingIfNeeded = function (frd) {
-        if (!frd || frd.dataset.takafujiEndingDone) return;
-
-        const code  = resolveYuukiEndingCode(campaignTrail_temp.final_overall_results || []);
-        const end   = takafujiEndings[code] || takafujiEndings["XY"];
-
-        if (!end) return;
-        unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
-
-        if (frd.textContent.trim().length < 20) {frd.innerHTML = formatYuukiEndingHtml(code)}
-        frd.dataset.takafujiEndingDone = "1";
-    };
-}
+    if (frd.textContent.trim().length < 20) {frd.innerHTML = formatYuukiEndingHtml(code)}
+    frd.dataset.takafujiEndingDone = "1";
+}}
 
 syncCandidateEndingMessages();
 """
@@ -7481,14 +7459,14 @@ function formatSatsukiEndingHtml(code) {
     if (code === "S2") {
         if (takafujiState.Yuuki < 3) {
             html = html.replace(
-                "Even Yuuki—stopping by the Student Council hallway to drop off a revised club charter—offers you a wry smile and a nod of real respect.",
+                "Even Yuuki, stopping by the Student Council hallway to drop off a revised club charter, offers you a wry smile and a nod of real respect.",
                 "Even skeptical club officers—stopping by the Student Council hallway to drop off revised charters—offer you a polite nod of real respect."
             );
         }
 
         if (takafujiState.Hazuki < 2) {
             html = html.replace(
-                "<p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced—both for Takafuji, and for your own peace of mind.</p>",
+                "<p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced, both for Takafuji, and for your own peace of mind.</p>",
                 "<p>Later that evening, your phone rests quietly beside your desk—the rift with Hazuki still hasn't thawed, a reminder that some ledgers take longer to balance than a school budget. Still, looking out over the lit courtyard below, you know you've started your term on firmer, fairer ground.</p>"
             );
         }
@@ -7857,35 +7835,6 @@ cyoAdventure = function (a) {
 };
 
 if (typeof window !== "undefined") {
-    const YUUKI_VISIT_QIDS = new Set([
-        "Q10A",
-        "Q10BC",
-        "Q12",
-        "Q14A",
-        "Q14BCD",
-        "Q15",
-        "Q22",
-        "Q24",
-        "Q26",
-        "Q31A",
-        "Q31BCD",
-        "Q32",
-        "Q34ABCD",
-        "Q36ABCD",
-        "Q36BCD-Alt",
-        "Q36E",
-        "Q37ABCD",
-        "Q37BCD-Alt",
-        "Q37E"
-    ]);
-
-    window.takafujiShouldVisitBefore = function (nextQid, prevQid) {
-        if (!nextQid)                                           return false;
-        if (nextQid === "Q34(-1ABCD/E)" && prevQid === "Q33E")  return true;
-
-        return YUUKI_VISIT_QIDS.has(nextQid);
-    };
-
     window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
 }
 

@@ -100,7 +100,8 @@ Even so, the proposal immediately alienates moderate and FinAid voters, taking a
 {FinAid += 5, Econ += 3, Staff -= 1, Poll -= 3}
 
 Q06. [Manifesto] With the content of your manifesto established, Ami raises a crucial tactical question: timing.
-Releasing the manifesto early will dominate the news cycle and set the debate agenda, but it gives rival campaigns—and panicked fringe clubs—time to build an organized opposition.
+Releasing the manifesto early will dominate the news cycle and set the debate agenda,
+but it gives rival campaigns—and panicked fringe clubs like Veritas or the CRC—time to build an organized opposition.
 When do you choose to publish your manifesto?
 [ ] Release it immediately. A front-runner leads from the front; let the opposition react on our terms
 (You sign off on immediate publication, forcing your staff into a grueling overnight scramble to get copies printed and distributed.
@@ -161,7 +162,7 @@ Irritated at being brushed off, they publish a prickly piece describing you as d
 Ami appreciates you refusing to play into tabloid traps, but the icy exit costs you noticeable support among undecided voters)
 {Poll -= 3, Optics += 2, Staff += 2}
 
-Q09. [Primary] Your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet.
+Q09. [Primary] After a Frenzy MAX-fueled all-nighter, your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet.
 The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous.
 It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background.
 While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?
@@ -337,8 +338,8 @@ Promising safeguards for low-income and high-performing students softens your im
 giving your polling a solid boost, though backstage, Ami's jaw tightens in visible alarm at how easily you're bending Treasury orthodoxy)
 {FinAid -= 2, Optics -= 2, Staff -= 1, Poll += 2}
 
-Q16. [Runoff] Ami sent a FinAid worker to claim the prime campaign spot outside the metro station before lunch.
-To get there first, he skipped class—a clear bylaw violation.
+Q16. [Runoff] Ami sent a FinAid worker to claim the prime campaign spot outside the Metro Station before lunch.
+To get there first, he skipped class—a clear violation of Clause 9-A.
 When a rival surrogate with a legitimately free period arrived to find the spot taken, a heated spat broke out.
 Word quickly reaches your desk; how do you resolve this situation?
 [ ] Enforce strict compliance: report the violation to the Election Committee and forfeit the spot to uphold the rules
@@ -346,14 +347,14 @@ Word quickly reaches your desk; how do you resolve this situation?
 Traditionalists respect your adherence to the rules, but your field captains scapegoat the FinAid student and dock his pay, deepening your bad reputation among FinAid voters)
 {Gov += 2, Optics += 2, FinAid += 3, Poise += 1}
 [ ] Step in personally to mediate the spat and offer to share the space so neither side loses their shift
-(You head over and calmly defuse the argument, working out a shared schedule for the metro station.
+(You head over and calmly defuse the argument, working out a shared schedule for the Metro Station.
 Relieved that you stepped in and protected him from a disciplinary mark,
 your FinAid worker quietly spreads word of your fairness among his peers, earning you genuine goodwill and a solid polling boost.
 Back at HQ, Ami pushes her slipping glasses up and mutters that coddling bylaw violators makes the Treasury look soft—her voice carrying a sharp, possessive edge)
 {FinAid -= 3, Optics -= 2, Poll += 2}
 [ ] Order the team to stand down and relocate quietly
 (You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk.
-Your staff appreciates the clean handling, though giving up the busy metro station hurts your lunch-hour visibility and trims your polling slightly)
+Your staff appreciates the clean handling, though giving up the busy Metro Station hurts your lunch-hour visibility and trims your polling slightly)
 {FinAid -= 1, Optics -= 1, Poll -= 1, Staff += 1}
 
 Q17. [Runoff] Late at night, a heavily intoxicated Hazuki calls you.
@@ -398,7 +399,7 @@ His affable charm softens the blow with the crowd, leaving your own numbers unch
 {FinAid -= 1, MoheijiPoll -= 1}
 [ ] Do you care to explain why General Affairs treats election bylaws like optional suggestions?
 (Your unprovoked jab misses the policy mark.
-Moheiji tilts his head with an easy, joking chuckle and playfully turns the spotlight right back onto your own campaign's metro station spat.
+Moheiji tilts his head with an easy, joking chuckle and playfully turns the spotlight right back onto your own campaign's Metro Station spat.
 The crowd laughs along with him while murmuring at your sharpness, costing you polling while handing Moheiji an easy bounce)
 {Poise -= 2, Poll -= 3, MoheijiPoll += 3}
 
@@ -590,7 +591,7 @@ Even though you couldn't buy Yuuki more time, your willingness to try earns you 
 while voters see straight through Moheiji's convenient stickling for the rules)
 {Yuuki += 1, Optics -= 1, Poll += 2, MoheijiPoll -= 2}
 [ ] Use my authority as Head Treasurer to request a brief procedural recess
-(You step up to the podium and calmly invoke an emergency recess clause, having Treasury officers coordinate with Security backstage.
+(You step up to the podium and calmly invoke Clause 14-A, having Treasury officers coordinate with Security backstage.
 Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume.
 The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost)
 {Gov += 1, Optics -= 1, Poise += 2, Poll += 3}
