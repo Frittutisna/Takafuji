@@ -2759,7 +2759,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1004,
         "fields": {
             "priority": 3,
-            "description": "After surviving that exhaustive interrogation, you resume your walk down the hall, only to be stopped by raised voices around the corner. A group of track students has backed a quiet, timid girl into a locker, mocking her distinct FinAid badge, and kicking her bag like a football. What do you do?",
+            "description": "After surviving that exhaustive interrogation, you resume your walk down the hall, only to be stopped by raised voices around the corner. A group of Track Team students has backed a quiet, timid girl into a locker, mocking her distinct FinAid badge, and kicking her bag like a football. What do you do?",
             "likelihood": 1.0
         }
     },
@@ -4139,7 +4139,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10117,
         "fields": {
             "question": 1038,
-            "description": "Reach out to neutral, mid-sized groups like the Track Team and Debate Club to earn their endorsements",
+            "description": "Reach out to neutral, mid-sized groups like the Debate Club to earn their endorsements",
             "_takafujiChoiceIndex": 2
         }
     },
@@ -6962,6 +6962,10 @@ tooltipList = [
         "explanationText": "The strict forfeiture rule governing Takafuji's final Presidential addresses. Any candidate who fails to report to the Main Hall podium before the closing bell automatically forfeits their speaking slot—no extensions, no exceptions, regardless of what kept them away."
     },
     {
+        "searchString": "Debate Club",
+        "explanationText": "Takafuji’s newest club, established in 2008. Its members debate constantly, which usually leaves them with few friends outside the club. Even so, they have already proven their worth, with five members on Japan’s high school debate team."
+    },
+    {
         "searchString": "Yaoi Sticks",
         "explanationText": "A bizarre, ubiquitous snack supplied to the CRC in seemingly endless quantities by Oboro. Despite their eyebrow-raising name, they are a staple fixture of late-night strategy sessions and clubroom gatherings, functioning as unofficial campaign fuel alongside Yuuki's Oojima Rolls."
     },
@@ -6980,6 +6984,10 @@ tooltipList = [
     {
         "searchString": "Frenzy MAX",
         "explanationText": "A suspiciously bright, hyper-caffeinated energy drink stocked in Takafuji's back-corridor vending machines and unofficially banned by the athletic coaches. Consumed heavily by exam crammers, students pulling all-nighters, and the nocturnal hackers of Veritas, its exact ingredient list is a mystery even the Treasury declines to audit."
+    },
+    {
+        "searchString": "Track Team",
+        "explanationText": "Takafuji’s track-and-field club. Their trophies line the walls of the Main Hall, though the newest dates all the way back to 1994. Their members have a reputation for short tempers and frequently bully FinAid students for kicks."
     },
     {
         "searchString": "Big Three",
@@ -7100,6 +7108,10 @@ tooltipList = [
         "searchString": "Hidaka",
         "explanationText": "Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi. They seem to alternate between wearing male and female uniforms on campus due to Asougi headcount rules.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+    },
+    {
+        "searchString": "Kopiko",
+        "explanationText": "A sweet drink made from coffee, pandan, condensed milk, and palm sugar. Students on a diet usually avoid its high sugar content, yet it remains popular at Takafuji. Reportedly, Moheiji keeps staff on payroll whose sole job is keeping his HQ stocked."
     },
     {
         "searchString": "Mifuyu",
@@ -7502,7 +7514,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "After surviving that exhaustive interrogation, you resume your walk down the hall, only to be stopped by raised voices around the corner. A group of track students has backed a quiet, timid girl into a locker, mocking her distinct FinAid badge, and kicking her bag like a football. What do you do?"
+        "prompt": "After surviving that exhaustive interrogation, you resume your walk down the hall, only to be stopped by raised voices around the corner. A group of Track Team students has backed a quiet, timid girl into a locker, mocking her distinct FinAid badge, and kicking her bag like a football. What do you do?"
     },
     "Q05": {
         "id": "Q05",
@@ -11452,7 +11464,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your HR proposal has blown up inside your own campaign HQ, leaving the clubroom painfully quiet. Sensing an opening, Moheiji strolls into your office with a friendly wave and a paper bag of canned coffee. Flash-grinning beneath his mask, he cracks a joke about tough news cycles and offers to sit down for a private chat. How do you respond to his overture?"
+        "prompt": "Your HR proposal has blown up inside your own campaign HQ, leaving the clubroom painfully quiet. Sensing an opening, Moheiji strolls into your office with a friendly wave and a can of Kopiko. Flash-grinning beneath his mask, he cracks a joke about tough news cycles and offers to sit down for a private chat. How do you respond to his overture?"
     },
     "Q32": {
         "id": "Q32",
@@ -12533,7 +12545,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Reach out to neutral, mid-sized groups like the Track Team and Debate Club to earn their endorsements",
+                "text": "Reach out to neutral, mid-sized groups like the Debate Club to earn their endorsements",
                 "outcomes": [
                     {
                         "cond": "",

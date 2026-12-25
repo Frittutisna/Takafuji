@@ -46,7 +46,7 @@ She eyes you as though you're wasting her time by not already being sold on Sats
 {Poll -= 1}
 
 Q04. [Isara] After surviving that exhaustive interrogation, you resume your walk down the hall, only to be stopped by raised voices around the corner.
-A group of track students has backed a quiet, timid girl into a locker, mocking her distinct FinAid badge, and kicking her bag like a football.
+A group of Track Team students has backed a quiet, timid girl into a locker, mocking her distinct FinAid badge, and kicking her bag like a football.
 What do you do?
 [ ] Step in and break it up. I'm not standing by for blatant bullying and classism
 (You step between the bullies and the girl, pulling her behind you.
@@ -896,7 +896,7 @@ A handful of fringe clubs take his generous offers and quietly drift away from y
 {CRC -= 1, Poll -= 3, Clubs += 2}
 
 Q30-1. [Town Hall] Your HR proposal has blown up inside your own campaign HQ, leaving the clubroom painfully quiet.
-Sensing an opening, Moheiji strolls into your office with a friendly wave and a paper bag of canned coffee.
+Sensing an opening, Moheiji strolls into your office with a friendly wave and a can of Kopiko.
 Flash-grinning beneath his mask, he cracks a joke about tough news cycles and offers to sit down for a private chat.
 How do you respond to his overture?
 [ ] Gladly hear him out—we need a lifeline, and teaming up with General Affairs might be our only way to stay afloat
@@ -1134,7 +1134,7 @@ With less than 48 hours before the polls open, where do you direct your voluntee
 (Your volunteers fan out across the main thoroughfares, handing out crisp summary pamphlets on your club protection plan.
 Staying visible to students rushing between classes gives your late-game polling a reliable boost)
 {Poll += 2, Clubs -= 2}
-[ ] Reach out to neutral, mid-sized groups like the Track Team and Debate Club to earn their endorsements
+[ ] Reach out to neutral, mid-sized groups like the Debate Club to earn their endorsements
 (Your team sits down for calm, practical talks with neutral club officers wary of Satsuki's audits and skeptical of Moheiji's smooth promises.
 Your sensible compromises win over key student leaders and give your polling a solid lift)
 {Poll += 2, Clubs -= 1, Optics += 1}

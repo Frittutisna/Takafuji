@@ -58,7 +58,7 @@ Ami is mildly frustrated that you didn't land a punch, and your momentum dips sl
 {Poll -= 1, Staff -= 1, Optics += 1, Poise += 1}
 
 Q04. [Isara] Leaving the reporter behind, you head toward the Treasury office when you hear raised voices echoing near the lockers.
-A group of track students has cornered a quiet, timid girl, mocking her FinAid badge and deliberately kicking her bag across the floor.
+A group of Track Team students has cornered a quiet, timid girl, mocking her FinAid badge and deliberately kicking her bag across the floor.
 Recognizing the situation as a clear violation of campus decorum and order, how do you intervene?
 [ ] Step in immediately and invoke Student Council bylaws to disperse the bullies on the spot
 (You step forward, your steady gaze and crisp voice cutting straight through the commotion.
@@ -462,7 +462,7 @@ While you technically deny the electioneering claim, your tight-lipped delivery 
 {Poise -= 1, Poll -= 1, Optics += 1}
 [Yuuki >= 3] Come clean about the date and relationship with Yuuki
 (You take a calm breath, look straight toward the hall, and state plainly that you were in Ginji-cho with Yuuki,
-not for backroom deals, but on a private date as a couple, having a lovely time over coffee and chocolate.
+not for backroom deals, but on a private date as a couple, having a lovely time over chocolate and Kopiko.
 A wave of stunned gasps turns into warm cheers and applause across the auditorium.
 Being completely candid defuses Moheiji's playful ambush on the spot and makes his prying look nosy and petty,
 giving your polling a major surge while knocking him down, though your stunned campaign staff backstage is clearly rattled by the unscripted reveal)

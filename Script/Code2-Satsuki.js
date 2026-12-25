@@ -2759,7 +2759,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1004,
         "fields": {
             "priority": 3,
-            "description": "Leaving the reporter behind, you head toward the Treasury office when you hear raised voices echoing near the lockers. A group of track students has cornered a quiet, timid girl, mocking her FinAid badge and deliberately kicking her bag across the floor. Recognizing the situation as a clear violation of campus decorum and order, how do you intervene?",
+            "description": "Leaving the reporter behind, you head toward the Treasury office when you hear raised voices echoing near the lockers. A group of Track Team students has cornered a quiet, timid girl, mocking her FinAid badge and deliberately kicking her bag across the floor. Recognizing the situation as a clear violation of campus decorum and order, how do you intervene?",
             "likelihood": 1.0
         }
     },
@@ -5411,6 +5411,10 @@ tooltipList = [
         "explanationText": "The strict forfeiture rule governing Takafuji's final Presidential addresses. Any candidate who fails to report to the Main Hall podium before the closing bell automatically forfeits their speaking slot—no extensions, no exceptions, regardless of what kept them away."
     },
     {
+        "searchString": "Debate Club",
+        "explanationText": "Takafuji’s newest club, established in 2008. Its members debate constantly, which usually leaves them with few friends outside the club. Even so, they have already proven their worth, with five members on Japan’s high school debate team."
+    },
+    {
         "searchString": "Yaoi Sticks",
         "explanationText": "A bizarre, ubiquitous snack supplied to the CRC in seemingly endless quantities by Oboro. Despite their eyebrow-raising name, they are a staple fixture of late-night strategy sessions and clubroom gatherings, functioning as unofficial campaign fuel alongside Yuuki's Oojima Rolls."
     },
@@ -5429,6 +5433,10 @@ tooltipList = [
     {
         "searchString": "Frenzy MAX",
         "explanationText": "A suspiciously bright, hyper-caffeinated energy drink stocked in Takafuji's back-corridor vending machines and unofficially banned by the athletic coaches. Consumed heavily by exam crammers, students pulling all-nighters, and the nocturnal hackers of Veritas, its exact ingredient list is a mystery even the Treasury declines to audit."
+    },
+    {
+        "searchString": "Track Team",
+        "explanationText": "Takafuji’s track-and-field club. Their trophies line the walls of the Main Hall, though the newest dates all the way back to 1994. Their members have a reputation for short tempers and frequently bully FinAid students for kicks."
     },
     {
         "searchString": "Big Three",
@@ -5549,6 +5557,10 @@ tooltipList = [
         "searchString": "Hidaka",
         "explanationText": "Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi. They seem to alternate between wearing male and female uniforms on campus due to Asougi headcount rules.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+    },
+    {
+        "searchString": "Kopiko",
+        "explanationText": "A sweet drink made from coffee, pandan, condensed milk, and palm sugar. Students on a diet usually avoid its high sugar content, yet it remains popular at Takafuji. Reportedly, Moheiji keeps staff on payroll whose sole job is keeping his HQ stocked."
     },
     {
         "searchString": "Mifuyu",
@@ -5992,7 +6004,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Leaving the reporter behind, you head toward the Treasury office when you hear raised voices echoing near the lockers. A group of track students has cornered a quiet, timid girl, mocking her FinAid badge and deliberately kicking her bag across the floor. Recognizing the situation as a clear violation of campus decorum and order, how do you intervene?"
+        "prompt": "Leaving the reporter behind, you head toward the Treasury office when you hear raised voices echoing near the lockers. A group of Track Team students has cornered a quiet, timid girl, mocking her FinAid badge and deliberately kicking her bag across the floor. Recognizing the situation as a clear violation of campus decorum and order, how do you intervene?"
     },
     "Q05": {
         "id": "Q05",
@@ -7879,7 +7891,7 @@ const takafujiBank = {
                                 "val": -4
                             }
                         ],
-                        "feedback": "You take a calm breath, look straight toward the hall, and state plainly that you were in Ginji-cho with Yuuki, not for backroom deals, but on a private date as a couple, having a lovely time over coffee and chocolate. A wave of stunned gasps turns into warm cheers and applause across the auditorium. Being completely candid defuses Moheiji's playful ambush on the spot and makes his prying look nosy and petty, giving your polling a major surge while knocking him down, though your stunned campaign staff backstage is clearly rattled by the unscripted reveal"
+                        "feedback": "You take a calm breath, look straight toward the hall, and state plainly that you were in Ginji-cho with Yuuki, not for backroom deals, but on a private date as a couple, having a lovely time over chocolate and Kopiko. A wave of stunned gasps turns into warm cheers and applause across the auditorium. Being completely candid defuses Moheiji's playful ambush on the spot and makes his prying look nosy and petty, giving your polling a major surge while knocking him down, though your stunned campaign staff backstage is clearly rattled by the unscripted reveal"
                     }
                 ]
             }
@@ -14594,7 +14606,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) {
         promptText = promptText.replace(
             "Late at night, a heavily intoxicated Hazuki calls you.",
-            "Not long after you return from a quiet, off-campus evening in Ginji-cho—coffee, chocolate, and an unexpectedly warm date with Yuuki—a heavily intoxicated Hazuki calls you late at night."
+            "Not long after you return from a quiet, off-campus evening in Ginji-cho—chocolate, Kopiko, and an unexpectedly warm date with Yuuki—a heavily intoxicated Hazuki calls you late at night."
         );
     }
 

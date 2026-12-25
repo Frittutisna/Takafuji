@@ -7674,7 +7674,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) {
         promptText = promptText.replace(
             "Late at night, a heavily intoxicated Hazuki calls you.",
-            "Not long after you return from a quiet, off-campus evening in Ginji-cho—coffee, chocolate, and an unexpectedly warm date with Yuuki—a heavily intoxicated Hazuki calls you late at night."
+            "Not long after you return from a quiet, off-campus evening in Ginji-cho—chocolate, Kopiko, and an unexpectedly warm date with Yuuki—a heavily intoxicated Hazuki calls you late at night."
         );
     }
 
