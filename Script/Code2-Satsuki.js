@@ -2903,7 +2903,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1020,
         "fields": {
             "priority": 19,
-            "description": "The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Moheiji's affable PR reps and Yuuki's passionate club surrogates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, you need to coordinate your team to make sure your debate performance defines the coverage. How do you deploy your campaign surrogates?",
+            "description": "The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Moheiji's affable PR representatives and Yuuki's passionate club surrogates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, you need to coordinate your team to make sure your debate performance defines the coverage. How do you deploy your campaign surrogates?",
             "likelihood": 1.0
         }
     },
@@ -8062,7 +8062,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Moheiji's affable PR reps and Yuuki's passionate club surrogates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, you need to coordinate your team to make sure your debate performance defines the coverage. How do you deploy your campaign surrogates?"
+        "prompt": "The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Moheiji's affable PR representatives and Yuuki's passionate club surrogates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, you need to coordinate your team to make sure your debate performance defines the coverage. How do you deploy your campaign surrogates?"
     },
     "Q18-1-A-3-1": {
         "id": "Q18-1-A-3-1",
@@ -13601,8 +13601,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q19" && yuukiOut) {
         promptText = promptText.replace(
-            "Moheiji's affable PR reps and Yuuki's passionate club surrogates are already working the reporters",
-            "Moheiji's affable PR reps are already working the reporters"
+            "Moheiji's affable PR representatives and Yuuki's passionate club surrogates are already working the reporters",
+            "Moheiji's affable PR representatives are already working the reporters"
         );
     }
 

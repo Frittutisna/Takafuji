@@ -3056,7 +3056,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1037,
         "fields": {
             "priority": 36,
-            "description": "The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy advisors and Moheiji's affable PR reps are already working the reporters to shape tomorrow's headlines. You need to deploy your own team to make sure your performance gets fair play. How do you coordinate your surrogates?",
+            "description": "The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy advisors and Moheiji's affable PR representatives are already working the reporters to shape tomorrow's headlines. You need to deploy your own team to make sure your performance gets fair play. How do you coordinate your surrogates?",
             "likelihood": 1.0
         }
     },
@@ -3083,7 +3083,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1040,
         "fields": {
             "priority": 39,
-            "description": "On the eve of Election Day, an emergency summons arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. They allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. If you fail to clear your books before tomorrow morning, your campaign will be suspended and your name removed from the ballot. How do you survive this administrative ambush?",
+            "description": "On the eve of Election Day, an emergency summon arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. They allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. If you fail to clear your books before tomorrow morning, your campaign will be suspended and your name removed from the ballot. How do you survive this administrative ambush?",
             "likelihood": 1.0
         }
     }
@@ -3842,7 +3842,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10084,
         "fields": {
             "question": 1029,
-            "description": "End Treasury freezes with a participatory budgeting council where club reps vote directly on surplus funds",
+            "description": "End Treasury freezes with a participatory budgeting council where club representatives vote directly on surplus funds",
             "_takafujiChoiceIndex": 2
         }
     },
@@ -10701,7 +10701,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "End Treasury freezes with a participatory budgeting council where club reps vote directly on surplus funds",
+                "text": "End Treasury freezes with a participatory budgeting council where club representatives vote directly on surplus funds",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12433,7 +12433,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy advisors and Moheiji's affable PR reps are already working the reporters to shape tomorrow's headlines. You need to deploy your own team to make sure your performance gets fair play. How do you coordinate your surrogates?"
+        "prompt": "The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy advisors and Moheiji's affable PR representatives are already working the reporters to shape tomorrow's headlines. You need to deploy your own team to make sure your performance gets fair play. How do you coordinate your surrogates?"
     },
     "Q36ABCD": {
         "id": "Q36ABCD",
@@ -13268,7 +13268,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "On the eve of Election Day, an emergency summons arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. They allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. If you fail to clear your books before tomorrow morning, your campaign will be suspended and your name removed from the ballot. How do you survive this administrative ambush?"
+        "prompt": "On the eve of Election Day, an emergency summon arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. They allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. If you fail to clear your books before tomorrow morning, your campaign will be suspended and your name removed from the ballot. How do you survive this administrative ambush?"
     },
     "Q38E": {
         "id": "Q38E",

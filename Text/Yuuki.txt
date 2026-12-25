@@ -791,7 +791,7 @@ As an Independent running to save student organizations, how will you handle clu
 The guarantee fires up the room and gives your polling a solid boost.
 Still, Satsuki immediately starts jotting notes to tear your math apart, and winging such an expensive pledge makes you look a bit reckless)
 {Poise -= 1, Poll += 2, Clubs -= 4, Econ -= 3, Satsuki -= 1}
-[ ] End Treasury freezes with a participatory budgeting council where club reps vote directly on surplus funds
+[ ] End Treasury freezes with a participatory budgeting council where club representatives vote directly on surplus funds
 (You pitch a democratic overhaul that gives student clubs a real voice in allocating surplus budgets.
 The idea lands cleanly with independent-minded voters tired of top-down Treasury decisions.
 Traditionalists grumble about extra committee work, yet the pitch reinforces your reformist appeal and nudges your polling up)
@@ -1104,7 +1104,7 @@ the moderator cuts your mic to issue a sharp warning, and the hall murmurs in di
 {Poll -= 4, Poise -= 2, Gov -= 3, Optics -= 2, Satsuki -= 3}
 
 Q35. [Debate] The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room.
-Satsuki's policy advisors and Moheiji's affable PR reps are already working the reporters to shape tomorrow's headlines.
+Satsuki's policy advisors and Moheiji's affable PR representatives are already working the reporters to shape tomorrow's headlines.
 You need to deploy your own team to make sure your performance gets fair play.
 How do you coordinate your surrogates?
 [Still a member] Send Chisato in to highlight our outsider energy and contrast it with Satsuki's stiff delivery
@@ -1247,7 +1247,7 @@ He keeps his voice light, yet within hours General Affairs pulls every single pe
 Standing up to him dents Moheiji's numbers, though it leaves your budget at zero and your battered team scrambling 24 hours before the vote)
 {MoheijiPoll -= 3, Gov -= 4, CRC -= 5, Budget = 0}
 
-Q38ABCD. [Crisis] On the eve of Election Day, an emergency summons arrives from the Election Committee.
+Q38ABCD. [Crisis] On the eve of Election Day, an emergency summon arrives from the Election Committee.
 General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility.
 They allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger.
 If you fail to clear your books before tomorrow morning, your campaign will be suspended and your name removed from the ballot.

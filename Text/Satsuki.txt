@@ -486,7 +486,7 @@ It highlights the friction inside your own team and makes you look dismissive, c
 {Optics += 3, Poise -= 2, Poll -= 4, Staff -= 2}
 
 Q19. [Debate] The debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room.
-Moheiji's affable PR reps and Yuuki's passionate club surrogates are already working the reporters to shape tomorrow's headlines.
+Moheiji's affable PR representatives and Yuuki's passionate club surrogates are already working the reporters to shape tomorrow's headlines.
 As the Head Treasurer and front-runner, you need to coordinate your team to make sure your debate performance defines the coverage.
 How do you deploy your campaign surrogates?
 [ ] Send senior Treasury advisors to press our fiscal figures and highlight the holes in Moheiji's budget math

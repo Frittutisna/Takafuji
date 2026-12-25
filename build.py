@@ -6694,8 +6694,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q19" && yuukiOut) {
         promptText = promptText.replace(
-            "Moheiji's affable PR reps and Yuuki's passionate club surrogates are already working the reporters",
-            "Moheiji's affable PR reps are already working the reporters"
+            "Moheiji's affable PR representatives and Yuuki's passionate club surrogates are already working the reporters",
+            "Moheiji's affable PR representatives are already working the reporters"
         );
     }
 
