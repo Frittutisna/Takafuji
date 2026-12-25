@@ -15135,15 +15135,14 @@ img#running_mate_pic {
 }
 
 #state_info .tooltip, #state_result_data_summary .tooltip {
-    display         : inline                                                !important;
-    background      : transparent                                           !important;
-    border          : none                                                  !important;
-    border-bottom   : 1.5px dotted var(--tk-map-tooltip-underline, #8ad8d8) !important;
-    color           : #ffffff                                               !important;
-    font-weight     : 600                                                   !important;
-    cursor          : help                                                  !important;
-    padding         : 0                                                     !important;
-    text-decoration : none                                                  !important;
+    display         : inline        !important;
+    background      : transparent   !important;
+    border          : none          !important;
+    color           : #ffffff       !important;
+    font-weight     : 700           !important;
+    cursor          : default       !important;
+    padding         : 0             !important;
+    text-decoration : none          !important;
 }
 
 #state_info .tooltip .tooltiptext, #state_result_data_summary .tooltip .tooltiptext {display: none !important}
@@ -15892,7 +15891,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         document.addEventListener("mouseover", function (ev) {
-            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip") : null;
 
             if (!target) {
                 if (activeTooltipTarget) hideTooltip();
@@ -15910,14 +15909,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 return;
             }
 
-            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip, .tooltip") : null;
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip") : null;
             if (!target) hideTooltip();
         }, {passive: true});
 
         document.addEventListener("mouseout", function (ev) {
             if (!activeTooltipTarget) return;
 
-            const next = ev.relatedTarget && ev.relatedTarget.closest ? ev.relatedTarget.closest(".mytooltip, .tooltip") : null;
+            const next = ev.relatedTarget && ev.relatedTarget.closest ? ev.relatedTarget.closest(".mytooltip") : null;
             if (!next) hideTooltip();
         });
 
@@ -16855,7 +16854,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             box.querySelectorAll("p, li").forEach(function (el) {
                 const txt = (el.textContent || "").trim();
 
-                if (/^(Electoral Votes|Popular Votes)\s*:/i.test(txt) || hideMapHintRe.test(txt)) {
+                if (/^(Electoral Votes|Popular Votes|Delegates)\s*:/i.test(txt) || hideMapHintRe.test(txt)) {
                     if (el.style.display !== "none") el.style.display = "none";
                     el.classList.remove("takafuji-keep");
                 } else {
@@ -16911,8 +16910,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
         headers.forEach(function (th, idx) {
             const txt = (th.textContent || "").trim();
 
-            if      (/electoral\s*vote|^ev$/i.test(txt))    hideCols.push(idx);
-            else if (omitPercent && /%|percent/i.test(txt)) hideCols.push(idx);
+            if      (/electoral\s*vote|^ev$|^delegates?$/i.test(txt))   hideCols.push(idx);
+            else if (omitPercent && /%|percent/i.test(txt))             hideCols.push(idx);
+
             else if (/^Popular\s+Votes?$/i.test(txt)) {
                 if (txt !== "Popular Vote") th.textContent = "Popular Vote";
                 pvColIdx = idx;
@@ -18175,7 +18175,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             const qCount = Number((ct.global_parameter_json && ct.global_parameter_json[0] && ct.global_parameter_json[0].fields && ct.global_parameter_json[0].fields.question_count) || 0);
-            if (ct.question_number < qCount - 1 && typeof window.mapCache === "function") setTimeout(function () {window.mapCache(false)}, 0);
 
             if (ct.corQuestion) ct.corQuestion = false;
             else                ct.question_number++;
@@ -18228,7 +18227,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                     const visitMap = window.rFunc(t, 1);
                     $("#map_container").usmap(visitMap);
-                } else if (typeof window.questionHTML === "function") window.questionHTML(t);
+                } else {
+                    if (ct.question_number < qCount - 1 && typeof window.mapCache === "function")   setTimeout(function () {window.mapCache(false)}, 0);
+                    if (typeof window.questionHTML === "function")                                  window.questionHTML(t);
+                }
             }
 
             const imp = $("#importfile")[0];
@@ -18245,29 +18247,21 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const DISABLED_CMDS = new Set(["ignore", "unignore", "autovisit", "answerscript"]);
 
         const INIT_LOGS = [
-            {msg: "\tglobal [candidate ;] <modifier> - Add a global modifier for a candidate (defaults to player). Examples:", color: "#aaa"},
-            {msg: "\t\tglobal Shinonome Satsuki; 0.05 \t# Boost Shinonome Satsuki globally by 0.05", color: "#aaa"},
-            {msg: "\t\tglobal -0.01 \t# Boost player candidate globally by -0.01", color: "#aaa"},
-            {msg: "\tprecinct [candidate ;] <precinct> ; <modifier> - Add a precinct modifier (defaults to player). Examples:", color: "#aaa"},
-            {msg: "\t\tprecinct Satsuki; TR; 0.02 \t# Boost Shinonome Satsuki in Treasury HQ by 0.02", color: "#aaa"},
-            {msg: "\t\tprecinct Main Hall; 0.02 \t# Boost player candidate in Main Hall by 0.02", color: "#aaa"},
-            {msg: "\toptrng [on|off] - Toggle optimal RNG rolls for player", color: "#aaa"},
-            {msg: "\tanswerhints [on|off] - Turns color-coded answer hints on or off", color: "#aaa"},
-            {msg: "\tsortanswers [on|off] - Automatically sort answers best-to-worst", color: "#aaa"},
-            {msg: "\treset - Reset all cheated effects and parameters to normal", color: "#aaa"}
+            "global Oojima Yuuki; 0.05 # Boosts Yuuki globally by 0.05",
+            "precinct Satsuki; TR; 0.02 # Boosts Satsuki in the Treasury HQ by 0.02",
+            "optrng on # Toggles optimal RNG rolls",
+            "answerhints on # Toggles color-coded answer hints",
+            "sortanswers on # Sorts answers from best to worst",
+            "reset # Resets all cheats"
         ];
 
         function appendTerminalLine(bodyEl, msg, color) {
             if (!bodyEl) return;
 
-            const indentMatch       = String(msg).match(/^\t*/);
-            const indent            = indentMatch ? indentMatch[0].length : 0;
-            const clean             = String(msg).replace(/^\t+/, "");
             const line              = document.createElement("div");
-            line.textContent        = clean;
+            line.textContent        = String(msg);
             line.style.color        = color || "#fff";
             line.style.whiteSpace   = "pre-wrap";
-            line.style.marginLeft   = (indent * 24) + "px";
 
             bodyEl.appendChild(line);
             bodyEl.scrollTop = bodyEl.scrollHeight;
@@ -18340,7 +18334,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const txt   = node.textContent || "";
             let next  = txt;
 
-            if (/^>\s*state\b/i.test(next))                             next = next.replace(/^>\s*state\b/i, "> precinct");
+            if (/^(?:>|▶)\s*state\b/i.test(next))                       next = next.replace(/^(>|▶)\s*state\b/i, "$1 precinct");
             if (/Added state modifier of/i.test(next))                  next = next.replace(/Added state modifier of/i, "Added precinct modifier of");
             if (/unresolved candidate\/state\/modifier/i.test(next))    next = next.replace(/unresolved candidate\/state\/modifier\. Example: state MI; 0\.02/i, "unresolved candidate/precinct/modifier. Example: precinct TR; 0.02");
 
@@ -18357,8 +18351,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const submitBtn = container.querySelector(".submit-button");
 
             if (bodyEl) {
-                bodyEl.innerHTML = "";
-                INIT_LOGS.forEach(function (item) {appendTerminalLine(bodyEl, item.msg, item.color)});
+                bodyEl.dataset.takafujiTextPatched  = "1";
+                bodyEl.innerHTML                    = "";
+
+                INIT_LOGS.forEach(function (text) {appendTerminalLine(bodyEl, text, "#aaa")});
 
                 const bodyObs = new MutationObserver(function (muts) {muts.forEach(function (m) {m.addedNodes.forEach(function (n) {rewriteTerminalLine(n)})})});
                 bodyObs.observe(bodyEl, {childList: true});

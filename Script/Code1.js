@@ -2624,13 +2624,11 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
             const helpLines = [
                 "global Oojima Yuuki; 0.05 # Boosts Yuuki globally by 0.05",
-                "state Satsuki; TR; 0.02 # Boosts Satsuki in the Treasury HQ by 0.02",
-                "optrng on # Toggles the optimal RNG rolls",
-                "answerhints on # Toggles the color-coded answer hints",
-                "ignore GA # Ignores the General Affairs HQ from answer calculations",
-                "autovisit LB # Automatically visits the Library",
-                "sortanswers on # Sorts the answers from best to worst",
-                "reset # Resets all cheats and parameters back to normal",
+                "precinct Satsuki; TR; 0.02 # Boosts Satsuki in the Treasury HQ by 0.02",
+                "optrng on # Toggles optimal RNG rolls",
+                "answerhints on # Toggles color-coded answer hints",
+                "sortanswers on # Sorts answers from best to worst",
+                "reset # Resets all cheats",
             ];
 
             body.innerHTML = "";
