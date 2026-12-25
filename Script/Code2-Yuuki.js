@@ -4,6 +4,9 @@ campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W
 campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Logo-Yuuki.png";
 campaignTrail_temp.candidate_last_name     = "Yuuki";
 campaignTrail_temp.running_mate_last_name  = "CRC";
+campaignTrail_temp.ElectionPopup           = "Polls have closed across Takafuji Academy. Precinct returns are coming in now as Asougi's decision desk begins tabulating the vote for Student Council President.";
+campaignTrail_temp.WinPopup                = "Asougi has called the race—you are the next Student Council President of Takafuji Academy! Cheers erupt across the CRC room as your underdog campaign officially topples the Big Three.";
+campaignTrail_temp.LosePopup               = "Asougi has called the election against you. A quiet hush settles over the CRC room as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight.";
 
 const TAKAFUJI_THEME = {
     "color_hex": "#d4882a",
@@ -17296,6 +17299,194 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return typeof takafujiState !== "undefined" && Boolean(takafujiState && takafujiState.primaryActive);
     }
 
+    function computeTakafujiCallState(ct, isPrimary, reportPct) {
+        const finalVotesByCand      = {};
+        const countedVotesByCand    = {};
+        let finalTotalV             = 0;
+        let countedTotalV           = 0;
+
+        if (ct && Array.isArray(ct.final_state_results) && ct.final_state_results.length) {
+            ct.final_state_results.forEach(function (st) {
+                if (!Array.isArray(st.result)) return;
+
+                st.result.forEach(function (r) {
+                    const pk    = Number(r.candidate);
+                    const v     = Number(r.votes) || 0;
+
+                    finalVotesByCand[pk]    =   (finalVotesByCand[pk] || 0) + v;
+                    finalTotalV             +=  v;
+                });
+            });
+        }
+
+        if (finalTotalV <= 0) finalTotalV = 6000;
+        const overall = (ct && Array.isArray(ct.final_overall_results)) ? ct.final_overall_results : [];
+
+        overall.forEach(function (r) {
+            const pk    = Number(r.candidate);
+            const v     = Math.round(Number(r.popular_votes) || 0);
+
+            countedVotesByCand[pk]  =   v;
+            countedTotalV           +=  v;
+        });
+
+        const remainingV        = Math.max(0, finalTotalV - countedTotalV);
+        const finalShareByCand  = {};
+        const allPks            = new Set();
+
+        Object.keys(finalVotesByCand)   .forEach(function (k)   {allPks.add(Number(k))});
+        Object.keys(countedVotesByCand) .forEach(function (k)   {allPks.add(Number(k))});
+        allPks                          .forEach(function (pk)  {finalShareByCand[pk] = ((finalVotesByCand[pk] || 0) / finalTotalV) * 100});
+
+        const nukedMap = (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) ? takafujiState.nuked : {};
+
+        const realFinalSorted = Array.from(allPks).filter(function (pk) {
+            return pk !== 1005 && !nukedMap[pk] && ((finalVotesByCand[pk] || 0) > 0 || (countedVotesByCand[pk] || 0) > 0);
+        }).map(function (pk) {
+            return {
+                pk              : pk,
+                finalVotes      : finalVotesByCand      [pk] || 0,
+                finalShare      : finalShareByCand      [pk] || 0,
+                countedVotes    : countedVotesByCand    [pk] || 0
+            };
+        }).sort(function (a, b) {return b.finalVotes - a.finalVotes || a.pk - b.pk});
+
+        const finalWinner       = realFinalSorted[0]            || null;
+        const finalRunnerUp     = realFinalSorted[1]            || null;
+        const playerPk          = Number(ct && ct.candidate_id) || 1001;
+        const passTarget        = finalTotalV * 0.10;
+        const majorityTarget    = finalTotalV / 2;
+
+        const state = {
+            finalTotalV         : finalTotalV,
+            countedTotalV       : countedTotalV,
+            remainingV          : remainingV,
+            finalVotesByCand    : finalVotesByCand,
+            finalShareByCand    : finalShareByCand,
+            countedVotesByCand  : countedVotesByCand,
+            passTarget          : passTarget,
+            majorityTarget      : majorityTarget,
+            anyoneFinalMajority : false,
+            primaryWinPk        : null,
+            passedPks           : {},
+            eliminatedPks       : {},
+            primaryOutcome      : null,
+            winnerCalled        : false,
+            calledWinnerPk      : null
+        };
+
+        if (isPrimary) {
+            const finalMajorityCand     = realFinalSorted.find(function (c) {return c.finalShare > 50}) || null;
+            state.anyoneFinalMajority   = Boolean(finalMajorityCand);
+
+            if (finalMajorityCand) {
+                const marginOver50  = finalMajorityCand.finalShare - 50;
+                const reqPct        = marginOver50 >= 15 ? 0 : Math.round(94 * Math.pow(1 - Math.min(marginOver50, 15) / 15, 1.7));
+                const mathLock      = finalMajorityCand.countedVotes > majorityTarget || reportPct >= 100;
+                const visibleCheck  = reqPct === 0 || (finalMajorityCand.countedVotes > 0 && countedTotalV > 0 && (finalMajorityCand.countedVotes / countedTotalV) * 100 > 48);
+
+                if (mathLock || reqPct === 0 || (reportPct >= reqPct && visibleCheck)) {
+                    state.primaryWinPk = finalMajorityCand.pk;
+
+                    state.primaryOutcome = {
+                        type        : finalMajorityCand.pk === playerPk ? "win_majority" : "lose_majority",
+                        winnerPk    : finalMajorityCand.pk
+                    };
+                }
+            } else {
+                realFinalSorted.forEach(function (c) {
+                    if (c.finalShare >= 10) {
+                        const excess        = c.finalShare - 10;
+                        const reqPct        = c.finalShare >= 20 ? 0 : Math.round(95 * Math.pow(1 - Math.min(excess, 10) / 10, 1.8));
+                        const mathLock      = c.countedVotes >= passTarget || reportPct >= 100;
+                        const visibleCheck  = reqPct === 0 || (c.countedVotes > 0 && countedTotalV > 0 && (c.countedVotes / countedTotalV) * 100 >= 9.5);
+
+                        if (mathLock || reqPct === 0 || (reportPct >= reqPct && visibleCheck)) state.passedPks[c.pk] = true;
+                    } else {
+                        const deficit       = 10 - c.finalShare;
+                        const reqPct        = Math.max(15, Math.round(95 * Math.pow(1 - Math.min(deficit, 10) / 10, 1.5)));
+                        const mathElim      = (c.countedVotes + remainingV < passTarget) || reportPct >= 100;
+                        const visibleCheck  = countedTotalV > 0 && (c.countedVotes / countedTotalV) * 100 < 10.5;
+
+                        if (mathElim || (reportPct >= reqPct && visibleCheck)) state.eliminatedPks[c.pk] = true;
+                    }
+                });
+
+                const bigTwoBroken = (finalShareByCand[1002] || 0) < 10 || (finalShareByCand[1003] || 0) < 10;
+
+                if      (state.eliminatedPks[1002] || state.eliminatedPks[1003])    state.primaryOutcome = {type: "broken",         winnerPk: null};
+                else if (!bigTwoBroken && state.passedPks[playerPk])                state.primaryOutcome = {type: "pass",           winnerPk: playerPk};
+                else if (state.eliminatedPks[playerPk])                             state.primaryOutcome = {type: "lose_threshold", winnerPk: null};
+            }
+        } else if (finalWinner) {
+            const finalMarginPct    = finalRunnerUp ? (finalWinner.finalShare - finalRunnerUp.finalShare) : finalWinner.finalShare;
+            const mathLock          = finalWinner.countedVotes > majorityTarget || (finalRunnerUp && (finalWinner.countedVotes - finalRunnerUp.countedVotes) > remainingV) || reportPct >= 100;
+            const reqPct            = finalMarginPct >= 20 ? 0 : Math.round(96 * Math.pow(1 - Math.min(finalMarginPct, 20) / 20, 1.75));
+            const isLeadingNow      = !finalRunnerUp || finalWinner.countedVotes > finalRunnerUp.countedVotes;
+
+            if (mathLock || reqPct === 0 || (reportPct >= reqPct && isLeadingNow && finalWinner.countedVotes > 0)) {
+                state.winnerCalled      = true;
+                state.calledWinnerPk    = finalWinner.pk;
+            }
+        }
+
+        return state;
+    }
+
+    function getTakafujiCandidateName(ct, pk) {
+        const cand = ((ct && ct.candidate_json) || []).find(function (c) {return c && Number(c.pk) === Number(pk)});
+        if (!cand || !cand.fields) return "your opponent";
+
+        return ((cand.fields.first_name || "") + " " + (cand.fields.last_name || "")).trim() || cand.fields.last_name || "your opponent";
+    }
+
+    function buildTakafujiOutcomeMessage(ct, isPrimary, callState) {
+        const playerPk = Number(ct && ct.candidate_id) || 1001;
+
+        if (isPrimary && callState && callState.primaryOutcome) {
+            const out = callState.primaryOutcome;
+
+            if (out.type === "pass") {
+                return "Asougi projects that you have cleared the 10% threshold and advanced to the Runoff! The cramped CRC room erupts in cheers—you've just become the first Independent to survive the Takafuji Primary since 2003.";
+            }
+
+            if (out.type === "win_majority") {
+                return "Asougi has called an outright Primary majority in your favor—over half the student body has backed your ticket on the first ballot! No Runoff will even be needed, and the CRC room is in total disbelief.";
+            }
+
+            if (out.type === "lose_majority") {
+                const winName = getTakafujiCandidateName(ct, out.winnerPk);
+                return "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. Inside the CRC room, your team watches in stunned silence as the Runoff is called off.";
+            }
+
+            if (out.type === "broken") {
+                return "Asougi's decision desk is scrambling in disbelief—with a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. Nobody in the CRC room quite knows what happens next.";
+            }
+
+            return "Asougi projects that your campaign will fall short of the 10% Primary threshold. A heavy quiet settles over the CRC room as the broadcast shifts its focus to the Runoff contenders.";
+        }
+
+        const calledPk  = callState && callState.calledWinnerPk;
+        const winName   = calledPk ? getTakafujiCandidateName(ct, calledPk) : "your opponent";
+        const playerWon = Boolean(calledPk && Number(calledPk) === playerPk);
+
+        if (playerPk === 1001) {
+            return playerWon
+                ? "Asougi has called the race—you are the next Student Council President of Takafuji Academy! Cheers erupt across the CRC room as your underdog campaign officially topples the Big Three."
+                : "Asougi has called the election for " + winName + ". A quiet hush settles over the CRC room as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight.";
+        }
+
+        if (playerPk === 1002) {
+            return playerWon
+                ? "Asougi has called the election—you are the next Student Council President of Takafuji Academy. Inside Treasury HQ, your aides exhale in quiet relief as the returns confirm what your ledgers projected all along."
+                : "Asougi has called the election for " + winName + ". A stunned silence falls over Treasury HQ as your staff sets down their clipboards. Despite every projection and endorsement, the student body has chosen a different direction.";
+        }
+
+        return playerWon
+            ? "Asougi has called the race—you are the next Student Council President of Takafuji Academy! The campus broadcast flashes your name across the banner as your supporters erupt in celebration."
+            : "Asougi has called the election for " + winName + ". Your campaign HQ falls quiet as the remaining precincts slip out of reach.";
+    }
+
     function syncElectionNightBroadcast() {
         const finalBtn  = document.getElementById("final_result_button");
         const mainArea  = document.getElementById("main_content_area");
@@ -17402,37 +17593,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         rowsData.sort(function (a, b) {return b.votes - a.votes || a.pk - b.pk});
 
-        const winTarget         = (ct.election_json && ct.election_json[0] && ct.election_json[0].fields && ct.election_json[0].fields.winning_electoral_vote_number) || 3001;
         const leader            = rowsData[0] || null;
         const runnerUp          = rowsData[1] || null;
         const maxVotes          = (leader && leader.votes > 0) ? leader.votes : 0;
-        const winnerCalled      = Boolean(leader && (leader.votes >= winTarget || (reportPct >= 100 && leader.votes > 0)));
-        const finalVotesByCand  = {};
-        let finalTotalV         = 0;
-
-        if (Array.isArray(ct.final_state_results) && ct.final_state_results.length) {
-            ct.final_state_results.forEach(function (st) {
-                if (!Array.isArray(st.result)) return;
-
-                st.result.forEach(function (r) {
-                    const pk    = Number(r.candidate);
-                    const v     = Number(r.votes) || 0;
-
-                    finalVotesByCand[pk]    =   (finalVotesByCand[pk] || 0) + v;
-                    finalTotalV             +=  v;
-                });
-            });
-        }
-
-        if (finalTotalV <= 0) finalTotalV = 6000;
-
-        const finalShareByCand = {};
-        Object.keys(finalVotesByCand).forEach(function (k) {finalShareByCand[Number(k)] = (finalVotesByCand[Number(k)] / finalTotalV) * 100});
-
-        const anyoneFinalMajority   = Object.keys(finalShareByCand).some(function (k) {return Number(k) !== 1005 && finalShareByCand[Number(k)] > 50});
-        const bigTwoImmediatePass   = isPrimary && !anyoneFinalMajority && (finalShareByCand[1002] || 0) > 20 && (finalShareByCand[1003] || 0) > 20;
-        const passTarget            = finalTotalV * 0.10;
-        const majorityTarget        = finalTotalV / 2;
+        const callState         = computeTakafujiCallState(ct, isPrimary, reportPct);
+        const winnerCalled      = callState.winnerCalled;
+        const calledWinnerRow   = callState.calledWinnerPk ? (rowsData.find(function (d) {return d.pk === callState.calledWinnerPk}) || leader) : null;
 
         rowsData.forEach(function (d, idx) {
             let row = rowsWrap.querySelector('.tk-tv-row[data-cand-pk="' + d.pk + '"]');
@@ -17488,9 +17654,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             if (stampEl) {
                 if (isPrimary) {
-                    const isRealCand    = d.pk !== 1005;
-                    const primaryWin    = isRealCand && (d.votes > majorityTarget || (reportPct >= 100 && d.share > 50));
-                    const primaryPass   = !anyoneFinalMajority && isRealCand && ((bigTwoImmediatePass && (d.pk === 1002 || d.pk === 1003)) || d.votes >= passTarget || (reportPct >= 100 && d.share >= 10)) && !primaryWin;
+                    const primaryWin    = Boolean(callState.primaryWinPk && d.pk === callState.primaryWinPk);
+                    const primaryPass   = !callState.anyoneFinalMajority && Boolean(callState.passedPks[d.pk]) && !primaryWin;
 
                     if (primaryWin) {
                         if (stampEl.textContent !== "Win") stampEl.textContent = "Win";
@@ -17501,7 +17666,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     } else stampEl.classList.remove("is-called");
                 } else {
                     if (stampEl.textContent !== "Win") stampEl.textContent = "Win";
-                    stampEl.classList.toggle("is-called", idx === 0 && winnerCalled);
+                    stampEl.classList.toggle("is-called", Boolean(winnerCalled && callState.calledWinnerPk === d.pk));
                 }
             }
         });
@@ -17552,8 +17717,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             if (isPrimary) {
-                const majorityWinner    = rowsData.find(function (d) {return d.pk !== 1005 && (d.votes > majorityTarget || (reportPct >= 100 && d.share > 50))});
-                const passedCands       = anyoneFinalMajority ? [] : rowsData.filter(function (d) {return d.pk !== 1005 && ((bigTwoImmediatePass && (d.pk === 1002 || d.pk === 1003)) || d.votes >= passTarget || (reportPct >= 100 && d.share >= 10))});
+                const majorityWinner    = callState.primaryWinPk        ? (rowsData.find(function (d) {return d.pk === callState.primaryWinPk}) || null) : null;
+                const passedCands       = callState.anyoneFinalMajority ? [] : rowsData.filter(function (d) {return Boolean(callState.passedPks[d.pk])});
 
                 if (majorityWinner) {
                     setTicker('<span>Asougi projects <strong>' + majorityWinner.name + '</strong> wins an outright Primary majority!</span><span>' + totalV.toLocaleString() + ' counted</span>');
@@ -17564,14 +17729,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         setTicker('<span>Primary complete—No candidate cleared the 10% threshold</span><span>' + totalV.toLocaleString() + ' counted</span>');
                     }
                 } else if (passedCands.length) {
-                    setTicker('<span>Passed 10%: <strong>' + passedCands.map(function (c) {return c.name}).join(", ") + '</strong>—hover any precinct for returns</span><span>' + totalV.toLocaleString() + ' counted</span>');
+                    setTicker('<span>Projected to advance: <strong>' + passedCands.map(function (c) {return c.name}).join(", ") + '</strong>—hover any precinct for returns</span><span>' + totalV.toLocaleString() + ' counted</span>');
                 } else if (leader && leader.votes > 0) {
                     setTicker('<span>Primary returns coming in—10% required to advance; hover any precinct for returns</span><span>' + totalV.toLocaleString() + ' counted</span>');
                 } else {
                     setTicker('<span>Primary polls close across Takafuji Academy at 6PM JST—10% required to advance</span><span>0 counted</span>');
                 }
-            } else if (winnerCalled && leader) {
-                setTicker('<span>Asougi projects <strong>' + leader.name + '</strong> as the next Takafuji Student Council President</span><span>' + totalV.toLocaleString() + ' counted</span>');
+            } else if (winnerCalled && calledWinnerRow) {
+                setTicker('<span>Asougi projects <strong>' + calledWinnerRow.name + '</strong> as the next Takafuji Student Council President</span><span>' + totalV.toLocaleString() + ' counted</span>');
             } else if (leader && leader.votes > 0) {
                 const margin = runnerUp ? (leader.votes - runnerUp.votes).toLocaleString() : leader.votes.toLocaleString();
                 setTicker('<span>' + leader.name + ' leads by ' + margin + ' votes; hover any precinct for detailed returns</span><span>' + totalV.toLocaleString() + ' counted</span>');
@@ -17771,6 +17936,45 @@ table.takafuji-styled-table .takafuji-table-swatch {
             };
         };
 
+        window.showOutcomePopup = function (election, results, customMessage) {
+            const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+            if (!ct || typeof $ === "undefined") return;
+
+            const electionObj   = ((ct.election_json || []).find(function (x) {return String(x.pk) === String(election || ct.election_id)}) || {}).fields || {};
+            const isPrimary     = isPrimaryElectionNight();
+            let message         = customMessage;
+
+            if (!message) {
+                const topPk = (Array.isArray(results) && results[0]) ? Number(results[0].candidate) : null;
+
+                const callState = {
+                    winnerCalled    : true,
+                    calledWinnerPk  : topPk,
+                    primaryOutcome  : null
+                };
+
+                message = buildTakafujiOutcomeMessage(ct, isPrimary, callState);
+            }
+
+            $("#election_night_overlay, #election_night_window").remove();
+
+            $("#game_window").append(
+                '<div class="overlay" id="election_night_overlay"></div>' +
+                '<div class="overlay_window" id="election_night_window">' +
+                    '<div class="overlay_window_content" id="election_night_content">' +
+                        '<h3>Advisor Feedback</h3>' +
+                        '<img src="' + (electionObj.advisor_url || "") + '" width="208" height="128"/>' +
+                        '<p>' + message + '</p>' +
+                    '</div>' +
+                    '<div class="overlay_buttons" id="winner_buttons">' +
+                        '<button id="ok_button">Next</button>' +
+                        '<br>' +
+                        '<button id="overlay_result_button">Skip</button>' +
+                    '</div>' +
+                '</div>'
+            );
+        };
+
         window.electionNight = function (type, timestep, states) {
             const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
             if (!ct || typeof $ === "undefined") return;
@@ -17825,10 +18029,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     '<div class="overlay_window_content" id="election_night_content">' +
                         '<h3>Advisor Feedback</h3>' +
                         '<img src="' + (electionObj.advisor_url || "") + '" width="208" height="128"/>' +
-                        '<p>' + (isGeneral ? (ct.ElectionPopup || "") : 'Primary Night is here. You need 10% of the popular vote to make the Runoff') + '</p>' +
+                        '<p>' + (isGeneral ? (ct.ElectionPopup || "Polls have closed across Takafuji Academy. Precinct returns are coming in now as Asougi's decision desk begins tabulating the vote for Student Council President.") : "Primary polls have closed across Takafuji Academy. Returns are coming in now—you need at least 10% of the campus-wide popular vote to advance to the Runoff.") + '</p>' +
                     '</div>' +
                     '<div class="overlay_buttons" id="election_night_buttons">' +
-                        '<button id="ok_button">OK</button><br>' +
+                        '<button id="ok_button">Next</button><br>' +
                     '</div>' +
                 '</div>'
             );
@@ -17883,9 +18087,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 (f.result || []).forEach(function (r) {finalTotalV += (Number(r.votes) || 0)});
             });
 
-            const step      = 10;
-            const startTime = isFinite(minPollClose) ? Math.floor(minPollClose / step) * step : 0;
-            const tickMs    = 2000;
+            const step          = 10;
+            const startTime     = isFinite(minPollClose) ? Math.floor(minPollClose / step) * step : 0;
+            const tickMs        = 2000;
+            let outcomeShown    = false;
 
             syncElectionNightBroadcast();
 
@@ -17894,18 +18099,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                 window.results_timeout = setTimeout(function () {
                     (function loop(time) {
-                        let prevMax = 0;
-                        overallRes.forEach(function (f) {if (f.electoral_votes > prevMax) prevMax = f.electoral_votes});
-
                         const completedStates   = window.handleFinalResults(time);
                         const totalVotes        = overallRes.reduce(function (sum, f) {return sum + (Number(f.popular_votes) || 0)}, 0);
-                        let currentMax          = 0;
-
-                        overallRes.forEach(function (f) {if (f.electoral_votes > currentMax) currentMax = f.electoral_votes});
-
-                        const candList  = typeof window.generateCandidateList === "function" ? window.generateCandidateList(sortedCands, overallRes, ct.final_state_results, totalVotes, ignoreEVs) : "";
-                        let h           = finalTotalV > 0 ? Math.min(99, Math.round((totalVotes / finalTotalV) * 100)) : 0;
-                        const p         = window.mapResultColor(time);
+                        const isDone            = time >= 500 || completedStates >= activeStates.length;
+                        const candList          = typeof window.generateCandidateList === "function" ? window.generateCandidateList(sortedCands, overallRes, ct.final_state_results, totalVotes, ignoreEVs) : "";
+                        const h                 = isDone ? 100 : (finalTotalV > 0 ? Math.min(99, Math.round((totalVotes / finalTotalV) * 100)) : 0);
+                        const p                 = window.mapResultColor(time);
 
                         if (typeof window.updateUsMapStyles === "function") window.updateUsMapStyles(p);
                         else                                                $("#map_container").usmap(p);
@@ -17915,26 +18114,27 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                         syncElectionNightBroadcast();
 
-                        if (isGeneral && prevMax < winningEV && currentMax >= winningEV && typeof window.showOutcomePopup === "function") {
-                            window.showOutcomePopup(ct.election_id, overallRes);
+                        const callState         = computeTakafujiCallState(ct, !isGeneral, h);
+                        const shouldShowOutcome = !outcomeShown && (isGeneral ? callState.winnerCalled : Boolean(callState.primaryOutcome));
+
+                        if (shouldShowOutcome && typeof window.showOutcomePopup === "function") {
+                            outcomeShown    = true;
+                            const msg       = buildTakafujiOutcomeMessage(ct, !isGeneral, callState);
+
+                            window.showOutcomePopup(ct.election_id, overallRes, msg);
 
                             $("#ok_button").click(function () {
                                 removeElectionNightWindows();
-                                window.results_timeout = setTimeout(function () {loop(time + step)}, tickMs);
+                                if (!isDone) window.results_timeout = setTimeout(function () {loop(time + step)}, tickMs);
                             });
 
                             $("#overlay_result_button").click(function () {
                                 removeElectionNightWindows();
+
+                                if (!isGeneral && typeof window.takafujiFinalizePrimary === "function") window.takafujiFinalizePrimary();
                                 finalResListener();
                             });
-                        } else if (time >= 500 || completedStates >= activeStates.length) {
-                            h = 100;
-
-                            $("#overall_result > ul")   .html(candList);
-                            $("#overall_result > p")    .html(h + "% complete " + evsToWin);
-
-                            syncElectionNightBroadcast();
-                        } else window.results_timeout = setTimeout(function () {loop(time + step)}, tickMs);
+                        } else if (!isDone) window.results_timeout = setTimeout(function () {loop(time + step)}, tickMs);
                     })(startTime);
                 }, tickMs);
             });
@@ -19367,13 +19567,15 @@ function finalizeTakafujiPrimary() {
     syncCandidateEndingMessages();
 }
 
+if (typeof window !== "undefined") window.takafujiFinalizePrimary = finalizeTakafujiPrimary;
+
 if (typeof document !== "undefined") {
     if (typeof window !== "undefined" && window._takafujiPrimaryClickHandler) document.removeEventListener("click", window._takafujiPrimaryClickHandler, true);
 
     const primaryClickHandler = function (ev) {
         if (!takafujiState.primaryActive || takafujiState.primaryResolved) return;
 
-        const btn = ev.target && ev.target.closest ? ev.target.closest("#final_result_button") : null;
+        const btn = ev.target && ev.target.closest ? ev.target.closest("#final_result_button, #overlay_result_button") : null;
         if (btn) finalizeTakafujiPrimary();
     };
 
