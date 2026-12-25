@@ -3693,7 +3693,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10010,
             "candidate": 1002,
-            "answer_feedback": "You step forward, your steady gaze and crisp voice cutting straight through the commotion. Citing specific disciplinary codes and reminding them that club funding depends on conduct, you watch the bullies pale, mutter brief apologies, and scatter. As you help the girl gather her belongings, she introduces herself as Aomi Isara and offers a hesitant bow. Your swift intervention restores order and shows a fairer side of your leadership, though it highlights the quiet tension surrounding FinAid students"
+            "answer_feedback": "You step forward, your steady gaze and crisp voice cutting straight through the commotion. Reminding them that club funding depends on conduct, you watch the bullies pale, mutter brief apologies, and scatter. As you help the girl gather her belongings, she introduces herself as Aomi Isara and offers a hesitant bow. Your swift intervention restores order and shows a fairer side of your leadership, though it highlights the quiet tension surrounding FinAid students"
         }
     },
     {
@@ -5610,7 +5610,7 @@ tooltipList = [
     },
     {
         "searchString": "1994",
-        "explanationText": "The last election in which someone won an outright Primary majority. Hanyu Yuzuru doubled as Head Treasurer and an Olympic figure skater, taking home two gold medals in Lillehammer. His historic performance carried him to election stardom and 73% of the Primary vote."
+        "explanationText": "The last election in which someone won an outright Primary majority. Eto Batara doubled as Head Treasurer and an Olympic figure skater, taking home two gold medals in Lillehammer. His historic performance carried him to election stardom and 73% of the Primary vote."
     },
     {
         "searchString": "2003",
@@ -5948,7 +5948,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You step forward, your steady gaze and crisp voice cutting straight through the commotion. Citing specific disciplinary codes and reminding them that club funding depends on conduct, you watch the bullies pale, mutter brief apologies, and scatter. As you help the girl gather her belongings, she introduces herself as Aomi Isara and offers a hesitant bow. Your swift intervention restores order and shows a fairer side of your leadership, though it highlights the quiet tension surrounding FinAid students"
+                        "feedback": "You step forward, your steady gaze and crisp voice cutting straight through the commotion. Reminding them that club funding depends on conduct, you watch the bullies pale, mutter brief apologies, and scatter. As you help the girl gather her belongings, she introduces herself as Aomi Isara and offers a hesitant bow. Your swift intervention restores order and shows a fairer side of your leadership, though it highlights the quiet tension surrounding FinAid students"
                     }
                 ]
             },

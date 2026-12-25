@@ -7161,7 +7161,7 @@ tooltipList = [
     },
     {
         "searchString": "1994",
-        "explanationText": "The last election in which someone won an outright Primary majority. Hanyu Yuzuru doubled as Head Treasurer and an Olympic figure skater, taking home two gold medals in Lillehammer. His historic performance carried him to election stardom and 73% of the Primary vote."
+        "explanationText": "The last election in which someone won an outright Primary majority. Eto Batara doubled as Head Treasurer and an Olympic figure skater, taking home two gold medals in Lillehammer. His historic performance carried him to election stardom and 73% of the Primary vote."
     },
     {
         "searchString": "2003",

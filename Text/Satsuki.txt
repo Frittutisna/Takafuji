@@ -62,7 +62,7 @@ A group of Track Team students has cornered a quiet, timid girl, mocking her Fin
 Recognizing the situation as a clear violation of campus decorum and order, how do you intervene?
 [ ] Step in immediately and invoke Student Council bylaws to disperse the bullies on the spot
 (You step forward, your steady gaze and crisp voice cutting straight through the commotion.
-Citing specific disciplinary codes and reminding them that club funding depends on conduct, you watch the bullies pale, mutter brief apologies, and scatter.
+Reminding them that club funding depends on conduct, you watch the bullies pale, mutter brief apologies, and scatter.
 As you help the girl gather her belongings, she introduces herself as Aomi Isara and offers a hesitant bow.
 Your swift intervention restores order and shows a fairer side of your leadership, though it highlights the quiet tension surrounding FinAid students)
 {FinAid -= 1, Poise += 1, Gov += 1}
