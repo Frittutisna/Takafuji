@@ -18305,7 +18305,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         deltaEl.classList.remove("is-up", "is-down");
                         deltaEl.textContent = "";
                     }
-                }, 3000);
+                }, 1500);
             });
         }
 
