@@ -14504,7 +14504,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Veritas",
                 "handle": "@veritas_0x00",
-                "text": "give mouri two weeks and he'll be running someone by remote control from the Security basement",
+                "text": "give mouri two weeks and he'll be running someone by remote control from the security basement",
                 "avatar": ""
             },
             {
