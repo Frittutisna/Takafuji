@@ -9531,31 +9531,34 @@ img#running_mate_pic {
 }
 
 .tk-tv-delta {
+    position        : absolute;
+    inset           : 0;
     display         : none;
     align-items     : center;
-    font-size       : 10.5px;
+    justify-content : center;
+    font-size       : 11px;
     font-weight     : 700;
     line-height     : 1;
-    padding         : 2px 4px;
-    border-radius   : 3px;
     letter-spacing  : 0.2px;
-    flex            : 0 0 auto;
+    text-shadow     : 0 1px 2px rgba(0, 0, 0, 0.85);
+    pointer-events  : none;
     animation       : tkStampPop 0.25s ease-out forwards;
 }
 
 .tk-tv-delta.is-up {
-    display     : inline-flex;
+    display     : flex;
     color       : #4be38a;
-    background  : rgba(46, 204, 113, 0.18);
+    background  : rgba(16, 78, 42, 0.68);
 }
 
 .tk-tv-delta.is-down {
-    display     : inline-flex;
+    display     : flex;
     color       : #ff7675;
-    background  : rgba(231, 76, 60, 0.18);
+    background  : rgba(120, 26, 26, 0.68);
 }
 
 .tk-tv-avatar {
+    position        : relative;
     width           : 36px;
     height          : 36px;
     border-radius   : 5px;
@@ -10590,8 +10593,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
         height  : 32px !important;
     }
 
-    .tk-tv-pct      {font-size: 13.5px !important}
-    .tk-tv-votes    {font-size: 10.5px !important}
+    .tk-tv-delta    {font-size: 10px    !important}
+    .tk-tv-pct      {font-size: 13.5px  !important}
+    .tk-tv-votes    {font-size: 10.5px  !important}
 
     .tk-tv-ticker {
         display     : block         !important;
@@ -12648,15 +12652,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const initials = d.name.split(/\s+/).map(function (w) {return w[0] || ""}).join("").slice(0, 2).toUpperCase();
 
                 const avatarHtml = d.img
-                    ? '<div class="tk-tv-avatar" style="border-color:' + d.color + '"><img src="' + d.img   + '" alt=""></div>'
-                    : '<div class="tk-tv-avatar" style="border-color:' + d.color + ';background:' + d.color + '">' + initials + '</div>';
+                    ? '<div class="tk-tv-avatar" style="border-color:' + d.color + '"><img src="' + d.img   + '" alt=""><span class="tk-tv-delta"></span></div>'
+                    : '<div class="tk-tv-avatar" style="border-color:' + d.color + ';background:' + d.color + '">' + initials + '<span class="tk-tv-delta"></span></div>';
 
                 row.innerHTML =
                     avatarHtml +
                     '<div class="tk-tv-name-col">' +
                         '<div class="tk-tv-name-line">' +
                             '<span class="tk-tv-name"></span>' +
-                            '<span class="tk-tv-delta"></span>' +
                             '<span class="tk-tv-stamp">' + (isPrimary ? 'Pass' : 'Win') + '</span>' +
                         '</div>' +
                         '<span class="tk-tv-party"></span>' +
