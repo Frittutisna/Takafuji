@@ -8830,6 +8830,918 @@ const takafujiEndings = {
     }
 };
 
+const TAKAFUJI_MODE = "satsuki";
+
+const TAKAFUJI_SOCIAL_MEDIA = [
+    {
+        "id": 0,
+        "trigger": "0%",
+        "scope": "all",
+        "author": "Takafuji Commuter",
+        "handle": "@meijo_line_pain",
+        "text": "Meijo Line was packed like sardines again and everyone is playing Pokemon B&W on their DS. Meanwhile I'm just trying to stay awake before homeroom",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Picked Snivy and immediately regretted it against the first gym",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "Skill issue. Oshawott gang stays winning",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "I heard there was another \"personal injury accident\"?",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "trigger": "0%",
+        "scope": "all",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "BREAKING: Following Oosawa Yuina's resignation and probation, Security has confirmed it will NOT field an official candidate for #Takafuji2010",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 2,
+        "trigger": "0%",
+        "scope": "all",
+        "author": "Dokkei256",
+        "handle": "@dokkei256",
+        "text": "Preliminary #Takafuji2010 model: Satsuki +4.4%, Moheiji close 2nd. The Runoff has not been cleared by a non-Big Three ticket since Daiki Santoso in 2003",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 3,
+        "trigger": "0%",
+        "scope": "all",
+        "author": "Library Sleeper",
+        "handle": "@quiet_stack_4f",
+        "text": "Finally cooled down enough to walk from the Metro without melting. Can we like, not, with this heat?",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 4,
+        "trigger": "0%",
+        "scope": "satsuki",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "Head Treasurer Shinonome Satsuki has formally launched her presidential bid. Her manifesto promises strict ROI audits and potential dissolution for underperforming clubs #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Calling hobby clubs \"underperforming\" like we're a factory floor is insane",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "Technically, the audit metric is yen-per-active-member, not factory output",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Found the Treasury voter",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "Finally someone cleaning up the budget. Half those clubs just eat snacks on Council yen",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "EXCUSE YOU??!! Those Oojima Rolls are a pillar of campus culture!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "Bro your club literally got flagged for buying 3 boxes of \"pandan,\" whatever that is",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "THAT WAS OUT OF MY OWN POCKET!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "FinAid Student",
+                "handle": "@finaid_anon",
+                "text": "Funny how nobody ever audits the Track Team though",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 5,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "lmao ratiod by a finaid, pack it up @track_bench",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "trigger": "0%",
+        "scope": "satsuki",
+        "author": "KitsuNews",
+        "handle": "@kitsunews_tk",
+        "text": "EXCLUSIVE: Is the Ice Queen plotting to turn the AHW into a parking lot? Read our 12-page exposé—and try KitsuFocus® Exam Drops!",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 6,
+        "trigger": "Q07",
+        "scope": "yuuki",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "LATE FILING: Second-year Ooshima Yuuki of the Culinary Research Club has filed Primary paperwork to oppose Satsuki's Club Reform Plan. Yes, the snack club #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Who?",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "IT'S OO-JI-MA!! NOT OOSHIMA!! @asougi_news fix it right now",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "Noted, thank you for the passion, Oboro-san (Editor says we'll fix it in the print edition)",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "NOBODY READS THE PRINT EDITION FIX THE TWEET!!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Wait, the snack club guy is actually running against Satsuki? Respect the audacity honestly",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "He's not even clearing 1%, let alone 10. Free Primary booth strat",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "Bookmarking this tweet for Primary Night",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "trigger": "5%",
+        "scope": "all",
+        "author": "Kopiko Fiend",
+        "handle": "@kopiko_addict",
+        "text": "Takos is out of Kopiko AGAIN. Swear to god GA buys out the truck just to spite me",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 8,
+        "trigger": "8%",
+        "scope": "all",
+        "author": "Veritas",
+        "handle": "@veritas_0x00",
+        "text": "twitter rolled out the new two-pane web ui and half of campus is still getting the fail whale on school wifi. also whoever is torrenting halo reach in the dorms please cap your upload",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 9,
+        "trigger": "10%",
+        "scope": "all",
+        "author": "Ariake Mieru",
+        "handle": "@ariake_doujin",
+        "text": "Just finished the K-On movie and I am NOT okay. DO NOT talk to me tomorrow unless you brought tissues or election gossip",
+        "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Tenshi ni Fureta yo broke me. Literally staring at my ceiling right now",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Grown seniors crying in the hallway today, I saw it with my own eyes",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "trigger": "12%",
+        "scope": "all",
+        "author": "Canteen Regular",
+        "handle": "@canteen_curry",
+        "text": "Can the Ginji-cho arcade stop playing Heavy Rotation every friggin time?",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 11,
+        "trigger": "15%",
+        "scope": "yuuki",
+        "author": "Saga Reiji",
+        "handle": "@reiji_gk",
+        "text": "If Treasury guts the hobby clubs over \"ROI\" then half the AHW is dead by winter. GK is #WithYuuki—at least the guy knows what a clubroom is for #Takafuji2010",
+        "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Nobody is \"gutting\" active clubs. Submit clean activity logs and you keep your charter. It's basic accounting",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Oh sure, \"basic accounting\" where a 6-person hobby club has to match the gymnasium's headcount to survive",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "To clarify: the threshold is weighted by space usage, not raw headcount. Garage Kit Club is currently 17% below cutoff",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "YOU LITERALLY JUST PROVED MY POINT",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "Doujin Club stands with CRC and GK! Touch our tables and we riot!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Track Benchwarmer",
+                "handle": "@track_bench",
+                "text": "Please do, maybe you guys will finally get some cardio",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 5,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "SAY THAT TO OUR FACE YOU PRICK!!",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "trigger": "15%",
+        "scope": "satsuki",
+        "author": "Asahara Tomoki",
+        "handle": "@asahara_256",
+        "text": "Our model estimates that Satsuki's proposal would trim outlays over the baseline window, though transition costs and coalition pushback could partially offset savings",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "Can you say that again in English?",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "The sentence above is already in English",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "bruh",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "trigger": "Route=A",
+        "scope": "yuuki",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "SHOCK: The Oojima campaign has unveiled its \"Contract with Takafuji\"—remarkably polished for a snack club. Rumors of Security backing intensify #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "pdf metadata on that manifesto wasn't even scrubbed lol. interesting font choice, \"grassroots\" team",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "DM me that screenshot immediately",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "trigger": "18%",
+        "scope": "all",
+        "author": "Dorm 304",
+        "handle": "@dorm_304",
+        "text": "Heard cigarettes are getting more expensive. Faculty lounge is gonna be a warzone next month",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 15,
+        "trigger": "20%",
+        "scope": "all",
+        "author": "Shiohama Hidaka",
+        "handle": "@hidaka_asougi",
+        "text": "POLL: Why does Moheiji always look like that? Asking for a feature piece #Takafuji2010",
+        "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp",
+        "replies": []
+    },
+    {
+        "id": 16,
+        "trigger": "22%",
+        "scope": "all",
+        "author": "FinAid Student",
+        "handle": "@finaid_anon",
+        "text": "Track Team knocked my tray over in the canteen again and walked off laughing. Funny how nobody remembers their last trophy is from 1994",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 17,
+        "trigger": "25%",
+        "scope": "all",
+        "author": "Takafuji Commuter",
+        "handle": "@meijo_line_pain",
+        "text": "Saw someone trying to run Minecraft Alpha on the lab PC and the table literally melted. Not just the PC; the table too",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "sucks to be them. ours is running just fine",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "trigger": "28%",
+        "scope": "all",
+        "author": "Monkeys",
+        "handle": "@monkeys_crc",
+        "text": "THREE CANS OF FRENZY MAX AND WE CAN HEAR COLORS!! WHO NEEDS SLEEP WHEN YOU HAVE FLYER STAPLING AT 11PM!!",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Please stop vibrating",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "trigger": "32%",
+        "scope": "all",
+        "author": "Dorm 304",
+        "handle": "@dorm_304",
+        "text": "Somebody at the Main Hall just asked if the spinning top at the end of Inception fell over and started a 40-minute argument in the middle of the hallway",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "IT WOBBLED RIGHT BEFORE THE CUT. HE'S AWAKE",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "irrelevant. his wedding ring is the real totem, not the top. read the script",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "wait WHAT?! I need to rewatch the whole movie now!!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "The ambiguity is the structural point of the final frame. Arguing the physics is unproductive",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "trigger": "35%",
+        "scope": "yuuki",
+        "author": "Ariake Mieru",
+        "handle": "@ariake_doujin",
+        "text": "Primary booths are going up across the quad! Come to the CRC booth for Oojima Rolls and cosplay! #Takafuji2010 #WithYuuki",
+        "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp",
+        "replies": []
+    },
+    {
+        "id": 21,
+        "trigger": "35%",
+        "scope": "satsuki",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "Primary Day tomorrow with over 100 registered candidates. Satsuki and Moheiji remain heavy favorites to make the Runoff; all eyes on whether an Independent can crack 10% #Takafuji2010",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 22,
+        "trigger": "PrimaryPassed",
+        "scope": "yuuki",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "HISTORIC UPSET: Oojima Yuuki has cleared the 10% Primary threshold—the first Independent since 2003! The Big Three has a real fight on its hands #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "@track_bench HI REMEMBER WHEN YOU SAID HE WOULDN'T CLEAR 1%?!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "WE DID IT!! FREE OOJIMA ROLLS FOR EVERYONE IN THE QUAD!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Dokkei256",
+                "handle": "@dokkei256",
+                "text": "Arts and Hobbies Wing voters heavily swung Independent at numbers not seen since Daiki Santoso",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "trigger": "42%",
+        "scope": "all",
+        "author": "Ginji-cho Regular",
+        "handle": "@ginjicho_eats",
+        "text": "Grabbed cheap palm sugar and pandan rolls in Little Jakarta before catching the Meijo back. Why does Takos charge double for the exact same stuff?",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 24,
+        "trigger": "45%",
+        "scope": "all",
+        "author": "Library Sleeper",
+        "handle": "@quiet_stack_4f",
+        "text": "Making a wish that midterms get canceled and the vending machine stops eating my 100-yen coins",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 25,
+        "trigger": "48%",
+        "scope": "all",
+        "author": "Veritas",
+        "handle": "@veritas_0x00",
+        "text": "reminder that the 80% rule was written before half of ginji-cho's malls even existed. forcing clubs to buy overpriced supplies from takos is literally a captive monopoly #Takafuji2010 #WithYuuki",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Takos Regular",
+                "handle": "@takos_loyalist",
+                "text": "Without the 80% Rule Takos closes in six months, and good luck rushing to Ginji-cho between 4th and 5th period for lunch",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Ginji-cho Regular",
+                "handle": "@ginjicho_eats",
+                "text": "The Meijo Line takes 15 minutes?? And maybe Takos wouldn't go broke if a pack of flour wasn't marked up 45%",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Standardized vendor receipts are the ONLY reason Treasury can audit 90+ clubs without hiring 50 more auditors. Open bidding is an accounting nightmare",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 3,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "\"we can't figure out how to read a supermarket receipt in 2010\" is a wild self-own from Treasury ngl",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "My club spends half its yearly budget on resin and glue at Takos markup. Repeal the 80% Rule yesterday!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "Okay but if Takos closes where do I get my morning Kopiko?! Think about the collateral damage!",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "FinAid Student",
+                "handle": "@finaid_anon",
+                "text": "Some of us can barely afford Takos prices as it is. Lower costs help regular students way more than protecting one shop's margin",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 5,
+                "author": "Takos Regular",
+                "handle": "@takos_loyalist",
+                "text": "Talk to me when the closest convenience store is three stops away in the rain",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "trigger": "52%",
+        "scope": "all",
+        "author": "Canteen Regular",
+        "handle": "@canteen_curry",
+        "text": "WHEN IS GTR5 ACTUALLY COMING OUT??? At this rate that stupid monorail will be done before the game is",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 27,
+        "trigger": "55%",
+        "scope": "all",
+        "author": "Takafuji Commuter",
+        "handle": "@meijo_line_pain",
+        "text": "Everyone is glued to their phones watching GeGeGe no Nyobo. Should I watch it too?",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 28,
+        "trigger": "58%",
+        "scope": "all",
+        "author": "Shiohama Hidaka",
+        "handle": "@hidaka_asougi",
+        "text": "Town Hall coming up! Asougi, Dokkei256, and KitsuNews (ew) all have floor mics. Bring popcorns #Takafuji2010",
+        "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp",
+        "replies": []
+    },
+    {
+        "id": 29,
+        "trigger": "62%",
+        "scope": "all",
+        "author": "Asahara Tomoki",
+        "handle": "@asahara_256",
+        "text": "Town Hall recap: Fiscal questions received mostly rhetorical deflections. Full transcript and precinct-weighted issue scores imminently",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 30,
+        "trigger": "65%",
+        "scope": "all",
+        "author": "Kirsche Verstahl",
+        "handle": "@kirsche_kn",
+        "text": "My Town Hall question had the entire Main Hall gasping! Mainstream campus media like @asougi_news would NEVER dare ask the real questions~ #KitsuNews",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "They were gasping because you spent two minutes plugging exam tonics before asking the question",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "trigger": "Eighty>0",
+        "scope": "yuuki",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "TENSE: Oojima's pledge to repeal the 80% Rule has ignited fierce pushback from campus vendor loyalists at Takos—while drawing loud cheers from cash-strapped hobby clubs #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Takos Regular",
+                "handle": "@takos_loyalist",
+                "text": "Keep the 80% Rule! Don't kill campus businesses for cheap campaign applause!",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Competitive bidding isn't \"killing\" anyone, it's telling a monopoly to compete",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "trigger": "68%",
+        "scope": "all",
+        "author": "Kopiko Fiend",
+        "handle": "@kopiko_addict",
+        "text": "Metro Station turnstiles were pure chaos this morning. Stop shoving flyers and just let me buy bread in peace!",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 33,
+        "trigger": "72%",
+        "scope": "all",
+        "author": "Ariake Mieru",
+        "handle": "@ariake_doujin",
+        "text": "Fall season is stacked—Bakuman and Index II are already eating into my winter Comiket schedule. Send more Frenzy MAX",
+        "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp",
+        "replies": []
+    },
+    {
+        "id": 34,
+        "trigger": "Route=E",
+        "scope": "yuuki",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "SHOCKING: Following a bitter split with his own club, Oojima Yuuki has been spotted entering General Affairs HQ for closed-door talks with Tatsumi Moheiji #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Wait... the grassroots guy just teamed up with General Affairs?! What is happening?!",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "CALLED IT!! Top 10 campus betrayals of the decade~ #KitsuNews",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "trigger": "DateRevealed",
+        "scope": "satsuki",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "BOMBSHELL: Head Treasurer Shinonome Satsuki has publicly acknowledged a personal relationship with rival candidate Oojima Yuuki during the live Main Hall debate! #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "HUH?!?! MY SHIP IS CANON?!?! SCREAMING IN THE DORMS!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "Shut up",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Kirsche Verstahl",
+                "handle": "@kirsche_kn",
+                "text": "Forget the Club Reform Plan, this is the scoop of the century!!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Asahara Tomoki",
+                "handle": "@asahara_256",
+                "text": "Updating turnout variance model to account for... romance? I hate this job",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "trigger": "YuukiOut",
+        "scope": "satsuki",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "With Independent Oojima Yuuki out of the race, the Runoff narrows to a fierce head-to-head clash between Treasury's Shinonome Satsuki and General Affairs' Tatsumi Moheiji #Takafuji2010",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 37,
+        "trigger": "76%",
+        "scope": "all",
+        "author": "Shiohama Hidaka",
+        "handle": "@hidaka_asougi",
+        "text": "Annex Hall spin room after the final debate is an absolute zoo. Surrogates yelling over each other while cameras roll—this is why I live for election season #Takafuji2010",
+        "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp",
+        "replies": []
+    },
+    {
+        "id": 38,
+        "trigger": "82%",
+        "scope": "all",
+        "author": "Dorm 304",
+        "handle": "@dorm_304",
+        "text": "Did anyone else hear a huge bang near AHW last night? Security taped off the corridor before breakfast and nobody's saying a word",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "smelled like black powder in the stairwell. somebody crossed a serious line",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "trigger": "88%",
+        "scope": "all",
+        "author": "Dokkei256",
+        "handle": "@dokkei256",
+        "text": "Final Runoff model: Satsuki +2.1, Library turnout crucial #Takafuji2010",
+        "avatar": "",
+        "replies": []
+    },
+    {
+        "id": 40,
+        "trigger": "94%",
+        "scope": "all",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "Election Day tomorrow. Six thousand students, eighteen precincts—one Student Council President #Takafuji2010",
+        "avatar": "",
+        "replies": []
+    }
+];
+
 const TAKAFUJI_MUSIC_TRACKS = [
     {
         "id": "01",
@@ -9029,7 +9941,7 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     max-width           : 320px;
     background-color    : var(--tk-tooltip-bg, #122828);
     color               : var(--tk-tooltip-fg, #f4fafa);
-    text-align          : left;
+    text-align          : justify;
     font-family         : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
     font-weight         : normal;
     font-size           : 13px;
@@ -9066,6 +9978,7 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     display     : block;
     flex        : 1 1 auto;
     min-width   : 0;
+    text-align  : justify;
 }
 
 #takafuji_floating_tooltip.has-img .tk-tooltip-text {
@@ -9107,6 +10020,7 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     margin          : 0 0 8px 0                                 !important;
     padding         : 10px 16px                                 !important;
     box-sizing      : border-box                                !important;
+    text-align      : justify                                   !important;
     text-transform  : none                                      !important;
 }
 
@@ -9175,7 +10089,266 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     padding         : 0 14px        !important;
 }
 
-#answer_select_button, #view_electoral_map {margin: 0 !important}
+#answer_select_button, #view_electoral_map, #takafuji_tweet_btn {margin: 0 !important}
+
+#takafuji_tweet_window {
+    position        : fixed;
+    z-index         : 1005;
+    width           : 430px;
+    max-width       : calc(100vw - 24px);
+    max-height      : 82vh;
+    display         : none;
+    flex-direction  : column;
+    background      : var(--tk-glass-bg, rgba(0, 34, 34, 0.94));
+    border          : 2px solid var(--tk-base, #006464);
+    border-radius   : 7px;
+    color           : #ffffff;
+    overflow        : hidden;
+    box-sizing      : border-box;
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    text-align      : left;
+}
+
+#takafuji_tweet_window.is-open {display: flex}
+
+#takafuji_tweet_header {
+    position        : relative;
+    display         : block;
+    text-align      : center;
+    background      : var(--tk-modal-head-bot, #005555);
+    color           : #ffffff;
+    border-bottom   : 1px solid var(--tk-dark, #003e3e);
+    font-size       : 15.5px;
+    font-weight     : 600;
+    padding         : 9px 38px;
+    cursor          : move;
+    user-select     : none;
+    flex            : 0 0 auto;
+}
+
+#takafuji_tweet_close {
+    position        : absolute;
+    top             : 50%;
+    left            : 8px;
+    transform       : translateY(-50%);
+    width           : 26px;
+    height          : 26px;
+    padding         : 0;
+    margin          : 0;
+    background      : transparent;
+    border          : none;
+    outline         : none;
+    border-radius   : 4px;
+    color           : #ffffff;
+    font-size       : 14px;
+    font-weight     : 400;
+    line-height     : 26px;
+    cursor          : pointer;
+}
+
+#takafuji_tweet_close:hover {background: rgba(255, 255, 255, 0.18)}
+
+.tk-tw-body {
+    flex            : 1 1 auto;
+    overflow-y      : auto;
+    overflow-x      : hidden;
+    padding         : 10px 12px 12px;
+    max-height      : 470px;
+    box-sizing      : border-box;
+    scrollbar-width : thin;
+    scrollbar-color : var(--tk-border, #5f9696) var(--tk-glass-track, rgba(0, 34, 34, 0.6));
+}
+
+.tk-tw-stats-box {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 3px;
+    padding         : 8px 11px;
+    margin-bottom   : 10px;
+    border-radius   : 6px;
+    background      : rgba(255, 255, 255, 0.08);
+    border          : 1px solid rgba(255, 255, 255, 0.16);
+    box-sizing      : border-box;
+}
+
+.tk-tw-stat-line {
+    font-size       : 12.5px;
+    line-height     : 1.42;
+    color           : var(--tk-tv-text, #f2fafa);
+}
+
+.tk-tw-stat-line b {
+    color       : #ffffff;
+    font-weight : 700;
+}
+
+.tk-tw-stat-num {
+    color                   : var(--tk-mp-eq, #6fd3d3);
+    font-weight             : 600;
+    font-variant-numeric    : tabular-nums;
+}
+
+.tk-tw-feed {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 8px;
+}
+
+.tk-tw-card {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 8px;
+    padding         : 9px 11px;
+    border-radius   : 6px;
+    background      : rgba(255, 255, 255, 0.06);
+    border          : 1px solid rgba(255, 255, 255, 0.14);
+    box-sizing      : border-box;
+}
+
+.tk-tw-main {
+    display     : flex;
+    align-items : flex-start;
+    gap         : 10px;
+}
+
+.tk-tw-avatar {
+    width           : 36px;
+    height          : 36px;
+    flex            : 0 0 36px;
+    border-radius   : 50%;
+    overflow        : hidden;
+    background      : var(--tk-tv-avatar-bg, #0c2628);
+    border          : 1.5px solid var(--tk-border, #5f9696);
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    font-size       : 13px;
+    font-weight     : 700;
+    color           : #ffffff;
+    box-sizing      : border-box;
+    user-select     : none;
+}
+
+.tk-tw-avatar img {
+    width           : 100%;
+    height          : 100%;
+    object-fit      : cover;
+    object-position : top center;
+    display         : block;
+}
+
+.tk-tw-content {
+    min-width   : 0;
+    flex        : 1 1 auto;
+}
+
+.tk-tw-meta {
+    display     : flex;
+    align-items : baseline;
+    gap         : 5px;
+    flex-wrap   : wrap;
+    line-height : 1.2;
+}
+
+.tk-tw-author {
+    font-size   : 13px;
+    font-weight : 700;
+    color       : #ffffff;
+}
+
+.tk-tw-handle {
+    font-size   : 11.5px;
+    color       : var(--tk-tv-sub, #9cc6c6);
+}
+
+.tk-tw-text {
+    margin-top  : 4px;
+    font-size   : 13px;
+    line-height : 1.44;
+    color       : var(--tk-tv-text, #f2fafa);
+    word-break  : break-word;
+}
+
+.tk-tw-tag {
+    color       : var(--tk-mp-eq, #6fd3d3);
+    font-weight : 600;
+}
+
+.tk-tw-actions {
+    display                 : flex;
+    align-items             : center;
+    gap                     : 16px;
+    margin-top              : 6px;
+    font-size               : 11.5px;
+    color                   : var(--tk-tv-sub, #9cc6c6);
+    font-variant-numeric    : tabular-nums;
+    user-select             : none;
+}
+
+.tk-tw-act {
+    display     : inline-flex;
+    align-items : center;
+    gap         : 4px;
+}
+
+.tk-tw-act svg {
+    width   : 13px;
+    height  : 13px;
+    display : block;
+    flex    : 0 0 auto;
+    opacity : 0.85;
+}
+
+.tk-tw-thread {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 5px;
+    padding-top     : 6px;
+    border-top      : 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.tk-tw-reply-item {
+    border-left : 2px solid var(--tk-border, #5f9696);
+    padding     : 3px 0 3px 9px;
+    box-sizing  : border-box;
+}
+
+.tk-tw-reply-meta {
+    display     : flex;
+    align-items : baseline;
+    gap         : 5px;
+    flex-wrap   : wrap;
+    line-height : 1.2;
+}
+
+.tk-tw-reply-author {
+    font-size   : 12px;
+    font-weight : 700;
+    color       : #ffffff;
+}
+
+.tk-tw-reply-handle {
+    font-size   : 11px;
+    color       : var(--tk-tv-sub, #9cc6c6);
+}
+
+.tk-tw-reply-text {
+    margin-top  : 2px;
+    font-size   : 12.2px;
+    line-height : 1.38;
+    color       : var(--tk-tv-meta, #cbe8e8);
+    word-break  : break-word;
+}
+
+.tk-tw-empty {
+    padding         : 16px 12px;
+    text-align      : center;
+    font-size       : 13px;
+    color           : var(--tk-tv-sub, #9cc6c6);
+    background      : rgba(255, 255, 255, 0.05);
+    border          : 1px solid rgba(255, 255, 255, 0.14);
+    border-radius   : 6px;
+}
 
 .takafuji-bottom-strip {
     display         : flex          !important;
@@ -9808,24 +10981,24 @@ img#running_mate_pic {
     color       : #ffffff   !important;
     font-size   : 14.5px    !important;
     line-height : 1.56      !important;
-    text-align  : left      !important;
+    text-align  : justify   !important;
 }
 
 #final_results_description h3 {
-    color           : #ffffff       !important;
-    font-size       : 1.45em        !important;
-    font-weight     : 700           !important;
-    line-height     : 1.2           !important;
-    text-align      : center        !important;
-    margin          : 0 0 4px 0     !important;
-    padding         : 0             !important;
-    text-shadow     : none          !important;
+    color           : #ffffff   !important;
+    font-size       : 1.45em    !important;
+    font-weight     : 700       !important;
+    line-height     : 1.2       !important;
+    text-align      : center    !important;
+    margin          : 0 0 4px 0 !important;
+    padding         : 0         !important;
+    text-shadow     : none      !important;
 }
 
 #final_results_description p {
     color       : #ffffff       !important;
     margin      : 0 0 10px 0    !important;
-    text-align  : left          !important;
+    text-align  : justify       !important;
 }
 
 #final_results_description p:last-child {margin-bottom  : 8px       !important}
@@ -10653,6 +11826,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
         max-height  : none      !important;
         margin      : 0 0 8px 0 !important;
     }
+
+    #takafuji_tweet_window {
+        width       : 92vw !important;
+        max-width   : 92vw !important;
+        max-height  : 82vh !important;
+    }
+
+    .tk-tw-body {max-height: calc(82vh - 56px) !important}
 }
 `;
 
@@ -11707,8 +12888,415 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (tag.textContent !== prefix) tag.textContent = prefix;
     }
 
+    let takafujiTweetSavedPos   = null;
+    let takafujiTweetSeen       = {};
+    let takafujiTweetSeq        = 0;
+    const TW_ICON_COMMENT       = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h11a1 1 0 0 1 1 1v6.2a1 1 0 0 1-1 1H6.2L3 14v-2.3h-.5a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1z"/></svg>';
+    const TW_ICON_REPOST        = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11.5 2.5 14 5l-2.5 2.5"/><path d="M2.5 8V6.5A1.5 1.5 0 0 1 4 5h10"/><path d="M4.5 13.5 2 11l2.5-2.5"/><path d="M13.5 8v1.5A1.5 1.5 0 0 1 12 11H2"/></svg>';
+    const TW_ICON_FAV           = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13.5s-5.2-3.2-5.2-6.8A3 3 0 0 1 8 4.6a3 3 0 0 1 5.2 2.1c0 3.6-5.2 6.8-5.2 6.8z"/></svg>';
+
+    function escapeTweetHtml(str) {return String(str == null ? "" : str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")}
+
+    function formatTweetBodyHtml(text) {
+        const escaped = escapeTweetHtml(text);
+        return escaped.replace(/(^|[\s(])([#@][A-Za-z0-9_]+)/g, '$1<span class="tk-tw-tag">$2</span>');
+    }
+
+    function getTweetInitials(name) {
+        const parts = String(name || "?").trim().split(/\s+/);
+        if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
+
+        return String(name || "?").slice(0, 2).toUpperCase();
+    }
+
+    function getCurrentTweetSlot() {
+        if (typeof takafujiState !== "undefined" && takafujiState && typeof takafujiState.slot === "number") return takafujiState.slot;
+        return Array.isArray(campaignTrail_temp && campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers.length : 0;
+    }
+
+    function getTweetProgressPct() {
+        const slot  = getCurrentTweetSlot();
+        const total = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.global_parameter_json && campaignTrail_temp.global_parameter_json[0] && campaignTrail_temp.global_parameter_json[0].fields && campaignTrail_temp.global_parameter_json[0].fields.question_count) || (typeof TAKAFUJI_MODE !== "undefined" && TAKAFUJI_MODE === "satsuki" ? 24 : 40);
+
+        return Math.max(0, Math.min(100, Math.round((slot / Math.max(1, total - 1)) * 100)));
+    }
+
+    function isTweetUnlocked(post) {
+        if (!post) return false;
+
+        const mode = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+        if (post.scope && post.scope !== "all" && post.scope !== mode) return false;
+
+        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+        const trig  = String(post.trigger || "0%").trim();
+
+        const pctMatch = trig.match(/^(\d+(?:\.\d+)?)%$/);
+        if (pctMatch) return getTweetProgressPct() >= parseFloat(pctMatch[1]);
+
+        if (/^Q\d/i.test(trig)) {
+            if (st.currentQid === trig)             return true;
+            if (st.seenQids && st.seenQids[trig])   return true;
+
+            const curM = String(st.currentQid || "").match(/^Q(\d+)/i);
+            const trgM = trig.match(/^Q(\d+)$/i);
+
+            if (curM && trgM && parseInt(curM[1], 10) >= parseInt(trgM[1], 10)) return true;
+            return false;
+        }
+
+        if (trig === "PrimaryPassed")   return Boolean(st.primaryPassed);
+        if (trig === "Eighty>0")        return (Number(st.Eighty) || 0) > 0;
+        if (trig === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
+        if (trig === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
+
+        const routeMatch = trig.match(/^Route\s*=\s*([A-E])$/i);
+        if (routeMatch) return String(st.Route || "").toUpperCase() === routeMatch[1].toUpperCase();
+
+        return false;
+    }
+
+    function syncTweetSeen() {
+        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
+        const curSlot   = getCurrentTweetSlot();
+
+        for (let i = 0; i < allPosts.length; i++) {
+            const p = allPosts[i];
+            if (!takafujiTweetSeen[p.id] && isTweetUnlocked(p)) takafujiTweetSeen[p.id] = {firstSlot: curSlot, seq: ++takafujiTweetSeq};
+        }
+    }
+
+    function tweetHash(str) {
+        let h = 2166136261;
+
+        for (let i = 0; i < str.length; i++) {
+            h ^= str.charCodeAt(i);
+            h = Math.imul(h, 16777619);
+        }
+
+        return h >>> 0;
+    }
+
+    function computeTweetCounters(post, age, visibleRepliesCount) {
+        const clampedAge    = Math.max(0, Math.min(5, age));
+        const cumScale      = [1.00, 1.48, 1.75, 1.90, 1.98, 2.02][clampedAge];
+        const seed          = tweetHash(String(post.id) + "|" + String(post.handle || ""));
+        const isMedia       = /@(asougi_news|dokkei256|kitsunews_tk|hidaka_asougi|kirsche_kn)/i.test(post.handle || "");
+        const replyBoost    = (post.replies && post.replies.length >= 4) ? 2.1 : ((post.replies && post.replies.length > 0) ? 1.35 : 1.0);
+        const tierMult      = (isMedia ? 2.4 : 1.0) * replyBoost;
+        const baseFav       = Math.round((14 + (seed % 38)) * tierMult);
+        const baseRepost    = Math.round((4  + ((seed >>> 6) % 16)) * tierMult);
+        const baseComment   = Math.round((2  + ((seed >>> 12) % 9)) * tierMult);
+
+        return {
+            comments    : Math.round(baseComment    * cumScale) + visibleRepliesCount,
+            reposts     : Math.round(baseRepost     * cumScale),
+            favorites   : Math.round(baseFav        * cumScale),
+        };
+    }
+
+    function buildStatLines() {
+        const mode  = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+
+        if (mode === "yuuki") {
+            const routeMap = {
+                A: "Security",
+                B: "Moderate",
+                C: "Independent",
+                D: "Black",
+                E: "Moheiji",
+            };
+
+            const routeVal  = st.Route              || "B";
+            const poise     = Number(st.Poise)      || 0;
+            const budget    = Number(st.Budget)     || 0;
+            const crc       = Number(st.CRC)        || 0;
+            const chisato   = Number(st.Chisato)    || 0;
+            const mouri     = Number(st.Mouri)      || 0;
+            const satsuki   = Number(st.Satsuki)    || 0;
+            const eighty    = Number(st.Eighty)     || 0;
+
+            return [
+                {label: "Route",    text: routeMap[routeVal] || "Moderate", num: routeVal},
+                {label: "Poise",    text: poise     >=  4   ? "Solid"   : (poise    >= 2 ? "Steady"     : (poise    >= 0    ? "Earnest"     : "Rattled")), num: poise},
+                {label: "Budget",   text: budget    >=  4   ? "Flush"   : (budget   >= 3 ? "Healthy"    : (budget   >= 2    ? "Positive"    : (budget   >= 1    ? "Shoestring"  : "Depleted"))),    num: budget},
+                {label: "CRC",      text: crc       <=  -50 ? "Split"   : (crc      >= 5 ? "United"     : (crc      >= 3    ? "Solid"       : (crc      >= 1    ? "Supportive"  : "Tense"))),       num: crc        <= -50 ? "Out"  : crc},
+                {label: "Chisato",  text: chisato   <=  -50 ? "Out"     : (chisato  >= 3 ? "Devoted"    : (chisato  >= 1    ? "Steadfast"   : (chisato  >= 0    ? "Cautious"    : "Strained"))),    num: chisato    <= -50 ? "Left" : chisato},
+                {label: "Mouri",    text: mouri     >=  3   ? "Aligned" : (mouri    >= 1 ? "Cordial"    : (mouri    >= -1   ? "Neutral"     : (mouri    >= -3   ? "Frosty"      : "Burned"))),      num: mouri},
+                {label: "Satsuki",  text: satsuki   >=  4   ? "CLose"   : (satsuki  >= 2 ? "Warming"    : (satsuki  >= 1    ? "Cautious"    : "Rival")), num: satsuki},
+                {label: "80% Rule", text: eighty    >   0   ? "Repeal"  : "Keep", num: eighty},
+            ];
+        }
+
+        const poise     = Number(st.Poise)  || 0;
+        const staff     = Number(st.Staff)  || 0;
+        const hazuki    = Number(st.Hazuki) || 0;
+        const yuuki     = Number(st.Yuuki)  || 0;
+        const yuukiOut  = yuuki <= -50      || Boolean(st.nuked && st.nuked[1001]);
+
+        return [
+            {label: "Poise",    text: poise     >= 4    ? "Immaculate"  : (poise    >= 2 ? "Composed"       : (poise    >= 0    ? "Controlled"      : "Rattled")),      num: poise},
+            {label: "Staff",    text: staff     >= 3    ? "United"      : (staff    >= 1 ? "Disciplined"    : (staff    >= -1   ? "Professional"    : "Restless")),     num: staff},
+            {label: "Hazuki",   text: hazuki    >= 2    ? "Thawing"     : (hazuki   >= 1 ? "Guarded"        : (hazuki   >= 0    ? "Distant"         : "Icy")),          num: hazuki},
+            {label: "Yuuki",    text: yuukiOut          ? "Withdrawn"   : (yuuki    >= 3 ? "Close"          : (yuuki    >= 1    ? "Respectful"      : "Adversarial")),  num: yuukiOut ? "Out" : yuuki},
+        ];
+    }
+
+    function isElectionCoverageActive() {
+        if (typeof takafujiState !== "undefined" && takafujiState && takafujiState.primaryActive)                                                                                                                                       return true;
+        if (typeof document !== "undefined" && document.querySelector("#takafuji_tv_broadcast, #election_night_window, #election_night_buttons, #final_result_button, #main_content_area.takafuji-election-night, #results_container")) return true;
+
+        return false;
+    }
+
+    function closeTweetWindow() {
+        const win = document.getElementById("takafuji_tweet_window");
+        if (win) win.classList.remove("is-open");
+
+        syncTweetButtonPressed();
+    }
+
+    function renderTweetWindowContent() {
+        const win = document.getElementById("takafuji_tweet_window");
+        if (!win) return;
+
+        const body = win.querySelector(".tk-tw-body");
+        if (!body) return;
+
+        syncTweetSeen();
+
+        const curSlot       = getCurrentTweetSlot();
+        const statLines     = buildStatLines();
+        const statsBox      = document.createElement("div");
+        statsBox.className  = "tk-tw-stats-box";
+
+        statLines.forEach(function (item) {
+            const line      = document.createElement("div");
+            line.className  = "tk-tw-stat-line";
+            line.innerHTML  = '<b>' + escapeTweetHtml(item.label) + ':</b> ' + escapeTweetHtml(item.text) + ' <span class="tk-tw-stat-num">(' + escapeTweetHtml(item.num) + ')</span>';
+
+            statsBox.appendChild(line);
+        });
+
+        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
+        const visible   = allPosts.filter(function (p) {return Boolean(takafujiTweetSeen[p.id])}).sort(function (a, b) {return takafujiTweetSeen[b.id].seq - takafujiTweetSeen[a.id].seq});
+
+        body.innerHTML = "";
+        body.appendChild(statsBox);
+
+        if (!visible.length) {
+            const empty         = document.createElement("div");
+            empty.className     = "tk-tw-empty";
+            empty.textContent   = "No tweets yet; check again later";
+
+            body.appendChild(empty);
+            return;
+        }
+
+        const feedEl        = document.createElement("div");
+        feedEl.className    = "tk-tw-feed";
+
+        visible.forEach(function (post) {
+            const meta      = takafujiTweetSeen[post.id] || {firstSlot: curSlot, seq: 0};
+            const age       = Math.max(0, curSlot - meta.firstSlot);
+            const replies   = (post.replies || []).filter(function (r) {return (Number(r.delay) || 0) <= age});
+            const counts    = computeTweetCounters(post, age, replies.length);
+            const card      = document.createElement("div");
+            card.className  = "tk-tw-card";
+            const main      = document.createElement("div");
+            main.className  = "tk-tw-main";
+            const av        = document.createElement("div");
+            av.className    = "tk-tw-avatar";
+
+            if (post.avatar) {
+                const img   = document.createElement("img");
+                img.src     = post.avatar;
+                img.alt     = post.author;
+                img.loading = "lazy";
+
+                img.onerror = function () {
+                    av.innerHTML = "";
+                    av.textContent = getTweetInitials(post.author);
+                };
+
+                av.appendChild(img);
+            } else av.textContent = getTweetInitials(post.author);
+
+            const content       = document.createElement("div");
+            content.className   = "tk-tw-content";
+
+            content.innerHTML =
+                '<div class="tk-tw-meta">' +
+                    '<span class="tk-tw-author">' + escapeTweetHtml(post.author) + '</span>' +
+                    '<span class="tk-tw-handle">' + escapeTweetHtml(post.handle) + '</span>' +
+                '</div>' +
+                '<div class="tk-tw-text">' + formatTweetBodyHtml(post.text) + '</div>' +
+                '<div class="tk-tw-actions">' +
+                    '<span class="tk-tw-act" title="Comments">'  + TW_ICON_COMMENT + '<span>' + counts.comments  + '</span></span>' +
+                    '<span class="tk-tw-act" title="Reposts">'   + TW_ICON_REPOST  + '<span>' + counts.reposts   + '</span></span>' +
+                    '<span class="tk-tw-act" title="Favorites">' + TW_ICON_FAV     + '<span>' + counts.favorites + '</span></span>' +
+                '</div>';
+
+            main.appendChild(av);
+            main.appendChild(content);
+            card.appendChild(main);
+
+            if (replies.length) {
+                const thread        = document.createElement("div");
+                thread.className    = "tk-tw-thread";
+
+                replies.forEach(function (r) {
+                    const depth             = Math.max(1, Math.min(4, Number(r.depth) || 1));
+                    const rEl               = document.createElement("div");
+                    rEl.className           = "tk-tw-reply-item";
+                    rEl.style.marginLeft    = ((depth - 1) * 14) + "px";
+
+                    rEl.innerHTML =
+                        '<div class="tk-tw-reply-meta">' +
+                            '<span class="tk-tw-reply-author">' + escapeTweetHtml(r.author) + '</span>' +
+                            '<span class="tk-tw-reply-handle">' + escapeTweetHtml(r.handle) + '</span>' +
+                        '</div>' +
+                        '<div class="tk-tw-reply-text">' + formatTweetBodyHtml(r.text) + '</div>';
+                    thread.appendChild(rEl);
+                });
+
+                card.appendChild(thread);
+            }
+
+            feedEl.appendChild(card);
+        });
+
+        body.appendChild(feedEl);
+    }
+
+    function syncTweetButtonPressed() {
+        const btn = document.getElementById("takafuji_tweet_btn");
+        const win = document.getElementById("takafuji_tweet_window");
+
+        if (!btn) return;
+
+        const isOpen = Boolean(win && win.classList.contains("is-open"));
+        btn.setAttribute("aria-pressed", String(isOpen));
+    }
+
+    function clampTweetWindowPos(win, left, top) {
+        const w     = win.offsetWidth  || 430;
+        const h     = win.offsetHeight || 480;
+        const maxL  = Math.max(8, window.innerWidth  - w - 8);
+        const maxT  = Math.max(8, window.innerHeight - Math.min(h, window.innerHeight - 16) - 8);
+
+        return {
+            left    : Math.max(8, Math.min(maxL, Math.round(left))),
+            top     : Math.max(8, Math.min(maxT, Math.round(top))),
+        };
+    }
+
+    function ensureTweetWindow() {
+        let win = document.getElementById("takafuji_tweet_window");
+        if (win) return win;
+
+        win     = document.createElement("div");
+        win.id  = "takafuji_tweet_window";
+
+        win.innerHTML =
+            '<div id="takafuji_tweet_header">' +
+                '<button type="button" id="takafuji_tweet_close" aria-label="Close">✕</button>' +
+                '<span>Tweet</span>' +
+            '</div>' +
+            '<div class="tk-tw-body"></div>';
+
+        document.body.appendChild(win);
+        const closeBtn = win.querySelector("#takafuji_tweet_close");
+
+        if (closeBtn) closeBtn.addEventListener("click", function (ev) {
+            ev.stopPropagation  ();
+            closeTweetWindow    ();
+        });
+
+        const header = win.querySelector("#takafuji_tweet_header");
+
+        if (header) {
+            header.addEventListener("mousedown", function (ev) {
+                if (ev.target && ev.target.closest("#takafuji_tweet_close")) return;
+                ev.preventDefault();
+
+                const rect = win.getBoundingClientRect();
+                const offX = ev.clientX - rect.left;
+                const offY = ev.clientY - rect.top;
+
+                function onMove(e) {
+                    const pos               = clampTweetWindowPos(win, e.clientX - offX, e.clientY - offY);
+                    win.style.left          = pos.left + "px";
+                    win.style.top           = pos.top  + "px";
+                    takafujiTweetSavedPos   = pos;
+                }
+
+                function onUp() {
+                    document.removeEventListener("mousemove",   onMove);
+                    document.removeEventListener("mouseup",     onUp);
+                }
+
+                document.addEventListener("mousemove",  onMove);
+                document.addEventListener("mouseup",    onUp);
+            });
+        }
+
+        return win;
+    }
+
+    function toggleTweetWindow() {
+        if (isElectionCoverageActive()) {
+            closeTweetWindow();
+            return;
+        }
+
+        const win       = ensureTweetWindow();
+        const willOpen  = !win.classList.contains("is-open");
+
+        if (willOpen) {
+            renderTweetWindowContent();
+            win.classList.add("is-open");
+
+            requestAnimationFrame(function () {
+                if (takafujiTweetSavedPos) {
+                    const pos       = clampTweetWindowPos(win, takafujiTweetSavedPos.left, takafujiTweetSavedPos.top);
+                    win.style.left  = pos.left + "px";
+                    win.style.top   = pos.top  + "px";
+                } else {
+                    const w                 = win.offsetWidth  || 430;
+                    const h                 = win.offsetHeight || 480;
+                    const pos               = clampTweetWindowPos(win, (window.innerWidth - w) / 2, (window.innerHeight - h) / 2);
+                    win.style.left          = pos.left + "px";
+                    win.style.top           = pos.top  + "px";
+                    takafujiTweetSavedPos   = pos;
+                }
+            });
+        } else win.classList.remove("is-open");
+
+        syncTweetButtonPressed();
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiCloseTweetWindow = closeTweetWindow;
+
+        window.takafujiRefreshTweetWindow = function () {
+            if (isElectionCoverageActive()) {
+                closeTweetWindow();
+                return;
+            }
+
+            syncTweetSeen();
+
+            const win = document.getElementById("takafuji_tweet_window");
+            if (win && win.classList.contains("is-open")) renderTweetWindowContent();
+
+            syncTweetButtonPressed();
+        };
+    }
+
     function hideStateSummaryEvPv(root) {
-        if (!root || !root.querySelectorAll) return;
+        if (!root || !root.querySelectorAll)    return;
+        if (isElectionCoverageActive())         closeTweetWindow();
 
         root.querySelectorAll("button").forEach(function (btn) {
             const t = (btn.textContent || "").trim();
@@ -11729,6 +13317,34 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const wantDisplay   = visitsEnabled ? "" : "none";
 
                 if (btn.style.display !== wantDisplay) btn.style.display = wantDisplay;
+                let tweetBtn = document.getElementById("takafuji_tweet_btn");
+
+                if (!tweetBtn && btn.parentNode) {
+                    tweetBtn                = document.createElement("button");
+                    tweetBtn.type           = "button";
+                    tweetBtn.id             = "takafuji_tweet_btn";
+                    tweetBtn.textContent    = "Tweet";
+
+                    tweetBtn.setAttribute("aria-pressed", "false");
+
+                    tweetBtn.addEventListener("click", function (ev) {
+                        ev.preventDefault();
+                        toggleTweetWindow();
+                    });
+
+                    btn.insertAdjacentElement("afterend", tweetBtn);
+                }
+
+                if (tweetBtn) {
+                    if (tweetBtn.style.display !== wantDisplay) tweetBtn.style.display = wantDisplay;
+
+                    if (!visitsEnabled) {
+                        const tw = document.getElementById("takafuji_tweet_window");
+                        if (tw) tw.classList.remove("is-open");
+                    }
+
+                    syncTweetButtonPressed();
+                }
             } else if (/margin\s+colou?ring\s+gradient/i.test(t)) {
                 if (btn.style.display !== "none") btn.style.display = "none";
             } else if (/^Back to the game$/i.test(t)) {
@@ -12509,7 +14125,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const mapCont   = document.getElementById("map_container");
 
         if (!finalBtn || !mainArea || !mapCont) return;
+
         mainArea.classList.add("takafuji-election-night");
+        closeTweetWindow();
 
         const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
         if (!ct) return;
@@ -14269,6 +15887,7 @@ const takafujiState = {
     Poise               : 0,
     flags               : {},
     nuked               : {},
+    seenQids            : {"Q01": true},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
     slot                : 0,
@@ -14757,13 +16376,20 @@ cyoAdventure = function (a) {
 
     if (takafujiState.forcedEnding || !nextQid) {
         syncCandidateEndingMessages();
+
         campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;
+        if (typeof window !== "undefined" && typeof window.takafujiCloseTweetWindow === "function") window.takafujiCloseTweetWindow();
+
         return;
     }
 
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
+
     takafujiState.currentQid = nextQid;
+    if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
+
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
+    if (typeof window !== "undefined" && typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
 };
 
 if (typeof window !== "undefined") {

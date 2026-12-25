@@ -488,6 +488,71 @@ def sync_code1_achievements(code1_path, achievements):
     assert count == 1, "[!] Could not locate campaignTrail_temp.achievements in Script/Code1.js"
     with open(code1_path, "w", encoding = "utf-8") as f: f.write(new_src)
 
+def parse_social_media(filepath):
+    if not os.path.exists(filepath): return []
+    with open(filepath, "r", encoding = "utf-8") as f: raw = f.read()
+
+    posts       = []
+    header_re   = re.compile(r"^\[([^|\]]+)\|\s*([^|\]]+)(?:\|\s*[^\]]+)?\]\s*(.+?)\s*\((@[^)]+)\)\s*$")
+    reply_re    = re.compile(r"^(>+)\s*(?:\[\+(\d+)\]\s*)?(.+?)\s*\((@[^)]+)\)\s*:\s*(.+)$")
+
+    def find_avatar(author_name):
+        for term in GLOSSARY_IMAGE_TERMS:
+            if re.search(rf"\b{re.escape(term)}\b", author_name):
+                return f"{IMAGE_BASE_URL}/{term}.webp"
+
+        return ""
+
+    for block in re.split(r"\r?\n\s*\r?\n", raw.strip()):
+        lines = [ln.strip() for ln in block.splitlines() if ln.strip() and not ln.strip().startswith("#")]
+        if len(lines) < 2: continue
+
+        m = header_re.match(lines[0])
+        if not m: continue
+
+        trigger     = m.group(1).strip()
+        scope       = m.group(2).strip().lower()
+        author      = m.group(3).strip()
+        handle      = m.group(4).strip()
+        body_lines  = []
+        replies     = []
+
+        for ln in lines[1:]:
+            rm = reply_re.match(ln)
+
+            if rm:
+                depth       = len(rm.group(1))
+                delay       = min(5, max(0, int(rm.group(2)))) if rm.group(2) is not None else 0
+                r_author    = rm.group(3).strip()
+                r_handle    = rm.group(4).strip()
+                r_text      = rm.group(5).strip()
+
+                replies.append({
+                    "depth"     : depth,
+                    "delay"     : delay,
+                    "author"    : r_author,
+                    "handle"    : r_handle,
+                    "text"      : r_text,
+                    "avatar"    : find_avatar(r_author),
+                })
+            else: body_lines.append(ln)
+
+        body = join_text_lines(body_lines)
+        if not body: continue
+
+        posts.append({
+            "id"        : len(posts),
+            "trigger"   : trigger,
+            "scope"     : scope,
+            "author"    : author,
+            "handle"    : handle,
+            "text"      : body,
+            "avatar"    : find_avatar(author),
+            "replies"   : replies,
+        })
+
+    return posts
+
 def parse_music(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
 
@@ -1072,7 +1137,7 @@ SHARED_UI_JS = r"""
     max-width           : 320px;
     background-color    : var(--tk-tooltip-bg, #122828);
     color               : var(--tk-tooltip-fg, #f4fafa);
-    text-align          : left;
+    text-align          : justify;
     font-family         : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
     font-weight         : normal;
     font-size           : 13px;
@@ -1109,6 +1174,7 @@ SHARED_UI_JS = r"""
     display     : block;
     flex        : 1 1 auto;
     min-width   : 0;
+    text-align  : justify;
 }
 
 #takafuji_floating_tooltip.has-img .tk-tooltip-text {
@@ -1150,6 +1216,7 @@ SHARED_UI_JS = r"""
     margin          : 0 0 8px 0                                 !important;
     padding         : 10px 16px                                 !important;
     box-sizing      : border-box                                !important;
+    text-align      : justify                                   !important;
     text-transform  : none                                      !important;
 }
 
@@ -1218,7 +1285,266 @@ SHARED_UI_JS = r"""
     padding         : 0 14px        !important;
 }
 
-#answer_select_button, #view_electoral_map {margin: 0 !important}
+#answer_select_button, #view_electoral_map, #takafuji_tweet_btn {margin: 0 !important}
+
+#takafuji_tweet_window {
+    position        : fixed;
+    z-index         : 1005;
+    width           : 430px;
+    max-width       : calc(100vw - 24px);
+    max-height      : 82vh;
+    display         : none;
+    flex-direction  : column;
+    background      : var(--tk-glass-bg, rgba(0, 34, 34, 0.94));
+    border          : 2px solid var(--tk-base, #006464);
+    border-radius   : 7px;
+    color           : #ffffff;
+    overflow        : hidden;
+    box-sizing      : border-box;
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    text-align      : left;
+}
+
+#takafuji_tweet_window.is-open {display: flex}
+
+#takafuji_tweet_header {
+    position        : relative;
+    display         : block;
+    text-align      : center;
+    background      : var(--tk-modal-head-bot, #005555);
+    color           : #ffffff;
+    border-bottom   : 1px solid var(--tk-dark, #003e3e);
+    font-size       : 15.5px;
+    font-weight     : 600;
+    padding         : 9px 38px;
+    cursor          : move;
+    user-select     : none;
+    flex            : 0 0 auto;
+}
+
+#takafuji_tweet_close {
+    position        : absolute;
+    top             : 50%;
+    left            : 8px;
+    transform       : translateY(-50%);
+    width           : 26px;
+    height          : 26px;
+    padding         : 0;
+    margin          : 0;
+    background      : transparent;
+    border          : none;
+    outline         : none;
+    border-radius   : 4px;
+    color           : #ffffff;
+    font-size       : 14px;
+    font-weight     : 400;
+    line-height     : 26px;
+    cursor          : pointer;
+}
+
+#takafuji_tweet_close:hover {background: rgba(255, 255, 255, 0.18)}
+
+.tk-tw-body {
+    flex            : 1 1 auto;
+    overflow-y      : auto;
+    overflow-x      : hidden;
+    padding         : 10px 12px 12px;
+    max-height      : 470px;
+    box-sizing      : border-box;
+    scrollbar-width : thin;
+    scrollbar-color : var(--tk-border, #5f9696) var(--tk-glass-track, rgba(0, 34, 34, 0.6));
+}
+
+.tk-tw-stats-box {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 3px;
+    padding         : 8px 11px;
+    margin-bottom   : 10px;
+    border-radius   : 6px;
+    background      : rgba(255, 255, 255, 0.08);
+    border          : 1px solid rgba(255, 255, 255, 0.16);
+    box-sizing      : border-box;
+}
+
+.tk-tw-stat-line {
+    font-size       : 12.5px;
+    line-height     : 1.42;
+    color           : var(--tk-tv-text, #f2fafa);
+}
+
+.tk-tw-stat-line b {
+    color       : #ffffff;
+    font-weight : 700;
+}
+
+.tk-tw-stat-num {
+    color                   : var(--tk-mp-eq, #6fd3d3);
+    font-weight             : 600;
+    font-variant-numeric    : tabular-nums;
+}
+
+.tk-tw-feed {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 8px;
+}
+
+.tk-tw-card {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 8px;
+    padding         : 9px 11px;
+    border-radius   : 6px;
+    background      : rgba(255, 255, 255, 0.06);
+    border          : 1px solid rgba(255, 255, 255, 0.14);
+    box-sizing      : border-box;
+}
+
+.tk-tw-main {
+    display     : flex;
+    align-items : flex-start;
+    gap         : 10px;
+}
+
+.tk-tw-avatar {
+    width           : 36px;
+    height          : 36px;
+    flex            : 0 0 36px;
+    border-radius   : 50%;
+    overflow        : hidden;
+    background      : var(--tk-tv-avatar-bg, #0c2628);
+    border          : 1.5px solid var(--tk-border, #5f9696);
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    font-size       : 13px;
+    font-weight     : 700;
+    color           : #ffffff;
+    box-sizing      : border-box;
+    user-select     : none;
+}
+
+.tk-tw-avatar img {
+    width           : 100%;
+    height          : 100%;
+    object-fit      : cover;
+    object-position : top center;
+    display         : block;
+}
+
+.tk-tw-content {
+    min-width   : 0;
+    flex        : 1 1 auto;
+}
+
+.tk-tw-meta {
+    display     : flex;
+    align-items : baseline;
+    gap         : 5px;
+    flex-wrap   : wrap;
+    line-height : 1.2;
+}
+
+.tk-tw-author {
+    font-size   : 13px;
+    font-weight : 700;
+    color       : #ffffff;
+}
+
+.tk-tw-handle {
+    font-size   : 11.5px;
+    color       : var(--tk-tv-sub, #9cc6c6);
+}
+
+.tk-tw-text {
+    margin-top  : 4px;
+    font-size   : 13px;
+    line-height : 1.44;
+    color       : var(--tk-tv-text, #f2fafa);
+    word-break  : break-word;
+}
+
+.tk-tw-tag {
+    color       : var(--tk-mp-eq, #6fd3d3);
+    font-weight : 600;
+}
+
+.tk-tw-actions {
+    display                 : flex;
+    align-items             : center;
+    gap                     : 16px;
+    margin-top              : 6px;
+    font-size               : 11.5px;
+    color                   : var(--tk-tv-sub, #9cc6c6);
+    font-variant-numeric    : tabular-nums;
+    user-select             : none;
+}
+
+.tk-tw-act {
+    display     : inline-flex;
+    align-items : center;
+    gap         : 4px;
+}
+
+.tk-tw-act svg {
+    width   : 13px;
+    height  : 13px;
+    display : block;
+    flex    : 0 0 auto;
+    opacity : 0.85;
+}
+
+.tk-tw-thread {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 5px;
+    padding-top     : 6px;
+    border-top      : 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.tk-tw-reply-item {
+    border-left : 2px solid var(--tk-border, #5f9696);
+    padding     : 3px 0 3px 9px;
+    box-sizing  : border-box;
+}
+
+.tk-tw-reply-meta {
+    display     : flex;
+    align-items : baseline;
+    gap         : 5px;
+    flex-wrap   : wrap;
+    line-height : 1.2;
+}
+
+.tk-tw-reply-author {
+    font-size   : 12px;
+    font-weight : 700;
+    color       : #ffffff;
+}
+
+.tk-tw-reply-handle {
+    font-size   : 11px;
+    color       : var(--tk-tv-sub, #9cc6c6);
+}
+
+.tk-tw-reply-text {
+    margin-top  : 2px;
+    font-size   : 12.2px;
+    line-height : 1.38;
+    color       : var(--tk-tv-meta, #cbe8e8);
+    word-break  : break-word;
+}
+
+.tk-tw-empty {
+    padding         : 16px 12px;
+    text-align      : center;
+    font-size       : 13px;
+    color           : var(--tk-tv-sub, #9cc6c6);
+    background      : rgba(255, 255, 255, 0.05);
+    border          : 1px solid rgba(255, 255, 255, 0.14);
+    border-radius   : 6px;
+}
 
 .takafuji-bottom-strip {
     display         : flex          !important;
@@ -1851,24 +2177,24 @@ img#running_mate_pic {
     color       : #ffffff   !important;
     font-size   : 14.5px    !important;
     line-height : 1.56      !important;
-    text-align  : left      !important;
+    text-align  : justify   !important;
 }
 
 #final_results_description h3 {
-    color           : #ffffff       !important;
-    font-size       : 1.45em        !important;
-    font-weight     : 700           !important;
-    line-height     : 1.2           !important;
-    text-align      : center        !important;
-    margin          : 0 0 4px 0     !important;
-    padding         : 0             !important;
-    text-shadow     : none          !important;
+    color           : #ffffff   !important;
+    font-size       : 1.45em    !important;
+    font-weight     : 700       !important;
+    line-height     : 1.2       !important;
+    text-align      : center    !important;
+    margin          : 0 0 4px 0 !important;
+    padding         : 0         !important;
+    text-shadow     : none      !important;
 }
 
 #final_results_description p {
     color       : #ffffff       !important;
     margin      : 0 0 10px 0    !important;
-    text-align  : left          !important;
+    text-align  : justify       !important;
 }
 
 #final_results_description p:last-child {margin-bottom  : 8px       !important}
@@ -2696,6 +3022,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
         max-height  : none      !important;
         margin      : 0 0 8px 0 !important;
     }
+
+    #takafuji_tweet_window {
+        width       : 92vw !important;
+        max-width   : 92vw !important;
+        max-height  : 82vh !important;
+    }
+
+    .tk-tw-body {max-height: calc(82vh - 56px) !important}
 }
 `;
 
@@ -3750,8 +4084,415 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (tag.textContent !== prefix) tag.textContent = prefix;
     }
 
+    let takafujiTweetSavedPos   = null;
+    let takafujiTweetSeen       = {};
+    let takafujiTweetSeq        = 0;
+    const TW_ICON_COMMENT       = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h11a1 1 0 0 1 1 1v6.2a1 1 0 0 1-1 1H6.2L3 14v-2.3h-.5a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1z"/></svg>';
+    const TW_ICON_REPOST        = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11.5 2.5 14 5l-2.5 2.5"/><path d="M2.5 8V6.5A1.5 1.5 0 0 1 4 5h10"/><path d="M4.5 13.5 2 11l2.5-2.5"/><path d="M13.5 8v1.5A1.5 1.5 0 0 1 12 11H2"/></svg>';
+    const TW_ICON_FAV           = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13.5s-5.2-3.2-5.2-6.8A3 3 0 0 1 8 4.6a3 3 0 0 1 5.2 2.1c0 3.6-5.2 6.8-5.2 6.8z"/></svg>';
+
+    function escapeTweetHtml(str) {return String(str == null ? "" : str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")}
+
+    function formatTweetBodyHtml(text) {
+        const escaped = escapeTweetHtml(text);
+        return escaped.replace(/(^|[\s(])([#@][A-Za-z0-9_]+)/g, '$1<span class="tk-tw-tag">$2</span>');
+    }
+
+    function getTweetInitials(name) {
+        const parts = String(name || "?").trim().split(/\s+/);
+        if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
+
+        return String(name || "?").slice(0, 2).toUpperCase();
+    }
+
+    function getCurrentTweetSlot() {
+        if (typeof takafujiState !== "undefined" && takafujiState && typeof takafujiState.slot === "number") return takafujiState.slot;
+        return Array.isArray(campaignTrail_temp && campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers.length : 0;
+    }
+
+    function getTweetProgressPct() {
+        const slot  = getCurrentTweetSlot();
+        const total = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.global_parameter_json && campaignTrail_temp.global_parameter_json[0] && campaignTrail_temp.global_parameter_json[0].fields && campaignTrail_temp.global_parameter_json[0].fields.question_count) || (typeof TAKAFUJI_MODE !== "undefined" && TAKAFUJI_MODE === "satsuki" ? 24 : 40);
+
+        return Math.max(0, Math.min(100, Math.round((slot / Math.max(1, total - 1)) * 100)));
+    }
+
+    function isTweetUnlocked(post) {
+        if (!post) return false;
+
+        const mode = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+        if (post.scope && post.scope !== "all" && post.scope !== mode) return false;
+
+        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+        const trig  = String(post.trigger || "0%").trim();
+
+        const pctMatch = trig.match(/^(\d+(?:\.\d+)?)%$/);
+        if (pctMatch) return getTweetProgressPct() >= parseFloat(pctMatch[1]);
+
+        if (/^Q\d/i.test(trig)) {
+            if (st.currentQid === trig)             return true;
+            if (st.seenQids && st.seenQids[trig])   return true;
+
+            const curM = String(st.currentQid || "").match(/^Q(\d+)/i);
+            const trgM = trig.match(/^Q(\d+)$/i);
+
+            if (curM && trgM && parseInt(curM[1], 10) >= parseInt(trgM[1], 10)) return true;
+            return false;
+        }
+
+        if (trig === "PrimaryPassed")   return Boolean(st.primaryPassed);
+        if (trig === "Eighty>0")        return (Number(st.Eighty) || 0) > 0;
+        if (trig === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
+        if (trig === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
+
+        const routeMatch = trig.match(/^Route\s*=\s*([A-E])$/i);
+        if (routeMatch) return String(st.Route || "").toUpperCase() === routeMatch[1].toUpperCase();
+
+        return false;
+    }
+
+    function syncTweetSeen() {
+        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
+        const curSlot   = getCurrentTweetSlot();
+
+        for (let i = 0; i < allPosts.length; i++) {
+            const p = allPosts[i];
+            if (!takafujiTweetSeen[p.id] && isTweetUnlocked(p)) takafujiTweetSeen[p.id] = {firstSlot: curSlot, seq: ++takafujiTweetSeq};
+        }
+    }
+
+    function tweetHash(str) {
+        let h = 2166136261;
+
+        for (let i = 0; i < str.length; i++) {
+            h ^= str.charCodeAt(i);
+            h = Math.imul(h, 16777619);
+        }
+
+        return h >>> 0;
+    }
+
+    function computeTweetCounters(post, age, visibleRepliesCount) {
+        const clampedAge    = Math.max(0, Math.min(5, age));
+        const cumScale      = [1.00, 1.48, 1.75, 1.90, 1.98, 2.02][clampedAge];
+        const seed          = tweetHash(String(post.id) + "|" + String(post.handle || ""));
+        const isMedia       = /@(asougi_news|dokkei256|kitsunews_tk|hidaka_asougi|kirsche_kn)/i.test(post.handle || "");
+        const replyBoost    = (post.replies && post.replies.length >= 4) ? 2.1 : ((post.replies && post.replies.length > 0) ? 1.35 : 1.0);
+        const tierMult      = (isMedia ? 2.4 : 1.0) * replyBoost;
+        const baseFav       = Math.round((14 + (seed % 38)) * tierMult);
+        const baseRepost    = Math.round((4  + ((seed >>> 6) % 16)) * tierMult);
+        const baseComment   = Math.round((2  + ((seed >>> 12) % 9)) * tierMult);
+
+        return {
+            comments    : Math.round(baseComment    * cumScale) + visibleRepliesCount,
+            reposts     : Math.round(baseRepost     * cumScale),
+            favorites   : Math.round(baseFav        * cumScale),
+        };
+    }
+
+    function buildStatLines() {
+        const mode  = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+
+        if (mode === "yuuki") {
+            const routeMap = {
+                A: "Security",
+                B: "Moderate",
+                C: "Independent",
+                D: "Black",
+                E: "Moheiji",
+            };
+
+            const routeVal  = st.Route              || "B";
+            const poise     = Number(st.Poise)      || 0;
+            const budget    = Number(st.Budget)     || 0;
+            const crc       = Number(st.CRC)        || 0;
+            const chisato   = Number(st.Chisato)    || 0;
+            const mouri     = Number(st.Mouri)      || 0;
+            const satsuki   = Number(st.Satsuki)    || 0;
+            const eighty    = Number(st.Eighty)     || 0;
+
+            return [
+                {label: "Route",    text: routeMap[routeVal] || "Moderate", num: routeVal},
+                {label: "Poise",    text: poise     >=  4   ? "Solid"   : (poise    >= 2 ? "Steady"     : (poise    >= 0    ? "Earnest"     : "Rattled")), num: poise},
+                {label: "Budget",   text: budget    >=  4   ? "Flush"   : (budget   >= 3 ? "Healthy"    : (budget   >= 2    ? "Positive"    : (budget   >= 1    ? "Shoestring"  : "Depleted"))),    num: budget},
+                {label: "CRC",      text: crc       <=  -50 ? "Split"   : (crc      >= 5 ? "United"     : (crc      >= 3    ? "Solid"       : (crc      >= 1    ? "Supportive"  : "Tense"))),       num: crc        <= -50 ? "Out"  : crc},
+                {label: "Chisato",  text: chisato   <=  -50 ? "Out"     : (chisato  >= 3 ? "Devoted"    : (chisato  >= 1    ? "Steadfast"   : (chisato  >= 0    ? "Cautious"    : "Strained"))),    num: chisato    <= -50 ? "Left" : chisato},
+                {label: "Mouri",    text: mouri     >=  3   ? "Aligned" : (mouri    >= 1 ? "Cordial"    : (mouri    >= -1   ? "Neutral"     : (mouri    >= -3   ? "Frosty"      : "Burned"))),      num: mouri},
+                {label: "Satsuki",  text: satsuki   >=  4   ? "CLose"   : (satsuki  >= 2 ? "Warming"    : (satsuki  >= 1    ? "Cautious"    : "Rival")), num: satsuki},
+                {label: "80% Rule", text: eighty    >   0   ? "Repeal"  : "Keep", num: eighty},
+            ];
+        }
+
+        const poise     = Number(st.Poise)  || 0;
+        const staff     = Number(st.Staff)  || 0;
+        const hazuki    = Number(st.Hazuki) || 0;
+        const yuuki     = Number(st.Yuuki)  || 0;
+        const yuukiOut  = yuuki <= -50      || Boolean(st.nuked && st.nuked[1001]);
+
+        return [
+            {label: "Poise",    text: poise     >= 4    ? "Immaculate"  : (poise    >= 2 ? "Composed"       : (poise    >= 0    ? "Controlled"      : "Rattled")),      num: poise},
+            {label: "Staff",    text: staff     >= 3    ? "United"      : (staff    >= 1 ? "Disciplined"    : (staff    >= -1   ? "Professional"    : "Restless")),     num: staff},
+            {label: "Hazuki",   text: hazuki    >= 2    ? "Thawing"     : (hazuki   >= 1 ? "Guarded"        : (hazuki   >= 0    ? "Distant"         : "Icy")),          num: hazuki},
+            {label: "Yuuki",    text: yuukiOut          ? "Withdrawn"   : (yuuki    >= 3 ? "Close"          : (yuuki    >= 1    ? "Respectful"      : "Adversarial")),  num: yuukiOut ? "Out" : yuuki},
+        ];
+    }
+
+    function isElectionCoverageActive() {
+        if (typeof takafujiState !== "undefined" && takafujiState && takafujiState.primaryActive)                                                                                                                                       return true;
+        if (typeof document !== "undefined" && document.querySelector("#takafuji_tv_broadcast, #election_night_window, #election_night_buttons, #final_result_button, #main_content_area.takafuji-election-night, #results_container")) return true;
+
+        return false;
+    }
+
+    function closeTweetWindow() {
+        const win = document.getElementById("takafuji_tweet_window");
+        if (win) win.classList.remove("is-open");
+
+        syncTweetButtonPressed();
+    }
+
+    function renderTweetWindowContent() {
+        const win = document.getElementById("takafuji_tweet_window");
+        if (!win) return;
+
+        const body = win.querySelector(".tk-tw-body");
+        if (!body) return;
+
+        syncTweetSeen();
+
+        const curSlot       = getCurrentTweetSlot();
+        const statLines     = buildStatLines();
+        const statsBox      = document.createElement("div");
+        statsBox.className  = "tk-tw-stats-box";
+
+        statLines.forEach(function (item) {
+            const line      = document.createElement("div");
+            line.className  = "tk-tw-stat-line";
+            line.innerHTML  = '<b>' + escapeTweetHtml(item.label) + ':</b> ' + escapeTweetHtml(item.text) + ' <span class="tk-tw-stat-num">(' + escapeTweetHtml(item.num) + ')</span>';
+
+            statsBox.appendChild(line);
+        });
+
+        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
+        const visible   = allPosts.filter(function (p) {return Boolean(takafujiTweetSeen[p.id])}).sort(function (a, b) {return takafujiTweetSeen[b.id].seq - takafujiTweetSeen[a.id].seq});
+
+        body.innerHTML = "";
+        body.appendChild(statsBox);
+
+        if (!visible.length) {
+            const empty         = document.createElement("div");
+            empty.className     = "tk-tw-empty";
+            empty.textContent   = "No tweets yet; check again later";
+
+            body.appendChild(empty);
+            return;
+        }
+
+        const feedEl        = document.createElement("div");
+        feedEl.className    = "tk-tw-feed";
+
+        visible.forEach(function (post) {
+            const meta      = takafujiTweetSeen[post.id] || {firstSlot: curSlot, seq: 0};
+            const age       = Math.max(0, curSlot - meta.firstSlot);
+            const replies   = (post.replies || []).filter(function (r) {return (Number(r.delay) || 0) <= age});
+            const counts    = computeTweetCounters(post, age, replies.length);
+            const card      = document.createElement("div");
+            card.className  = "tk-tw-card";
+            const main      = document.createElement("div");
+            main.className  = "tk-tw-main";
+            const av        = document.createElement("div");
+            av.className    = "tk-tw-avatar";
+
+            if (post.avatar) {
+                const img   = document.createElement("img");
+                img.src     = post.avatar;
+                img.alt     = post.author;
+                img.loading = "lazy";
+
+                img.onerror = function () {
+                    av.innerHTML = "";
+                    av.textContent = getTweetInitials(post.author);
+                };
+
+                av.appendChild(img);
+            } else av.textContent = getTweetInitials(post.author);
+
+            const content       = document.createElement("div");
+            content.className   = "tk-tw-content";
+
+            content.innerHTML =
+                '<div class="tk-tw-meta">' +
+                    '<span class="tk-tw-author">' + escapeTweetHtml(post.author) + '</span>' +
+                    '<span class="tk-tw-handle">' + escapeTweetHtml(post.handle) + '</span>' +
+                '</div>' +
+                '<div class="tk-tw-text">' + formatTweetBodyHtml(post.text) + '</div>' +
+                '<div class="tk-tw-actions">' +
+                    '<span class="tk-tw-act" title="Comments">'  + TW_ICON_COMMENT + '<span>' + counts.comments  + '</span></span>' +
+                    '<span class="tk-tw-act" title="Reposts">'   + TW_ICON_REPOST  + '<span>' + counts.reposts   + '</span></span>' +
+                    '<span class="tk-tw-act" title="Favorites">' + TW_ICON_FAV     + '<span>' + counts.favorites + '</span></span>' +
+                '</div>';
+
+            main.appendChild(av);
+            main.appendChild(content);
+            card.appendChild(main);
+
+            if (replies.length) {
+                const thread        = document.createElement("div");
+                thread.className    = "tk-tw-thread";
+
+                replies.forEach(function (r) {
+                    const depth             = Math.max(1, Math.min(4, Number(r.depth) || 1));
+                    const rEl               = document.createElement("div");
+                    rEl.className           = "tk-tw-reply-item";
+                    rEl.style.marginLeft    = ((depth - 1) * 14) + "px";
+
+                    rEl.innerHTML =
+                        '<div class="tk-tw-reply-meta">' +
+                            '<span class="tk-tw-reply-author">' + escapeTweetHtml(r.author) + '</span>' +
+                            '<span class="tk-tw-reply-handle">' + escapeTweetHtml(r.handle) + '</span>' +
+                        '</div>' +
+                        '<div class="tk-tw-reply-text">' + formatTweetBodyHtml(r.text) + '</div>';
+                    thread.appendChild(rEl);
+                });
+
+                card.appendChild(thread);
+            }
+
+            feedEl.appendChild(card);
+        });
+
+        body.appendChild(feedEl);
+    }
+
+    function syncTweetButtonPressed() {
+        const btn = document.getElementById("takafuji_tweet_btn");
+        const win = document.getElementById("takafuji_tweet_window");
+
+        if (!btn) return;
+
+        const isOpen = Boolean(win && win.classList.contains("is-open"));
+        btn.setAttribute("aria-pressed", String(isOpen));
+    }
+
+    function clampTweetWindowPos(win, left, top) {
+        const w     = win.offsetWidth  || 430;
+        const h     = win.offsetHeight || 480;
+        const maxL  = Math.max(8, window.innerWidth  - w - 8);
+        const maxT  = Math.max(8, window.innerHeight - Math.min(h, window.innerHeight - 16) - 8);
+
+        return {
+            left    : Math.max(8, Math.min(maxL, Math.round(left))),
+            top     : Math.max(8, Math.min(maxT, Math.round(top))),
+        };
+    }
+
+    function ensureTweetWindow() {
+        let win = document.getElementById("takafuji_tweet_window");
+        if (win) return win;
+
+        win     = document.createElement("div");
+        win.id  = "takafuji_tweet_window";
+
+        win.innerHTML =
+            '<div id="takafuji_tweet_header">' +
+                '<button type="button" id="takafuji_tweet_close" aria-label="Close">✕</button>' +
+                '<span>Tweet</span>' +
+            '</div>' +
+            '<div class="tk-tw-body"></div>';
+
+        document.body.appendChild(win);
+        const closeBtn = win.querySelector("#takafuji_tweet_close");
+
+        if (closeBtn) closeBtn.addEventListener("click", function (ev) {
+            ev.stopPropagation  ();
+            closeTweetWindow    ();
+        });
+
+        const header = win.querySelector("#takafuji_tweet_header");
+
+        if (header) {
+            header.addEventListener("mousedown", function (ev) {
+                if (ev.target && ev.target.closest("#takafuji_tweet_close")) return;
+                ev.preventDefault();
+
+                const rect = win.getBoundingClientRect();
+                const offX = ev.clientX - rect.left;
+                const offY = ev.clientY - rect.top;
+
+                function onMove(e) {
+                    const pos               = clampTweetWindowPos(win, e.clientX - offX, e.clientY - offY);
+                    win.style.left          = pos.left + "px";
+                    win.style.top           = pos.top  + "px";
+                    takafujiTweetSavedPos   = pos;
+                }
+
+                function onUp() {
+                    document.removeEventListener("mousemove",   onMove);
+                    document.removeEventListener("mouseup",     onUp);
+                }
+
+                document.addEventListener("mousemove",  onMove);
+                document.addEventListener("mouseup",    onUp);
+            });
+        }
+
+        return win;
+    }
+
+    function toggleTweetWindow() {
+        if (isElectionCoverageActive()) {
+            closeTweetWindow();
+            return;
+        }
+
+        const win       = ensureTweetWindow();
+        const willOpen  = !win.classList.contains("is-open");
+
+        if (willOpen) {
+            renderTweetWindowContent();
+            win.classList.add("is-open");
+
+            requestAnimationFrame(function () {
+                if (takafujiTweetSavedPos) {
+                    const pos       = clampTweetWindowPos(win, takafujiTweetSavedPos.left, takafujiTweetSavedPos.top);
+                    win.style.left  = pos.left + "px";
+                    win.style.top   = pos.top  + "px";
+                } else {
+                    const w                 = win.offsetWidth  || 430;
+                    const h                 = win.offsetHeight || 480;
+                    const pos               = clampTweetWindowPos(win, (window.innerWidth - w) / 2, (window.innerHeight - h) / 2);
+                    win.style.left          = pos.left + "px";
+                    win.style.top           = pos.top  + "px";
+                    takafujiTweetSavedPos   = pos;
+                }
+            });
+        } else win.classList.remove("is-open");
+
+        syncTweetButtonPressed();
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiCloseTweetWindow = closeTweetWindow;
+
+        window.takafujiRefreshTweetWindow = function () {
+            if (isElectionCoverageActive()) {
+                closeTweetWindow();
+                return;
+            }
+
+            syncTweetSeen();
+
+            const win = document.getElementById("takafuji_tweet_window");
+            if (win && win.classList.contains("is-open")) renderTweetWindowContent();
+
+            syncTweetButtonPressed();
+        };
+    }
+
     function hideStateSummaryEvPv(root) {
-        if (!root || !root.querySelectorAll) return;
+        if (!root || !root.querySelectorAll)    return;
+        if (isElectionCoverageActive())         closeTweetWindow();
 
         root.querySelectorAll("button").forEach(function (btn) {
             const t = (btn.textContent || "").trim();
@@ -3772,6 +4513,34 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const wantDisplay   = visitsEnabled ? "" : "none";
 
                 if (btn.style.display !== wantDisplay) btn.style.display = wantDisplay;
+                let tweetBtn = document.getElementById("takafuji_tweet_btn");
+
+                if (!tweetBtn && btn.parentNode) {
+                    tweetBtn                = document.createElement("button");
+                    tweetBtn.type           = "button";
+                    tweetBtn.id             = "takafuji_tweet_btn";
+                    tweetBtn.textContent    = "Tweet";
+
+                    tweetBtn.setAttribute("aria-pressed", "false");
+
+                    tweetBtn.addEventListener("click", function (ev) {
+                        ev.preventDefault();
+                        toggleTweetWindow();
+                    });
+
+                    btn.insertAdjacentElement("afterend", tweetBtn);
+                }
+
+                if (tweetBtn) {
+                    if (tweetBtn.style.display !== wantDisplay) tweetBtn.style.display = wantDisplay;
+
+                    if (!visitsEnabled) {
+                        const tw = document.getElementById("takafuji_tweet_window");
+                        if (tw) tw.classList.remove("is-open");
+                    }
+
+                    syncTweetButtonPressed();
+                }
             } else if (/margin\s+colou?ring\s+gradient/i.test(t)) {
                 if (btn.style.display !== "none") btn.style.display = "none";
             } else if (/^Back to the game$/i.test(t)) {
@@ -4552,7 +5321,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const mapCont   = document.getElementById("map_container");
 
         if (!finalBtn || !mainArea || !mapCont) return;
+
         mainArea.classList.add("takafuji-election-night");
+        closeTweetWindow();
 
         const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
         if (!ct) return;
@@ -6317,6 +7088,7 @@ const takafujiState = {
     Satsuki             : 0,
     flags               : {},
     nuked               : {},
+    seenQids            : {"Q01": true},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
     slot                : 0,
@@ -7151,9 +7923,11 @@ cyoAdventure = function (a) {
     } else if (fbRow) campaignTrail_temp.answer_feedback_json = campaignTrail_temp.answer_feedback_json.filter(f => Number(f.fields.answer) !== ansPk);
 
     if (takafujiState.currentQid === "Q17") {
-        const q17Slot = takafujiState.slot;
+        const q17Slot               = takafujiState.slot;
+        takafujiState.primaryActive = true;
 
-        takafujiState.primaryActive     =   true;
+        if (typeof window !== "undefined" && typeof window.takafujiCloseTweetWindow === "function") window.takafujiCloseTweetWindow();
+
         takafujiState.primaryResolved   =   false;
         takafujiState.slot              +=  1;
 
@@ -7172,13 +7946,20 @@ cyoAdventure = function (a) {
 
     if (takafujiState.forcedEnding || !nextQid) {
         syncCandidateEndingMessages();
+
         campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;
+        if (typeof window !== "undefined" && typeof window.takafujiCloseTweetWindow === "function") window.takafujiCloseTweetWindow();
+
         return;
     }
 
-    if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) {campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1}
+    if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1
+
     takafujiState.currentQid = nextQid;
+    if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
+
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
+    if (typeof window !== "undefined" && typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
 };
 
 if (typeof window !== "undefined") {
@@ -7337,6 +8118,7 @@ const takafujiState = {
     Poise               : 0,
     flags               : {},
     nuked               : {},
+    seenQids            : {"Q01": true},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
     slot                : 0,
@@ -7825,13 +8607,20 @@ cyoAdventure = function (a) {
 
     if (takafujiState.forcedEnding || !nextQid) {
         syncCandidateEndingMessages();
+
         campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;
+        if (typeof window !== "undefined" && typeof window.takafujiCloseTweetWindow === "function") window.takafujiCloseTweetWindow();
+
         return;
     }
 
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
+
     takafujiState.currentQid = nextQid;
+    if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
+
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
+    if (typeof window !== "undefined" && typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
 };
 
 if (typeof window !== "undefined") {
@@ -7965,7 +8754,7 @@ if (typeof window !== "undefined") {
 syncCandidateEndingMessages();
 """
 
-def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tracks, cyoa_js):
+def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tracks, social_media, cyoa_js):
     player_pk                                   = 1001 if mode == "yuuki" else 1002
     q_json, a_json, fb_json, sg_json, si_json   = build_initial_slots(default_q_ids, bank, player_pk)
     usmap_shapes, usmap_labels                  = build_usmap_shapes()
@@ -8012,6 +8801,8 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
         f"tooltipList = {json                                           .dumps(glossary,                                        indent = 4, ensure_ascii = False)};", "",
         f"const takafujiBank = {json                                    .dumps(bank,                                            indent = 4, ensure_ascii = False)};", "",
         f"const takafujiEndings = {json                                 .dumps(endings,                                         indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_MODE = {json                                   .dumps(mode,                                            indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_SOCIAL_MEDIA = {json                           .dumps(social_media,                                    indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_MUSIC_TRACKS = {json                           .dumps(music_tracks,                                    indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_ELECTION_MUSIC_URL = {json                     .dumps(ELECTION_MUSIC_URL,                              indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_ENDING_MUSIC_URL = {json                       .dumps(ENDING_MUSIC_URL,                                indent = 4, ensure_ascii = False)};", "",
@@ -8025,6 +8816,7 @@ def main():
     glossary        = parse_glossary        (os.path.join(TEXT_DIR, "Glossary.txt"))
     endings         = parse_endings         (os.path.join(TEXT_DIR, "Ending.txt"))
     music_tracks    = parse_music           (os.path.join(TEXT_DIR, "Music.txt"))
+    social_media    = parse_social_media    (os.path.join(TEXT_DIR, "SocialMedia.txt"))
     achievements    = parse_achievements    (os.path.join(TEXT_DIR, "Achievement.txt"))
     _, y_bank       = parse_script          (os.path.join(TEXT_DIR, "Yuuki.txt"))
     _, s_bank       = parse_script          (os.path.join(TEXT_DIR, "Satsuki.txt"))
@@ -8101,15 +8893,15 @@ def main():
 
     sync_code1_achievements(os.path.join(SCRIPT_DIR, "Code1.js"), achievements)
 
-    write_code2(os.path.join(SCRIPT_DIR, "Code2-Yuuki.js"),     "yuuki",    y_bank, yuuki_default,      endings, glossary, music_tracks, YUUKI_CYOA_JS)
-    write_code2(os.path.join(SCRIPT_DIR, "Code2-Satsuki.js"),   "satsuki",  s_bank, satsuki_default,    endings, glossary, music_tracks, SATSUKI_CYOA_JS)
+    write_code2(os.path.join(SCRIPT_DIR, "Code2-Yuuki.js"),     "yuuki",    y_bank, yuuki_default,      endings, glossary, music_tracks, social_media, YUUKI_CYOA_JS)
+    write_code2(os.path.join(SCRIPT_DIR, "Code2-Satsuki.js"),   "satsuki",  s_bank, satsuki_default,    endings, glossary, music_tracks, social_media, SATSUKI_CYOA_JS)
 
     assert "Common:"            not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Common:"
     assert "Lone Independent:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Lone Independent:"
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Two Independents:"
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt_two_ind"],   "Q18BD two_ind still has Two Independents:"
 
-    print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings, {len(music_tracks)} music tracks, and {len(achievements)} achievements")
+    print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings, {len(music_tracks)} music tracks, {len(social_media)} tweets, and {len(achievements)} achievements")
     print(f"Yuuki   : {len(y_bank)} questions, Script/Code2-Yuuki.js")
     print(f"Satsuki : {len(s_bank)} questions, Script/Code2-Satsuki.js")
 

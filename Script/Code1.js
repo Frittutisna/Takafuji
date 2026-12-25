@@ -729,14 +729,18 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
 
 #inner_window_1 .takafuji-prologue {
     padding     : 10px 22px 0   !important;
-    text-align  : left          !important;
+    text-align  : justify       !important;
     line-height : 1.56          !important;
     font-size   : 14.5px        !important;
     color       : var(--tk-ink) !important;
 }
 
-#inner_window_1 .takafuji-prologue p            {margin         : 0 0 10px 0    !important}
-#inner_window_1 .takafuji-prologue p:last-child {margin-bottom  : 6px           !important}
+#inner_window_1 .takafuji-prologue p {
+    margin      : 0 0 10px 0    !important;
+    text-align  : justify       !important;
+}
+
+#inner_window_1 .takafuji-prologue p:last-child {margin-bottom: 6px !important}
 
 #inner_window_1 .takafuji-prologue p:first-of-type::first-letter {
     float       : left;
@@ -795,7 +799,7 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
     flex-flow   : column    !important;
     margin      : 0         !important;
     padding     : 4px 6px   !important;
-    text-align  : left      !important;
+    text-align  : justify   !important;
     line-height : 1.48      !important;
 }
 
@@ -880,7 +884,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     height      : auto      !important;
     margin      : 0         !important;
     padding     : 0         !important;
-    text-align  : left      !important;
+    text-align  : justify   !important;
     line-height : 1.48      !important;
 }
 
@@ -1372,9 +1376,10 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     font-weight : normal    !important;
 }
 
-#feedback_content p:first-of-type                           {margin-top     : 0 !important}
-.overlay_window_content p strong, #visit_window p strong    {padding        : 0 !important}
-.overlay_window_content p:last-child                        {margin-bottom  : 0 !important}
+#feedback_content p                                         {text-align     : justify   !important}
+#feedback_content p:first-of-type                           {margin-top     : 0         !important}
+.overlay_window_content p strong, #visit_window p strong    {padding        : 0         !important}
+.overlay_window_content p:last-child                        {margin-bottom  : 0         !important}
 
 .overlay_window_content::after {
     content : "";
@@ -2599,12 +2604,19 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
     }
 
     window.addEventListener("keydown", function (ev) {
-        if (ev.key !== "ArrowLeft") return;
+        if (ev.key !== "ArrowLeft" && ev.key !== "ArrowRight") return;
 
         const tgt = ev.target;
-        if (tgt && (tgt.tagName === "INPUT" || tgt.tagName === "TEXTAREA")) return;
+        if (tgt && (tgt.tagName === "INPUT" || tgt.tagName === "TEXTAREA" || (tgt.closest && tgt.closest("#takafuji_music_player")))) return;
 
-        if (document.querySelector("#question_form")) {
+        if (ev.key === "ArrowLeft" && document.querySelector("#question_form")) {
+            ev.stopImmediatePropagation ();
+            ev.stopPropagation          ();
+
+            return;
+        }
+
+        if (document.querySelector(".final_menu_button, #results_container, #final_results_description")) {
             ev.stopImmediatePropagation ();
             ev.stopPropagation          ();
         }
