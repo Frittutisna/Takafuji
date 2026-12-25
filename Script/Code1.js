@@ -1969,10 +1969,14 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     #benefitwindow, .terminal-container {
         width       : min(680px, 92vw)  !important;
         max-width   : 92vw              !important;
+        max-height  : 86vh              !important;
+        height      : auto              !important;
         left        : 4vw               !important;
         right       : 4vw               !important;
         box-sizing  : border-box        !important;
     }
+
+    #benefitcontent {max-height: min(350px, calc(86vh - 44px)) !important}
 
     #theme_picker {
         padding-right   : 0     !important;

@@ -8844,6 +8844,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "replies": [
             {
                 "depth": 1,
+                "delay": 0,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "bro i got elbowed in the ribs twice by someone trying to catch a Blitzle",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
                 "delay": 1,
                 "author": "Dorm 304",
                 "handle": "@dorm_304",
@@ -8875,6 +8883,22 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 2,
+                "delay": 4,
+                "author": "Tepig Believer",
+                "handle": "@tepig_2010",
+                "text": "why does nobody pick tepig",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 5,
+                "author": "Canteen Regular",
+                "handle": "@canteen_curry",
+                "text": "because it turns into a third fire/fighting starter in a row bro",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Library Sleeper",
@@ -8896,6 +8920,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "Kopiko Fiend",
                 "handle": "@kopiko_addict",
                 "text": "Thoughts and prayers. Truly the darkest timeline",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Meijo Delay Tracker",
+                "handle": "@meijo_delay_bot",
+                "text": "[AUTO] Meijo Line outbound currently delayed by 18 minutes. Reason: Signal check at Ginji-cho",
                 "avatar": ""
             }
         ]
@@ -8942,6 +8974,22 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 2,
+                "delay": 2,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "wait what did oosawa do?? i just got here in april",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "you dont wanna know",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 1,
                 "author": "FinAid Student",
@@ -8956,6 +9004,46 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@hidaka_asougi",
                 "text": "DMs are open if anyone has on-the-record reactions for tomorrow's print column",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Brass Section",
+                "handle": "@band_trombone",
+                "text": "fr. if a normal student pulled half of that they'd be expelled before homeroom",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Moheiji Enjoyer",
+                "handle": "@moheiji_fanclub",
+                "text": "Wide open lane for GA this year!! Let's go Moheiji!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Moheiji.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Satsuki Defense Force",
+                "handle": "@satsuki_defense",
+                "text": "Keep dreaming. Treasury is up in every single wing",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "KitsuFocus Official",
+                "handle": "@kitsufocus_jp",
+                "text": "Political stress hurting your GPA? Stay sharp with KitsuFocus Exam Drops! 10% off with code TK10~",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "bro get these ad bots out of the replies",
+                "avatar": ""
             }
         ]
     },
@@ -8968,6 +9056,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "Preliminary #Takafuji2010 model: Satsuki +4.4%, Moheiji close 2nd. The Runoff has not been cleared by a non-Big Three ticket since Daiki Santoso in 2003",
         "avatar": "",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Late for 1st",
+                "handle": "@late_for_1st",
+                "text": "wait we have an election already?? feels like summer break ended yesterday",
+                "avatar": ""
+            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -8993,6 +9089,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 2,
+                "delay": 3,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "bro doesn't even know what margin of error means",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Saga Reiji",
@@ -9006,6 +9110,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "Dokkei256",
                 "handle": "@dokkei256",
                 "text": "Arts and Hobbies Wing represents 359 of 6,000 ballots (5.98%). Unilateral AHW consolidation is mathematically insufficient for the 10% Primary cutoff",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 5,
+                "author": "Artroom Paint",
+                "handle": "@artroom_paint",
+                "text": "okay mr calculator nobody asked for the exact decimal",
                 "avatar": ""
             }
         ]
@@ -9042,6 +9154,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@quiet_stack_4f",
                 "text": "Treasury hoards all the cold air for their spreadsheets",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "fr",
+                "avatar": ""
             }
         ]
     },
@@ -9054,6 +9174,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "Head Treasurer Shinonome Satsuki has formally launched her presidential bid. Her manifesto promises strict ROI audits and potential dissolution for underperforming clubs #Takafuji2010",
         "avatar": "",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Satsuki Defense Force",
+                "handle": "@satsuki_defense",
+                "text": "FINALLY an adult in the room. Cut the dead weight!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
+            },
             {
                 "depth": 1,
                 "delay": 0,
@@ -9077,6 +9205,30 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@reiji_gk",
                 "text": "Found the Treasury voter",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Artroom Paint",
+                "handle": "@artroom_paint",
+                "text": "we literally share 4 easels and a sink, what \"ROI\" does she want from us?!",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Treasury Intern",
+                "handle": "@treasury_desk",
+                "text": "Exhibition attendance and regional contest entries are weighted under Section 4-B of the rubric",
+                "avatar": ""
+            },
+            {
+                "depth": 4,
+                "delay": 4,
+                "author": "Artroom Paint",
+                "handle": "@artroom_paint",
+                "text": "i am NOT filling out a 9-page form to buy watercolor paper",
+                "avatar": ""
             },
             {
                 "depth": 1,
@@ -9125,6 +9277,22 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@veritas_0x00",
                 "text": "lmao ratiod by a finaid, pack it up @track_bench",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "wait is the badminton club safe?? someone tell me if badminton is safe",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Brass Section",
+                "handle": "@band_trombone",
+                "text": "you're in the gymnasium, you're probably fine. pray for the 3-person origami club though",
+                "avatar": ""
             }
         ]
     },
@@ -9134,7 +9302,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "scope": "satsuki",
         "author": "KitsuNews",
         "handle": "@kitsunews_tk",
-        "text": "EXCLUSIVE: Is the Ice Queen plotting to turn the AHW into a parking lot? Read our 12-page exposé—and try KitsuFocus® Exam Drops!",
+        "text": "EXCLUSIVE: Is the Ice Queen plotting to turn the AHW into a parking lot? Read our 12-page exposé—and try KitsuFocus Exam Drops!",
         "avatar": "",
         "replies": [
             {
@@ -9150,7 +9318,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Kirsche Verstahl",
                 "handle": "@kirsche_kn",
-                "text": "A parking lot for Treasury's ego, obviously~ Buy KitsuFocus®!",
+                "text": "A parking lot for Treasury's ego, obviously~ Buy KitsuFocus!",
                 "avatar": ""
             },
             {
@@ -9167,6 +9335,22 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "Kirsche Verstahl",
                 "handle": "@kirsche_kn",
                 "text": "Jealousy is so unbecoming of Asougi, Hidaka-chan~",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Kitsu Coupon Guy",
+                "handle": "@kitsu_coupon_guy",
+                "text": "okay lowkey the buy-one-get-one drop coupon worked at the kiosk last week tho",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Chem Lab Survivor",
+                "handle": "@chem_lab_survivor",
+                "text": "bro DO NOT eat those, i checked the label and the third ingredient is just \"herbal essence\"",
                 "avatar": ""
             },
             {
@@ -9194,6 +9378,22 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "Dorm 304",
                 "handle": "@dorm_304",
                 "text": "Who?",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "isn't that the guy who sits by the window in 2-A?",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "wait THAT guy?! the one who always smells like vanilla??",
                 "avatar": ""
             },
             {
@@ -9251,6 +9451,30 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@track_bench",
                 "text": "Go ahead, I'll eat a chalk eraser if the pastry kid hits double digits",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Satsuki Defense Force",
+                "handle": "@satsuki_defense",
+                "text": "A literal cooking club vs the Head Treasurer. Is this a joke?",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Artroom Paint",
+                "handle": "@artroom_paint",
+                "text": "idk man i'd vote for a traffic cone over her right now",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 4,
+                "author": "Melonpan Enjoyer",
+                "handle": "@melonpan_enjoyer",
+                "text": "wait does this mean free cake at the primary booth?? i'm listening",
+                "avatar": ""
             }
         ]
     },
@@ -9263,6 +9487,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "Takos is out of Kopiko AGAIN. Swear to god GA buys out the truck just to spite me",
         "avatar": "",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "skill issue, get there before 8am",
+                "avatar": ""
+            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -9294,11 +9526,62 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@kopiko_addict",
                 "text": "I KNEW IT. THIS IS IMPEACHMENT TERRITORY",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "wait is kopiko the sweet one? i had one yesterday and vibrated through world history",
+                "avatar": ""
             }
         ]
     },
     {
         "id": 8,
+        "trigger": "6%",
+        "scope": "all",
+        "author": "Takos Campus Store",
+        "handle": "@takos_official",
+        "text": "[PROMO] Freshly stocked for 2nd-period break! Melonpan ¥190, Yakisoba Bread ¥230, and limited-time Autumn Chestnut Rolls! Reminder: Registered clubs receive official itemized receipts for Council audits!",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "WHERE IS THE KOPIKO",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Takos Campus Store",
+                "handle": "@takos_official",
+                "text": "We are awaiting our next distributor delivery! Thank you for your patience!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Melonpan Enjoyer",
+                "handle": "@melonpan_enjoyer",
+                "text": "¥190 for melonpan is actually criminal, it was ¥160 in April",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "FinAid Student",
+                "handle": "@finaid_anon",
+                "text": "\"official itemized receipts\" yeah that's a funny way to spell monopoly",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 9,
         "trigger": "8%",
         "scope": "all",
         "author": "Veritas",
@@ -9306,6 +9589,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "twitter rolled out the new two-pane web ui and half of campus is still getting the fail whale on school wifi. also whoever is torrenting halo reach in the dorms please cap your upload",
         "avatar": "",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "new ui is ugly as hell, give me the old sidebar back",
+                "avatar": ""
+            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -9337,11 +9628,27 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@quiet_stack_4f",
                 "text": "Please don't stop, my study guide finally loaded after 20 minutes",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "@class2b_kenji bro turn off utorrent right now we are gonna get sniped",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "IT'S AT 94% GIVE ME FIVE MINUTES",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 9,
+        "id": 10,
         "trigger": "10%",
         "scope": "all",
         "author": "Ariake Mieru",
@@ -9349,6 +9656,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "Just finished the K-On movie and I am NOT okay. DO NOT talk to me tomorrow unless you brought tissues or election gossip",
         "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Piano Practice",
+                "handle": "@piano_practice",
+                "text": "azusa crying destroyed me. i can't even look at a guitar case anymore",
+                "avatar": ""
+            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -9400,7 +9715,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 10,
+        "id": 11,
         "trigger": "12%",
         "scope": "all",
         "author": "Canteen Regular",
@@ -9443,7 +9758,42 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 11,
+        "id": 12,
+        "trigger": "14%",
+        "scope": "all",
+        "author": "FREE RINGTONES 2010",
+        "handle": "@ringtone_jp_99",
+        "text": "[AD] DOWNLOAD AKB48, K-ON & ANIME CHAKU-UTA RINGTONES FREE FOR YOUR FLIP PHONE!! NO SIGNUP!! https://shorturl.at/A2von #Japan #Music #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "why is a ringtone spam bot hijacking the school election hashtag",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "do NOT click that link unless you want your keitai billing you 900 yen a month for horoscopes",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "...hypothetical question for a friend's friend. how do you cancel a horoscope subscription",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 13,
         "trigger": "15%",
         "scope": "yuuki",
         "author": "Saga Reiji",
@@ -9451,6 +9801,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "If Treasury guts the hobby clubs over \"ROI\" then half the AHW is dead by winter. GK is #WithYuuki—at least the guy knows what a clubroom is for #Takafuji2010",
         "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Reiji.webp",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "AHW Survivor",
+                "handle": "@ahw_survivor",
+                "text": "RT!! Treasury hasn't even walked down our hallway since 2008",
+                "avatar": ""
+            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -9506,11 +9864,27 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@monkeys_crc",
                 "text": "SAY THAT TO OUR FACE YOU PRICK!!",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Kendo Bench",
+                "handle": "@kendo_bench",
+                "text": "ngl some of those tiny clubs literally just use their room to nap and play monhun",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Artroom Paint",
+                "handle": "@artroom_paint",
+                "text": "mind your business?? some of us actually build stuff",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 12,
+        "id": 14,
         "trigger": "15%",
         "scope": "satsuki",
         "author": "Asahara Tomoki",
@@ -9544,6 +9918,22 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             },
             {
                 "depth": 1,
+                "delay": 1,
+                "author": "Late for 1st",
+                "handle": "@late_for_1st",
+                "text": "i read this three times and still don't know if this is good or bad for Satsuki",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "tl;dr: saves money on paper, probably costs half of it back fighting angry clubs",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
                 "delay": 2,
                 "author": "Treasury Intern",
                 "handle": "@treasury_desk",
@@ -9569,7 +9959,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 13,
+        "id": 15,
         "trigger": "Route = A",
         "scope": "yuuki",
         "author": "Asougi Campus Desk",
@@ -9577,6 +9967,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "SHOCK: The Oojima campaign has unveiled its \"Contract with Takafuji\"—remarkably polished for a snack club. Rumors of Security backing intensify #Takafuji2010",
         "avatar": "",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Satsuki Defense Force",
+                "handle": "@satsuki_defense",
+                "text": "LMAO \"grassroots\"!! Didn't even take two weeks for Mouri's puppet strings to show",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
+            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -9619,16 +10017,32 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             },
             {
                 "depth": 3,
+                "delay": 4,
+                "author": "AHW Survivor",
+                "handle": "@ahw_survivor",
+                "text": "okay but what's the alternative, let Satsuki dissolve half the wing?",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
                 "delay": 5,
                 "author": "Dorm 304",
                 "handle": "@dorm_304",
                 "text": "Eight reforms and ten bills from a club that couldn't keep track of its own flour receipts last week... yeah okay",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "wait i read the pamphlet and honestly the club protections sound kinda nice?? why is everyone mad",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 14,
+        "id": 16,
         "trigger": "18%",
         "scope": "all",
         "author": "Dorm 304",
@@ -9659,11 +10073,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@ariake_doujin",
                 "text": "Honestly if Sensei switches to chewing gum I'll count it as a win, the hallway outside smells like ashtray",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Chem Lab Survivor",
+                "handle": "@chem_lab_survivor",
+                "text": "my physics teacher gave us a pop quiz today for literally no reason, the nicotine withdrawal has already started",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 15,
+        "id": 17,
         "trigger": "20%",
         "scope": "all",
         "author": "Shiohama Hidaka",
@@ -9688,6 +10110,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 3,
+                "delay": 2,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "okay that's actually hygienic, respect",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 1,
                 "author": "Kirsche Verstahl",
@@ -9708,8 +10138,16 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 3,
                 "author": "Kirsche Verstahl",
                 "handle": "@kirsche_kn",
-                "text": "Buy KitsuFocus® and unlock the truth!",
+                "text": "Buy KitsuFocus and unlock the truth!",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Moheiji Enjoyer",
+                "handle": "@moheiji_fanclub",
+                "text": "Peak aura. Treasury could never",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Moheiji.webp"
             },
             {
                 "depth": 1,
@@ -9718,11 +10156,27 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@quiet_stack_4f",
                 "text": "Honestly? It works. Half my class couldn't name a single GA policy, they just call him \"the funny mask guy\"",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "wait is that NOT his real face??",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 5,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "bro",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 16,
+        "id": 18,
         "trigger": "22%",
         "scope": "all",
         "author": "FinAid Student",
@@ -9763,6 +10217,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 2,
+                "delay": 2,
+                "author": "Brass Section",
+                "handle": "@band_trombone",
+                "text": "1994?? some of us weren't even born when they last won something lmao",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Oboro",
@@ -9777,11 +10239,54 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@finaid_anon",
                 "text": "Thanks! Nice to know someone on this campus isn't awful",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Melonpan Enjoyer",
+                "handle": "@melonpan_enjoyer",
+                "text": "Security has 50 cameras in the quad and zero in the canteen apparently",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 17,
+        "id": 19,
+        "trigger": "24%",
+        "scope": "all",
+        "author": "Ginji-cho Cram Prep",
+        "handle": "@ginjicho_juku",
+        "text": "[SPONSORED] Takafuji 2nd & 3rd years! Winter mock exams are 6 weeks away. Book a FREE trial math & English intensive—2 minutes from Ginji-cho Station! #Takafuji",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Please don't remind me about mock exams on my timeline, I am begging you",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "anyone actually go here? my mom keeps leaving their flyers on my desk",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Brass Section",
+                "handle": "@band_trombone",
+                "text": "went last winter. teacher talks at 2x speed but the free vending machine cocoa hits different",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 20,
         "trigger": "25%",
         "scope": "all",
         "author": "Takafuji Commuter",
@@ -9820,11 +10325,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@treasury_desk",
                 "text": "Please return the DIMMs before Friday's inventory check, I'm begging you",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Chem Lab Survivor",
+                "handle": "@chem_lab_survivor",
+                "text": "wait that explains why the 2nd floor smelled like burning plastic during 3rd period",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 18,
+        "id": 21,
         "trigger": "28%",
         "scope": "all",
         "author": "Monkeys",
@@ -9832,6 +10345,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "THREE CANS OF FRENZY MAX AND WE CAN HEAR COLORS!! WHO NEEDS SLEEP WHEN YOU HAVE FLYER STAPLING AT 11PM!!",
         "avatar": "",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "bro go to bed",
+                "avatar": ""
+            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -9846,6 +10367,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "Monkeys",
                 "handle": "@monkeys_crc",
                 "text": "NWEVWR!! TH EWP SMAPLES NAH RBVE COMMMMEM AN EOPSOTENSION DOM OD SOLS!!!!!!!!",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 3,
+                "author": "Piano Practice",
+                "handle": "@piano_practice",
+                "text": "someone call the nurse i think they're having a stroke",
                 "avatar": ""
             },
             {
@@ -9871,11 +10400,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@kopiko_addict",
                 "text": "That neon green stuff tastes like battery acid. Stick to Kopiko like civilized people",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Frenzy MAX Japan",
+                "handle": "@frenzymax_drink",
+                "text": "THAT'S THE SPIRIT!! STAY MAXED!! (up to 2 cans per 24h)",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 19,
+        "id": 22,
         "trigger": "32%",
         "scope": "all",
         "author": "Dorm 304",
@@ -9917,6 +10454,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             },
             {
                 "depth": 1,
+                "delay": 1,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "bro i was just trying to get to my locker and two debate club guys boxed me in yelling about Christopher Nolan",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
                 "delay": 3,
                 "author": "Asahara Tomoki",
                 "handle": "@asahara_256",
@@ -9934,7 +10479,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 20,
+        "id": 23,
         "trigger": "35%",
         "scope": "yuuki",
         "author": "Ariake Mieru",
@@ -9967,6 +10512,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
             },
             {
+                "depth": 3,
+                "delay": 3,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "okay i just tried one and they're actually really good?? terrible name though",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Canteen Regular",
@@ -9981,11 +10534,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@monkeys_crc",
                 "text": "WE'RE BAKING AS FAST AS WE CAN STOP YELLING!!",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Melonpan Enjoyer",
+                "handle": "@melonpan_enjoyer",
+                "text": "omw!! save me the pandan one!!",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 21,
+        "id": 24,
         "trigger": "35%",
         "scope": "satsuki",
         "author": "Asougi Campus Desk",
@@ -10007,6 +10568,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "Canteen Regular",
                 "handle": "@canteen_curry",
                 "text": "Hey, the Curry-Up Friday Party has my undivided attention",
+                "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "nah the move 1st period to 12PM guy has my vote",
                 "avatar": ""
             },
             {
@@ -10032,11 +10601,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@quiet_stack_4f",
                 "text": "I just want to survive without getting hit by a megaphone...",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Moheiji Enjoyer",
+                "handle": "@moheiji_fanclub",
+                "text": "GA booth has free yakisoba by the Gymnasium steps!! Come say hi to Big M!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Moheiji.webp"
             }
         ]
     },
     {
-        "id": 22,
+        "id": 25,
         "trigger": "PrimaryPassed",
         "scope": "yuuki",
         "author": "Asougi Campus Desk",
@@ -10077,6 +10654,30 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 2,
+                "delay": 2,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "bro deleted his drafts and went straight to cope lmao",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "AHW Survivor",
+                "handle": "@ahw_survivor",
+                "text": "WE ARE SO BACK!! NOBODY IS CLOSING OUR CLUBROOMS!!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Satsuki Defense Force",
+                "handle": "@satsuki_defense",
+                "text": "Cute festival stunt. Let's see how cake holds up against actual budget math in the Runoff",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
+            },
+            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Dokkei256",
@@ -10091,11 +10692,62 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@hidaka_asougi",
                 "text": "Treasury and GA staffers look like they just saw a ghost outside the Main Hall. We have a race, people!",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 4,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "wait i voted for him because the cake was really good, did i just help make history??",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 4,
+                "author": "Ginji-cho Arcade",
+                "handle": "@ginji_gamecenter",
+                "text": "Congrats to the Runoff finalists! Celebrate at Ginji-cho Game Center—100 yen Taiko & Tekken 6 cabinets open till 10pm!",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 23,
+        "id": 26,
+        "trigger": "38%",
+        "scope": "all",
+        "author": "Takafuji Lost & Found",
+        "handle": "@tf_lostfound",
+        "text": "[NOTICE] Turned in today: 1 clear vinyl umbrella (3rd-Year stairs), 1 silver DS Lite stylus (Library 4F), and a half-eaten bag of Yaoi Sticks (Main Hall foyer). Claim at General Affairs desk",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "HEY THAT'S MY BAG OF YAOI STICKS!! DON'T THROW IT OUT!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "bro you couldn't waterboard that confession out of me",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Piano Practice",
+                "handle": "@piano_practice",
+                "text": "if anyone finds a blue music folder near the Cultural Annex pls DM me, my recital sheet music is in there",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 27,
         "trigger": "42%",
         "scope": "all",
         "author": "Ginji-cho Regular",
@@ -10134,11 +10786,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@finaid_anon",
                 "text": "Even their plain onigiri went up 30 yen from last month. What do you mean it costs 200 yen now?",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Melonpan Enjoyer",
+                "handle": "@melonpan_enjoyer",
+                "text": "drop the bakery name in Little Jakarta pls, i'm begging",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 24,
+        "id": 28,
         "trigger": "45%",
         "scope": "all",
         "author": "Library Sleeper",
@@ -10177,11 +10837,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@canteen_curry",
                 "text": "Campaign platform I'd actually vote for: refund my 100 yen",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Late for 1st",
+                "handle": "@late_for_1st",
+                "text": "you gotta hit the coin return twice real fast, always works 60% of the time",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 25,
+        "id": 29,
         "trigger": "48%",
         "scope": "all",
         "author": "Veritas",
@@ -10252,11 +10920,54 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@takos_loyalist",
                 "text": "Talk to me when the closest convenience store is three stops away in the rain",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Brass Section",
+                "handle": "@band_trombone",
+                "text": "we had to buy reed packs through Takos last semester and paid 800 yen extra per box. repeal that garbage",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 4,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "why are high schoolers arguing like economists on my timeline i just wanted memes",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 26,
+        "id": 30,
+        "trigger": "50%",
+        "scope": "all",
+        "author": "Jakarta Mart",
+        "handle": "@jakarta_ginjicho",
+        "text": "[AD] Fresh pandan extract, palm sugar, Indomie, and ice-cold Kopiko 6-packs back in stock! Show your Takafuji student ID for 10% off—4 min walk from Ginji-cho Station!",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Kopiko Fiend",
+                "handle": "@kopiko_addict",
+                "text": "omw after 6th period, save me two packs",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Takos Regular",
+                "handle": "@takos_loyalist",
+                "text": "Stay in your lane, thief",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 31,
         "trigger": "52%",
         "scope": "all",
         "author": "Canteen Regular",
@@ -10287,11 +10998,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@canteen_curry",
                 "text": "If it slips past November I'm actually losing my mind",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "meanwhile i still can't even afford a PS3 lol",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 27,
+        "id": 32,
         "trigger": "55%",
         "scope": "all",
         "author": "Takafuji Commuter",
@@ -10306,11 +11025,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@ariake_doujin",
                 "text": "YES!! It's so good, even my grandma and I agree on something for once",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Piano Practice",
+                "handle": "@piano_practice",
+                "text": "my mom makes me watch it at breakfast every morning, weirdly wholesome",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 28,
+        "id": 33,
         "trigger": "58%",
         "scope": "all",
         "author": "Shiohama Hidaka",
@@ -10349,11 +11076,62 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@asahara_256",
                 "text": "Dokkei256 has prepared fourteen fiscal tables and zero gimmicks. We request that the audience refrain from throwing popcorn at the press row",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "fourteen tables?? bro is trying to put the Main Hall to sleep",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "live-tweeting from the balcony, somebody already spilled melon soda on row C",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 29,
+        "id": 34,
+        "trigger": "60%",
+        "scope": "all",
+        "author": "KitsuFocus Official",
+        "handle": "@kitsufocus_jp",
+        "text": "[SPONSORED] Can't stay awake during 3-hour Town Hall debates? Pop two KitsuFocus Exam Drops for LASER-SHARP* concentration! Available at select campus kiosks & KitsuNews back pages! *Not evaluated by Takafuji Medical Annex",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Kitsu Coupon Guy",
+                "handle": "@kitsu_coupon_guy",
+                "text": "code KIRSCHE20 still works for 20% off btw",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Chem Lab Survivor",
+                "handle": "@chem_lab_survivor",
+                "text": "\"not evaluated by medical\" because i saw the nurse burning it for effigy last week",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Library Sleeper",
+                "handle": "@quiet_stack_4f",
+                "text": "Tried one before finals and my tongue went numb for an hour. 2/5 stars",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 35,
         "trigger": "62%",
         "scope": "all",
         "author": "Asahara Tomoki",
@@ -10392,11 +11170,27 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@quiet_stack_4f",
                 "text": "Meanwhile Moheiji told two jokes, waved at the balcony, and somehow got the loudest applause",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Moheiji Enjoyer",
+                "handle": "@moheiji_fanclub",
+                "text": "Because he actually talks like a human being!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Moheiji.webp"
+            },
+            {
+                "depth": 3,
+                "delay": 4,
+                "author": "Satsuki Defense Force",
+                "handle": "@satsuki_defense",
+                "text": "Jokes don't balance a 6,000-student budget",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
             }
         ]
     },
     {
-        "id": 30,
+        "id": 36,
         "trigger": "65%",
         "scope": "all",
         "author": "Kirsche Verstahl",
@@ -10435,11 +11229,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@canteen_curry",
                 "text": "Ngl it was still the funniest part of the whole Town Hall",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Kitsu Coupon Guy",
+                "handle": "@kitsu_coupon_guy",
+                "text": "wait did she drop a new promo code at the end?? i missed it",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 31,
+        "id": 37,
         "trigger": "Eighty > 0",
         "scope": "yuuki",
         "author": "Asougi Campus Desk",
@@ -10472,6 +11274,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 2,
+                "delay": 3,
+                "author": "Melonpan Enjoyer",
+                "handle": "@melonpan_enjoyer",
+                "text": "wait if Takos closes where do we buy lunch bread?! genuine question",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Ginji-cho Regular",
@@ -10486,11 +11296,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@dokkei256",
                 "text": "Precinct data shows a sharp split: Takos (+18% anti-repeal) vs. Arts & Hobbies Wing (+24% pro-repeal)",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Kendo Bench",
+                "handle": "@kendo_bench",
+                "text": "tbh we don't even buy our shinai at Takos anyway, let the clubs shop wherever",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 32,
+        "id": 38,
         "trigger": "68%",
         "scope": "all",
         "author": "Kopiko Fiend",
@@ -10521,11 +11339,54 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@kopiko_addict",
                 "text": "IT WAS YOU GUYS?! You nearly knocked my melonpan into the puddle!!",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Late for 1st",
+                "handle": "@late_for_1st",
+                "text": "pro tip: wear giant headphones and stare at the ground, they won't make eye contact",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 33,
+        "id": 39,
+        "trigger": "70%",
+        "scope": "all",
+        "author": "2nd-Year Textbook Swap",
+        "handle": "@tf_textbooks",
+        "text": "Selling barely-used Modern Japanese II workbook + highlighted Chemistry notes from last term, ¥400 OBO. Meet by Main Canteen at lunch. Need money for winter Comiket",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "do you have World History too? i lost mine on the Meijo Line",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "2nd-Year Textbook Swap",
+                "handle": "@tf_textbooks",
+                "text": "nah already sold that one, sorry!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "Respect the Comiket hustle. Check out booth E-14 if you make it!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            }
+        ]
+    },
+    {
+        "id": 40,
         "trigger": "72%",
         "scope": "all",
         "author": "Ariake Mieru",
@@ -10533,6 +11394,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "Fall season is stacked—Bakuman and Index II are already eating into my winter Comiket schedule. Send more Frenzy MAX",
         "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "Oreimo started too, my sleep schedule is cooked",
+                "avatar": ""
+            },
             {
                 "depth": 1,
                 "delay": 2,
@@ -10544,7 +11413,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 34,
+        "id": 41,
         "trigger": "Route = E",
         "scope": "yuuki",
         "author": "Asougi Campus Desk",
@@ -10552,6 +11421,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "SHOCKING: Following a bitter split with his own club, Oojima Yuuki has been spotted entering General Affairs HQ for closed-door talks with Tatsumi Moheiji #Takafuji2010",
         "avatar": "",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "WAIT WHAT?!",
+                "avatar": ""
+            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -10591,11 +11468,27 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@finaid_anon",
                 "text": "Moheiji always lands on his feet. Every single time",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "AHW Survivor",
+                "handle": "@ahw_survivor",
+                "text": "i literally stayed up till 2am stapling flyers for this guy. i feel sick",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 4,
+                "author": "Moheiji Enjoyer",
+                "handle": "@moheiji_fanclub",
+                "text": "Big tent coalition!! Welcome aboard Oojima!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Moheiji.webp"
             }
         ]
     },
     {
-        "id": 35,
+        "id": 42,
         "trigger": "DateRevealed",
         "scope": "satsuki",
         "author": "Asougi Campus Desk",
@@ -10637,11 +11530,43 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             },
             {
                 "depth": 1,
+                "delay": 0,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "NO WAY HAHAHAHA MY JAW IS ON THE FLOOR",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Late for 1st",
+                "handle": "@late_for_1st",
+                "text": "the ONE debate i skip to take a nap and THIS happens?!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
                 "delay": 1,
                 "author": "Shiohama Hidaka",
                 "handle": "@hidaka_asougi",
                 "text": "Our entire front page layout just got shredded and rebuilt in ten minutes. My editor is hyperventilating",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Satsuki Defense Force",
+                "handle": "@satsuki_defense",
+                "text": "Who she dates is NONE of anyone's business. Focus on the manifesto!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "bro she's literally dating her opponent lmao let people react",
+                "avatar": ""
             },
             {
                 "depth": 1,
@@ -10658,11 +11583,35 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@treasury_desk",
                 "text": "Nobody look at me. Nobody talk to me. I'm going to sit in the supply closet until Election Day",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "wait so if she wins does she still disband his club or is that awkward at dinner",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 4,
+                "author": "FREE RINGTONES 2010",
+                "handle": "@ringtone_jp_99",
+                "text": "LOVE SONGS & ROMANTIC CHAKU-UTA PACK!! DOWNLOAD FREE -> https://shorturl.at/LB1Gu #Takafuji2010",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 5,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "even the spam bots are capitalizing on this drama lmao",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 36,
+        "id": 43,
         "trigger": "YuukiOut",
         "scope": "satsuki",
         "author": "Asougi Campus Desk",
@@ -10695,17 +11644,33 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
+                "depth": 4,
+                "delay": 4,
+                "author": "AHW Survivor",
+                "handle": "@ahw_survivor",
+                "text": "honestly i might just stay home. neither of them cares about us",
+                "avatar": ""
+            },
+            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Track Benchwarmer",
                 "handle": "@track_bench",
                 "text": "Told you the snack club run was a fluke. Two-way race, Treasury takes it easily",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Moheiji Enjoyer",
+                "handle": "@moheiji_fanclub",
+                "text": "Don't count your chickens yet, half of AHW hates Satsuki's guts",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Moheiji.webp"
             }
         ]
     },
     {
-        "id": 37,
+        "id": 44,
         "trigger": "76%",
         "scope": "all",
         "author": "Shiohama Hidaka",
@@ -10744,11 +11709,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@veritas_0x00",
                 "text": "yeah, audio dropped for 12 seconds right when treasury's surrogate was mid-sentence. hilarious timing",
                 "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Brass Section",
+                "handle": "@band_trombone",
+                "text": "why does a high school debate have a \"spin room\" anyway, we are literally 17",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 38,
+        "id": 45,
         "trigger": "82%",
         "scope": "all",
         "author": "Dorm 304",
@@ -10756,6 +11729,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "text": "Did anyone else hear a huge bang near AHW last night? Security taped off the corridor before breakfast and nobody's saying a word",
         "avatar": "",
         "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "yeah it shook my window!! thought a transformer blew",
+                "avatar": ""
+            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -10795,11 +11776,62 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@ariake_doujin",
                 "text": "Saw Medical Annex staff rushing past the dorm courtyard around midnight. Really hope nobody got hurt",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
+            },
+            {
+                "depth": 2,
+                "delay": 3,
+                "author": "Chem Lab Survivor",
+                "handle": "@chem_lab_survivor",
+                "text": "okay that's actually terrifying, this is supposed to be a student council election??",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 4,
+                "author": "Confused 1st-Year",
+                "handle": "@y1_confused",
+                "text": "is afternoon club practice canceled or what, nobody's telling us anything",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 39,
+        "id": 46,
+        "trigger": "85%",
+        "scope": "all",
+        "author": "Frenzy MAX Japan",
+        "handle": "@frenzymax_drink",
+        "text": "[SPONSORED] ALL-NIGHTER SEASON IS HERE! Grab Frenzy MAX Green Voltage—now with 147% more taurine (probably)! Look for the glowing green button in Takafuji's back-corridor machines! #FrenzyMAX",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Monkeys",
+                "handle": "@monkeys_crc",
+                "text": "OUR LORD AND SAVIOR!!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Dorm 304",
+                "handle": "@dorm_304",
+                "text": "\"147% more taurine (probably)\" bro what does PROBABLY mean?!",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Veritas",
+                "handle": "@veritas_0x00",
+                "text": "treasury audited 90 clubs and still refuses to audit whatever is in this can",
+                "avatar": ""
+            }
+        ]
+    },
+    {
+        "id": 47,
         "trigger": "88%",
         "scope": "all",
         "author": "Dokkei256",
@@ -10846,11 +11878,19 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@quiet_stack_4f",
                 "text": "Oh great, no pressure on us quiet 4th-floor folks or anything",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 4,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "if you fall asleep on your textbook before voting i'm blaming you personally",
+                "avatar": ""
             }
         ]
     },
     {
-        "id": 40,
+        "id": 48,
         "trigger": "94%",
         "scope": "all",
         "author": "Asougi Campus Desk",
@@ -10881,6 +11921,54 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@oboro_crc",
                 "text": "Whatever happens tomorrow, thank you to everyone who stopped by our booth and believed in us!!",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "Late for 1st",
+                "handle": "@late_for_1st",
+                "text": "wait what time do polls close again??",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Dokkei256",
+                "handle": "@dokkei256",
+                "text": "Precincts close 6PM sharp, but if you're in line by then you're legally allowed to vote",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 2,
+                "author": "Dorm 208",
+                "handle": "@dorm_208",
+                "text": "whoever wins please fix the 2nd-year vending machine. that is all",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
+                "delay": 3,
+                "author": "Shiohama Hidaka",
+                "handle": "@hidaka_asougi",
+                "text": "Live results desk goes on air right after closing bell. Grab snacks and buckle up #Takafuji2010",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hidaka.webp"
+            },
+            {
+                "depth": 1,
+                "delay": 4,
+                "author": "Ginji-cho Cram Prep",
+                "handle": "@ginjicho_juku",
+                "text": "Don't forget: election season ends tomorrow, but college entrance exams are forever! Free trial signup still open!",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 5,
+                "author": "Kenji 2-B",
+                "handle": "@class2b_kenji",
+                "text": "read the room ong",
+                "avatar": ""
             }
         ]
     }
@@ -11473,11 +12561,6 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     display : block;
     flex    : 0 0 auto;
 }
-
-.tk-tw-act-like     svg {color: #e85d75}
-.tk-tw-act-comment  svg {color: #4fb3e8}
-.tk-tw-act-repost   svg {color: #3ecf8e}
-.tk-tw-act-bookmark svg {color: #a970ff}
 
 .tk-tw-thread {
     display         : flex;
@@ -13044,10 +14127,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
     #takafuji_tweet_window {
         width       : 92vw !important;
         max-width   : 92vw !important;
-        max-height  : 82vh !important;
+        max-height  : 86vh !important;
+        height      : auto !important;
     }
 
-    .tk-tw-body {max-height: calc(82vh - 56px) !important}
+    .tk-tw-body {max-height: min(350px, calc(86vh - 44px)) !important}
 }
 `;
 

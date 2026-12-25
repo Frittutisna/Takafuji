@@ -1525,11 +1525,6 @@ SHARED_UI_JS = r"""
     flex    : 0 0 auto;
 }
 
-.tk-tw-act-like     svg {color: #e85d75}
-.tk-tw-act-comment  svg {color: #4fb3e8}
-.tk-tw-act-repost   svg {color: #3ecf8e}
-.tk-tw-act-bookmark svg {color: #a970ff}
-
 .tk-tw-thread {
     display         : flex;
     flex-direction  : column;
@@ -3095,10 +3090,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
     #takafuji_tweet_window {
         width       : 92vw !important;
         max-width   : 92vw !important;
-        max-height  : 82vh !important;
+        max-height  : 86vh !important;
+        height      : auto !important;
     }
 
-    .tk-tw-body {max-height: calc(82vh - 56px) !important}
+    .tk-tw-body {max-height: min(350px, calc(86vh - 44px)) !important}
 }
 `;
 
