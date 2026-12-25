@@ -14769,7 +14769,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 13,
-        "trigger": "Route=A",
+        "trigger": "Route = A",
         "scope": "yuuki",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
@@ -15116,7 +15116,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 31,
-        "trigger": "Eighty>0",
+        "trigger": "Eighty > 0",
         "scope": "yuuki",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
@@ -15163,7 +15163,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 34,
-        "trigger": "Route=E",
+        "trigger": "Route = E",
         "scope": "yuuki",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
@@ -15709,33 +15709,58 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     scrollbar-color : var(--tk-border, #5f9696) var(--tk-glass-track, rgba(0, 34, 34, 0.6));
 }
 
-.tk-tw-stats-box {
-    display         : flex;
-    flex-direction  : column;
-    gap             : 3px;
-    padding         : 8px 11px;
-    margin-bottom   : 10px;
+.tk-tw-stats-grid {
+    display                 : grid;
+    grid-template-columns   : repeat(2, minmax(0, 1fr));
+    gap                     : 6px;
+    margin-bottom           : 10px;
+}
+
+.tk-tw-stat-card {
+    padding         : 6px 9px;
     border-radius   : 6px;
     background      : rgba(255, 255, 255, 0.08);
     border          : 1px solid rgba(255, 255, 255, 0.16);
+    font-size       : 12.2px;
+    line-height     : 1.35;
+    color           : var(--tk-tv-text, #f2fafa);
     box-sizing      : border-box;
 }
 
-.tk-tw-stat-line {
-    font-size       : 12.5px;
-    line-height     : 1.42;
-    color           : var(--tk-tv-text, #f2fafa);
-}
-
-.tk-tw-stat-line b {
+.tk-tw-stat-card b {
     color       : #ffffff;
     font-weight : 700;
 }
 
-.tk-tw-stat-num {
-    color                   : var(--tk-mp-eq, #6fd3d3);
-    font-weight             : 600;
-    font-variant-numeric    : tabular-nums;
+.tk-tw-unread-dot {
+    display         : inline-block;
+    width           : 6px;
+    height          : 6px;
+    flex            : 0 0 6px;
+    border-radius   : 50%;
+    background      : #ffffff;
+    margin-left     : auto;
+    align-self      : center;
+    animation       : tkLivePulse 1s ease-in-out infinite;
+}
+
+#takafuji_tweet_btn {
+    display         : inline-flex;
+    align-items     : center    !important;
+    justify-content : center    !important;
+    gap             : 6px       !important;
+}
+
+#takafuji_tweet_btn.tk-tw-btn-hidden {display: none !important}
+
+.tk-tw-btn-dot {
+    display         : inline-block;
+    width           : 6px;
+    height          : 6px;
+    flex            : 0 0 6px;
+    border-radius   : 50%;
+    background      : var(--tk-base, #006464);
+    animation       : tkLivePulse 1s ease-in-out infinite;
 }
 
 .tk-tw-feed {
@@ -15827,7 +15852,7 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
 .tk-tw-actions {
     display                 : flex;
     align-items             : center;
-    gap                     : 16px;
+    gap                     : 10px;
     margin-top              : 6px;
     font-size               : 11.5px;
     color                   : var(--tk-tv-sub, #9cc6c6);
@@ -15838,7 +15863,7 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
 .tk-tw-act {
     display     : inline-flex;
     align-items : center;
-    gap         : 4px;
+    gap         : 3.5px;
 }
 
 .tk-tw-act svg {
@@ -15846,8 +15871,11 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     height  : 13px;
     display : block;
     flex    : 0 0 auto;
-    opacity : 0.85;
 }
+
+.tk-tw-act-like     svg {color: #e85d75}
+.tk-tw-act-comment  svg {color: #4fb3e8}
+.tk-tw-act-repost   svg {color: #3ecf8e}
 
 .tk-tw-thread {
     display         : flex;
@@ -15889,6 +15917,40 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
     color       : var(--tk-tv-meta, #cbe8e8);
     word-break  : break-word;
 }
+
+.tk-tw-more-below {
+    position        : absolute;
+    left            : 50%;
+    bottom          : 12px;
+    transform       : translate(-50%, 6px);
+    z-index         : 5;
+    display         : inline-flex;
+    align-items     : center;
+    gap             : 5px;
+    padding         : 4px 12px;
+    border-radius   : 99px;
+    background      : var(--tk-header-mid, #005757);
+    border          : 1px solid var(--tk-mp-eq, #6fd3d3);
+    color           : #ffffff;
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    font-size       : 12px;
+    font-weight     : 600;
+    line-height     : 1.3;
+    cursor          : pointer;
+    opacity         : 0;
+    pointer-events  : none;
+    transition      : opacity 0.16s ease, transform 0.16s ease, background-color 0.14s ease;
+    outline         : none;
+    white-space     : nowrap;
+}
+
+.tk-tw-more-below.is-visible {
+    opacity         : 1;
+    transform       : translate(-50%, 0);
+    pointer-events  : auto;
+}
+
+.tk-tw-more-below:hover {background: var(--tk-active-hover-top, #008888)}
 
 .tk-tw-empty {
     padding         : 16px 12px;
@@ -18440,10 +18502,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     let takafujiTweetSavedPos   = null;
     let takafujiTweetSeen       = {};
+    let takafujiTweetRead       = {};
     let takafujiTweetSeq        = 0;
-    const TW_ICON_COMMENT       = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h11a1 1 0 0 1 1 1v6.2a1 1 0 0 1-1 1H6.2L3 14v-2.3h-.5a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1z"/></svg>';
-    const TW_ICON_REPOST        = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11.5 2.5 14 5l-2.5 2.5"/><path d="M2.5 8V6.5A1.5 1.5 0 0 1 4 5h10"/><path d="M4.5 13.5 2 11l2.5-2.5"/><path d="M13.5 8v1.5A1.5 1.5 0 0 1 12 11H2"/></svg>';
-    const TW_ICON_FAV           = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13.5s-5.2-3.2-5.2-6.8A3 3 0 0 1 8 4.6a3 3 0 0 1 5.2 2.1c0 3.6-5.2 6.8-5.2 6.8z"/></svg>';
+    const TW_ICON_LIKE          = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 13.8s-5.5-3.3-5.5-7A3.2 3.2 0 0 1 8 4.6a3.2 3.2 0 0 1 5.5 2.2c0 3.7-5.5 7-5.5 7z"/></svg>';
+    const TW_ICON_COMMENT       = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M2.6 3h10.8A1.6 1.6 0 0 1 15 4.6v6a1.6 1.6 0 0 1-1.6 1.6H6.3L3.1 14.5a.45.45 0 0 1-.7-.37V12.2A1.6 1.6 0 0 1 1 10.6v-6A1.6 1.6 0 0 1 2.6 3z"/></svg>';
+    const TW_ICON_REPOST        = '<svg viewBox="0 0 16 16" fill="none"><path d="M2.5 8V6.3A1.8 1.8 0 0 1 4.3 4.5h8.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M11.2 2 14.5 4.5 11.2 7V2z" fill="currentColor"/><path d="M13.5 8v1.7a1.8 1.8 0 0 1-1.8 1.8H3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4.8 14 1.5 11.5 4.8 9v5z" fill="currentColor"/></svg>';
 
     function escapeTweetHtml(str) {return String(str == null ? "" : str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")}
 
@@ -18495,12 +18558,27 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         if (trig === "PrimaryPassed")   return Boolean(st.primaryPassed);
-        if (trig === "Eighty>0")        return (Number(st.Eighty) || 0) > 0;
         if (trig === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
         if (trig === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
 
         const routeMatch = trig.match(/^Route\s*=\s*([A-E])$/i);
         if (routeMatch) return String(st.Route || "").toUpperCase() === routeMatch[1].toUpperCase();
+
+        const cmpMatch = trig.match(/^([A-Za-z]+)\s*(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
+
+        if (cmpMatch) {
+            const curVal    = Number(st[cmpMatch[1]]) || 0;
+            const op        = cmpMatch[2];
+            const rhs       = parseInt(cmpMatch[3], 10);
+
+            if (op === ">")     return curVal >     rhs;
+            if (op === ">=")    return curVal >=    rhs;
+            if (op === "<")     return curVal <     rhs;
+            if (op === "<=")    return curVal <=    rhs;
+            if (op === "!=")    return curVal !==   rhs;
+
+            return curVal === rhs;
+        }
 
         return false;
     }
@@ -18549,32 +18627,20 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
 
         if (mode === "yuuki") {
-            const routeMap = {
-                A: "Security",
-                B: "Moderate",
-                C: "Independent",
-                D: "Black",
-                E: "Moheiji",
-            };
-
-            const routeVal  = st.Route              || "B";
             const poise     = Number(st.Poise)      || 0;
             const budget    = Number(st.Budget)     || 0;
             const crc       = Number(st.CRC)        || 0;
             const chisato   = Number(st.Chisato)    || 0;
             const mouri     = Number(st.Mouri)      || 0;
             const satsuki   = Number(st.Satsuki)    || 0;
-            const eighty    = Number(st.Eighty)     || 0;
 
             return [
-                {label: "Route",    text: routeMap[routeVal] || "Moderate", num: routeVal},
                 {label: "Poise",    text: poise     >=  4   ? "Solid"   : (poise    >= 2 ? "Steady"     : (poise    >= 0    ? "Earnest"     : "Rattled")), num: poise},
                 {label: "Budget",   text: budget    >=  4   ? "Flush"   : (budget   >= 3 ? "Healthy"    : (budget   >= 2    ? "Positive"    : (budget   >= 1    ? "Shoestring"  : "Depleted"))),    num: budget},
                 {label: "CRC",      text: crc       <=  -50 ? "Split"   : (crc      >= 5 ? "United"     : (crc      >= 3    ? "Solid"       : (crc      >= 1    ? "Supportive"  : "Tense"))),       num: crc        <= -50 ? "Out"  : crc},
                 {label: "Chisato",  text: chisato   <=  -50 ? "Out"     : (chisato  >= 3 ? "Devoted"    : (chisato  >= 1    ? "Steadfast"   : (chisato  >= 0    ? "Cautious"    : "Strained"))),    num: chisato    <= -50 ? "Left" : chisato},
                 {label: "Mouri",    text: mouri     >=  3   ? "Aligned" : (mouri    >= 1 ? "Cordial"    : (mouri    >= -1   ? "Neutral"     : (mouri    >= -3   ? "Frosty"      : "Burned"))),      num: mouri},
-                {label: "Satsuki",  text: satsuki   >=  4   ? "CLose"   : (satsuki  >= 2 ? "Warming"    : (satsuki  >= 1    ? "Cautious"    : "Rival")), num: satsuki},
-                {label: "80% Rule", text: eighty    >   0   ? "Repeal"  : "Keep", num: eighty},
+                {label: "Satsuki",  text: satsuki   >=  4   ? "Close"   : (satsuki  >= 2 ? "Warming"    : (satsuki  >= 1    ? "Cautious"    : "Rival")), num: satsuki},
             ];
         }
 
@@ -18599,9 +18665,54 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return false;
     }
 
+    function hasUnreadTweetItems() {
+        syncTweetSeen();
+
+        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
+        const curSlot   = getCurrentTweetSlot();
+
+        for (let i = 0; i < allPosts.length; i++) {
+            const p = allPosts[i];
+
+            const meta = takafujiTweetSeen[p.id];
+            if (!meta) continue;
+
+            const rd = takafujiTweetRead[p.id];
+            if (!rd || !rd.seen) return true;
+
+            const age = Math.max(0, curSlot - meta.firstSlot);
+
+            const visCount = (p.replies || []).filter(function (r) {return (Number(r.delay) || 0) <= age}).length;
+            if (visCount > (rd.replies || 0)) return true;
+        }
+
+        return false;
+    }
+
+    function markAllTweetsRead() {
+        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
+        const curSlot   = getCurrentTweetSlot();
+
+        for (let i = 0; i < allPosts.length; i++) {
+            const p = allPosts[i];
+
+            const meta = takafujiTweetSeen[p.id];
+            if (!meta) continue;
+
+            const age = Math.max(0, curSlot - meta.firstSlot);
+
+            const visCount = (p.replies || []).filter(function (r) {return (Number(r.delay) || 0) <= age}).length;
+            takafujiTweetRead[p.id] = {seen: true, replies: visCount};
+        }
+    }
+
     function closeTweetWindow() {
         const win = document.getElementById("takafuji_tweet_window");
-        if (win) win.classList.remove("is-open");
+
+        if (win && win.classList.contains("is-open")) {
+            markAllTweetsRead       ();
+            win.classList.remove    ("is-open");
+        }
 
         syncTweetButtonPressed();
     }
@@ -18617,22 +18728,22 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         const curSlot       = getCurrentTweetSlot();
         const statLines     = buildStatLines();
-        const statsBox      = document.createElement("div");
-        statsBox.className  = "tk-tw-stats-box";
+        const statsGrid     = document.createElement("div");
+        statsGrid.className = "tk-tw-stats-grid";
 
         statLines.forEach(function (item) {
-            const line      = document.createElement("div");
-            line.className  = "tk-tw-stat-line";
-            line.innerHTML  = '<b>' + escapeTweetHtml(item.label) + ':</b> ' + escapeTweetHtml(item.text) + ' <span class="tk-tw-stat-num">(' + escapeTweetHtml(item.num) + ')</span>';
+            const card      = document.createElement("div");
+            card.className  = "tk-tw-stat-card";
+            card.innerHTML  = '<b>' + escapeTweetHtml(item.label) + ':</b> ' + escapeTweetHtml(item.text);
 
-            statsBox.appendChild(line);
+            statsGrid.appendChild(card);
         });
 
         const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
         const visible   = allPosts.filter(function (p) {return Boolean(takafujiTweetSeen[p.id])}).sort(function (a, b) {return takafujiTweetSeen[b.id].seq - takafujiTweetSeen[a.id].seq});
 
         body.innerHTML = "";
-        body.appendChild(statsBox);
+        body.appendChild(statsGrid);
 
         if (!visible.length) {
             const empty         = document.createElement("div");
@@ -18651,6 +18762,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const age       = Math.max(0, curSlot - meta.firstSlot);
             const replies   = (post.replies || []).filter(function (r) {return (Number(r.delay) || 0) <= age});
             const counts    = computeTweetCounters(post, age, replies.length);
+            const readInfo  = takafujiTweetRead[post.id];
+            const isUnread  = !readInfo || !readInfo.seen;
+            const readReps  = readInfo ? (readInfo.replies || 0) : 0;
             const card      = document.createElement("div");
             card.className  = "tk-tw-card";
             const main      = document.createElement("div");
@@ -18679,12 +18793,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 '<div class="tk-tw-meta">' +
                     '<span class="tk-tw-author">' + escapeTweetHtml(post.author) + '</span>' +
                     '<span class="tk-tw-handle">' + escapeTweetHtml(post.handle) + '</span>' +
+                    (isUnread ? '<span class="tk-tw-unread-dot" title="New"></span>' : '') +
                 '</div>' +
                 '<div class="tk-tw-text">' + formatTweetBodyHtml(post.text) + '</div>' +
                 '<div class="tk-tw-actions">' +
-                    '<span class="tk-tw-act" title="Comments">'  + TW_ICON_COMMENT + '<span>' + counts.comments  + '</span></span>' +
-                    '<span class="tk-tw-act" title="Reposts">'   + TW_ICON_REPOST  + '<span>' + counts.reposts   + '</span></span>' +
-                    '<span class="tk-tw-act" title="Favorites">' + TW_ICON_FAV     + '<span>' + counts.favorites + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-like" title="Likes">'       + TW_ICON_LIKE    + '<span>' + counts.favorites + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-comment" title="Comments">' + TW_ICON_COMMENT + '<span>' + counts.comments  + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-repost" title="Reposts">'   + TW_ICON_REPOST  + '<span>' + counts.reposts   + '</span></span>' +
                 '</div>';
 
             main.appendChild(av);
@@ -18695,8 +18810,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const thread        = document.createElement("div");
                 thread.className    = "tk-tw-thread";
 
-                replies.forEach(function (r) {
+                replies.forEach(function (r, idx) {
                     const depth             = Math.max(1, Math.min(4, Number(r.depth) || 1));
+                    const rUnread           = idx >= readReps;
                     const rEl               = document.createElement("div");
                     rEl.className           = "tk-tw-reply-item";
                     rEl.style.marginLeft    = ((depth - 1) * 14) + "px";
@@ -18705,6 +18821,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         '<div class="tk-tw-reply-meta">' +
                             '<span class="tk-tw-reply-author">' + escapeTweetHtml(r.author) + '</span>' +
                             '<span class="tk-tw-reply-handle">' + escapeTweetHtml(r.handle) + '</span>' +
+                            (rUnread ? '<span class="tk-tw-unread-dot" title="New"></span>' : '') +
                         '</div>' +
                         '<div class="tk-tw-reply-text">' + formatTweetBodyHtml(r.text) + '</div>';
                     thread.appendChild(rEl);
@@ -18727,6 +18844,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         const isOpen = Boolean(win && win.classList.contains("is-open"));
         btn.setAttribute("aria-pressed", String(isOpen));
+
+        const showDot   = !isOpen && !isElectionCoverageActive() && hasUnreadTweetItems();
+        let dot         = btn.querySelector(".tk-tw-btn-dot");
+
+        if (showDot && !dot) {
+            dot             = document.createElement("span");
+            dot.className   = "tk-tw-btn-dot";
+
+            btn.appendChild(dot);
+        } else if (!showDot && dot) dot.remove();
     }
 
     function clampTweetWindowPos(win, left, top) {
@@ -18741,6 +18868,36 @@ table.takafuji-styled-table .takafuji-table-swatch {
         };
     }
 
+    function syncTweetMoreBelow() {
+        const win = document.getElementById("takafuji_tweet_window");
+        if (!win) return;
+
+        const body = win.querySelector(".tk-tw-body");
+
+        const pill = win.querySelector(".tk-tw-more-below");
+        if (!body || !pill) return;
+
+        if (!win.classList.contains("is-open")) {
+            pill.classList.remove("is-visible");
+            return;
+        }
+
+        const bodyRect  = body.getBoundingClientRect();
+        const dots      = body.querySelectorAll(".tk-tw-unread-dot");
+        let hasBelow    = false;
+
+        for (let i = 0; i < dots.length; i++) {
+            const r = dots[i].getBoundingClientRect();
+
+            if (r.top > bodyRect.bottom - 2) {
+                hasBelow = true;
+                break;
+            }
+        }
+
+        pill.classList.toggle("is-visible", hasBelow);
+    }
+
     function ensureTweetWindow() {
         let win = document.getElementById("takafuji_tweet_window");
         if (win) return win;
@@ -18753,9 +18910,32 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 '<button type="button" id="takafuji_tweet_close" aria-label="Close">✕</button>' +
                 '<span>Tweet</span>' +
             '</div>' +
-            '<div class="tk-tw-body"></div>';
+            '<div class="tk-tw-body"></div>' +
+            '<button type="button" class="tk-tw-more-below">More Below ↓</button>';
 
         document.body.appendChild(win);
+
+        const bodyEl    = win.querySelector(".tk-tw-body");
+        const morePill  = win.querySelector(".tk-tw-more-below");
+
+        if (bodyEl) bodyEl.addEventListener("scroll", syncTweetMoreBelow, {passive: true});
+
+        if (morePill && bodyEl) morePill.addEventListener("click", function () {
+            const bodyRect  = bodyEl.getBoundingClientRect();
+            const dots      = bodyEl.querySelectorAll(".tk-tw-unread-dot");
+
+            for (let i = 0; i < dots.length; i++) {
+                const r = dots[i].getBoundingClientRect();
+
+                if (r.top > bodyRect.bottom - 2) {
+                    const target = dots[i].closest(".tk-tw-reply-item, .tk-tw-card") || dots[i];
+                    target.scrollIntoView({behavior: "smooth", block: "nearest"});
+
+                    break;
+                }
+            }
+        });
+
         const closeBtn = win.querySelector("#takafuji_tweet_close");
 
         if (closeBtn) closeBtn.addEventListener("click", function (ev) {
@@ -18820,8 +19000,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     win.style.top           = pos.top  + "px";
                     takafujiTweetSavedPos   = pos;
                 }
+
+                syncTweetMoreBelow();
             });
-        } else win.classList.remove("is-open");
+        } else {
+            markAllTweetsRead       ();
+            win.classList.remove    ("is-open");
+        }
 
         syncTweetButtonPressed();
     }
@@ -18835,10 +19020,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 return;
             }
 
+            const win = document.getElementById("takafuji_tweet_window");
+
+            const isOpen = Boolean(win && win.classList.contains("is-open"));
+            if (isOpen) markAllTweetsRead();
+
             syncTweetSeen();
 
-            const win = document.getElementById("takafuji_tweet_window");
-            if (win && win.classList.contains("is-open")) renderTweetWindowContent();
+            if (isOpen) {
+                renderTweetWindowContent    ();
+                requestAnimationFrame       (syncTweetMoreBelow);
+            }
 
             syncTweetButtonPressed();
         };
@@ -18886,6 +19078,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 }
 
                 if (tweetBtn) {
+                    tweetBtn.classList.toggle("tk-tw-btn-hidden", !visitsEnabled);
                     if (tweetBtn.style.display !== wantDisplay) tweetBtn.style.display = wantDisplay;
 
                     if (!visitsEnabled) {
@@ -21844,20 +22037,35 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q03") return "Q04";
     if (curQid === "Q04") return "Q05";
     if (curQid === "Q05") return "Q06";
+    if (curQid === "Q06") return "Q07";
+    if (curQid === "Q07") return "Q08";
+    if (curQid === "Q08") return R === "A" ? "Q09A" : (R === "B" ? "Q09B" : "Q09C");
 
-    if (curQid === "Q06") {
+    function unlockYuukiVisits() {
         if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {
             campaignTrail_temp.election_json[0].fields.has_visits = 1;
         }
-
-        return "Q07";
     }
 
-    if (curQid === "Q07")                               return "Q08";
-    if (curQid === "Q08")                               return R === "A"                            ? "Q09A"    : (R === "B" ? "Q09B" : "Q09C");
-    if (curQid === "Q09A")                              return "Q10A";
-    if (curQid === "Q09B")                              return choiceIdx === 3 ? "Q10BC" : "Q09-2B";
-    if (curQid === "Q09-2B" || curQid === "Q09C")       return "Q10BC";
+    if (curQid === "Q09A") {
+        unlockYuukiVisits();
+        return "Q10A";
+    }
+
+    if (curQid === "Q09B") {
+        if (choiceIdx === 3) {
+            unlockYuukiVisits();
+            return "Q10BC";
+        }
+
+        return "Q09-2B";
+    }
+
+    if (curQid === "Q09-2B" || curQid === "Q09C") {
+        unlockYuukiVisits();
+        return "Q10BC";
+    }
+
     if (curQid === "Q10A"   || curQid === "Q10BC")      return "Q11";
     if (curQid === "Q11")                               return "Q12";
     if (curQid === "Q12")                               return R === "A"                            ? "Q13A"    : "Q13BCD";

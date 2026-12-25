@@ -1,19 +1,19 @@
-[0% | all] Takafuji Commuter (@meijo_line_pain)
+[0% | All] Takafuji Commuter (@meijo_line_pain)
 Meijo Line was packed like sardines again and everyone is playing Pokemon B&W on their DS. Meanwhile I'm just trying to stay awake before homeroom
 > [+1] Dorm 304 (@dorm_304): Picked Snivy and immediately regretted it against the first gym
 >> [+3] Canteen Regular (@canteen_curry): Skill issue. Oshawott gang stays winning
 > [+2] Library Sleeper (@quiet_stack_4f): I heard there was another "personal injury accident"?
 
-[0% | all] Asougi Campus Desk (@asougi_news)
+[0% | All] Asougi Campus Desk (@asougi_news)
 BREAKING: Following Oosawa Yuina's resignation and probation, Security has confirmed it will NOT field an official candidate for #Takafuji2010
 
-[0% | all] Dokkei256 (@dokkei256)
+[0% | All] Dokkei256 (@dokkei256)
 Preliminary #Takafuji2010 model: Satsuki +4.4%, Moheiji close 2nd. The Runoff has not been cleared by a non-Big Three ticket since Daiki Santoso in 2003
 
-[0% | all] Library Sleeper (@quiet_stack_4f)
+[0% | All] Library Sleeper (@quiet_stack_4f)
 Finally cooled down enough to walk from the Metro without melting. Can we like, not, with this heat?
 
-[0% | satsuki] Asougi Campus Desk (@asougi_news)
+[0% | Satsuki] Asougi Campus Desk (@asougi_news)
 Head Treasurer Shinonome Satsuki has formally launched her presidential bid. Her manifesto promises strict ROI audits and potential dissolution for underperforming clubs #Takafuji2010
 > [+0] Saga Reiji (@reiji_gk): Calling hobby clubs "underperforming" like we're a factory floor is insane
 >> [+1] Asahara Tomoki (@asahara_256): Technically, the audit metric is yen-per-active-member, not factory output
@@ -25,10 +25,10 @@ Head Treasurer Shinonome Satsuki has formally launched her presidential bid. Her
 >> [+3] FinAid Student (@finaid_anon): Funny how nobody ever audits the Track Team though
 >>> [+5] Veritas (@veritas_0x00): lmao ratiod by a finaid, pack it up @track_bench
 
-[0% | satsuki] KitsuNews (@kitsunews_tk)
+[0% | Satsuki] KitsuNews (@kitsunews_tk)
 EXCLUSIVE: Is the Ice Queen plotting to turn the AHW into a parking lot? Read our 12-page exposé—and try KitsuFocus® Exam Drops!
 
-[Q07 | yuuki] Asougi Campus Desk (@asougi_news)
+[Q07 | Yuuki] Asougi Campus Desk (@asougi_news)
 LATE FILING: Second-year Ooshima Yuuki of the Culinary Research Club has filed Primary paperwork to oppose Satsuki's Club Reform Plan. Yes, the snack club #Takafuji2010
 > [+0] Dorm 304 (@dorm_304): Who?
 > [+0] Oboro (@oboro_crc): IT'S OO-JI-MA!! NOT OOSHIMA!! @asougi_news fix it right now
@@ -38,21 +38,21 @@ LATE FILING: Second-year Ooshima Yuuki of the Culinary Research Club has filed P
 >> [+3] Track Benchwarmer (@track_bench): He's not even clearing 1%, let alone 10. Free Primary booth strat
 >>> [+4] Ariake Mieru (@ariake_doujin): Bookmarking this tweet for Primary Night
 
-[5% | all] Kopiko Fiend (@kopiko_addict)
+[5% | All] Kopiko Fiend (@kopiko_addict)
 Takos is out of Kopiko AGAIN. Swear to god GA buys out the truck just to spite me
 
-[8% | all] Veritas (@veritas_0x00)
+[8% | All] Veritas (@veritas_0x00)
 twitter rolled out the new two-pane web ui and half of campus is still getting the fail whale on school wifi. also whoever is torrenting halo reach in the dorms please cap your upload
 
-[10% | all] Ariake Mieru (@ariake_doujin)
+[10% | All] Ariake Mieru (@ariake_doujin)
 Just finished the K-On movie and I am NOT okay. DO NOT talk to me tomorrow unless you brought tissues or election gossip
 > [+1] Dorm 304 (@dorm_304): Tenshi ni Fureta yo broke me. Literally staring at my ceiling right now
 >> [+2] Saga Reiji (@reiji_gk): Grown seniors crying in the hallway today, I saw it with my own eyes
 
-[12% | all] Canteen Regular (@canteen_curry)
+[12% | All] Canteen Regular (@canteen_curry)
 Can the Ginji-cho arcade stop playing Heavy Rotation every friggin time?
 
-[15% | yuuki] Saga Reiji (@reiji_gk)
+[15% | Yuuki] Saga Reiji (@reiji_gk)
 If Treasury guts the hobby clubs over "ROI" then half the AHW is dead by winter. GK is #WithYuuki—at least the guy knows what a clubroom is for #Takafuji2010
 > [+1] Treasury Intern (@treasury_desk): Nobody is "gutting" active clubs. Submit clean activity logs and you keep your charter. It's basic accounting
 >> [+2] Saga Reiji (@reiji_gk): Oh sure, "basic accounting" where a 6-person hobby club has to match the gymnasium's headcount to survive
@@ -62,60 +62,60 @@ If Treasury guts the hobby clubs over "ROI" then half the AHW is dead by winter.
 >> [+4] Track Benchwarmer (@track_bench): Please do, maybe you guys will finally get some cardio
 >>> [+5] Monkeys (@monkeys_crc): SAY THAT TO OUR FACE YOU PRICK!!
 
-[15% | satsuki] Asahara Tomoki (@asahara_256)
+[15% | Satsuki] Asahara Tomoki (@asahara_256)
 Our model estimates that Satsuki's proposal would trim outlays over the baseline window, though transition costs and coalition pushback could partially offset savings
 > [+0] Monkeys (@monkeys_crc): Can you say that again in English?
 >> [+1] Asahara Tomoki (@asahara_256): The sentence above is already in English
 >>> [+2] Monkeys (@monkeys_crc): bruh
 
-[Route=A | yuuki] Asougi Campus Desk (@asougi_news)
+[Route = A | Yuuki] Asougi Campus Desk (@asougi_news)
 SHOCK: The Oojima campaign has unveiled its "Contract with Takafuji"—remarkably polished for a snack club. Rumors of Security backing intensify #Takafuji2010
 > [+1] Veritas (@veritas_0x00): pdf metadata on that manifesto wasn't even scrubbed lol. interesting font choice, "grassroots" team
 >> [+3] Shiohama Hidaka (@hidaka_asougi): DM me that screenshot immediately
 
-[18% | all] Dorm 304 (@dorm_304)
+[18% | All] Dorm 304 (@dorm_304)
 Heard cigarettes are getting more expensive. Faculty lounge is gonna be a warzone next month
 
-[20% | all] Shiohama Hidaka (@hidaka_asougi)
+[20% | All] Shiohama Hidaka (@hidaka_asougi)
 POLL: Why does Moheiji always look like that? Asking for a feature piece #Takafuji2010
 
-[22% | all] FinAid Student (@finaid_anon)
+[22% | All] FinAid Student (@finaid_anon)
 Track Team knocked my tray over in the canteen again and walked off laughing. Funny how nobody remembers their last trophy is from 1994
 
-[25% | all] Takafuji Commuter (@meijo_line_pain)
+[25% | All] Takafuji Commuter (@meijo_line_pain)
 Saw someone trying to run Minecraft Alpha on the lab PC and the table literally melted. Not just the PC; the table too
 > [+1] Veritas (@veritas_0x00): sucks to be them. ours is running just fine
 
-[28% | all] Monkeys (@monkeys_crc)
+[28% | All] Monkeys (@monkeys_crc)
 THREE CANS OF FRENZY MAX AND WE CAN HEAR COLORS!! WHO NEEDS SLEEP WHEN YOU HAVE FLYER STAPLING AT 11PM!!
 > [+1] Library Sleeper (@quiet_stack_4f): Please stop vibrating
 
-[32% | all] Dorm 304 (@dorm_304)
+[32% | All] Dorm 304 (@dorm_304)
 Somebody at the Main Hall just asked if the spinning top at the end of Inception fell over and started a 40-minute argument in the middle of the hallway
 > [+0] Library Sleeper (@quiet_stack_4f): IT WOBBLED RIGHT BEFORE THE CUT. HE'S AWAKE
 >> [+1] Veritas (@veritas_0x00): irrelevant. his wedding ring is the real totem, not the top. read the script
 >>> [+2] Canteen Regular (@canteen_curry): wait WHAT?! I need to rewatch the whole movie now!!
 > [+3] Asahara Tomoki (@asahara_256): The ambiguity is the structural point of the final frame. Arguing the physics is unproductive
 
-[35% | yuuki] Ariake Mieru (@ariake_doujin)
+[35% | Yuuki] Ariake Mieru (@ariake_doujin)
 Primary booths are going up across the quad! Come to the CRC booth for Oojima Rolls and cosplay! #Takafuji2010 #WithYuuki
 
-[35% | satsuki] Asougi Campus Desk (@asougi_news)
+[35% | Satsuki] Asougi Campus Desk (@asougi_news)
 Primary Day tomorrow with over 100 registered candidates. Satsuki and Moheiji remain heavy favorites to make the Runoff; all eyes on whether an Independent can crack 10% #Takafuji2010
 
-[PrimaryPassed | yuuki] Asougi Campus Desk (@asougi_news)
+[PrimaryPassed | Yuuki] Asougi Campus Desk (@asougi_news)
 HISTORIC UPSET: Oojima Yuuki has cleared the 10% Primary threshold—the first Independent since 2003! The Big Three has a real fight on its hands #Takafuji2010
 > [+0] Ariake Mieru (@ariake_doujin): @track_bench HI REMEMBER WHEN YOU SAID HE WOULDN'T CLEAR 1%?!
 >> [+1] Oboro (@oboro_crc): WE DID IT!! FREE OOJIMA ROLLS FOR EVERYONE IN THE QUAD!!
 > [+2] Dokkei256 (@dokkei256): Arts and Hobbies Wing voters heavily swung Independent at numbers not seen since Daiki Santoso
 
-[42% | all] Ginji-cho Regular (@ginjicho_eats)
+[42% | All] Ginji-cho Regular (@ginjicho_eats)
 Grabbed cheap palm sugar and pandan rolls in Little Jakarta before catching the Meijo back. Why does Takos charge double for the exact same stuff?
 
-[45% | all] Library Sleeper (@quiet_stack_4f)
+[45% | All] Library Sleeper (@quiet_stack_4f)
 Making a wish that midterms get canceled and the vending machine stops eating my 100-yen coins
 
-[48% | all] Veritas (@veritas_0x00)
+[48% | All] Veritas (@veritas_0x00)
 reminder that the 80% rule was written before half of ginji-cho's malls even existed. forcing clubs to buy overpriced supplies from takos is literally a captive monopoly #Takafuji2010 #WithYuuki
 > [+0] Takos Regular (@takos_loyalist): Without the 80% Rule Takos closes in six months, and good luck rushing to Ginji-cho between 4th and 5th period for lunch
 >> [+1] Ginji-cho Regular (@ginjicho_eats): The Meijo Line takes 15 minutes?? And maybe Takos wouldn't go broke if a pack of flour wasn't marked up 45%
@@ -126,57 +126,57 @@ reminder that the 80% rule was written before half of ginji-cho's malls even exi
 >>> [+4] FinAid Student (@finaid_anon): Some of us can barely afford Takos prices as it is. Lower costs help regular students way more than protecting one shop's margin
 >>>> [+5] Takos Regular (@takos_loyalist): Talk to me when the closest convenience store is three stops away in the rain
 
-[52% | all] Canteen Regular (@canteen_curry)
+[52% | All] Canteen Regular (@canteen_curry)
 WHEN IS GTR5 ACTUALLY COMING OUT??? At this rate that stupid monorail will be done before the game is
 
-[55% | all] Takafuji Commuter (@meijo_line_pain)
+[55% | All] Takafuji Commuter (@meijo_line_pain)
 Everyone is glued to their phones watching GeGeGe no Nyobo. Should I watch it too?
 
-[58% | all] Shiohama Hidaka (@hidaka_asougi)
+[58% | All] Shiohama Hidaka (@hidaka_asougi)
 Town Hall coming up! Asougi, Dokkei256, and KitsuNews (ew) all have floor mics. Bring popcorns #Takafuji2010
 
-[62% | all] Asahara Tomoki (@asahara_256)
+[62% | All] Asahara Tomoki (@asahara_256)
 Town Hall recap: Fiscal questions received mostly rhetorical deflections. Full transcript and precinct-weighted issue scores imminently
 
-[65% | all] Kirsche Verstahl (@kirsche_kn)
+[65% | All] Kirsche Verstahl (@kirsche_kn)
 My Town Hall question had the entire Main Hall gasping! Mainstream campus media like @asougi_news would NEVER dare ask the real questions~ #KitsuNews
 > [+1] Shiohama Hidaka (@hidaka_asougi): They were gasping because you spent two minutes plugging exam tonics before asking the question
 
-[Eighty>0 | yuuki] Asougi Campus Desk (@asougi_news)
+[Eighty > 0 | Yuuki] Asougi Campus Desk (@asougi_news)
 TENSE: Oojima's pledge to repeal the 80% Rule has ignited fierce pushback from campus vendor loyalists at Takos—while drawing loud cheers from cash-strapped hobby clubs #Takafuji2010
 > [+1] Takos Regular (@takos_loyalist): Keep the 80% Rule! Don't kill campus businesses for cheap campaign applause!
 >> [+2] Saga Reiji (@reiji_gk): Competitive bidding isn't "killing" anyone, it's telling a monopoly to compete
 
-[68% | all] Kopiko Fiend (@kopiko_addict)
+[68% | All] Kopiko Fiend (@kopiko_addict)
 Metro Station turnstiles were pure chaos this morning. Stop shoving flyers and just let me buy bread in peace!
 
-[72% | all] Ariake Mieru (@ariake_doujin)
+[72% | All] Ariake Mieru (@ariake_doujin)
 Fall season is stacked—Bakuman and Index II are already eating into my winter Comiket schedule. Send more Frenzy MAX
 
-[Route=E | yuuki] Asougi Campus Desk (@asougi_news)
+[Route = E | Yuuki] Asougi Campus Desk (@asougi_news)
 SHOCKING: Following a bitter split with his own club, Oojima Yuuki has been spotted entering General Affairs HQ for closed-door talks with Tatsumi Moheiji #Takafuji2010
 > [+1] Library Sleeper (@quiet_stack_4f): Wait... the grassroots guy just teamed up with General Affairs?! What is happening?!
 >> [+3] Kirsche Verstahl (@kirsche_kn): CALLED IT!! Top 10 campus betrayals of the decade~ #KitsuNews
 
-[DateRevealed | satsuki] Asougi Campus Desk (@asougi_news)
+[DateRevealed | Satsuki] Asougi Campus Desk (@asougi_news)
 BOMBSHELL: Head Treasurer Shinonome Satsuki has publicly acknowledged a personal relationship with rival candidate Oojima Yuuki during the live Main Hall debate! #Takafuji2010
 > [+0] Ariake Mieru (@ariake_doujin): HUH?!?! MY SHIP IS CANON?!?! SCREAMING IN THE DORMS!!
 >> [+1] Dorm 304 (@dorm_304): Shut up
 > [+0] Kirsche Verstahl (@kirsche_kn): Forget the Club Reform Plan, this is the scoop of the century!!
 > [+2] Asahara Tomoki (@asahara_256): Updating turnout variance model to account for... romance? I hate this job
 
-[YuukiOut | satsuki] Asougi Campus Desk (@asougi_news)
+[YuukiOut | Satsuki] Asougi Campus Desk (@asougi_news)
 With Independent Oojima Yuuki out of the race, the Runoff narrows to a fierce head-to-head clash between Treasury's Shinonome Satsuki and General Affairs' Tatsumi Moheiji #Takafuji2010
 
-[76% | all] Shiohama Hidaka (@hidaka_asougi)
+[76% | All] Shiohama Hidaka (@hidaka_asougi)
 Annex Hall spin room after the final debate is an absolute zoo. Surrogates yelling over each other while cameras roll—this is why I live for election season #Takafuji2010
 
-[82% | all] Dorm 304 (@dorm_304)
+[82% | All] Dorm 304 (@dorm_304)
 Did anyone else hear a huge bang near AHW last night? Security taped off the corridor before breakfast and nobody's saying a word
 > [+1] Veritas (@veritas_0x00): smelled like black powder in the stairwell. somebody crossed a serious line
 
-[88% | all] Dokkei256 (@dokkei256)
+[88% | All] Dokkei256 (@dokkei256)
 Final Runoff model: Satsuki +2.1, Library turnout crucial #Takafuji2010
 
-[94% | all] Asougi Campus Desk (@asougi_news)
+[94% | All] Asougi Campus Desk (@asougi_news)
 Election Day tomorrow. Six thousand students, eighteen precincts—one Student Council President #Takafuji2010
