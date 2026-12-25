@@ -2966,7 +2966,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1027,
         "fields": {
             "priority": 26,
-            "description": "Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the station—a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies. Standing behind the microphone, you look out at a crowd that isn't just curious anymore; they expect a real candidate for President. At the far edge of the park, you briefly catch sight of Oosawa—the girl from the Scandal; supposedly on probation—watching your stage with a cold, bitter stare before slipping into the crowd. How do you address the crowd for your first Runoff appearance?",
+            "description": "Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the metro station—a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies. Standing behind the microphone, you look out at a crowd that isn't just curious anymore; they expect a real candidate for President. At the far edge of the park, you briefly catch sight of Oosawa—the girl from the Scandal; supposedly on probation—watching your stage with a cold, bitter stare before slipping into the crowd. How do you address the crowd for your first Runoff appearance?",
             "likelihood": 1.0
         }
     },
@@ -3599,7 +3599,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10057,
         "fields": {
             "question": 1020,
-            "description": "Express deep disappointment and make it clear that we no longer trust his leadership or his department",
+            "description": "Express deep disappointment and make it clear that we no longer trust his leadership nor his department",
             "_takafujiChoiceIndex": 3
         }
     },
@@ -3914,7 +3914,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10092,
         "fields": {
             "question": 1031,
-            "description": "Reform the oversight committee first, without fixing how funds are managed, big promises are empty talk",
+            "description": "Reform the Oversight Committee first, without fixing how funds are managed, big promises are empty talk",
             "_takafujiChoiceIndex": 3
         }
     },
@@ -4184,7 +4184,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10122,
         "fields": {
             "question": 1040,
-            "description": "Call Mouri and ask Security's legal team to step in and assert jurisdiction over the Committee",
+            "description": "Call Mouri and ask Security's legal team to step in and assert jurisdiction over the Election Committee",
             "_takafujiChoiceIndex": 1
         }
     },
@@ -5106,7 +5106,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10099,
             "candidate": 1001,
-            "answer_feedback": "The committee rules in your favor, forcing Satsuki's team to give up the space and take a mild reprimand. Unfortunately, Satsuki's field captains blame the FinAid student and dock his shift pay. Your clubmates are glad to get the spot, yet Satsuki cools toward you and word of the docked pay hurts you with FinAid voters"
+            "answer_feedback": "The Election Committee rules in your favor, forcing Satsuki's team to give up the space and take a mild reprimand. Unfortunately, Satsuki's field captains blame the FinAid student and dock his shift pay. Your clubmates are glad to get the spot, yet Satsuki cools toward you and word of the docked pay hurts you with FinAid voters"
         }
     },
     {
@@ -5124,7 +5124,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10101,
             "candidate": 1001,
-            "answer_feedback": "You pack up and move down the walkway rather than put a struggling student in the crosshairs. Giving up the busy station corner frustrates your volunteers and trims your polling slightly, yet your quiet decency earns respect from both FinAid students and Satsuki herself"
+            "answer_feedback": "You pack up and move down the walkway rather than put a struggling student in the crosshairs. Giving up the busy metro station frustrates your volunteers and trims your polling slightly, yet your quiet decency earns respect from both FinAid students and Satsuki herself"
         }
     },
     {
@@ -5286,7 +5286,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10123,
             "candidate": 1001,
-            "answer_feedback": "Mifuyu's ledger is neat, yet when the committee spots the 30,000 yen entry, they flag it as suspect faculty financing. To shield Hazuki from disciplinary trouble, Mifuyu has to scramble through bylaws to reclassify the loan. You stay on the ballot, yet the close call rattles the team and sparks whispers of faculty favoritism, costing you in the polls"
+            "answer_feedback": "Mifuyu's ledger is neat, yet when the Election Committee spots the 30,000 yen entry, they flag it as suspect faculty financing. To shield Hazuki from disciplinary trouble, Mifuyu has to scramble through bylaws to reclassify the loan. You stay on the ballot, yet the close call rattles the team and sparks whispers of faculty favoritism, costing you in the polls"
         }
     },
     {
@@ -5295,7 +5295,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10124,
             "candidate": 1001,
-            "answer_feedback": "You bring the press and a crowd of supporters to the committee doors, calling out the midnight audit as a blatant attempt to push an Independent off the ballot. Asougi cameras capture the commotion, and wary of looking like General Affairs' tool, the Committee postpones the audit until after Election Day, giving your polling a strong boost"
+            "answer_feedback": "You bring the press and a crowd of supporters to the Election Committee doors, calling out the midnight audit as a blatant attempt to push an Independent off the ballot. Asougi cameras capture the commotion, and wary of looking like General Affairs' tool, the Election Committee postpones the audit until after Election Day, giving your polling a strong boost"
         }
     },
     {
@@ -5304,7 +5304,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10125,
             "candidate": 1001,
-            "answer_feedback": "Your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line. You turn in an airtight report at dawn, leaving the Committee no choice but to clear you. You stay on the ballot with your footing intact, though the sleepless night wears down club morale"
+            "answer_feedback": "Your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line. You turn in an airtight report at dawn, leaving the Election Committee no choice but to clear you. You stay on the ballot with your footing intact, though the sleepless night wears down club morale"
         }
     }
 ];
@@ -9724,7 +9724,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Express deep disappointment and make it clear that we no longer trust his leadership or his department",
+                "text": "Express deep disappointment and make it clear that we no longer trust his leadership nor his department",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10552,7 +10552,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the station—a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies. Standing behind the microphone, you look out at a crowd that isn't just curious anymore; they expect a real candidate for President. At the far edge of the park, you briefly catch sight of Oosawa—the girl from the Scandal; supposedly on probation—watching your stage with a cold, bitter stare before slipping into the crowd. How do you address the crowd for your first Runoff appearance?"
+        "prompt": "Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the metro station—a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies. Standing behind the microphone, you look out at a crowd that isn't just curious anymore; they expect a real candidate for President. At the far edge of the park, you briefly catch sight of Oosawa—the girl from the Scandal; supposedly on probation—watching your stage with a cold, bitter stare before slipping into the crowd. How do you address the crowd for your first Runoff appearance?"
     },
     "Q27": {
         "id": "Q27",
@@ -10978,7 +10978,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Reform the oversight committee first, without fixing how funds are managed, big promises are empty talk",
+                "text": "Reform the Oversight Committee first, without fixing how funds are managed, big promises are empty talk",
                 "outcomes": [
                     {
                         "cond": "",
@@ -11466,7 +11466,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "The committee rules in your favor, forcing Satsuki's team to give up the space and take a mild reprimand. Unfortunately, Satsuki's field captains blame the FinAid student and dock his shift pay. Your clubmates are glad to get the spot, yet Satsuki cools toward you and word of the docked pay hurts you with FinAid voters"
+                        "feedback": "The Election Committee rules in your favor, forcing Satsuki's team to give up the space and take a mild reprimand. Unfortunately, Satsuki's field captains blame the FinAid student and dock his shift pay. Your clubmates are glad to get the spot, yet Satsuki cools toward you and word of the docked pay hurts you with FinAid voters"
                     }
                 ]
             },
@@ -11527,7 +11527,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You pack up and move down the walkway rather than put a struggling student in the crosshairs. Giving up the busy station corner frustrates your volunteers and trims your polling slightly, yet your quiet decency earns respect from both FinAid students and Satsuki herself"
+                        "feedback": "You pack up and move down the walkway rather than put a struggling student in the crosshairs. Giving up the busy metro station frustrates your volunteers and trims your polling slightly, yet your quiet decency earns respect from both FinAid students and Satsuki herself"
                     }
                 ]
             }
@@ -13095,7 +13095,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "Route = A, B",
-                "text": "Call Mouri and ask Security's legal team to step in and assert jurisdiction over the Committee",
+                "text": "Call Mouri and ask Security's legal team to step in and assert jurisdiction over the Election Committee",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13154,7 +13154,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Mifuyu's ledger is neat, yet when the committee spots the 30,000 yen entry, they flag it as suspect faculty financing. To shield Hazuki from disciplinary trouble, Mifuyu has to scramble through bylaws to reclassify the loan. You stay on the ballot, yet the close call rattles the team and sparks whispers of faculty favoritism, costing you in the polls"
+                        "feedback": "Mifuyu's ledger is neat, yet when the Election Committee spots the 30,000 yen entry, they flag it as suspect faculty financing. To shield Hazuki from disciplinary trouble, Mifuyu has to scramble through bylaws to reclassify the loan. You stay on the ballot, yet the close call rattles the team and sparks whispers of faculty favoritism, costing you in the polls"
                     },
                     {
                         "cond": "Q14A-3",
@@ -13180,7 +13180,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Mifuyu's ledger is neat, yet the committee spots the irregular transfers where Security's campaign funds were diverted into CRC club supplies. Mifuyu scrambles through the bylaws to classify them as shared clubroom overhead, barely keeping you on the ballot. You survive the audit, yet the paper trail sparks whispers of sloppy accounting and trims your polling"
+                        "feedback": "Mifuyu's ledger is neat, yet the Election Committee spots the irregular transfers where Security's campaign funds were diverted into CRC club supplies. Mifuyu scrambles through the bylaws to classify them as shared clubroom overhead, barely keeping you on the ballot. You survive the audit, yet the paper trail sparks whispers of sloppy accounting and trims your polling"
                     },
                     {
                         "cond": "Else",
@@ -13206,7 +13206,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Mifuyu steps up with her binders full of colors and calmly takes over the room. She walks through every receipt and yen with crisp precision, leaving the committee members stammering as every single line checks out. The clean sweep embarrasses your accusers and boosts both your club's morale and your polling"
+                        "feedback": "Mifuyu steps up with her binders full of colors and calmly takes over the room. She walks through every receipt and yen with crisp precision, leaving the Election Committee members stammering as every single line checks out. The clean sweep embarrasses your accusers and boosts both your club's morale and your polling"
                     }
                 ]
             },
@@ -13239,7 +13239,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You bring the press and a crowd of supporters to the committee doors, calling out the midnight audit as a blatant attempt to push an Independent off the ballot. Asougi cameras capture the commotion, and wary of looking like General Affairs' tool, the Committee postpones the audit until after Election Day, giving your polling a strong boost"
+                        "feedback": "You bring the press and a crowd of supporters to the Election Committee doors, calling out the midnight audit as a blatant attempt to push an Independent off the ballot. Asougi cameras capture the commotion, and wary of looking like General Affairs' tool, the Election Committee postpones the audit until after Election Day, giving your polling a strong boost"
                     }
                 ]
             },
@@ -13267,7 +13267,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line. You turn in an airtight report at dawn, leaving the Committee no choice but to clear you. You stay on the ballot with your footing intact, though the sleepless night wears down club morale"
+                        "feedback": "Your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line. You turn in an airtight report at dawn, leaving the Election Committee no choice but to clear you. You stay on the ballot with your footing intact, though the sleepless night wears down club morale"
                     }
                 ]
             }
@@ -13495,7 +13495,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You lower your voice and act intently interested, letting her vent about ruining Mouri's plans. Pleased to finally have a captive listener, she carelessly lets slip that Chisato is locked behind the Lock Gate control room. You rush in, free Chisato, and jump onto the Monkeys' bikes, making it back to the Main Hall with seconds to spare"
+                        "feedback": "You lower your voice and act intently interested, letting her vent about ruining Mouri's plans. Pleased to finally have a captive listener, she carelessly lets slip that Chisato is locked behind the River Lock Gate control room. You rush in, free Chisato, and jump onto the Monkeys' bikes, making it back to the Main Hall with seconds to spare"
                     },
                     {
                         "cond": "[Fail]",
@@ -14168,7 +14168,7 @@ const takafujiEndings = {
     },
     "A2": {
         "title": "Bass Player",
-        "html": "<h3>A2: Bass Player</h3><p>The final tally drops onto the screen: you finish in a solid, respectable 2nd place. To the student body, you ran a surprisingly strong campaign. You forced Satsuki to defend her club audits publicly, pushed student welfare into the spotlight, and put your little snack club on the map. Chisato lets out a quiet sigh of relief, even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.</p><p>The real takeaway arrives ten minutes later in Mouri's office. Mouri leans back in his chair, glancing over the precinct breakdown with a satisfied nod. He isn't disappointed at all. From Security's perspective, your 2nd-place finish did its job neatly: By drawing club and anti-establishment voters away from Moheiji, you blunted General Affairs' push and kept the campus balance of power right where Mouri wanted it.</p><p>\"Not a victory on paper, perhaps, yet a very tidy result,\" Mouri remarks, sliding a committee appointment form across the desk. In recognition of your cooperation, he offers you the Vice-Chair seat on the Student Oversight Committee. You didn't win the Presidency, and your club's budget is safe, yet as you head back to the CRC room, you can't shake the feeling that you spent the whole race playing backup for Security's agenda.</p>"
+        "html": "<h3>A2: Bass Player</h3><p>The final tally drops onto the screen: you finish in a solid, respectable 2nd place. To the student body, you ran a surprisingly strong campaign. You forced Satsuki to defend her club audits publicly, pushed student welfare into the spotlight, and put your little snack club on the map. Chisato lets out a quiet sigh of relief, even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.</p><p>The real takeaway arrives ten minutes later in Mouri's office. Mouri leans back in his chair, glancing over the precinct breakdown with a satisfied nod. He isn't disappointed at all. From Security's perspective, your 2nd-place finish did its job neatly: By drawing club and anti-establishment voters away from Moheiji, you blunted General Affairs' push and kept the campus balance of power right where Mouri wanted it.</p><p>\"Not a victory on paper, perhaps, yet a very tidy result,\" Mouri remarks, sliding a committee appointment form across the desk. In recognition of your cooperation, he offers you the Vice-Chair seat on the Oversight Committee. You didn't win the Presidency, and your club's budget is safe, yet as you head back to the CRC room, you can't shake the feeling that you spent the whole race playing backup for Security's agenda.</p>"
     },
     "A3": {
         "title": "Empty Boxes",

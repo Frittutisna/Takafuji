@@ -560,7 +560,7 @@ It clears the Runoff field, though the obvious internal scramble makes Security 
 With his department's blunder on the table, he concedes full operational control and opens Security's top printing and logistical network to your team.
 You gain a major boost in budget and polling while keeping your hands on the wheel)
 {Mouri += 2, Budget = 4, Poll += 2}
-[ ] Express deep disappointment and make it clear that we no longer trust his leadership or his department
+[ ] Express deep disappointment and make it clear that we no longer trust his leadership nor his department
 (Mouri straightens up, taking your rejection with calm, formal composure.
 He offers a brief nod and walks out without arguing.
 Cutting ties preserves your independence and strips away any lingering strings, though losing Security's backing leaves your team to grind out the Runoff on a shoestring budget)
@@ -733,7 +733,7 @@ Hurt pride takes over fast—fighting back tears, she declares she "obviously is
 Losing your chief organizer right before the Runoff sends shockwaves through HQ, taking a steep toll on club morale and your polling)
 {Chisato -= 100, CRC -= 5, Poise -= 3, Poll -= 5}
 
-Q26. [Runoff] Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the station—
+Q26. [Runoff] Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the metro station—
 a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies.
 Standing behind the microphone, you look out at a crowd that isn't just curious anymore; they expect a real candidate for President.
 At the far edge of the park, you briefly catch sight of Oosawa—the girl from the Scandal; supposedly on probation—watching your stage with a cold, bitter stare before slipping into the crowd.
@@ -841,7 +841,7 @@ Your team is shaken, Mouri is livid, and your polling takes a heavy hit)
 FinAid students in the hall applaud warmly, though conservative fence-sitters stay quiet and skeptical.
 It cements your reformist reputation without shifting your overall polling much either way)
 {Gov -= 3, FinAid -= 4, Econ -= 2}
-[ ] Reform the oversight committee first, without fixing how funds are managed, big promises are empty talk
+[ ] Reform the Oversight Committee first, without fixing how funds are managed, big promises are empty talk
 (You sidestep ideological slogans and pitch a practical, process-first fix: an independent audit of how Security and Treasury administer FinAid budgets.
 The measured proposal lands well with moderate, policy-minded students, earning respectful applause and a modest bump in polling)
 {Optics += 2, Econ += 1, Gov += 1, FinAid -= 1, Poll += 1, Satsuki += 1}
@@ -928,7 +928,7 @@ Using Security's authority locks down the prime spot cleanly and pleases Mouri.
 Still, watching officers hustle a nervous FinAid student away leaves passersby uneasy and hurts your standing on FinAid issues)
 {Mouri += 1, Gov += 2, FinAid += 2, Clubs += 1, Budget = 3, Satsuki -= 2}
 [ ] File a formal complaint with the Election Committee and demand Satsuki's campaign forfeit the spot
-(The committee rules in your favor, forcing Satsuki's team to give up the space and take a mild reprimand.
+(The Election Committee rules in your favor, forcing Satsuki's team to give up the space and take a mild reprimand.
 Unfortunately, Satsuki's field captains blame the FinAid student and dock his shift pay.
 Your clubmates are glad to get the spot, yet Satsuki cools toward you and word of the docked pay hurts you with FinAid voters)
 {FinAid += 2, Satsuki -= 2, CRC += 1, Gov += 1}
@@ -939,7 +939,7 @@ Relieved and grateful, the worker quietly spreads the word among his peers, earn
 {FinAid -= 2, Satsuki += 1, Poll += 1}
 [ ] Drop the issue and set up elsewhere—reporting a student pressured into breaking rules only hurts him
 (You pack up and move down the walkway rather than put a struggling student in the crosshairs.
-Giving up the busy station corner frustrates your volunteers and trims your polling slightly, yet your quiet decency earns respect from both FinAid students and Satsuki herself)
+Giving up the busy metro station frustrates your volunteers and trims your polling slightly, yet your quiet decency earns respect from both FinAid students and Satsuki herself)
 {FinAid -= 2, Satsuki += 2, CRC -= 2, Poll -= 1}
 
 Q33A. [Runoff] You have a rare day off in the middle of the hectic campaign season.
@@ -1250,31 +1250,31 @@ General Affairs, acting on an anonymous tip, has formally challenged your campai
 They allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger.
 If you fail to clear your books by dawn, your campaign will be suspended and your name will be removed from the ballot.
 How do you survive this administrative ambush?
-[Route = A, B] Call Mouri and ask Security's legal team to step in and assert jurisdiction over the Committee
+[Route = A, B] Call Mouri and ask Security's legal team to step in and assert jurisdiction over the Election Committee
 (You place a quick call to Mouri's office.
 Within fifteen minutes, Security representatives invoke a procedural stay, freezing the audit indefinitely.
 The threat disappears cleanly, though watching Security squash a civil audit makes neutral observers raise an eyebrow while pulling you closer to Mouri)
 {Mouri += 2, Gov += 4, Poise += 1, Optics += 1}
 [Still a member] Hand over our financial ledger right away and let Mifuyu dismantle their claims with spotless accounting
-Q14BCD-3: (Mifuyu's ledger is neat, yet when the committee spots the 30,000 yen entry, they flag it as suspect faculty financing.
+Q14BCD-3: (Mifuyu's ledger is neat, yet when the Election Committee spots the 30,000 yen entry, they flag it as suspect faculty financing.
 To shield Hazuki from disciplinary trouble, Mifuyu has to scramble through bylaws to reclassify the loan.
 You stay on the ballot, yet the close call rattles the team and sparks whispers of faculty favoritism, costing you in the polls)
 {Poise -= 1, CRC -= 2, Poll -= 2, Optics -= 1}
-Q14A-3: (Mifuyu's ledger is neat, yet the committee spots the irregular transfers where Security's campaign funds were diverted into CRC club supplies.
+Q14A-3: (Mifuyu's ledger is neat, yet the Election Committee spots the irregular transfers where Security's campaign funds were diverted into CRC club supplies.
 Mifuyu scrambles through the bylaws to classify them as shared clubroom overhead, barely keeping you on the ballot.
 You survive the audit, yet the paper trail sparks whispers of sloppy accounting and trims your polling)
 {Poise -= 1, CRC -= 1, Poll -= 2, Optics -= 1}
 Else: (Mifuyu steps up with her binders full of colors and calmly takes over the room.
-She walks through every receipt and yen with crisp precision, leaving the committee members stammering as every single line checks out.
+She walks through every receipt and yen with crisp precision, leaving the Election Committee members stammering as every single line checks out.
 The clean sweep embarrasses your accusers and boosts both your club's morale and your polling)
 {Poise += 2, CRC += 2, Optics += 2, Poll += 2}
 [ ] Make a public scene and call the audit Moheiji's attempt to rig the race
-(You bring the press and a crowd of supporters to the committee doors, calling out the midnight audit as a blatant attempt to push an Independent off the ballot.
-Asougi cameras capture the commotion, and wary of looking like General Affairs' tool, the Committee postpones the audit until after Election Day, giving your polling a strong boost)
+(You bring the press and a crowd of supporters to the Election Committee doors, calling out the midnight audit as a blatant attempt to push an Independent off the ballot.
+Asougi cameras capture the commotion, and wary of looking like General Affairs' tool, the Election Committee postpones the audit until after Election Day, giving your polling a strong boost)
 {Poise += 2, Gov -= 4, Poll += 2, Optics -= 2}
 [ ] Stay up all night auditing every receipt with the team so our books are airtight by morning
 (Your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line.
-You turn in an airtight report at dawn, leaving the Committee no choice but to clear you.
+You turn in an airtight report at dawn, leaving the Election Committee no choice but to clear you.
 You stay on the ballot with your footing intact, though the sleepless night wears down club morale)
 {CRC -= 2, Poise += 1, Optics += 1}
 
@@ -1328,7 +1328,7 @@ By the time you search the surrounding grounds and finally find Chisato, the spe
 {Ending: Z1}
 [ ] Play along with her rant about Mouri and the Katagiri Faction, feeding her ego until she slips up
 [Poise >= 1 or CRC >= 2, else 90%]: (You lower your voice and act intently interested, letting her vent about ruining Mouri's plans.
-Pleased to finally have a captive listener, she carelessly lets slip that Chisato is locked behind the Lock Gate control room.
+Pleased to finally have a captive listener, she carelessly lets slip that Chisato is locked behind the River Lock Gate control room.
 You rush in, free Chisato, and jump onto the Monkeys' bikes, making it back to the Main Hall with seconds to spare)
 {Poise += 2, Poll += 2, Gov -= 2}
 [Fail]: (You try to humor her rant, yet her paranoia catches on.

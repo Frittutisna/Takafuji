@@ -353,7 +353,7 @@ Back at HQ, Ami pushes her slipping glasses up and mutters that coddling bylaw v
 {FinAid -= 3, Optics -= 2, Poll += 2}
 [ ] Order the team to stand down and relocate quietly
 (You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk.
-Your staff appreciates the clean handling, though giving up the busy station hub hurts your lunch-hour visibility and trims your polling slightly)
+Your staff appreciates the clean handling, though giving up the busy metro station hurts your lunch-hour visibility and trims your polling slightly)
 {FinAid -= 1, Optics -= 1, Poll -= 1, Staff += 1}
 
 Q17. [Runoff] Late at night, a heavily intoxicated Hazuki calls you.
@@ -584,7 +584,7 @@ With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, h
 You take the podium early, giving Yuuki the extra window he needs to rescue Chisato and make it back in time.
 Your crisp speech and quiet sportsmanship win over the room, lifting your polling)
 {Yuuki += 3, Optics -= 2, Poise += 2, Poll += 3}
-[Fail]: (Putting on an apologetic, aw-shucks expression, Moheiji tells the committee that rules are rules and insists on keeping the original speaking order.
+[Fail]: (Putting on an apologetic, aw-shucks expression, Moheiji tells the Election Committee that rules are rules and insists on keeping the original speaking order.
 Without unanimous consent, the moderator begrudgingly denies your request.
 Even though you couldn't buy Yuuki more time, your willingness to try earns you genuine respect and a solid polling lift,
 while voters see straight through Moheiji's convenient stickling for the rules)

@@ -4035,7 +4035,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10048,
             "candidate": 1002,
-            "answer_feedback": "You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk. Your staff appreciates the clean handling, though giving up the busy station hub hurts your lunch-hour visibility and trims your polling slightly"
+            "answer_feedback": "You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk. Your staff appreciates the clean handling, though giving up the busy metro station hurts your lunch-hour visibility and trims your polling slightly"
         }
     },
     {
@@ -7284,7 +7284,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk. Your staff appreciates the clean handling, though giving up the busy station hub hurts your lunch-hour visibility and trims your polling slightly"
+                        "feedback": "You concede the spot quietly, preventing an administrative mess that could put the FinAid worker's grant at risk. Your staff appreciates the clean handling, though giving up the busy metro station hurts your lunch-hour visibility and trims your polling slightly"
                     }
                 ]
             }
@@ -8430,7 +8430,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Putting on an apologetic, aw-shucks expression, Moheiji tells the committee that rules are rules and insists on keeping the original speaking order. Without unanimous consent, the moderator begrudgingly denies your request. Even though you couldn't buy Yuuki more time, your willingness to try earns you genuine respect and a solid polling lift, while voters see straight through Moheiji's convenient stickling for the rules"
+                        "feedback": "Putting on an apologetic, aw-shucks expression, Moheiji tells the Election Committee that rules are rules and insists on keeping the original speaking order. Without unanimous consent, the moderator begrudgingly denies your request. Even though you couldn't buy Yuuki more time, your willingness to try earns you genuine respect and a solid polling lift, while voters see straight through Moheiji's convenient stickling for the rules"
                     }
                 ]
             },
@@ -8618,7 +8618,7 @@ const takafujiEndings = {
     },
     "A2": {
         "title": "Bass Player",
-        "html": "<h3>A2: Bass Player</h3><p>The final tally drops onto the screen: you finish in a solid, respectable 2nd place. To the student body, you ran a surprisingly strong campaign. You forced Satsuki to defend her club audits publicly, pushed student welfare into the spotlight, and put your little snack club on the map. Chisato lets out a quiet sigh of relief, even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.</p><p>The real takeaway arrives ten minutes later in Mouri's office. Mouri leans back in his chair, glancing over the precinct breakdown with a satisfied nod. He isn't disappointed at all. From Security's perspective, your 2nd-place finish did its job neatly: By drawing club and anti-establishment voters away from Moheiji, you blunted General Affairs' push and kept the campus balance of power right where Mouri wanted it.</p><p>\"Not a victory on paper, perhaps, yet a very tidy result,\" Mouri remarks, sliding a committee appointment form across the desk. In recognition of your cooperation, he offers you the Vice-Chair seat on the Student Oversight Committee. You didn't win the Presidency, and your club's budget is safe, yet as you head back to the CRC room, you can't shake the feeling that you spent the whole race playing backup for Security's agenda.</p>"
+        "html": "<h3>A2: Bass Player</h3><p>The final tally drops onto the screen: you finish in a solid, respectable 2nd place. To the student body, you ran a surprisingly strong campaign. You forced Satsuki to defend her club audits publicly, pushed student welfare into the spotlight, and put your little snack club on the map. Chisato lets out a quiet sigh of relief, even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.</p><p>The real takeaway arrives ten minutes later in Mouri's office. Mouri leans back in his chair, glancing over the precinct breakdown with a satisfied nod. He isn't disappointed at all. From Security's perspective, your 2nd-place finish did its job neatly: By drawing club and anti-establishment voters away from Moheiji, you blunted General Affairs' push and kept the campus balance of power right where Mouri wanted it.</p><p>\"Not a victory on paper, perhaps, yet a very tidy result,\" Mouri remarks, sliding a committee appointment form across the desk. In recognition of your cooperation, he offers you the Vice-Chair seat on the Oversight Committee. You didn't win the Presidency, and your club's budget is safe, yet as you head back to the CRC room, you can't shake the feeling that you spent the whole race playing backup for Security's agenda.</p>"
     },
     "A3": {
         "title": "Empty Boxes",
