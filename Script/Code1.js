@@ -1376,10 +1376,10 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     font-weight : normal    !important;
 }
 
-.overlay_window_content p, #feedback_content p, #visit_content p, #election_night_content p                 {text-align     : justify   !important}
-#feedback_content p:first-of-type, #visit_content p:first-of-type, #election_night_content p:first-of-type  {margin-top     : 0         !important}
-.overlay_window_content p strong, #visit_window p strong                                                    {padding        : 0         !important}
-.overlay_window_content p:last-child                                                                        {margin-bottom  : 0         !important}
+#feedback_content p                                         {text-align     : justify   !important}
+#feedback_content p:first-of-type                           {margin-top     : 0         !important}
+.overlay_window_content p strong, #visit_window p strong    {padding        : 0         !important}
+.overlay_window_content p:last-child                        {margin-bottom  : 0         !important}
 
 .overlay_window_content::after {
     content : "";
