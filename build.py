@@ -414,6 +414,18 @@ def build_theme_from_hex(color_hex):
         }
     }
 
+def join_text_lines(lines):
+    out = ""
+
+    for raw in lines:
+        part = raw.strip()
+
+        if      not part                                                                                                        : continue
+        if      not out                                                                                                         : out =     part
+        elif    out.endswith(("—", "–", "(", "[", "“")) or part.startswith(("—", ",", ".", ";", ":", "!", "?", ")", "]", "”"))  : out +=    part
+        else                                                                                                                    : out +=    " " + part
+    return out
+
 def parse_glossary(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
 
@@ -422,7 +434,7 @@ def parse_glossary(filepath):
     cur_body    = []
 
     def push_entry(term, body):
-        entry = {"searchString": term, "explanationText": " ".join(body).strip()}
+        entry = {"searchString": term, "explanationText": join_text_lines(body)}
         if term in GLOSSARY_IMAGE_TERMS: entry["imageUrl"] = f"{IMAGE_BASE_URL}/{term}.webp"
         entries.append(entry)
 
@@ -462,7 +474,7 @@ def parse_achievements(filepath):
             title   = head.strip()
             img_url = f"{IMAGE_BASE_URL}/Election.png"
 
-        desc            = " ".join(lines[1:]).strip()
+        desc            = join_text_lines(lines[1:])
         items[title]    = {"image": img_url, "description": desc}
 
     return dict(sorted(items.items(), key = lambda kv: kv[0].lower()))
@@ -516,7 +528,8 @@ def parse_endings(filepath):
 
     def flush():
         if cur_code:
-            if cur_para: cur_paras.append(" ".join(cur_para).strip())
+            if cur_para: cur_paras.append(join_text_lines(cur_para))
+
             if "/" in cur_code:
                 subs    = [s.strip() for s in cur_code  .split("/")]
                 titles  = [t.strip() for t in cur_title .split("/")]
@@ -550,7 +563,7 @@ def parse_endings(filepath):
             cur_para    = []
         elif not line.strip():
             if cur_para:
-                cur_paras.append(" ".join(cur_para).strip())
+                cur_paras.append(join_text_lines(cur_para))
                 cur_para = []
         else: cur_para.append(line.strip())
 
@@ -602,9 +615,10 @@ def clean_q18_prompt(raw_prompt, ayame_passed = False):
 
         i += 2
 
-    joined = " ".join(out_parts)
-    joined = re.sub(r"\.\.\.\s*\.\.\.", " ", joined)
-    joined = re.sub(r"\s+", " ", joined).strip()
+    joined = join_text_lines(out_parts)
+    joined = re.sub(r"\.\.\.\s*\.\.\.", " ",    joined)
+    joined = re.sub(r"—\s+", "—",               joined)
+    joined = re.sub(r"\s+", " ",                joined).strip()
 
     return joined
 
@@ -627,7 +641,7 @@ def parse_script(filepath):
         nonlocal cur_outcome, in_feedback
 
         if cur_outcome is not None and cur_choice is not None:
-            cur_outcome["feedback"] = " ".join(cur_outcome["feedback_lines"]).strip()
+            cur_outcome["feedback"] = join_text_lines(cur_outcome["feedback_lines"])
             if cur_outcome["feedback"].startswith("(") and cur_outcome["feedback"].endswith(")"): cur_outcome["feedback"] = cur_outcome["feedback"][1:-1].strip()
             del cur_outcome["feedback_lines"]
             cur_choice["outcomes"].append(cur_outcome)
@@ -646,7 +660,7 @@ def parse_script(filepath):
         close_choice()
 
         if cur_q is not None:
-            raw_prompt = " ".join(cur_q["prompt_lines"]).strip()
+            raw_prompt = join_text_lines(cur_q["prompt_lines"])
 
             if "Lone Independent:" in raw_prompt or "Two Independents:" in raw_prompt:
                 cur_q["prompt"]         = clean_q18_prompt(raw_prompt, ayame_passed = False)
@@ -4682,6 +4696,335 @@ table.takafuji-styled-table .takafuji-table-swatch {
         };
     })();
 
+    (function initTakafujiVisitTiming() {
+        if (typeof window === "undefined") return;
+
+        window.nextQuestion = function () {
+            const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+            if (!ct || typeof $ === "undefined") return false;
+
+            if (Number(ct.game_type_id) === 3 && typeof window.A === "function" && typeof window.shining_cal === "function") window.shining_cal(window.A(2));
+
+            const t         = typeof window.A === "function" ? window.A(2) : null;
+            const prevQid   = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState.currentQid : null;
+
+            if (ct.cyoa && typeof cyoAdventure === "function") {
+                if (ct.collect_results && typeof window.A === "function" && typeof window.getLatestRes === "function") {
+                    const a = window.A(2);
+                    ct.current_results = [window.getLatestRes(a)[0], a];
+                }
+
+                cyoAdventure(ct.questions_json[ct.question_number]);
+            }
+
+            let primaryTriggered = false;
+
+            if (ct.primary && Array.isArray(ct.primary_code) && typeof window.primaryFunction === "function") {
+                window.primary_breaks   = ct.primary_code.map(function (f) {return f.breakQ});
+                primaryTriggered        = window.primaryFunction(window.primary_breaks.includes(ct.question_number), window.primary_breaks);
+
+                if (primaryTriggered) {
+                    ct.corQuestion = true;
+                    return false;
+                }
+            }
+
+            const qCount = Number((ct.global_parameter_json && ct.global_parameter_json[0] && ct.global_parameter_json[0].fields && ct.global_parameter_json[0].fields.question_count) || 0);
+            if (ct.question_number < qCount - 1 && typeof window.mapCache === "function") setTimeout(function () {window.mapCache(false)}, 0);
+
+            if (ct.corQuestion) ct.corQuestion = false;
+            else                ct.question_number++;
+
+            if (Array.isArray(ct.player_answers) && ct.player_answers.length < ct.question_number) while (ct.player_answers.length !== ct.question_number) ct.player_answers.push(null);
+
+            if (ct.question_number === qCount) {
+                if (typeof window.A             === "function") ct.final_state_results = window.A(1);
+                if (typeof window.electionNight === "function") window.electionNight();
+
+                if (ct.primary) {
+                    if (typeof window.handleFinalResults    === "function") window.handleFinalResults(500);
+                    if (typeof window.m                     === "function") window.m();
+                }
+            } else {
+                const electionObj   = ((ct.election_json || []).find(function (x) {return String(x.pk) === String(ct.election_id)}) || {}).fields || {};
+                const nextQid       = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState.currentQid : null;
+
+                const shouldVisit = Boolean(electionObj.has_visits) && (
+                    typeof window.takafujiShouldVisitBefore === "function"
+                        ? window.takafujiShouldVisitBefore(nextQid, prevQid)
+                        : (ct.question_number % 2 === 0)
+                );
+
+                if (shouldVisit && typeof window.rFunc === "function") {
+                    $("#game_window").html(
+                        '<div class="game_header">' + (window.corrr || "") + '</div>' +
+                        '<div id="main_content_area">' +
+                            '<div id="map_container"></div>' +
+                            '<div id="menu_container">' +
+                                '<div id="overall_result_container">' +
+                                    '<div id="overall_result">' +
+                                        '<h3>ESTIMATED SUPPORT</h3>' +
+                                        '<p>Click on a precinct to view more info.</p>' +
+                                    '</div>' +
+                                '</div>' +
+                                '<div id="state_result_container">' +
+                                    '<div id="state_info">' +
+                                        '<h3>PRECINCT SUMMARY</h3>' +
+                                        '<p>Click/hover on a precinct to view more info.</p>' +
+                                        '<p>Precise results will be available on election night.</p>' +
+                                    '</div>' +
+                                '</div>' +
+                            '</div>' +
+                        '</div>' +
+                        '<p class="visit_text">' +
+                            '<font size="2">Use this map to click on the next precinct you wish to visit. Choose wisely and focus your efforts where they will have the most impact.</font>' +
+                        '</p>'
+                    );
+
+                    const visitMap = window.rFunc(t, 1);
+                    $("#map_container").usmap(visitMap);
+                } else if (typeof window.questionHTML === "function") window.questionHTML(t);
+            }
+
+            const imp = $("#importfile")[0];
+            if (imp && imp.value !== "" && typeof window.importgame === "function") window.importgame(ct.dagakotowaru);
+
+            return true;
+        };
+    })();
+
+    (function initTakafujiConsoleCheats() {
+        if (typeof document === "undefined" || typeof window === "undefined") return;
+
+        const VALID_CMDS    = ["global", "precinct", "optrng", "answerhints", "sortanswers", "reset"];
+        const DISABLED_CMDS = new Set(["ignore", "unignore", "autovisit", "answerscript"]);
+
+        const INIT_LOGS = [
+            {msg: "\tglobal [candidate ;] <modifier> - Add a global modifier for a candidate (defaults to player). Examples:", color: "#aaa"},
+            {msg: "\t\tglobal Shinonome Satsuki; 0.05 \t# Boost Shinonome Satsuki globally by 0.05", color: "#aaa"},
+            {msg: "\t\tglobal -0.01 \t# Boost player candidate globally by -0.01", color: "#aaa"},
+            {msg: "\tprecinct [candidate ;] <precinct> ; <modifier> - Add a precinct modifier (defaults to player). Examples:", color: "#aaa"},
+            {msg: "\t\tprecinct Satsuki; TR; 0.02 \t# Boost Shinonome Satsuki in Treasury HQ by 0.02", color: "#aaa"},
+            {msg: "\t\tprecinct Main Hall; 0.02 \t# Boost player candidate in Main Hall by 0.02", color: "#aaa"},
+            {msg: "\toptrng [on|off] - Toggle optimal RNG rolls for player", color: "#aaa"},
+            {msg: "\tanswerhints [on|off] - Turns color-coded answer hints on or off", color: "#aaa"},
+            {msg: "\tsortanswers [on|off] - Automatically sort answers best-to-worst", color: "#aaa"},
+            {msg: "\treset - Reset all cheated effects and parameters to normal", color: "#aaa"}
+        ];
+
+        function appendTerminalLine(bodyEl, msg, color) {
+            if (!bodyEl) return;
+
+            const indentMatch       = String(msg).match(/^\t*/);
+            const indent            = indentMatch ? indentMatch[0].length : 0;
+            const clean             = String(msg).replace(/^\t+/, "");
+            const line              = document.createElement("div");
+            line.textContent        = clean;
+            line.style.color        = color || "#fff";
+            line.style.whiteSpace   = "pre-wrap";
+            line.style.marginLeft   = (indent * 24) + "px";
+
+            bodyEl.appendChild(line);
+            bodyEl.scrollTop = bodyEl.scrollHeight;
+        }
+
+        function getTakafujiAutocomplete(currentInput) {
+            if (!currentInput) return null;
+
+            const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+            const tokens    = currentInput.split(" ");
+            const firstWord = tokens[0].toLowerCase();
+
+            if (tokens.length === 1) {
+                const match = VALID_CMDS.find(function (c) {return c.startsWith(firstWord) && c !== firstWord});
+                if (match) return {full: match + " ", ghost: match.slice(firstWord.length) + " "};
+
+                return null;
+            }
+
+            const rest      = currentInput.substring(tokens[0].length).replace(/^\s+/, "");
+            const restLower = rest.toLowerCase();
+
+            if (firstWord === "optrng" || firstWord === "answerhints" || firstWord === "sortanswers") {
+                const m = ["on", "off"].find(function (o) {return o.startsWith(restLower) && o !== restLower});
+                if (m) return {full: tokens[0] + " " + m, ghost: m.slice(restLower.length)};
+            }
+
+            const candNames = ct && Array.isArray(ct.candidate_json)
+                ? ct.candidate_json.filter(function (c) {return c && c.fields && c.fields.election === ct.election_id && !c.fields.running_mate})
+                    .map(function (c) {return ((c.fields.first_name || "") + " " + (c.fields.last_name || "")).trim()})
+                    .filter(Boolean)
+                : [];
+
+            const precinctOpts = ct && Array.isArray(ct.states_json)
+                ? ct.states_json.map(function (s) {return String((s && s.fields && s.fields.abbr) || "")}).filter(Boolean)
+                    .concat(ct.states_json.map(function (s) {return String((s && s.fields && s.fields.name) || "")}).filter(Boolean))
+                : [];
+
+            if (firstWord === "global") {
+                const subParts = rest.split(";");
+
+                if (subParts.length === 1 && !rest.includes(";")) {
+                    const m = candNames.find(function (n) {return n.toLowerCase().startsWith(restLower) && n.toLowerCase() !== restLower});
+                    if (m) return {full: tokens[0] + " " + m + "; ", ghost: m.slice(restLower.length) + "; "};
+                }
+            }
+
+            if (firstWord === "precinct") {
+                const subParts = rest.split(";");
+
+                if (subParts.length === 1) {
+                    const opts  = candNames.concat(precinctOpts);
+                    const m     = opts.find(function (o) {return o.toLowerCase().startsWith(restLower) && o.toLowerCase() !== restLower});
+
+                    if (m) return {full: tokens[0] + " " + m + "; ", ghost: m.slice(restLower.length) + "; "};
+                } else if (subParts.length === 2) {
+                    const pPart = subParts[1].replace(/^\s+/, "").toLowerCase();
+                    const m     = precinctOpts.find(function (o) {return o.toLowerCase().startsWith(pPart) && o.toLowerCase() !== pPart});
+
+                    if (m) return {full: tokens[0] + " " + subParts[0].trim() + "; " + m + "; ", ghost: m.slice(pPart.length) + "; "};
+                }
+            }
+
+            return null;
+        }
+
+        function rewriteTerminalLine(node) {
+            if (!node || node.nodeType !== 1) return;
+
+            const txt   = node.textContent || "";
+            let next  = txt;
+
+            if (/^>\s*state\b/i.test(next))                             next = next.replace(/^>\s*state\b/i, "> precinct");
+            if (/Added state modifier of/i.test(next))                  next = next.replace(/Added state modifier of/i, "Added precinct modifier of");
+            if (/unresolved candidate\/state\/modifier/i.test(next))    next = next.replace(/unresolved candidate\/state\/modifier\. Example: state MI; 0\.02/i, "unresolved candidate/precinct/modifier. Example: precinct TR; 0.02");
+
+            if (next !== txt) node.textContent = next;
+        }
+
+        function patchTerminal(container) {
+            if (!container || container.dataset.takafujiConsolePatched) return;
+            container.dataset.takafujiConsolePatched = "1";
+
+            const bodyEl    = container.querySelector(".terminal-body");
+            const inputEl   = container.querySelector(".terminal-input");
+            const ghostEl   = container.querySelector(".terminal-ghost-hint");
+            const submitBtn = container.querySelector(".submit-button");
+
+            if (bodyEl) {
+                bodyEl.innerHTML = "";
+                INIT_LOGS.forEach(function (item) {appendTerminalLine(bodyEl, item.msg, item.color)});
+
+                const bodyObs = new MutationObserver(function (muts) {muts.forEach(function (m) {m.addedNodes.forEach(function (n) {rewriteTerminalLine(n)})})});
+                bodyObs.observe(bodyEl, {childList: true});
+            }
+
+            if (!inputEl) return;
+
+            let tkSuggestion    = null;
+            const tkHistory     = [];
+            let tkHistoryIdx    = -1;
+
+            function syncGhost(val) {
+                tkSuggestion = getTakafujiAutocomplete(val);
+                if (ghostEl) ghostEl.textContent = tkSuggestion ? (val + tkSuggestion.ghost) : "";
+            }
+
+            function interceptSubmission(ev) {
+                const raw = (inputEl.value || "").trim();
+                if (!raw) return;
+
+                const parts     = raw.split(/\s+/);
+                const cmdName   = parts[0].toLowerCase();
+
+                if (DISABLED_CMDS.has(cmdName)) {
+                    ev.preventDefault           ();
+                    ev.stopImmediatePropagation ();
+
+                    appendTerminalLine(bodyEl, "> " + raw, "#fff");
+                    appendTerminalLine(bodyEl, "Command '" + cmdName + "' is disabled in Takafuji Campaign Trail.", "#f77");
+
+                    tkHistory.unshift(raw);
+
+                    tkHistoryIdx    = -1;
+                    inputEl.value   = "";
+
+                    syncGhost("");
+                    return;
+                }
+
+                if (cmdName === "state") {
+                    ev.preventDefault           ();
+                    ev.stopImmediatePropagation ();
+
+                    appendTerminalLine(bodyEl, "> " + raw, "#fff");
+                    appendTerminalLine(bodyEl, "Command 'state' not recognized. Use 'precinct' instead.", "#f77");
+
+                    tkHistory.unshift(raw);
+
+                    tkHistoryIdx    = -1;
+                    inputEl.value   = "";
+
+                    syncGhost("");
+                    return;
+                }
+
+                tkHistory.unshift(raw);
+                tkHistoryIdx = -1;
+
+                if (cmdName === "precinct") inputEl.value = "state" + raw.slice(parts[0].length);
+                setTimeout(function () {syncGhost("")}, 0);
+            }
+
+            inputEl.addEventListener("input", function () {setTimeout(function () {syncGhost(inputEl.value)}, 0)});
+
+            inputEl.addEventListener("keydown", function (ev) {
+                if (ev.key === "Enter" || ev.which === 13) interceptSubmission(ev);
+                else if (ev.key === "Tab" || ev.which === 9 || ((ev.key === "ArrowRight" || ev.which === 39) && inputEl.selectionStart === inputEl.value.length)) {
+                    ev.preventDefault           ();
+                    ev.stopImmediatePropagation ();
+
+                    if (tkSuggestion) {
+                        inputEl.value = tkSuggestion.full;
+                        syncGhost(tkSuggestion.full);
+                    }
+                } else if (ev.key === "ArrowUp" || ev.which === 38) {
+                    ev.preventDefault           ();
+                    ev.stopImmediatePropagation ();
+
+                    if (tkHistory.length) {
+                        tkHistoryIdx = Math.min(tkHistoryIdx + 1, tkHistory.length - 1);
+
+                        inputEl.value = tkHistory[tkHistoryIdx];
+                        syncGhost(inputEl.value);
+                    }
+                } else if (ev.key === "ArrowDown" || ev.which === 40) {
+                    ev.preventDefault           ();
+                    ev.stopImmediatePropagation ();
+
+                    tkHistoryIdx = Math.max(tkHistoryIdx - 1, -1);
+
+                    inputEl.value = tkHistoryIdx >= 0 ? tkHistory[tkHistoryIdx] : "";
+                    syncGhost(inputEl.value);
+                }
+            }, true);
+
+            if (submitBtn) submitBtn.addEventListener("click", function (ev) {interceptSubmission(ev)}, true);
+        }
+
+        const existing = document.querySelector(".terminal-container");
+        if (existing) patchTerminal(existing);
+
+        if (document.body) {
+            const obs = new MutationObserver(function () {
+                const term = document.querySelector(".terminal-container:not([data-takafuji-console-patched])");
+                if (term) patchTerminal(term);
+            });
+
+            obs.observe(document.body, {childList: true});
+        }
+    })();
+
     let syncMusicPlayerMode = function () {};
 
     (function initTakafujiMusicPlayer() {
@@ -6212,11 +6555,36 @@ cyoAdventure = function (a) {
 };
 
 if (typeof window !== "undefined") {
-    window.takafujiSyncCYOA = function () {
-        if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) {
-            cyoAdventure();
-        }
+    const YUUKI_VISIT_QIDS = new Set([
+        "Q10A",
+        "Q10BC",
+        "Q12",
+        "Q14A",
+        "Q14BCD",
+        "Q15",
+        "Q22",
+        "Q24",
+        "Q26",
+        "Q31A",
+        "Q31BCD",
+        "Q32",
+        "Q34ABCD",
+        "Q36ABCD",
+        "Q36BCD-Alt",
+        "Q36E",
+        "Q37ABCD",
+        "Q37BCD-Alt",
+        "Q37E"
+    ]);
+
+    window.takafujiShouldVisitBefore = function (nextQid, prevQid) {
+        if (!nextQid)                                           return false;
+        if (nextQid === "Q34(-1ABCD/E)" && prevQid === "Q33E")  return true;
+
+        return YUUKI_VISIT_QIDS.has(nextQid);
     };
+
+    window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
 }
 
 function resolveYuukiEndingCode(overall_results) {
@@ -6310,6 +6678,26 @@ endingPicker = function (out, totv, aa, quickstats) {
 campaignTrail_temp.ending_function = function (overall_results) {return resolveYuukiEnding(overall_results).html};
 
 if (typeof window !== "undefined") {
+    const SATSUKI_VISIT_QIDS = new Set([
+        "Q07",
+        "Q08",
+        "Q09",
+        "Q12",
+        "Q16",
+        "Q17",
+        "Q18",
+        "Q20",
+        "Q21",
+        "Q22"
+    ]);
+
+    window.takafujiShouldVisitBefore = function (nextQid, prevQid) {
+        if (!nextQid)                                   return false;
+        if (nextQid === "Q18-1" && prevQid === "Q17")   return true;
+
+        return SATSUKI_VISIT_QIDS.has(nextQid);
+    };
+
     window.takafujiRenderEndingIfNeeded = function (frd) {
         if (!frd || frd.dataset.takafujiEndingDone) return;
 
@@ -6842,11 +7230,36 @@ cyoAdventure = function (a) {
 };
 
 if (typeof window !== "undefined") {
-    window.takafujiSyncCYOA = function () {
-        if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) {
-            cyoAdventure();
-        }
+    const YUUKI_VISIT_QIDS = new Set([
+        "Q10A",
+        "Q10BC",
+        "Q12",
+        "Q14A",
+        "Q14BCD",
+        "Q15",
+        "Q22",
+        "Q24",
+        "Q26",
+        "Q31A",
+        "Q31BCD",
+        "Q32",
+        "Q34ABCD",
+        "Q36ABCD",
+        "Q36BCD-Alt",
+        "Q36E",
+        "Q37ABCD",
+        "Q37BCD-Alt",
+        "Q37E"
+    ]);
+
+    window.takafujiShouldVisitBefore = function (nextQid, prevQid) {
+        if (!nextQid)                                           return false;
+        if (nextQid === "Q34(-1ABCD/E)" && prevQid === "Q33E")  return true;
+
+        return YUUKI_VISIT_QIDS.has(nextQid);
     };
+
+    window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
 }
 
 function resolveSatsukiEndingCode(overall_results) {
@@ -6938,6 +7351,26 @@ endingPicker = function (out, totv, aa, quickstats) {
 campaignTrail_temp.ending_function = function (overall_results) {return resolveSatsukiEnding(overall_results).html};
 
 if (typeof window !== "undefined") {
+    const SATSUKI_VISIT_QIDS = new Set([
+        "Q07",
+        "Q08",
+        "Q09",
+        "Q12",
+        "Q16",
+        "Q17",
+        "Q18",
+        "Q20",
+        "Q21",
+        "Q22"
+    ]);
+
+    window.takafujiShouldVisitBefore = function (nextQid, prevQid) {
+        if (!nextQid)                                   return false;
+        if (nextQid === "Q18-1" && prevQid === "Q17")   return true;
+
+        return SATSUKI_VISIT_QIDS.has(nextQid);
+    };
+
     window.takafujiRenderEndingIfNeeded = function (frd) {
         if (!frd || frd.dataset.takafujiEndingDone) return;
 
