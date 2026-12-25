@@ -9536,25 +9536,22 @@ img#running_mate_pic {
     display         : none;
     align-items     : center;
     justify-content : center;
-    font-size       : 11px;
+    color           : #ffffff;
+    font-size       : 16px;
     font-weight     : 700;
     line-height     : 1;
-    letter-spacing  : 0.2px;
-    text-shadow     : 0 1px 2px rgba(0, 0, 0, 0.85);
     pointer-events  : none;
     animation       : tkStampPop 0.25s ease-out forwards;
 }
 
 .tk-tv-delta.is-up {
     display     : flex;
-    color       : #4be38a;
-    background  : rgba(16, 78, 42, 0.68);
+    background  : #229954;
 }
 
 .tk-tv-delta.is-down {
     display     : flex;
-    color       : #ff7675;
-    background  : rgba(120, 26, 26, 0.68);
+    background  : #c83232;
 }
 
 .tk-tv-avatar {
@@ -10593,7 +10590,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         height  : 32px !important;
     }
 
-    .tk-tv-delta    {font-size: 10px    !important}
+    .tk-tv-delta    {font-size: 14px    !important}
     .tk-tv-pct      {font-size: 13.5px  !important}
     .tk-tv-votes    {font-size: 10.5px  !important}
 
@@ -12742,7 +12739,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                 if (deltaEl) {
                     deltaEl.classList.remove("is-up", "is-down");
-                    deltaEl.textContent = (item.delta > 0 ? "▲" : "▼") + Math.abs(item.delta);
+                    deltaEl.textContent = String(Math.abs(item.delta));
                     deltaEl.classList.add(item.delta > 0 ? "is-up" : "is-down");
                 }
 
