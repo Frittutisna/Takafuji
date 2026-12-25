@@ -12680,7 +12680,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             row.dataset.tkRank  = String(idx);
 
             row.classList.toggle("is-leader", idx === 0 && d.votes > 0);
-            if (totalV > 0 && typeof prevRank === "number" && !isNaN(prevRank) && prevRank !== idx) movedRows.push({row: row, pkKey: pkKey, delta: prevRank - idx});
+            if (totalV > 0 && typeof prevRank === "number" && !isNaN(prevRank) && prevRank !== idx) movedRows.push({row: row, pkKey: pkKey, delta: prevRank - idx, rank: idx + 1});
 
             const barEl     = row.querySelector(".tk-tv-bar");
             const pctEl     = row.querySelector(".tk-tv-pct");
@@ -12739,7 +12739,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                 if (deltaEl) {
                     deltaEl.classList.remove("is-up", "is-down");
-                    deltaEl.textContent = String(Math.abs(item.delta));
+                    deltaEl.textContent = String(item.rank);
                     deltaEl.classList.add(item.delta > 0 ? "is-up" : "is-down");
                 }
 
