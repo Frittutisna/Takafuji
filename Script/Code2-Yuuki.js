@@ -2885,7 +2885,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1018,
         "fields": {
             "priority": 17,
-            "description": "Asougi's live broadcast opens with Satsuki and Moheiji all but assured Runoff slots. Attention turns to the real question: will an Independent break into the Runoff for the first time in 7 years? The CRC room goes dead silent—hands clasped, breaths held, eyes glued to the crawling ticker. It's all in the student body's hands now.",
+            "description": "Asougi's live broadcast opens with Satsuki and Moheiji all but assured Runoff slots. Attention turns to the real question: will an Independent break into the Runoff for the first time in 7 years? Whatever happens next is in the student body's hands now.",
             "likelihood": 1.0
         }
     },
@@ -9332,7 +9332,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Asougi's live broadcast opens with Satsuki and Moheiji all but assured Runoff slots. Attention turns to the real question: will an Independent break into the Runoff for the first time in 7 years? The CRC room goes dead silent—hands clasped, breaths held, eyes glued to the crawling ticker. It's all in the student body's hands now."
+        "prompt": "Asougi's live broadcast opens with Satsuki and Moheiji all but assured Runoff slots. Attention turns to the real question: will an Independent break into the Runoff for the first time in 7 years? Whatever happens next is in the student body's hands now."
     },
     "Q18A": {
         "id": "Q18A",
