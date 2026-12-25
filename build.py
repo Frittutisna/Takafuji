@@ -537,12 +537,30 @@ def parse_endings(filepath):
                 for idx, sub in enumerate(subs):
                     sub_title   = titles[idx] if idx < len(titles) else cur_title
                     filtered    = []
+                    active_sub  = None
 
                     for p in cur_paras:
-                        if p.startswith("PB:"):
-                            if sub == "PB": filtered.append(p[3:].strip().lstrip("(").rstrip(")"))
-                        elif p.startswith("PD:"):
-                            if sub == "PD": filtered.append(p[3:].strip().lstrip("(").rstrip(")"))
+                        sub_match = re.match(r"^(PB|PD):\s*(.*)$", p)
+
+                        if sub_match:
+                            active_sub = sub_match.group(1)
+
+                            body = sub_match.group(2).strip()
+                            if body.startswith("("): body = body[1:].strip()
+
+                            ends_block = body.endswith(")") and body.count("(") < body.count(")")
+                            if ends_block: body = body[:-1].strip()
+
+                            if sub == active_sub and body   : filtered.append(body)
+                            if ends_block                   : active_sub = None
+                        elif active_sub is not None:
+                            body = p.strip()
+
+                            ends_block = body.endswith(")") and body.count("(") < body.count(")")
+                            if ends_block: body = body[:-1].strip()
+
+                            if sub == active_sub and body   : filtered.append(body)
+                            if ends_block                   : active_sub = None
                         else: filtered.append(p)
 
                     html            = f"<h3>{sub}: {sub_title}</h3>" + "".join(f"<p>{p}</p>" for p in filtered if p)
@@ -1399,6 +1417,40 @@ img#running_mate_pic {
     }
 }
 
+@keyframes tkF1MoveUp {
+    0% {
+        background-color    : rgba(46, 204, 113, 0.34);
+        box-shadow          : inset 3px 0 0 #2ecc71;
+    }
+
+    65% {
+        background-color    : rgba(46, 204, 113, 0.14);
+        box-shadow          : inset 3px 0 0 rgba(46, 204, 113, 0.6);
+    }
+
+    100% {
+        background-color    : transparent;
+        box-shadow          : inset 0 0 0 transparent;
+    }
+}
+
+@keyframes tkF1MoveDown {
+    0% {
+        background-color    : rgba(231, 76, 60, 0.28);
+        box-shadow          : inset 3px 0 0 #e74c3c;
+    }
+
+    65% {
+        background-color    : rgba(231, 76, 60, 0.10);
+        box-shadow          : inset 3px 0 0 rgba(231, 76, 60, 0.5);
+    }
+
+    100% {
+        background-color    : transparent;
+        box-shadow          : inset 0 0 0 transparent;
+    }
+}
+
 #takafuji_tv_broadcast {
     width           : 100%;
     box-sizing      : border-box;
@@ -1497,6 +1549,7 @@ img#running_mate_pic {
 }
 
 .tk-tv-row {
+    position                : relative;
     display                 : grid;
     grid-template-columns   : 36px 175px 1fr 96px;
     align-items             : center;
@@ -1504,10 +1557,46 @@ img#running_mate_pic {
     padding                 : 4px 6px;
     border-radius           : 5px;
     background              : rgba(255, 255, 255, 0.035);
-    transition              : background-color 0.2s ease;
+    transition              : background-color 0.25s ease;
+    will-change             : transform;
 }
 
 .tk-tv-row.is-leader {background: rgba(255, 255, 255, 0.075)}
+
+.tk-tv-row.is-move-up {
+    z-index     : 2;
+    animation   : tkF1MoveUp 2s ease-out;
+}
+
+.tk-tv-row.is-move-down {
+    z-index     : 1;
+    animation   : tkF1MoveDown 2s ease-out;
+}
+
+.tk-tv-delta {
+    display         : none;
+    align-items     : center;
+    font-size       : 10.5px;
+    font-weight     : 700;
+    line-height     : 1;
+    padding         : 2px 4px;
+    border-radius   : 3px;
+    letter-spacing  : 0.2px;
+    flex            : 0 0 auto;
+    animation       : tkStampPop 0.25s ease-out forwards;
+}
+
+.tk-tv-delta.is-up {
+    display     : inline-flex;
+    color       : #4be38a;
+    background  : rgba(46, 204, 113, 0.18);
+}
+
+.tk-tv-delta.is-down {
+    display     : inline-flex;
+    color       : #ff7675;
+    background  : rgba(231, 76, 60, 0.18);
+}
 
 .tk-tv-avatar {
     width           : 36px;
@@ -1616,6 +1705,15 @@ img#running_mate_pic {
     color       : var(--tk-tv-sub, #9cc6c6);
 }
 
+.tk-tv-counted-mobile {display: none}
+
+@keyframes tkTickerRoll {
+    0%      {transform: translateX(0)}
+    100%    {transform: translateX(-50%)}
+}
+
+.tk-tv-ticker-dup {display: none}
+
 .tk-tv-ticker {
     display         : flex;
     align-items     : center;
@@ -1629,6 +1727,14 @@ img#running_mate_pic {
     white-space     : nowrap;
     overflow        : hidden;
     text-overflow   : ellipsis;
+}
+
+.tk-tv-ticker-track {
+    display         : flex;
+    align-items     : center;
+    justify-content : space-between;
+    gap             : 10px;
+    width           : 100%;
 }
 
 #overall_result_container, #state_result_container, #overall_result, #state_result, #state_info, #state_result_data_summary {
@@ -1732,7 +1838,7 @@ img#running_mate_pic {
     width           : 205px                             !important;
     height          : auto                              !important;
     max-height      : 245px                             !important;
-    margin          : 4px 18px 10px 0                   !important;
+    margin          : 2px 10px 4px 0                    !important;
     border          : 2px solid var(--tk-base, #006464) !important;
     border-radius   : 5px                               !important;
     box-shadow      : none                              !important;
@@ -1752,8 +1858,9 @@ img#running_mate_pic {
     color           : #ffffff       !important;
     font-size       : 1.45em        !important;
     font-weight     : 700           !important;
+    line-height     : 1.2           !important;
     text-align      : center        !important;
-    margin          : 0 0 10px 0    !important;
+    margin          : 0 0 4px 0     !important;
     padding         : 0             !important;
     text-shadow     : none          !important;
 }
@@ -2038,10 +2145,49 @@ table.takafuji-styled-table .takafuji-table-swatch {
 #takafuji_music_player.is-playing .tk-mp-eq span:nth-child(2)       {animation  : tkEqBar2 0.72s ease-in-out infinite}
 #takafuji_music_player.is-playing .tk-mp-eq span:nth-child(3)       {animation  : tkEqBar3 0.94s ease-in-out infinite}
 
+@keyframes tkMpMarquee {
+    0%      {transform: translateX(0)}
+    100%    {transform: translateX(-50%)}
+}
+
 .tk-mp-track-text {
+    display         : flex;
+    flex-direction  : column;
+    justify-content : center;
     min-width       : 0;
     flex            : 1 1 auto;
-    font-size       : 12.5px;
+    line-height     : 1.22;
+    gap             : 1px;
+}
+
+.tk-mp-track-title {
+    font-size       : 14px;
+    font-weight     : 700;
+    color           : #ffffff;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-mp-track-title.is-overflow {text-overflow: clip}
+
+.tk-mp-track-title-inner {
+    display     : inline-flex;
+    white-space : nowrap;
+}
+
+.tk-mp-track-title-seg {
+    display     : inline-block;
+    white-space : nowrap;
+}
+
+.tk-mp-track-title-seg.is-dup                                   {display        : none}
+.tk-mp-track-title.is-overflow .tk-mp-track-title-seg           {padding-right  : 20px}
+.tk-mp-track-title.is-overflow .tk-mp-track-title-seg.is-dup    {display        : inline-block}
+.tk-mp-track-title.is-overflow .tk-mp-track-title-inner         {animation      : tkMpMarquee 7s linear infinite}
+
+.tk-mp-track-artist {
+    font-size       : 11px;
     font-weight     : 400;
     color           : var(--tk-mp-artist, #a6d4d4);
     white-space     : nowrap;
@@ -2315,23 +2461,239 @@ table.takafuji-styled-table .takafuji-table-swatch {
 }
 
 @media only screen and (max-width: 768px) {
-    .inner_window_question {margin: 10px 8px 0 8px !important}
+    #takafuji_music_player {
+        order   : -1            !important;
+        margin  : 2px 0 6px 0   !important;
+    }
 
-    .takafuji-bottom-strip {
-        flex-wrap   : wrap  !important;
-        gap         : 8px   !important;
-        padding     : 0 8px !important;
+    #takafuji_floating_tooltip, #takafuji_floating_tooltip.has-img {
+        width           : calc(100vw - 24px)                            !important;
+        max-width       : calc(100vw - 24px)                            !important;
+        left            : 12px                                          !important;
+        right           : 12px                                          !important;
+        box-sizing      : border-box                                    !important;
+        border          : 1.5px solid var(--tk-tooltip-border, #4aa3a3) !important;
+        border-radius   : 6px                                           !important;
+        padding         : 9px 11px                                      !important;
+    }
+
+    #takafuji_floating_tooltip .tk-tooltip-body {display: block !important}
+
+    #takafuji_floating_tooltip .tk-tooltip-body::after {
+        content : "";
+        display : table;
+        clear   : both;
+    }
+
+    #takafuji_floating_tooltip .tk-tooltip-img {
+        float       : left          !important;
+        width       : auto          !important;
+        max-width   : 42%           !important;
+        height      : 84px          !important;
+        max-height  : 84px          !important;
+        margin      : 2px 8px 0 0   !important;
+        object-fit  : cover         !important;
+    }
+
+    #takafuji_floating_tooltip .tk-tooltip-text {
+        display : block !important;
+        width   : auto  !important;
+    }
+
+    .inner_window_question                                                                      {margin     : 10px 8px 0 8px    !important}
+    .takafuji-bottom-strip, img#candidate_pic, img#running_mate_pic, .inner_window_sign_display {display    : none              !important}
+
+    #main_content_area {
+        width       : 100%          !important;
+        max-width   : 100%          !important;
+        min-width   : 0             !important;
+        box-sizing  : border-box    !important;
+        overflow-x  : hidden        !important;
     }
 
     #main_content_area:has(#map_container):not([style*="display: none"]) {
+        flex-direction  : column        !important;
+        align-items     : stretch       !important;
+        width           : 100%          !important;
+        max-width       : 100%          !important;
+        padding         : 10px 8px 4px  !important;
+        gap             : 6px           !important;
+        box-sizing      : border-box    !important;
+    }
+
+    #game_window:has(#final_result_button) #main_content_area:has(#map_container), #main_content_area.takafuji-election-night:has(#map_container) {
+        padding     : 8px 8px 4px   !important;
+        width       : 100%          !important;
+        max-width   : 100%          !important;
+        overflow-x  : hidden        !important;
+        box-sizing  : border-box    !important;
+    }
+
+    #takafuji_tv_broadcast {
+        width       : 100%          !important;
+        max-width   : 100%          !important;
+        min-width   : 0             !important;
+        overflow    : hidden        !important;
+        box-sizing  : border-box    !important;
+    }
+
+    #map_container {
+        width       : 100%      !important;
+        max-width   : 100%      !important;
+        min-width   : 0         !important;
+        flex        : 0 0 auto  !important;
+    }
+
+    #map_container svg text.tk-map-label {font-size: 22px !important}
+
+    #menu_container {
+        width                   : 100%                          !important;
+        max-width               : 100%                          !important;
+        min-width               : 0                             !important;
+        flex                    : 0 0 auto                      !important;
+        display                 : grid                          !important;
+        grid-template-columns   : minmax(0, 1fr) minmax(0, 1fr) !important;
+        gap                     : 8px 12px                      !important;
+        align-items             : start                         !important;
+        padding                 : 6px 4px 2px                   !important;
+        box-sizing              : border-box                    !important;
+    }
+
+    #overall_result_container, #state_result_container {
+        width       : 100%  !important;
+        min-width   : 0     !important;
+        padding     : 0     !important;
+    }
+
+    #state_info                 {margin-top     : 0     !important}
+    .takafuji-map-place-name    {margin-bottom  : 6px   !important}
+
+    .tk-tv-head {
         flex-direction  : column    !important;
-        padding         : 10px 8px  !important;
+        align-items     : stretch   !important;
+        padding         : 7px 10px  !important;
+        gap             : 6px       !important;
+    }
+
+    .tk-tv-brand {
+        display                 : grid          !important;
+        grid-template-columns   : auto 1fr auto !important;
+        align-items             : center        !important;
+        width                   : 100%          !important;
+        gap                     : 8px           !important;
+    }
+
+    .tk-tv-title {
+        font-size       : 13px      !important;
+        text-align      : center    !important;
+        white-space     : nowrap    !important;
+        overflow        : hidden    !important;
+        text-overflow   : ellipsis  !important;
+    }
+
+    .tk-tv-meta {
+        display                 : grid          !important;
+        grid-template-columns   : auto 1fr auto !important;
+        align-items             : center        !important;
+        width                   : 100%          !important;
+        gap                     : 8px           !important;
+        font-size               : 11px          !important;
+    }
+
+    .tk-tv-prog-wrap {width: 100% !important}
+
+    .tk-tv-counted-mobile {
+        display     : inline !important;
+        white-space : nowrap !important;
+    }
+
+    .tk-tv-rows {
+        padding : 6px 8px 8px   !important;
+        gap     : 5px           !important;
+    }
+
+    .tk-tv-track {display: none !important}
+
+    .tk-tv-row {
+        grid-template-columns   : 32px minmax(0, 1fr) auto  !important;
+        gap                     : 8px                       !important;
+        padding                 : 4px 6px                   !important;
+        width                   : 100%                      !important;
+        min-width               : 0                         !important;
+        box-sizing              : border-box                !important;
+    }
+
+    .tk-tv-name-col {
+        min-width   : 0         !important;
+        overflow    : hidden    !important;
+    }
+
+    .tk-tv-avatar {
+        width   : 32px !important;
+        height  : 32px !important;
+    }
+
+    .tk-tv-pct      {font-size: 13.5px !important}
+    .tk-tv-votes    {font-size: 10.5px !important}
+
+    .tk-tv-ticker {
+        display     : block         !important;
+        width       : 100%          !important;
+        max-width   : 100%          !important;
+        padding     : 6px 0         !important;
+        overflow    : hidden        !important;
+        box-sizing  : border-box    !important;
+    }
+
+    .tk-tv-ticker-track {
+        display         : inline-flex                       !important;
+        width           : max-content                       !important;
+        white-space     : nowrap                            !important;
+        gap             : 0                                 !important;
+        padding-left    : 0                                 !important;
+        animation       : tkTickerRoll 6s linear infinite   !important;
+    }
+
+    #tk_tv_ticker_msg, #tk_tv_ticker_msg_dup    {padding-right  : 20px      !important}
+    .tk-tv-ticker-dup                           {display        : inline    !important}
+    #tk_tv_ticker_cnt                           {display        : none      !important}
+
+    .takafuji-state-controls {
+        flex-direction  : column            !important;
+        align-items     : stretch           !important;
+        width           : 92%               !important;
+        max-width       : 92%               !important;
+        gap             : 4px               !important;
+        padding         : 0                 !important;
+        margin          : 2px auto 8px auto !important;
+        box-sizing      : border-box        !important;
+    }
+
+    #game_window:not(:has(#map_container)) table.takafuji-styled-table {
+        width       : 92% !important;
+        max-width   : 92% !important;
+    }
+
+    .takafuji-state-controls select, #game_window .takafuji-state-controls select {
+        width       : 100%  !important;
+        max-width   : 100%  !important;
+        margin      : 0     !important;
+    }
+
+    #sort_tab_area, #state_tab_area {
+        width   : 100%  !important;
+        margin  : 0     !important;
+        padding : 0     !important;
     }
 
     #results_container img.person_image {
-        float   : none              !important;
-        display : block             !important;
-        margin  : 0 auto 12px auto  !important;
+        float       : none      !important;
+        display     : block     !important;
+        width       : 100%      !important;
+        max-width   : 100%      !important;
+        height      : auto      !important;
+        max-height  : none      !important;
+        margin      : 0 0 8px 0 !important;
     }
 }
 `;
@@ -2369,6 +2731,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const txtEl = box.querySelector(".tk-tooltip-text");
 
             if (!img || !txtEl || img.style.display === "none") return;
+
+            if (window.innerWidth <= 768) {
+                img.style.height    = "";
+                img.style.width     = "";
+
+                return;
+            }
+
             const h = txtEl.getBoundingClientRect().height;
 
             if (h > 0) {
@@ -2380,15 +2750,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
         function positionTooltip(target, box) {
             syncTooltipImageHeight(box);
 
-            const rect  = target.getBoundingClientRect();
-            const bw    = box.offsetWidth   || 300;
-            const bh    = box.offsetHeight  || 80;
-            let top     = rect.bottom + 8;
+            const rect      = target.getBoundingClientRect();
+            const isMobile  = window.innerWidth <= 768;
+            const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 300);
+            const bh        = box.offsetHeight || 80;
+            let top         = rect.bottom + 8;
 
             if (top + bh > window.innerHeight - 12 && rect.top - bh - 8 > 12) top = rect.top - bh - 8;
+            top = Math.max(8, Math.min(window.innerHeight - bh - 8, top));
 
-            let left        = rect.left         + rect.width / 2 - bw / 2;
-            left            = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
+            let left        = isMobile ? 12 : Math.max(12, Math.min(window.innerWidth - bw - 12, rect.left + rect.width / 2 - bw / 2));
             box.style.top   = Math.round(top)   + "px";
             box.style.left  = Math.round(left)  + "px";
         }
@@ -2475,10 +2846,29 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (!next) hideTooltip();
         });
 
-        document.addEventListener("pointerdown",    hideTooltip, true);
-        document.addEventListener("click",          hideTooltip, true);
-        document.addEventListener("scroll",         hideTooltip, true);
-        window.addEventListener("blur",             hideTooltip);
+        document.addEventListener("pointerdown", function (ev) {
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip") : null;
+            if (!target) hideTooltip();
+        }, true);
+
+        document.addEventListener("click", function (ev) {
+            const target = ev.target && ev.target.closest ? ev.target.closest(".mytooltip") : null;
+
+            if (target) {
+                ev.preventDefault   ();
+                ev.stopPropagation  ();
+
+                if (activeTooltipTarget === target) hideTooltip     ();
+                else                                showTooltipFor  (target);
+
+                return;
+            }
+
+            hideTooltip();
+        }, true);
+
+        document    .addEventListener("scroll", hideTooltip, true);
+        window      .addEventListener("blur",   hideTooltip);
 
         if (document.documentElement) document.documentElement.addEventListener("mouseleave", hideTooltip);
     }
@@ -2579,6 +2969,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             });
 
             path.addEventListener("mouseleave", function (ev) {
+                if (takafujiStickyAbbr && window.innerWidth <= 768) return;
+
                 const curCfg    = container._takafujiMapOpts || cfg;
                 const curFill   = (curCfg.stateSpecificStyles && curCfg.stateSpecificStyles[abbr] && curCfg.stateSpecificStyles[abbr].fill) || (curCfg.stateStyles && curCfg.stateStyles.fill) || baseFill;
 
@@ -2596,6 +2988,34 @@ table.takafuji-styled-table .takafuji-table-swatch {
             });
 
             path.addEventListener("click", function (ev) {
+                if (window.innerWidth <= 768) {
+                    if (takafujiStickyAbbr && takafujiStickyAbbr !== abbr && pathMap[takafujiStickyAbbr]) {
+                        const prevCfg   = container._takafujiMapOpts || cfg;
+                        const prevFill  = (prevCfg.stateSpecificStyles && prevCfg.stateSpecificStyles[takafujiStickyAbbr] && prevCfg.stateSpecificStyles[takafujiStickyAbbr].fill) || (prevCfg.stateStyles && prevCfg.stateStyles.fill) || "#d9dde0";
+
+                        applyTileFill(takafujiStickyAbbr, prevFill);
+
+                        pathMap[takafujiStickyAbbr].setAttribute("stroke",          "#2c3e50");
+                        pathMap[takafujiStickyAbbr].setAttribute("stroke-width",    "1.75");
+                    }
+
+                    takafujiStickyAbbr  = abbr;
+                    takafujiHoveredAbbr = abbr;
+                    const curCfg        = container._takafujiMapOpts || cfg;
+                    const curHover      = (curCfg.stateSpecificHoverStyles && curCfg.stateSpecificHoverStyles[abbr] && curCfg.stateSpecificHoverStyles[abbr].fill) || (curCfg.stateHoverStyles && curCfg.stateHoverStyles.fill) || hoverFill;
+
+                    applyTileFill(abbr, curHover);
+
+                    path.setAttribute("stroke",         "#000000");
+                    path.setAttribute("stroke-width",   "2.75");
+
+                    if (typeof curCfg.mouseover === "function") {try {curCfg.mouseover(ev, {name: abbr})} catch (e) {}}
+
+                    syncHoverStateInfo          ();
+                    syncEnginePopularVote       (abbr);
+                    syncElectionNightBroadcast  ();
+                }
+
                 const curCfg = container._takafujiMapOpts || cfg;
                 if (typeof curCfg.click === "function") {try {curCfg.click(ev, {name: abbr})} catch (e) {}}
             });
@@ -2609,6 +3029,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             gTxt.setAttribute("pointer-events", "none");
             const l1 = document.createElementNS(ns, "text");
 
+            l1.setAttribute("class",        "tk-map-label");
             l1.setAttribute("x",            String(lbl.cx));
             l1.setAttribute("y",            String(lbl.cy - 5));
             l1.setAttribute("text-anchor",  "middle");
@@ -2621,6 +3042,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             gTxt.appendChild(l1);
             const sub = document.createElementNS(ns, "text");
 
+            sub.setAttribute("class",       "tk-map-label");
             sub.setAttribute("x",           String(lbl.cx));
             sub.setAttribute("y",           String(lbl.cy + 16));
             sub.setAttribute("text-anchor", "middle");
@@ -2812,6 +3234,39 @@ table.takafuji-styled-table .takafuji-table-swatch {
     }
 
     let takafujiHoveredAbbr = null;
+    let takafujiStickyAbbr  = null;
+
+    if (typeof document !== "undefined" && !document._takafujiStickyClearBound) {
+        document._takafujiStickyClearBound = true;
+
+        document.addEventListener("click", function (ev) {
+            if (!takafujiStickyAbbr || window.innerWidth > 768) return;
+            const t = ev.target;
+
+            if (!t)                                                                                                                                         return;
+            if (t.closest && (t.closest("#visit_window") || t.closest("#visit_overlay") || t.closest("#map_container path") || t.closest(".mytooltip")))    return;
+
+            const prevAbbr      = takafujiStickyAbbr;
+            takafujiStickyAbbr  = null;
+            takafujiHoveredAbbr = null;
+            const mapCont       = document.getElementById("map_container");
+
+            if (mapCont && mapCont._takafujiPathMap && mapCont._takafujiPathMap[prevAbbr]) {
+                const curCfg    = mapCont._takafujiMapOpts || {};
+                const curFill   = (curCfg.stateSpecificStyles && curCfg.stateSpecificStyles[prevAbbr] && curCfg.stateSpecificStyles[prevAbbr].fill) || (curCfg.stateStyles && curCfg.stateStyles.fill) || "#d9dde0";
+
+                if (typeof mapCont._takafujiApplyFill === "function") mapCont._takafujiApplyFill(prevAbbr, curFill);
+
+                mapCont._takafujiPathMap[prevAbbr].setAttribute("stroke",       "#2c3e50");
+                mapCont._takafujiPathMap[prevAbbr].setAttribute("stroke-width", "1.75");
+            }
+
+            syncHoverStateInfo          ();
+            syncEnginePopularVote       (null);
+            syncElectionNightBroadcast  ();
+        });
+    }
+
     let takafujiCachedA2Key = null;
     let takafujiCachedA2Res = null;
 
@@ -3557,13 +4012,63 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (!endNavLabels.has((btn.textContent || "").trim())) return;
 
             const parent = btn.parentElement;
-            if (!parent || parent.classList.contains("takafuji-end-nav")) return;
+            if (!parent) return;
 
-            const navBtns = Array.from(parent.querySelectorAll(":scope > button")).filter(b => endNavLabels.has((b.textContent || "").trim()));
+            if (!parent.classList.contains("takafuji-end-nav")) {
+                const navBtns = Array.from(parent.querySelectorAll(":scope > button")).filter(b => endNavLabels.has((b.textContent || "").trim()));
 
-            if (navBtns.length >= 4) {
-                parent.classList.add("takafuji-end-nav");
-                Array.from(parent.childNodes).forEach(function (n) {if (n.nodeType === 3 && /^[\s\u00a0]*$/.test(n.nodeValue || "")) parent.removeChild(n)});
+                if (navBtns.length >= 4) {
+                    parent.classList.add("takafuji-end-nav");
+                    Array.from(parent.childNodes).forEach(function (n) {if (n.nodeType === 3 && /^[\s\u00a0]*$/.test(n.nodeValue || "")) parent.removeChild(n)});
+                }
+            }
+
+            if (parent.classList.contains("takafuji-end-nav")) {
+                const resBtn = parent.querySelector("#overall_results_button");
+                const mapBtn = parent.querySelector("#final_election_map_button");
+                const brkBtn = parent.querySelector("#state_results_button");
+
+                if (resBtn && mapBtn && brkBtn) {
+                    resBtn.style.display = "none";
+                    mapBtn.style.display = "none";
+                    brkBtn.style.display = "none";
+
+                    const activeVal = resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"));
+                    let sel         = parent.querySelector("#takafuji_end_view_select");
+
+                    if (!sel) {
+                        sel             = document.createElement("select");
+                        sel.id          = "takafuji_end_view_select";
+                        sel.className   = "takafuji-end-view-select";
+
+                        [
+                            {val: "results",    label: "Results"},
+                            {val: "map",        label: "Map"},
+                            {val: "breakdown",  label: "Breakdown"}
+                        ].forEach(function (opt) {
+                            const o         = document.createElement("option");
+                            o.value         = opt.val;
+                            o.textContent   = opt.label;
+
+                            sel.appendChild(o);
+                        });
+
+                        sel.addEventListener("change", function () {
+                            const v = sel.value;
+
+                            if      (v === "results"    && !resBtn.disabled) resBtn.click();
+                            else if (v === "map"        && !mapBtn.disabled) mapBtn.click();
+                            else if (v === "breakdown"  && !brkBtn.disabled) brkBtn.click();
+                        });
+
+                        const playBtn = parent.querySelector("#play_again_button");
+
+                        if (playBtn)    parent.insertBefore(sel, playBtn);
+                        else            parent.insertBefore(sel, parent.firstChild);
+                    }
+
+                    if (sel.value !== activeVal) sel.value = activeVal;
+                }
             }
         });
 
@@ -3702,7 +4207,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         const stateSelects = Array.from(root.querySelectorAll("select")).filter(function (s) {
-            return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.offsetParent !== null;
+            return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.offsetParent !== null;
         });
 
         if (stateSelects.length === 2 && !stateSelects[0].closest(".takafuji-state-controls")) {
@@ -3850,9 +4355,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         });
     }
 
-    function isPrimaryElectionNight() {
-        return typeof takafujiState !== "undefined" && Boolean(takafujiState && takafujiState.primaryActive);
-    }
+    function isPrimaryElectionNight() {return typeof takafujiState !== "undefined" && Boolean(takafujiState && takafujiState.primaryActive)}
 
     function computeTakafujiCallState(ct, isPrimary, reportPct) {
         const finalVotesByCand      = {};
@@ -3976,10 +4479,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
         } else if (finalWinner) {
             const finalMarginPct    = finalRunnerUp ? (finalWinner.finalShare - finalRunnerUp.finalShare) : finalWinner.finalShare;
             const mathLock          = finalWinner.countedVotes > majorityTarget || (finalRunnerUp && (finalWinner.countedVotes - finalRunnerUp.countedVotes) > remainingV) || reportPct >= 100;
-            const reqPct            = finalMarginPct >= 20 ? 0 : Math.round(96 * Math.pow(1 - Math.min(finalMarginPct, 20) / 20, 1.75));
+            const reqPct            = finalMarginPct >= 20 ? 10 : Math.max(10, Math.round(96 * Math.pow(1 - Math.min(finalMarginPct, 20) / 20, 1.75)));
             const isLeadingNow      = !finalRunnerUp || finalWinner.countedVotes > finalRunnerUp.countedVotes;
 
-            if (mathLock || reqPct === 0 || (reportPct >= reqPct && isLeadingNow && finalWinner.countedVotes > 0)) {
+            if (reportPct >= 10 && (mathLock || (reportPct >= reqPct && isLeadingNow && finalWinner.countedVotes > 0))) {
                 state.winnerCalled      = true;
                 state.calledWinnerPk    = finalWinner.pk;
             }
@@ -4078,10 +4581,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     '<div class="tk-tv-meta" id="tk_tv_meta">' +
                         '<span id="tk_tv_reporting_txt">0%</span>' +
                         '<div class="tk-tv-prog-wrap"><div class="tk-tv-prog-fill" id="tk_tv_prog_fill"></div></div>' +
+                        '<span id="tk_tv_counted_txt" class="tk-tv-counted-mobile">0 counted</span>' +
                     '</div>' +
                 '</div>' +
                 '<div class="tk-tv-rows" id="tk_tv_rows"></div>' +
-                '<div class="tk-tv-ticker" id="tk_tv_ticker"><span>Polls close across Takafuji Academy at 6PM JST</span><span>0 counted</span></div>';
+                '<div class="tk-tv-ticker" id="tk_tv_ticker">' +
+                    '<div class="tk-tv-ticker-track" id="tk_tv_ticker_track">' +
+                        '<span id="tk_tv_ticker_msg">Polls close across Takafuji Academy at 6PM JST</span>' +
+                        '<span id="tk_tv_ticker_msg_dup" class="tk-tv-ticker-dup" aria-hidden="true">Polls close across Takafuji Academy at 6PM JST</span>' +
+                        '<span id="tk_tv_ticker_cnt">0 counted</span>' +
+                    '</div>' +
+                '</div>';
 
             mainArea.insertBefore(panel, mapCont);
         }
@@ -4117,10 +4627,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         const repTxt    = document.getElementById("tk_tv_reporting_txt");
         const progFill  = document.getElementById("tk_tv_prog_fill");
+        const cntTxt    = document.getElementById("tk_tv_counted_txt");
         const repLabel  = reportPct + "%";
+        const cntLabel  = totalV.toLocaleString() + " counted";
 
         if (repTxt      && repTxt.textContent   !== repLabel) repTxt.textContent    = repLabel;
         if (progFill    && progFill.style.width !== repLabel) progFill.style.width  = repLabel;
+        if (cntTxt      && cntTxt.textContent   !== cntLabel) cntTxt.textContent    = cntLabel;
 
         const rowsWrap  = document.getElementById("tk_tv_rows");
         if (!rowsWrap) return;
@@ -4154,6 +4667,18 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const callState         = computeTakafujiCallState(ct, isPrimary, reportPct);
         const winnerCalled      = callState.winnerCalled;
         const calledWinnerRow   = callState.calledWinnerPk ? (rowsData.find(function (d) {return d.pk === callState.calledWinnerPk}) || leader) : null;
+        const prevTopByPk       = {};
+        const prevRankByPk      = {};
+
+        rowsWrap.querySelectorAll(".tk-tv-row").forEach(function (el) {
+            const pk = el.getAttribute("data-cand-pk");
+            if (!pk) return;
+
+            prevTopByPk[pk] = el.getBoundingClientRect().top;
+            if (el.dataset.tkRank !== undefined) prevRankByPk[pk] = parseInt(el.dataset.tkRank, 10);
+        });
+
+        const movedRows = [];
 
         rowsData.forEach(function (d, idx) {
             let row = rowsWrap.querySelector('.tk-tv-row[data-cand-pk="' + d.pk + '"]');
@@ -4174,6 +4699,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     '<div class="tk-tv-name-col">' +
                         '<div class="tk-tv-name-line">' +
                             '<span class="tk-tv-name"></span>' +
+                            '<span class="tk-tv-delta"></span>' +
                             '<span class="tk-tv-stamp">' + (isPrimary ? 'Pass' : 'Win') + '</span>' +
                         '</div>' +
                         '<span class="tk-tv-party"></span>' +
@@ -4191,8 +4717,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 rowsWrap.appendChild(row);
             }
 
-            row.style.order = String(idx);
+            const pkKey         = String(d.pk);
+            const prevRank      = prevRankByPk[pkKey];
+            row.style.order     = String(idx);
+            row.dataset.tkRank  = String(idx);
+
             row.classList.toggle("is-leader", idx === 0 && d.votes > 0);
+            if (totalV > 0 && typeof prevRank === "number" && !isNaN(prevRank) && prevRank !== idx) movedRows.push({row: row, pkKey: pkKey, delta: prevRank - idx});
 
             const barEl     = row.querySelector(".tk-tv-bar");
             const pctEl     = row.querySelector(".tk-tv-pct");
@@ -4226,10 +4757,63 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
         });
 
+        if (movedRows.length) {
+            movedRows.forEach(function (item) {
+                const row       = item.row;
+                const prevTop   = prevTopByPk[item.pkKey];
+                const newTop    = row.getBoundingClientRect().top;
+                const dy        = typeof prevTop === "number" ? (prevTop - newTop) : 0;
+
+                if (Math.abs(dy) >= 1) {
+                    row.style.transition    = "none";
+                    row.style.transform     = "translateY(" + dy.toFixed(1) + "px)";
+
+                    void row.offsetHeight;
+
+                    row.style.transition    = "transform 0.48s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease";
+                    row.style.transform     = "translateY(0)";
+                }
+
+                const deltaEl = row.querySelector(".tk-tv-delta");
+
+                row.classList.remove("is-move-up", "is-move-down");
+                void row.offsetWidth;
+                row.classList.add(item.delta > 0 ? "is-move-up" : "is-move-down");
+
+                if (deltaEl) {
+                    deltaEl.classList.remove("is-up", "is-down");
+                    deltaEl.textContent = (item.delta > 0 ? "▲" : "▼") + Math.abs(item.delta);
+                    deltaEl.classList.add(item.delta > 0 ? "is-up" : "is-down");
+                }
+
+                if (row._tkDeltaTimer) clearTimeout(row._tkDeltaTimer);
+
+                row._tkDeltaTimer = setTimeout(function () {
+                    row.classList.remove("is-move-up", "is-move-down");
+
+                    row.style.transition    = "";
+                    row.style.transform     = "";
+
+                    if (deltaEl) {
+                        deltaEl.classList.remove("is-up", "is-down");
+                        deltaEl.textContent = "";
+                    }
+                }, 3000);
+            });
+        }
+
         const tickerEl = document.getElementById("tk_tv_ticker");
 
         if (tickerEl) {
-            const setTicker = function (html) {if (tickerEl.innerHTML !== html) tickerEl.innerHTML = html};
+            const setTicker = function (msgHtml, countText) {
+                const msgEl = document.getElementById("tk_tv_ticker_msg");
+                const dupEl = document.getElementById("tk_tv_ticker_msg_dup");
+                const cntEl = document.getElementById("tk_tv_ticker_cnt");
+
+                if (msgEl && msgEl.innerHTML    !== msgHtml)    msgEl.innerHTML     = msgHtml;
+                if (dupEl && dupEl.innerHTML    !== msgHtml)    dupEl.innerHTML     = msgHtml;
+                if (cntEl && cntEl.textContent  !== countText)  cntEl.textContent   = countText;
+            };
 
             if (takafujiHoveredAbbr && Array.isArray(ct.final_state_results)) {
                 const stObj     = (ct.states_json || []).find(function (s) {return s.fields.abbr === takafujiHoveredAbbr});
@@ -4240,7 +4824,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const frac      = (stRes && typeof stRes._takafujiRevealFrac === "number") ? stRes._takafujiRevealFrac : (isCalled ? 1 : 0);
 
                 if (stObj && frac <= 0) {
-                    setTicker('<span><strong>' + stObj.fields.name + '</strong>: Returns not yet available</span><span>' + stObj.fields.popular_votes + ' students</span>');
+                    setTicker('<strong>' + stObj.fields.name + '</strong>: Returns not yet available', stObj.fields.popular_votes + ' students');
                     return;
                 }
 
@@ -4266,36 +4850,38 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         return ln + " " + sp + "%";
                     }).join("  ·  ");
 
-                    setTicker('<span><strong>' + stObj.fields.name + '</strong> (' + pctIn + '% in): ' + top3 + '</span><span>' + stRevTot.toLocaleString() + '/' + stTotal.toLocaleString() + ' counted</span>');
+                    setTicker('<strong>' + stObj.fields.name + '</strong> (' + pctIn + '% in): ' + top3, stRevTot.toLocaleString() + '/' + stTotal.toLocaleString() + ' counted');
                     return;
                 }
             }
+
+            const hoverVerb = (typeof window !== "undefined" && window.innerWidth <= 768) ? "tap" : "hover";
 
             if (isPrimary) {
                 const majorityWinner    = callState.primaryWinPk        ? (rowsData.find(function (d) {return d.pk === callState.primaryWinPk}) || null) : null;
                 const passedCands       = callState.anyoneFinalMajority ? [] : rowsData.filter(function (d) {return Boolean(callState.passedPks[d.pk])});
 
                 if (majorityWinner) {
-                    setTicker('<span>Asougi projects <strong>' + majorityWinner.name + '</strong> wins an outright Primary majority!</span><span>' + totalV.toLocaleString() + ' counted</span>');
+                    setTicker('Asougi projects <strong>' + majorityWinner.name + '</strong> wins an outright Primary majority!', totalV.toLocaleString() + ' counted');
                 } else if (reportPct >= 100) {
                     if (passedCands.length) {
-                        setTicker('<span>Primary complete—Advancing to the Runoff: <strong>' + passedCands.map(function (c) {return c.name}).join(", ") + '</strong></span><span>' + totalV.toLocaleString() + ' counted</span>');
+                        setTicker('Primary complete. Advancing to the Runoff: <strong>' + passedCands.map(function (c) {return c.name}).join(", ") + '</strong>', totalV.toLocaleString() + ' counted');
                     } else {
-                        setTicker('<span>Primary complete—No candidate cleared the 10% threshold</span><span>' + totalV.toLocaleString() + ' counted</span>');
+                        setTicker('Primary complete. No candidate cleared the 10% threshold', totalV.toLocaleString() + ' counted');
                     }
                 } else if (passedCands.length) {
-                    setTicker('<span>Projected to advance: <strong>' + passedCands.map(function (c) {return c.name}).join(", ") + '</strong>—hover any precinct for returns</span><span>' + totalV.toLocaleString() + ' counted</span>');
+                    setTicker('Projected to advance: <strong>' + passedCands.map(function (c) {return c.name}).join(", ") + '</strong>; ' + hoverVerb + ' any precinct for detailed returns', totalV.toLocaleString() + ' counted');
                 } else if (leader && leader.votes > 0) {
-                    setTicker('<span>Primary returns coming in—10% required to advance; hover any precinct for returns</span><span>' + totalV.toLocaleString() + ' counted</span>');
+                    setTicker('Primary returns coming in: 10% required to advance; ' + hoverVerb + ' any precinct for detailed returns', totalV.toLocaleString() + ' counted');
                 } else {
-                    setTicker('<span>Primary polls close across Takafuji Academy at 6PM JST—10% required to advance</span><span>0 counted</span>');
+                    setTicker('Primary polls close across Takafuji Academy at 6PM JST; 10% required to advance', '0 counted');
                 }
             } else if (winnerCalled && calledWinnerRow) {
-                setTicker('<span>Asougi projects <strong>' + calledWinnerRow.name + '</strong> as the next Takafuji Student Council President</span><span>' + totalV.toLocaleString() + ' counted</span>');
+                setTicker('Asougi projects <strong>' + calledWinnerRow.name + '</strong> as the next Takafuji Student Council President', totalV.toLocaleString() + ' counted');
             } else if (leader && leader.votes > 0) {
                 const margin = runnerUp ? (leader.votes - runnerUp.votes).toLocaleString() : leader.votes.toLocaleString();
-                setTicker('<span>' + leader.name + ' leads by ' + margin + ' votes; hover any precinct for detailed returns</span><span>' + totalV.toLocaleString() + ' counted</span>');
-            } else setTicker('<span>Polls close across Takafuji Academy at 6PM JST</span><span>0 counted</span>');
+                setTicker(leader.name + ' leads by ' + margin + ' votes; ' + hoverVerb + ' any precinct for detailed returns', totalV.toLocaleString() + ' counted');
+            } else setTicker('Polls close across Takafuji Academy at 6PM JST', '0 counted');
         }
     }
 
@@ -5258,16 +5844,62 @@ table.takafuji-styled-table .takafuji-table-swatch {
             repBtn.setAttribute("aria-label", repBtn.title);
         }
 
+        function syncTitleMarquee() {
+            const titleEl   = trackTextEl   ? trackTextEl   .querySelector(".tk-mp-track-title")                    : null;
+            const innerEl   = titleEl       ? titleEl       .querySelector(".tk-mp-track-title-inner")              : null;
+            const segEl     = innerEl       ? innerEl       .querySelector(".tk-mp-track-title-seg:not(.is-dup)")   : null;
+
+            if (!titleEl || !innerEl || !segEl) return;
+
+            titleEl.classList.remove("is-overflow");
+            innerEl.style.animationDuration = "";
+
+            const boxW = titleEl.clientWidth;
+            const txtW = segEl.scrollWidth;
+
+            if (boxW > 0 && txtW > boxW + 2) {
+                const dur = Math.max(4.5, Math.min(11, (txtW + 40) / 55)).toFixed(2) + "s";
+                innerEl.style.animationDuration = dur;
+                titleEl.classList.add("is-overflow");
+            }
+        }
+
         function syncTrackInfoUI() {
             const tr = currentTrack();
             if (!tr) return;
 
-            const fullLabel         = tr.artist ? (tr.title + " by " + tr.artist) : tr.title;
+            const fullLabel         = tr.artist ? (tr.title + " — " + tr.artist) : tr.title;
             idxEl.textContent       = String(currentIndex + 1).padStart(2, "0") + "/" + String(order.length).padStart(2, "0");
-            trackTextEl.textContent = fullLabel;
             trackTextEl.title       = fullLabel;
+            trackTextEl.innerHTML   = "";
+            const titleEl           = document.createElement("div");
+            titleEl.className       = "tk-mp-track-title";
+            const innerEl           = document.createElement("span");
+            innerEl.className       = "tk-mp-track-title-inner";
+            const seg1              = document.createElement("span");
+            seg1.className          = "tk-mp-track-title-seg";
+            seg1.textContent        = tr.title || "";
+            const seg2              = document.createElement("span");
+            seg2.className          = "tk-mp-track-title-seg is-dup";
+            seg2.textContent        = tr.title || "";
 
-            syncModesUI();
+            seg2.setAttribute("aria-hidden", "true");
+
+            innerEl     .appendChild(seg1);
+            innerEl     .appendChild(seg2);
+            titleEl     .appendChild(innerEl);
+            trackTextEl .appendChild(titleEl);
+
+            if (tr.artist) {
+                const artistEl          = document.createElement("span");
+                artistEl.className      = "tk-mp-track-artist";
+                artistEl.textContent    = tr.artist;
+
+                trackTextEl.appendChild(artistEl);
+            }
+
+            requestAnimationFrame   (syncTitleMarquee);
+            syncModesUI             ();
         }
 
         function stopRaf() {
@@ -5508,6 +6140,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     barWidth = entries[i].contentRect.width;
                     updateProgressUI(parseFloat(seeker.value) || 0, getBufferedPct());
                 }
+
+                syncTitleMarquee();
             });
 
             ro.observe(barWrap);
@@ -5600,9 +6234,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         window._takafujiMusicCleanup = cleanupMusicPlayer;
         window.addEventListener("beforeunload", cleanupMusicPlayer);
-
-        const exitBtn = document.getElementById("goBackButton");
-        if (exitBtn) exitBtn.addEventListener("click", cleanupMusicPlayer, {once: true});
 
         applyVolume         ();
         loadTrack           (currentIndex, true);

@@ -1878,6 +1878,8 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     opacity     : 0         !important;
 }
 
+#mobileModeButton {display: none !important}
+
 @media only screen and (max-width: 768px) {
     .container {
         width           : 100% !important;
@@ -1885,16 +1887,86 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
         border-right    : none !important;
     }
 
-    #inner_window_1, #inner_window_2, #inner_window_3, #inner_window_4, .inner_window_w_desc {margin: 10px 8px 0 8px !important}
+    .content_single {
+        display         : flex      !important;
+        flex-direction  : column    !important;
+    }
 
-    #election_description_window, #candidate_description_window, .person_description_window {
-        flex-direction  : column !important;
-        align-items     : center !important;
+    #game_window {
+        order           : 0             !important;
+        width           : 100%          !important;
+        max-width       : 100%          !important;
+        margin-top      : 0             !important;
+        margin-bottom   : 4px           !important;
+        padding-bottom  : 10px          !important;
+        box-sizing      : border-box    !important;
+        overflow        : visible       !important;
     }
 
     .footer {
-        padding : 10px 8px 6px  !important;
-        gap     : 6px 8px       !important;
+        order       : 1             !important;
+        margin-top  : 0             !important;
+        padding     : 4px 8px 6px   !important;
+        gap         : 6px 8px       !important;
+    }
+
+    .game_header, #credits                                                                      {display    : none              !important}
+    #inner_window_1, #inner_window_2, #inner_window_3, #inner_window_4, .inner_window_w_desc    {margin     : 10px 8px 0 8px    !important}
+
+    #election_description_window, #candidate_description_window, .person_description_window {
+        flex-direction  : column            !important;
+        align-items     : stretch           !important;
+        padding         : 10px              !important;
+        margin          : 0 10px 10px 10px  !important;
+        gap             : 10px              !important;
+        box-sizing      : border-box        !important;
+    }
+
+    #election_image, #candidate_image, #running_mate_image {
+        width       : 100%          !important;
+        max-width   : 100%          !important;
+        height      : auto          !important;
+        margin      : 0             !important;
+        padding     : 0             !important;
+        box-sizing  : border-box    !important;
+    }
+
+    #election_image img, #candidate_image img, #running_mate_image img {
+        display     : block         !important;
+        width       : 100%          !important;
+        max-width   : 100%          !important;
+        height      : auto          !important;
+        object-fit  : cover         !important;
+        box-sizing  : border-box    !important;
+    }
+
+    .overlay_window, #visit_window, #feedback_window, #election_night_window, #new_game_window, #confirm_info, #election_winner_window {
+        width           : 92vw          !important;
+        min-width       : 92vw          !important;
+        max-width       : 92vw          !important;
+        top             : 10px          !important;
+        bottom          : auto          !important;
+        left            : 0             !important;
+        right           : 0             !important;
+        margin-left     : auto          !important;
+        margin-right    : auto          !important;
+        z-index         : 9999          !important;
+        box-sizing      : border-box    !important;
+    }
+
+    .overlay_window img {
+        width       : calc(100% - 28px) !important;
+        max-width   : calc(100% - 28px) !important;
+        height      : auto              !important;
+        object-fit  : cover             !important;
+    }
+
+    #benefitwindow, .terminal-container {
+        width       : min(680px, 92vw)  !important;
+        max-width   : 92vw              !important;
+        left        : 4vw               !important;
+        right       : 4vw               !important;
+        box-sizing  : border-box        !important;
     }
 
     #theme_picker {
@@ -2522,7 +2594,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
             const isEnabled = typeof variableChanges !== "undefined" && Boolean(variableChanges.enabled);
             button.setAttribute("aria-pressed", String(isEnabled));
-            button.textContent = "Variable Changes";
+            button.textContent = "Variables";
         };
     }
 
@@ -2550,6 +2622,16 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
         const closeBtn = document.getElementById("benefitclose");
         if (closeBtn && closeBtn.textContent.trim() !== "✕") closeBtn.textContent = "✕";
+
+        const headerEl = document.getElementById("benefitwindowheader");
+
+        if (headerEl) {
+            Array.from(headerEl.childNodes).forEach(function (node) {
+                if (node.nodeType === 3 && /Benefit/i.test(node.nodeValue || "")) {
+                    if (node.nodeValue.trim() !== "Benefits") node.nodeValue = " Benefits";
+                }
+            });
+        }
 
         const contentEl = document.getElementById("benefitcontent");
         if (!contentEl) return;
@@ -3036,7 +3118,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             if (customThemeBtn) customThemeBtn.remove();
 
             const goBackBtn = document.getElementById("goBackButton");
-            if (goBackBtn) goBackBtn.textContent = "Exit Mod";
+            if (goBackBtn) goBackBtn.textContent = "Exit";
 
             let hr = footer.querySelector(":scope > hr");
 
@@ -3051,7 +3133,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             const benefitBtn        = document.createElement("button");
             benefitBtn.type         = "button";
             benefitBtn.id           = "takafujiBenefitBtn";
-            benefitBtn.textContent  = "Benefit Checker";
+            benefitBtn.textContent  = "Benefits";
 
             benefitBtn.setAttribute("aria-pressed", "false");
 
@@ -3087,13 +3169,13 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
             if (varBtn) {
                 varBtn.removeAttribute("style");
-                varBtn.textContent = "Variable Changes";
+                varBtn.textContent = "Variables";
                 cheatBar.appendChild(varBtn);
             } else {
                 varBtn              = document.createElement("button");
                 varBtn.type         = "button";
                 varBtn.id           = "variableChangesButton";
-                varBtn.textContent  = "Variable Changes";
+                varBtn.textContent  = "Variables";
 
                 varBtn.setAttribute     ("aria-pressed", "false");
                 varBtn.addEventListener ("click", function () {if (typeof toggleVariableChanges === "function") toggleVariableChanges()});
@@ -3104,7 +3186,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 varBtn.dataset.takafujiVarObserved = "1";
 
                 new MutationObserver(function () {
-                    if (varBtn.textContent.trim() !== "Variable Changes") varBtn.textContent = "Variable Changes";
+                    if (varBtn.textContent.trim() !== "Variables") varBtn.textContent = "Variables";
                 }).observe(varBtn, {childList: true, characterData: true, subtree: true});
             }
 
@@ -3127,31 +3209,24 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 cheatBar    .classList.toggle("is-open", cheatOn);
             });
 
-            const siteCredits = document.getElementById("site_credits");
+            const siteCredits   = document.getElementById("site_credits");
+            const achBtnInit    = document.getElementById("achButton");
+
+            if (achBtnInit) footer.insertBefore(achBtnInit, hr);
+
+            footer.insertBefore(cheatToggleBtn, hr);
+            if (goBackBtn) footer.insertBefore(goBackBtn, hr);
 
             if (siteCredits) {
                 const mobileBtn     = document.getElementById("mobileModeButton");
                 const transferBtn   = document.getElementById("dataTransferButton");
 
-                footer.insertBefore(cheatToggleBtn, hr);
-
-                if (mobileBtn) {
-                    mobileBtn.removeAttribute("style");
-                    footer.insertBefore(mobileBtn, hr);
-
-                    if (!mobileBtn.dataset.takafujiMobileBound) {
-                        mobileBtn.dataset.takafujiMobileBound = "1";
-                        mobileBtn.addEventListener("click", function () {setTimeout(syncMobileModeLabel, 0)});
-                    }
-
-                    syncMobileModeLabel();
-                }
-
-                if (transferBtn) transferBtn.remove();
+                if (mobileBtn)      mobileBtn   .remove();
+                if (transferBtn)    transferBtn .remove();
 
                 siteCredits.innerHTML       = "";
                 siteCredits.style.display   = "none";
-            } else footer.insertBefore(cheatToggleBtn, hr);
+            }
         }
 
         const achBtn = document.getElementById("achButton");
@@ -3168,7 +3243,66 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         if (strayTransferBtn) strayTransferBtn.remove();
 
         const goBackBtn = document.getElementById("goBackButton");
-        if (goBackBtn && goBackBtn.textContent.trim() !== "Exit Mod") goBackBtn.textContent = "Exit Mod";
+        if (goBackBtn && goBackBtn.textContent.trim() !== "Exit") goBackBtn.textContent = "Exit";
+
+        if (goBackBtn && !goBackBtn.dataset.takafujiExitBound) {
+            goBackBtn.dataset.takafujiExitBound = "1";
+            goBackBtn.removeAttribute("onclick");
+
+            goBackBtn.addEventListener("click", function (ev) {
+                ev.preventDefault   ();
+                ev.stopPropagation  ();
+
+                const gw = document.getElementById("game_window") || document.body;
+
+                if (!gw) {
+                    window.location.href = "index.html";
+                    return;
+                }
+
+                const oldOv     = document.getElementById("exit_mod_overlay");
+                const oldWin    = document.getElementById("exit_mod_window");
+
+                if (oldOv)  oldOv   .remove();
+                if (oldWin) oldWin  .remove();
+
+                const ct            = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+                const advisorUrl    = (ct && ct.election_json && ct.election_json[0] && ct.election_json[0].fields && ct.election_json[0].fields.advisor_url) || "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Advisor.jpg";
+                const ov            = document.createElement("div");
+                ov.className        = "overlay";
+                ov.id               = "exit_mod_overlay";
+                const win           = document.createElement("div");
+                win.className       = "overlay_window";
+                win.id              = "exit_mod_window";
+
+                win.innerHTML =
+                    '<div class="overlay_window_content" id="election_night_content">' +
+                        '<h3>Advisor Feedback</h3>' +
+                        '<img src="' + advisorUrl + '" width="208" height="128"/>' +
+                        '<p>Are you sure you want to exit Takafuji Campaign Trail and return to the mod loader?</p>' +
+                    '</div>' +
+                    '<div class="overlay_buttons" id="exit_mod_buttons">' +
+                        '<button id="confirm_exit_mod_button">Yes</button>' +
+                        '<button id="cancel_exit_mod_button">No</button>' +
+                    '</div>';
+
+                gw.appendChild(ov);
+                gw.appendChild(win);
+
+                const yesBtn    = document.getElementById("confirm_exit_mod_button");
+                const noBtn     = document.getElementById("cancel_exit_mod_button");
+
+                if (yesBtn) yesBtn.addEventListener("click", function () {
+                    if (typeof window._takafujiMusicCleanup === "function") try {window._takafujiMusicCleanup()} catch (e) {}
+                    window.location.href = "index.html";
+                });
+
+                if (noBtn)  noBtn.addEventListener("click", function () {
+                    ov  .remove();
+                    win .remove();
+                });
+            });
+        }
 
         syncMobileModeLabel     ();
         syncBenefitButton       ();
