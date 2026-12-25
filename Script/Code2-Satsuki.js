@@ -5387,6 +5387,10 @@ tooltipList = [
         "explanationText": "Takafuji's second-tier newspaper, more commonly read by policy wonks. Known for their dry, by-the-numbers reporting, they shun Asougi's sensationalism for a calmer outlook."
     },
     {
+        "searchString": "Ginji-cho",
+        "explanationText": "The most convenient commercial district for Takafuji students. It's reachable in 15 minutes using the Meijo Metro Line, or in 40 minutes by a bus that comes every 15 minutes at peak times. It has many towering malls, cozy cafes, and international restaurants. It’s also known as Little Jakarta, since many Indonesian immigrants settled there during the 1960s, mostly working in the service industry."
+    },
+    {
         "searchString": "KitsuNews",
         "explanationText": "Takafuji's tabloid. Few ever see anyone actually reading them, yet they always manage to keep their lights on by selling \"supplements.\" If there's a media outlet that garners even more hate than Asougi, it would be them."
     },
