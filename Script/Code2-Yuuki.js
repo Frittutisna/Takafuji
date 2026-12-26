@@ -5304,7 +5304,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10125,
             "candidate": 1001,
-            "answer_feedback": "Running on cans of Frenzy MAX and a borrowed spreadsheet macro from Veritas, your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line. You turn in an airtight report at dawn, leaving the Election Committee no choice but to clear you. You stay on the ballot with your footing intact, though the sleepless night wears down club morale"
+            "answer_feedback": "Running on cans of Frenzy MAX and a borrowed spreadsheet macro from Veritas, your team pulls an all-nighter trying to patch every receipt—yet the Election Committee still flags Hazuki's 30,000 yen entry as suspect faculty financing. You scramble through the bylaws to reclassify the loan and stay on the ballot, though the sleepless night and whispers of faculty favoritism wear down club morale and cost you in the polls"
         }
     }
 ];
@@ -6880,16 +6880,6 @@ campaignTrail_temp.answer_score_issue_json = [
             "issue": 505,
             "issue_score": -0.5,
             "issue_importance": 1.2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 40158,
-        "fields": {
-            "answer": 10125,
-            "issue": 505,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
         }
     }
 ];
@@ -11330,6 +11320,11 @@ const takafujiBank = {
                                 "val": 1
                             },
                             {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Clubs",
                                 "op": "add",
                                 "val": -2
@@ -11904,6 +11899,11 @@ const takafujiBank = {
                                 "var": "Budget",
                                 "op": "set",
                                 "val": 1
+                            },
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -100
                             },
                             {
                                 "var": "Gov",
@@ -13320,7 +13320,49 @@ const takafujiBank = {
                 "text": "Stay up all night auditing every receipt with the team so our books are airtight by morning",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "Q14BCD-3",
+                        "effects": [
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -3
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -2
+                            }
+                        ],
+                        "feedback": "Running on cans of Frenzy MAX and a borrowed spreadsheet macro from Veritas, your team pulls an all-nighter trying to patch every receipt—yet the Election Committee still flags Hazuki's 30,000 yen entry as suspect faculty financing. You scramble through the bylaws to reclassify the loan and stay on the ballot, though the sleepless night and whispers of faculty favoritism wear down club morale and cost you in the polls"
+                    },
+                    {
+                        "cond": "Q14A-3",
+                        "effects": [
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -2
+                            }
+                        ],
+                        "feedback": "Running on cans of Frenzy MAX and a borrowed spreadsheet macro from Veritas, your team pulls an all-nighter trying to patch every receipt—yet the Election Committee still catches the irregular transfers where Security's campaign funds went into CRC club supplies. You barely reclassify them as shared clubroom overhead to stay on the ballot, though the sleepless night and whispers of sloppy accounting wear down club morale and trim your polling"
+                    },
+                    {
+                        "cond": "Else",
                         "effects": [
                             {
                                 "var": "CRC",
@@ -16050,7 +16092,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 23,
         "scope": "yuuki",
         "trigger": "BYQ15",
-        "gate": "!YQ13BCD-3 and (Route != A or YQ13A-3)",
+        "gate": "reijiJoined or YQ13A-3",
         "author": "Ariake Mieru",
         "handle": "@ariake_doujin",
         "text": "Primary booths are going up across the quad! Come to the CRC booth for Oojima Rolls and cosplay! #Takafuji2010 #WithYuuki",
@@ -21142,13 +21184,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const mouri     = Number(st.Mouri)      || 0;
             const satsuki   = Number(st.Satsuki)    || 0;
 
+            const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
+            const chisatoLeft       = chisato <= -50 && !chisatoReconciled;
+
             return [
-                {label: "Poise",    text: poise     >=  4   ? "Solid"   : (poise    >= 2 ? "Steady"     : (poise    >= 0    ? "Earnest"     : "Rattled")), num: poise},
-                {label: "Budget",   text: budget    >=  4   ? "Flush"   : (budget   >= 3 ? "Healthy"    : (budget   >= 2    ? "Positive"    : (budget   >= 1    ? "Shoestring"  : "Depleted"))),    num: budget},
-                {label: "CRC",      text: crc       <=  -50 ? "Split"   : (crc      >= 5 ? "United"     : (crc      >= 3    ? "Solid"       : (crc      >= 1    ? "Supportive"  : "Tense"))),       num: crc        <= -50 ? "Out"  : crc},
-                {label: "Chisato",  text: chisato   <=  -50 ? "Out"     : (chisato  >= 3 ? "Devoted"    : (chisato  >= 1    ? "Steadfast"   : (chisato  >= 0    ? "Cautious"    : "Strained"))),    num: chisato    <= -50 ? "Left" : chisato},
-                {label: "Mouri",    text: mouri     >=  3   ? "Aligned" : (mouri    >= 1 ? "Cordial"    : (mouri    >= -1   ? "Neutral"     : (mouri    >= -3   ? "Frosty"      : "Burned"))),      num: mouri},
-                {label: "Satsuki",  text: satsuki   >=  4   ? "Close"   : (satsuki  >= 2 ? "Warming"    : (satsuki  >= 1    ? "Cautious"    : "Rival")), num: satsuki},
+                {label: "Poise",    text: poise     >=  4   ? "Solid"   : (poise                                        >= 2 ? "Steady"     : (poise    >= 0    ? "Earnest"     : "Rattled")),                                          num: poise},
+                {label: "Budget",   text: budget    >=  4   ? "Flush"   : (budget                                       >= 3 ? "Healthy"    : (budget   >= 2    ? "Positive"    : (budget   >= 1    ? "Shoestring"  : "Depleted"))),    num: budget},
+                {label: "CRC",      text: crc       <=  -50 ? "Split"   : (crc                                          >= 5 ? "United"     : (crc      >= 3    ? "Solid"       : (crc      >= 1    ? "Supportive"  : "Tense"))),       num: crc <= -50     ? "Out"     : crc},
+                {label: "Chisato",  text: chisatoLeft       ? "Out"     : (chisatoReconciled ? "Reconciled" : (chisato  >= 3 ? "Devoted"    : (chisato  >= 1    ? "Steadfast"   : (chisato  >= 0    ? "Cautious"    : "Strained")))),   num: chisatoLeft    ? "Left"    : (chisatoReconciled ? "Back" : chisato)},
+                {label: "Mouri",    text: mouri     >=  3   ? "Aligned" : (mouri                                        >= 1 ? "Cordial"    : (mouri    >= -1   ? "Neutral"     : (mouri    >= -3   ? "Frosty"      : "Burned"))),      num: mouri},
+                {label: "Satsuki",  text: satsuki   >=  4   ? "Close"   : (satsuki                                      >= 2 ? "Warming"    : (satsuki  >= 1    ? "Cautious"    : "Rival")),                                            num: satsuki},
             ];
         }
 
@@ -24288,8 +24333,43 @@ function formatYuukiEndingHtml(code) {
 
     let html            = end.html;
     const F             = takafujiState.flags || {};
-    const chisatoLeft   = takafujiState.Chisato <= -50 && !F["chisatoReconciled"];
-    const sawDReveal    = !!(takafujiState.seenQids && takafujiState.seenQids["Q33-3BCD"]);
+    const chisatoLeft   = takafujiState.Chisato <= -50      && !F["chisatoReconciled"];
+    const sawDReveal    = !!(takafujiState.seenQids         && takafujiState.seenQids["Q33-3BCD"]);
+    const sawQ13A       = !!(takafujiState.seenQids         && takafujiState.seenQids["Q13A"]);
+    const q13aBackend   = !!(takafujiState.answeredChoices  && takafujiState.answeredChoices["Q13A-2"]);
+
+    if (code === "PA" || code === "A3") {
+        if (!sawQ13A) {
+            if (code === "PA") {
+                html = html.replace(
+                    "Students noticed the stiff, top-down flyers and the uniformed aides around your booth, and most of them simply walked past.",
+                    "Word of Security's sudden last-minute funding and logistical push spread fast, and plenty of skeptical students simply walked past."
+                );
+
+                html = html.replace(
+                    "Outside in the hall, the Security aides assigned to your booth are already packing up their crates with polite, brisk efficiency.",
+                    "Outside in the hall, two Security aides are already packing up the borrowed printing gear and crates with polite, brisk efficiency."
+                );
+            } else {
+                html = html.replace(
+                    "The stiff, top-down canvassing, the obvious Security presence around your booth, and your heavy reliance on Mouri's team undercut your outsider appeal.",
+                    "Security's sudden emergency funding, Mouri's quiet hand behind your logistics, and your heavy reliance on his team undercut your outsider appeal."
+                );
+            }
+        } else if (q13aBackend) {
+            if (code === "PA") {
+                html = html.replace(
+                    "the uniformed aides around your booth,",
+                    "the Security crates stacked behind your booth,"
+                );
+            } else {
+                html = html.replace(
+                    "the obvious Security presence around your booth,",
+                    "the unmistakable Security machinery behind your campaign,"
+                );
+            }
+        }
+    }
 
     if (code === "PD" && F["mouriRejected"]) {
         html = html.replace(
@@ -24366,6 +24446,23 @@ function formatYuukiEndingHtml(code) {
             "Before the broadcast wraps up, two Security aides stop by to collect the files and copies tied to Mouri's internal investigation. They don't raise their voices, just a quick, thorough sweep that leaves your desk bare. Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that the matter is closed.",
             "Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that her monitoring detail is closed."
         );
+    } else if (code === "D3" && sawDReveal) {
+        if (F["Q33-3BCD-3"]) {
+            html = html.replace(
+                "Michiru stands near the corner, looking down with quiet guilt,",
+                "Michiru stands near the corner, her expression quiet and resolute,"
+            );
+
+            html = html.replace(
+                "Before the broadcast wraps up, two Security aides stop by to collect the files and copies tied to Mouri's internal investigation. They don't raise their voices, just a quick, thorough sweep that leaves your desk bare. Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that the matter is closed.",
+                "Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that her monitoring detail is closed. Even in defeat, she stays beside you quietly—grateful you told her the truth when Mouri wouldn't."
+            );
+        } else {
+            html = html.replace(
+                "You dug too deep without the backing to protect yourself. By stepping away from the campaign trail to chase down Security's internal cover-up, Michiru's background, and the Katagiri Faction's ties, you picked a fight with people who knew every rule of campus administration better than you did. Mouri didn't need to attack you publicly—his office simply tightened the screws on logistics, permits, and schedules until your ground game ran out of steam.",
+                "Playing along with Mouri's quiet bargain bought you intel on General Affairs, yet keeping secrets from your own club drained the energy that carried you into the Runoff. Caught between Security's backroom chess game and a restless base, your ground game steadily ran out of steam."
+            );
+        }
     }
 
     if (code === "D1" && F["Q33-3BCD-3"]) {
@@ -25057,8 +25154,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
             if ((takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
                 previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos' exclusive campus contract.";
-                previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget");
+                previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget" && e.var !== "Mouri");
             }
+        }
+
+        if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) {
+            previewOut.feedback = "You invite Michiru out into town for lunch, giving her a quiet break from the Security-backed campaign buzz. Away from campus, her stiff, deadpan posture softens a notch—she still keeps her guard up, yet offers a rare, quiet word of thanks, making for a calm afternoon that builds trust all around";
         }
 
         if (qid === "Q32" && takafujiState.Route === "E") {

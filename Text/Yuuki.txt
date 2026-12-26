@@ -889,7 +889,7 @@ You keep your volunteer base intact and lift club morale without picking a messy
 (Creative clubs love the idea of open-market shopping, yet you've just crossed a major line with Mouri.
 The 80% Rule ties directly into Takos' exclusive campus contract, which Security helps oversee.
 Deciding you're too unpredictable to keep backing, Mouri calmly cuts ties and pulls Security's support, leaving you to run the rest of the race as a true Independent)
-{Route = C, Budget = 1, Clubs -= 2, Econ -= 2, Eighty += 1}
+{Route = C, Budget = 1, Mouri -= 100, Clubs -= 2, Econ -= 2, Eighty += 1}
 [ ] Ignore the rumors and keep focused on reaching everyday voters across campus
 (Taking the high road keeps your message clean, yet leaving Moheiji's charm offensive unanswered comes at a cost.
 A handful of fringe clubs take his generous offers and quietly drift away from your ground game, costing you both club morale and polling)
@@ -1020,7 +1020,7 @@ How do you respond?
 [ ] Tell the CRC everything right away—I won't cover for Mouri even if he claims he's protecting Kana and Michiru
 (Laying the whole truth out in front of your friends pulls the team together,
 yet it makes Mouri an active opponent—Security immediately pulls back and leaves your campaign to fight on a shoestring budget)
-{Route = C, Budget = 1, Gov -= 3}
+{Route = C, Budget = 1, Mouri -= 100, Gov -= 3}
 [ ] Keep the documents quiet and play along with Mouri to use the intel against Moheiji
 (You give your friends a vague excuse for disappearing and quietly pocket the files.
 Working with Mouri strains your bond with Chisato and the club, yet the hard intel on General Affairs puts a real dent in Moheiji's polling)
@@ -1274,7 +1274,16 @@ The clean sweep embarrasses your accusers and boosts both your club's morale and
 Asougi cameras capture the commotion, and wary of looking like General Affairs' tool, the Election Committee postpones the audit until after Election Day, giving your polling a strong boost)
 {Poise += 2, Gov -= 4, Poll += 2, Optics -= 2}
 [ ] Stay up all night auditing every receipt with the team so our books are airtight by morning
-(Running on cans of Frenzy MAX and a borrowed spreadsheet macro from Veritas, your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line.
+Q14BCD-3: (Running on cans of Frenzy MAX and a borrowed spreadsheet macro from Veritas,
+your team pulls an all-nighter trying to patch every receipt—yet the Election Committee still flags Hazuki's 30,000 yen entry as suspect faculty financing.
+You scramble through the bylaws to reclassify the loan and stay on the ballot, though the sleepless night and whispers of faculty favoritism wear down club morale and cost you in the polls)
+{CRC -= 3, Poise -= 1, Poll -= 2}
+Q14A-3: (Running on cans of Frenzy MAX and a borrowed spreadsheet macro from Veritas,
+your team pulls an all-nighter trying to patch every receipt—yet the Election Committee still catches the irregular transfers where Security's campaign funds went into CRC club supplies.
+You barely reclassify them as shared clubroom overhead to stay on the ballot, though the sleepless night and whispers of sloppy accounting wear down club morale and trim your polling)
+{CRC -= 2, Poise -= 1, Poll -= 2}
+Else: (Running on cans of Frenzy MAX and a borrowed spreadsheet macro from Veritas,
+your team pulls an all-nighter in HQ, double-checking every receipt, flyer order, and snack bill line by line.
 You turn in an airtight report at dawn, leaving the Election Committee no choice but to clear you.
 You stay on the ballot with your footing intact, though the sleepless night wears down club morale)
 {CRC -= 2, Poise += 1, Optics += 1}

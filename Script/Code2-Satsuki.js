@@ -10520,7 +10520,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 23,
         "scope": "yuuki",
         "trigger": "BYQ15",
-        "gate": "!YQ13BCD-3 and (Route != A or YQ13A-3)",
+        "gate": "reijiJoined or YQ13A-3",
         "author": "Ariake Mieru",
         "handle": "@ariake_doujin",
         "text": "Primary booths are going up across the quad! Come to the CRC booth for Oojima Rolls and cosplay! #Takafuji2010 #WithYuuki",
@@ -15612,13 +15612,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const mouri     = Number(st.Mouri)      || 0;
             const satsuki   = Number(st.Satsuki)    || 0;
 
+            const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
+            const chisatoLeft       = chisato <= -50 && !chisatoReconciled;
+
             return [
-                {label: "Poise",    text: poise     >=  4   ? "Solid"   : (poise    >= 2 ? "Steady"     : (poise    >= 0    ? "Earnest"     : "Rattled")), num: poise},
-                {label: "Budget",   text: budget    >=  4   ? "Flush"   : (budget   >= 3 ? "Healthy"    : (budget   >= 2    ? "Positive"    : (budget   >= 1    ? "Shoestring"  : "Depleted"))),    num: budget},
-                {label: "CRC",      text: crc       <=  -50 ? "Split"   : (crc      >= 5 ? "United"     : (crc      >= 3    ? "Solid"       : (crc      >= 1    ? "Supportive"  : "Tense"))),       num: crc        <= -50 ? "Out"  : crc},
-                {label: "Chisato",  text: chisato   <=  -50 ? "Out"     : (chisato  >= 3 ? "Devoted"    : (chisato  >= 1    ? "Steadfast"   : (chisato  >= 0    ? "Cautious"    : "Strained"))),    num: chisato    <= -50 ? "Left" : chisato},
-                {label: "Mouri",    text: mouri     >=  3   ? "Aligned" : (mouri    >= 1 ? "Cordial"    : (mouri    >= -1   ? "Neutral"     : (mouri    >= -3   ? "Frosty"      : "Burned"))),      num: mouri},
-                {label: "Satsuki",  text: satsuki   >=  4   ? "Close"   : (satsuki  >= 2 ? "Warming"    : (satsuki  >= 1    ? "Cautious"    : "Rival")), num: satsuki},
+                {label: "Poise",    text: poise     >=  4   ? "Solid"   : (poise                                        >= 2 ? "Steady"     : (poise    >= 0    ? "Earnest"     : "Rattled")),                                          num: poise},
+                {label: "Budget",   text: budget    >=  4   ? "Flush"   : (budget                                       >= 3 ? "Healthy"    : (budget   >= 2    ? "Positive"    : (budget   >= 1    ? "Shoestring"  : "Depleted"))),    num: budget},
+                {label: "CRC",      text: crc       <=  -50 ? "Split"   : (crc                                          >= 5 ? "United"     : (crc      >= 3    ? "Solid"       : (crc      >= 1    ? "Supportive"  : "Tense"))),       num: crc <= -50     ? "Out"     : crc},
+                {label: "Chisato",  text: chisatoLeft       ? "Out"     : (chisatoReconciled ? "Reconciled" : (chisato  >= 3 ? "Devoted"    : (chisato  >= 1    ? "Steadfast"   : (chisato  >= 0    ? "Cautious"    : "Strained")))),   num: chisatoLeft    ? "Left"    : (chisatoReconciled ? "Back" : chisato)},
+                {label: "Mouri",    text: mouri     >=  3   ? "Aligned" : (mouri                                        >= 1 ? "Cordial"    : (mouri    >= -1   ? "Neutral"     : (mouri    >= -3   ? "Frosty"      : "Burned"))),      num: mouri},
+                {label: "Satsuki",  text: satsuki   >=  4   ? "Close"   : (satsuki                                      >= 2 ? "Warming"    : (satsuki  >= 1    ? "Cautious"    : "Rival")),                                            num: satsuki},
             ];
         }
 
