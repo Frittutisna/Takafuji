@@ -4188,7 +4188,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10068,
             "candidate": 1002,
-            "answer_feedback": "Moheiji shrugs with an easygoing grin, confident his crowd-pleasing speech will carry the hall either way, and agrees to the swap. You take the podium early, giving Yuuki the extra window he needs to rescue Chisato and make it back in time. Your crisp speech and quiet sportsmanship win over the room, lifting your polling"
+            "answer_feedback": "Moheiji shrugs with an easygoing grin, confident his crowd-pleasing speech will carry the hall either way, and agrees to the swap. You step up to take the podium early, giving Yuuki the extra window he needs to rescue Chisato and make it back in time. Your quiet sportsmanship wins over the room before you even speak a word, lifting your polling"
         }
     },
     {
@@ -4197,7 +4197,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10069,
             "candidate": 1002,
-            "answer_feedback": "You step up to the podium and calmly invoke Clause 14-A, having Treasury officers coordinate with Security backstage. Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume. The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost"
+            "answer_feedback": "You step up to the podium and calmly invoke Clause 14-A, having Treasury officers coordinate with Security backstage. Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume. The delay couldn't save his slot—forcing the moderator to disqualify Oojima under Clause 14-B—yet your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost"
         }
     },
     {
@@ -4206,7 +4206,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10070,
             "candidate": 1002,
-            "answer_feedback": "You stay seated in quiet composure while the hall murmurs over the empty first slot. Moheiji delivers his warm, breezy second address, and you follow on schedule. Procedurally, you did nothing wrong, but sitting silently through a rival's sudden disappearance reinforces the stereotype that you are cold and rigid, costing you noticeable support"
+            "answer_feedback": "You stay seated in quiet composure while the hall murmurs over the empty first slot until the closing bell disqualifies Oojima under Clause 14-B, leaving Moheiji to take the stage ahead of you. Procedurally, you did nothing wrong, but sitting silently through a rival's sudden disappearance reinforces the stereotype that you are cold and rigid, costing you noticeable support"
         }
     },
     {
@@ -8480,7 +8480,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "Moheiji shrugs with an easygoing grin, confident his crowd-pleasing speech will carry the hall either way, and agrees to the swap. You take the podium early, giving Yuuki the extra window he needs to rescue Chisato and make it back in time. Your crisp speech and quiet sportsmanship win over the room, lifting your polling"
+                        "feedback": "Moheiji shrugs with an easygoing grin, confident his crowd-pleasing speech will carry the hall either way, and agrees to the swap. You step up to take the podium early, giving Yuuki the extra window he needs to rescue Chisato and make it back in time. Your quiet sportsmanship wins over the room before you even speak a word, lifting your polling"
                     },
                     {
                         "cond": "[Fail]",
@@ -8504,9 +8504,14 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "YuukiPoll",
+                                "op": "add",
+                                "val": -100
                             }
                         ],
-                        "feedback": "Putting on an apologetic, aw-shucks expression, Moheiji tells the Election Committee that rules are rules and insists on keeping the original speaking order. Without unanimous consent, the moderator begrudgingly denies your request. Even though you couldn't buy Yuuki more time, your willingness to try earns you genuine respect and a solid polling lift, while voters see straight through Moheiji's convenient stickling for the rules"
+                        "feedback": "Putting on an apologetic, aw-shucks expression, Moheiji tells the Election Committee that rules are rules and insists on keeping the original speaking order. Without unanimous consent, the moderator begrudgingly denies your request. Unable to buy him more time, you watch the closing bell sound on his empty slot—automatically disqualifying Oojima under Clause 14-B. Even so, your willingness to try earns you genuine respect and a solid polling lift, while voters see straight through Moheiji's convenient stickling for the rules"
                     }
                 ]
             },
@@ -8537,9 +8542,14 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 3
+                            },
+                            {
+                                "var": "YuukiPoll",
+                                "op": "add",
+                                "val": -100
                             }
                         ],
-                        "feedback": "You step up to the podium and calmly invoke Clause 14-A, having Treasury officers coordinate with Security backstage. Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume. The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost"
+                        "feedback": "You step up to the podium and calmly invoke Clause 14-A, having Treasury officers coordinate with Security backstage. Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume. The delay couldn't save his slot—forcing the moderator to disqualify Oojima under Clause 14-B—yet your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost"
                     }
                 ]
             },
@@ -8565,9 +8575,14 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "YuukiPoll",
+                                "op": "add",
+                                "val": -100
                             }
                         ],
-                        "feedback": "You stay seated in quiet composure while the hall murmurs over the empty first slot. Moheiji delivers his warm, breezy second address, and you follow on schedule. Procedurally, you did nothing wrong, but sitting silently through a rival's sudden disappearance reinforces the stereotype that you are cold and rigid, costing you noticeable support"
+                        "feedback": "You stay seated in quiet composure while the hall murmurs over the empty first slot until the closing bell disqualifies Oojima under Clause 14-B, leaving Moheiji to take the stage ahead of you. Procedurally, you did nothing wrong, but sitting silently through a rival's sudden disappearance reinforces the stereotype that you are cold and rigid, costing you noticeable support"
                     }
                 ]
             }
@@ -15371,7 +15386,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (atom === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
         if (atom === "AmiDismissed")    return Boolean(st.flags && st.flags["AmiDismissed"]);
         if (atom === "MoheijiRumors")   return Boolean(st.flags && st.flags["MoheijiRumors"]);
-        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
+        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50);
 
         const routeMatch = atom.match(/^Route\s*(=|==|!=)\s*([A-E](?:\s*,\s*[A-E])*)$/i);
 
@@ -15607,17 +15622,19 @@ table.takafuji-styled-table .takafuji-table-swatch {
             ];
         }
 
-        const poise     = Number(st.Poise)  || 0;
-        const staff     = Number(st.Staff)  || 0;
-        const hazuki    = Number(st.Hazuki) || 0;
-        const yuuki     = Number(st.Yuuki)  || 0;
-        const yuukiOut  = yuuki <= -50      || Boolean(st.nuked && st.nuked[1001]);
+        const poise             = Number(st.Poise)  || 0;
+        const staff             = Number(st.Staff)  || 0;
+        const hazuki            = Number(st.Hazuki) || 0;
+        const yuuki             = Number(st.Yuuki)  || 0;
+        const yuukiWithdrawn    = yuuki <= -50;
+        const yuukiForfeited    = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
+        const yuukiOut          = yuukiWithdrawn || yuukiForfeited;
 
         return [
-            {label: "Poise",    text: poise     >= 4    ? "Immaculate"  : (poise    >= 2 ? "Composed"       : (poise    >= 0    ? "Controlled"      : "Rattled")),      num: poise},
-            {label: "Staff",    text: staff     >= 3    ? "United"      : (staff    >= 1 ? "Disciplined"    : (staff    >= -1   ? "Professional"    : "Restless")),     num: staff},
-            {label: "Hazuki",   text: hazuki    >= 2    ? "Thawing"     : (hazuki   >= 1 ? "Guarded"        : (hazuki   >= 0    ? "Distant"         : "Icy")),          num: hazuki},
-            {label: "Yuuki",    text: yuukiOut          ? "Withdrawn"   : (yuuki    >= 3 ? "Close"          : (yuuki    >= 1    ? "Respectful"      : "Adversarial")),  num: yuukiOut ? "Out" : yuuki},
+            {label: "Poise",    text: poise             >= 4    ? "Immaculate"  : (poise    >= 2    ? "Composed"    : (poise    >= 0    ? "Controlled"      : "Rattled")),                                      num: poise},
+            {label: "Staff",    text: staff             >= 3    ? "United"      : (staff    >= 1    ? "Disciplined" : (staff    >= -1   ? "Professional"    : "Restless")),                                     num: staff},
+            {label: "Hazuki",   text: hazuki            >= 2    ? "Thawing"     : (hazuki   >= 1    ? "Guarded"     : (hazuki   >= 0    ? "Distant"         : "Icy")),                                          num: hazuki},
+            {label: "Yuuki",    text: yuukiWithdrawn    ? "Withdrawn"           : (yuukiForfeited   ? "Forfeited"   : (yuuki    >= 3    ? "Close"           : (yuuki >= 1 ? "Respectful" : "Adversarial"))),    num: yuukiOut ? "Out" : yuuki},
         ];
     }
 
@@ -19031,11 +19048,26 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
     }
 
-    if (qid === "Q23" && yuukiOut) {
-        promptText = promptText.replace(
-            "With the chaos settled and the moderator officially granting you the microphone, the hall falls into an expectant hush.",
-            "The Main Hall is packed for the final Presidential addresses. After Moheiji wraps up his warm, crowd-pleasing remarks, the moderator officially grants you the microphone, and the hall falls into an expectant hush."
-        );
+    if (qid === "Q23") {
+        const yuukiWithdrawn = takafujiState.Yuuki <= -50;
+        const yuukiForfeited = !yuukiWithdrawn && !!takafujiState.nuked[1001];
+
+        if (yuukiWithdrawn) {
+            promptText = promptText.replace(
+                "With the chaos settled and the moderator officially granting you the microphone, the hall falls into an expectant hush.",
+                "The Main Hall is packed for the final Presidential addresses. After Moheiji wraps up his warm, crowd-pleasing remarks, the moderator officially grants you the microphone, and the hall falls into an expectant hush."
+            );
+        } else if (yuukiForfeited) {
+            promptText = promptText.replace(
+                "With the chaos settled and the moderator officially granting you the microphone, the hall falls into an expectant hush.",
+                "With Oojima formally disqualified under Clause 14-B and Moheiji wrapping up his remarks, the moderator officially grants you the microphone, and the hall falls into an expectant hush."
+            );
+        } else {
+            promptText = promptText.replace(
+                "With the chaos settled and the moderator officially granting you the microphone, the hall falls into an expectant hush.",
+                "With the speaking-order swap approved and the moderator calling you to the podium early, the hall falls into an expectant hush."
+            );
+        }
     }
 
     if (!campaignTrail_temp.questions_json[slotIdx]) {

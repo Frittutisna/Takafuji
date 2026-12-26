@@ -20916,7 +20916,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (atom === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
         if (atom === "AmiDismissed")    return Boolean(st.flags && st.flags["AmiDismissed"]);
         if (atom === "MoheijiRumors")   return Boolean(st.flags && st.flags["MoheijiRumors"]);
-        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
+        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50);
 
         const routeMatch = atom.match(/^Route\s*(=|==|!=)\s*([A-E](?:\s*,\s*[A-E])*)$/i);
 
@@ -21152,17 +21152,19 @@ table.takafuji-styled-table .takafuji-table-swatch {
             ];
         }
 
-        const poise     = Number(st.Poise)  || 0;
-        const staff     = Number(st.Staff)  || 0;
-        const hazuki    = Number(st.Hazuki) || 0;
-        const yuuki     = Number(st.Yuuki)  || 0;
-        const yuukiOut  = yuuki <= -50      || Boolean(st.nuked && st.nuked[1001]);
+        const poise             = Number(st.Poise)  || 0;
+        const staff             = Number(st.Staff)  || 0;
+        const hazuki            = Number(st.Hazuki) || 0;
+        const yuuki             = Number(st.Yuuki)  || 0;
+        const yuukiWithdrawn    = yuuki <= -50;
+        const yuukiForfeited    = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
+        const yuukiOut          = yuukiWithdrawn || yuukiForfeited;
 
         return [
-            {label: "Poise",    text: poise     >= 4    ? "Immaculate"  : (poise    >= 2 ? "Composed"       : (poise    >= 0    ? "Controlled"      : "Rattled")),      num: poise},
-            {label: "Staff",    text: staff     >= 3    ? "United"      : (staff    >= 1 ? "Disciplined"    : (staff    >= -1   ? "Professional"    : "Restless")),     num: staff},
-            {label: "Hazuki",   text: hazuki    >= 2    ? "Thawing"     : (hazuki   >= 1 ? "Guarded"        : (hazuki   >= 0    ? "Distant"         : "Icy")),          num: hazuki},
-            {label: "Yuuki",    text: yuukiOut          ? "Withdrawn"   : (yuuki    >= 3 ? "Close"          : (yuuki    >= 1    ? "Respectful"      : "Adversarial")),  num: yuukiOut ? "Out" : yuuki},
+            {label: "Poise",    text: poise             >= 4    ? "Immaculate"  : (poise    >= 2    ? "Composed"    : (poise    >= 0    ? "Controlled"      : "Rattled")),                                      num: poise},
+            {label: "Staff",    text: staff             >= 3    ? "United"      : (staff    >= 1    ? "Disciplined" : (staff    >= -1   ? "Professional"    : "Restless")),                                     num: staff},
+            {label: "Hazuki",   text: hazuki            >= 2    ? "Thawing"     : (hazuki   >= 1    ? "Guarded"     : (hazuki   >= 0    ? "Distant"         : "Icy")),                                          num: hazuki},
+            {label: "Yuuki",    text: yuukiWithdrawn    ? "Withdrawn"           : (yuukiForfeited   ? "Forfeited"   : (yuuki    >= 3    ? "Close"           : (yuuki >= 1 ? "Respectful" : "Adversarial"))),    num: yuukiOut ? "Out" : yuuki},
         ];
     }
 
@@ -24412,6 +24414,13 @@ function formatYuukiEndingHtml(code) {
         );
     }
 
+    if (code === "E3" && F["Q37E-1"]) {
+        html = html.replace(
+            "your campaign finishes in a distant 3rd place, while Moheiji happily collects the spillover from your faded run.",
+            "having formally withdrawn on stage, Moheiji happily collects the spillover from your endorsement."
+        );
+    }
+
     if (code === "E3" && (F["Q37E-2"] || F["Q37E-3"])) {
         const rep = F["Q37E-2"]
             ? "Even after tearing up his script live on stage, the damage from aligning with General Affairs was already done—your comeback fell short of the votes you needed."
@@ -25004,9 +25013,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q19BD") {
-            if (!takafujiState.ayamePassed && ch.index === 1) {
-                previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame. It clears the Runoff field,", "Within hours, Security quietly disciplines the Katagiri officers behind the failed spoiler run,");
-            }
+            if (!takafujiState  .ayamePassed && ch.index    === 1)                      previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame. It clears the Runoff field,", "Within hours, Security quietly disciplines the Katagiri officers behind the failed spoiler run,");
+            if (takafujiState   .ayamePassed && (ch.index   === 2 || ch.index === 3))   previewOut.feedback = (previewOut.feedback || "").trim() + " Overnight, Security quietly disqualifies Ayame on procedural grounds anyway, leaving a clean three-way Runoff.";
 
             if (takafujiState.Route === "D" && F["mouriRejected"]) {
                 if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("rather than blowing up the partnership", "rather than picking a fight with Security");

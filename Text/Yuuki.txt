@@ -1013,7 +1013,8 @@ You avoid any tabloid risk, though turning down the favor leaves the rest of you
 Q33-3BCD. [Black] Recalling the shadow trailing you outside the grocery store,
 everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears.
 Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri.
-There, Mouri lays his cards on the table without theatrics: Security quietly diverted funds to keep Michiru's friend Kana on life support after an investigation into the Katagiri-General Affairs deal went sideways.
+There, Mouri lays his cards on the table without theatrics:
+Security quietly diverted funds to keep Michiru's friend Kana on life support after an investigation into the Katagiri-General Affairs deal went sideways.
 His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day.
 How do you respond?
 [ ] Tell the CRC everything right away—I won't cover for Mouri even if he claims he's protecting Kana and Michiru

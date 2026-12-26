@@ -582,26 +582,29 @@ Minutes before his opening slot, Yuuki gets a horrifying call, Chisato has been 
 With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his sudden absence?
 [ ] Formally ask the Election Committee to swap turns with Yuuki, buying him time to get back
 [Poise >= 3, else 50%]: (Moheiji shrugs with an easygoing grin, confident his crowd-pleasing speech will carry the hall either way, and agrees to the swap.
-You take the podium early, giving Yuuki the extra window he needs to rescue Chisato and make it back in time.
-Your crisp speech and quiet sportsmanship win over the room, lifting your polling)
+You step up to take the podium early, giving Yuuki the extra window he needs to rescue Chisato and make it back in time.
+Your quiet sportsmanship wins over the room before you even speak a word, lifting your polling)
 {Yuuki += 3, Optics -= 2, Poise += 2, Poll += 3}
 [Fail]: (Putting on an apologetic, aw-shucks expression, Moheiji tells the Election Committee that rules are rules and insists on keeping the original speaking order.
 Without unanimous consent, the moderator begrudgingly denies your request.
-Even though you couldn't buy Yuuki more time, your willingness to try earns you genuine respect and a solid polling lift,
+Unable to buy him more time, you watch the closing bell sound on his empty slot—automatically disqualifying Oojima under Clause 14-B.
+Even so, your willingness to try earns you genuine respect and a solid polling lift,
 while voters see straight through Moheiji's convenient stickling for the rules)
-{Yuuki += 1, Optics -= 1, Poll += 2, MoheijiPoll -= 2}
+{Yuuki += 1, Optics -= 1, Poll += 2, MoheijiPoll -= 2, YuukiPoll -= 100}
 [ ] Use my authority as Head Treasurer to request a brief procedural recess
 (You step up to the podium and calmly invoke Clause 14-A, having Treasury officers coordinate with Security backstage.
 Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume.
-The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost)
-{Gov += 1, Optics -= 1, Poise += 2, Poll += 3}
+The delay couldn't save his slot—forcing the moderator to disqualify Oojima under Clause 14-B—
+yet your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost)
+{Gov += 1, Optics -= 1, Poise += 2, Poll += 3, YuukiPoll -= 100}
 [Yuuki < 3] Follow the bylaws as written and simply wait to take the stage
-(You stay seated in quiet composure while the hall murmurs over the empty first slot. Moheiji delivers his warm, breezy second address, and you follow on schedule.
+(You stay seated in quiet composure while the hall murmurs over the empty first slot until the closing bell disqualifies Oojima under Clause 14-B, leaving Moheiji to take the stage ahead of you.
 Procedurally, you did nothing wrong, but sitting silently through a rival's sudden disappearance reinforces the stereotype that you are cold and rigid, costing you noticeable support)
-{Gov += 2, Optics += 3, Poll -= 3}
+{Gov += 2, Optics += 3, Poll -= 3, YuukiPoll -= 100}
 
 Q23. [Crisis] With the chaos settled and the moderator officially granting you the microphone, the hall falls into an expectant hush.
-Thousands of students, from high-achieving sports captains to anxious club officers and skeptical FinAid laborers, stare up at the podium, waiting to hear the definitive thesis of Shinonome Satsuki.
+Thousands of students, from high-achieving sports captains to anxious club officers and skeptical FinAid laborers,
+stare up at the podium, waiting to hear the definitive thesis of Shinonome Satsuki.
 The burden rests entirely on you to frame your legacy and define the future of Takafuji Academy before the polls open later today.
 How do you approach your final address?
 [ ] Deliver a balanced pitch that pairs strict fiscal discipline with practical safety nets
