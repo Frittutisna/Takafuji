@@ -542,7 +542,7 @@ At the Treasury desk, Mifuyu calmly files the CRC's damage inventory in spotless
 while Oboro sweeps scorched flyers out of the corridor—a quiet reminder that Yuuki's club is more than a line item.
 Rumors swirl around a half-burned warning note found near the debris, though Security keeps the details under wraps.
 How does your campaign react to this unprecedented escalation?
-[ ] Issue a firm official Treasury statement condemning the attack and ask Security to protect all candidates
+[ ] Issue a firm official Treasury statement condemning the attack and ask Security to step up their protection
 (You take the high road with steady composure, refusing to treat campus violence as a political opening.
 Framing the attack as an unacceptable breach of student safety reassures neutral voters and faculty alike, lifting your polling)
 {Gov += 2, Optics += 2, Poise += 2, Poll += 2}

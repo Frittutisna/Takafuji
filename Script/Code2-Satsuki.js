@@ -3500,7 +3500,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10062,
         "fields": {
             "question": 1021,
-            "description": "Issue a firm official Treasury statement condemning the attack and ask Security to protect all candidates",
+            "description": "Issue a firm official Treasury statement condemning the attack and ask Security to step up their protection",
             "_takafujiChoiceIndex": 1
         }
     },
@@ -8257,7 +8257,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Issue a firm official Treasury statement condemning the attack and ask Security to protect all candidates",
+                "text": "Issue a firm official Treasury statement condemning the attack and ask Security to step up their protection",
                 "outcomes": [
                     {
                         "cond": "",
@@ -18602,11 +18602,8 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     if (idx >= 0 && idx < seq.length - 1) {
         if (curQid === "Q10") {
+            zeroCandidate(1004);
             zeroCandidate(1005);
-
-            for (const pk of [1001, 1003, 1004]) {
-                if (getCandidatePopularShare(pk) < 10) zeroCandidate(pk);
-            }
         }
 
         return seq[idx + 1];
@@ -18626,7 +18623,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q18") return choiceIdx === 1    ? "Q18-1" : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
 
     if (curQid === "Q18-1" || curQid === "Q18-3") {
-        if (!yuukiOut) {
+        if (!yuukiOut && takafujiState.Yuuki >= 3) {
             F["MoheijiRumors"] = true;
             return "Q18-1-A";
         }
@@ -18743,9 +18740,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 previewOut.feedback = previewOut.feedback.replace("leaving the Annex Hall entirely to Moheiji and Yuuki.", "leaving the Annex Hall entirely to Moheiji.");
             }
 
-            if (!F["MoheijiRumors"] && ch.index === 4) {
-                previewOut.feedback = previewOut.feedback.replace("about the debate and the rumors Moheiji raised.", "about the debate and your Club Reform Plan.");
-            }
+            if      (!F["MoheijiRumors"]    && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("about the debate and the rumors Moheiji raised.", "about the debate and your Club Reform Plan.");
+            else if (F["DateRevealed"]      && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("about the debate and the rumors Moheiji raised.", "about the debate and your surprise on-stage confession.");
         }
 
         if (qid === "Q20" && yuukiOut && ch.index === 2) {

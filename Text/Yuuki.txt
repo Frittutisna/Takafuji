@@ -926,7 +926,7 @@ How do you handle this dispute?
 (Uniformed Security officers arrive within minutes, citing Clause 9-A and escorting Satsuki's worker off the plaza.
 Using Security's authority locks down the prime spot cleanly and pleases Mouri.
 Still, watching officers hustle a nervous FinAid student away leaves passersby uneasy and hurts your standing on FinAid issues)
-{Mouri += 1, Gov += 2, FinAid += 2, Clubs += 1, Budget = 3, Satsuki -= 2}
+{Mouri += 1, Gov += 2, FinAid += 2, Clubs += 1, Satsuki -= 2}
 [ ] File a formal complaint with the Election Committee and demand Satsuki's campaign forfeit the spot
 (The Election Committee rules in your favor, forcing Satsuki's team to give up the space and take a mild reprimand.
 Unfortunately, Satsuki's field captains blame the FinAid student and dock his shift pay.
@@ -1127,7 +1127,7 @@ Sensing an opening, Asougi reporters fire rapid-fire questions about the exact f
 Tired from the stage, you stumble over a figure and snap back irritably on camera, handing them a rough clip for the morning broadcast that hurts your polling)
 {Poise -= 2, Poll -= 4, Optics -= 2}
 
-Q36ABCD. [Runoff, Route = A or (Route = B, C, D and Eighty = 0)] The morning after the Town Hall, Asougi broadcasts its final pre-election polling snapshot.
+Q36ABCD. [Runoff, Route = A or (Route = B, C, D and Eighty = 0)] The morning after the debate, Asougi broadcasts its final pre-election polling snapshot.
 Your campaign is hovering right on the edge of a breakthrough, yet plenty of casual, non-aligned students are still undecided.
 With less than 48 hours before the polls open, where do you direct your volunteers for one last push?
 [ ] Launch an all-out flyer blitz across busy hubs like the Metro Station and main cafeteria

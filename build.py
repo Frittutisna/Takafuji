@@ -7567,7 +7567,7 @@ function choiceAllowed(cond, choiceText) {
 
     if (c === "Route = B")      return takafujiState.Route === "B";
     if (c === "Route = A")      return takafujiState.Route === "A";
-    if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B";
+    if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]));
 
     if (c === "Still a member") {
         if (takafujiState.Route === "E" || takafujiState.CRC <= -50) return false;
@@ -7766,7 +7766,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     }
 
     if (curQid === "Q19A" || curQid === "Q19BD") {
-        if (R !== "C") zeroCandidate(1004);
+        zeroCandidate(1004);
         return "Q20";
     }
 
@@ -7799,7 +7799,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q33BCD") {
         if (choiceIdx === 1 && choiceAllowed("Still a member", "Chisato"))  return "Q33-1BCD";
-        if (choiceIdx === 3)                                                return "Q33-3BCD";
+        if (choiceIdx === 3 && R === "D")                                   return "Q33-3BCD";
 
         return "Q34ABCD";
     }
@@ -7892,6 +7892,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
+    if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"]) {
+        promptText = promptText.replace(
+            "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. Thousands of stunned eyes turn toward you—your uniform is rumpled, your breath is ragged, yet you stride straight up to the microphone.",
+            "After slipping past General Affairs' lobby stall with seconds to spare, you stride out onto the stage just before the moderator can close the program. Thousands of eyes turn toward you as you catch your breath and step up to the microphone."
+        );
+    }
+
     if (qid === "Q40E" && F["Q37E-3"]) {
         promptText = promptText.replace(
             "Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod.",
@@ -7956,7 +7963,39 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget");
         }
 
-        if (qid === "Q35" && takafujiState.Route === "E" && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");
+        if (qid === "Q33BCD" && takafujiState.Route !== "D" && ch.index === 3) {
+            previewOut.feedback = previewOut.feedback.replace(
+                "As you get back to the CRC room at dusk, she finally confesses something to you...",
+                "As you get back to the CRC room at dusk, she offers a quiet nod and slips away before you can ask what's on her mind."
+            );
+
+            previewOut.effects = [{var: "CRC", op: "add", val: 1}, {var: "Poise", op: "add", val: 1}];
+        }
+
+        if (qid === "Q33-3BCD") {
+            if (F["mouriRejected"] && ch.index === 1) {
+                previewOut.feedback = previewOut.feedback.replace(
+                    "Security immediately pulls back and leaves your campaign to fight on a shoestring budget",
+                    "Security tightens the screws on your permits and leaves your campaign fighting uphill on its own"
+                );
+
+                previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
+            }
+
+            if (takafujiState.Chisato <= -50 && ch.index === 2) {
+                previewOut.feedback = previewOut.feedback.replace("strains your bond with Chisato and the club", "strains your bond with the rest of the club");
+            }
+        }
+
+        if (qid === "Q34-2ABCD" && !(takafujiState.seenQids && (takafujiState.seenQids["Q31A"] || takafujiState.seenQids["Q31BCD"])) && ch.index === 1) {
+            chText = chText.replace(
+                "quietly dangles inflated budgets to poach club volunteers behind closed doors?",
+                "quietly dangles inflated budgets and backroom favors to buy club support behind closed doors?"
+            );
+        }
+
+        if (qid === "Q35"   && takafujiState.Route === "E"  && ch.index === 3) previewOut.feedback  = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");
+        if (qid === "Q38E"  && F["Q37E-2"]                  && ch.index === 1) chText               = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
@@ -8615,11 +8654,8 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     if (idx >= 0 && idx < seq.length - 1) {
         if (curQid === "Q10") {
+            zeroCandidate(1004);
             zeroCandidate(1005);
-
-            for (const pk of [1001, 1003, 1004]) {
-                if (getCandidatePopularShare(pk) < 10) zeroCandidate(pk);
-            }
         }
 
         return seq[idx + 1];
@@ -8639,7 +8675,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q18") return choiceIdx === 1    ? "Q18-1" : (choiceIdx === 2 ? "Q18-2" : "Q18-3");
 
     if (curQid === "Q18-1" || curQid === "Q18-3") {
-        if (!yuukiOut) {
+        if (!yuukiOut && takafujiState.Yuuki >= 3) {
             F["MoheijiRumors"] = true;
             return "Q18-1-A";
         }
@@ -8756,9 +8792,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 previewOut.feedback = previewOut.feedback.replace("leaving the Annex Hall entirely to Moheiji and Yuuki.", "leaving the Annex Hall entirely to Moheiji.");
             }
 
-            if (!F["MoheijiRumors"] && ch.index === 4) {
-                previewOut.feedback = previewOut.feedback.replace("about the debate and the rumors Moheiji raised.", "about the debate and your Club Reform Plan.");
-            }
+            if      (!F["MoheijiRumors"]    && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("about the debate and the rumors Moheiji raised.", "about the debate and your Club Reform Plan.");
+            else if (F["DateRevealed"]      && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("about the debate and the rumors Moheiji raised.", "about the debate and your surprise on-stage confession.");
         }
 
         if (qid === "Q20" && yuukiOut && ch.index === 2) {
