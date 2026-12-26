@@ -8468,20 +8468,20 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
-    if (qid === "Q19C"  && takafujiState.ayamePassed)   promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
-    if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you caught Michiru sitting alone by the dorm wall quietly playing a single repetitive melody on her worn harmonica—flinching when a passing senior shouted before slipping back into her usual blank mask. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
+    if (qid === "Q19C"  && takafujiState.ayamePassed)   promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
+    if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you caught Michiru sitting alone by the dorm wall playing a single repetitive melody on her worn harmonica, flinching when a passing senior shouted before slipping back into her usual blank mask. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) {
         promptText = promptText.replace(
-            "your team sets up a makeshift stage at the park near the Metro Station—a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies.",
-            "your team sets up a proper stage at the park near the Metro Station—a strategic bottleneck to go toe-to-toe with Satsuki and Moheiji's rallies."
+            "your team sets up a makeshift stage at the park near the Metro Station, a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies.",
+            "your team sets up a proper stage at the park near the Metro Station, a strategic bottleneck to go toe-to-toe with Satsuki and Moheiji's rallies."
         );
     }
 
     if (qid === "Q32" && takafujiState.Route === "E") {
         promptText = promptText.replace(
-            "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the Metro Station to hand out Yaoi Sticks. However, someone beat him to the punch—a FinAid worker handing out flyers for Satsuki's campaign.",
-            "With most of your volunteers gone after your deal with Moheiji, you head out during your free period to claim the prime campaign spot outside the Metro Station yourself. However, someone beat you to the punch—a FinAid worker handing out flyers for Satsuki's campaign."
+            "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the Metro Station to hand out Yaoi Sticks. However, someone beat him to the punch: a FinAid worker handing out flyers for Satsuki's campaign.",
+            "With most of your volunteers gone after your deal with Moheiji, you head out during your free period to claim the prime campaign spot outside the Metro Station yourself. However, someone beat you to the punch: a FinAid worker handing out flyers for Satsuki's campaign."
         );
     }
 
@@ -8532,13 +8532,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
         promptText = promptText.replace(
             "Chisato sits near the door, holding a single cardboard box of club items, her eyes red from fighting back tears.",
-            "Even after quitting as your campaign manager, Chisato still came by to salvage the club's things—sitting near the door with a single cardboard box, her eyes red from fighting back tears."
+            "Even after quitting as your campaign manager, Chisato still came by to salvage the club's things, sitting near the door with a single cardboard box and her eyes red from fighting back tears."
         );
     }
 
     if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"]) {
         promptText = promptText.replace(
-            "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. Thousands of stunned eyes turn toward you—your uniform is rumpled, your breath is ragged, yet you stride straight up to the microphone.",
+            "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. Thousands of stunned eyes turn toward you; your uniform is rumpled and your breath is ragged, but you stride straight up to the microphone.",
             "After slipping past General Affairs' lobby stall with seconds to spare, you stride out onto the stage just before the moderator can close the program. Thousands of eyes turn toward you as you catch your breath and step up to the microphone."
         );
     }
@@ -8578,21 +8578,21 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q19A" && !takafujiState.ayamePassed) {
-            if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("defending a rival's convenient disqualification", "defending Mouri's internal housecleaning");
+            if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Defending a rival's convenient disqualification", "Defending Mouri's internal housecleaning");
             if (ch.index === 3) chText              = "Express quiet sympathy for the student volunteers caught in Security's internal power struggle";
         }
 
         if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"] && ch.index === 1) {
             chText              = "Let her go. If Security's already been tailing us, we can't afford to ignore what Mouri knows";
-            previewOut.feedback = previewOut.feedback.replace("keeps Security's support warm and reliable", "keeps an uneasy line open with Security");
+            previewOut.feedback = previewOut.feedback.replace("keeps Security's support warm", "keeps an uneasy line open with Security");
         }
 
         if (qid === "Q19BD") {
-            if (!takafujiState  .ayamePassed && ch.index    === 1)                      previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame. It clears the Runoff field,", "Within hours, Security quietly disciplines the Katagiri officers behind the failed spoiler run,");
-            if (takafujiState   .ayamePassed && (ch.index   === 2 || ch.index === 3))   previewOut.feedback = (previewOut.feedback || "").trim() + " Overnight, Security quietly disqualifies Ayame on procedural grounds anyway, leaving a clean three-way Runoff.";
+            if (!takafujiState  .ayamePassed && ch.index    === 1)                      previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame,", "Within hours, Security disciplines the Katagiri officers behind the failed spoiler run,");
+            if (takafujiState   .ayamePassed && (ch.index   === 2 || ch.index === 3))   previewOut.feedback = (previewOut.feedback || "").trim() + " Overnight, Security disqualifies Ayame on procedural grounds anyway, leaving a clean three-way Runoff.";
 
             if (takafujiState.Route === "D" && F["mouriRejected"]) {
-                if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("rather than blowing up the partnership", "rather than picking a fight with Security");
+                if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("relieved you didn't blow up the partnership.", "relieved you didn't pick a fight with Security.");
 
                 if (ch.index === 2) {
                     chText              = chText.replace("demand full control over our campaign strategy and access to Security's resources without strings", "demand access to Security's printing and logistical network without strings");
@@ -8607,8 +8607,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q28"   && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(", and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder",  "");
 
         if (qid === "Q30" && (takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 1) previewOut.feedback = previewOut.feedback
-            .replace("while Mouri calmly tears the proposal apart in private—pointing out", "while Security's office issues a dry, pointed memo tearing the proposal apart—noting")
-            .replace("Mouri is livid",                                                      "Security is livid");
+            .replace("while Mouri calmly tears the proposal apart in private, pointing out",    "while Security's office issues a dry memo tearing the proposal apart, noting")
+            .replace("Mouri is livid",                                                          "Security is livid");
 
         if (qid === "Q31BCD") {
             if (!F["reijiJoined"] && ch.index === 2) {
@@ -8625,30 +8625,30 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 );
 
                 previewOut.feedback = previewOut.feedback.replace(
-                    "Creative clubs love the idea of open-market shopping, yet you've just crossed a major line with Mouri.",
-                    "Creative clubs rally behind your doubled-down pledge for open-market shopping, but seeing you actually mean it is the final straw for Mouri."
+                    "Creative clubs love the idea of open-market shopping, but you just crossed Mouri's red line.",
+                    "Creative clubs rally behind your doubled-down pledge, but seeing you actually mean it is the final straw for Mouri."
                 );
             }
 
             if ((takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
-                previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos' exclusive campus contract.";
+                previewOut.feedback = "Creative clubs love open-market shopping, and with no Security backing left to lose, Mouri can only watch from the sidelines.";
                 previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget" && e.var !== "Mouri");
             }
         }
 
         if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) {
-            previewOut.feedback = "You invite Michiru out into town for lunch, giving her a quiet break from the Security-backed campaign buzz. Away from campus, her stiff, deadpan posture softens a notch—she still keeps her guard up, yet offers a rare, quiet word of thanks, making for a calm afternoon that builds trust all around";
+            previewOut.feedback = "You take Michiru out for lunch in town. Away from campus, her shoulders drop an inch, and she actually mutters \"Thanks\" over her soup.";
         }
 
         if (qid === "Q32" && takafujiState.Route === "E") {
-            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,",                       "You get the prime spot,");
-            if (ch.index === 4) previewOut.feedback = previewOut.feedback.replace("frustrates your volunteers and trims your polling slightly,",    "trims your visibility and polling slightly,");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,",   "You get the prime spot,");
+            if (ch.index === 4) previewOut.feedback = previewOut.feedback.replace("frustrates your volunteers,",                "costs you lunch-hour traffic,");
         }
 
         if (qid === "Q33BCD" && takafujiState.Chisato <= -50 && ch.index === 2) {
             previewOut.feedback = previewOut.feedback.replace(
-                "With a gentle, bittersweet smile, she quietly urges you to keep looking out for Chisato, leaving her own unspoken feelings tucked neatly behind her loyalty.",
-                "With a gentle, bittersweet smile, she quietly urges you to make things right with Chisato when the dust settles, leaving her own unspoken feelings tucked neatly behind her loyalty."
+                "\"Look out for her, okay?\" she says, stirring her tea.",
+                "\"Make things right with her when this is over, okay?\" she says, stirring her tea."
             );
         }
 
@@ -8682,8 +8682,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q34-2ABCD" && !(takafujiState.seenQids && (takafujiState.seenQids["Q31A"] || takafujiState.seenQids["Q31BCD"])) && ch.index === 1) {
             chText = chText.replace(
-                "quietly dangles inflated budgets to poach club volunteers behind closed doors?",
-                "quietly dangles inflated budgets and backroom favors to buy club support behind closed doors?"
+                "dangles inflated budgets to poach club volunteers behind closed doors?",
+                "dangles inflated budgets and backroom favors to buy club support behind closed doors?"
             );
         }
 
@@ -8706,8 +8706,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
-            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",                   "before Chisato quietly tells you to save your voice for tomorrow");
-            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("and Chisato quietly wraps an arm around your shoulder as club spirits and momentum sag", "and Chisato watches in quiet, tired silence from beside her cardboard box as your remaining momentum sags");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",   "before Chisato tells you to save your voice for tomorrow");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("and Chisato sits beside you and wraps an arm around your shoulder.",     "and Chisato watches in tired silence from beside her cardboard box.");
         }
 
         campaignTrail_temp.answers_json.push({
@@ -9501,7 +9501,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) {
         promptText = promptText.replace(
             "Late at night, a heavily intoxicated Hazuki calls you.",
-            "Not long after you return from a quiet, off-campus evening in Ginji-cho—foreign pastries, Kopiko, and an unexpectedly warm date with Yuuki—a heavily intoxicated Hazuki calls you late at night."
+            "Not long after you get back from an off-campus evening in Ginji-cho (foreign pastries, Kopiko, and an unexpectedly warm date with Yuuki), a heavily intoxicated Hazuki calls you late at night."
         );
     }
 
@@ -9516,7 +9516,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (!yuukiOut && takafujiState.Yuuki >= 3) {
             promptText = promptText.replace(
                 "Who will you target with your first attack?",
-                "Across the stage, Moheiji flashes you an unusually knowing wave—making you briefly wonder if he knows something you don't. Who will you target with your first attack?"
+                "Across the stage, Moheiji flashes you an unusually knowing wave, making you briefly wonder if he knows something you don't. Who will you target with your first attack?"
             );
         }
     }
@@ -9552,10 +9552,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q21" && !yuukiOut) {
         promptText = promptText.replace(
             "pivots to a brewing scandal implicating Chisato's father.",
-            "pivots to Yuuki's push to repeal the mandate—and a brewing scandal implicating Chisato's father."
+            "pivots to Yuuki's push to repeal the mandate and a brewing scandal implicating Chisato's father."
         );
     } else if (qid === "Q21" && yuukiOut) {
-        promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
+        promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a fresh rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this?";
     }
 
     if (qid === "Q23") {
@@ -9621,21 +9621,21 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 chText = chText.replace("check on Yuuki and his team", "check on Yuuki and his clubmates");
 
                 previewOut.feedback = previewOut.feedback.replace(
-                    "You bring them a small, neatly wrapped box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your advisors wince at the unscripted gesture and grumble about lost campaign hours, but your genuine concern moves Yuuki and softens your reputation with the press.",
-                    "You keep the visit brief and formal, verifying that everyone is unharmed and promising the Treasury will process their damage inventory promptly. Your advisors wince at the unscripted detour and grumble about lost campaign hours, but even a guarded Yuuki acknowledges the gesture—and seeing a steadier, fairer side beneath your strict exterior softens your reputation with the press."
+                    "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your advisors wince at the unscripted detour and grumble about lost campaign hours, while Asougi snaps a photo of you stepping over scorched paper anyway.",
+                    "You keep the visit brief and formal, verifying everyone is unharmed and promising Treasury will process their damage inventory promptly. Your advisors grumble about lost hours while Asougi snaps a photo of you stepping over scorched paper anyway."
                 );
             } else if (F["DateRevealed"]) {
                 previewOut.feedback = previewOut.feedback.replace(
                     "only for Yuuki to awkwardly hide it behind his back before Chisato sees it.",
-                    "drawing a warm, grateful smile from Yuuki while Chisato rolls her eyes with a knowing grin."
+                    "drawing a warm grin from Yuuki while Chisato rolls her eyes."
                 );
             }
         }
 
         if (qid === "Q21" && yuukiOut && ch.index === 1) {
             previewOut.feedback = previewOut.feedback.replace(
-                "borrowing a headline plank from Yuuki's platform, framing it as a late scramble. It calms some nerves over vendor contracts, but looking derivative trims your polling slightly and hands Yuuki a small boost",
-                "borrowing a fringe talking point, framing it as a late scramble. It calms some nerves over vendor contracts, but looking derivative trims your polling slightly"
+                "borrowing a headline plank from Yuuki's platform, framing it as a late scramble.",
+                "borrowing a fringe talking point, framing it as a late scramble."
             );
         }
 
