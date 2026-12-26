@@ -15246,14 +15246,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (tag.textContent !== prefix) tag.textContent = prefix;
     }
 
-    let takafujiTweetSavedPos   = null;
-    let takafujiTweetSeen       = {};
-    let takafujiTweetRead       = {};
-    let takafujiTweetSeq        = 0;
-    const TW_ICON_LIKE          = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 13.8s-5.5-3.3-5.5-7A3.2 3.2 0 0 1 8 4.6a3.2 3.2 0 0 1 5.5 2.2c0 3.7-5.5 7-5.5 7z"/></svg>';
-    const TW_ICON_COMMENT       = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M2.6 3h10.8A1.6 1.6 0 0 1 15 4.6v6a1.6 1.6 0 0 1-1.6 1.6H6.3L3.1 14.5a.45.45 0 0 1-.7-.37V12.2A1.6 1.6 0 0 1 1 10.6v-6A1.6 1.6 0 0 1 2.6 3z"/></svg>';
-    const TW_ICON_REPOST        = '<svg viewBox="0 0 16 16" fill="none"><path d="M2.5 8V6.3A1.8 1.8 0 0 1 4.3 4.5h8.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M11.2 2 14.5 4.5 11.2 7V2z" fill="currentColor"/><path d="M13.5 8v1.7a1.8 1.8 0 0 1-1.8 1.8H3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4.8 14 1.5 11.5 4.8 9v5z" fill="currentColor"/></svg>';
-    const TW_ICON_BOOKMARK      = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.2A1.2 1.2 0 0 1 5.2 1h5.6A1.2 1.2 0 0 1 12 2.2v12.2a.45.45 0 0 1-.73.35L8 12.15l-3.27 2.6a.45.45 0 0 1-.73-.35V2.2z"/></svg>';
+    let takafujiTweetSavedPos       = null;
+    let takafujiTweetSeen           = {};
+    let takafujiTweetRead           = {};
+    let takafujiTweetLastRendered   = {};
+    let takafujiTweetSeq            = 0;
+
+    const TW_ICON_LIKE      = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 13.8s-5.5-3.3-5.5-7A3.2 3.2 0 0 1 8 4.6a3.2 3.2 0 0 1 5.5 2.2c0 3.7-5.5 7-5.5 7z"/></svg>';
+    const TW_ICON_COMMENT   = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M2.6 3h10.8A1.6 1.6 0 0 1 15 4.6v6a1.6 1.6 0 0 1-1.6 1.6H6.3L3.1 14.5a.45.45 0 0 1-.7-.37V12.2A1.6 1.6 0 0 1 1 10.6v-6A1.6 1.6 0 0 1 2.6 3z"/></svg>';
+    const TW_ICON_REPOST    = '<svg viewBox="0 0 16 16" fill="none"><path d="M2.5 8V6.3A1.8 1.8 0 0 1 4.3 4.5h8.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M11.2 2 14.5 4.5 11.2 7V2z" fill="currentColor"/><path d="M13.5 8v1.7a1.8 1.8 0 0 1-1.8 1.8H3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4.8 14 1.5 11.5 4.8 9v5z" fill="currentColor"/></svg>';
+    const TW_ICON_BOOKMARK  = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.2A1.2 1.2 0 0 1 5.2 1h5.6A1.2 1.2 0 0 1 12 2.2v12.2a.45.45 0 0 1-.73.35L8 12.15l-3.27 2.6a.45.45 0 0 1-.73-.35V2.2z"/></svg>';
 
     function escapeTweetHtml(str) {return String(str == null ? "" : str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")}
 
@@ -15650,6 +15652,20 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return false;
     }
 
+    function markRenderedTweetsRead() {
+        for (const pid in takafujiTweetLastRendered) {
+            if (!Object.prototype.hasOwnProperty.call(takafujiTweetLastRendered, pid)) continue;
+
+            const snap = takafujiTweetLastRendered[pid];
+            const prev = takafujiTweetRead[pid];
+
+            takafujiTweetRead[pid] = {
+                seen    : true,
+                replies : Math.max(prev ? (prev.replies || 0) : 0, snap.replies || 0)
+            };
+        }
+    }
+
     function markAllTweetsRead() {
         const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
         const curSlot   = getCurrentTweetSlot();
@@ -15715,13 +15731,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
             return;
         }
 
-        const feedEl        = document.createElement("div");
-        feedEl.className    = "tk-tw-feed";
+        const feedEl            = document.createElement("div");
+        feedEl.className        = "tk-tw-feed";
+        const renderedSnapshot  = {};
 
         visible.forEach(function (post) {
             const meta      = takafujiTweetSeen[post.id] || {firstSlot: curSlot, seq: 0};
             const age       = Math.max(0, curSlot - meta.firstSlot);
             const replies   = (post.replies || []).filter(function (r) {return (Number(r.delay) || 0) <= age});
+
+            renderedSnapshot[post.id] = {seen: true, replies: replies.length};
+
             const counts    = computeTweetCounters(post, age, replies.length);
             const readInfo  = takafujiTweetRead[post.id];
             const isUnread  = !readInfo || !readInfo.seen;
@@ -15796,6 +15816,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         });
 
         body.appendChild(feedEl);
+        takafujiTweetLastRendered = renderedSnapshot;
     }
 
     function syncTweetButtonPressed() {
@@ -15985,7 +16006,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const win = document.getElementById("takafuji_tweet_window");
 
             const isOpen = Boolean(win && win.classList.contains("is-open"));
-            if (isOpen) markAllTweetsRead();
+            if (isOpen) markRenderedTweetsRead();
 
             syncTweetSeen();
 
