@@ -27,8 +27,8 @@ campaignTrail_temp.election_json = [{
     "fields"    : {
         "year"                          : 2016,
         "display_year"                  : "2010TK",
-        "site_description"              : "<div style=\"text-align: justify; line-height: 1.5; padding: 2px 4px;\"><p style=\"margin: 0 0 8px 0;\"><span style=\"float: left; font-weight: 700; font-size: 3.3em; line-height: 0.78; margin: 2px 6px 0 0; color: #006464;\">T</span><b>akafuji Academy</b> holds six thousand students and its own Metro Station. The faculty mostly stays out of campus politics. Real authority sits with the Student Council, which controls departmental budgets, vendor contracts, and club charters, all divided for years among the Big Three: General Affairs, Treasury, and Security.</p><p style=\"margin: 0 0 8px 0;\">In autumn 2010, the Oosawa Scandal knocked Security out of the presidency and left the seat open. Head Treasurer <b>Shinonome Satsuki</b> is running on a Club Reform Plan to audit campus clubs and shut down the ones that cannot justify their budgets. General Affairs Chief <b>Tatsumi Moheiji</b>, behind his permanent mask, is rallying his department's campus network to fight the cuts and take the presidency himself.</p><p style=\"margin: 0;\">Near the top of Satsuki's cut list sits the Culinary Research Club, and a second-year named <b>Oojima Yuuki</b> who just got roped into an Independent run. No outsider has cleared the 10% Primary cutoff since 2003. Pick your ticket and see what survives October.</p></div>",
-        "summary"                       : "With Security sidelined by the Oosawa Scandal, the 2010 Takafuji Student Council Presidential Election is the first open race in years.\nThe winner controls departmental budgets, club charters, vendor contracts, and student aid for 6,000 students.\n<ul>\n<li><strong>Oojima Yuuki</strong> has to clear the 10% Primary cutoff just to stay on the ballot and keep the Culinary Research Club from getting dissolved.</li>\n<li><strong>Shinonome Satsuki</strong> enters as the front-runner, trying to pass her Club Reform Plan without losing moderate voters who think Treasury has gone too far.</li>\n<li><strong>Tatsumi Moheiji</strong> trails in early polls and is counting on General Affairs' campus network and backlash to Satsuki's cuts to close the gap.</li>\n</ul>",
+        "site_description"              : "<div style=\"text-align: justify; line-height: 1.5; padding: 2px 4px;\"><p style=\"margin: 0 0 8px 0;\"><span style=\"float: left; font-weight: 700; font-size: 3.3em; line-height: 0.78; margin: 2px 6px 0 0; color: #006464;\">T</span><b style=\"color: #006464;\">akafuji Academy</b> has six thousand students, and the faculty mostly stays out of their way. Day-to-day life across its dorms, academic wings, and Metro Station runs through a Student Council with real money behind it. Departmental budgets, vendor contracts, and club charters have been divided for years among the Big Three: General Affairs, Treasury, and Security.</p><p style=\"margin: 0 0 8px 0;\">Leading up to the election, the Oosawa Scandal knocked Security out of the running for a successor to President Mouri. Head Treasurer <b>Shinonome Satsuki</b> is running on a Club Reform Plan to audit campus clubs and shut down the ones that cannot justify their budgets. From General Affairs, the perennially-masked <b>Tatsumi Moheiji</b> is rallying his department's campus network to fight the cuts and take the presidency himself.</p><p style=\"margin: 0;\">Near the top of Satsuki's cut list sits the Culinary Research Club, and a second-year named <b>Oojima Yuuki</b> who just got roped into an Independent run. No outsider has cleared the 10% Primary cutoff since 2003. Pick your ticket and see what survives October.</p></div>",
+        "summary"                       : "With Security unable to field a candidate after the Oosawa Scandal, the 2010 Takafuji Student Council Presidential Election leaves Treasury and General Affairs fighting for Mouri's seat.\nThe winner controls departmental budgets, club charters, vendor contracts, and student aid for 6,000 students.\n<ul>\n<li><strong>Oojima Yuuki</strong> has to clear the 10% Primary cutoff just to stay on the ballot and keep the Culinary Research Club from getting dissolved.</li>\n<li><strong>Shinonome Satsuki</strong> enters as the front-runner, trying to pass her Club Reform Plan without losing moderate voters who think Treasury has gone too far.</li>\n<li><strong>Tatsumi Moheiji</strong> trails in early polls and is counting on General Affairs' campus network and backlash to Satsuki's cuts to close the gap.</li>\n</ul>",
         "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "winning_electoral_vote_number" : 3001,
         "advisor_url"                   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Advisor.jpg",
@@ -752,6 +752,8 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
     color       : var(--tk-base);
 }
 
+#inner_window_1 .takafuji-prologue p:first-of-type > b:first-of-type {color: var(--tk-base)}
+
 .inner_window_w_desc h3, #inner_window_1 h3, #inner_window_2 h3, #inner_window_3 h3, #inner_window_4 h3 {
     background      : var(--tk-head-bot)                !important;
     color           : var(--tk-ink-strong)              !important;
@@ -864,7 +866,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
     height      : auto              !important;
     min-height  : 0                 !important;
     display     : flex              !important;
-    align-items : flex-start        !important;
+    align-items : center            !important;
     gap         : 14px              !important;
     padding     : 12px 14px         !important;
     margin      : 0 14px 14px 14px  !important;
@@ -872,7 +874,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 
 #candidate_image, #running_mate_image {
     flex        : 0 0 auto      !important;
-    width       : 205px         !important;
+    width       : 100px         !important;
     height      : auto          !important;
     margin      : 0             !important;
     padding     : 0             !important;
@@ -906,8 +908,9 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 }
 
 #candidate_image img, #running_mate_image img {
+    display         : block                     !important;
     width           : 100%                      !important;
-    height          : 100%                      !important;
+    height          : auto                      !important;
     object-fit      : contain                   !important;
     object-position : center                    !important;
     border          : 2px solid var(--tk-base)  !important;
@@ -2069,8 +2072,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             const contentEl = inner.children.length >= 2 ? inner.children[1] : null;
 
             const prologueHtml =
-                "<p><b>Takafuji Academy</b> holds six thousand students and its own Metro Station. The faculty mostly stays out of campus politics. Real authority sits with the Student Council, which controls departmental budgets, vendor contracts, and club charters, all divided for years among the Big Three: General Affairs, Treasury, and Security.</p>" +
-                "<p>In autumn 2010, the Oosawa Scandal knocked Security out of the presidency and left the seat open. Head Treasurer <b>Shinonome Satsuki</b> is running on a Club Reform Plan to audit campus clubs and shut down the ones that cannot justify their budgets. General Affairs Chief <b>Tatsumi Moheiji</b>, behind his permanent mask, is rallying his department's campus network to fight the cuts and take the presidency himself.</p>" +
+                "<p><b>Takafuji Academy</b> has six thousand students, and the faculty mostly stays out of their way. Day-to-day life across its dorms, academic wings, and Metro Station runs through a Student Council with real money behind it. Departmental budgets, vendor contracts, and club charters have been divided for years among the Big Three: General Affairs, Treasury, and Security.</p>" +
+                "<p>Leading up to the election, the Oosawa Scandal knocked Security out of the running for a successor to President Mouri. Head Treasurer <b>Shinonome Satsuki</b> is running on a Club Reform Plan to audit campus clubs and shut down the ones that cannot justify their budgets. From General Affairs, the perennially-masked <b>Tatsumi Moheiji</b> is rallying his department's campus network to fight the cuts and take the presidency himself.</p>" +
                 "<p>Near the top of Satsuki's cut list sits the Culinary Research Club, and a second-year named <b>Oojima Yuuki</b> who just got roped into an Independent run. No outsider has cleared the 10% Primary cutoff since 2003. Pick your ticket and see what survives October.</p>";
 
             if (contentEl && contentEl !== gameStart && !contentEl.contains(gameStart)) {

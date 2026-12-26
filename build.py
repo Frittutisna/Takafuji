@@ -1069,8 +1069,14 @@ def build_initial_slots(default_q_ids, bank, player_pk):
 
 SHARED_UI_JS = r"""
 (function initTakafujiUI() {
-    if (typeof TAKAFUJI_THEME !== "undefined" && TAKAFUJI_THEME) {
-        if (typeof document !== "undefined" && document.head && TAKAFUJI_THEME.vars) {
+    let takafujiActiveThemeKey = null;
+
+    function applyTakafujiTheme(theme, key) {
+        if (!theme)                                 return;
+        if (key && takafujiActiveThemeKey === key)  return;
+        if (key)                                    takafujiActiveThemeKey = key;
+
+        if (typeof document !== "undefined" && document.head && theme.vars) {
             let tst = document.getElementById("takafuji_theme_css");
 
             if (!tst) {
@@ -1080,46 +1086,70 @@ SHARED_UI_JS = r"""
                 document.head.appendChild(tst);
             }
 
-            const decls     = Object.keys(TAKAFUJI_THEME.vars).map(function (k) {return "    " + k + ": " + TAKAFUJI_THEME.vars[k] + ";"}).join("\n");
+            const decls     = Object.keys(theme.vars).map(function (k) {return "    " + k + ": " + theme.vars[k] + ";"}).join("\n");
             tst.textContent = ":root {\n" + decls + "\n}";
         }
 
         try {if (typeof nct_stuff !== "undefined" && nct_stuff && nct_stuff.themes && nct_stuff.themes[nct_stuff.selectedTheme]) {
-            nct_stuff.themes[nct_stuff.selectedTheme].coloring_title        = TAKAFUJI_THEME.coloring_title;
-            nct_stuff.themes[nct_stuff.selectedTheme].coloring_window       = TAKAFUJI_THEME.coloring_window;
-            nct_stuff.themes[nct_stuff.selectedTheme].coloring_container    = TAKAFUJI_THEME.coloring_container;
-            if (TAKAFUJI_THEME.header_image_url) nct_stuff.themes[nct_stuff.selectedTheme].banner = TAKAFUJI_THEME.header_image_url;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_title        = theme.coloring_title;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_window       = theme.coloring_window;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_container    = theme.coloring_container;
+
+            if (theme.header_image_url) nct_stuff.themes[nct_stuff.selectedTheme].banner = theme.header_image_url;
         }} catch (e) {}
 
-        try {if (typeof jet_data !== "undefined" && jet_data && TAKAFUJI_THEME.header_image_url) {
-            jet_data.bannerImageUrl = TAKAFUJI_THEME.header_image_url;
-        }} catch (e) {}
-
-        try {if (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && TAKAFUJI_THEME.modBoxTheme) {
-            campaignTrail_temp.modBoxTheme = Object.assign({}, campaignTrail_temp.modBoxTheme || {}, TAKAFUJI_THEME.modBoxTheme);
-        }} catch (e) {}
+        try {if (typeof jet_data            !== "undefined" && jet_data             && theme.header_image_url)  {jet_data.bannerImageUrl        = theme.header_image_url}}                                                      catch (e) {}
+        try {if (typeof campaignTrail_temp  !== "undefined" && campaignTrail_temp   && theme.modBoxTheme)       {campaignTrail_temp.modBoxTheme = Object.assign({}, campaignTrail_temp.modBoxTheme || {}, theme.modBoxTheme)}}  catch (e) {}
 
         if (typeof document !== "undefined") {
             const gameHeaderEl = document.getElementsByClassName("game_header")[0];
-            if (gameHeaderEl) gameHeaderEl.style.backgroundColor = TAKAFUJI_THEME.coloring_title;
+            if (gameHeaderEl) gameHeaderEl.style.backgroundColor = theme.coloring_title;
 
             const gameWindowEl = document.getElementById("game_window");
-            if (gameWindowEl) gameWindowEl.style.backgroundColor = TAKAFUJI_THEME.coloring_window;
+            if (gameWindowEl) gameWindowEl.style.backgroundColor = theme.coloring_window;
 
             const containerEl = document.querySelector(".container");
-            if (containerEl) containerEl.style.backgroundColor = TAKAFUJI_THEME.coloring_container;
+            if (containerEl) containerEl.style.backgroundColor = theme.coloring_container;
 
             const themeMeta = document.querySelector('meta[name="theme-color"]');
-            if (themeMeta) themeMeta.setAttribute("content", TAKAFUJI_THEME.coloring_window);
+            if (themeMeta) themeMeta.setAttribute("content", theme.coloring_window);
 
             const headerEl = document.getElementById("header");
 
-            if (headerEl && TAKAFUJI_THEME.header_image_url) {
-                headerEl.src            = TAKAFUJI_THEME.header_image_url;
+            if (headerEl && theme.header_image_url) {
+                headerEl.src            = theme.header_image_url;
                 headerEl.style.display  = "block";
             }
         }
     }
+
+    function resolveWinnerThemeKey(overall_results) {
+        const arr = (Array.isArray(overall_results) && overall_results.length)
+            ? overall_results
+            : ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.final_overall_results) && campaignTrail_temp.final_overall_results.length)
+                ? campaignTrail_temp.final_overall_results
+                : ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.takafujiLastOverallResults)) ? campaignTrail_temp.takafujiLastOverallResults : []));
+
+        if (!arr.length) return "default";
+
+        const sorted    = arr.slice().sort(function (a, b) {return (Number(b.popular_votes) || 0) - (Number(a.popular_votes) || 0)});
+        const winId     = sorted[0] ? String(Number(sorted[0].candidate)) : "";
+
+        if (winId === "1001" || winId === "1002" || winId === "1003") return winId;
+        return "default";
+    }
+
+    function applyWinnerEndingTheme(overall_results) {
+        if (typeof TAKAFUJI_ENDING_THEMES === "undefined" || !TAKAFUJI_ENDING_THEMES) return;
+
+        const key   = resolveWinnerThemeKey(overall_results);
+        const theme = TAKAFUJI_ENDING_THEMES[key] || TAKAFUJI_ENDING_THEMES["default"];
+
+        applyTakafujiTheme(theme, "ending:" + key);
+    }
+
+    if (typeof window           !== "undefined")                    window.takafujiApplyWinnerTheme = applyWinnerEndingTheme;
+    if (typeof TAKAFUJI_THEME   !== "undefined" && TAKAFUJI_THEME)  applyTakafujiTheme(TAKAFUJI_THEME, "campaign");
 
     if (typeof document !== "undefined" && document.head && !document.getElementById("takafuji_ui_css")) {
         const st    = document.createElement("style");
@@ -7511,6 +7541,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         syncMusicPlayerMode = function () {
             const nextMode = isElectionNightReveal() ? "election" : (isEndingScreen() ? "ending" : "normal");
+
+            if      (nextMode === "ending")                                                                                                                 applyWinnerEndingTheme  ();
+            else if (takafujiActiveThemeKey && takafujiActiveThemeKey.indexOf("ending:") === 0 && typeof TAKAFUJI_THEME !== "undefined" && TAKAFUJI_THEME)  applyTakafujiTheme      (TAKAFUJI_THEME, "campaign");
+
             if (nextMode === currentMode) return;
 
             const prevMode  = currentMode;
@@ -9081,6 +9115,8 @@ function unlockYuukiEndingAchievements(code, overall_results) {
 }
 
 endingPicker = function (out, totv, aa, quickstats) {
+    campaignTrail_temp.takafujiLastOverallResults = aa;
+
     const code      = resolveYuukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XY"];
     const html      = formatYuukiEndingHtml(code, aa);
@@ -9107,7 +9143,9 @@ if (typeof window !== "undefined") {window.takafujiRenderEndingIfNeeded = functi
     if (!end) return;
     unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
-    if (frd.textContent.trim().length < 20) {frd.innerHTML = formatYuukiEndingHtml(code, campaignTrail_temp.final_overall_results || [])}
+    if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatYuukiEndingHtml   (code, campaignTrail_temp   .final_overall_results || []);
+    if (typeof window.takafujiApplyWinnerTheme === "function")  window.takafujiApplyWinnerTheme         (campaignTrail_temp         .final_overall_results || []);
+
     frd.dataset.takafujiEndingDone = "1";
 }}
 
@@ -9807,6 +9845,7 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
 }
 
 endingPicker = function (out, totv, aa, quickstats) {
+    campaignTrail_temp.takafujiLastOverallResults = aa;
     const code      = resolveSatsukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XS"];
     const html      = formatSatsukiEndingHtml(code);
@@ -9857,6 +9896,7 @@ if (typeof window !== "undefined") {
         unlockSatsukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
         if (frd.textContent.trim().length < 20) frd.innerHTML = formatSatsukiEndingHtml(code);
+        if (typeof window.takafujiApplyWinnerTheme === "function") window.takafujiApplyWinnerTheme(campaignTrail_temp.final_overall_results || []);
         frd.dataset.takafujiEndingDone = "1";
     };
 }
@@ -9865,11 +9905,25 @@ syncCandidateEndingMessages();
 """
 
 def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tracks, social_media, cyoa_js):
-    player_pk                                   = 1001 if mode == "yuuki" else 1002
-    q_json, a_json, fb_json, sg_json, si_json   = build_initial_slots(default_q_ids, bank, player_pk)
-    usmap_shapes, usmap_labels                  = build_usmap_shapes()
-    theme_data                                  = build_theme_from_hex(CHARACTER_COLOR_HEX[mode])
-    theme_data["header_image_url"]              = f"{IMAGE_BASE_URL}/Header-{mode.capitalize()}.jpeg"
+    player_pk                                       = 1001 if mode == "yuuki" else 1002
+    q_json, a_json, fb_json, sg_json, si_json       = build_initial_slots(default_q_ids, bank, player_pk)
+    usmap_shapes, usmap_labels                      = build_usmap_shapes()
+    theme_data                                      = build_theme_from_hex(CHARACTER_COLOR_HEX[mode])
+    theme_data["header_image_url"]                  = f"{IMAGE_BASE_URL}/Header-{mode.capitalize()}.jpeg"
+    default_theme                                   = build_theme_from_hex("#006464")
+    default_theme["coloring_title"]                 = "#005959"
+    default_theme["coloring_window"]                = "#004d4d"
+    default_theme["coloring_container"]             = "#003838"
+    default_theme["modBoxTheme"]["header_color"]    = "#005959"
+    default_theme["modBoxTheme"]["main_color"]      = "#004d4d"
+    default_theme["header_image_url"]               = f"{IMAGE_BASE_URL}/Header.jpeg"
+
+    ending_themes = {
+        "1001"    : {**build_theme_from_hex(CHARACTER_COLOR_HEX["yuuki"]), "header_image_url": f"{IMAGE_BASE_URL}/Header-Yuuki.jpeg"},
+        "1002"    : {**build_theme_from_hex(CHARACTER_COLOR_HEX["satsuki"]), "header_image_url": f"{IMAGE_BASE_URL}/Header-Satsuki.jpeg"},
+        "1003"    : {**build_theme_from_hex("#c83232"), "header_image_url": f"{IMAGE_BASE_URL}/Header-Moheiji.jpeg"},
+        "default" : default_theme,
+    }
 
     if mode == "yuuki": ticket_header = [
         'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp";',
@@ -9880,6 +9934,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
         'campaignTrail_temp.WinPopup                = "Asougi has called the race—you are the next Student Council President of Takafuji Academy! Cheers erupt across the CRC room as your underdog campaign officially topples the Big Three.";',
         'campaignTrail_temp.LosePopup               = "Asougi has called the election against you. A quiet hush settles over the CRC room as the remaining precincts slip out of reach. You gave Takafuji\'s entrenched machines a real fight, even if the Presidency wasn\'t in the cards tonight.";',
     ]
+
     else: ticket_header = [
         'campaignTrail_temp.candidate_image_url     = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp";',
         'campaignTrail_temp.running_mate_image_url  = "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Logo-Satsuki.png";',
@@ -9894,6 +9949,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
     chunks = [
         f"// Takafuji Campaign Trail: Code 2 ({mode.capitalize()}), auto-generated by Build.py", "", *ticket_header, "",
         f"const TAKAFUJI_THEME = {json                                  .dumps(theme_data,                                                      indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_ENDING_THEMES = {json                          .dumps(ending_themes,                                                   indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_STATE_SHAPES = {json                           .dumps(usmap_shapes,                                                    indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_MAP_LABELS = {json                             .dumps(usmap_labels,                                                    indent = 4, ensure_ascii = False)};", "",
         f"campaignTrail_temp.states_json = {json                        .dumps(build_states_json                        (),                     indent = 4, ensure_ascii = False)};", "",

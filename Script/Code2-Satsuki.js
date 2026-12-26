@@ -139,6 +139,529 @@ const TAKAFUJI_THEME = {
     "header_image_url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Header-Satsuki.jpeg"
 };
 
+const TAKAFUJI_ENDING_THEMES = {
+    "1001": {
+        "color_hex": "#d4882a",
+        "coloring_title": "#bf7a26",
+        "coloring_window": "#a16720",
+        "coloring_container": "#87571b",
+        "vars": {
+            "--tk-deepest": "#7b4f18",
+            "--tk-container-solid": "#87571b",
+            "--tk-dark": "#905c1d",
+            "--tk-container-top": "#9d651f",
+            "--tk-window-solid": "#a16720",
+            "--tk-header-bot": "#98621e",
+            "--tk-header-mid": "#b67524",
+            "--tk-header-solid": "#bf7a26",
+            "--tk-window-top": "#b27223",
+            "--tk-modal-head-bot": "#b67524",
+            "--tk-modal-head-top": "#d4882a",
+            "--tk-base": "#d4882a",
+            "--tk-bright": "#db8923",
+            "--tk-header-top": "#d4882a",
+            "--tk-active-hover-top": "#d8923a",
+            "--tk-active-hover-bot": "#c37d27",
+            "--tk-active-hover-border": "#9d651f",
+            "--tk-scrollbar-thumb": "#ab7b40",
+            "--tk-border": "#ba8645",
+            "--tk-border-soft": "#dbc09f",
+            "--tk-border-subtle": "#e2ccb1",
+            "--tk-border-dashed": "#e7d6c0",
+            "--tk-border-row": "#eee2d2",
+            "--tk-surface-top": "#ffffff",
+            "--tk-surface-bot": "#f9f5f0",
+            "--tk-surface-alt": "#fbf8f4",
+            "--tk-surface-overlay": "#faf6f2",
+            "--tk-head-top": "#f5eee6",
+            "--tk-head-bot": "#ecdfd0",
+            "--tk-ach-label": "#eee2d3",
+            "--tk-btn-bot": "#fbf8f4",
+            "--tk-btn-hover": "#efe4d7",
+            "--tk-btn-active-top": "#efe4d7",
+            "--tk-btn-active-bot": "#f8f3ed",
+            "--tk-hover-bg": "#f8f3ed",
+            "--tk-checked-bg": "#f0e7db",
+            "--tk-select-bg": "#fbf8f4",
+            "--tk-select-bot": "#f5eee6",
+            "--tk-select-hover-bot": "#efe4d7",
+            "--tk-select-opt-hover": "#e9dac8",
+            "--tk-input-focus-bg": "#fcfaf8",
+            "--tk-saved-item-bg": "#f6f0e9",
+            "--tk-ink": "#33230f",
+            "--tk-ink-strong": "#442c0d",
+            "--tk-ink-btn": "#3c260c",
+            "--tk-ink-checked": "#33210a",
+            "--tk-ink-muted": "#7e5b2f",
+            "--tk-tooltip-link": "#774c18",
+            "--tk-ink-light": "#f4e7d7",
+            "--tk-ink-light-dim": "#e5ccae",
+            "--tk-ink-light-bright": "#f7eee3",
+            "--tk-witty-quote": "#f5e9db",
+            "--tk-link-hover-dark": "#f4d9b9",
+            "--tk-tooltip-bg": "#31210c",
+            "--tk-tooltip-fg": "#fbf8f4",
+            "--tk-tooltip-border": "#e0973e",
+            "--tk-map-tooltip-underline": "#ebbd84",
+            "--tk-glass-bg": "rgba(43, 27, 8, 0.92)",
+            "--tk-glass-footer": "rgba(55, 35, 11, 0.72)",
+            "--tk-glass-track": "rgba(43, 27, 8, 0.6)",
+            "--tk-ref-box-bg": "rgba(47, 30, 9, 0.5)",
+            "--tk-card-border-alpha": "rgba(128, 82, 25, 0.32)",
+            "--tk-focus-ring": "rgba(176, 110, 28, 0.24)",
+            "--tk-btn-hover-shadow": "rgba(94, 60, 19, 0.24)",
+            "--tk-btn-active-shadow": "rgba(94, 60, 19, 0.18)",
+            "--tk-select-shadow": "rgba(94, 60, 19, 0.14)",
+            "--tk-desc-inset": "rgba(85, 55, 17, 0.06)",
+            "--tk-credits-underline": "rgba(244, 231, 215, 0.45)",
+            "--tk-select-arrow": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23664214' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+            "--tk-select-arrow-hover": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23482e0e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+            "--tk-tv-bg-top": "rgba(43, 27, 8, 0.96)",
+            "--tk-tv-bg-bot": "rgba(30, 19, 6, 0.98)",
+            "--tk-tv-border": "rgba(230, 170, 97, 0.36)",
+            "--tk-tv-head-1": "#553711",
+            "--tk-tv-head-2": "#3c260c",
+            "--tk-tv-head-3": "#2b1b08",
+            "--tk-tv-text": "#fbf8f4",
+            "--tk-tv-meta": "#eddbc5",
+            "--tk-tv-sub": "#dabb95",
+            "--tk-tv-avatar-bg": "#33210a",
+            "--tk-tv-ticker-bg": "rgba(26, 16, 5, 0.74)",
+            "--tk-tv-ticker-fg": "#ecd8c1",
+            "--tk-mp-bg-top": "rgba(51, 33, 10, 0.96)",
+            "--tk-mp-bg-bot": "rgba(34, 22, 7, 0.98)",
+            "--tk-mp-top-1": "rgba(102, 66, 20, 0.55)",
+            "--tk-mp-top-2": "rgba(68, 44, 13, 0.35)",
+            "--tk-mp-badge-bg": "rgba(30, 19, 6, 0.55)",
+            "--tk-mp-badge-border": "rgba(230, 170, 97, 0.3)",
+            "--tk-mp-badge-fg": "#e6caa8",
+            "--tk-mp-eq": "#e6ad65",
+            "--tk-mp-sep": "rgba(230, 202, 168, 0.5)",
+            "--tk-mp-artist": "#e2c5a1",
+            "--tk-mp-btn-fg": "#efddc8",
+            "--tk-mp-btn-hover-border": "rgba(234, 184, 123, 0.28)",
+            "--tk-mp-btn-focus-border": "#ebbd84",
+            "--tk-mp-btn-focus-ring": "rgba(235, 189, 132, 0.3)",
+            "--tk-mp-btn-active-bg": "rgba(136, 87, 27, 0.48)",
+            "--tk-mp-btn-active-border": "rgba(230, 173, 101, 0.55)",
+            "--tk-mp-play-top": "#d4882a",
+            "--tk-mp-play-bot": "#b67524",
+            "--tk-mp-play-border": "rgba(237, 196, 145, 0.52)",
+            "--tk-mp-play-hover-top": "#d8923a",
+            "--tk-mp-play-hover-bot": "#c37d27",
+            "--tk-mp-play-hover-border": "rgba(244, 220, 189, 0.78)",
+            "--tk-mp-time": "#e1c39e",
+            "--tk-mp-buf": "rgba(237, 194, 141, 0.26)",
+            "--tk-mp-fill": "#e3a14f",
+            "--tk-mp-thumb-bg": "#f8f3ed"
+        },
+        "modBoxTheme": {
+            "header_color": "#bf7a26",
+            "header_text_color": "#ffffff",
+            "description_text_color": "#33230f",
+            "description_background_color": "#f9f5f0",
+            "main_color": "#a16720",
+            "secondary_color": "#d4882a",
+            "secondary_hover_color": "#d8923a",
+            "ui_text_color": "#ffffff",
+            "image_border": "2px solid #d4882a",
+            "scrollbar_color": "#ba8645 #905c1d",
+            "scrollbar_width": "thin"
+        },
+        "header_image_url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Header-Yuuki.jpeg"
+    },
+    "1002": {
+        "color_hex": "#326496",
+        "coloring_title": "#2c5783",
+        "coloring_window": "#234568",
+        "coloring_container": "#1b3651",
+        "vars": {
+            "--tk-deepest": "#172e46",
+            "--tk-container-solid": "#1b3651",
+            "--tk-dark": "#1e3b59",
+            "--tk-container-top": "#214364",
+            "--tk-window-solid": "#234568",
+            "--tk-header-bot": "#204060",
+            "--tk-header-mid": "#29527b",
+            "--tk-header-solid": "#2c5783",
+            "--tk-window-top": "#285077",
+            "--tk-modal-head-bot": "#29527b",
+            "--tk-modal-head-top": "#326496",
+            "--tk-base": "#326496",
+            "--tk-bright": "#306ba6",
+            "--tk-header-top": "#326496",
+            "--tk-active-hover-top": "#376ea5",
+            "--tk-active-hover-bot": "#2d5a87",
+            "--tk-active-hover-border": "#214364",
+            "--tk-scrollbar-thumb": "#4d759d",
+            "--tk-border": "#547fab",
+            "--tk-border-soft": "#a6bdd3",
+            "--tk-border-subtle": "#b7c9dc",
+            "--tk-border-dashed": "#c5d4e2",
+            "--tk-border-row": "#d6e0eb",
+            "--tk-surface-top": "#ffffff",
+            "--tk-surface-bot": "#f2f5f8",
+            "--tk-surface-alt": "#f5f7fa",
+            "--tk-surface-overlay": "#f3f6f9",
+            "--tk-head-top": "#e7edf3",
+            "--tk-head-bot": "#d3dee8",
+            "--tk-ach-label": "#d7e0ea",
+            "--tk-btn-bot": "#f5f7fa",
+            "--tk-btn-hover": "#dae3ec",
+            "--tk-btn-active-top": "#dae3ec",
+            "--tk-btn-active-bot": "#eef2f6",
+            "--tk-hover-bg": "#eef2f6",
+            "--tk-checked-bg": "#dde6ee",
+            "--tk-select-bg": "#f5f7fa",
+            "--tk-select-bot": "#e7edf3",
+            "--tk-select-hover-bot": "#dae3ec",
+            "--tk-select-opt-hover": "#cdd9e5",
+            "--tk-input-focus-bg": "#f8fafc",
+            "--tk-saved-item-bg": "#ebf0f5",
+            "--tk-ink": "#112132",
+            "--tk-ink-strong": "#14293d",
+            "--tk-ink-btn": "#122436",
+            "--tk-ink-checked": "#0f1f2e",
+            "--tk-ink-muted": "#395774",
+            "--tk-tooltip-link": "#24476b",
+            "--tk-ink-light": "#dae6f1",
+            "--tk-ink-light-dim": "#b4c9df",
+            "--tk-ink-light-bright": "#e5edf5",
+            "--tk-witty-quote": "#dde8f3",
+            "--tk-link-hover-dark": "#c0d6ed",
+            "--tk-tooltip-bg": "#111f2d",
+            "--tk-tooltip-fg": "#f5f7fa",
+            "--tk-tooltip-border": "#518fcd",
+            "--tk-map-tooltip-underline": "#90b8df",
+            "--tk-glass-bg": "rgba(13, 25, 38, 0.92)",
+            "--tk-glass-footer": "rgba(17, 33, 50, 0.72)",
+            "--tk-glass-track": "rgba(13, 25, 38, 0.6)",
+            "--tk-ref-box-bg": "rgba(14, 28, 42, 0.5)",
+            "--tk-card-border-alpha": "rgba(38, 76, 115, 0.32)",
+            "--tk-focus-ring": "rgba(46, 102, 158, 0.24)",
+            "--tk-btn-hover-shadow": "rgba(28, 56, 84, 0.24)",
+            "--tk-btn-active-shadow": "rgba(28, 56, 84, 0.18)",
+            "--tk-select-shadow": "rgba(28, 56, 84, 0.14)",
+            "--tk-desc-inset": "rgba(25, 51, 77, 0.06)",
+            "--tk-credits-underline": "rgba(218, 230, 241, 0.45)",
+            "--tk-select-arrow": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%231f3d5c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+            "--tk-select-arrow-hover": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23162b41' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+            "--tk-tv-bg-top": "rgba(13, 25, 38, 0.96)",
+            "--tk-tv-bg-bot": "rgba(9, 18, 27, 0.98)",
+            "--tk-tv-border": "rgba(113, 163, 214, 0.36)",
+            "--tk-tv-head-1": "#19334d",
+            "--tk-tv-head-2": "#122436",
+            "--tk-tv-head-3": "#0d1926",
+            "--tk-tv-text": "#f5f7fa",
+            "--tk-tv-meta": "#c9d9e9",
+            "--tk-tv-sub": "#9db8d2",
+            "--tk-tv-avatar-bg": "#0f1f2e",
+            "--tk-tv-ticker-bg": "rgba(8, 15, 23, 0.74)",
+            "--tk-tv-ticker-fg": "#c5d6e7",
+            "--tk-mp-bg-top": "rgba(15, 31, 46, 0.96)",
+            "--tk-mp-bg-bot": "rgba(10, 20, 31, 0.98)",
+            "--tk-mp-top-1": "rgba(31, 61, 92, 0.55)",
+            "--tk-mp-top-2": "rgba(20, 41, 61, 0.35)",
+            "--tk-mp-badge-bg": "rgba(9, 18, 27, 0.55)",
+            "--tk-mp-badge-border": "rgba(113, 163, 214, 0.3)",
+            "--tk-mp-badge-fg": "#aec7e0",
+            "--tk-mp-eq": "#75a6d7",
+            "--tk-mp-sep": "rgba(174, 199, 224, 0.5)",
+            "--tk-mp-artist": "#a8c2dc",
+            "--tk-mp-btn-fg": "#ccdbeb",
+            "--tk-mp-btn-hover-border": "rgba(136, 178, 221, 0.28)",
+            "--tk-mp-btn-focus-border": "#90b8df",
+            "--tk-mp-btn-focus-ring": "rgba(144, 184, 223, 0.3)",
+            "--tk-mp-btn-active-bg": "rgba(41, 82, 122, 0.48)",
+            "--tk-mp-btn-active-border": "rgba(117, 166, 215, 0.55)",
+            "--tk-mp-play-top": "#326496",
+            "--tk-mp-play-bot": "#29527b",
+            "--tk-mp-play-border": "rgba(156, 191, 226, 0.52)",
+            "--tk-mp-play-hover-top": "#376ea5",
+            "--tk-mp-play-hover-bot": "#2d5a87",
+            "--tk-mp-play-hover-border": "rgba(196, 217, 238, 0.78)",
+            "--tk-mp-time": "#a4bfda",
+            "--tk-mp-buf": "rgba(152, 189, 225, 0.26)",
+            "--tk-mp-fill": "#6199d1",
+            "--tk-mp-thumb-bg": "#eef2f6"
+        },
+        "modBoxTheme": {
+            "header_color": "#2c5783",
+            "header_text_color": "#ffffff",
+            "description_text_color": "#112132",
+            "description_background_color": "#f2f5f8",
+            "main_color": "#234568",
+            "secondary_color": "#326496",
+            "secondary_hover_color": "#376ea5",
+            "ui_text_color": "#ffffff",
+            "image_border": "2px solid #326496",
+            "scrollbar_color": "#547fab #1e3b59",
+            "scrollbar_width": "thin"
+        },
+        "header_image_url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Header-Satsuki.jpeg"
+    },
+    "1003": {
+        "color_hex": "#c83232",
+        "coloring_title": "#b42d2d",
+        "coloring_window": "#972626",
+        "coloring_container": "#7f2020",
+        "vars": {
+            "--tk-deepest": "#721d1d",
+            "--tk-container-solid": "#7f2020",
+            "--tk-dark": "#872222",
+            "--tk-container-top": "#932525",
+            "--tk-window-solid": "#972626",
+            "--tk-header-bot": "#8f2424",
+            "--tk-header-mid": "#ab2b2b",
+            "--tk-header-solid": "#b42d2d",
+            "--tk-window-top": "#a72a2a",
+            "--tk-modal-head-bot": "#ab2b2b",
+            "--tk-modal-head-top": "#c83232",
+            "--tk-base": "#c83232",
+            "--tk-bright": "#ce2c2c",
+            "--tk-header-top": "#c83232",
+            "--tk-active-hover-top": "#cf3f3f",
+            "--tk-active-hover-bot": "#b82e2e",
+            "--tk-active-hover-border": "#932525",
+            "--tk-scrollbar-thumb": "#a54545",
+            "--tk-border": "#b44b4b",
+            "--tk-border-soft": "#d8a2a2",
+            "--tk-border-subtle": "#dfb4b4",
+            "--tk-border-dashed": "#e5c2c2",
+            "--tk-border-row": "#edd4d4",
+            "--tk-surface-top": "#ffffff",
+            "--tk-surface-bot": "#f9f1f1",
+            "--tk-surface-alt": "#faf4f4",
+            "--tk-surface-overlay": "#faf3f3",
+            "--tk-head-top": "#f4e6e6",
+            "--tk-head-bot": "#ebd1d1",
+            "--tk-ach-label": "#ecd5d5",
+            "--tk-btn-bot": "#faf4f4",
+            "--tk-btn-hover": "#eed8d8",
+            "--tk-btn-active-top": "#eed8d8",
+            "--tk-btn-active-bot": "#f7eded",
+            "--tk-hover-bg": "#f7eded",
+            "--tk-checked-bg": "#efdcdc",
+            "--tk-select-bg": "#faf4f4",
+            "--tk-select-bot": "#f4e6e6",
+            "--tk-select-hover-bot": "#eed8d8",
+            "--tk-select-opt-hover": "#e7caca",
+            "--tk-input-focus-bg": "#fcf8f8",
+            "--tk-saved-item-bg": "#f6eaea",
+            "--tk-ink": "#330f0f",
+            "--tk-ink-strong": "#411010",
+            "--tk-ink-btn": "#390e0e",
+            "--tk-ink-checked": "#310c0c",
+            "--tk-ink-muted": "#7a3333",
+            "--tk-tooltip-link": "#721d1d",
+            "--tk-ink-light": "#f3d8d8",
+            "--tk-ink-light-dim": "#e2b1b1",
+            "--tk-ink-light-bright": "#f6e4e4",
+            "--tk-witty-quote": "#f4dcdc",
+            "--tk-link-hover-dark": "#f1bcbc",
+            "--tk-tooltip-bg": "#2f0e0e",
+            "--tk-tooltip-fg": "#faf4f4",
+            "--tk-tooltip-border": "#d84646",
+            "--tk-map-tooltip-underline": "#e68989",
+            "--tk-glass-bg": "rgba(41, 10, 10, 0.92)",
+            "--tk-glass-footer": "rgba(53, 13, 13, 0.72)",
+            "--tk-glass-track": "rgba(41, 10, 10, 0.6)",
+            "--tk-ref-box-bg": "rgba(45, 11, 11, 0.5)",
+            "--tk-card-border-alpha": "rgba(122, 31, 31, 0.32)",
+            "--tk-focus-ring": "rgba(168, 36, 36, 0.24)",
+            "--tk-btn-hover-shadow": "rgba(90, 22, 22, 0.24)",
+            "--tk-btn-active-shadow": "rgba(90, 22, 22, 0.18)",
+            "--tk-select-shadow": "rgba(90, 22, 22, 0.14)",
+            "--tk-desc-inset": "rgba(82, 20, 20, 0.06)",
+            "--tk-credits-underline": "rgba(243, 216, 216, 0.45)",
+            "--tk-select-arrow": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23621818' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+            "--tk-select-arrow-hover": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23451111' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+            "--tk-tv-bg-top": "rgba(41, 10, 10, 0.96)",
+            "--tk-tv-bg-bot": "rgba(29, 7, 7, 0.98)",
+            "--tk-tv-border": "rgba(223, 104, 104, 0.36)",
+            "--tk-tv-head-1": "#521414",
+            "--tk-tv-head-2": "#390e0e",
+            "--tk-tv-head-3": "#290a0a",
+            "--tk-tv-text": "#faf4f4",
+            "--tk-tv-meta": "#ebc6c6",
+            "--tk-tv-sub": "#d79999",
+            "--tk-tv-avatar-bg": "#310c0c",
+            "--tk-tv-ticker-bg": "rgba(24, 6, 6, 0.74)",
+            "--tk-tv-ticker-fg": "#eac2c2",
+            "--tk-mp-bg-top": "rgba(49, 12, 12, 0.96)",
+            "--tk-mp-bg-bot": "rgba(33, 8, 8, 0.98)",
+            "--tk-mp-top-1": "rgba(98, 24, 24, 0.55)",
+            "--tk-mp-top-2": "rgba(65, 16, 16, 0.35)",
+            "--tk-mp-badge-bg": "rgba(29, 7, 7, 0.55)",
+            "--tk-mp-badge-border": "rgba(223, 104, 104, 0.3)",
+            "--tk-mp-badge-fg": "#e3abab",
+            "--tk-mp-eq": "#e06c6c",
+            "--tk-mp-sep": "rgba(227, 171, 171, 0.5)",
+            "--tk-mp-artist": "#dfa4a4",
+            "--tk-mp-btn-fg": "#edc9c9",
+            "--tk-mp-btn-hover-border": "rgba(228, 129, 129, 0.28)",
+            "--tk-mp-btn-focus-border": "#e68989",
+            "--tk-mp-btn-focus-ring": "rgba(230, 137, 137, 0.3)",
+            "--tk-mp-btn-active-bg": "rgba(131, 33, 33, 0.48)",
+            "--tk-mp-btn-active-border": "rgba(224, 108, 108, 0.55)",
+            "--tk-mp-play-top": "#c83232",
+            "--tk-mp-play-bot": "#ab2b2b",
+            "--tk-mp-play-border": "rgba(233, 150, 150, 0.52)",
+            "--tk-mp-play-hover-top": "#cf3f3f",
+            "--tk-mp-play-hover-bot": "#b82e2e",
+            "--tk-mp-play-hover-border": "rgba(242, 192, 192, 0.78)",
+            "--tk-mp-time": "#dea0a0",
+            "--tk-mp-buf": "rgba(232, 146, 146, 0.26)",
+            "--tk-mp-fill": "#db5757",
+            "--tk-mp-thumb-bg": "#f7eded"
+        },
+        "modBoxTheme": {
+            "header_color": "#b42d2d",
+            "header_text_color": "#ffffff",
+            "description_text_color": "#330f0f",
+            "description_background_color": "#f9f1f1",
+            "main_color": "#972626",
+            "secondary_color": "#c83232",
+            "secondary_hover_color": "#cf3f3f",
+            "ui_text_color": "#ffffff",
+            "image_border": "2px solid #c83232",
+            "scrollbar_color": "#b44b4b #872222",
+            "scrollbar_width": "thin"
+        },
+        "header_image_url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Header-Moheiji.jpeg"
+    },
+    "default": {
+        "color_hex": "#006464",
+        "coloring_title": "#005959",
+        "coloring_window": "#004d4d",
+        "coloring_container": "#003838",
+        "vars": {
+            "--tk-deepest": "#052929",
+            "--tk-container-solid": "#063737",
+            "--tk-dark": "#063737",
+            "--tk-container-top": "#084545",
+            "--tk-window-solid": "#084545",
+            "--tk-header-bot": "#074040",
+            "--tk-header-mid": "#095353",
+            "--tk-header-solid": "#0a5c5c",
+            "--tk-window-top": "#0a5757",
+            "--tk-modal-head-bot": "#095353",
+            "--tk-modal-head-top": "#0a5a5a",
+            "--tk-base": "#006464",
+            "--tk-bright": "#11c5c5",
+            "--tk-header-top": "#0a5a5a",
+            "--tk-active-hover-top": "#0c6c6c",
+            "--tk-active-hover-bot": "#0b6060",
+            "--tk-active-hover-border": "#084545",
+            "--tk-scrollbar-thumb": "#3daeae",
+            "--tk-border": "#42bdbd",
+            "--tk-border-soft": "#9ddddd",
+            "--tk-border-subtle": "#b0e3e3",
+            "--tk-border-dashed": "#bfe8e8",
+            "--tk-border-row": "#d2efef",
+            "--tk-surface-top": "#ffffff",
+            "--tk-surface-bot": "#effafa",
+            "--tk-surface-alt": "#f3fbfb",
+            "--tk-surface-overlay": "#f1fbfb",
+            "--tk-head-top": "#e4f7f7",
+            "--tk-head-bot": "#ccf0f0",
+            "--tk-ach-label": "#d0f1f1",
+            "--tk-btn-bot": "#f3fbfb",
+            "--tk-btn-hover": "#d4f2f2",
+            "--tk-btn-active-top": "#d4f2f2",
+            "--tk-btn-active-bot": "#ebf9f9",
+            "--tk-hover-bg": "#ebf9f9",
+            "--tk-checked-bg": "#d8f3f3",
+            "--tk-select-bg": "#f3fbfb",
+            "--tk-select-bot": "#e4f7f7",
+            "--tk-select-hover-bot": "#d4f2f2",
+            "--tk-select-opt-hover": "#c4eded",
+            "--tk-input-focus-bg": "#f7fdfd",
+            "--tk-saved-item-bg": "#e7f8f8",
+            "--tk-ink": "#0f3333",
+            "--tk-ink-strong": "#084949",
+            "--tk-ink-btn": "#074040",
+            "--tk-ink-checked": "#063737",
+            "--tk-ink-muted": "#2d8080",
+            "--tk-tooltip-link": "#0e8181",
+            "--tk-ink-light": "#d4f7f7",
+            "--tk-ink-light-dim": "#a8ebeb",
+            "--tk-ink-light-bright": "#e1f9f9",
+            "--tk-witty-quote": "#d8f8f8",
+            "--tk-link-hover-dark": "#b4f8f8",
+            "--tk-tooltip-bg": "#083535",
+            "--tk-tooltip-fg": "#f3fbfb",
+            "--tk-tooltip-border": "#31eded",
+            "--tk-map-tooltip-underline": "#7cf4f4",
+            "--tk-glass-bg": "rgba(5, 46, 46, 0.92)",
+            "--tk-glass-footer": "rgba(7, 60, 60, 0.72)",
+            "--tk-glass-track": "rgba(5, 46, 46, 0.6)",
+            "--tk-ref-box-bg": "rgba(6, 50, 50, 0.5)",
+            "--tk-card-border-alpha": "rgba(15, 138, 138, 0.32)",
+            "--tk-focus-ring": "rgba(16, 188, 188, 0.24)",
+            "--tk-btn-hover-shadow": "rgba(11, 101, 101, 0.24)",
+            "--tk-btn-active-shadow": "rgba(11, 101, 101, 0.18)",
+            "--tk-select-shadow": "rgba(11, 101, 101, 0.14)",
+            "--tk-desc-inset": "rgba(10, 92, 92, 0.06)",
+            "--tk-credits-underline": "rgba(212, 247, 247, 0.45)",
+            "--tk-select-arrow": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%230c6e6e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+            "--tk-select-arrow-hover": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23094e4e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")",
+            "--tk-tv-bg-top": "rgba(5, 46, 46, 0.96)",
+            "--tk-tv-bg-bot": "rgba(4, 32, 32, 0.98)",
+            "--tk-tv-border": "rgba(86, 240, 240, 0.36)",
+            "--tk-tv-head-1": "#0a5c5c",
+            "--tk-tv-head-2": "#074040",
+            "--tk-tv-head-3": "#052e2e",
+            "--tk-tv-text": "#f3fbfb",
+            "--tk-tv-meta": "#c0f1f1",
+            "--tk-tv-sub": "#8de2e2",
+            "--tk-tv-avatar-bg": "#063737",
+            "--tk-tv-ticker-bg": "rgba(3, 28, 28, 0.74)",
+            "--tk-tv-ticker-fg": "#bcf0f0",
+            "--tk-mp-bg-top": "rgba(6, 55, 55, 0.96)",
+            "--tk-mp-bg-bot": "rgba(4, 37, 37, 0.98)",
+            "--tk-mp-top-1": "rgba(12, 110, 110, 0.55)",
+            "--tk-mp-top-2": "rgba(8, 73, 73, 0.35)",
+            "--tk-mp-badge-bg": "rgba(4, 32, 32, 0.55)",
+            "--tk-mp-badge-border": "rgba(86, 240, 240, 0.3)",
+            "--tk-mp-badge-fg": "#a2ecec",
+            "--tk-mp-eq": "#5bf1f1",
+            "--tk-mp-sep": "rgba(162, 236, 236, 0.5)",
+            "--tk-mp-artist": "#9be9e9",
+            "--tk-mp-btn-fg": "#c4f3f3",
+            "--tk-mp-btn-hover-border": "rgba(114, 243, 243, 0.28)",
+            "--tk-mp-btn-focus-border": "#7cf4f4",
+            "--tk-mp-btn-focus-ring": "rgba(124, 244, 244, 0.3)",
+            "--tk-mp-btn-active-bg": "rgba(16, 147, 147, 0.48)",
+            "--tk-mp-btn-active-border": "rgba(91, 241, 241, 0.55)",
+            "--tk-mp-play-top": "#0a5a5a",
+            "--tk-mp-play-bot": "#095353",
+            "--tk-mp-play-border": "rgba(138, 245, 245, 0.52)",
+            "--tk-mp-play-hover-top": "#0c6c6c",
+            "--tk-mp-play-hover-bot": "#0b6060",
+            "--tk-mp-play-hover-border": "rgba(185, 249, 249, 0.78)",
+            "--tk-mp-time": "#96e8e8",
+            "--tk-mp-buf": "rgba(133, 244, 244, 0.26)",
+            "--tk-mp-fill": "#43efef",
+            "--tk-mp-thumb-bg": "#ebf9f9"
+        },
+        "modBoxTheme": {
+            "header_color": "#005959",
+            "header_text_color": "#ffffff",
+            "description_text_color": "#0f3333",
+            "description_background_color": "#effafa",
+            "main_color": "#004d4d",
+            "secondary_color": "#006464",
+            "secondary_hover_color": "#0c6c6c",
+            "ui_text_color": "#ffffff",
+            "image_border": "2px solid #006464",
+            "scrollbar_color": "#42bdbd #063737",
+            "scrollbar_width": "thin"
+        },
+        "header_image_url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Header.jpeg"
+    }
+};
+
 const TAKAFUJI_STATE_SHAPES = {
     "Y1": "M334,290Q334,286 338,286L444,286Q448,286 448,282L448,258Q448,254 452,254L622,254Q626,254 626,258L626,334Q626,338 622,338L338,338Q334,338 334,334Z",
     "Y2": "M220,354Q220,350 224,350L508,350Q512,350 512,354L512,430Q512,434 508,434L440,434Q436,434 436,438L436,462Q436,466 432,466L300,466Q296,466 296,462L296,438Q296,434 292,434L224,434Q220,434 220,430Z",
@@ -12546,8 +13069,14 @@ const TAKAFUJI_ELECTION_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Mu
 const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/22.mp3";
 
 (function initTakafujiUI() {
-    if (typeof TAKAFUJI_THEME !== "undefined" && TAKAFUJI_THEME) {
-        if (typeof document !== "undefined" && document.head && TAKAFUJI_THEME.vars) {
+    let takafujiActiveThemeKey = null;
+
+    function applyTakafujiTheme(theme, key) {
+        if (!theme)                                 return;
+        if (key && takafujiActiveThemeKey === key)  return;
+        if (key)                                    takafujiActiveThemeKey = key;
+
+        if (typeof document !== "undefined" && document.head && theme.vars) {
             let tst = document.getElementById("takafuji_theme_css");
 
             if (!tst) {
@@ -12557,46 +13086,70 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://file.garden/agPr6wzKlhVH5W33/TCT/Musi
                 document.head.appendChild(tst);
             }
 
-            const decls     = Object.keys(TAKAFUJI_THEME.vars).map(function (k) {return "    " + k + ": " + TAKAFUJI_THEME.vars[k] + ";"}).join("\n");
+            const decls     = Object.keys(theme.vars).map(function (k) {return "    " + k + ": " + theme.vars[k] + ";"}).join("\n");
             tst.textContent = ":root {\n" + decls + "\n}";
         }
 
         try {if (typeof nct_stuff !== "undefined" && nct_stuff && nct_stuff.themes && nct_stuff.themes[nct_stuff.selectedTheme]) {
-            nct_stuff.themes[nct_stuff.selectedTheme].coloring_title        = TAKAFUJI_THEME.coloring_title;
-            nct_stuff.themes[nct_stuff.selectedTheme].coloring_window       = TAKAFUJI_THEME.coloring_window;
-            nct_stuff.themes[nct_stuff.selectedTheme].coloring_container    = TAKAFUJI_THEME.coloring_container;
-            if (TAKAFUJI_THEME.header_image_url) nct_stuff.themes[nct_stuff.selectedTheme].banner = TAKAFUJI_THEME.header_image_url;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_title        = theme.coloring_title;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_window       = theme.coloring_window;
+            nct_stuff.themes[nct_stuff.selectedTheme].coloring_container    = theme.coloring_container;
+
+            if (theme.header_image_url) nct_stuff.themes[nct_stuff.selectedTheme].banner = theme.header_image_url;
         }} catch (e) {}
 
-        try {if (typeof jet_data !== "undefined" && jet_data && TAKAFUJI_THEME.header_image_url) {
-            jet_data.bannerImageUrl = TAKAFUJI_THEME.header_image_url;
-        }} catch (e) {}
-
-        try {if (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && TAKAFUJI_THEME.modBoxTheme) {
-            campaignTrail_temp.modBoxTheme = Object.assign({}, campaignTrail_temp.modBoxTheme || {}, TAKAFUJI_THEME.modBoxTheme);
-        }} catch (e) {}
+        try {if (typeof jet_data            !== "undefined" && jet_data             && theme.header_image_url)  {jet_data.bannerImageUrl        = theme.header_image_url}}                                                      catch (e) {}
+        try {if (typeof campaignTrail_temp  !== "undefined" && campaignTrail_temp   && theme.modBoxTheme)       {campaignTrail_temp.modBoxTheme = Object.assign({}, campaignTrail_temp.modBoxTheme || {}, theme.modBoxTheme)}}  catch (e) {}
 
         if (typeof document !== "undefined") {
             const gameHeaderEl = document.getElementsByClassName("game_header")[0];
-            if (gameHeaderEl) gameHeaderEl.style.backgroundColor = TAKAFUJI_THEME.coloring_title;
+            if (gameHeaderEl) gameHeaderEl.style.backgroundColor = theme.coloring_title;
 
             const gameWindowEl = document.getElementById("game_window");
-            if (gameWindowEl) gameWindowEl.style.backgroundColor = TAKAFUJI_THEME.coloring_window;
+            if (gameWindowEl) gameWindowEl.style.backgroundColor = theme.coloring_window;
 
             const containerEl = document.querySelector(".container");
-            if (containerEl) containerEl.style.backgroundColor = TAKAFUJI_THEME.coloring_container;
+            if (containerEl) containerEl.style.backgroundColor = theme.coloring_container;
 
             const themeMeta = document.querySelector('meta[name="theme-color"]');
-            if (themeMeta) themeMeta.setAttribute("content", TAKAFUJI_THEME.coloring_window);
+            if (themeMeta) themeMeta.setAttribute("content", theme.coloring_window);
 
             const headerEl = document.getElementById("header");
 
-            if (headerEl && TAKAFUJI_THEME.header_image_url) {
-                headerEl.src            = TAKAFUJI_THEME.header_image_url;
+            if (headerEl && theme.header_image_url) {
+                headerEl.src            = theme.header_image_url;
                 headerEl.style.display  = "block";
             }
         }
     }
+
+    function resolveWinnerThemeKey(overall_results) {
+        const arr = (Array.isArray(overall_results) && overall_results.length)
+            ? overall_results
+            : ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.final_overall_results) && campaignTrail_temp.final_overall_results.length)
+                ? campaignTrail_temp.final_overall_results
+                : ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.takafujiLastOverallResults)) ? campaignTrail_temp.takafujiLastOverallResults : []));
+
+        if (!arr.length) return "default";
+
+        const sorted    = arr.slice().sort(function (a, b) {return (Number(b.popular_votes) || 0) - (Number(a.popular_votes) || 0)});
+        const winId     = sorted[0] ? String(Number(sorted[0].candidate)) : "";
+
+        if (winId === "1001" || winId === "1002" || winId === "1003") return winId;
+        return "default";
+    }
+
+    function applyWinnerEndingTheme(overall_results) {
+        if (typeof TAKAFUJI_ENDING_THEMES === "undefined" || !TAKAFUJI_ENDING_THEMES) return;
+
+        const key   = resolveWinnerThemeKey(overall_results);
+        const theme = TAKAFUJI_ENDING_THEMES[key] || TAKAFUJI_ENDING_THEMES["default"];
+
+        applyTakafujiTheme(theme, "ending:" + key);
+    }
+
+    if (typeof window           !== "undefined")                    window.takafujiApplyWinnerTheme = applyWinnerEndingTheme;
+    if (typeof TAKAFUJI_THEME   !== "undefined" && TAKAFUJI_THEME)  applyTakafujiTheme(TAKAFUJI_THEME, "campaign");
 
     if (typeof document !== "undefined" && document.head && !document.getElementById("takafuji_ui_css")) {
         const st    = document.createElement("style");
@@ -18988,6 +19541,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         syncMusicPlayerMode = function () {
             const nextMode = isElectionNightReveal() ? "election" : (isEndingScreen() ? "ending" : "normal");
+
+            if      (nextMode === "ending")                                                                                                                 applyWinnerEndingTheme  ();
+            else if (takafujiActiveThemeKey && takafujiActiveThemeKey.indexOf("ending:") === 0 && typeof TAKAFUJI_THEME !== "undefined" && TAKAFUJI_THEME)  applyTakafujiTheme      (TAKAFUJI_THEME, "campaign");
+
             if (nextMode === currentMode) return;
 
             const prevMode  = currentMode;
@@ -19797,6 +20354,7 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
 }
 
 endingPicker = function (out, totv, aa, quickstats) {
+    campaignTrail_temp.takafujiLastOverallResults = aa;
     const code      = resolveSatsukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XS"];
     const html      = formatSatsukiEndingHtml(code);
@@ -19847,6 +20405,7 @@ if (typeof window !== "undefined") {
         unlockSatsukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
         if (frd.textContent.trim().length < 20) frd.innerHTML = formatSatsukiEndingHtml(code);
+        if (typeof window.takafujiApplyWinnerTheme === "function") window.takafujiApplyWinnerTheme(campaignTrail_temp.final_overall_results || []);
         frd.dataset.takafujiEndingDone = "1";
     };
 }
