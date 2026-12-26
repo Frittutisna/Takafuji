@@ -2894,7 +2894,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1019,
         "fields": {
             "priority": 18,
-            "description": "Against all odds, you made the Runoff alongside Satsuki and Moheiji! Better yet, you're the only Independent left standing. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. Before the celebration can truly begin, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?",
+            "description": "Against all odds, you made the Runoff alongside Satsuki and Moheiji! Better yet, you're the only Independent left standing—Shirakawa Ayame narrowly missed the 10% cut. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. Before the celebration can truly begin, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?",
             "likelihood": 1.0
         }
     },
@@ -4404,7 +4404,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10021,
             "candidate": 1001,
-            "answer_feedback": "Images of Isara's daily struggles flash through your mind. Putting FinAid front and center will resonate deeply with overlooked students, though your clubmates worry it pulls focus away from saving the club. Before anyone can debate the risk, a firm knock at the door silences the room"
+            "answer_feedback": "Images of that timid FinAid girl in the hallway flash through your mind. Putting FinAid front and center will resonate deeply with overlooked students, though your clubmates worry it pulls focus away from saving the club. Before anyone can debate the risk, a firm knock at the door silences the room"
         }
     },
     {
@@ -4656,7 +4656,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10049,
             "candidate": 1001,
-            "answer_feedback": "Adrenaline kicks in and you find your rhythm. You speak plainly from the heart about what Takafuji means to ordinary students, landing a couple of well-timed jokes about Treasury spreadsheets and laying out your case with genuine warmth. A flash poll shows you had the strongest reception of the afternoon, helped in part by Satsuki's stiff glance at the hall clock, giving your polling a major surge"
+            "answer_feedback": "Adrenaline kicks in and you find your rhythm. You speak plainly from the heart about what Takafuji means to ordinary students, landing a couple of well-timed jokes about Treasury spreadsheets and laying out your case with genuine warmth. A flash poll shows you had the strongest reception of the afternoon, contrasting sharply with Satsuki's brisk, clinical delivery, giving your polling a major surge"
         }
     },
     {
@@ -7792,7 +7792,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Images of Isara's daily struggles flash through your mind. Putting FinAid front and center will resonate deeply with overlooked students, though your clubmates worry it pulls focus away from saving the club. Before anyone can debate the risk, a firm knock at the door silences the room"
+                        "feedback": "Images of that timid FinAid girl in the hallway flash through your mind. Putting FinAid front and center will resonate deeply with overlooked students, though your clubmates worry it pulls focus away from saving the club. Before anyone can debate the risk, a firm knock at the door silences the room"
                     }
                 ]
             }
@@ -9240,7 +9240,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Adrenaline kicks in and you find your rhythm. You speak plainly from the heart about what Takafuji means to ordinary students, landing a couple of well-timed jokes about Treasury spreadsheets and laying out your case with genuine warmth. A flash poll shows you had the strongest reception of the afternoon, helped in part by Satsuki's stiff glance at the hall clock, giving your polling a major surge"
+                        "feedback": "Adrenaline kicks in and you find your rhythm. You speak plainly from the heart about what Takafuji means to ordinary students, landing a couple of well-timed jokes about Treasury spreadsheets and laying out your case with genuine warmth. A flash poll shows you had the strongest reception of the afternoon, contrasting sharply with Satsuki's brisk, clinical delivery, giving your polling a major surge"
                     },
                     {
                         "cond": "[Poise 0..2]",
@@ -9564,8 +9564,8 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Against all odds, you made the Runoff alongside Satsuki and Moheiji! Better yet, you're the only Independent left standing. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. Before the celebration can truly begin, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?",
-        "prompt_two_ind": "Against all odds, you made the Runoff alongside Satsuki and Moheiji! But as the initial wave of joy hits the room, a heavy cloud settles over the CRC. Against all odds, a second Independent candidate has also cleared the 10% cut. The bittersweet victory leaves the room in a quiet, uneasy hush. Before anyone can even process the tactical headache ahead, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?"
+        "prompt": "Against all odds, you made the Runoff alongside Satsuki and Moheiji! Better yet, you're the only Independent left standing—Shirakawa Ayame narrowly missed the 10% cut. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. Before the celebration can truly begin, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?",
+        "prompt_two_ind": "Against all odds, you made the Runoff alongside Satsuki and Moheiji! But as the initial wave of joy hits the room, a heavy cloud settles over the CRC. Against all odds, a second Independent candidate, Shirakawa Ayame, has also cleared the 10% cut. The bittersweet victory leaves the room in a quiet, uneasy hush. Before anyone can even process the tactical headache ahead, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?"
     },
     "Q18C": {
         "id": "Q18C",
@@ -9629,7 +9629,7 @@ const takafujiBank = {
             }
         ],
         "prompt": "Against all odds, you made the Runoff alongside Satsuki and Moheiji! Better yet, you're the only Independent left standing. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. As the others try to take in the momentous night, Chisato drops a Runoff task list on the exhausted team. How do you run the night?",
-        "prompt_two_ind": "Against all odds, you made the Runoff alongside Satsuki and Moheiji! But as the initial wave of joy hits the room, a heavy cloud settles over the CRC. Against all odds, a second Independent candidate has also cleared the 10% cut. The bittersweet victory leaves the room in a quiet, uneasy hush. Before anyone can even process the tactical headache ahead, Chisato drops a Runoff task list on the exhausted team. How do you run the night?"
+        "prompt_two_ind": "Against all odds, you made the Runoff alongside Satsuki and Moheiji! But as the initial wave of joy hits the room, a heavy cloud settles over the CRC. Against all odds, a second Independent candidate, Shirakawa Ayame, has also cleared the 10% cut. The bittersweet victory leaves the room in a quiet, uneasy hush. Before anyone can even process the tactical headache ahead, Chisato drops a Runoff task list on the exhausted team. How do you run the night?"
     },
     "Q19A": {
         "id": "Q19A",
@@ -12503,7 +12503,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You step into the press scrum without a buffer. Sensing an opening, Asougi reporters fire rapid-fire questions about the exact funding details of your FinAid proposal. Tired from the stage, you stumble over a figure and snap back irritably on camera, handing them a rough clip for the morning broadcast that hurts your polling"
+                        "feedback": "You step into the press scrum without a buffer. Sensing an opening, Asougi reporters fire rapid-fire questions about the exact budget math behind your campaign promises. Tired from the stage, you stumble over a figure and snap back irritably on camera, handing them a rough clip for the morning broadcast that hurts your polling"
                     }
                 ]
             }
@@ -13152,7 +13152,7 @@ const takafujiBank = {
                                 "val": 0
                             }
                         ],
-                        "feedback": "Moheiji's cheerful grin freezes for half a second before he lets out an exaggerated, theatrical sigh—\"Shame, kid, I really liked you.\" He keeps his voice light, yet within hours General Affairs pulls every single perk: your posters come down, your permits vanish, and your remaining support evaporates. Standing up to him dents Moheiji's numbers, though it leaves your budget at zero and your battered team scrambling 24 hours before the vote"
+                        "feedback": "Moheiji's cheerful grin freezes for half a second before he lets out an exaggerated, theatrical sigh—\"Shame, kid, I really liked you.\" He keeps his voice light, yet within hours General Affairs pulls every single perk: your posters come down, your permits vanish, and your remaining support evaporates. Standing up to him dents Moheiji's numbers, though it zeroes your budget and leaves you alone 24 hours before the vote"
                     }
                 ]
             }
@@ -14299,15 +14299,15 @@ const takafujiEndings = {
     },
     "PB": {
         "title": "Steady Operating State",
-        "html": "<h3>PB: Steady Operating State</h3><p>The broadcast screen settles into its final tally, and the tiny gap separating you from the 10% cutoff stays stubbornly fixed. It's the kind of loss that stings precisely because it was so close. You had real momentum, hardworking friends, and a sensible middle ground that almost broke through. Yet when the last precinct reported, the Primary math came up just short.</p><p>Looking back, the balancing act was simply a little too cautious. Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.</p><p>Chisato lets out a long, tired breath and starts neatly stacking the unused flyers on the table. Mifuyu closes her spotless accounting binder and sets her red pen aside. There are no angry outbursts in the CRC room, just honest exhaustion. Everyone gave it their best shot, pulling late nights, baking roll cakes, and working the courtyard in rough weather. You gave two major campus machines a real scare, even if you came up a few votes shy.</p><p>What comes next settles in with a quiet ache. Without a Runoff spot to challenge Satsuki's platform, the Club Reform Plan moves forward unopposed, leaving the CRC's future uncertain. You did everything you could with the hand you had, yet the campus wasn't quite ready to break the lock this year.</p><p>The campaign ends quietly, not in scandal, just in the bittersweet hush of a cutoff you barely missed. On television, the anchors are already breaking down the head-to-head race between Satsuki and Moheiji. Looking around at the tired, fond faces of your friends, you realize that while the election is over, the bond that carried you here is still completely intact.</p>"
+        "html": "<h3>PB: Steady Operating State</h3><p>The broadcast screen settles into its final tally, and the tiny gap separating you from the 10% cutoff stays stubbornly fixed. It's the kind of loss that stings precisely because it was so close. You had real momentum, hardworking friends, and a sensible middle ground that almost broke through. Yet when the last precinct reported, the Primary math came up just short.</p><p>Looking back, the balancing act was simply a little too cautious. Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.</p><p>Chisato lets out a long, tired breath and starts neatly stacking the unused flyers on the table. Mifuyu closes her spotless accounting binder and sets her red pen aside. There are no angry outbursts in the CRC room, just honest exhaustion. Everyone gave it their best shot, pulling late nights, printing flyers, and working the courtyard in rough weather. You gave two major campus machines a real scare, even if you came up a few votes shy.</p><p>What comes next settles in with a quiet ache. Without a Runoff spot to challenge Satsuki's platform, the Club Reform Plan moves forward unopposed, leaving the CRC's future uncertain. You did everything you could with the hand you had, yet the campus wasn't quite ready to break the lock this year.</p><p>The campaign ends quietly, not in scandal, just in the bittersweet hush of a cutoff you barely missed. On television, the anchors are already breaking down the head-to-head race between Satsuki and Moheiji. Looking around at the tired, fond faces of your friends, you realize that while the election is over, the bond that carried you here is still completely intact.</p>"
     },
     "PD": {
         "title": "Faint Echo",
-        "html": "<h3>PD: Faint Echo</h3><p>The broadcast screen settles into its final tally, and the tiny gap separating you from the 10% cutoff stays stubbornly fixed. It's the kind of loss that stings precisely because it was so close. You had real momentum, hardworking friends, and a sensible middle ground that almost broke through. Yet when the last precinct reported, the Primary math came up just short.</p><p>Looking back, the balancing act was simply a little too cautious. Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.</p><p>Chisato lets out a long, tired breath and starts neatly stacking the unused flyers on the table. Mifuyu closes her spotless accounting binder and sets her red pen aside. There are no angry outbursts in the CRC room, just honest exhaustion. Everyone gave it their best shot, pulling late nights, baking roll cakes, and working the courtyard in rough weather. You gave two major campus machines a real scare, even if you came up a few votes shy.</p><p>Still, gazing out the window at the quiet campus quad, a faint unease lingers beneath the disappointment. Ever since you turned around in that hallway and caught sight of Michiru, you've sensed that there's more going on behind Takafuji's student council than club budgets and campaign flyers. You missed the Primary cutoff, and the broadcast has already moved on to Satsuki and Moheiji, yet you can't quite shake the feeling that you only caught a brief glimpse of the gears turning behind the scenes.</p><p>The campaign ends quietly, in the bittersweet hush of a threshold you barely missed. Looking around at the tired, supportive faces of your friends, you take comfort in the bond you built together, even as you quietly wonder what Mouri and Security will do next.</p>"
+        "html": "<h3>PD: Faint Echo</h3><p>The broadcast screen settles into its final tally, and the tiny gap separating you from the 10% cutoff stays stubbornly fixed. It's the kind of loss that stings precisely because it was so close. You had real momentum, hardworking friends, and a sensible middle ground that almost broke through. Yet when the last precinct reported, the Primary math came up just short.</p><p>Looking back, the balancing act was simply a little too cautious. Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.</p><p>Chisato lets out a long, tired breath and starts neatly stacking the unused flyers on the table. Mifuyu closes her spotless accounting binder and sets her red pen aside. There are no angry outbursts in the CRC room, just honest exhaustion. Everyone gave it their best shot, pulling late nights, printing flyers, and working the courtyard in rough weather. You gave two major campus machines a real scare, even if you came up a few votes shy.</p><p>Still, gazing out the window at the quiet campus quad, a faint unease lingers beneath the disappointment. Ever since you turned around in that hallway and caught sight of Michiru, you've sensed that there's more going on behind Takafuji's student council than club budgets and campaign flyers. You missed the Primary cutoff, and the broadcast has already moved on to Satsuki and Moheiji, yet you can't quite shake the feeling that you only caught a brief glimpse of the gears turning behind the scenes.</p><p>The campaign ends quietly, in the bittersweet hush of a threshold you barely missed. Looking around at the tired, supportive faces of your friends, you take comfort in the bond you built together, even as you quietly wonder what Mouri and Security will do next.</p>"
     },
     "PC": {
         "title": "Unbowed and Unbroken",
-        "html": "<h3>PC: Unbowed and Unbroken</h3><p>The final tally drops onto the screen, and a quiet, gentle stillness settles over the cramped CRC room. You didn't clear the 10% threshold—a result everyone in the room, deep down, knew was the likeliest outcome the moment you politely turned Mouri down. Watching the ticker stop doesn't feel like a shock so much as the weight of the odds catching up.</p><p>Running a true Independent campaign with no departmental backing, no big budget, and no organized machine was an uphill battle from day one. You were a small snack club taking on two entrenched campus departments with hand-painted banners, courtyard speeches, and homemade roll cakes. Getting as far as you did on sheer grit was already something to be proud of.</p><p>Looking around at your clubmates gathered around the TV, there's no bitterness or finger-pointing. Chisato gives you a tired, proud smile and squeezes your shoulder warmly. Mifuyu quietly shuts her laptop, cutting off the broadcast chatter before the anchors can start talking down to the fringe candidates. Non-chan takes a cheerful bite of leftover Oojima Rolls and gives you an approving nod. The mood isn't a funeral—it's the quiet satisfaction of a team that went down swinging.</p><p>You stood on your own two feet, spoke without anyone's script, and made the campus spend two weeks talking about student clubs, FinAid fairness, and ordinary student life. You didn't make the Runoff, and you couldn't stop Satsuki's spreadsheets on your own, yet you proved regular students can still raise their voices without selling out.</p><p>As you help Chisato pack up the leftover flyers, a genuine sense of relief washes over you. The election is over, yet your friendships are intact and the CRC is still standing for now, and you finished the race completely on your own terms.</p>"
+        "html": "<h3>PC: Unbowed and Unbroken</h3><p>The final tally drops onto the screen, and a quiet, gentle stillness settles over the cramped CRC room. You didn't clear the 10% threshold—a result everyone in the room, deep down, knew was the likeliest outcome the moment you politely turned Mouri down. Watching the ticker stop doesn't feel like a shock so much as the weight of the odds catching up.</p><p>Running a true Independent campaign with no departmental backing, no big budget, and no organized machine was an uphill battle from day one. You were a small snack club taking on two entrenched campus departments with handmade flyers, courtyard speeches, and sheer grit. Getting as far as you did on your own was already something to be proud of.</p><p>Looking around at your clubmates gathered around the TV, there's no bitterness or finger-pointing. Chisato gives you a tired, proud smile and squeezes your shoulder warmly. Mifuyu quietly shuts her laptop, cutting off the broadcast chatter before the anchors can start talking down to the fringe candidates. Non-chan takes a cheerful bite of leftover Oojima Rolls and gives you an approving nod. The mood isn't a funeral—it's the quiet satisfaction of a team that went down swinging.</p><p>You stood on your own two feet, spoke without anyone's script, and made the campus spend two weeks talking about student clubs, FinAid fairness, and ordinary student life. You didn't make the Runoff, and you couldn't stop Satsuki's spreadsheets on your own, yet you proved regular students can still raise their voices without selling out.</p><p>As you help Chisato pack up the leftover flyers, a genuine sense of relief washes over you. The election is over, yet your friendships are intact and the CRC is still standing for now, and you finished the race completely on your own terms.</p>"
     },
     "PK": {
         "title": "N21C-03-257",
@@ -14335,7 +14335,7 @@ const takafujiEndings = {
     },
     "S2": {
         "title": "Balanced Books",
-        "html": "<h3>S2: Balanced Books</h3><p>The electronic ticker on the Asougi live broadcast freezes before switching to a bright navy-blue victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI CLAIMS PRESIDENCY IN BROAD-COALITION VICTORY</p><p>Warm, genuine applause sweeps across the Main Hall, not just from honors students and Treasury staff in the front rows, but from moderate club officers, undecided voters, and even pockets of the FinAid section. You entered this race known as the strict, untouchable Head Treasurer; you leave it having shown that fiscal discipline doesn't have to lack empathy.</p><p>Your first weeks in office set a steady, practical tone for Takafuji Academy. Instead of swinging a blunt axe at student clubs, you roll out a transparent audit system with clear probation and recovery steps for struggling groups, paired with merit waivers that keep vulnerable FinAid students from falling into debt. Even Yuuki, stopping by the Student Council hallway to drop off a revised club charter, offers you a wry smile and a nod of real respect. You didn't give up your spreadsheets; you just made room in them for the students behind the numbers. Ami tendered a stiff, formal transfer request back to pure auditing rather than serve a softer cabinet—a parting you accepted without regret.</p><p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced, both for Takafuji, and for your own peace of mind.</p>"
+        "html": "<h3>S2: Balanced Books</h3><p>The electronic ticker on the Asougi live broadcast freezes before switching to a bright navy-blue victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI CLAIMS PRESIDENCY IN BROAD-COALITION VICTORY</p><p>Warm, genuine applause sweeps across the Main Hall, not just from honors students and Treasury staff in the front rows, but from moderate club officers, undecided voters, and even pockets of the FinAid section. You entered this race known as the strict, untouchable Head Treasurer; you leave it having shown that fiscal discipline doesn't have to lack empathy.</p><p>Your first weeks in office set a steady, practical tone for Takafuji Academy. Rather than swinging a blunt axe on day one, you temper the Treasury's blueprint with clear probation and recovery steps for struggling clubs, alongside targeted merit waivers so vulnerable FinAid students aren't buried in debt. Even Yuuki, stopping by the Student Council hallway to drop off a revised club charter, offers you a wry smile and a nod of real respect. You didn't give up your spreadsheets; you just made room in them for the students behind the numbers. Ami tendered a stiff, formal transfer request back to pure auditing rather than serve a softer cabinet—a parting you accepted without regret.</p><p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced, both for Takafuji, and for your own peace of mind.</p>"
     },
     "S3": {
         "title": "Queen of Hearts",
@@ -24266,11 +24266,82 @@ function formatYuukiEndingHtml(code) {
     let html            = end.html;
     const F             = takafujiState.flags || {};
     const chisatoLeft   = takafujiState.Chisato <= -50 && !F["chisatoReconciled"];
+    const sawDReveal    = !!(takafujiState.seenQids && takafujiState.seenQids["Q33-3BCD"]);
 
     if (code === "PD" && F["mouriRejected"]) {
         html = html.replace(
             "Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.",
             "Running without departmental backing while trying to stay clear of Security's quiet shadow left your campaign stretched thin."
+        );
+    }
+
+    if (!F["mouriRejected"]) {
+        if (code === "PC") {
+            html = html.replace(
+                "a result everyone in the room, deep down, knew was the likeliest outcome the moment you politely turned Mouri down.",
+                "a harsh reality check after your brief partnership with Mouri collapsed before Primary Day."
+            );
+
+            html = html.replace(
+                "Running a true Independent campaign with no departmental backing, no big budget, and no organized machine was an uphill battle from day one.",
+                "Finishing the Primary as a true Independent after losing Security's backing left you scrambling on a shoestring budget with no organized machine behind you."
+            );
+        } else if (code === "C1") {
+            html = html.replace(
+                "Against every early projection, on a shoestring budget, and without backing from any of the Big Three,",
+                "Against every early projection, after walking away from Security's backing and finishing the race on a shoestring budget,"
+            );
+        } else if (code === "C2") {
+            html = html.replace(
+                "You ran a completely independent campaign with no departmental backing, no big budget, and no institutional machine, and you pushed the front-runner all the way to the wire.",
+                "After breaking with Security and finishing the race on your own with no big budget and no institutional machine, you still pushed the front-runner all the way to the wire."
+            );
+        } else if (code === "C3") {
+            html = html.replace(
+                "Inside the CRC room, there are no bitter post-mortems, no shady deals to hide, and no compromised principles to explain away.",
+                "Inside the CRC room, there are no bitter post-mortems—you walked away from Security when it mattered and finished the race on your own terms."
+            );
+        }
+    }
+
+    if (code === "D1" && !sawDReveal) {
+        html = html.replace(
+            "You didn't win this race on idealism alone; you won it by digging into the Katagiri-General Affairs mess, trading on sensitive files, and using Security's leverage to undercut your rivals when it counted.",
+            "You won the vote on your own legs, yet ever since you caught Michiru tailing you outside Takos, you could feel Security's quiet machinery humming just beneath the race—even if you never pulled back the curtain to see how deep it ran."
+        );
+
+        html = html.replace(
+            "\"You pulled on the right threads until the whole board tipped your way. But don't kid yourself into thinking you dismantled the game—you just took over the best seat at the table.\"",
+            "\"You noticed the shadow behind your campaign and chose not to pull the thread. Smart—most people don't want to see what keeps this academy running until they're sitting in that chair.\""
+        );
+    }
+
+    if (code === "D2" && !sawDReveal) {
+        html = html.replace(
+            "After what you uncovered about the Katagiri Faction and Security's quiet accounting, sitting in the President's chair would have put you right in the middle of a mess you couldn't easily contain.",
+            "Ever since you caught Michiru tailing you outside Takos, you could feel gears turning behind Security's curtain—and sitting in the President's chair would have dropped you straight into a mess you never fully mapped out."
+        );
+
+        html = html.replace(
+            "\"You keep the Katagiri records and Kana's arrangement out of the papers, and in return, your club's budget and status stay completely off the chopping block.\"",
+            "\"You never went digging into Security's internal business, and in return, your club's budget and status stay completely off the chopping block.\""
+        );
+
+        html = html.replace(
+            "You protected your friends, yet you did it by cutting a silent truce with the very backroom politics you tried to expose—safe for now, as long as everyone keeps their side of the bargain.",
+            "You protected your friends, yet you did it by accepting a quiet truce with the shadows you never chased down—safe for now, as long as nobody starts asking questions."
+        );
+    }
+
+    if (code === "D3" && !sawDReveal) {
+        html = html.replace(
+            "You dug too deep without the backing to protect yourself. By stepping away from the campaign trail to chase down Security's internal cover-up, Michiru's background, and the Katagiri Faction's ties, you picked a fight with people who knew every rule of campus administration better than you did. Mouri didn't need to attack you publicly—his office simply tightened the screws on logistics, permits, and schedules until your ground game ran out of steam.",
+            "Ever since you caught Michiru tailing you outside Takos, you sensed Security's quiet shadow hanging over the race—yet without committing to dig into what Mouri was hiding or securing the backing to counter it, your ground game slowly ran out of steam."
+        );
+
+        html = html.replace(
+            "Before the broadcast wraps up, two Security aides stop by to collect the files and copies tied to Mouri's internal investigation. They don't raise their voices, just a quick, thorough sweep that leaves your desk bare. Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that the matter is closed.",
+            "Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that her monitoring detail is closed."
         );
     }
 
@@ -24325,15 +24396,47 @@ function formatYuukiEndingHtml(code) {
             ? "Even after tearing up his script live on stage, the damage from aligning with General Affairs was already done—your comeback fell short of the votes you needed."
             : "Even after refusing his ultimatum to his face, General Affairs' last-minute purge left your campaign with too little time and too few votes to recover.";
 
+        const moheijiRep = F["Q37E-2"]
+            ? "Over at General Affairs headquarters, Moheiji isn't smiling anymore—your live double-cross bruised his pride, yet his machine still had enough margin to outlast your late revolt. You blew up his script in front of the whole school, only to come up short when the ballots were counted."
+            : "Over at General Affairs headquarters, Moheiji doesn't spare you a second glance as the results roll in. Stripping your permits and locking your clubroom did its job—your stubborn last stand earned quiet respect, yet never had the reach to catch the Big Three.";
+
+        const closingRep = F["Q37E-2"]
+            ? "You broke free of Moheiji's script at the very last minute, yet the deal you signed still cost you your team—and left you with nothing but pride to show for it."
+            : "You finally told Moheiji no when it counted, yet the deal you signed earlier had already hollowed out your campaign—leaving you with nothing left to salvage the race.";
+
         html = html.replace(
             "There was no surprise comeback nor clever double-cross—you read Moheiji's lines, absorbed Satsuki's pushback, and watched your own support quietly evaporate.",
             rep
         );
 
         html = html.replace(
+            "Over at General Affairs headquarters, Moheiji barely pauses as the results roll in. He flashes you an easy, breezy wave and a cheerful \"Hey, thanks for the help, kid!\" before turning right back to joke and celebrate with his real inner circle. You did the job he needed, a convenient buffer to keep Satsuki busy, and now the race is over.",
+            moheijiRep
+        );
+
+        html = html.replace(
             "and Chisato sits quietly at her desk in the dim light, staring at the draft withdrawal speech she found on your clipboard.",
             "and Chisato sits quietly at her desk in the dim light, staring at the empty chairs around her."
         );
+
+        html = html.replace(
+            "You gave up your independence, strained your friendships, and carried water for a slick operator who's already moved on, and in the end, you didn't even get the win to show for it.",
+            closingRep
+        );
+    }
+
+    if (!F["reijiJoined"]) {
+        if (code === "E1") {
+            html = html.replace(
+                "Non-chan quit when you made the deal, Reiji and Ariake walked away,",
+                "Non-chan quit when you made the deal, the rest of the club drifted away,"
+            );
+        } else if (code === "E3") {
+            html = html.replace(
+                "Non-chan left weeks ago, Reiji and Ariake broke up the Supporters' Association,",
+                "Non-chan left weeks ago, the rest of your volunteers drifted away,"
+            );
+        }
     }
 
     if (chisatoLeft) {
@@ -24433,7 +24536,7 @@ function choiceAllowed(cond, choiceText) {
     if (!cond) return true;
     const c = cond.trim();
 
-    if (c === "Route = B")      return takafujiState.Route === "B";
+    if (c === "Route = B")      return takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]));
     if (c === "Route = A")      return takafujiState.Route === "A";
     if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]));
 
@@ -24566,14 +24669,18 @@ function applyEffects(effects) {
         }
     }
 
+    let mouriDropped = false;
+
     if ((takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]))) && takafujiState.Mouri <= -4) {
         takafujiState.Route     = "C";
         takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
+        mouriDropped            = true;
 
         if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Biting the Hand");
     }
 
     syncCandidateEndingMessages();
+    return mouriDropped;
 }
 
 function nextYuukiQuestionId(curQid, choiceIdx) {
@@ -24729,6 +24836,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     let promptText  = (takafujiState.ayamePassed && q.prompt_two_ind) ? q.prompt_two_ind : q.prompt;
     const F         = takafujiState.flags || {};
 
+    if (qid === "Q13A" && F["Q09A-3"]) {
+        promptText = promptText.replace(
+            "two uniformed members from Security enter the CRC room carrying heavy equipment crates. They politely inform you that per Mouri's directive,",
+            "two uniformed members from Security knock politely outside the CRC door, leaving heavy equipment crates in the hallway in deference to your earlier boundary. They inform you that per Mouri's directive,"
+        );
+    }
+
     if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"]) {
         promptText = promptText.replace(
             "Mouri texts Chisato asking for a quick, late-night strategy check-in.",
@@ -24749,6 +24863,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         promptText = promptText.replace(
             "your team sets up a makeshift stage at the park near the Metro Station—a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies.",
             "your team sets up a proper stage at the park near the Metro Station—a strategic bottleneck to go toe-to-toe with Satsuki and Moheiji's rallies."
+        );
+    }
+
+    if (qid === "Q32" && takafujiState.Route === "E") {
+        promptText = promptText.replace(
+            "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the Metro Station to hand out Yaoi Sticks. However, someone beat him to the punch—a FinAid worker handing out flyers for Satsuki's campaign.",
+            "With most of your volunteers gone after your deal with Moheiji, you head out during your free period to claim the prime campaign spot outside the Metro Station yourself. However, someone beat you to the punch—a FinAid worker handing out flyers for Satsuki's campaign."
         );
     }
 
@@ -24780,11 +24901,20 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         promptText = "Earlier that afternoon, Security quietly brings the Takos shopkeeper in for questioning over the firework incident, putting the vendor threat to rest. " + promptText;
     }
 
-    if (qid === "Q38E" && takafujiState.Chisato <= -50) {
-        promptText = promptText.replace(
-            "You find Chisato sitting alone at her desk in the dim light.",
-            "Even after quitting as your campaign manager, Chisato still stopped by the empty clubroom, sitting alone at her desk in the dim light."
-        );
+    if (qid === "Q38E") {
+        if (!F["reijiJoined"]) {
+            promptText = promptText.replace(
+                "Non-chan quit, Reiji and Ariake disbanded your Supporters' Association, and the energy from the Primary is gone.",
+                "Non-chan quit, the club's momentum collapsed, and the energy from the Primary is gone."
+            );
+        }
+
+        if (takafujiState.Chisato <= -50) {
+            promptText = promptText.replace(
+                "You find Chisato sitting alone at her desk in the dim light.",
+                "Even after quitting as your campaign manager, Chisato still stopped by the empty clubroom, sitting alone at her desk in the dim light."
+            );
+        }
     }
 
     if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
@@ -24872,9 +25002,35 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 .replace("Mouri is livid", "Security is livid");
         }
 
-        if (qid === "Q31BCD" && (takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
-            previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos' exclusive campus contract.";
-            previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget");
+        if (qid === "Q31BCD") {
+            if (!F["reijiJoined"] && ch.index === 2) {
+                chText = chText.replace(
+                    "Meet with Reiji, Ariake, and the other volunteer leaders privately",
+                    "Meet with your remaining club allies and volunteer leads privately"
+                );
+            }
+
+            if (takafujiState.Eighty > 0 && ch.index === 3) {
+                chText = chText.replace(
+                    "Counter his pitch by promising to abolish the 80% Rule so clubs can spend their budgets off-campus freely",
+                    "Double down on your Town Hall pledge to abolish the 80% Rule so clubs can spend their budgets off-campus freely"
+                );
+
+                previewOut.feedback = previewOut.feedback.replace(
+                    "Creative clubs love the idea of open-market shopping, yet you've just crossed a major line with Mouri.",
+                    "Creative clubs rally behind your doubled-down pledge for open-market shopping, but seeing you actually mean it is the final straw for Mouri."
+                );
+            }
+
+            if ((takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
+                previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos' exclusive campus contract.";
+                previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget");
+            }
+        }
+
+        if (qid === "Q32" && takafujiState.Route === "E") {
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,",                       "You get the prime spot,");
+            if (ch.index === 4) previewOut.feedback = previewOut.feedback.replace("frustrates your volunteers and trims your polling slightly,",    "trims your visibility and polling slightly,");
         }
 
         if (qid === "Q33BCD" && takafujiState.answeredChoices && takafujiState.answeredChoices["Q30-1-3"] && ch.index === 4) {
@@ -24912,8 +25068,20 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             );
         }
 
+        if (qid === "Q34(-1ABCD/E)" && takafujiState.Eighty > 0 && ch.index === 3) {
+            previewOut.feedback = previewOut.feedback.replace(
+                "putting the 80% Rule firmly on the record",
+                "putting the 80% Rule back under the spotlight"
+            );
+        }
+
         if (qid === "Q35"   && takafujiState.Route === "E"  && ch.index === 3) previewOut.feedback  = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");
         if (qid === "Q38E"  && F["Q37E-2"]                  && ch.index === 1) chText               = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
+
+        if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",                   "before Chisato quietly tells you to save your voice for tomorrow");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("and Chisato quietly wraps an arm around your shoulder as club spirits and momentum sag", "and Chisato watches in quiet, tired silence from beside her cardboard box as your remaining momentum sags");
+        }
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
@@ -25086,9 +25254,14 @@ cyoAdventure = function (a) {
     if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
     if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
 
-    if (takafujiState.currentQid === "Q08"          && choiceIdx === 3) takafujiState.flags["mouriRejected"]        = true;
-    if (takafujiState.currentQid === "Q14A"         && choiceIdx === 3) takafujiState.flags["Q14A-3"]               = true;
-    if (takafujiState.currentQid === "Q14BCD"       && choiceIdx === 3) takafujiState.flags["Q14BCD-3"]             = true;
+    if (takafujiState.currentQid === "Q08"      && choiceIdx === 3)                         takafujiState.flags["mouriRejected"]    = true;
+    if (takafujiState.currentQid === "Q09A"     && choiceIdx === 3)                         takafujiState.flags["Q09A-3"]           = true;
+    if (takafujiState.currentQid === "Q13BCD"   && (choiceIdx === 1 || choiceIdx === 2))    takafujiState.flags["reijiJoined"]      = true;
+    if (takafujiState.currentQid === "Q14A"     && choiceIdx === 3)                         takafujiState.flags["Q14A-3"]           = true;
+    if (takafujiState.currentQid === "Q14BCD"   && choiceIdx === 3)                         takafujiState.flags["Q14BCD-3"]         = true;
+
+    const hadMouriBefore = takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !takafujiState.flags["mouriRejected"]);
+
     if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2) takafujiState.flags["mouriRejected"]        = false;
     if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3) takafujiState.flags["Q33-3BCD-3"]           = true;
     if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"]         = true;
@@ -25110,11 +25283,16 @@ cyoAdventure = function (a) {
         if (takafujiState.currentQid === "Q33-1BCD" && choiceIdx === 1) unlockAch("Wedding Bells");
     }
 
-    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
-    applyEffects(outcome.effects);
+    const outcome       = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
+    const mouriDropped  = applyEffects(outcome.effects);
 
-    if (unlockAch && (prevRoute === "A" || prevRoute            === "B") && takafujiState.Route === "C")    unlockAch("Biting the Hand");
-    if (unlockAch && prevRoute  === "B" && takafujiState.Route  === "A")                                    unlockAch("Locked Down");
+    if (mouriDropped) {
+        const dropNote      = "Seeing you clash with him one too many times, Mouri quietly pulls Security's backing and freezes your extra funding—leaving you to finish the campaign on your own.";
+        outcome.feedback    = (outcome.feedback || "").trim() ? (outcome.feedback.trim() + " " + dropNote) : dropNote;
+    }
+
+    if (unlockAch && hadMouriBefore && takafujiState.Route === "C")                                                                         unlockAch("Biting the Hand");
+    if (unlockAch && (prevRoute === "B" || (prevRoute === "D" && !takafujiState.flags["mouriRejected"])) && takafujiState.Route === "A")    unlockAch("Locked Down");
 
     const fbText    = (outcome.feedback || "").trim();
     const fbRow     = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
@@ -25266,10 +25444,10 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     })) unlock("Clean Sweep");
 
     if (won) {
-        if (winPct >= (200 / 3))                                                                                        unlock("Amendment Powers");
-        if ((winPct - secPct) < 0.5)                                                                                    unlock("Recount Margins");
-        if (takafujiState.Eighty > 0 && !takafujiState.flags["Q36BCD-Alt-4"] && !takafujiState.flags["Q37BCD-Alt-4"])   unlock("Four-Fifths Clause");
-        if (isVeryHard)                                                                                                 unlock("Takafuji Legend");
+        if (winPct >= (200 / 3))                                                                                                                                                        unlock("Amendment Powers");
+        if ((winPct - secPct) < 0.5)                                                                                                                                                    unlock("Recount Margins");
+        if (takafujiState.seenQids && takafujiState.seenQids["Q36BCD-Alt"] && takafujiState.Eighty > 0 && !takafujiState.flags["Q36BCD-Alt-4"] && !takafujiState.flags["Q37BCD-Alt-4"]) unlock("Four-Fifths Clause");
+        if (isVeryHard)                                                                                                                                                                 unlock("Takafuji Legend");
     } else if (isVeryEasy) unlock("Election Newbie");
 }
 

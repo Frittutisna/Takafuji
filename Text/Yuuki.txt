@@ -121,7 +121,7 @@ The pledge will fire up fringe clubs and project confidence, though Satsuki will
 Before anyone can ask where the money's coming from, a firm knock at the door catches everyone off guard)
 {CRC -= 1, Clubs -= 4, Econ -= 4, Poise += 1}
 [ ] Make anti-discrimination reform the cornerstone, pledging to tackle the systemic classism faced by FinAid students
-(Images of Isara's daily struggles flash through your mind.
+(Images of that timid FinAid girl in the hallway flash through your mind.
 Putting FinAid front and center will resonate deeply with overlooked students, though your clubmates worry it pulls focus away from saving the club.
 Before anyone can debate the risk, a firm knock at the door silences the room)
 {CRC -= 2, FinAid -= 3, Econ -= 1, Gov -= 1}
@@ -416,7 +416,7 @@ The hall breaks into warm applause, turning an embarrassing mix-up into a surpri
 [ ] Set the folder aside and wing the whole speech on the fly
 [Poise >= 3]: (Adrenaline kicks in and you find your rhythm.
 You speak plainly from the heart about what Takafuji means to ordinary students, landing a couple of well-timed jokes about Treasury spreadsheets and laying out your case with genuine warmth.
-A flash poll shows you had the strongest reception of the afternoon, helped in part by Satsuki's stiff glance at the hall clock, giving your polling a major surge)
+A flash poll shows you had the strongest reception of the afternoon, contrasting sharply with Satsuki's brisk, clinical delivery, giving your polling a major surge)
 {Poise += 3, Poll += 4, Clubs -= 2, Optics -= 1}
 [Poise 0..2]: (You keep your cool and deliver a straightforward, earnest speech about protecting clubs and standing up for regular students.
 It has a couple of rough edges and brief pauses, but your sincerity comes through clearly.
@@ -489,11 +489,11 @@ Chisato and the CRC beam with pride and your confidence surges, though the reali
 
 Q18BD. [Primary]
 Common: Against all odds, you made the Runoff alongside Satsuki and Moheiji!
-Lone Independent: Better yet, you're the only Independent left standing.
+Lone Independent: Better yet, you're the only Independent left standing—Shirakawa Ayame narrowly missed the 10% cut.
 Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency.
 Before the celebration can truly begin,
 Two Independents: But as the initial wave of joy hits the room, a heavy cloud settles over the CRC.
-Against all odds, a second Independent candidate has also cleared the 10% cut.
+Against all odds, a second Independent candidate, Shirakawa Ayame, has also cleared the 10% cut.
 The bittersweet victory leaves the room in a quiet, uneasy hush.
 Before anyone can even process the tactical headache ahead,
 Common: Mouri texts Chisato asking for a quick, late-night strategy check-in.
@@ -515,7 +515,7 @@ Lone Independent: Better yet, you're the only Independent left standing.
 Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency.
 As the others try to take in the momentous night,
 Two Independents: But as the initial wave of joy hits the room, a heavy cloud settles over the CRC.
-Against all odds, a second Independent candidate has also cleared the 10% cut.
+Against all odds, a second Independent candidate, Shirakawa Ayame, has also cleared the 10% cut.
 The bittersweet victory leaves the room in a quiet, uneasy hush.
 Before anyone can even process the tactical headache ahead,
 Common: Chisato drops a Runoff task list on the exhausted team.
@@ -1123,7 +1123,7 @@ Taking questions yourself makes you look confident and approachable.
 You field a few tough budget follow-ups without flinching, earning a solid bump in polling)
 {Poise += 2, Poll += 2, Gov -= 1, Optics -= 1}
 [Poise < 3]: (You step into the press scrum without a buffer.
-Sensing an opening, Asougi reporters fire rapid-fire questions about the exact funding details of your FinAid proposal.
+Sensing an opening, Asougi reporters fire rapid-fire questions about the exact budget math behind your campaign promises.
 Tired from the stage, you stumble over a figure and snap back irritably on camera, handing them a rough clip for the morning broadcast that hurts your polling)
 {Poise -= 2, Poll -= 4, Optics -= 2}
 
@@ -1242,7 +1242,7 @@ Moheiji buys the act completely, patting your back as he heads out, giving him a
 [ ] Refuse him to his face
 (Moheiji's cheerful grin freezes for half a second before he lets out an exaggerated, theatrical sigh—"Shame, kid, I really liked you."
 He keeps his voice light, yet within hours General Affairs pulls every single perk: your posters come down, your permits vanish, and your remaining support evaporates.
-Standing up to him dents Moheiji's numbers, though it leaves your budget at zero and your battered team scrambling 24 hours before the vote)
+Standing up to him dents Moheiji's numbers, though it zeroes your budget and leaves you alone 24 hours before the vote)
 {MoheijiPoll -= 3, Gov -= 4, CRC -= 5, Budget = 0}
 
 Q38ABCD. [Crisis] As the clock strikes midnight, an emergency summon arrives from the Election Committee.

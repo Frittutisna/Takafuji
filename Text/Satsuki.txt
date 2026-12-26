@@ -358,7 +358,7 @@ Your staff appreciates the clean handling, though giving up the busy Metro Stati
 {FinAid -= 1, Optics -= 1, Poll -= 1, Staff += 1}
 
 Q17. [Runoff] Late at night, a heavily intoxicated Hazuki calls you.
-Tired of the hostility between you, she proposes a winner-take-all bet:
+Tired of the hostility between you, she challenges you to come over for a winner-take-all game of shogi:
 if she loses, she'll drop the cold facade and finally tell you why she's cutting ties with your family.
 If she wins, you drop out of the Presidential race immediately.
 Do you take the deal?
@@ -460,7 +460,7 @@ Undecided voters read your silence as an evasion, costing you polling while givi
 and that no campaign or Student Council matters were discussed.
 While you technically deny the electioneering claim, your tight-lipped delivery leaves a lingering question mark hanging over the hall, trimming a bit off your polling)
 {Poise -= 1, Poll -= 1, Optics += 1}
-[Yuuki >= 3] Come clean about the date and relationship with Yuuki
+[ ] Come clean about the date and relationship with Yuuki
 (You take a calm breath, look straight toward the hall, and state plainly that you were in Ginji-cho with Yuuki,
 not for backroom deals, but on a private date as a couple, having a lovely time over chocolate and Kopiko.
 A wave of stunned gasps turns into warm cheers and applause across the auditorium.
@@ -497,7 +497,7 @@ Your staff comes away energized, your polling rises, and Moheiji takes a clear h
 {Econ += 2, Optics += 1, Staff += 2, Poll += 2, MoheijiPoll -= 2}
 [ ] Send a quiet, diplomatic representative to walk broadsheet reporters through potential merit-based waiver safeguards
 (Your representative skips the noisy Asougi scrum to sit down with Asahara and other serious campus columnists.
-They walk through the safety nets built into your FinAid plan, earning thoughtful, favorable write-ups in the academic papers.
+They walk through the potential safeguards you're willing to consider for your FinAid plan, earning thoughtful, favorable write-ups in the academic papers.
 It gives your polling a modest boost among careful readers, even if the rival camps grab the flashier headlines)
 {FinAid -= 1, Optics += 1, Poll += 1}
 [ ] Skip the spin room: the Treasury platform speaks for itself, so order the team back to HQ
