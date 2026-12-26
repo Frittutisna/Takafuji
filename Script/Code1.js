@@ -27,12 +27,12 @@ campaignTrail_temp.election_json = [{
     "fields"    : {
         "year"                          : 2016,
         "display_year"                  : "2010TK",
-        "site_description"              : "<div style=\"text-align: justify; line-height: 1.5; padding: 2px 4px;\"><p style=\"margin: 0 0 8px 0;\"><span style=\"float: left; font-weight: 700; font-size: 3.3em; line-height: 0.78; margin: 2px 6px 0 0; color: #006464;\">T</span><b>akafuji Academy</b> is no ordinary high school. Six thousand students move through its sprawling wings, dormitories, and Metro Station every morning—governed not by faculty memos, but by a Student Council that commands real departmental budgets, vendor contracts, club charters, and financial aid. For years, that machinery has been divided among the Big Three: General Affairs, Treasury, and Security.</p><p style=\"margin: 0 0 8px 0;\">Now, in the autumn of 2010, the Oosawa Scandal has shattered Security's grip on the presidency and blown the election wide open. From Treasury HQ, <b>Shinonome Satsuki</b> steps forward with cold ledgers and a sweeping Club Reform Plan designed to audit—and dissolve—every non-performing club on campus. Across the quad, masked populist <b>Tatsumi Moheiji</b> rallies General Affairs' vast ground game to defend student traditions and claim the top seat for himself.</p><p style=\"margin: 0;\">Caught in the crossfire is the humble Culinary Research Club—and an ordinary second-year student named <b>Oojima Yuuki</b>, pushed into a chaotic Primary where surviving the 10% threshold alone would make campus history. Whether you seek to protect what you love or bring ironclad order to Takafuji, the campaign starts now.</p></div>",
-        "summary"                       : "The 2010 Takafuji Academy Student Council Presidential Election pits entrenched political machines against administrative overhauls and grassroots revolts.\nThe winner holds executive authority over departmental allocations, club permits, vendor contracts, and student welfare policies for 6,000 students.\nWith the incumbent Security-led administration heavily compromised in the wake of the Oosawa Scandal, the race has blown wide open:\n<ul>\n<li><strong>Oojima Yuuki</strong> must clear the 10% Primary threshold if he wants a chance to save the CRC while surviving the fierce oligopoly of the Big Three.</li>\n<li><strong>Shinonome Satsuki</strong> must maintain fiscal authority while carefully softening her cold, technocratic image to avoid alienating moderate voters.</li>\n<li><strong>Tatsumi Moheiji</strong> must leverage General Affairs' sprawling ground game and populist appeal to rally students against club reforms and close the polling gap to Satsuki.</li>\n</ul>",
+        "site_description"              : "<div style=\"text-align: justify; line-height: 1.5; padding: 2px 4px;\"><p style=\"margin: 0 0 8px 0;\"><span style=\"float: left; font-weight: 700; font-size: 3.3em; line-height: 0.78; margin: 2px 6px 0 0; color: #006464;\">T</span><b>akafuji Academy</b> holds six thousand students and its own Metro stop. The faculty mostly stays out of campus politics. Real authority sits with the Student Council, which controls departmental budgets, vendor contracts, and club charters, all divided for years among the Big Three: General Affairs, Treasury, and Security.</p><p style=\"margin: 0 0 8px 0;\">In autumn 2010, the Oosawa Scandal knocked Security out of the presidency and left the seat open. Head Treasurer <b>Shinonome Satsuki</b> is running on a Club Reform Plan to audit campus clubs and shut down the ones that cannot justify their budgets. General Affairs Chief <b>Tatsumi Moheiji</b>, behind his permanent mask, is rallying his department's campus network to fight the cuts and take the presidency himself.</p><p style=\"margin: 0;\">Near the top of Satsuki's cut list sits the Culinary Research Club, and a second-year named <b>Oojima Yuuki</b> who just got roped into an Independent run. No outsider has cleared the 10% Primary cutoff since 2003. Pick your ticket and see what survives October.</p></div>",
+        "summary"                       : "With Security sidelined by the Oosawa Scandal, the 2010 Takafuji Student Council Presidential Election is the first open race in years.\nThe winner controls departmental budgets, club charters, vendor contracts, and student aid for 6,000 students.\n<ul>\n<li><strong>Oojima Yuuki</strong> has to clear the 10% Primary cutoff just to stay on the ballot and keep the Culinary Research Club from getting dissolved.</li>\n<li><strong>Shinonome Satsuki</strong> enters as the front-runner, trying to pass her Club Reform Plan without losing moderate voters who think Treasury has gone too far.</li>\n<li><strong>Tatsumi Moheiji</strong> trails in early polls and is counting on General Affairs' campus network and backlash to Satsuki's cuts to close the gap.</li>\n</ul>",
         "image_url"                     : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "winning_electoral_vote_number" : 3001,
         "advisor_url"                   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Advisor.jpg",
-        "recommended_reading"           : "<p><a href=\"https://vndb.org/v4028\" target=\"_blank\" rel=\"noopener noreferrer\">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) — Visual Novel</a></p>",
+        "recommended_reading"           : "<p><a href=\"https://vndb.org/v4028\" target=\"_blank\" rel=\"noopener noreferrer\">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) - Visual Novel</a></p>",
         "has_visits"                    : 1,
         "no_electoral_majority_image"   : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png"
     }
@@ -46,7 +46,7 @@ campaignTrail_temp.temp_election_list = [{
 }]
 
 campaignTrail_temp.credits              = "@Frittutisna with coding/English assistance by Gemini"
-campaignTrail_temp.recommended_reading  = "<p><a href=\"https://vndb.org/v4028\" target=\"_blank\" rel=\"noopener noreferrer\">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) — Visual Novel</a></p>"
+campaignTrail_temp.recommended_reading  = "<p><a href=\"https://vndb.org/v4028\" target=\"_blank\" rel=\"noopener noreferrer\">Koi to Senkyo to Chocolate (Love, Election, and Chocolate) - Visual Novel</a></p>"
 
 campaignTrail_temp.difficulty_level_json = [{
     "model"     : "campaign_trail.difficulty_level",
@@ -94,7 +94,7 @@ campaignTrail_temp.candidate_json = [{
         "party"                         : "Independent",
         "state"                         : "CRC",
         "priority"                      : 1,
-        "description"                   : "An ordinary second-year student and member of the Culinary Research Club, Yuuki initially had no interest in campus politics—preferring to spend his after-school hours tasting gourmet snacks and baking his signature Oojima Rolls alongside his closest friends. His peaceful life is completely shattered when Satsuki’s Club Reform Plan places the humble CRC at the top of the administrative chopping block. Thrust into the spotlight by his fiercely protective campaign manager, Chisato, Yuuki mounts a potentially-historic Independent run for Student Council President to save his club's home on campus. As an Independent candidate, his campaign may range from a desperate, single-issue defense of club life to a sweeping grassroots movement that challenges the academy's entrenched political machines. Grounded by his sincerity and unyielding integrity, Yuuki’s campaign may force the entire political establishment to answer to regular students. Before all of that, however, he must survive the chaotic free-for-all that is the Primary. If he manages to do so, he'll be the first since 2003.",
+        "description"                   : "A second-year member of the Culinary Research Club who had zero interest in campus politics until Shinonome Satsuki put his club near the top of her dissolution list. Talked into running by his childhood friend Chisato, Yuuki is launching an Independent bid mostly to keep their clubroom open. Depending on how he plays it, the campaign can stay a scrappy single-issue protest or turn into a real headache for the Big Three. First, though, he has to survive the Primary free-for-all and clear 10%. Nobody outside the major departments has pulled that off since 2003.",
         "color_hex"                     : "#d4882a",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
@@ -116,7 +116,7 @@ campaignTrail_temp.candidate_json = [{
         "party"                         : "Functional Groups",
         "state"                         : "Treasury",
         "priority"                      : 1,
-        "description"                   : "The immaculate Head Treasurer and consensus front-runner in this election, Satsuki is widely respected for her brilliant mind, unwavering composure, and strict adherence to administrative law. She governs the student body through cold numerical data and fiscal discipline, making her flagship Club Reform Plan the central pillar of her presidential manifesto. Driven by a desire to guarantee long-term institutional stability, Satsuki’s platform seeks to enforce rigorous financial audits that will defund or outright dissolve non-performing, bloated, or non-essential student organizations. Her uncompromising technocracy expands into social policy with a controversial proposal to convert non-performing FinAid grants into interest-bearing student loans to eliminate budget leaks and enforce personal accountability. Beneath her formidable public exterior as the Queen of the Treasury, Satsuki must constantly navigate relentless press scrutiny from Asougi reporters, internal campaign friction, and deep personal turmoil surrounding her strained relationship with her half-sister, Hazuki.",
+        "description"                   : "Head Treasurer and the clear front-runner, Satsuki runs her department by the book and expects the rest of Takafuji to follow. Her campaign centers on the Club Reform Plan: full financial audits of every campus club, with dead weight defunded or dissolved. She has also floated converting underperforming FinAid grants into interest-bearing loans to plug budget leaks, which has given her opponents plenty of ammunition. Holding her lead means keeping Treasury's hardliners in line, managing Asougi's press coverage, and keeping her family problems with her half-sister Hazuki out of the headlines.",
         "color_hex"                     : "#326496",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
@@ -138,7 +138,7 @@ campaignTrail_temp.candidate_json = [{
         "party"                         : "Populist",
         "state"                         : "General Affairs",
         "priority"                      : 1,
-        "description"                   : "Head of General Affairs and instantly recognizable across campus by the eccentric, unmoving mask he wears at all times, Tatsumi Moheiji—derisively dubbed \"That Guy\" by critics—is a master of populist appeal and political strategy. Positioning himself as a warm, approachable champion of the average student, Moheiji presents a lively, accessible counterweight to Satsuki's cold corporate austerity and her controversial Club Reform Plan. Commanding General Affairs' sprawling organizational apparatus across campus logistics, maintenance oversight, and student work programs, he enters the race with a formidable ground game and deep institutional reach among Takafuji's 6,000 students. With Security unable to publicly field a candidate in the wake of the Oosawa Scandal, Moheiji stands as the clear challenger against Treasury's dominance—promising to defend student life and club traditions while shrewdly maneuvering behind his colorful facade to claim the Student Council Presidency. He trails Satsuki in the polling by some margin, so he has his work cut out for him.",
+        "description"                   : "Head of General Affairs and impossible to miss in the full-face mask he never takes off, Tatsumi Moheiji (\"That Guy\" to his critics) plays the loud, approachable defender of regular students against Satsuki's budget cuts. Behind the act sits General Affairs' entire campus operation: logistics, maintenance, and student work programs, giving him a ground game no outsider can match. With Security sitting out the race after the Oosawa Scandal, Moheiji is Treasury's main rival for the presidency. He trails Satsuki in early polling by a wide margin, so he has ground to make up.",
         "color_hex"                     : "#c83232",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
@@ -212,7 +212,7 @@ campaignTrail_temp.candidate_json = [{
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
-        "description_as_running_mate"   : "Yuuki's devoted childhood friend, fiery manager of the CRC, and Campaign Manager for the Oojima ticket. Driven by a fierce, protective love for her club, Chisato acts as the emotional anchor and tireless organizer of the grassroots campaign—though her intense passion can also make her a target for rival political sabotage.",
+        "description_as_running_mate"   : "Yuuki's childhood friend, CRC manager, and the person actually running his campaign. Chisato will do almost anything to keep the club alive, which keeps the volunteers moving, even if her temper makes her easy for rival camps to bait.",
         "candidate_score"               : 1,
         "running_mate"                  : true
     }
@@ -234,7 +234,7 @@ campaignTrail_temp.candidate_json = [{
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
-        "description_as_running_mate"   : "Satsuki's disciplined cadre of senior Treasury auditors, policy analysts, and campaign strategists. Armed with ironclad ledgers and formidable institutional reach, they keep the Shinonome machine running like clockwork—though their rigid traditionalism can clash sharply with Satsuki's personal life.",
+        "description_as_running_mate"   : "Senior Treasury auditors and staffers who run the day-to-day machinery of Satsuki's campaign. They know every budget line on campus and keep the operation on schedule, though their old-guard habits do not always sit well with Satsuki's personal life.",
         "candidate_score"               : 1,
         "running_mate"                  : true
     }
@@ -256,7 +256,7 @@ campaignTrail_temp.candidate_json = [{
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
-        "description_as_running_mate"   : "Moheiji's well-oiled political machine of marshals, PR spinners, and backroom fixers.",
+        "description_as_running_mate"   : "Moheiji's department lieutenants: campus organizers and backroom fixers.",
         "candidate_score"               : 1,
         "running_mate"                  : true
     }
@@ -424,13 +424,13 @@ jet_data = {
     "bannerImageUrl"        : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Header.jpeg",
     "backgroundImageUrl"    : "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Background.png",
     "endingTextColor"       : "#FFFFFF",
-    "customQuote"           : "\"It's Oo-JI-ma, not Ooshima!\"—Ooshima Yuuki, whenever people mispronounce his name",
+    "customQuote"           : "\"It's Oo-JI-ma, not Ooshima!\" - Ooshima Yuuki, whenever people mispronounce his name",
     "gameTitle"             : "Takafuji Campaign Trail"
 }
 
 //#startcode
 
-corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white">"It\'s Oo-JI-ma, not Ooshima!"—Ooshima Yuuki, whenever people mispronounce his name</font>\n            ';
+corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white">"It\'s Oo-JI-ma, not Ooshima!" - Ooshima Yuuki, whenever people mispronounce his name</font>\n            ';
 
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_title        = "#005959";
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_window       = "#004d4d";
@@ -2069,9 +2069,9 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             const contentEl = inner.children.length >= 2 ? inner.children[1] : null;
 
             const prologueHtml =
-                "<p><b>Takafuji Academy</b> is no ordinary high school. Six thousand students move through its sprawling wings, dormitories, and Metro Station every morning—governed not by faculty memos, but by a Student Council that commands real departmental budgets, vendor contracts, club charters, and financial aid. For years, that machinery has been divided among the Big Three: General Affairs, Treasury, and Security.</p>" +
-                "<p>Now, in the autumn of 2010, the Oosawa Scandal has shattered Security's grip on the presidency and blown the election wide open. From Treasury HQ, <b>Shinonome Satsuki</b> steps forward with cold ledgers and a sweeping Club Reform Plan designed to audit—and dissolve—every non-performing club on campus. Across the quad, masked populist <b>Tatsumi Moheiji</b> rallies General Affairs' vast ground game to defend student traditions and claim the top seat for himself.</p>" +
-                "<p>Caught in the crossfire is the humble Culinary Research Club—and an ordinary second-year student named <b>Oojima Yuuki</b>, pushed into a chaotic Primary where surviving the 10% threshold alone would make campus history. Whether you seek to protect what you love or bring ironclad order to Takafuji, the campaign starts now.</p>";
+                "<p><b>Takafuji Academy</b> holds six thousand students and its own Metro stop. The faculty mostly stays out of campus politics. Real authority sits with the Student Council, which controls departmental budgets, vendor contracts, and club charters, all divided for years among the Big Three: General Affairs, Treasury, and Security.</p>" +
+                "<p>In autumn 2010, the Oosawa Scandal knocked Security out of the presidency and left the seat open. Head Treasurer <b>Shinonome Satsuki</b> is running on a Club Reform Plan to audit campus clubs and shut down the ones that cannot justify their budgets. General Affairs Chief <b>Tatsumi Moheiji</b>, behind his permanent mask, is rallying his department's campus network to fight the cuts and take the presidency himself.</p>" +
+                "<p>Near the top of Satsuki's cut list sits the Culinary Research Club, and a second-year named <b>Oojima Yuuki</b> who just got roped into an Independent run. No outsider has cleared the 10% Primary cutoff since 2003. Pick your ticket and see what survives October.</p>";
 
             if (contentEl && contentEl !== gameStart && !contentEl.contains(gameStart)) {
                 if (contentEl.tagName === "P") {
