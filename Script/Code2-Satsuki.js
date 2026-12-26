@@ -2804,7 +2804,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1009,
         "fields": {
             "priority": 8,
-            "description": "After a Frenzy MAX-fueled all-nighter, your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?",
+            "description": "After a Frenzy MAX-fueled all-nighter, your campaign design team presents the final print-ready draft for your official Primary campaign pamphlet. The summary text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?",
             "likelihood": 1.0
         }
     },
@@ -2831,7 +2831,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1012,
         "fields": {
             "priority": 11,
-            "description": "The debate stage is set for the Town Hall-style event in the Main Hall. Because questions and opening statements are granted in order of Primary vote tally, you take the podium first as the leading contender. Before the press pool begins their cross-examination, the moderator grants you the floor to deliver your opening statement to the thousands of students watching across campus. How would you like to introduce your opening statement?",
+            "description": "The debate stage is set for the Town Hall-style event in the Main Hall. Having drawn the first lot backstage, you take the podium to open the night. Before the press pool begins their cross-examination, the moderator grants you the floor to deliver your opening statement to the thousands of students watching across campus. How would you like to introduce your opening statement?",
             "likelihood": 1.0
         }
     },
@@ -2921,7 +2921,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father. Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?",
+            "description": "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father. Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?",
             "likelihood": 1.0
         }
     },
@@ -3401,7 +3401,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10051,
         "fields": {
             "question": 1017,
-            "description": "Counter her deal: agree to sit down and hear her out, but insist her to get professional help for her drinking either way",
+            "description": "Counter her deal: agree to sit down and hear her out, but insist she get professional help for her drinking either way",
             "_takafujiChoiceIndex": 3
         }
     },
@@ -3828,7 +3828,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10025,
             "candidate": 1002,
-            "answer_feedback": "Your campaign staff erupts in cheers, thrilled that their design made the final cut. The pamphlets vanish from the distribution tables in record time as students flock to grab a copy. While a few strict traditionalists raise an eyebrow at the flashy presentation, the sheer reach gives your polling a healthy bump, softens your stiff image, and sends staff morale soaring"
+            "answer_feedback": "Your campaign staff erupts in cheers, thrilled that their design made the final cut. Once Primary distribution opens, the pamphlets vanish from the tables in record time as students flock to grab a copy. While a few strict traditionalists raise an eyebrow at the flashy presentation, the sheer reach gives your polling a healthy bump, softens your stiff image, and sends staff morale soaring"
         }
     },
     {
@@ -6433,7 +6433,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Your campaign staff erupts in cheers, thrilled that their design made the final cut. The pamphlets vanish from the distribution tables in record time as students flock to grab a copy. While a few strict traditionalists raise an eyebrow at the flashy presentation, the sheer reach gives your polling a healthy bump, softens your stiff image, and sends staff morale soaring"
+                        "feedback": "Your campaign staff erupts in cheers, thrilled that their design made the final cut. Once Primary distribution opens, the pamphlets vanish from the tables in record time as students flock to grab a copy. While a few strict traditionalists raise an eyebrow at the flashy presentation, the sheer reach gives your polling a healthy bump, softens your stiff image, and sends staff morale soaring"
                     }
                 ]
             },
@@ -6494,7 +6494,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "After a Frenzy MAX-fueled all-nighter, your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet. The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?"
+        "prompt": "After a Frenzy MAX-fueled all-nighter, your campaign design team presents the final print-ready draft for your official Primary campaign pamphlet. The summary text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous. It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background. While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?"
     },
     "Q10": {
         "id": "Q10",
@@ -6966,7 +6966,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The debate stage is set for the Town Hall-style event in the Main Hall. Because questions and opening statements are granted in order of Primary vote tally, you take the podium first as the leading contender. Before the press pool begins their cross-examination, the moderator grants you the floor to deliver your opening statement to the thousands of students watching across campus. How would you like to introduce your opening statement?"
+        "prompt": "The debate stage is set for the Town Hall-style event in the Main Hall. Having drawn the first lot backstage, you take the podium to open the night. Before the press pool begins their cross-examination, the moderator grants you the floor to deliver your opening statement to the thousands of students watching across campus. How would you like to introduce your opening statement?"
     },
     "Q13": {
         "id": "Q13",
@@ -7430,7 +7430,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Counter her deal: agree to sit down and hear her out, but insist her to get professional help for her drinking either way",
+                "text": "Counter her deal: agree to sit down and hear her out, but insist she get professional help for her drinking either way",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8445,7 +8445,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father. Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?"
+        "prompt": "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father. Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?"
     },
     "Q22": {
         "id": "Q22",
@@ -8726,7 +8726,7 @@ const takafujiEndings = {
     },
     "D1": {
         "title": "Shadow Minister",
-        "html": "<h3>D1: Shadow Minister</h3><p>The Asougi live broadcast ticker freezes before switching to a stark gold banner:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN SHOCKING FINISH</p><p>There isn't much cheering in the Main Hall, mostly stunned whispers rippling through the crowd. On paper, it's an underdog miracle: an Independent beating both Treasury and General Affairs. Inside the President's office, though, the mood is cool and quiet. You didn't win this race on idealism alone; you won it by digging into the Katagiri–General Affairs mess, trading on sensitive files, and using Security's leverage to undercut your rivals when it counted.</p><p>The office door clicks open, and Mouri steps inside, dropping his usual polite distance. He looks at you not like a rookie club president, but like a fellow strategist who just outmaneuvered the board. \"Congratulations, President Oojima,\" Mouri says evenly, his voice carrying a note of respect. \"You pulled on the right threads until the whole board tipped your way. But don't kid yourself into thinking you dismantled the game—you just took over the best seat at the table.\"</p><p>He sets a thick folder on your desk, not club petitions, but the off-book accounts, departmental memos, and back-channel contacts that keep Security's influence running smoothly. Chisato stands near the doorway, watching you with a quiet, worried expression. The CRC is safe, Satsuki's audits are paused, and FinAid's immediate threat is held off, yet the victory tastes strangely bitter, and the easy, carefree snack club you started with feels further away than ever.</p><p>You sit behind the desk, feeling the weight of every secret you're now expected to manage. You won the election, though to keep the peace—and keep everyone protected—you've stepped straight into the same backroom politics you once wanted to escape.</p>"
+        "html": "<h3>D1: Shadow Minister</h3><p>The Asougi live broadcast ticker freezes before switching to a stark gold banner:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN SHOCKING FINISH</p><p>There isn't much cheering in the Main Hall, mostly stunned whispers rippling through the crowd. On paper, it's an underdog miracle: an Independent beating both Treasury and General Affairs. Inside the President's office, though, the mood is cool and quiet. You didn't win this race on idealism alone; you won it by digging into the Katagiri-General Affairs mess, trading on sensitive files, and using Security's leverage to undercut your rivals when it counted.</p><p>The office door clicks open, and Mouri steps inside, dropping his usual polite distance. He looks at you not like a rookie club president, but like a fellow strategist who just outmaneuvered the board. \"Congratulations, President Oojima,\" Mouri says evenly, his voice carrying a note of respect. \"You pulled on the right threads until the whole board tipped your way. But don't kid yourself into thinking you dismantled the game—you just took over the best seat at the table.\"</p><p>He sets a thick folder on your desk, not club petitions, but the off-book accounts, departmental memos, and back-channel contacts that keep Security's influence running smoothly. Chisato stands near the doorway, watching you with a quiet, worried expression. The CRC is safe, Satsuki's audits are paused, and FinAid's immediate threat is held off, yet the victory tastes strangely bitter, and the easy, carefree snack club you started with feels further away than ever.</p><p>You sit behind the desk, feeling the weight of every secret you're now expected to manage. You won the election, though to keep the peace—and keep everyone protected—you've stepped straight into the same backroom politics you once wanted to escape.</p>"
     },
     "D2": {
         "title": "Leverage in the Dark",
@@ -18731,6 +18731,13 @@ function formatSatsukiEndingHtml(code) {
         }
     }
 
+    if (code === "S3" && !takafujiState.flags["AmiDismissed"]) {
+        html = html.replace(
+            "answer a retaliatory smear head-on, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.",
+            "weather a backstage leak without flinching, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, proving that even the Head Treasurer doesn't have to hide behind a script."
+        );
+    }
+
     if (takafujiState.flags["AmiDismissed"]) {
         if (code === "SM") {
             html = html.replace(
@@ -18781,7 +18788,7 @@ function choiceAllowed(cond) {
     const c = cond.trim();
 
     if (c === "Yuuki >= 3") return takafujiState.Yuuki >=   3;
-    if (c === "Yuuki <  3") return takafujiState.Yuuki <    3;
+    if (c === "Yuuki < 3")  return takafujiState.Yuuki <    3;
 
     return true;
 }
@@ -18926,7 +18933,15 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     const yuukiOut  = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
     const F         = takafujiState.flags || {};
+    const sLeading  = getCandidatePopularShare(1002) >= Math.max(getCandidatePopularShare(1001), getCandidatePopularShare(1003));
     let promptText  = q.prompt;
+
+    if (qid === "Q08" && !sLeading) {
+        promptText = promptText.replace(
+            "hurt your current polling lead.",
+            "cost you ground in a tightening race."
+        );
+    }
 
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) {
         promptText = promptText.replace(
@@ -18935,18 +18950,36 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
-    if (qid === "Q18" && !yuukiOut && takafujiState.Yuuki >= 3) {
-        promptText = promptText.replace(
-            "Who will you target with your first attack?",
-            "Across the stage, Moheiji flashes you an unusually knowing wave—making you briefly wonder if he knows something you don't. Who will you target with your first attack?"
-        );
+    if (qid === "Q18") {
+        if (!sLeading) {
+            promptText = promptText.replace(
+                "As the front-runner, this is your key opportunity",
+                "This is your key opportunity"
+            );
+        }
+
+        if (!yuukiOut && takafujiState.Yuuki >= 3) {
+            promptText = promptText.replace(
+                "Who will you target with your first attack?",
+                "Across the stage, Moheiji flashes you an unusually knowing wave—making you briefly wonder if he knows something you don't. Who will you target with your first attack?"
+            );
+        }
     }
 
-    if (qid === "Q19" && yuukiOut) {
-        promptText = promptText.replace(
-            "Moheiji's affable PR representatives and Yuuki's passionate club surrogates are already working the reporters",
-            "Moheiji's affable PR representatives are already working the reporters"
-        );
+    if (qid === "Q19") {
+        if (!sLeading) {
+            promptText = promptText.replace(
+                "As the Head Treasurer and front-runner,",
+                "As Head Treasurer,"
+            );
+        }
+
+        if (yuukiOut) {
+            promptText = promptText.replace(
+                "Moheiji's affable PR representatives and Yuuki's passionate club surrogates are already working the reporters",
+                "Moheiji's affable PR representatives are already working the reporters"
+            );
+        }
     }
 
     if (qid === "Q20" && yuukiOut) {
@@ -18962,7 +18995,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "pivots to Yuuki's push to repeal the mandate—and a brewing scandal implicating Chisato's father."
         );
     } else if (qid === "Q21" && yuukiOut) {
-        promptText = "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
+        promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
     }
 
 
@@ -19000,6 +19033,22 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q20" && yuukiOut && ch.index === 2) {
             chText              = "Quietly offer Yuuki the use of a spare Treasury room to serve as the temporary clubroom away from the cameras";
             previewOut.feedback = previewOut.feedback.replace("the temporary workspace lets Yuuki's team get back on their feet.", "the temporary clubroom lets Yuuki and his clubmates get back on their feet.");
+        }
+
+        if (qid === "Q20" && ch.index === 3) {
+            if (yuukiOut) {
+                chText = chText.replace("check on Yuuki and his team", "check on Yuuki and his clubmates");
+
+                previewOut.feedback = previewOut.feedback.replace(
+                    "You bring them a small, neatly wrapped box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it.",
+                    "You keep the visit brief and composed—leaving the unopened box of chocolates back on your desk—and simply verify that everyone is unharmed."
+                );
+            } else if (F["DateRevealed"]) {
+                previewOut.feedback = previewOut.feedback.replace(
+                    "only for Yuuki to awkwardly hide it behind his back before Chisato sees it.",
+                    "drawing a warm, grateful smile from Yuuki while Chisato rolls her eyes with a knowing grin."
+                );
+            }
         }
 
         if (qid === "Q21" && yuukiOut && ch.index === 1) {

@@ -162,13 +162,13 @@ Irritated at being brushed off, they publish a prickly piece describing you as d
 Ami appreciates you refusing to play into tabloid traps, but the icy exit costs you noticeable support among undecided voters)
 {Poll -= 3, Optics += 2, Staff += 2}
 
-Q09. [Primary] After a Frenzy MAX-fueled all-nighter, your campaign design team presents the final print-ready draft for your official Presidential manifesto pamphlet.
-The policy text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous.
+Q09. [Primary] After a Frenzy MAX-fueled all-nighter, your campaign design team presents the final print-ready draft for your official Primary campaign pamphlet.
+The summary text is sharp, precise, and meets your exact specifications—however, the front-cover photo chosen by the team is... unexpectedly gratuitous.
 It is a dramatic, high-angle shot emphasizing your looks rather than your administrative prowess, complete with dramatic lighting and cherry blossoms fluttering in the background.
 While your volunteer team is beaming with pride over their visual masterpiece, how do you handle the publication?
 [ ] Approve the cover photo as-is. If an eye-catching visual gets more students to actually read the policy text, it serves its purpose
 (Your campaign staff erupts in cheers, thrilled that their design made the final cut.
-The pamphlets vanish from the distribution tables in record time as students flock to grab a copy.
+Once Primary distribution opens, the pamphlets vanish from the tables in record time as students flock to grab a copy.
 While a few strict traditionalists raise an eyebrow at the flashy presentation,
 the sheer reach gives your polling a healthy bump, softens your stiff image, and sends staff morale soaring)
 {Staff += 5, Optics -= 3, Poll += 2}
@@ -261,7 +261,7 @@ Your traditionalist base respects your consistency, but the rigid delivery alien
 {Clubs += 2, Econ += 2, Gov += 2, Poll -= 1, MoheijiPoll += 2}
 
 Q12. [Town Hall] The debate stage is set for the Town Hall-style event in the Main Hall.
-Because questions and opening statements are granted in order of Primary vote tally, you take the podium first as the leading contender.
+Having drawn the first lot backstage, you take the podium to open the night.
 Before the press pool begins their cross-examination, the moderator grants you the floor to deliver your opening statement to the thousands of students watching across campus.
 How would you like to introduce your opening statement?
 [ ] Fiscal discipline isn't ideology—it's survival. My record proves structure and accountability deliver real results
@@ -372,7 +372,7 @@ You make real progress healing the rift between you, though the sleepless night 
 (You decline the wager evenly, telling her the election belongs to the student body, not your family's private grievances.
 You keep your campaign steady and pick up a slight edge in focus and polling, but Hazuki hangs up in bitter silence, leaving the rift between you frozen in place)
 {Hazuki -= 5, Optics += 2, Poll += 1}
-[ ] Counter her deal: agree to sit down and hear her out, but insist her to get professional help for her drinking either way
+[ ] Counter her deal: agree to sit down and hear her out, but insist she get professional help for her drinking either way
 (You turn her reckless wager into a calm, direct intervention.
 Caught off guard by your genuine concern for her well-being rather than just the election, Hazuki's defensiveness crumbles.
 She drops the ultimatum entirely, agreeing to seek help and sit down for a sober, honest conversation, leaving you steadier and more grounded heading back to the campaign)
@@ -558,7 +558,7 @@ Your advisors wince at the unscripted gesture and grumble about lost campaign ho
 Seeing a warmer side beneath your strict exterior wins over undecided voters and gives your polling a strong boost)
 {Yuuki += 5, Optics -= 3, Poll += 3, Staff -= 2}
 
-Q21. [Crisis] After exhausting the air out of the 80% Rule debate,
+Q21. [Crisis] With campus vendor contracts drawing fresh scrutiny over the 80% Rule,
 Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father.
 Smear flyers allege a personal vendetta aimed at uprooting Takos, causing panic among regular students who rely on the store daily.
 As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem.

@@ -7637,13 +7637,48 @@ function formatYuukiEndingHtml(code) {
     if (!end) return "";
 
     let html            = end.html;
-    const chisatoLeft   = takafujiState.Chisato <= -50;
     const F             = takafujiState.flags || {};
+    const chisatoLeft   = takafujiState.Chisato <= -50 && !F["chisatoReconciled"];
 
     if (code === "PD" && F["mouriRejected"]) {
         html = html.replace(
             "Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.",
             "Running without departmental backing while trying to stay clear of Security's quiet shadow left your campaign stretched thin."
+        );
+    }
+
+    if (code === "D1" && F["Q33-3BCD-3"]) {
+        html = html.replace(
+            "You didn't win this race on idealism alone; you won it by digging into the Katagiri-General Affairs mess, trading on sensitive files, and using Security's leverage to undercut your rivals when it counted.",
+            "You didn't win this race by playing Mouri's game—you defied his ultimatum to bring Michiru the truth about Kana, yet you still learned too much about the Katagiri-General Affairs mess to walk away clean."
+        );
+    }
+
+    if (code === "D2" && F["Q33-3BCD-3"]) {
+        html = html.replace(
+            "You protected your friends, yet you did it by cutting a silent truce with the very backroom politics you tried to expose—safe for now, as long as everyone keeps their side of the bargain.",
+            "Even after defying Mouri to tell Michiru the truth, you ended up accepting a quiet standoff with the very backroom politics you tried to expose—keeping Kana and the CRC safe for now, as long as everyone holds their fire."
+        );
+    }
+
+    if (code === "E1" && F["Q37E-3"]) {
+        html = html.replace(
+            "\"I toss you a lifeline when your club's sinking, hand you a stage, and you turn around and walk off with the whole prize. Guess I underestimated how quick you learn, kid.\"",
+            "\"I strip your clubroom, pull your permits, and lock the doors—and you still walk off with the whole prize. Guess I underestimated how stubborn you are, kid.\""
+        );
+
+        if (!chisatoLeft) {
+            html = html.replace(
+                "Chisato watches you with quiet, aching disappointment—unsure how the friend she knew turned into someone who beat Moheiji at his own game.",
+                "Chisato steps over and squeezes your hand through tired, relieved laughter—still bruised by how close you came to losing everything, yet fiercely proud that you stood up to Moheiji when it counted."
+            );
+        }
+    }
+
+    if (code === "E2" && F["Q37E-3"]) {
+        html = html.replace(
+            "A battered Independent ticket, stripped of most of its team and supposed to serve as General Affairs' junior partner, somehow surged ahead of expectations and blew up Moheiji's careful math. He thought he'd recruited a handy sidekick; instead, he gave you just enough oxygen to steal his thunder.",
+            "A battered Independent ticket—stripped of its HQ, permits, and gear after refusing Moheiji's ultimatum—somehow surged back on foot and blew up General Affairs' careful math. He thought cutting you loose would bury your run; instead, it gave you the sympathy wave that stole his thunder."
         );
     }
 
@@ -7776,10 +7811,13 @@ function choiceAllowed(cond, choiceText) {
     if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]));
 
     if (c === "Still a member") {
-        if (takafujiState.Route === "E" || takafujiState.CRC <= -50) return false;
+        const F = takafujiState.flags || {};
+
+        if (takafujiState.Route === "E" && !(takafujiState.currentQid === "Q39(BC/E-Alt)" && F["Q37E-3"])) return false;
+        if (takafujiState.CRC   <=  -50 && !(takafujiState.currentQid === "Q39(BC/E-Alt)" && F["Q37E-3"])) return false;
 
         const txt = choiceText || "";
-        if (txt.includes("Chisato") && takafujiState.Chisato <= -50) return false;
+        if (txt.includes("Chisato") && takafujiState.Chisato <= -50 && !F["chisatoReconciled"]) return false;
 
         return true;
     }
@@ -7901,7 +7939,7 @@ function applyEffects(effects) {
         }
     }
 
-    if ((takafujiState.Route === "A" || takafujiState.Route === "B") && takafujiState.Mouri <= -4) {
+    if ((takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]))) && takafujiState.Mouri <= -4) {
         takafujiState.Route     = "C";
         takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
 
@@ -8064,6 +8102,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     let promptText  = (takafujiState.ayamePassed && q.prompt_two_ind) ? q.prompt_two_ind : q.prompt;
     const F         = takafujiState.flags || {};
 
+    if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"]) {
+        promptText = promptText.replace(
+            "Mouri texts Chisato asking for a quick, late-night strategy check-in.",
+            "Mouri texts Chisato out of the blue asking for a quick, late-night word."
+        );
+    }
+
     if (qid === "Q19A" && !takafujiState.ayamePassed) {
         promptText = promptText.replace(
             'news breaks that Ayame has been disqualified for "procedural violations."',
@@ -8073,11 +8118,35 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q19C" && takafujiState.ayamePassed) promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
 
+    if (qid === "Q26" && takafujiState.Budget >= 3) {
+        promptText = promptText.replace(
+            "your team sets up a makeshift stage at the park near the Metro Station—a strategic bottleneck to catch spillover from Satsuki and Moheiji's bigger, well-funded rallies.",
+            "your team sets up a proper stage at the park near the Metro Station—a strategic bottleneck to go toe-to-toe with Satsuki and Moheiji's rallies."
+        );
+    }
+
     if (qid === "Q35" && takafujiState.Route === "E") {
         promptText = promptText.replace(
             "You need to deploy your own team to make sure your performance gets fair play. How do you coordinate your surrogates?",
             "With your team gone, you're on your own to make sure your performance gets fair play. How do you handle the spin room?"
         );
+    }
+
+    if (qid === "Q36ABCD") {
+        const yShare    = getCandidatePopularShare(1001);
+        const topOther  = Math.max(getCandidatePopularShare(1002), getCandidatePopularShare(1003));
+
+        if (yShare >= topOther + 3) {
+            promptText = promptText.replace(
+                "Your campaign is hovering right on the edge of a breakthrough,",
+                "Your campaign is holding a surprising lead heading into the final stretch,"
+            );
+        } else if (yShare < topOther - 8) {
+            promptText = promptText.replace(
+                "Your campaign is hovering right on the edge of a breakthrough,",
+                "Your campaign still faces an uphill climb in the numbers,"
+            );
+        }
     }
 
     if (qid === "Q38ABCD" && takafujiState.Route === "D" && takafujiState.Eighty > 0 && !F["Q36BCD-Alt-4"] && !F["Q37BCD-Alt-4"]) {
@@ -8156,6 +8225,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
             if (takafujiState.Route === "D" && F["mouriRejected"]) {
                 if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("rather than blowing up the partnership", "rather than picking a fight with Security");
+
+                if (ch.index === 2) {
+                    chText              = chText.replace("demand full control over our campaign strategy and access to Security's resources without strings", "demand access to Security's printing and logistical network without strings");
+                    previewOut.feedback = previewOut.feedback.replace("he concedes full operational control and opens", "he concedes and opens");
+                }
+
                 if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("losing Security's backing leaves your team", "cutting off Security's informal channel leaves your team");
             }
         }
@@ -8164,9 +8239,19 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             previewOut.feedback = previewOut.feedback.replace(", and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
         }
 
+        if (qid === "Q30" && (takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 1) {
+            previewOut.feedback = previewOut.feedback
+                .replace("while Mouri calmly tears the proposal apart in private—pointing out", "while Security's office issues a dry, pointed memo tearing the proposal apart—noting")
+                .replace("Mouri is livid", "Security is livid");
+        }
+
         if (qid === "Q31BCD" && (takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
             previewOut.feedback = "Creative clubs love the idea of open-market shopping, and without Security backing to lose, Mouri can only watch coolly from the sidelines—even as the 80% Rule ties directly into Takos' exclusive campus contract.";
             previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget");
+        }
+
+        if (qid === "Q33BCD" && takafujiState.answeredChoices && takafujiState.answeredChoices["Q30-1-3"] && ch.index === 4) {
+            previewOut.feedback = "You and Isara spend the entire day making the rounds with your shaken clubmates and volunteers to own up to the HR blunder, apologize directly, and clear the air. Seeing you swallow your pride alongside Isara's quiet sincerity gradually melts the lingering tension in HQ. By sunset, the whole team is back on the same page, pulling your campaign back from the brink";
         }
 
         if (qid === "Q33BCD" && takafujiState.Route !== "D" && ch.index === 3) {
@@ -8377,9 +8462,17 @@ cyoAdventure = function (a) {
     if (takafujiState.currentQid === "Q08"          && choiceIdx === 3) takafujiState.flags["mouriRejected"]        = true;
     if (takafujiState.currentQid === "Q14A"         && choiceIdx === 3) takafujiState.flags["Q14A-3"]               = true;
     if (takafujiState.currentQid === "Q14BCD"       && choiceIdx === 3) takafujiState.flags["Q14BCD-3"]             = true;
+    if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2) takafujiState.flags["mouriRejected"]        = false;
+    if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3) takafujiState.flags["Q33-3BCD-3"]           = true;
     if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"]         = true;
     if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
     if (takafujiState.currentQid === "Q38E")                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
+
+    if (takafujiState.Chisato <= -50 && (
+        (takafujiState.currentQid === "Q38E"        && choiceIdx === 2) ||
+        (takafujiState.currentQid === "Q38E-Alt"    && choiceIdx === 1) ||
+        (takafujiState.currentQid === "Q40E"        && choiceIdx === 2 && takafujiState.flags["Q38E-1"])
+    )) takafujiState.flags["chisatoReconciled"] = true;
 
     const prevRoute = takafujiState.Route;
     const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
@@ -8742,6 +8835,13 @@ function formatSatsukiEndingHtml(code) {
         }
     }
 
+    if (code === "S3" && !takafujiState.flags["AmiDismissed"]) {
+        html = html.replace(
+            "answer a retaliatory smear head-on, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.",
+            "weather a backstage leak without flinching, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, proving that even the Head Treasurer doesn't have to hide behind a script."
+        );
+    }
+
     if (takafujiState.flags["AmiDismissed"]) {
         if (code === "SM") {
             html = html.replace(
@@ -8792,7 +8892,7 @@ function choiceAllowed(cond) {
     const c = cond.trim();
 
     if (c === "Yuuki >= 3") return takafujiState.Yuuki >=   3;
-    if (c === "Yuuki <  3") return takafujiState.Yuuki <    3;
+    if (c === "Yuuki < 3")  return takafujiState.Yuuki <    3;
 
     return true;
 }
@@ -8937,7 +9037,15 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     const yuukiOut  = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
     const F         = takafujiState.flags || {};
+    const sLeading  = getCandidatePopularShare(1002) >= Math.max(getCandidatePopularShare(1001), getCandidatePopularShare(1003));
     let promptText  = q.prompt;
+
+    if (qid === "Q08" && !sLeading) {
+        promptText = promptText.replace(
+            "hurt your current polling lead.",
+            "cost you ground in a tightening race."
+        );
+    }
 
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) {
         promptText = promptText.replace(
@@ -8946,18 +9054,36 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
-    if (qid === "Q18" && !yuukiOut && takafujiState.Yuuki >= 3) {
-        promptText = promptText.replace(
-            "Who will you target with your first attack?",
-            "Across the stage, Moheiji flashes you an unusually knowing wave—making you briefly wonder if he knows something you don't. Who will you target with your first attack?"
-        );
+    if (qid === "Q18") {
+        if (!sLeading) {
+            promptText = promptText.replace(
+                "As the front-runner, this is your key opportunity",
+                "This is your key opportunity"
+            );
+        }
+
+        if (!yuukiOut && takafujiState.Yuuki >= 3) {
+            promptText = promptText.replace(
+                "Who will you target with your first attack?",
+                "Across the stage, Moheiji flashes you an unusually knowing wave—making you briefly wonder if he knows something you don't. Who will you target with your first attack?"
+            );
+        }
     }
 
-    if (qid === "Q19" && yuukiOut) {
-        promptText = promptText.replace(
-            "Moheiji's affable PR representatives and Yuuki's passionate club surrogates are already working the reporters",
-            "Moheiji's affable PR representatives are already working the reporters"
-        );
+    if (qid === "Q19") {
+        if (!sLeading) {
+            promptText = promptText.replace(
+                "As the Head Treasurer and front-runner,",
+                "As Head Treasurer,"
+            );
+        }
+
+        if (yuukiOut) {
+            promptText = promptText.replace(
+                "Moheiji's affable PR representatives and Yuuki's passionate club surrogates are already working the reporters",
+                "Moheiji's affable PR representatives are already working the reporters"
+            );
+        }
     }
 
     if (qid === "Q20" && yuukiOut) {
@@ -8973,7 +9099,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "pivots to Yuuki's push to repeal the mandate—and a brewing scandal implicating Chisato's father."
         );
     } else if (qid === "Q21" && yuukiOut) {
-        promptText = "After exhausting the air out of the 80% Rule debate, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
+        promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a fresh rumor—anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this unexpected development?";
     }
 
 
@@ -9011,6 +9137,22 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q20" && yuukiOut && ch.index === 2) {
             chText              = "Quietly offer Yuuki the use of a spare Treasury room to serve as the temporary clubroom away from the cameras";
             previewOut.feedback = previewOut.feedback.replace("the temporary workspace lets Yuuki's team get back on their feet.", "the temporary clubroom lets Yuuki and his clubmates get back on their feet.");
+        }
+
+        if (qid === "Q20" && ch.index === 3) {
+            if (yuukiOut) {
+                chText = chText.replace("check on Yuuki and his team", "check on Yuuki and his clubmates");
+
+                previewOut.feedback = previewOut.feedback.replace(
+                    "You bring them a small, neatly wrapped box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it.",
+                    "You keep the visit brief and composed—leaving the unopened box of chocolates back on your desk—and simply verify that everyone is unharmed."
+                );
+            } else if (F["DateRevealed"]) {
+                previewOut.feedback = previewOut.feedback.replace(
+                    "only for Yuuki to awkwardly hide it behind his back before Chisato sees it.",
+                    "drawing a warm, grateful smile from Yuuki while Chisato rolls her eyes with a knowing grin."
+                );
+            }
         }
 
         if (qid === "Q21" && yuukiOut && ch.index === 1) {

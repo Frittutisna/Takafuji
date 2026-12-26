@@ -760,7 +760,7 @@ Still, single-issue club voters look mildly puzzled by the sudden shift in focus
 {Poise += 1, Poll += 1, Clubs += 2, FinAid -= 4, Gov -= 3, Econ -= 2}
 
 Q27. [Town Hall] The debate stage is set for the Town Hall-style event in the Main Hall.
-The order goes Satsuki, Moheiji, then you.
+Having drawn lots backstage, the speaking order goes Satsuki, Moheiji, then you.
 Satsuki opens with fiscal reform and cutting non-essential line items—a thinly veiled jab at FinAid grants.
 Moheiji follows with an upbeat, joking riff that charms the crowd while quietly pitching essentially the same cost-cutting logic.
 What is your opening statement?
@@ -977,10 +977,10 @@ You watch a very average movie, eat lunch at a diner, and pick out a small neckl
 She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her.
 As you get back to the CRC room at dusk, she finally confesses something to you...)
 [ ] Isara
-(Q30-1): (You and Isara spend the entire day on an earnest apology tour across town.
-You track down every member who walked out to own up to the HR blunder, apologize directly, and ask for another shot.
-Seeing you swallow your pride alongside Isara's quiet sincerity gradually softens their anger.
-By sunset, one by one, the whole team agrees to come back, pulling your campaign back from the brink)
+(Q30-1): (You and Isara spend the entire day on an earnest apology tour across campus.
+You track down everyone who stepped back, owning up to the mess and asking for another shot.
+Seeing you swallow your pride alongside Isara's quiet sincerity gradually softens their frustration.
+By sunset, most of your crew agreed to come back, pulling your campaign from the edge of a cliff)
 {CRC += 25}
 Else: (You and Isara head into town for a much-needed break from election stress.
 You grab lunch at a quiet cafe, enjoy a good slice of chocolate mousse, browse a local bookstore, and stroll through the park away from Student Council politics.
@@ -1013,7 +1013,7 @@ You avoid any tabloid risk, though turning down the favor leaves the rest of you
 Q33-3BCD. [Black] Recalling the shadow trailing you outside the grocery store,
 everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears.
 Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri.
-There, Mouri lays his cards on the table without theatrics: Security quietly diverted funds to keep Michiru's friend Kana on life support after an investigation into the Katagiri–General Affairs deal went sideways.
+There, Mouri lays his cards on the table without theatrics: Security quietly diverted funds to keep Michiru's friend Kana on life support after an investigation into the Katagiri-General Affairs deal went sideways.
 His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day.
 How do you respond?
 [ ] Tell the CRC everything right away—I won't cover for Mouri even if he claims he's protecting Kana and Michiru
@@ -1085,7 +1085,7 @@ Even Moheiji's folksy banter stalls for a beat as his numbers take a real hit)
 His warm, relatable delivery wins nods from casual viewers, leaving the exchange a wash)
 {Gov += 1, FinAid += 1}
 
-Q34-3ABCD. [Debate] You step to the center of the stage, taking a steady breath before addressing both front-runners at once.
+Q34-3ABCD. [Debate] You step to the center of the stage, taking a steady breath before addressing the Big Three.
 How do you press them simultaneously?
 [ ] Between Satsuki's rigid cuts and Moheiji's backroom favors, isn't it obvious neither of you is listening to regular students?
 (Your diehard supporters cheer loudly and club spirits rise,
@@ -1440,7 +1440,7 @@ Staying this poised after everything that just happened impresses even skeptical
 The FinAid section rises in loud applause, rallying strong turnout from your core reform base and giving your polling a solid final boost)
 {Poll += 2, FinAid -= 5, Gov -= 2}
 
-Q40E. [GA-Puppet, Q39E or Q39(BC/E-Alt)-Success] The debate moderator introduces you, and thousands of eyes in the packed auditorium turn toward the podium.
+Q40E. [GA-Puppet, Q39E or Q39(BC/E-Alt)-Success] The moderator introduces you, and thousands of eyes in the packed auditorium turn toward the podium.
 Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod.
 Satsuki waits in silence across the aisle.
 The student body holds its breath, waiting to hear what the Independent candidate has to say.
