@@ -1,17 +1,23 @@
+18 for 18 [Election.png]
+Carry all 18 precincts
+
 2AM Intruder [Satsuki.webp]
 Hand Yuuki to the dorm monitors
 
-Amendment Powers [Election.png]
-Win with at least two-thirds of the popular vote
+80% Off [Yuuki.webp]
+Don't back down from the 80% Rule repeal and win the Presidency
 
-Behind Enemy Lines [Yuuki.webp]
+Audit the Auditors [Yuuki.webp]
 Carry the Treasury HQ
 
-Biting the Hand [Yuuki.webp]
-Burn the bridge with Mouri
+Charter Rewrite [Election.png]
+Win with at least two-thirds of the popular vote
 
-Clean Sweep [Election.png]
-Carry all 18 precincts
+Cleared Her Desk [Satsuki.webp]
+Drop out of the race
+
+Company Man [Yuuki.webp]
+Get pulled deeper into Mouri's machine than you intended
 
 Degree in Marketing [Satsuki.webp]
 Approve the gratuitous cover
@@ -19,59 +25,53 @@ Approve the gratuitous cover
 Den of Traitors [Satsuki.webp]
 Lose the Treasury HQ
 
-Election Newbie [Election.png]
-Lose on Very Easy difficulty
+Dirty Laundry [Yuuki.webp]
+Unearth Takafuji's darkest secrets and win the Presidency
 
-Four-Fifths Clause [Yuuki.webp]
-Don't back down from the 80% Rule repeal and win the Presidency
+Et Tu, Oojima? [Yuuki.webp]
+Double-cross Moheiji and win the Presidency
+
+First Since '03 [Yuuki.webp]
+Clear the Primary threshold
 
 Frenzy MAX [Election.png]
 Break the Primary so hard that the Runoff refuses to load
 
-Heart of the Hobbyists [Satsuki.webp]
-Carry the Arts and Hobbies Wing
-
 Hope and Change [Yuuki.webp]
 Mimic Obama on the campaign trail
-
-Hostile Takeover [Yuuki.webp]
-Double-cross Moheiji and win the Presidency
 
 Kenkou Hoken [Yuuki.webp]
 Get slashed
 
-Locked Down [Yuuki.webp]
-Get pulled deeper into Mouri's machine than you intended
-
 Long-Form Audit [Election.png]
 Roast the birther conspiracy with an audit joke
+
+Margin of Error [Election.png]
+Win by less than 0.5%
+
+Off the Leash [Yuuki.webp]
+Burn the bridge with Mouri
 
 Offensive Coordinator [Yuuki.webp]
 Make Moheiji talk like one
 
-Past the Line [Yuuki.webp]
-Clear the Primary threshold
+Overqualified [Election.png]
+Win on Very Hard difficulty
 
-Queen of Hearts [Satsuki.webp]
+Participation Ribbon [Election.png]
+Lose on Very Easy difficulty
+
+Public Disclosure [Satsuki.webp]
 Admit your relationship with Yuuki on stage and win the Presidency
 
-Recount Margins [Election.png]
-Win by less than 0.5%
-
-Shadow Minister [Yuuki.webp]
-Unearth Takafuji's darkest secrets and win the Presidency
+Save the Date [Yuuki.webp]
+Get married
 
 Sponsored by BetterHelp [Satsuki.webp]
 Stop Hazuki from drinking away her woes
 
-Takafuji Legend [Election.png]
-Win on Very Hard difficulty
-
 Twelve Thousand Yen [Yuuki.webp]
 Win on a pure grassroots campaign
 
-Voluntary Audit [Satsuki.webp]
-Drop out of the race
-
-Wedding Bells [Yuuki.webp]
-Get married
+Voted for the Cuts [Satsuki.webp]
+Carry the Arts and Hobbies Wing

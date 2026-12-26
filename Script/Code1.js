@@ -310,25 +310,33 @@ campaignTrail_temp.modBoxTheme = {
 };
 
 campaignTrail_temp.achievements = {
+    "18 for 18": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Carry all 18 precincts"
+    },
     "2AM Intruder": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
         "description": "Hand Yuuki to the dorm monitors"
     },
-    "Amendment Powers": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
-        "description": "Win with at least two-thirds of the popular vote"
+    "80% Off": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Don't back down from the 80% Rule repeal and win the Presidency"
     },
-    "Behind Enemy Lines": {
+    "Audit the Auditors": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Carry the Treasury HQ"
     },
-    "Biting the Hand": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Burn the bridge with Mouri"
-    },
-    "Clean Sweep": {
+    "Charter Rewrite": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
-        "description": "Carry all 18 precincts"
+        "description": "Win with at least two-thirds of the popular vote"
+    },
+    "Cleared Her Desk": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
+        "description": "Drop out of the race"
+    },
+    "Company Man": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Get pulled deeper into Mouri's machine than you intended"
     },
     "Degree in Marketing": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
@@ -338,81 +346,73 @@ campaignTrail_temp.achievements = {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
         "description": "Lose the Treasury HQ"
     },
-    "Election Newbie": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
-        "description": "Lose on Very Easy difficulty"
-    },
-    "Four-Fifths Clause": {
+    "Dirty Laundry": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Don't back down from the 80% Rule repeal and win the Presidency"
+        "description": "Unearth Takafuji's darkest secrets and win the Presidency"
+    },
+    "Et Tu, Oojima?": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Double-cross Moheiji and win the Presidency"
+    },
+    "First Since '03": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Clear the Primary threshold"
     },
     "Frenzy MAX": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "description": "Break the Primary so hard that the Runoff refuses to load"
     },
-    "Heart of the Hobbyists": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
-        "description": "Carry the Arts and Hobbies Wing"
-    },
     "Hope and Change": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Mimic Obama on the campaign trail"
-    },
-    "Hostile Takeover": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Double-cross Moheiji and win the Presidency"
     },
     "Kenkou Hoken": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Get slashed"
     },
-    "Locked Down": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Get pulled deeper into Mouri's machine than you intended"
-    },
     "Long-Form Audit": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "description": "Roast the birther conspiracy with an audit joke"
+    },
+    "Margin of Error": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Win by less than 0.5%"
+    },
+    "Off the Leash": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Burn the bridge with Mouri"
     },
     "Offensive Coordinator": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Make Moheiji talk like one"
     },
-    "Past the Line": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Clear the Primary threshold"
+    "Overqualified": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Win on Very Hard difficulty"
     },
-    "Queen of Hearts": {
+    "Participation Ribbon": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
+        "description": "Lose on Very Easy difficulty"
+    },
+    "Public Disclosure": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
         "description": "Admit your relationship with Yuuki on stage and win the Presidency"
     },
-    "Recount Margins": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
-        "description": "Win by less than 0.5%"
-    },
-    "Shadow Minister": {
+    "Save the Date": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Unearth Takafuji's darkest secrets and win the Presidency"
+        "description": "Get married"
     },
     "Sponsored by BetterHelp": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
         "description": "Stop Hazuki from drinking away her woes"
     },
-    "Takafuji Legend": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
-        "description": "Win on Very Hard difficulty"
-    },
     "Twelve Thousand Yen": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Win on a pure grassroots campaign"
     },
-    "Voluntary Audit": {
+    "Voted for the Cuts": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp",
-        "description": "Drop out of the race"
-    },
-    "Wedding Bells": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Get married"
+        "description": "Carry the Arts and Hobbies Wing"
     }
 };
 

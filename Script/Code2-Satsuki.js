@@ -20316,14 +20316,14 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
     const isVeryHard = Number(campaignTrail_temp.difficulty_level_id) === 5 || Number(campaignTrail_temp.difficulty_level_multiplier) <= 0.85;
 
     if (code === "SX") {
-        unlock("Voluntary Audit");
-        if (isVeryEasy) unlock("Election Newbie");
+        unlock("Cleared Her Desk");
+        if (isVeryEasy) unlock("Participation Ribbon");
 
         return;
     }
 
     if (takafujiState.forcedEnding) return;
-    if (code === "S3")              unlock("Queen of Hearts");
+    if (code === "S3")              unlock("Public Disclosure");
 
     const sorted        = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const totalV        = sorted.reduce((acc, r) => acc + (Number(r.popular_votes) || 0), 0);
@@ -20334,7 +20334,7 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
     const ahState       = stateResults.find(s => Number(s.state) === 105);
     const ahTop         = ahState && Array.isArray(ahState.result) && ahState.result.length ? ahState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
 
-    if (ahTop && Number(ahTop.candidate) === 1002 && (Number(ahTop.votes) || 0) > 0) unlock("Heart of the Hobbyists");
+    if (ahTop && Number(ahTop.candidate) === 1002 && (Number(ahTop.votes) || 0) > 0) unlock("Voted for the Cuts");
 
     const trState   = stateResults.find(s => Number(s.state) === 111);
     const trTop     = trState && Array.isArray(trState.result) && trState.result.length ? trState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
@@ -20344,13 +20344,13 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
     if (stateResults.length >= 18 && stateResults.every(st => {
         const top = Array.isArray(st.result) && st.result.length ? st.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
         return top && Number(top.candidate) === 1002 && (Number(top.votes) || 0) > 0;
-    })) unlock("Clean Sweep");
+    })) unlock("18 for 18");
 
     if (won) {
-        if (winPct >= (200 / 3))        unlock("Amendment Powers");
-        if ((winPct - secPct) < 0.5)    unlock("Recount Margins");
-        if (isVeryHard)                 unlock("Takafuji Legend");
-    } else if (isVeryEasy)              unlock("Election Newbie");
+        if (winPct >= (200 / 3))        unlock("Charter Rewrite");
+        if ((winPct - secPct) < 0.5)    unlock("Margin of Error");
+        if (isVeryHard)                 unlock("Overqualified");
+    } else if (isVeryEasy)              unlock("Participation Ribbon");
 }
 
 endingPicker = function (out, totv, aa, quickstats) {

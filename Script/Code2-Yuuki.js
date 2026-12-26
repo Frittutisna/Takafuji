@@ -25884,7 +25884,7 @@ function applyEffects(effects) {
         takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
         mouriDropped            = true;
 
-        if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Biting the Hand");
+        if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Off the Leash");
     }
 
     syncCandidateEndingMessages();
@@ -26423,7 +26423,7 @@ function finalizeTakafujiPrimary() {
     }
 
     takafujiState.primaryPassed = true;
-    if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Past the Line");
+    if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("First Since '03");
 
     takafujiState.ayamePassed                   = ayamePassed;
     campaignTrail_temp.primary                  = false;
@@ -26513,7 +26513,7 @@ cyoAdventure = function (a) {
     if (unlockAch) {
         if (takafujiState.currentQid === "Q23"      && choiceIdx === 4) unlockAch("Hope and Change");
         if (takafujiState.currentQid === "Q29"      && choiceIdx === 2) unlockAch("Long-Form Audit");
-        if (takafujiState.currentQid === "Q33-1BCD" && choiceIdx === 1) unlockAch("Wedding Bells");
+        if (takafujiState.currentQid === "Q33-1BCD" && choiceIdx === 1) unlockAch("Save the Date");
     }
 
     const outcome       = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
@@ -26524,8 +26524,8 @@ cyoAdventure = function (a) {
         outcome.feedback    = (outcome.feedback || "").trim() ? (outcome.feedback.trim() + " " + dropNote) : dropNote;
     }
 
-    if (unlockAch && hadMouriBefore && takafujiState.Route === "C")                                                                         unlockAch("Biting the Hand");
-    if (unlockAch && (prevRoute === "B" || (prevRoute === "D" && !takafujiState.flags["mouriRejected"])) && takafujiState.Route === "A")    unlockAch("Locked Down");
+    if (unlockAch && hadMouriBefore && takafujiState.Route === "C")                                                                         unlockAch("Off the Leash");
+    if (unlockAch && (prevRoute === "B" || (prevRoute === "D" && !takafujiState.flags["mouriRejected"])) && takafujiState.Route === "A")    unlockAch("Company Man");
 
     const fbText    = (outcome.feedback || "").trim();
     const fbRow     = campaignTrail_temp.answer_feedback_json.find(f => Number(f.fields.answer) === ansPk);
@@ -26647,14 +26647,14 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     if (code === "Z2") unlock("Kenkou Hoken");
 
     if (takafujiState.forcedEnding) {
-        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3"].includes(code) && isVeryEasy) unlock("Election Newbie");
+        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3"].includes(code) && isVeryEasy) unlock("Participation Ribbon");
         return;
     }
 
     const endingAchMap = {
         C1: "Twelve Thousand Yen",
-        D1: "Shadow Minister",
-        E1: "Hostile Takeover",
+        D1: "Dirty Laundry",
+        E1: "Et Tu, Oojima?",
         E2: "Offensive Coordinator"
     };
 
@@ -26669,19 +26669,19 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     const trState       = stateResults.find(s => Number(s.state) === 111);
     const trTop         = trState && Array.isArray(trState.result) && trState.result.length ? trState.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
 
-    if (trTop && Number(trTop.candidate) === 1001 && (Number(trTop.votes) || 0) > 0) unlock("Behind Enemy Lines");
+    if (trTop && Number(trTop.candidate) === 1001 && (Number(trTop.votes) || 0) > 0) unlock("Audit the Auditors");
 
     if (stateResults.length >= 18 && stateResults.every(st => {
         const top = Array.isArray(st.result) && st.result.length ? st.result.slice().sort((a, b) => (Number(b.votes) || 0) - (Number(a.votes) || 0))[0] : null;
         return top && Number(top.candidate) === 1001 && (Number(top.votes) || 0) > 0;
-    })) unlock("Clean Sweep");
+    })) unlock("18 for 18");
 
     if (won) {
-        if (winPct >= (200 / 3))                                                                                                                                                        unlock("Amendment Powers");
-        if ((winPct - secPct) < 0.5)                                                                                                                                                    unlock("Recount Margins");
-        if (takafujiState.seenQids && takafujiState.seenQids["Q36BCD-Alt"] && takafujiState.Eighty > 0 && !takafujiState.flags["Q36BCD-Alt-4"] && !takafujiState.flags["Q37BCD-Alt-4"]) unlock("Four-Fifths Clause");
-        if (isVeryHard)                                                                                                                                                                 unlock("Takafuji Legend");
-    } else if (isVeryEasy) unlock("Election Newbie");
+        if (winPct >= (200 / 3))                                                                                                                                                        unlock("Charter Rewrite");
+        if ((winPct - secPct) < 0.5)                                                                                                                                                    unlock("Margin of Error");
+        if (takafujiState.seenQids && takafujiState.seenQids["Q36BCD-Alt"] && takafujiState.Eighty > 0 && !takafujiState.flags["Q36BCD-Alt-4"] && !takafujiState.flags["Q37BCD-Alt-4"]) unlock("80% Off");
+        if (isVeryHard)                                                                                                                                                                 unlock("Overqualified");
+    } else if (isVeryEasy) unlock("Participation Ribbon");
 }
 
 endingPicker = function (out, totv, aa, quickstats) {
