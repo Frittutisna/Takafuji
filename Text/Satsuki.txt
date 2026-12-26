@@ -595,7 +595,7 @@ while voters see straight through Moheiji's convenient stickling for the rules)
 Even after stretching the pause as far as the rules allow, Yuuki still hasn't returned when proceedings resume.
 The delay couldn't save his slot, but your calm handling of a genuine crisis and refusal to exploit an empty podium earn you broad respect and a strong polling boost)
 {Gov += 1, Optics -= 1, Poise += 2, Poll += 3}
-[ ] Follow the bylaws as written and simply wait to take the stage
+[Yuuki < 3] Follow the bylaws as written and simply wait to take the stage
 (You stay seated in quiet composure while the hall murmurs over the empty first slot. Moheiji delivers his warm, breezy second address, and you follow on schedule.
 Procedurally, you did nothing wrong, but sitting silently through a rival's sudden disappearance reinforces the stereotype that you are cold and rigid, costing you noticeable support)
 {Gov += 2, Optics += 3, Poll -= 3}

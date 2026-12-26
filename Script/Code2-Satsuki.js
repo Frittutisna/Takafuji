@@ -8545,7 +8545,7 @@ const takafujiBank = {
             },
             {
                 "index": 3,
-                "cond": "",
+                "cond": "Yuuki < 3",
                 "text": "Follow the bylaws as written and simply wait to take the stage",
                 "outcomes": [
                     {
@@ -18525,9 +18525,10 @@ function syncCandidateEndingMessages() {
 
 function choiceAllowed(cond) {
     if (!cond) return true;
-
     const c = cond.trim();
-    if (c === "Yuuki >= 3") return takafujiState.Yuuki >= 3;
+
+    if (c === "Yuuki >= 3") return takafujiState.Yuuki >=   3;
+    if (c === "Yuuki <  3") return takafujiState.Yuuki <    3;
 
     return true;
 }
