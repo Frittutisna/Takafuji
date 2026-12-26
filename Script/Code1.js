@@ -318,10 +318,6 @@ campaignTrail_temp.achievements = {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "description": "Win with at least two-thirds of the popular vote"
     },
-    "Ashes and Rust": {
-        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
-        "description": "Double-cross Moheiji and win the Presidency"
-    },
     "Behind Enemy Lines": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Carry the Treasury HQ"
@@ -361,6 +357,10 @@ campaignTrail_temp.achievements = {
     "Hope and Change": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Mimic Obama on the campaign trail"
+    },
+    "Hostile Takeover": {
+        "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
+        "description": "Double-cross Moheiji and win the Presidency"
     },
     "Kenkou Hoken": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
@@ -402,7 +402,7 @@ campaignTrail_temp.achievements = {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Election.png",
         "description": "Win on Very Hard difficulty"
     },
-    "Unbought Horizon": {
+    "Twelve Thousand Yen": {
         "image": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Yuuki.webp",
         "description": "Win on a pure grassroots campaign"
     },

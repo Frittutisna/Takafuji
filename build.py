@@ -7767,7 +7767,7 @@ function zeroCandidate(candPk) {
     }
 }
 
-function formatYuukiEndingHtml(code) {
+function formatYuukiEndingHtml(code, overall_results) {
     const end = takafujiEndings[code] || takafujiEndings["XY"];
     if (!end) return "";
 
@@ -7777,35 +7777,80 @@ function formatYuukiEndingHtml(code) {
     const sawDReveal    = !!(takafujiState.seenQids         && takafujiState.seenQids["Q33-3BCD"]);
     const sawQ13A       = !!(takafujiState.seenQids         && takafujiState.seenQids["Q13A"]);
     const q13aBackend   = !!(takafujiState.answeredChoices  && takafujiState.answeredChoices["Q13A-2"]);
+    const res           = Array.isArray(overall_results)    && overall_results.length ? overall_results : (campaignTrail_temp.final_overall_results || []);
+    const sorted        = res.slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const winnerPk      = sorted[0] ? Number(sorted[0].candidate) : 1002;
+    const winMoheiji    = winnerPk === 1003;
+    const winAyame      = winnerPk === 1004;
+
+    if (winMoheiji || winAyame) {
+        const wName = winMoheiji ? "Moheiji"            : "Ayame";
+        const wDept = winMoheiji ? "General Affairs"    : "Ayame's camp";
+        const wPron = winMoheiji ? "his"                : "her";
+
+        if (code === "A2") {
+            html = html.replace("Second place, right behind Satsuki.",                  "Second place, right behind " + wName + ".");
+            html = html.replace("at least Treasury can't just steamroll us tomorrow.",  "at least " + wDept + " can't just steamroll us tomorrow.");
+
+            if (winMoheiji) {
+                html = html.replace(
+                    "Ten minutes later, Mouri is leaning back in his office chair, tapping a pencil against the General Affairs column on his precinct sheet. He looks weirdly pleased for a guy whose candidate lost.",
+                    "Ten minutes later, Mouri is leaning back in his office chair, tapping a pencil against the Treasury column on his precinct sheet. He looks annoyed that Moheiji still slipped through, though not enough to drop his smile."
+                );
+            }
+        } else if (code === "A3") {
+            html = html.replace("Third place means Satsuki takes the office next week,", "Third place means " + wName + " takes the office next week,");
+        } else if (code === "B2") {
+            html = html.replace("Close enough to hurt, still second to Satsuki.", "Close enough to hurt, still second to " + wName + ".");
+
+            html = html.replace(
+                "It's a rep from Satsuki's camp, already looking to cut a deal before tomorrow morning.",
+                winMoheiji
+                    ? "It's one of Moheiji's aides, grinning like he's known you for years, already looking to cut a deal before tomorrow morning."
+                    : "It's a rep from Ayame's camp, already looking to cut a deal before tomorrow morning."
+            );
+        } else if (code === "B3") {
+            html = html.replace("Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table.", wName + " takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at " + wPron + " table.");
+        } else if (code === "C2") {
+            html = html.replace("WE LOST TO SATSUKI BY NINETY EIGHT VOTES.", "WE LOST TO " + wName.toUpperCase() + " BY NINETY EIGHT VOTES.");
+            html = html.replace("Two of Satsuki's aides just left the clubroom.", "Two of " + wName + "'s aides just left the clubroom.");
+        } else if (code === "C3") {
+            html = html.replace("Tomorrow Satsuki takes the chair,", "Tomorrow " + wName + " takes the chair,");
+        } else if (code === "D2") {
+            html = html.replace("Close second behind Satsuki.", "Close second behind " + wName + ".");
+            html = html.replace("Mouri and one of Satsuki's senior aides step into the clubroom.", "Mouri and one of " + wName + "'s senior aides step into the clubroom.");
+            html = html.replace("Satsuki's aide gives a stiff nod.", wName + "'s aide gives a stiff nod.");
+        } else if (code === "D3") {
+            html = html.replace("Satsuki takes the office tomorrow, and the CRC is left hoping her new council goes easy on you.", wName + " takes the office tomorrow, and the CRC is left hoping " + wPron + " new council goes easy on you.");
+        } else if (code === "E2") {
+            html = html.replace("while Satsuki's victory banner flashes on the wall monitor.", "while " + wName + "'s victory banner flashes on the wall monitor.");
+            html = html.replace("Finishing second behind Satsuki gives you enough leverage to keep the CRC safe next term.", "Finishing second behind " + wName + " gives you enough leverage to keep the CRC safe next term.");
+        }
+    }
 
     if (code === "PA" || code === "A3") {
         if (!sawQ13A) {
             if (code === "PA") {
                 html = html.replace(
-                    "Students noticed the stiff, top-down flyers and the uniformed aides around your booth, and most of them simply walked past.",
-                    "Word of Security's sudden last-minute funding and logistical push spread fast, and plenty of skeptical students simply walked past."
-                );
-
-                html = html.replace(
-                    "Outside in the hall, the Security aides assigned to your booth are already packing up their crates with polite, brisk efficiency.",
-                    "Outside in the hall, two Security aides are already packing up the borrowed printing gear and crates with polite, brisk efficiency."
+                    "4x folding tables (collected from booth by uniformed Security aides)",
+                    "4x folding tables (emergency last-minute loan, collected from clubroom)"
                 );
             } else {
                 html = html.replace(
-                    "The stiff, top-down canvassing, the obvious Security presence around your booth, and your heavy reliance on Mouri's team undercut your outsider appeal.",
-                    "Security's sudden emergency funding, Mouri's quiet hand behind your logistics, and your heavy reliance on his team undercut your outsider appeal."
+                    "They're the same uniformed aides who stood around your booth all week, packing up the printers fast, like they've been waiting in the hall since eight.",
+                    "You've barely spoken two words to them all week, and they pack up Security's borrowed printers fast, like they've been waiting in the hall since eight."
                 );
             }
         } else if (q13aBackend) {
             if (code === "PA") {
                 html = html.replace(
-                    "the uniformed aides around your booth,",
-                    "the Security crates stacked behind your booth,"
+                    "4x folding tables (collected from booth by uniformed Security aides)",
+                    "4x folding tables (collected from back-room Security crates)"
                 );
             } else {
                 html = html.replace(
-                    "the obvious Security presence around your booth,",
-                    "the unmistakable Security machinery behind your campaign,"
+                    "the same uniformed aides who stood around your booth all week,",
+                    "the same aides who hauled Security's crates into the back room all week,"
                 );
             }
         }
@@ -7813,187 +7858,144 @@ function formatYuukiEndingHtml(code) {
 
     if (code === "PD" && F["mouriRejected"]) {
         html = html.replace(
-            "Trying to pair Mouri's behind-the-scenes advice with an independent message left you straddling the fence—a bit too tied to Security for diehard outsiders, yet a bit too unconventional for cautious moderates.",
-            "Running without departmental backing while trying to stay clear of Security's quiet shadow left your campaign stretched thin."
+            "Missed 10% by a hair. The last precinct posts, and the tiny gap stays right where it is.",
+            "Missed 10% by a hair. Running without a department behind you only stretched so far."
         );
     }
 
     if (!F["mouriRejected"]) {
         if (code === "PC") {
             html = html.replace(
-                "a result everyone in the room, deep down, knew was the likeliest outcome the moment you politely turned Mouri down.",
-                "a harsh reality check after your brief partnership with Mouri collapsed before Primary Day."
-            );
-
-            html = html.replace(
-                "Running a true Independent campaign with no departmental backing, no big budget, and no organized machine was an uphill battle from day one.",
-                "Finishing the Primary as a true Independent after losing Security's backing left you scrambling on a shoestring budget with no organized machine behind you."
+                "Under 10%, which nobody in the room is shocked by after you turned Mouri down.",
+                "Under 10%, a rough landing after your brief partnership with Mouri blew up before Primary Day."
             );
         } else if (code === "C1") {
             html = html.replace(
-                "Against every early projection, on a shoestring budget, and without backing from any of the Big Three,",
-                "Against every early projection, after walking away from Security's backing and finishing the race on a shoestring budget,"
+                "\"We did that on twelve thousand yen!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks.",
+                "\"We dumped Security and STILL won!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks."
             );
         } else if (code === "C2") {
             html = html.replace(
-                "You ran a completely independent campaign with no departmental backing, no big budget, and no institutional machine, and you pushed the front-runner all the way to the wire.",
-                "After breaking with Security and finishing the race on your own with no big budget and no institutional machine, you still pushed the front-runner all the way to the wire."
+                "[21:43] Non-chan: So we survived.",
+                "[21:43] Non-chan: Even after dumping Security mid-race, we survived."
             );
         } else if (code === "C3") {
             html = html.replace(
-                "Inside the CRC room, there are no bitter post-mortems, no shady deals to hide, and no compromised principles to explain away.",
-                "Inside the CRC room, there are no bitter post-mortems—you walked away from Security when it mattered and finished the race on your own terms."
+                "First unbacked Independent to reach the Runoff since 2003, and you made both Treasury and General Affairs sweat under the Main Hall lights.",
+                "After breaking with Security and finishing on your own, you still made both Treasury and General Affairs sweat under the Main Hall lights."
             );
         }
     }
 
     if (code === "D1" && !sawDReveal) {
         html = html.replace(
-            "You didn't win this race on idealism alone; you won it by digging into the Katagiri-General Affairs mess, trading on sensitive files, and using Security's leverage to undercut your rivals when it counted.",
-            "You won the vote on your own legs, yet ever since you caught Michiru tailing you outside Takos, you could feel Security's quiet machinery humming just beneath the race—even if you never pulled back the curtain to see how deep it ran."
-        );
-
-        html = html.replace(
-            "\"You pulled on the right threads until the whole board tipped your way. But don't kid yourself into thinking you dismantled the game—you just took over the best seat at the table.\"",
-            "\"You noticed the shadow behind your campaign and chose not to pull the thread. Smart—most people don't want to see what keeps this academy running until they're sitting in that chair.\""
+            "You got more mileage out of those files than I expected.<br> Just don't mistake winning the chair for cleaning up what's underneath it.",
+            "You noticed the shadow behind your campaign and chose not to pull the thread.<br> Smart. Most people don't want to see what runs this school until they're sitting in that chair."
         );
     }
 
     if (code === "D2" && !sawDReveal) {
         html = html.replace(
-            "After what you uncovered about the Katagiri Faction and Security's quiet accounting, sitting in the President's chair would have put you right in the middle of a mess you couldn't easily contain.",
-            "Ever since you caught Michiru tailing you outside Takos, you could feel gears turning behind Security's curtain—and sitting in the President's chair would have dropped you straight into a mess you never fully mapped out."
-        );
-
-        html = html.replace(
-            "\"You keep the Katagiri records and Kana's arrangement out of the papers, and in return, your club's budget and status stay completely off the chopping block.\"",
-            "\"You never went digging into Security's internal business, and in return, your club's budget and status stay completely off the chopping block.\""
-        );
-
-        html = html.replace(
-            "You protected your friends, yet you did it by cutting a silent truce with the very backroom politics you tried to expose—safe for now, as long as everyone keeps their side of the bargain.",
-            "You protected your friends, yet you did it by accepting a quiet truce with the shadows you never chased down—safe for now, as long as nobody starts asking questions."
+            "\"Keep the Katagiri records and Kana's arrangement out of the papers, and your club's budget stays off the chopping block.\"",
+            "\"You stayed out of Security's internal business, and your club's budget stays off the chopping block.\""
         );
     }
 
     if (code === "D3" && !sawDReveal) {
         html = html.replace(
-            "You dug too deep without the backing to protect yourself. By stepping away from the campaign trail to chase down Security's internal cover-up, Michiru's background, and the Katagiri Faction's ties, you picked a fight with people who knew every rule of campus administration better than you did. Mouri didn't need to attack you publicly—his office simply tightened the screws on logistics, permits, and schedules until your ground game ran out of steam.",
-            "Ever since you caught Michiru tailing you outside Takos, you sensed Security's quiet shadow hanging over the race—yet without committing to dig into what Mouri was hiding or securing the backing to counter it, your ground game slowly ran out of steam."
+            "Mouri never had to touch you in public. His office just choked your permits until your ground game died out.",
+            "Ever since you caught Michiru outside Takos, you knew Security was hovering over the race. Without digging in or finding a way to push back, your ground game ran out of gas."
         );
 
         html = html.replace(
-            "Before the broadcast wraps up, two Security aides stop by to collect the files and copies tied to Mouri's internal investigation. They don't raise their voices, just a quick, thorough sweep that leaves your desk bare. Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that the matter is closed.",
-            "Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that her monitoring detail is closed."
+            "Before the broadcast wraps up, two Security aides stop by to collect the files tied to Mouri's internal investigation. Three minutes later, your desk is bare. Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that the matter is closed.",
+            "Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that her monitoring detail is closed."
         );
     } else if (code === "D3" && sawDReveal) {
         if (F["Q33-3BCD-3"]) {
             html = html.replace(
-                "Michiru stands near the corner, looking down with quiet guilt,",
-                "Michiru stands near the corner, her expression quiet and resolute,"
+                "Michiru stands near the corner with her hands jammed into her pockets,",
+                "Michiru stands near the corner, her expression steady,"
             );
 
             html = html.replace(
-                "Before the broadcast wraps up, two Security aides stop by to collect the files and copies tied to Mouri's internal investigation. They don't raise their voices, just a quick, thorough sweep that leaves your desk bare. Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that the matter is closed.",
-                "Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that her monitoring detail is closed—along with the hospital room number she's been searching for. Even in defeat, she stays beside you quietly, harmonica tucked in her palm, grateful you told her the truth when Mouri wouldn't."
+                "Before the broadcast wraps up, two Security aides stop by to collect the files tied to Mouri's internal investigation. Three minutes later, your desk is bare. Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that the matter is closed.",
+                "Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that her monitoring detail is closed, followed by the hospital room number she's been looking for. She pulls her harmonica out of her pocket and turns it over once."
             );
         } else {
             html = html.replace(
-                "You dug too deep without the backing to protect yourself. By stepping away from the campaign trail to chase down Security's internal cover-up, Michiru's background, and the Katagiri Faction's ties, you picked a fight with people who knew every rule of campus administration better than you did. Mouri didn't need to attack you publicly—his office simply tightened the screws on logistics, permits, and schedules until your ground game ran out of steam.",
-                "Playing along with Mouri's quiet bargain bought you intel on General Affairs, yet keeping secrets from your own club drained the energy that carried you into the Runoff. Caught between Security's backroom chess game and a restless base, your ground game steadily ran out of steam."
+                "Mouri never had to touch you in public. His office just choked your permits until your ground game died out.",
+                "Playing along with Mouri's bargain got you intel on General Affairs, though keeping secrets from your own club drained the room dry."
             );
         }
     }
 
     if (code === "D1" && F["Q33-3BCD-3"]) {
         html = html.replace(
-            "You didn't win this race on idealism alone; you won it by digging into the Katagiri-General Affairs mess, trading on sensitive files, and using Security's leverage to undercut your rivals when it counted.",
-            "You didn't win this race by playing Mouri's game—you defied his ultimatum to bring Michiru the truth about Kana, yet you still learned too much about the Katagiri-General Affairs mess to walk away clean."
-        );
-
-        html = html.replace(
-            "You won the election, though to keep the peace—and keep everyone protected—you've stepped straight into the same backroom politics you once wanted to escape.",
-            "You won the election, though to keep the peace—and keep everyone protected—you've stepped straight into the same backroom politics you once wanted to escape. Still, the quiet photo Michiru texts you that evening—her harmonica resting beside a vase of flowers in Kana's hospital room—reminds you that some bargains were worth the weight."
+            "\"Are we actually going to open that?\"",
+            "\"Michiru just sent a photo from Kana's hospital room.\""
         );
     }
 
     if (code === "D2" && F["Q33-3BCD-3"]) {
         html = html.replace(
-            "You protected your friends, yet you did it by cutting a silent truce with the very backroom politics you tried to expose—safe for now, as long as everyone keeps their side of the bargain.",
-            "Even after defying Mouri to tell Michiru the truth, you ended up accepting a quiet standoff with the very backroom politics you tried to expose—keeping the CRC safe, and buying Michiru the quiet evenings she finally gets to spend playing her harmonica at Kana's bedside."
+            "\"I'm going to go wash my face,\" she says, and walks straight back out into the hall.",
+            "\"At least Michiru finally got to see Kana,\" she says, and walks straight back out into the hall."
         );
     }
 
     if (code === "E1" && F["Q37E-3"]) {
         html = html.replace(
-            "\"I toss you a lifeline when your club's sinking, hand you a stage, and you turn around and walk off with the whole prize. Guess I underestimated how quick you learn, kid.\"",
-            "\"I strip your clubroom, pull your permits, and lock the doors—and you still walk off with the whole prize. Guess I underestimated how stubborn you are, kid.\""
+            "\"I toss you a lifeline when your club's sinking, hand you a stage, and you walk off with the whole prize.\" \"Guess I underestimated how quick you learn, kid.\"",
+            "\"I strip your clubroom, pull your permits, and lock the doors, and you still walk off with the whole prize.\" \"Guess I underestimated how stubborn you are, kid.\""
         );
 
         if (!chisatoLeft) {
             html = html.replace(
-                "Chisato watches you with quiet, aching disappointment—unsure how the friend she knew turned into someone who beat Moheiji at his own game.",
-                "Chisato steps over and squeezes your hand through tired, relieved laughter—still bruised by how close you came to losing everything, yet fiercely proud that you stood up to Moheiji when it counted."
+                "and Chisato sits near the window with her coat already on. \"Congrats,\" she says, without getting up.",
+                "and Chisato grabs your sleeve the second you walk in, laughing a little too loud. \"You actually beat him,\" she says."
             );
         }
     }
 
     if (code === "E2" && F["Q37E-3"]) {
         html = html.replace(
-            "A battered Independent ticket, stripped of most of its team and supposed to serve as General Affairs' junior partner, somehow surged ahead of expectations and blew up Moheiji's careful math. He thought he'd recruited a handy sidekick; instead, he gave you just enough oxygen to steal his thunder.",
-            "A battered Independent ticket—stripped of its HQ, permits, and gear after refusing Moheiji's ultimatum—somehow surged back on foot and blew up General Affairs' careful math. He thought cutting you loose would bury your run; instead, it gave you the sympathy wave that stole his thunder."
+            "\"You were supposed to do checkdowns, kid, not sling hero balls.\"",
+            "\"I lock your clubroom, pull your permits, and you STILL finish ahead of me?\""
         );
     }
 
     if (code === "E1" && F["Q37E-2"] && !chisatoLeft) {
         const e1ChisatoLine = F["Q38E-1"]
-            ? "Chisato steps over and punches your shoulder lightly through watery, relieved laughter—still rattled by how long you kept her in the dark, yet unmistakably proud that you blew Moheiji's trap sky-high on live television."
-            : "Chisato offers a tired, relieved smile—still shaken by how far you had to push to beat Moheiji at his own game, yet grateful you didn't let him buy you.";
+            ? "and Chisato punches your shoulder the second you walk in. \"Next time you blow up Moheiji's trap on live TV, warn me first.\""
+            : "and Chisato finally cracks a small smile from across the table. \"At least you didn't let him buy you.\"";
 
         html = html.replace(
-            "Chisato watches you with quiet, aching disappointment—unsure how the friend she knew turned into someone who beat Moheiji at his own game.",
+            "and Chisato sits near the window with her coat already on. \"Congrats,\" she says, without getting up.",
             e1ChisatoLine
         );
     }
 
     if (code === "E3" && F["Q37E-1"]) {
         html = html.replace(
-            "your campaign finishes in a distant 3rd place, while Moheiji happily collects the spillover from your faded run.",
-            "having formally withdrawn on stage, Moheiji happily collects the spillover from your endorsement."
+            "The Asougi anchor gives your third-place finish a passing mention before cutting straight to Moheiji's numbers.",
+            "After your formal withdrawal on stage, the Asougi anchor barely mentions your name before cutting straight to Moheiji collecting your spillover."
         );
     }
 
     if (code === "E3" && (F["Q37E-2"] || F["Q37E-3"])) {
-        const rep = F["Q37E-2"]
-            ? "Even after tearing up his script live on stage, the damage from aligning with General Affairs was already done—your comeback fell short of the votes you needed."
-            : "Even after refusing his ultimatum to his face, General Affairs' last-minute purge left your campaign with too little time and too few votes to recover.";
-
         const moheijiRep = F["Q37E-2"]
-            ? "Over at General Affairs headquarters, Moheiji isn't smiling anymore—your live double-cross bruised his pride, yet his machine still had enough margin to outlast your late revolt. You blew up his script in front of the whole school, only to come up short when the ballots were counted."
-            : "Over at General Affairs headquarters, Moheiji doesn't spare you a second glance as the results roll in. Stripping your permits and locking your clubroom did its job—your stubborn last stand earned quiet respect, yet never had the reach to catch the Big Three.";
-
-        const closingRep = F["Q37E-2"]
-            ? "You broke free of Moheiji's script at the very last minute, yet the deal you signed still cost you your team—and left you with nothing but pride to show for it."
-            : "You finally told Moheiji no when it counted, yet the deal you signed earlier had already hollowed out your campaign—leaving you with nothing left to salvage the race.";
+            ? "Over at General Affairs HQ, Moheiji isn't smiling anymore. Your live double-cross bruised his pride, though his machine still had enough margin to outlast you."
+            : "Over at General Affairs HQ, Moheiji doesn't spare you a second glance. Stripping your permits and locking your clubroom did its job.";
 
         html = html.replace(
-            "There was no surprise comeback nor clever double-cross—you read Moheiji's lines, absorbed Satsuki's pushback, and watched your own support quietly evaporate.",
-            rep
-        );
-
-        html = html.replace(
-            "Over at General Affairs headquarters, Moheiji barely pauses as the results roll in. He flashes you an easy, breezy wave and a cheerful \"Hey, thanks for the help, kid!\" before turning right back to joke and celebrate with his real inner circle. You did the job he needed, a convenient buffer to keep Satsuki busy, and now the race is over.",
+            "Over at General Affairs HQ, Moheiji barely pauses as the results roll in. He flashes you a breezy wave and a cheerful \"Hey, thanks for the help, kid!\" before turning right back to his real inner circle.",
             moheijiRep
         );
 
         html = html.replace(
-            "and Chisato sits quietly at her desk in the dim light, staring at the draft withdrawal speech she found on your clipboard.",
-            "and Chisato sits quietly at her desk in the dim light, staring at the empty chairs around her."
-        );
-
-        html = html.replace(
-            "You gave up your independence, strained your friendships, and carried water for a slick operator who's already moved on, and in the end, you didn't even get the win to show for it.",
-            closingRep
+            "and Chisato sits at her desk staring at the draft withdrawal speech she found in your folder.",
+            "and Chisato sits at her desk staring at the empty chairs around her."
         );
     }
 
@@ -8013,39 +8015,45 @@ function formatYuukiEndingHtml(code) {
 
     if (chisatoLeft) {
         const swaps = {
-            A1: [["You glance over at Chisato and the rest of the CRC.", "You glance over at the rest of the CRC—and the empty chair where Chisato used to sit."]],
-            A2: [["Chisato lets out a quiet sigh of relief, even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet.", "Mifuyu lets out a quiet sigh of relief, even without the Presidency, your turnout gives the CRC enough goodwill to negotiate a safe landing with the incoming cabinet."]],
-            A3: [["Chisato sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment.", "Mifuyu sits among the half-packed boxes of your quiet HQ, staring at the floor in tired disappointment."]],
+            A1: [["You glance over at Chisato and the rest of the CRC. Chisato leans over the desk, squinting at the list. \"Wait,\" she says. \"Who's Tanaka?\"", "You glance over at the rest of the CRC, and the empty chair where Chisato used to sit. Mifuyu leans over the desk, squinting at the list. \"Wait,\" she says. \"Who's Tanaka?\""]],
+            A2: [["Chisato slumps back against the radiator, kicking her shoes off. \"Well,\" she mutters,", "Mifuyu slumps back against the radiator, wiping her glasses on her sleeve. \"Well,\" she mutters,"]],
+            A3: [["Chisato sits on a half-taped cardboard box, peeling a campaign sticker off her fingernail. \"Do we even own this extension cord?\" she asks.", "Mifuyu sits on a half-taped cardboard box, checking an inventory sheet. \"Do we even own this extension cord?\" she asks."]],
             B1: [
-                ["Chisato throws her arms around you, laughing through tears, while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.", "Mifuyu, Non-chan, and Hazuki clap and crowd around the desk, though the empty chair where Chisato used to sit keeps the celebration bittersweet."],
-                ["Yet as Chisato hands you the presidential seal and quietly presses half of a chocolate bar into your palm with a shy, tearful smile, you know the decisions ahead are truly yours to make.", "Yet as you hold the presidential seal, you know the decisions ahead are truly yours to make—even if repairing things with Chisato will take time."]
+                ["Chisato throws her arms around your neck, laughing hard enough to choke, while Mifuyu, Non-chan, and Hazuki pile around the desk.", "Mifuyu, Non-chan, and Hazuki pile around the desk, though Chisato's empty chair sits right next to the whiteboard."],
+                ["Chisato hands you the presidential seal and breaks a chocolate bar in half, shoving the bigger piece into your hand. \"Hey,\" she says, squinting back into the hallway. \"Didn't he forget to give us the keys?\"", "Mifuyu hands you the presidential seal and squints back into the hallway. \"Hey,\" she says. \"Didn't he forget to give us the keys?\""]
             ],
-            B2: [["Chisato smiles as she begins packing up the leftover flyers.", "Mifuyu offers a quiet smile as she begins packing up the leftover flyers—leaving you to wonder if you can still make things right with Chisato."]],
-            B3: [["Chisato sits quietly at her desk, straightening a stack of leftover flyers in the dim clubroom.", "You sit quietly beside the empty desk Chisato left behind, straightening a stack of leftover flyers in the dim clubroom."]],
+            B2: [["Chisato starts tossing leftover flyers into a recycling bin. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\"", "Mifuyu starts tossing leftover flyers into a recycling bin, glancing once at Chisato's empty desk. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\""]],
+            B3: [["Chisato sits at her desk, chewing the end of a marker while she stares at a stack of unused flyers.", "You sit beside Chisato's empty desk, staring at a stack of unused flyers."]],
             C1: [
-                ["Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse.", "Mifuyu, Non-chan, Oboro, and the rest of the team cheer themselves hoarse—though the empty seat Chisato left behind lends a quiet ache to the celebration."],
-                ["Yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile, you know your term starts with a completely clean slate.", "Yet as you hold the presidential seal, you know your term starts with a clean slate—and a bridge with Chisato you still hope to mend."]
+                ["Chisato bursts into tears and grabs you by the collar, while Mifuyu, Non-chan, Oboro (nearly tackling you into the whiteboard), and the rest of the club cheer themselves hoarse.", "Mifuyu, Non-chan, Oboro (nearly tackling you into the whiteboard), and the rest of the club cheer themselves hoarse, though Chisato's empty chair sits right by the door."],
+                ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Mifuyu hands you the presidential seal and checks her watch. \"Okay,\" she says. \"Now what?\""]
             ],
-            C2: [["Chisato steps beside you, wiping her eyes with a warm, proud smile.", "Mifuyu steps beside you with a quiet, proud smile, even as Chisato's absence lingers over the room."]],
-            C3: [["Chisato steps over and squeezes your hand with a grateful, proud smile.", "Even with Chisato's chair still empty, your remaining friends gather close around the table."]],
-            D1: [["Chisato stands near the doorway, watching you with a quiet, worried expression.", "The doorway stands empty—Chisato walked out weeks ago, and the distance feels wider than ever."]],
-            D2: [["Chisato sits at her desk, looking quietly at the floor.", "Chisato's empty desk sits in the corner, a quiet reminder of what this race cost."]],
-            D3: [["while Chisato slowly folds leftover banners that already feel like relics from another week.", "while Mifuyu slowly folds leftover banners that already feel like relics from another week."]],
-            E1: [["and Chisato watches you with quiet, aching disappointment—unsure how the friend she knew turned into someone who beat Moheiji at his own game.", "and Chisato's chair sits empty, a quiet reminder of how much you burned down to beat Moheiji at his own game."]],
+            C2: [
+                ["[21:43] Chisato: Barely.<br> [21:43] Chisato: My eyes are swollen shut and my throat feels like gravel.<br> ", ""],
+                ["[21:45] Chisato: Yuuki's paying, he's the one who made us hand out flyers in the rain.", "[21:45] Non-chan: Yuuki's paying, he's the one who made us hand out flyers in the rain."]
+            ],
+            C3: [["Chisato steps over and bumps her shoulder against yours.", "Chisato's chair is still empty, though the rest of the club crowds around the table anyway."]],
+            D1: [
+                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Are we actually going to open that?\""],
+                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Michiru just sent a photo from Kana's hospital room.\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Michiru just sent a photo from Kana's hospital room.\""]
+            ],
+            D2: [["Once the door shuts, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and walks straight back out into the hall.", "Once the door shuts, you look across at Chisato's empty desk in the corner."], ["Once the door shuts, Chisato pulls out a chair and sits down hard. \"At least Michiru finally got to see Kana,\" she says, and walks straight back out into the hall.", "Once the door shuts, you look across at Chisato's empty desk. At least Michiru finally got to see Kana."]],
+            D3: [["while Chisato slowly folds leftover banners.", "while Mifuyu slowly folds leftover banners."]],
+            E1: [["and Chisato sits near the window with her coat already on. \"Congrats,\" she says, without getting up.", "and Chisato's chair sits empty by the window."]],
             E3: [
-                ["and Chisato sits quietly at her desk in the dim light, staring at the draft withdrawal speech she found on your clipboard.", "and Chisato's empty desk sits in the dim light, a quiet reminder of everything this race cost."],
-                ["and Chisato sits quietly at her desk in the dim light, staring at the empty chairs around her.", "and Chisato's empty desk sits in the dim light, a quiet reminder of everything this race cost."],
-                ["\"Was it worth it?\" she asks softly, not even looking up. ", ""]
+                ["and Chisato sits at her desk staring at the draft withdrawal speech she found in your folder.", "and Chisato's empty desk sits near the window."],
+                ["and Chisato sits at her desk staring at the empty chairs around her.", "and Chisato's empty desk sits near the window."],
+                ["\"Was it worth it?\" she asks, without looking up. You open your mouth, then hear the janitor's cart rattling down the hall.", "Out in the corridor, the janitor's cart rattles past the door."]
             ],
             Z1: [
-                ["You and Chisato stumble into the aisle, chests heaving and legs burning from a dead sprint across campus.", "You stumble into the aisle, chest heaving and legs burning from a dead sprint across campus after getting Chisato to safety."],
+                ["You and Chisato stumble into the aisle, chests heaving from a dead sprint across campus.", "You stumble into the aisle, chest heaving from a dead sprint across campus after getting Chisato to safety."],
                 ["He doesn't ask where you were or why Chisato is still catching her breath beside you.", "He doesn't ask where you were or why you're still catching your breath."],
-                ["Chisato sinks onto the edge of an empty chair, burying her face in her hands.", "You sink onto the edge of an empty chair, burying your face in your hands."]
+                ["Chisato sinks onto an empty chair and buries her face in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two need the lights left on.", "You sink onto an empty chair. Up on stage, a stagehand unplugs the last mic and asks if you need the lights left on."]
             ],
-            Z2: [["\"I'm sorry...\" Chisato whispers finally, her voice trembling. \"You went through all of that for me... and we lost the whole campaign.\"", "\"I'm sorry...\" Chisato whispers finally, her voice trembling—even after walking away from the campaign, the guilt in her eyes is unmistakable. \"You still came for me... and you lost the whole election.\""]],
+            Z2: [["\"I'm sorry...\" Chisato whispers, voice shaking. \"You went through all of that for me... and we lost the whole campaign.\"", "\"I'm sorry...\" Chisato whispers, voice shaking. Even after walking away from the campaign, she can't look away from the cast on your arm. \"You still came for me... and you lost the whole election.\""]],
             Z3: [
-                ["Beside you, Chisato argues herself hoarse, demanding to know where this \"Clause 11-D\" came from, yet the staffers only offer apologetic smiles and stall for time.", "You argue yourself hoarse demanding to know where this \"Clause 11-D\" came from, yet the staffers only offer apologetic smiles and stall for time."],
-                ["Chisato walks slowly down the aisle and drops into an empty chair, staring quietly at the dark stage.", "You walk slowly down the aisle and drop into an empty chair, staring quietly at the dark stage."]
+                ["Chisato: \"Show me where Clause 11-D is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"", "You: \"Show me where Clause 11-D is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, sir. Please wait while I confirm Candidate Oojima's badge number.\"<br> You: \"My name is literally on the Runoff poster behind your head!\""],
+                ["Chisato drops into an empty chair in the front row.", "You drop into an empty chair in the front row."]
             ]
         };
 
@@ -8055,23 +8063,23 @@ function formatYuukiEndingHtml(code) {
     if (F["nonchanLeft"]) {
         if (code === "B1") {
             html = html.replace(
-                "while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.",
-                "while Mifuyu and Hazuki clap and crowd around the desk—though Non-chan's empty seat still lingers after your chat with Moheiji."
+                "while Mifuyu, Non-chan, and Hazuki pile around the desk.",
+                "while Mifuyu and Hazuki pile around the desk. Non-chan's seat stays empty."
             );
 
             html = html.replace(
-                "Mifuyu, Non-chan, and Hazuki clap and crowd around the desk,",
-                "Mifuyu and Hazuki clap and crowd around the desk,"
+                "Mifuyu, Non-chan, and Hazuki pile around the desk,",
+                "Mifuyu and Hazuki pile around the desk,"
             );
         } else if (code === "C1") {
             html = html.replace(
-                "while Mifuyu, Non-chan, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse.",
-                "while Mifuyu, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse—even if Non-chan never quite came back after your chat with Moheiji."
+                "while Mifuyu, Non-chan, Oboro (nearly tackling you into the whiteboard), and the rest of the club cheer themselves hoarse.",
+                "while Mifuyu, Oboro (nearly tackling you into the whiteboard), and the rest of the club cheer themselves hoarse. Non-chan never came back after your talk with Moheiji."
             );
 
             html = html.replace(
-                "Mifuyu, Non-chan, Oboro, and the rest of the team",
-                "Mifuyu, Oboro, and the rest of the team"
+                "Mifuyu, Non-chan, Oboro (nearly tackling you into the whiteboard), and the rest of the club",
+                "Mifuyu, Oboro (nearly tackling you into the whiteboard), and the rest of the club"
             );
         }
     }
@@ -8079,23 +8087,23 @@ function formatYuukiEndingHtml(code) {
     if (takafujiState.Satsuki >= 4) {
         if (code === "A3") {
             html = html.replace(
-                "Without Mouri's backing or a strong voter mandate to fall back on, the CRC's future is left exposed to the incoming administration.",
-                "Without Mouri's backing or a strong voter mandate to fall back on, the CRC should have been first on the chopping block—yet a week later, a quiet Treasury memo signed by Shinonome Satsuki grants the club a formal probation waiver for the coming year."
+                "and the CRC has nothing left to bargain with.",
+                "so you figured the CRC was done for. A week later, a short Treasury memo signed by Shinonome Satsuki clears the club on a probation waiver anyway."
             );
         } else if (code === "B3") {
             html = html.replace(
-                "Meanwhile, the CRC's future is left in the hands of whoever won the Presidency, and without a strong vote share, you have little leverage to push back.",
-                "Without a strong vote share, you expected the CRC to be first on the chopping block—yet a week later, a crisp Treasury memo from Shinonome Satsuki quietly clears the club through next year's audits."
+                "\"We should probably start counting.\"",
+                "\"We should probably start counting.\" A week later, a crisp Treasury memo from Shinonome Satsuki clears the club through next year's audits anyway."
             );
         } else if (code === "D3") {
             html = html.replace(
-                "The race is over, the CRC is left hoping for leniency from the new council, and your leverage is gone.",
-                "The race is over and your leverage is gone—yet a week later, a quiet Treasury audit exemption bearing Shinonome Satsuki's seal ensures the CRC survives intact for next year anyway."
+                "and the CRC is left hoping " + (winMoheiji ? "his" : "her") + " new council goes easy on you.",
+                "and you figured your leverage was gone. A week later, an unexpected audit exemption stamped with Shinonome Satsuki's seal lands in the CRC mailbox anyway."
             );
         } else if (["C3", "E3", "Z1", "Z2", "Z3"].includes(code)) {
-            html += "<p>A week later, an unexpected notice from the Treasury lands in the CRC mailbox bearing Shinonome Satsuki's seal: citing the club's conduct and community standing, the Treasury has cleared the CRC's charter and budget through next year's audits.</p>";
+            html += "<p>A week later, an unexpected notice from Treasury lands in the CRC mailbox with Shinonome Satsuki's seal on the bottom: citing club standing, the CRC's charter and budget are cleared through next year's audits.</p>";
         } else if (["A2", "B2", "C2", "D2", "E2"].includes(code)) {
-            html += "<p>Better still, a quiet follow-up memo from Shinonome Satsuki's desk confirms the Treasury won't drag its feet on the paperwork—guaranteeing the CRC clears next year's audits without a hitch.</p>";
+            html += "<p>A follow-up memo from Shinonome Satsuki's desk confirms Treasury won't stall the paperwork either, clearing the CRC for next year's audits.</p>";
         }
     }
 
@@ -9014,7 +9022,7 @@ function resolveYuukiEnding(overall_results) {
     const code  = resolveYuukiEndingCode(overall_results);
     const end   = takafujiEndings[code] || takafujiEndings["XY"];
 
-    return {title: end.title, html: formatYuukiEndingHtml(code)};
+    return {title: end.title, html: formatYuukiEndingHtml(code, overall_results)};
 }
 
 function unlockYuukiEndingAchievements(code, overall_results) {
@@ -9040,9 +9048,9 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     }
 
     const endingAchMap = {
-        C1: "Unbought Horizon",
+        C1: "Twelve Thousand Yen",
         D1: "Shadow Minister",
-        E1: "Ashes and Rust",
+        E1: "Hostile Takeover",
         E2: "Offensive Coordinator"
     };
 
@@ -9075,7 +9083,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
 endingPicker = function (out, totv, aa, quickstats) {
     const code      = resolveYuukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XY"];
-    const html      = formatYuukiEndingHtml(code);
+    const html      = formatYuukiEndingHtml(code, aa);
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
@@ -9099,7 +9107,7 @@ if (typeof window !== "undefined") {window.takafujiRenderEndingIfNeeded = functi
     if (!end) return;
     unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
-    if (frd.textContent.trim().length < 20) {frd.innerHTML = formatYuukiEndingHtml(code)}
+    if (frd.textContent.trim().length < 20) {frd.innerHTML = formatYuukiEndingHtml(code, campaignTrail_temp.final_overall_results || [])}
     frd.dataset.takafujiEndingDone = "1";
 }}
 
@@ -9248,46 +9256,56 @@ function formatSatsukiEndingHtml(code) {
     if (code === "S2") {
         if (takafujiState.Yuuki < 3) {
             html = html.replace(
-                "Even Yuuki, stopping by the Student Council hallway to drop off a revised club charter, offers you a wry smile and a nod of real respect.",
-                "Even skeptical club officers—stopping by the Student Council hallway to drop off revised charters—offer you a polite nod of real respect."
+                "Even Yuuki, stopping by the Student Council hallway to drop off a revised club charter, gives you a crooked grin and a nod before heading back downstairs.",
+                "Even skeptical club officers stopping by the Student Council hallway to drop off revised charters offer a brief nod before heading back downstairs."
             );
         }
 
         if (takafujiState.Hazuki < 2 && !(takafujiState.flags && takafujiState.flags["hazukiReconciled"])) {
             html = html.replace(
-                "<p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced, both for Takafuji, and for your own peace of mind.</p>",
-                "<p>Later that evening, your phone rests quietly beside your desk—the rift with Hazuki still hasn't thawed, a reminder that some ledgers take longer to balance than a school budget. Still, looking out over the lit courtyard below, you know you've started your term on firmer, fairer ground.</p>"
+                "<p>Later that evening, someone knocks once at your door. Hazuki steps inside holding a battered thermos of hot tea, her usual barbed tone absent for once. She sets two paper cups beside your ledger and nods toward the window. \"You're going to ruin your eyes reading in this light, Satsuki.\"</p>",
+                "<p>Later that evening, the hallway outside your office goes quiet. Hazuki hasn't stopped by since the Primary. Down in the courtyard, the last of the clubroom lights click off one by one.</p>"
             );
         }
     }
 
     if (code === "S3" && !takafujiState.flags["AmiDismissed"]) {
         html = html.replace(
-            "answer a retaliatory smear head-on, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.",
-            "weather a backstage leak without flinching, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, proving that even the Head Treasurer doesn't have to hide behind a script."
+            "Admitting live on stage that you were dating your Independent rival and weathering Ami's retaliatory smear right afterward was supposed to end your lead overnight.",
+            "Admitting live on stage that you were dating your Independent rival and weathering a backstage leak right afterward was supposed to end your lead overnight."
+        );
+
+        html = html.replace(
+            " By Monday, you've rebuilt your office around advisors who prefer straight answers to spin.",
+            ""
         );
     }
 
     if (takafujiState.flags["AmiDismissed"]) {
         if (code === "SM") {
             html = html.replace(
-                "Beside you, Ami adjusts her glasses with a sharp, vindicated nod, already compiling a list of General Affairs' uncosted promises as you open a fresh audit binder and uncap your red pen.",
-                "Even after dismissing Ami and rebuilding your inner circle from scratch, your remaining staff falls into step beside you as you open a fresh audit binder and uncap your red pen."
+                "Beside you, Ami adjusts her glasses, already listing General Affairs' uncosted promises on a yellow pad.",
+                "Even after dismissing Ami and rebuilding your inner circle from scratch, your remaining staff falls into step beside you."
+            );
+
+            html = html.replace(
+                "\"Start with the maintenance bids,\" you tell her.",
+                "\"Start with the maintenance bids,\" you tell your deputy."
             );
         }
 
         if (code === "SY") {
             html = html.replace(
-                "Back at Treasury HQ, Ami is already drafting an aggressive opposition memo, though you quietly set it aside—as Head Treasurer, you'll keep Yuuki's idealism anchored to reality without sabotaging him out of spite.",
-                "With Ami's old guard gone from Treasury HQ, there's no one left pushing you to sabotage him out of spite—as Head Treasurer, you'll simply keep Yuuki's idealism anchored to reality."
+                "Back at Treasury HQ, Ami is already drafting an aggressive opposition memo. You take it from her desk and slide it into the bottom drawer. \"Keep the numbers ready,\" you tell her. \"Leave the speeches out of it.\"",
+                "With Ami's old guard gone from Treasury HQ, nobody is pushing you to sabotage him out of spite. You open a fresh notebook and start marking the first-month budget items Oojima will need to sign."
             );
         }
     }
 
     if (code === "SY" && takafujiState.flags["DateRevealed"]) {
         html = html.replace(
-            "Ten minutes later, you walk out to the lively crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean, formal handshake in front of the cameras. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him evenly, catching the brief flicker of nerves in his eyes. \"Try not to bankrupt the school in your first month.\"",
-            "Ten minutes later, you walk out to the lively crowd outside the Main Hall, step up to President-elect Oojima, and offer him a crisp, formal handshake in front of the flashing cameras—keeping your expression strictly businesslike even as he gives your fingers a quick, quiet squeeze. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him evenly, catching the sheepish grin behind the brief flicker of nerves in his eyes. \"Try not to bankrupt the school in your first month.\""
+            "Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean handshake in front of the cameras. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, watching his smile stiffen for half a second. \"Try not to bankrupt the school in your first month.\"",
+            "Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a formal handshake in front of the cameras. You keep your expression strictly businesslike even as he gives your fingers a quick squeeze. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, catching the sheepish grin behind his stiffened smile. \"Try not to bankrupt the school in your first month.\""
         );
     }
 
