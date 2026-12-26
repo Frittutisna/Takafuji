@@ -1142,18 +1142,18 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 .footer > br, .footer > h4, #theme_picker, #custom_theme_button_container, #showBenefitCheckButton, #cheatMenu, #site_credits, #dataTransferButton {display: none !important}
 
 #takafujiCheatBar {
-    flex            : 0 0 100%  !important;
+    flex            : 0 1 auto  !important;
     display         : none;
     flex-wrap       : wrap      !important;
     justify-content : center    !important;
     align-items     : center    !important;
     gap             : 8px 10px  !important;
-    margin          : 2px 0 0 0 !important;
+    margin          : 0         !important;
     padding         : 0         !important;
 }
 
-#takafujiCheatBar.is-open   {display    : flex  !important}
-#copyLinkButton             {margin     : 0     !important}
+#takafujiCheatBar.is-open   {display    : inline-flex   !important}
+#copyLinkButton             {margin     : 0             !important}
 
 #music_player:not([style*="display: none"]):not([style*="display:none"]) {
     display     : inline-flex   !important;
@@ -1174,16 +1174,16 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 }
 
 .footer > hr {
-    flex        : 0 0 100% !important;
-    width       : 100% !important;
-    height      : 0 !important;
+    flex        : 0 0 auto !important;
+    width       : 0 !important;
+    height      : 22px !important;
     border      : none !important;
-    border-top  : 1px solid rgba(255, 255, 255, 0.16) !important;
-    margin      : 2px 0 0 0 !important;
+    border-left : 1px solid rgba(255, 255, 255, 0.22) !important;
+    margin      : 0 2px !important;
     display     : none !important;
 }
 
-.footer > hr.is-open {display: block !important}
+.footer > hr.is-open {display: inline-block !important}
 
 #cheatMenu, #autoplayMenu {
     flex            : 0 0 100%                      !important;
@@ -1915,6 +1915,23 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
         gap         : 6px 8px       !important;
     }
 
+    #takafujiCheatBar {
+        flex        : 0 0 100%  !important;
+        margin      : 2px 0 0 0 !important;
+    }
+
+    #takafujiCheatBar.is-open {display: flex !important}
+
+    .footer > hr {
+        flex        : 0 0 100% !important;
+        width       : 100% !important;
+        height      : 0 !important;
+        border-left : none !important;
+        border-top  : 1px solid rgba(255, 255, 255, 0.16) !important;
+        margin      : 2px 0 0 0 !important;
+    }
+
+    .footer > hr.is-open                                                                        {display    : block             !important}
     .game_header, #credits                                                                      {display    : none              !important}
     #inner_window_1, #inner_window_2, #inner_window_3, #inner_window_4, .inner_window_w_desc    {margin     : 10px 8px 0 8px    !important}
 

@@ -11379,22 +11379,6 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "avatar": ""
             },
             {
-                "depth": 2,
-                "delay": 2,
-                "author": "Monkeys",
-                "handle": "@monkeys_crc",
-                "text": "SORRY NOT SORRY!! READ THE FLYER!!",
-                "avatar": ""
-            },
-            {
-                "depth": 3,
-                "delay": 3,
-                "author": "Kopiko Fiend",
-                "handle": "@kopiko_addict",
-                "text": "IT WAS YOU GUYS?! You nearly knocked my melonpan into the puddle!!",
-                "avatar": ""
-            },
-            {
                 "depth": 1,
                 "delay": 2,
                 "author": "Late for 1st",
