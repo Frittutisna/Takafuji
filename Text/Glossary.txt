@@ -1,10 +1,3 @@
-80% Rule:
-A restrictive purchasing mandate enforced by the Student Council requiring all registered campus clubs
-to spend a minimum of 80% of their allocated budget through official, school-sanctioned vendors (primarily Takos).
-Originally drafted decades ago to standardize club receipts for Treasury audits,
-it has hardened into a controversial protectionist shield as Ginji-cho's big-box discounters undercut on-campus prices.
-Critics argue it artificially inflates student costs and traps hobby clubs inside a captive vendor monopoly.
-
 1994:
 The last election in which someone won an outright Primary majority.
 Eto Batara doubled as Head Treasurer and an Olympic figure skater, taking home two gold medals in Lillehammer.
@@ -14,6 +7,13 @@ His historic performance carried him to election stardom and 73% of the Primary 
 The last election in which someone from outside the Big Three cleared the 10% Primary threshold.
 Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest wave against the tripartisan poll tax proposal before being crushed by the Big Three—
 a cautionary tale that cemented their aura of invincibility.
+
+80% Rule:
+A restrictive purchasing mandate enforced by the Student Council requiring all registered campus clubs
+to spend a minimum of 80% of their allocated budget through official, school-sanctioned vendors (primarily Takos).
+Originally drafted decades ago to standardize club receipts for Treasury audits,
+it has hardened into a controversial protectionist shield as Ginji-cho's big-box discounters undercut on-campus prices.
+Critics argue it artificially inflates student costs and traps hobby clubs inside a captive vendor monopoly.
 
 Ai:
 Sarue Ai is a loud, hyperactive CRC member and one half of the club's infamous Monkeys duo alongside Monzennaka Kii.
@@ -228,7 +228,7 @@ Mouri may look like her polar opposite, but they actually know each other well.
 Oboro:
 Yumeshima Oboro is a loyal, upbeat member of the CRC and a close friend to Yuuki.
 Energetic and eager to help, he frequently steps up to handle grueling physical labor as one of the only two boys in the club.
-He also supplies the club with a virtually unlimited supply of Yaoi Sticks.
+He also stocks the club with a virtually unlimited supply of Yaoi Sticks.
 His uninhibited, overly affectionate behavior towards Yuuki often leads to hilarious misunderstandings.
 
 Oojima Rolls:
