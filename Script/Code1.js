@@ -2857,10 +2857,11 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         const cheatToggleBtn = document.getElementById("takafujiCheatToggle");
         if (!cheatToggleBtn) return;
 
-        if      (document.querySelector("#question_form"))                                                      takafujiReachedFirstQuestion = true;
-        else if (document.querySelector("#inner_window_1, #inner_window_2, #inner_window_3, #inner_window_4"))  takafujiReachedFirstQuestion = false;
+        const isEndingScreen = Boolean(document.querySelector("#results_container, #final_results_description, #play_again_button, .final_menu_button, .takafuji-end-nav"));
 
-        cheatToggleBtn.disabled = !takafujiReachedFirstQuestion;
+        if      (isEndingScreen)                                                                                takafujiReachedFirstQuestion = false;
+        else if (document.querySelector("#question_form"))                                                      takafujiReachedFirstQuestion = true;
+        else if (document.querySelector("#inner_window_1, #inner_window_2, #inner_window_3, #inner_window_4"))  takafujiReachedFirstQuestion = false;
 
         if (!takafujiReachedFirstQuestion && cheatToggleBtn.getAttribute("aria-pressed") === "true") {
             cheatToggleBtn.setAttribute("aria-pressed", "false");
@@ -2872,6 +2873,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             if (hr)         hr          .classList.remove("is-open");
             if (cheatBar)   cheatBar    .classList.remove("is-open");
         }
+
+        cheatToggleBtn.disabled = !takafujiReachedFirstQuestion;
     }
 
     function lerpHintRgb(n) {
