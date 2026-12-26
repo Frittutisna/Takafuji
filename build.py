@@ -6954,31 +6954,26 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         function findPlaylist(id) {return playlists.find(function (pl) {return pl.id === id}) || playlists[0]}
 
-        let activePlaylist = playlists[0];
+        const DEFAULT_TRACK_ID  = "48";
+        let activePlaylist      = playlists.find(function (pl) {return pl.tracks.some(function (t) {return t.id === DEFAULT_TRACK_ID})}) || playlists[0];
+        let baseTracks          = activePlaylist.tracks.slice();
+        let isShuffle           = Boolean(saved.shuffle);
+        let repeatMode          = ["all", "one", "none"].includes(saved.repeatMode) ? saved.repeatMode : "all";
+        let volume              = (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 1) ? saved.volume : 0.1;
+        let isMuted             = Boolean(saved.muted);
+        let lastNonZeroVol      = volume > 0 ? volume : 0.1;
+        let likedIds            = new Set(Array.isArray(saved.favorites) ? saved.favorites : []);
+        let order               = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
+        let currentIndex        = 0;
+        const startIdx          = order.findIndex(function (t) {return t.id === DEFAULT_TRACK_ID});
 
-        if (saved.playlistId && playlists.some(function (pl) {return pl.id === saved.playlistId})) {
-            activePlaylist = findPlaylist(saved.playlistId);
-        } else if (saved.lastTrackId) {
-            const byTrack = playlists.find(function (pl) {
-                return pl.tracks.some(function (t) {return t.id === saved.lastTrackId});
-            });
-
-            if (byTrack) activePlaylist = byTrack;
-        }
-
-        let baseTracks      = activePlaylist.tracks.slice();
-        let isShuffle       = Boolean(saved.shuffle);
-        let repeatMode      = ["all", "one", "none"].includes(saved.repeatMode) ? saved.repeatMode : "all";
-        let volume          = (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 1) ? saved.volume : 0.1;
-        let isMuted         = Boolean(saved.muted);
-        let lastNonZeroVol  = volume > 0 ? volume : 0.1;
-        let likedIds        = new Set(Array.isArray(saved.favorites) ? saved.favorites : []);
-        let order           = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
-        let currentIndex    = 0;
-
-        if (saved.lastTrackId) {
-            const foundIdx = order.findIndex(function (t) {return t.id === saved.lastTrackId});
-            if (foundIdx >= 0) currentIndex = foundIdx;
+        if (startIdx >= 0) {
+            if (isShuffle && startIdx > 0) {
+                const tmp       = order[0];
+                order[0]        = order[startIdx];
+                order[startIdx] = tmp;
+                currentIndex    = 0;
+            } else currentIndex = startIdx;
         }
 
         const mainAudio     = new Audio();
