@@ -2768,7 +2768,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1005,
         "fields": {
             "priority": 4,
-            "description": "Satsuki has just dropped a bombshell by releasing her election manifesto early. Her flagship proposal is the Club Reform Plan: a strict, numbers-driven audit designed to defund or dissolve unproductive groups. With the CRC listed top of the chopping block, panic erupts in the club room. The next election will be pivotal to your club's future, so how do you respond to this crisis?",
+            "description": "Satsuki has just dropped a bombshell by releasing her election manifesto early. Her flagship proposal is the Club Reform Plan: a strict, numbers-driven audit designed to defund or dissolve unproductive groups. With the CRC listed top of the chopping block, panic erupts in the club room. Even Hazuki—usually too busy chugging down her beer jug and teasing you with that familiar, slightly-too-close warmth ever since that impulsive drunken kiss long before the election—visibly stiffens at the mention of Satsuki's name. The next election will be pivotal to your club's future, so how do you respond to this crisis?",
             "likelihood": 1.0
         }
     },
@@ -2795,7 +2795,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1008,
         "fields": {
             "priority": 7,
-            "description": "President Mouri steps into the room with a business-like proposition. Non-chan gives him a brief, guarded nod, \"Yakkun\", before stepping back to watch silently. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes. His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket. Do you accept his deal?",
+            "description": "President Mouri steps into the room with a business-like proposition. Non-chan gives him a brief, guarded nod, \"Yakkun\", and for a split second Mouri's polished mask softens into a genuine, wry smile—\"Good to see you too, Nozomi\"—before she steps back to watch silently. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes. His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket. Do you accept his deal?",
             "likelihood": 1.0
         }
     },
@@ -2903,7 +2903,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1020,
         "fields": {
             "priority": 19,
-            "description": "Mouri offers a rare, straightforward apology: Ayame was actually backed by the rogue Katagiri Faction inside Security to undercut you. How do you respond to his confession?",
+            "description": "Mouri offers a rare, straightforward apology—carrying a tired, personal weight that reminds you of Non-chan's quiet remark that Yakkun isn't heartless, just too willing to shoulder dirty work alone: Ayame was actually backed by the rogue Katagiri Faction inside Security to undercut you. How do you respond to his confession?",
             "likelihood": 1.0
         }
     },
@@ -2912,7 +2912,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1021,
         "fields": {
             "priority": 20,
-            "description": "With the Runoff campaign underway, the CRC officially kicks off its election training camp. To help with the mounting administrative work, the school assigns Aomi Isara, the quiet FinAid student from earlier, to your team. Halfway through the first day, she has to leave for a family emergency. The Monkeys immediately sneer about \"lack of discipline\" and \"slacking off on FinAid duty.\" They probably won't listen to you, but what about Chisato?",
+            "description": "With the Runoff campaign underway, the CRC officially kicks off its election training camp. To help with the mounting administrative work, the school assigns Aomi Isara, the quiet FinAid student from earlier, to your team. Halfway through the first day, she has to rush home for a family emergency—Nii came down with a fever while her mother is stuck on a double shift. The Monkeys immediately sneer about \"lack of discipline\" and \"slacking off on FinAid duty.\" They probably won't listen to you, but what about Chisato?",
             "likelihood": 1.0
         }
     },
@@ -2921,7 +2921,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, but also to hear directly from a FinAid student about what's happening on the ground. She fears Satsuki will turn FinAid grants into heavy loans, yet begs you not to put her personal plight at the center of your campaign. How do you handle it?",
+            "description": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, but also to hear directly from a FinAid student about what's happening on the ground. Before you can even say sorry, she shyly hands you a small paper bag of surprisingly delicious homemade cookies—improvised from pancake batter and salted margarine from the 100-yen store—to thank the club for letting her leave early. Still, her gentle smile fades when the election comes up: she fears Satsuki will turn FinAid grants into heavy loans, yet begs you not to put her personal plight at the center of your campaign. How do you handle it?",
             "likelihood": 1.0
         }
     },
@@ -4467,7 +4467,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10028,
             "candidate": 1001,
-            "answer_feedback": "Oboro's wildly affectionate energy toward you goes over like pure gold with the Doujin Club, who practically swarm you both to sign the petition. Elsewhere on campus, his upbeat attitude gets plenty of friendly smiles, netting you a modest bump in support even if mainstream voters are slightly baffled"
+            "answer_feedback": "As CRC's Vice President, Oboro throws himself into the job—clinging affectionately to your arm while handing out free Yaoi Sticks straight from his father's factory. His wildly affectionate energy toward you goes over like pure gold with the Doujin Club, who practically swarm you both to sign the petition. Elsewhere on campus, his upbeat attitude gets plenty of friendly smiles, netting you a modest bump in support even if mainstream voters are slightly baffled"
         }
     },
     {
@@ -4503,7 +4503,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10032,
             "candidate": 1001,
-            "answer_feedback": "You whip around to face your shadow, only to find Michiru staring blankly back at you. Without a trace of embarrassment, she plainly admits to following you. When you ask why, she tilts her head and says she honestly doesn't know either. It's an oddly blunt answer, though knowing who's behind you takes some of the edge off"
+            "answer_feedback": "You whip around to face your shadow, only to find Michiru staring blankly back at you, one hand tucked around a worn harmonica in her cardigan pocket. Without a trace of embarrassment, she plainly admits to following you, murmuring softly that your \"color\" doesn't look dark. When you ask why, she tilts her head and says she honestly doesn't know either. It's an oddly blunt answer, though knowing who's behind you takes some of the edge off"
         }
     },
     {
@@ -5133,7 +5133,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10103,
             "candidate": 1001,
-            "answer_feedback": "You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle. You bring up the mistaken envelope and her cheeks turn red in embarrassment. Between organizing voter notes and grabbing lunch at a quiet cafe, she drops her usual formal reserve and tells you quietly how much working beside you means to her. The quiet afternoon lifts club morale and steadies your nerves"
+            "answer_feedback": "You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle. When you bring up the mistaken envelope, her cheeks turn bright red—yet over lunch at a quiet cafe, she drops her usual reserve and speaks softly about how lonely she felt after fragile health forced her to repeat a year, and how Chisato was the one who pulled her into the CRC. With a gentle, bittersweet smile, she quietly urges you to keep looking out for Chisato, leaving her own unspoken feelings tucked neatly behind her loyalty. The quiet afternoon lifts club morale and steadies your nerves"
         }
     },
     {
@@ -5142,7 +5142,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10104,
             "candidate": 1001,
-            "answer_feedback": "You and Michiru take a walk through town to catch your breath. You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff. She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her. As you get back to the CRC room at dusk, she finally confesses something to you..."
+            "answer_feedback": "You and Michiru take a walk through town to catch your breath. You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff. Between her quiet, delayed reactions, she fingers the worn harmonica in her pocket and murmurs that your color is a warm yellow—nothing like the pure black she grew up with before the foster home. She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her. As you get back to the CRC room at dusk, she finally confesses something to you..."
         }
     },
     {
@@ -6957,7 +6957,7 @@ tooltipList = [
     },
     {
         "searchString": "Yaoi Sticks",
-        "explanationText": "A bizarre, ubiquitous snack supplied to the CRC in seemingly endless quantities by Oboro. Despite their eyebrow-raising name, they are a staple fixture of late-night strategy sessions and clubroom gatherings, functioning as unofficial campaign fuel alongside Yuuki's Oojima Rolls."
+        "explanationText": "A bizarre, ubiquitous snack manufactured by Umachin, the major confectionery company run by Oboro's family—which is why he can supply the CRC with seemingly endless crates of them. Despite their eyebrow-raising name, they are a staple fixture of late-night strategy sessions and clubroom gatherings, functioning as unofficial campaign fuel alongside Yuuki's Oojima Rolls."
     },
     {
         "searchString": "Annex Hall",
@@ -6997,7 +6997,7 @@ tooltipList = [
     },
     {
         "searchString": "Shinonome",
-        "explanationText": "The prominent, influential family name shared by two key figures in Takafuji Academy: Head Treasurer Satsuki and faculty advisor Hazuki. Backed by a multi-generational reputation for alumni patronage, spotless academic honors, and past Student Council leadership, the name carries heavy administrative expectations—though the two rarely speak publicly about their personal relationship."
+        "explanationText": "The prominent, traditional family name shared by two key figures in Takafuji Academy: Head Treasurer Satsuki and her estranged older half-sister, faculty advisor Hazuki. Known both for running a prestigious wagashi (Japanese sweets) house and for a multi-generational legacy of alumni patronage, spotless academic honors, and past Student Council leadership, the name carries heavy expectations—though the two rarely speak publicly about their complicated family history."
     },
     {
         "searchString": "80% Rule",
@@ -7043,7 +7043,7 @@ tooltipList = [
     },
     {
         "searchString": "Michiru",
-        "explanationText": "Morishita Michiru is a quiet, cat-like first-year student who joins the CRC right as election season begins. Taciturn, aloof, and rarely displaying emotion, she mostly keeps to herself while observing the club's chaotic daily activities. Despite her unassuming appearance and quiet demeanor, she has an uncanny habit of showing up in unexpected places around campus.",
+        "explanationText": "Morishita Michiru is a quiet, cat-like first-year student who lives in the campus dormitories and joins the CRC right as election season begins. Shaped by a rough, lonely upbringing before landing in a foster home, she is taciturn, aloof, and rarely displays emotion, though she has an uncanny knack for reading people's moods like \"colors.\" She carries a worn harmonica she plays a single melody on—taught to her by her only friend, Kana, whom she came to Takafuji hoping to find—and has a habit of showing up in unexpected places around campus.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Michiru.webp"
     },
     {
@@ -7065,7 +7065,7 @@ tooltipList = [
     },
     {
         "searchString": "Satsuki",
-        "explanationText": "Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President. Widely respected for her brilliant mind, unwavering composure, and strict fiscal discipline, Satsuki governs through raw numbers and administrative precision. Her flagship Club Reform Plan, aimed at defunding unproductive student groups, makes her the central political rival to the CRC, setting up a sharp ideological clash between cold corporate austerity and grassroots student life.",
+        "explanationText": "Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President. Widely respected for her brilliant mind, unwavering composure, and strict fiscal discipline, Satsuki governs through raw numbers and administrative precision. Raised in a traditional family that runs a renowned wagashi (Japanese sweets) shop, harbors a closely guarded weakness for foreign pastries and desserts she rarely gets to eat at home—a quiet contrast to Yuuki's Indonesian-inspired Oojima Rolls. Her flagship Club Reform Plan, aimed at defunding unproductive student groups, makes her the central political rival to the CRC, setting up a sharp ideological clash between cold corporate austerity and grassroots student life.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
     },
     {
@@ -7091,7 +7091,7 @@ tooltipList = [
     },
     {
         "searchString": "Hazuki",
-        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC. Despite her position as an educator, she carries lingering personal baggage and often resorts to heavy drinking to cope with her burdens. Her late-night antics and complicated history with the academy's administration occasionally create awkward situations for the club.",
+        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC, as well as Satsuki's estranged older half-sister. Once a valedictorian, she cut ties with the Shinonome family after learning the painful truth about her birth and often resorts to heavy drinking to cope with her burdens. Her playful, occasionally flirty teasing of Yuuki and her late-night antics sometimes create awkward situations for the club, though she genuinely looks out for her students.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hazuki.webp"
     },
     {
@@ -7105,7 +7105,7 @@ tooltipList = [
     },
     {
         "searchString": "Mifuyu",
-        "explanationText": "Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC. Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits. Quietly supportive and fiercely loyal behind the scenes, her meticulous organization provides the calm anchor balancing Chisato's fiery energy.",
+        "explanationText": "Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC. Originally from Hokkaido, she's actually a year older than her classmates after recurring fragile health forced her to repeat a grade—leaving her socially isolated until Chisato pulled her into the club and became her closest friend. Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits. Fiercely loyal to Chisato above all else, she quietly puts her friend's happiness ahead of her own unspoken feelings, providing the calm anchor balancing Chisato's fiery energy.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mifuyu.webp"
     },
     {
@@ -7122,17 +7122,17 @@ tooltipList = [
     },
     {
         "searchString": "Isara",
-        "explanationText": "Aomi Isara is a quiet, timid FinAid student who works part-time around campus to support her family. Frequently targeted by campus bullies due to her FinAid badge, her daily struggles highlight the human cost of Takafuji's institutional classism.",
+        "explanationText": "Aomi Isara is a quiet, resilient first-year FinAid student who works part-time at a fast food restaurant and around campus to support her mother and two younger brothers, Nii and Chii. Frequently targeted by campus bullies due to her FinAid badge, she still keeps a gentle, determined smile and is a surprisingly resourceful cook—able to turn cheap pantry staples into homemade treats for her family. Her daily struggles highlight the human cost of Takafuji's institutional classism, yet she hates being treated like a charity case.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Isara.webp"
     },
     {
         "searchString": "Mouri",
-        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama. Non-chan may look like his polar opposite, but they actually know each other well.",
+        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama. Beneath the polished chessmaster exterior, however, he is deeply loyal to the few people he lets close—including Non-chan and Michiru's missing friend Kana—and all too willing to shoulder Takafuji's dirty work alone to keep them safe.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mouri.webp"
     },
     {
         "searchString": "Oboro",
-        "explanationText": "Yumeshima Oboro is a loyal, upbeat member of the CRC and a close friend to Yuuki. Energetic and eager to help, he frequently steps up to handle grueling physical labor as one of the only two boys in the club. He also stocks the club with a virtually unlimited supply of Yaoi Sticks. His uninhibited, overly affectionate behavior towards Yuuki often leads to hilarious misunderstandings.",
+        "explanationText": "Yumeshima Oboro is a loyal, upbeat first-year, Vice President of the CRC, and a close friend to Yuuki. Energetic and eager to help, he frequently steps up to handle grueling physical labor as one of the only two boys in the club. Because his father manages Umachin, the major confectionery company that manufactures Yaoi Sticks, he keeps the club stocked with a virtually unlimited supply of them. His uninhibited, overly affectionate teasing towards Yuuki often leads to hilarious misunderstandings—much to Yuuki's exasperation and the Doujin Club's endless delight.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
     },
     {
@@ -7590,7 +7590,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Satsuki has just dropped a bombshell by releasing her election manifesto early. Her flagship proposal is the Club Reform Plan: a strict, numbers-driven audit designed to defund or dissolve unproductive groups. With the CRC listed top of the chopping block, panic erupts in the club room. The next election will be pivotal to your club's future, so how do you respond to this crisis?"
+        "prompt": "Satsuki has just dropped a bombshell by releasing her election manifesto early. Her flagship proposal is the Club Reform Plan: a strict, numbers-driven audit designed to defund or dissolve unproductive groups. With the CRC listed top of the chopping block, panic erupts in the club room. Even Hazuki—usually too busy chugging down her beer jug and teasing you with that familiar, slightly-too-close warmth ever since that impulsive drunken kiss long before the election—visibly stiffens at the mention of Satsuki's name. The next election will be pivotal to your club's future, so how do you respond to this crisis?"
     },
     "Q06": {
         "id": "Q06",
@@ -7893,7 +7893,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "President Mouri steps into the room with a business-like proposition. Non-chan gives him a brief, guarded nod, \"Yakkun\", before stepping back to watch silently. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes. His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket. Do you accept his deal?"
+        "prompt": "President Mouri steps into the room with a business-like proposition. Non-chan gives him a brief, guarded nod, \"Yakkun\", and for a split second Mouri's polished mask softens into a genuine, wry smile—\"Good to see you too, Nozomi\"—before she steps back to watch silently. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes. His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket. Do you accept his deal?"
     },
     "Q09A": {
         "id": "Q09A",
@@ -8170,7 +8170,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Oboro's wildly affectionate energy toward you goes over like pure gold with the Doujin Club, who practically swarm you both to sign the petition. Elsewhere on campus, his upbeat attitude gets plenty of friendly smiles, netting you a modest bump in support even if mainstream voters are slightly baffled"
+                        "feedback": "As CRC's Vice President, Oboro throws himself into the job—clinging affectionately to your arm while handing out free Yaoi Sticks straight from his father's factory. His wildly affectionate energy toward you goes over like pure gold with the Doujin Club, who practically swarm you both to sign the petition. Elsewhere on campus, his upbeat attitude gets plenty of friendly smiles, netting you a modest bump in support even if mainstream voters are slightly baffled"
                     }
                 ]
             },
@@ -8446,7 +8446,7 @@ const takafujiBank = {
                                 "val": "D"
                             }
                         ],
-                        "feedback": "You whip around to face your shadow, only to find Michiru staring blankly back at you. Without a trace of embarrassment, she plainly admits to following you. When you ask why, she tilts her head and says she honestly doesn't know either. It's an oddly blunt answer, though knowing who's behind you takes some of the edge off"
+                        "feedback": "You whip around to face your shadow, only to find Michiru staring blankly back at you, one hand tucked around a worn harmonica in her cardigan pocket. Without a trace of embarrassment, she plainly admits to following you, murmuring softly that your \"color\" doesn't look dark. When you ask why, she tilts her head and says she honestly doesn't know either. It's an oddly blunt answer, though knowing who's behind you takes some of the edge off"
                     }
                 ]
             },
@@ -9590,7 +9590,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You rally the tired team, keeping everyone up until dawn finalizing flyers, counting supplies, and mapping out schedules. Hitting the ground running gives your early Runoff polling a modest boost, even if working through the night leaves your friends drained and slightly grumpy"
+                        "feedback": "You rally the tired team, keeping everyone up until dawn finalizing flyers, counting supplies, and mapping out schedules. Halfway through, Chisato catches Mifuyu looking pale over the budget sheets and immediately drapes a blanket over her shoulders with hot tea—never forgetting the year Mifuyu missed from fragile health. Hitting the ground running gives your early Runoff polling a modest boost, even if working through the night leaves your friends drained and slightly grumpy"
                     }
                 ]
             },
@@ -9821,7 +9821,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Mouri offers a rare, straightforward apology: Ayame was actually backed by the rogue Katagiri Faction inside Security to undercut you. How do you respond to his confession?"
+        "prompt": "Mouri offers a rare, straightforward apology—carrying a tired, personal weight that reminds you of Non-chan's quiet remark that Yakkun isn't heartless, just too willing to shoulder dirty work alone: Ayame was actually backed by the rogue Katagiri Faction inside Security to undercut you. How do you respond to his confession?"
     },
     "Q19C": {
         "id": "Q19C",
@@ -9983,7 +9983,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "With the Runoff campaign underway, the CRC officially kicks off its election training camp. To help with the mounting administrative work, the school assigns Aomi Isara, the quiet FinAid student from earlier, to your team. Halfway through the first day, she has to leave for a family emergency. The Monkeys immediately sneer about \"lack of discipline\" and \"slacking off on FinAid duty.\" They probably won't listen to you, but what about Chisato?"
+        "prompt": "With the Runoff campaign underway, the CRC officially kicks off its election training camp. To help with the mounting administrative work, the school assigns Aomi Isara, the quiet FinAid student from earlier, to your team. Halfway through the first day, she has to rush home for a family emergency—Nii came down with a fever while her mother is stuck on a double shift. The Monkeys immediately sneer about \"lack of discipline\" and \"slacking off on FinAid duty.\" They probably won't listen to you, but what about Chisato?"
     },
     "Q21": {
         "id": "Q21",
@@ -10079,7 +10079,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, but also to hear directly from a FinAid student about what's happening on the ground. She fears Satsuki will turn FinAid grants into heavy loans, yet begs you not to put her personal plight at the center of your campaign. How do you handle it?"
+        "prompt": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, but also to hear directly from a FinAid student about what's happening on the ground. Before you can even say sorry, she shyly hands you a small paper bag of surprisingly delicious homemade cookies—improvised from pancake batter and salted margarine from the 100-yen store—to thank the club for letting her leave early. Still, her gentle smile fades when the election comes up: she fears Satsuki will turn FinAid grants into heavy loans, yet begs you not to put her personal plight at the center of your campaign. How do you handle it?"
     },
     "Q22": {
         "id": "Q22",
@@ -10160,7 +10160,7 @@ const takafujiBank = {
                                 "val": -100
                             }
                         ],
-                        "feedback": "Eager to stay hidden, you lay out the whole timeline, including the late-night talks, the emotional baggage, and the fact that you two kissed. Satsuki listens in tight silence, her expression growing icier with every word. She honors her word and lets you wait out the search, but learning how close you've gotten to Hazuki puts a deep freeze between you and Satsuki going forward"
+                        "feedback": "Eager to stay hidden, you lay out the whole timeline, including the late-night talks, her lingering family baggage, and that impulsive drunken kiss back before the election cycle even started. Satsuki listens in tight silence, her expression growing icier with every word. She honors her word and lets you wait out the search, but learning how close you've gotten to Hazuki puts a deep freeze between you and Satsuki going forward"
                     }
                 ]
             },
@@ -10178,7 +10178,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "You give her a clear, sincere account of your connection to Hazuki—her burdens, her drinking, and why you were helping her tonight—while carefully omitting the romantic spark. Satsuki studies your face closely, weighing every word. Satisfied that you're telling the truth that matters, she lets you stay until the hall clears, leaving you with a surprising measure of quiet trust between you two"
+                        "feedback": "You give her a clear, sincere account of your connection to Hazuki—her burdens, her drinking, and why you were helping her tonight—while carefully omitting that old pre-election kiss and the lingering spark behind her teasing. Satsuki studies your face closely, weighing every word. Satisfied that you're telling the truth that matters, she lets you stay until the hall clears, leaving you with a surprising measure of quiet trust between you two"
                     }
                 ]
             },
@@ -11725,7 +11725,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle. You bring up the mistaken envelope and her cheeks turn red in embarrassment. Between organizing voter notes and grabbing lunch at a quiet cafe, she drops her usual formal reserve and tells you quietly how much working beside you means to her. The quiet afternoon lifts club morale and steadies your nerves"
+                        "feedback": "You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle. When you bring up the mistaken envelope, her cheeks turn bright red—yet over lunch at a quiet cafe, she drops her usual reserve and speaks softly about how lonely she felt after fragile health forced her to repeat a year, and how Chisato was the one who pulled her into the CRC. With a gentle, bittersweet smile, she quietly urges you to keep looking out for Chisato, leaving her own unspoken feelings tucked neatly behind her loyalty. The quiet afternoon lifts club morale and steadies your nerves"
                     }
                 ]
             },
@@ -11737,7 +11737,7 @@ const takafujiBank = {
                     {
                         "cond": "",
                         "effects": [],
-                        "feedback": "You and Michiru take a walk through town to catch your breath. You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff. She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her. As you get back to the CRC room at dusk, she finally confesses something to you..."
+                        "feedback": "You and Michiru take a walk through town to catch your breath. You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff. Between her quiet, delayed reactions, she fingers the worn harmonica in her pocket and murmurs that your color is a warm yellow—nothing like the pure black she grew up with before the foster home. She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her. As you get back to the CRC room at dusk, she finally confesses something to you..."
                     }
                 ]
             },
@@ -11771,7 +11771,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You and Isara head into town for a much-needed break from election stress. You grab lunch at a quiet cafe, enjoy a good slice of chocolate mousse, browse a local bookstore, and stroll through the park away from Student Council politics. Seeing her actually relax and laugh without FinAid stress hanging over her makes the whole day worth it, leaving you recharged and lifting club spirits"
+                        "feedback": "You and Isara head into town for a much-needed break from election stress. You grab lunch at a quiet cafe, enjoy a good slice of chocolate mousse, browse a local bookstore, and stroll through the park away from Student Council politics. She lights up swapping budget cooking tricks and stories about her two little brothers, Nii and Chii—seeing her actually relax and laugh without FinAid stress hanging over her makes the whole day worth it, leaving you recharged and lifting club spirits"
                     }
                 ]
             }
@@ -11967,12 +11967,12 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You slip past Security's watch and search campus until you find Michiru weeping near the River Lock Gate. Bringing the full truth to her instead of playing Mouri's game carries real risk, yet it wins her over completely and lifts your team's resolve"
+                        "feedback": "You slip past Security's watch and search campus until you find Michiru weeping near the River Lock Gate, clutching Kana's harmonica tightly to her chest. Bringing the full truth to her—that Kana is still alive and why Mouri hid her—breaks through years of guarded silence, winning Michiru over completely and lifting your team's resolve"
                     }
                 ]
             }
         ],
-        "prompt": "Recalling the shadow trailing you outside the grocery store, everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears. Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri. There, Mouri lays his cards on the table without theatrics: Security quietly diverted funds to keep Michiru's friend Kana on life support after an investigation into the Katagiri-General Affairs deal went sideways. His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day. How do you respond?"
+        "prompt": "Recalling the shadow trailing you outside the grocery store, everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears. Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri. There, Mouri drops his usual polish and lays his cards on the table with quiet, tired candor: Kana—the only friend Michiru ever had in the foster home, and the one who taught her that harmonica song—was also Mouri's close friend. After Kana was hit-and-run and left comatose while digging into the Katagiri-General Affairs deal, Mouri quietly diverted Security funds to keep her hidden and on life support, bringing Michiru to Takafuji under a monitoring detail to keep watch over both the election and the only other person Kana left behind. His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day. How do you respond?"
     },
     "Q33E": {
         "id": "Q33E",
@@ -13277,7 +13277,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Mifuyu steps up with her binders full of colors and calmly takes over the room. She walks through every receipt and yen with crisp precision, leaving the Election Committee members stammering as every single line checks out. The clean sweep embarrasses your accusers and boosts both your club's morale and your polling"
+                        "feedback": "Mifuyu steps up with her binders full of colors and calmly takes over the room, while Chisato hovers anxiously by the doorway in case the midnight stress gets to Mifuyu's fragile health. She walks through every receipt and yen with crisp precision, leaving the Election Committee members stammering as every single line checks out. The clean sweep embarrasses your accusers and boosts both your club's morale and your polling"
                     }
                 ]
             },
@@ -14301,7 +14301,7 @@ const takafujiEndings = {
     },
     "C1": {
         "title": "Unbought Horizon",
-        "html": "<h3>C1: Unbought Horizon</h3><p>The electronic ticker on the Asougi live broadcast freezes before switching to a bright gold banner across the screen:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>A huge cheer fills the cramped CRC room. Out in the hallway and across the courtyard, excited shouts ripple through the crowd. Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse. Against every early projection, on a shoestring budget, and without backing from any of the Big Three, a genuine Independent candidate—running on plain honesty, grassroots footwork, and sheer stubbornness—has won the Student Council Presidency of Takafuji Academy.</p><p>Nobody is waiting in your doorway with pre-written decrees. Mouri has no claim on your cabinet, and Moheiji has no backroom favors to call in. When Mouri passes your office later that evening, he pauses for a beat, gives you a quiet nod of genuine respect, and continues down the hall. You owe no institutional debts; every vote you received was earned out in the open.</p><p>You step out onto the balcony overlooking the crowded courtyard below, where club members, FinAid students, and classmates wave up at you. The CRC is safe, Satsuki's Club Reform Plan is off the table, and FinAid reform finally has a real champion in the President's chair. It was the hardest road you could have taken. Yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile, you know your term starts with a completely clean slate.</p>"
+        "html": "<h3>C1: Unbought Horizon</h3><p>The electronic ticker on the Asougi live broadcast freezes before switching to a bright gold banner across the screen:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>A huge cheer fills the cramped CRC room. Out in the hallway and across the courtyard, excited shouts ripple through the crowd. Chisato breaks into happy tears and wraps her arms around your neck, while Mifuyu, Non-chan, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse. Against every early projection, on a shoestring budget, and without backing from any of the Big Three, a genuine Independent candidate—running on plain honesty, grassroots footwork, and sheer stubbornness—has won the Student Council Presidency of Takafuji Academy.</p><p>Nobody is waiting in your doorway with pre-written decrees. Mouri has no claim on your cabinet, and Moheiji has no backroom favors to call in. When Mouri passes your office later that evening, he pauses for a beat, gives you a quiet nod of genuine respect, and continues down the hall. You owe no institutional debts; every vote you received was earned out in the open.</p><p>You step out onto the balcony overlooking the crowded courtyard below, where club members, FinAid students—Isara smiling shyly near the front—and classmates wave up at you. The CRC is safe, Satsuki's Club Reform Plan is off the table, and FinAid reform finally has a real champion in the President's chair. It was the hardest road you could have taken. Yet as Chisato hands you the presidential seal and eats her chocolate bar with a bright, relieved smile, you know your term starts with a completely clean slate.</p>"
     },
     "C2": {
         "title": "Voice of the Unheard",
@@ -14369,7 +14369,7 @@ const takafujiEndings = {
     },
     "PY": {
         "title": "Veritas Girls",
-        "html": "<h3>PY: Veritas Girls</h3><p>The electronic ticker on the Asougi live broadcast stalls for a beat, your gold bar rocketing past Satsuki, past Moheiji, and straight through the 50% ceiling before breaking the studio graphics:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Inside the CRC room, Chisato drops her clipboard, Mifuyu's glasses nearly slide off her nose, and Non-chan freezes mid-bite. Over a hundred candidates entered the Primary. You were a second-year from a tiny snack club polling in single digits two weeks ago—and you just cleared an absolute majority of the entire 6,000-student campus on Primary Night, cancelling the Runoff before it even started.</p><p>On television, the Asougi anchor nervously loosens his collar, squinting at the precinct returns as if expecting them to rearrange themselves. Satsuki is speechless at Treasury HQ, Moheiji's mask practically radiates confusion, and Mouri quietly closes his dossier in the back of the Security office, muttering something about \"statistically impossible variables.\" Nobody in Takafuji Academy can explain how a grassroots snack club outvoted every political machine on campus combined in the first round.</p><p>...Of course, you know exactly how it happened. Somewhere just beyond the fourth wall, another clubroom's window leaks monitor light and whiffs of Frenzy MAX energy drinks in the dark of night. Whether they juiced the multipliers or rewrote the laws of campus arithmetic by hand, congratulations: The Primary broke, the game skipped its second half, and you speedran your way straight into the Presidency.</p>"
+        "html": "<h3>PY: Veritas Girls</h3><p>The electronic ticker on the Asougi live broadcast stalls for a beat, your gold bar rocketing past Satsuki, past Moheiji, and straight through the 50% ceiling before breaking the studio graphics:</p><p>[BREAKING NEWS] INDEPENDENT OOJIMA YUUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Inside the CRC room, Chisato drops her clipboard, Mifuyu's pen clatters onto her open ledger, and Non-chan freezes mid-bite. Over a hundred candidates entered the Primary. You were a second-year from a tiny snack club polling in single digits two weeks ago—and you just cleared an absolute majority of the entire 6,000-student campus on Primary Night, cancelling the Runoff before it even started.</p><p>On television, the Asougi anchor nervously loosens his collar, squinting at the precinct returns as if expecting them to rearrange themselves. Satsuki is speechless at Treasury HQ, Moheiji's mask practically radiates confusion, and Mouri quietly closes his dossier in the back of the Security office, muttering something about \"statistically impossible variables.\" Nobody in Takafuji Academy can explain how a grassroots snack club outvoted every political machine on campus combined in the first round.</p><p>...Of course, you know exactly how it happened. Somewhere just beyond the fourth wall, another clubroom's window leaks monitor light and whiffs of Frenzy MAX energy drinks in the dark of night. Whether they juiced the multipliers or rewrote the laws of campus arithmetic by hand, congratulations: The Primary broke, the game skipped its second half, and you speedran your way straight into the Presidency.</p>"
     },
     "S1": {
         "title": "Iron Ledger",
@@ -14381,7 +14381,7 @@ const takafujiEndings = {
     },
     "S3": {
         "title": "Queen of Hearts",
-        "html": "<h3>S3: Queen of Hearts</h3><p>The electronic ticker on the Asougi live broadcast pauses before flashing a bright navy-and-gold victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI WINS AMID RECORD TURNOUT</p><p>The Main Hall breaks into loud cheers, camera flashes, and applause from every section. Asougi's student commentators look completely stunned. By every conventional rule of campus politics, admitting live on stage that you were dating your Independent rival—and weathering a staff leak right afterward—should have sunk your lead overnight.</p><p>Instead, your plain honesty threw the usual script out the window. Watching the normally guarded Head Treasurer refuse to lie about her personal life, answer a retaliatory smear head-on, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.</p><p>Once the press crowd finally clears out of the Annex Hall, you step onto the quiet terrace overlooking the quad to catch your breath. Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh batch of chocolate-glazed Oojima Rolls—a special recipe he never gets to bake in the clubroom. \"Congratulations, Madam President,\" he says lightly. \"Try not to audit my baking budget on day one.\" A rare, unguarded smile crosses your face as you take the box. The budgets are intact, the Presidency is yours, and for the first time, you don't have to hide who you are to lead.</p>"
+        "html": "<h3>S3: Queen of Hearts</h3><p>The electronic ticker on the Asougi live broadcast pauses before flashing a bright navy-and-gold victory banner:</p><p>[BREAKING NEWS] SHINONOME SATSUKI WINS AMID RECORD TURNOUT</p><p>The Main Hall breaks into loud cheers, camera flashes, and applause from every section. Asougi's student commentators look completely stunned. By every conventional rule of campus politics, admitting live on stage that you were dating your Independent rival—and weathering a staff leak right afterward—should have sunk your lead overnight.</p><p>Instead, your plain honesty threw the usual script out the window. Watching the normally guarded Head Treasurer refuse to lie about her personal life, answer a retaliatory smear head-on, and turn Moheiji's cheeky ambush back on General Affairs won over voters across campus. You held onto your traditionalist core while sweeping undecided moderates and female students in every grade, rebuilding your team around advisors who value candor over spin.</p><p>Once the press crowd finally clears out of the Annex Hall, you step onto the quiet terrace overlooking the quad to catch your breath. Leaning against the railing with a slightly crumpled paper bag from the CRC kitchen is Yuuki, grinning sheepishly as he holds out a fresh batch of chocolate-glazed, pandan-filled Oojima Rolls—a foreign-style treat he never gets to bake in the clubroom, and a world apart from your family's wagashi counter. \"Congratulations, Madam President,\" he says lightly. \"Try not to audit my baking budget on day one.\" A rare, unguarded smile crosses your face as you take the box. The budgets are intact, the Presidency is yours, and for the first time, you don't have to hide who you are to lead.</p>"
     },
     "SM": {
         "title": "Deficit Spending",
@@ -14581,8 +14581,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             {
                 "depth": 1,
                 "delay": 1,
-                "author": "FinAid Student",
-                "handle": "@finaid_anon",
+                "author": "3rd-Year FinAid",
+                "handle": "@finaid_3y_anon",
                 "text": "Probation is a slap on the wrist after what Oosawa did. Half the dorms still remember that hearing",
                 "avatar": ""
             },
@@ -14857,8 +14857,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             {
                 "depth": 2,
                 "delay": 3,
-                "author": "FinAid Student",
-                "handle": "@finaid_anon",
+                "author": "Dorm 102",
+                "handle": "@dorm102_finaid",
                 "text": "Funny how nobody ever audits the Track Team though",
                 "avatar": ""
             },
@@ -14995,7 +14995,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "IT'S OO-JI-MA!! NOT OOSHIMA!! @asougi_news fix it right now",
+                "text": "IT'S OO-JI-MA!! NOT OOSHIMA!! @asougi_news fix it right now, nobody disrespects my precious Yuuki!!",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
             },
             {
@@ -15013,6 +15013,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "handle": "@monkeys_crc",
                 "text": "NOBODY READS THE PRINT EDITION FIX THE TWEET!!",
                 "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Ariake Mieru",
+                "handle": "@ariake_doujin",
+                "text": "\"my precious Yuuki\"?? Oboro please keep talking, I'm taking notes for winter Comiket",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp"
             },
             {
                 "depth": 1,
@@ -15169,8 +15177,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             {
                 "depth": 1,
                 "delay": 3,
-                "author": "FinAid Student",
-                "handle": "@finaid_anon",
+                "author": "Dishpit Shift",
+                "handle": "@finaid_dishpit",
                 "text": "\"official itemized receipts\" yeah that's a funny way to spell monopoly",
                 "avatar": ""
             }
@@ -15613,8 +15621,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             {
                 "depth": 2,
                 "delay": 3,
-                "author": "FinAid Student",
-                "handle": "@finaid_anon",
+                "author": "3rd-Year FinAid",
+                "handle": "@finaid_3y_anon",
                 "text": "Easy for you to say. Some of us remember what Security's \"help\" actually costs",
                 "avatar": ""
             },
@@ -15785,8 +15793,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "scope": "all",
         "trigger": "BYQ13/BSQ09",
         "gate": "",
-        "author": "FinAid Student",
-        "handle": "@finaid_anon",
+        "author": "Dorm 102",
+        "handle": "@dorm102_finaid",
         "text": "Track Team knocked my tray over in the canteen again and walked off laughing. Funny how nobody remembers their last trophy is from 1994",
         "avatar": "",
         "replies": [
@@ -15832,6 +15840,22 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             },
             {
                 "depth": 1,
+                "delay": 1,
+                "author": "3rd-Year FinAid",
+                "handle": "@finaid_3y_anon",
+                "text": "Same guys cornered a quiet 1st-year girl by the lockers last week. They only ever punch down",
+                "avatar": ""
+            },
+            {
+                "depth": 2,
+                "delay": 2,
+                "author": "Dishpit Shift",
+                "handle": "@finaid_dishpit",
+                "text": "That's why we stick together on late shifts. Half this campus pretends they don't see it",
+                "avatar": ""
+            },
+            {
+                "depth": 1,
                 "delay": 2,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
@@ -15841,9 +15865,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             {
                 "depth": 2,
                 "delay": 4,
-                "author": "FinAid Student",
-                "handle": "@finaid_anon",
-                "text": "Thanks! Nice to know someone on this campus isn't awful",
+                "author": "Dorm 102",
+                "handle": "@dorm102_finaid",
+                "text": "Thanks man. Nice to know someone on this campus isn't awful",
                 "avatar": ""
             },
             {
@@ -16111,8 +16135,16 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Dorm 304",
                 "handle": "@dorm_304",
-                "text": "Wait... free WHAT sticks?!",
+                "text": "Wait... free WHAT sticks?! And how do you even afford that many boxes?!",
                 "avatar": ""
+            },
+            {
+                "depth": 3,
+                "delay": 2,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "Perks of my dad owning Umachin!! Our factory never sleeps!!",
+                "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
             },
             {
                 "depth": 3,
@@ -16397,8 +16429,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             {
                 "depth": 4,
                 "delay": 4,
-                "author": "FinAid Student",
-                "handle": "@finaid_anon",
+                "author": "Dishpit Shift",
+                "handle": "@finaid_dishpit",
                 "text": "Even their plain onigiri went up 30 yen from last month. What do you mean it costs 200 yen now?",
                 "avatar": ""
             },
@@ -16525,8 +16557,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             {
                 "depth": 3,
                 "delay": 4,
-                "author": "FinAid Student",
-                "handle": "@finaid_anon",
+                "author": "Dishpit Shift",
+                "handle": "@finaid_dishpit",
                 "text": "Some of us can barely afford Takos prices as it is. Lower costs help regular students way more than protecting one shop's margin",
                 "avatar": ""
             },
@@ -17077,8 +17109,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             {
                 "depth": 3,
                 "delay": 4,
-                "author": "FinAid Student",
-                "handle": "@finaid_anon",
+                "author": "3rd-Year FinAid",
+                "handle": "@finaid_3y_anon",
                 "text": "Moheiji always lands on his feet. Every single time",
                 "avatar": ""
             },
@@ -17381,8 +17413,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
             {
                 "depth": 4,
                 "delay": 4,
-                "author": "FinAid Student",
-                "handle": "@finaid_anon",
+                "author": "3rd-Year FinAid",
+                "handle": "@finaid_3y_anon",
                 "text": "Security locking down an incident and refusing to comment... where have I heard this before?",
                 "avatar": ""
             },
@@ -25446,7 +25478,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
-    if (qid === "Q19C" && takafujiState.ayamePassed) promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
+    if (qid === "Q19C"  && takafujiState.ayamePassed)   promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
+    if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you caught Michiru sitting alone by the dorm wall quietly playing a single repetitive melody on her worn harmonica—flinching when a passing senior shouted before slipping back into her usual blank mask. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) {
         promptText = promptText.replace(
@@ -25622,6 +25655,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (ch.index === 4) previewOut.feedback = previewOut.feedback.replace("frustrates your volunteers and trims your polling slightly,",    "trims your visibility and polling slightly,");
         }
 
+        if (qid === "Q33BCD" && takafujiState.Chisato <= -50 && ch.index === 2) {
+            previewOut.feedback = previewOut.feedback.replace(
+                "With a gentle, bittersweet smile, she quietly urges you to keep looking out for Chisato, leaving her own unspoken feelings tucked neatly behind her loyalty.",
+                "With a gentle, bittersweet smile, she quietly urges you to make things right with Chisato when the dust settles, leaving her own unspoken feelings tucked neatly behind her loyalty."
+            );
+        }
+
         if (qid === "Q33BCD" && takafujiState.answeredChoices && takafujiState.answeredChoices["Q30-1-3"] && ch.index === 4) {
             previewOut.feedback = "You and Isara spend the entire day making the rounds with your shaken clubmates and volunteers to own up to the HR blunder, apologize directly, and clear the air. Seeing you swallow your pride alongside Isara's quiet sincerity gradually melts the lingering tension in HQ. By sunset, the whole team is back on the same page, pulling your campaign back from the brink";
         }
@@ -25664,8 +25704,16 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             );
         }
 
-        if (qid === "Q35"   && takafujiState.Route === "E"  && ch.index === 3) previewOut.feedback  = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");
-        if (qid === "Q38E"  && F["Q37E-2"]                  && ch.index === 1) chText               = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
+        if (qid === "Q35" && takafujiState.Route === "E"  && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");
+
+        if (qid === "Q38ABCD" && takafujiState.Chisato <= -50 && ch.index === 2) {
+            previewOut.feedback = previewOut.feedback.replace(
+                ", while Chisato hovers anxiously by the doorway in case the midnight stress gets to Mifuyu's fragile health",
+                ", pushing through visible fatigue despite her fragile health"
+            );
+        }
+
+        if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",                   "before Chisato quietly tells you to save your voice for tomorrow");

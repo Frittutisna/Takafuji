@@ -228,7 +228,7 @@ By morning, the disciplinary report and campus gossip leave him no choice but to
 Eliminating your Independent rival boosts your polling, though Hazuki is furious and refuses to speak to you)
 {Yuuki -= 100, Hazuki -= 5, Poll += 2, Gov += 2}
 [ ] Lock the door and hear him out. Demand every detail about his connection to Hazuki in exchange for my silence
-(You quietly lock the door, crossing your arms as you subject him to a sharp interrogation.
+(You quietly lock the door, crossing your arms as you subject him to a sharp interrogation—mentally christening him "Apolojima" as he bows three times in ten seconds.
 Oojima lays out the whole story, including his clumsy attempt to get a heavily intoxicated Hazuki safely back to her room.
 Satisfied that it was a well-meaning blunder rather than malice, you let him wait until the hallway clears.
 You keep a clean policy rival in the race and earn his quiet gratitude, though learning the truth about Hazuki leaves you with a heavier personal burden)
@@ -365,7 +365,7 @@ Do you take the deal?
 [ ] Accept her challenge. Resolving my family's broken past is worth the risk
 (You sit across from her under the dim lamp, matching her reckless sacrifices piece for piece until her hand hovers, trembling, over her cornered King.
 When the wooden tile finally tips with a quiet clack, the sharp sarcasm drains out of her all at once.
-True to her word, a tearful Hazuki stays at the table and finally talks—about your mother, the weight of the Shinonome name, and the guilt she's been drowning for years.
+True to her word, a tearful Hazuki stays at the table and finally talks—about your mother, the painful truth of her birth, the weight of the Shinonome name, and the guilt she's been drowning for years.
 You make real progress healing the rift between you, though the sleepless night leaves you slightly worn down on the campaign trail)
 {Hazuki += 5, Poise -= 1, Poll -= 1}
 [ ] Reject her drunken ultimatum. I'm not gambling the Treasury's future on a personal vendetta
@@ -462,7 +462,7 @@ While you technically deny the electioneering claim, your tight-lipped delivery 
 {Poise -= 1, Poll -= 1, Optics += 1}
 [ ] Come clean about the date and relationship with Yuuki
 (You take a calm breath, look straight toward the hall, and state plainly that you were in Ginji-cho with Yuuki,
-not for backroom deals, but on a private date as a couple, having a lovely time over chocolate and Kopiko.
+not for backroom deals, but on a private date as a couple, having a lovely time over foreign pastries and Kopiko—a rare indulgence for the daughter of a traditional wagashi house.
 A wave of stunned gasps turns into warm cheers and applause across the auditorium.
 Being completely candid defuses Moheiji's playful ambush on the spot and makes his prying look nosy and petty,
 giving your polling a major surge while knocking him down, though your stunned campaign staff backstage is clearly rattled by the unscripted reveal)

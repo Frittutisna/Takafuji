@@ -139,9 +139,9 @@ It has many towering malls, cozy cafes, and international restaurants.
 It’s also known as Little Jakarta, since many Indonesian immigrants settled there during the 1960s, mostly working in the service industry.
 
 Hazuki:
-Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC.
-Despite her position as an educator, she carries lingering personal baggage and often resorts to heavy drinking to cope with her burdens.
-Her late-night antics and complicated history with the academy's administration occasionally create awkward situations for the club.
+Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC, as well as Satsuki's estranged older half-sister.
+Once a valedictorian, she cut ties with the Shinonome family after learning the painful truth about her birth and often resorts to heavy drinking to cope with her burdens.
+Her playful, occasionally flirty teasing of Yuuki and her late-night antics sometimes create awkward situations for the club, though she genuinely looks out for her students.
 
 Hidaka:
 Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi.
@@ -152,8 +152,10 @@ A minor, largely symbolic administrative body tucked beneath the Student Council
 Long sidelined by Security's policing authority, proposals to expand its jurisdiction regularly spark fears of heavy-handed campus speech policing.
 
 Isara:
-Aomi Isara is a quiet, timid FinAid student who works part-time around campus to support her family.
-Frequently targeted by campus bullies due to her FinAid badge, her daily struggles highlight the human cost of Takafuji's institutional classism.
+Aomi Isara is a quiet, resilient first-year FinAid student who works part-time at a fast food restaurant and around campus to support her mother and two younger brothers, Nii and Chii.
+Frequently targeted by campus bullies due to her FinAid badge, she still keeps a gentle,
+determined smile and is a surprisingly resourceful cook—able to turn cheap pantry staples into homemade treats for her family.
+Her daily struggles highlight the human cost of Takafuji's institutional classism, yet she hates being treated like a charity case.
 
 Katagiri:
 The Katagiri Faction is a hardline rogue faction within Security.
@@ -191,14 +193,18 @@ Because it serves as the academy's highest-traffic bottleneck and the direct lin
 holding the prime spot outside its entrance is one of the fiercest turf battles of election season.
 
 Michiru:
-Morishita Michiru is a quiet, cat-like first-year student who joins the CRC right as election season begins.
-Taciturn, aloof, and rarely displaying emotion, she mostly keeps to herself while observing the club's chaotic daily activities.
-Despite her unassuming appearance and quiet demeanor, she has an uncanny habit of showing up in unexpected places around campus.
+Morishita Michiru is a quiet, cat-like first-year student who lives in the campus dormitories and joins the CRC right as election season begins.
+Shaped by a rough, lonely upbringing before landing in a foster home, she is taciturn, aloof, and rarely displays emotion,
+though she has an uncanny knack for reading people's moods like "colors."
+She carries a worn harmonica she plays a single melody on—taught to her by her only friend, Kana,
+whom she came to Takafuji hoping to find—and has a habit of showing up in unexpected places around campus.
 
 Mifuyu:
 Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC.
+Originally from Hokkaido, she's actually a year older than her classmates after recurring fragile health forced her to repeat a grade—
+leaving her socially isolated until Chisato pulled her into the club and became her closest friend.
 Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits.
-Quietly supportive and fiercely loyal behind the scenes, her meticulous organization provides the calm anchor balancing Chisato's fiery energy.
+Fiercely loyal to Chisato above all else, she quietly puts her friend's happiness ahead of her own unspoken feelings, providing the calm anchor balancing Chisato's fiery energy.
 
 Moheiji:
 Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major candidate in the presidential election.
@@ -216,7 +222,8 @@ Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Stude
 Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure.
 A shrewd, cunning strategist with a calm, courteous demeanor,
 he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama.
-Non-chan may look like his polar opposite, but they actually know each other well.
+Beneath the polished chessmaster exterior, however, he is deeply loyal to the few people he lets close—
+including Non-chan and Michiru's missing friend Kana—and all too willing to shoulder Takafuji's dirty work alone to keep them safe.
 
 Non-chan:
 Edagawa Nozomi is a third-year student and former President of the CRC.
@@ -226,10 +233,10 @@ Her kind, loving spirit makes her deeply sensitive to political compromise, acti
 Mouri may look like her polar opposite, but they actually know each other well.
 
 Oboro:
-Yumeshima Oboro is a loyal, upbeat member of the CRC and a close friend to Yuuki.
+Yumeshima Oboro is a loyal, upbeat first-year, Vice President of the CRC, and a close friend to Yuuki.
 Energetic and eager to help, he frequently steps up to handle grueling physical labor as one of the only two boys in the club.
-He also stocks the club with a virtually unlimited supply of Yaoi Sticks.
-His uninhibited, overly affectionate behavior towards Yuuki often leads to hilarious misunderstandings.
+Because his father manages Umachin, the major confectionery company that manufactures Yaoi Sticks, he keeps the club stocked with a virtually unlimited supply of them.
+His uninhibited, overly affectionate teasing towards Yuuki often leads to hilarious misunderstandings—much to Yuuki's exasperation and the Doujin Club's endless delight.
 
 Oojima Rolls:
 Yuuki's signature homemade dessert—a soft, fluffy rolled sponge cake filled with fresh whipped cream and tropical fruits.
@@ -274,6 +281,8 @@ No candidate from outside the Big Three has made the Runoff since 2003.
 Satsuki:
 Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President.
 Widely respected for her brilliant mind, unwavering composure, and strict fiscal discipline, Satsuki governs through raw numbers and administrative precision.
+Raised in a traditional family that runs a renowned wagashi (Japanese sweets) shop,
+harbors a closely guarded weakness for foreign pastries and desserts she rarely gets to eat at home—a quiet contrast to Yuuki's Indonesian-inspired Oojima Rolls.
 Her flagship Club Reform Plan, aimed at defunding unproductive student groups, makes her the central political rival to the CRC,
 setting up a sharp ideological clash between cold corporate austerity and grassroots student life.
 
@@ -290,9 +299,9 @@ While unable to publicly field a candidate under its own banner due to said scan
 Security remains a formidable power broker whose institutional reach and quiet backing are heavily coveted on the campaign trail.
 
 Shinonome:
-The prominent, influential family name shared by two key figures in Takafuji Academy: Head Treasurer Satsuki and faculty advisor Hazuki.
-Backed by a multi-generational reputation for alumni patronage, spotless academic honors, and past Student Council leadership,
-the name carries heavy administrative expectations—though the two rarely speak publicly about their personal relationship.
+The prominent, traditional family name shared by two key figures in Takafuji Academy: Head Treasurer Satsuki and her estranged older half-sister, faculty advisor Hazuki.
+Known both for running a prestigious wagashi (Japanese sweets) house and for a multi-generational legacy of alumni patronage, spotless academic honors, and past Student Council leadership,
+the name carries heavy expectations—though the two rarely speak publicly about their complicated family history.
 
 Student Council:
 The highest governing body representing north of 6,000 students within Takafuji.
@@ -339,7 +348,7 @@ Sustained by server hum and crates of Frenzy MAX, its eccentric members are noto
 quietly tracking Big Three memos, and keeping their own charter off Treasury's chopping block through sheer technical leverage.
 
 Yaoi Sticks:
-A bizarre, ubiquitous snack supplied to the CRC in seemingly endless quantities by Oboro.
+A bizarre, ubiquitous snack manufactured by Umachin, the major confectionery company run by Oboro's family—which is why he can supply the CRC with seemingly endless crates of them.
 Despite their eyebrow-raising name, they are a staple fixture of late-night strategy sessions and clubroom gatherings, functioning as unofficial campaign fuel alongside Yuuki's Oojima Rolls.
 
 Yuuki:

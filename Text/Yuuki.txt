@@ -68,6 +68,8 @@ You stay out of trouble today, but a lingering guilt follows you down the hall)
 Q05. [Manifesto] Satsuki has just dropped a bombshell by releasing her election manifesto early.
 Her flagship proposal is the Club Reform Plan: a strict, numbers-driven audit designed to defund or dissolve unproductive groups.
 With the CRC listed top of the chopping block, panic erupts in the club room.
+Even Hazuki—usually too busy chugging down her beer jug and teasing you with that familiar,
+slightly-too-close warmth ever since that impulsive drunken kiss long before the election—visibly stiffens at the mention of Satsuki's name.
 The next election will be pivotal to your club's future, so how do you respond to this crisis?
 [ ] I don't trust a slick operator like Moheiji, and we can't let Satsuki shut us down. We need another option
 (Chisato and Hazuki nod in firm agreement.
@@ -127,7 +129,8 @@ Before anyone can debate the risk, a firm knock at the door silences the room)
 {CRC -= 2, FinAid -= 3, Econ -= 1, Gov -= 1}
 
 Q08. [Primary] President Mouri steps into the room with a business-like proposition.
-Non-chan gives him a brief, guarded nod, "Yakkun", before stepping back to watch silently.
+Non-chan gives him a brief, guarded nod, "Yakkun", and for a split second Mouri's polished mask softens into a genuine,
+wry smile—"Good to see you too, Nozomi"—before she steps back to watch silently.
 Hamstrung by the Oosawa Scandal, Security can't field its own candidate.
 Rather than handing the Student Council to Treasury or General Affairs, Mouri wants to back your campaign quietly from behind the scenes.
 His department can supply campaign logistics, permits, and strategic advice—a serious advantage for a rookie ticket.
@@ -192,7 +195,8 @@ If you keep clashing with Mouri, he won't hesitate to cut his losses)
 Q09-2B. [Primary] Mouri also recommended that you bring someone along to collect signatures—preferably a girl, to balance out your image.
 Who do you bring?
 [ ] He's not a girl, but why not bring Oboro along?
-(Oboro's wildly affectionate energy toward you goes over like pure gold with the Doujin Club, who practically swarm you both to sign the petition.
+(As CRC's Vice President, Oboro throws himself into the job—clinging affectionately to your arm while handing out free Yaoi Sticks straight from his father's factory.
+His wildly affectionate energy toward you goes over like pure gold with the Doujin Club, who practically swarm you both to sign the petition.
 Elsewhere on campus, his upbeat attitude gets plenty of friendly smiles, netting you a modest bump in support even if mainstream voters are slightly baffled)
 {Clubs -= 1, Optics -= 2, Poll += 1}
 [ ] Michiru
@@ -258,8 +262,8 @@ murmuring that off-campus discounters are squeezing her margins and the 80% Rule
 before tensing slightly when you talk about Chisato.
 On the walk back, that nagging sensation of being watched returns, and you catch a subtle shadow out of the corner of your eye; what do you do?
 [ ] Turn around immediately and confront whoever's there
-(You whip around to face your shadow, only to find Michiru staring blankly back at you.
-Without a trace of embarrassment, she plainly admits to following you.
+(You whip around to face your shadow, only to find Michiru staring blankly back at you, one hand tucked around a worn harmonica in her cardigan pocket.
+Without a trace of embarrassment, she plainly admits to following you, murmuring softly that your "color" doesn't look dark.
 When you ask why, she tilts her head and says she honestly doesn't know either.
 It's an oddly blunt answer, though knowing who's behind you takes some of the edge off)
 {Route = D}
@@ -522,6 +526,8 @@ Common: Chisato drops a Runoff task list on the exhausted team.
 How do you run the night?
 [ ] Push through the exhaustion: gather the club and pull an all-nighter to prep our Runoff logistics right now
 (You rally the tired team, keeping everyone up until dawn finalizing flyers, counting supplies, and mapping out schedules.
+Halfway through, Chisato catches Mifuyu looking pale over the budget sheets and immediately drapes a blanket over her shoulders with hot tea—
+never forgetting the year Mifuyu missed from fragile health.
 Hitting the ground running gives your early Runoff polling a modest boost, even if working through the night leaves your friends drained and slightly grumpy)
 {CRC -= 1, Poise += 1, Poll += 1, Gov -= 1}
 [ ] Call it a night: lock up the club room and make sure everyone gets real sleep to celebrate and recharge
@@ -547,7 +553,8 @@ Mouri appreciates you keeping his dirty laundry out of the headlines, and stayin
 Mouri frowns at your unscripted candor, though your genuine empathy lifts club morale and softens your image with Independent voters)
 {Mouri -= 2, Gov -= 2, Clubs -= 2, CRC += 1}
 
-Q19BD. [Primary] Mouri offers a rare, straightforward apology:
+Q19BD. [Primary] Mouri offers a rare, straightforward apology—carrying a tired,
+personal weight that reminds you of Non-chan's quiet remark that Yakkun isn't heartless, just too willing to shoulder dirty work alone:
 Ayame was actually backed by the rogue Katagiri Faction inside Security to undercut you.
 How do you respond to his confession?
 [ ] Accept his apology, but demand he clean house quickly so we can focus on Satsuki
@@ -588,7 +595,7 @@ Chisato nods and gets back to work, reassured by the math and your composure)
 
 Q20. [Isara] With the Runoff campaign underway, the CRC officially kicks off its election training camp.
 To help with the mounting administrative work, the school assigns Aomi Isara, the quiet FinAid student from earlier, to your team.
-Halfway through the first day, she has to leave for a family emergency.
+Halfway through the first day, she has to rush home for a family emergency—Nii came down with a fever while her mother is stuck on a double shift.
 The Monkeys immediately sneer about "lack of discipline" and "slacking off on FinAid duty."
 They probably won't listen to you, but what about Chisato?
 [ ] Step in personally and firmly tell them to knock it off
@@ -609,7 +616,10 @@ You keep the camp calm and boost club productivity, though leaving their dig at 
 
 Q21. [Isara] Later that night, you and Chisato invite Isara for a walk around the campus grounds.
 It's partly to apologize for the Monkeys' behavior earlier, but also to hear directly from a FinAid student about what's happening on the ground.
-She fears Satsuki will turn FinAid grants into heavy loans, yet begs you not to put her personal plight at the center of your campaign.
+Before you can even say sorry, she shyly hands you a small paper bag of surprisingly delicious homemade cookies—
+improvised from pancake batter and salted margarine from the 100-yen store—to thank the club for letting her leave early.
+Still, her gentle smile fades when the election comes up: she fears Satsuki will turn FinAid grants into heavy loans,
+yet begs you not to put her personal plight at the center of your campaign.
 How do you handle it?
 [ ] Stand openly behind FinAid students and make their treatment a core plank of our campaign
 (You promise Isara that you'll speak up for FinAid students no matter the cost, putting the issue front and center in your platform.
@@ -656,12 +666,14 @@ Instead of turning you in, she quietly locks it and offers you shelter—on one 
 you must tell her the whole truth about your relationship with her half-sister, Hazuki.
 How do you handle her interrogation?
 [ ] Spill every single detail and hold nothing back
-(Eager to stay hidden, you lay out the whole timeline, including the late-night talks, the emotional baggage, and the fact that you two kissed.
+(Eager to stay hidden, you lay out the whole timeline, including the late-night talks, her lingering family baggage,
+and that impulsive drunken kiss back before the election cycle even started.
 Satsuki listens in tight silence, her expression growing icier with every word.
 She honors her word and lets you wait out the search, but learning how close you've gotten to Hazuki puts a deep freeze between you and Satsuki going forward)
 {Satsuki -= 100}
 [ ] Explain the situation honestly, but leave out the most intimate moments
-(You give her a clear, sincere account of your connection to Hazuki—her burdens, her drinking, and why you were helping her tonight—while carefully omitting the romantic spark.
+(You give her a clear, sincere account of your connection to Hazuki—her burdens, her drinking, and why you were helping her tonight—
+while carefully omitting that old pre-election kiss and the lingering spark behind her teasing.
 Satsuki studies your face closely, weighing every word.
 Satisfied that you're telling the truth that matters, she lets you stay until the hall clears, leaving you with a surprising measure of quiet trust between you two)
 {Satsuki += 3}
@@ -967,13 +979,15 @@ Who do you choose to spend the day off with?
 [Still a member] Chisato
 [Still a member] Mifuyu
 (You spend the day with Mifuyu sorting through campaign paperwork away from the campus bustle.
-You bring up the mistaken envelope and her cheeks turn red in embarrassment.
-Between organizing voter notes and grabbing lunch at a quiet cafe, she drops her usual formal reserve and tells you quietly how much working beside you means to her.
+When you bring up the mistaken envelope, her cheeks turn bright red—yet over lunch at a quiet cafe,
+she drops her usual reserve and speaks softly about how lonely she felt after fragile health forced her to repeat a year, and how Chisato was the one who pulled her into the CRC.
+With a gentle, bittersweet smile, she quietly urges you to keep looking out for Chisato, leaving her own unspoken feelings tucked neatly behind her loyalty.
 The quiet afternoon lifts club morale and steadies your nerves)
 {CRC += 1, Poise += 1}
 [ ] Michiru
 (You and Michiru take a walk through town to catch your breath.
 You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff.
+Between her quiet, delayed reactions, she fingers the worn harmonica in her pocket and murmurs that your color is a warm yellow—nothing like the pure black she grew up with before the foster home.
 She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her.
 As you get back to the CRC room at dusk, she finally confesses something to you...)
 [ ] Isara
@@ -984,7 +998,8 @@ By sunset, most of your crew agreed to come back, pulling your campaign from the
 {CRC += 25}
 Else: (You and Isara head into town for a much-needed break from election stress.
 You grab lunch at a quiet cafe, enjoy a good slice of chocolate mousse, browse a local bookstore, and stroll through the park away from Student Council politics.
-Seeing her actually relax and laugh without FinAid stress hanging over her makes the whole day worth it, leaving you recharged and lifting club spirits)
+She lights up swapping budget cooking tricks and stories about her two little brothers,
+Nii and Chii—seeing her actually relax and laugh without FinAid stress hanging over her makes the whole day worth it, leaving you recharged and lifting club spirits)
 {CRC += 1, FinAid -= 1}
 
 Q33-1BCD. [Runoff] You and Chisato take a walk through town to catch your breath.
@@ -1013,8 +1028,11 @@ You avoid any tabloid risk, though turning down the favor leaves the rest of you
 Q33-3BCD. [Black] Recalling the shadow trailing you outside the grocery store,
 everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears.
 Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri.
-There, Mouri lays his cards on the table without theatrics:
-Security quietly diverted funds to keep Michiru's friend Kana on life support after an investigation into the Katagiri-General Affairs deal went sideways.
+There, Mouri drops his usual polish and lays his cards on the table with quiet, tired candor:
+Kana—the only friend Michiru ever had in the foster home, and the one who taught her that harmonica song—was also Mouri's close friend.
+After Kana was hit-and-run and left comatose while digging into the Katagiri-General Affairs deal,
+Mouri quietly diverted Security funds to keep her hidden and on life support,
+bringing Michiru to Takafuji under a monitoring detail to keep watch over both the election and the only other person Kana left behind.
 His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day.
 How do you respond?
 [ ] Tell the CRC everything right away—I won't cover for Mouri even if he claims he's protecting Kana and Michiru
@@ -1026,8 +1044,8 @@ yet it makes Mouri an active opponent—Security immediately pulls back and leav
 Working with Mouri strains your bond with Chisato and the club, yet the hard intel on General Affairs puts a real dent in Moheiji's polling)
 {Mouri += 3, Chisato -= 2, CRC -= 2, MoheijiPoll -= 2}
 [ ] Put campaigning on hold and track down Michiru to tell her the whole truth about Kana and Mouri's cover-up
-(You slip past Security's watch and search campus until you find Michiru weeping near the River Lock Gate.
-Bringing the full truth to her instead of playing Mouri's game carries real risk, yet it wins her over completely and lifts your team's resolve)
+(You slip past Security's watch and search campus until you find Michiru weeping near the River Lock Gate, clutching Kana's harmonica tightly to her chest.
+Bringing the full truth to her—that Kana is still alive and why Mouri hid her—breaks through years of guarded silence, winning Michiru over completely and lifting your team's resolve)
 {CRC += 3, Gov -= 1}
 
 Q33E. [Runoff] You have a rare day off in the middle of the hectic campaign season.
@@ -1265,7 +1283,8 @@ Q14A-3: (Mifuyu's ledger is neat, yet the Election Committee spots the irregular
 Mifuyu scrambles through the bylaws to classify them as shared clubroom overhead, barely keeping you on the ballot.
 You survive the audit, yet the paper trail sparks whispers of sloppy accounting and trims your polling)
 {Poise -= 1, CRC -= 1, Poll -= 2, Optics -= 1}
-Else: (Mifuyu steps up with her binders full of colors and calmly takes over the room.
+Else: (Mifuyu steps up with her binders full of colors and calmly takes over the room,
+while Chisato hovers anxiously by the doorway in case the midnight stress gets to Mifuyu's fragile health.
 She walks through every receipt and yen with crisp precision, leaving the Election Committee members stammering as every single line checks out.
 The clean sweep embarrasses your accusers and boosts both your club's morale and your polling)
 {Poise += 2, CRC += 2, Optics += 2, Poll += 2}

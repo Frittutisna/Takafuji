@@ -8431,7 +8431,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
-    if (qid === "Q19C" && takafujiState.ayamePassed) promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
+    if (qid === "Q19C"  && takafujiState.ayamePassed)   promptText = "Overnight, word spreads that Security quietly disqualified Ayame over procedural violations—leaving a clean three-way race. " + promptText;
+    if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you caught Michiru sitting alone by the dorm wall quietly playing a single repetitive melody on her worn harmonica—flinching when a passing senior shouted before slipping back into her usual blank mask. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) {
         promptText = promptText.replace(
@@ -8607,6 +8608,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (ch.index === 4) previewOut.feedback = previewOut.feedback.replace("frustrates your volunteers and trims your polling slightly,",    "trims your visibility and polling slightly,");
         }
 
+        if (qid === "Q33BCD" && takafujiState.Chisato <= -50 && ch.index === 2) {
+            previewOut.feedback = previewOut.feedback.replace(
+                "With a gentle, bittersweet smile, she quietly urges you to keep looking out for Chisato, leaving her own unspoken feelings tucked neatly behind her loyalty.",
+                "With a gentle, bittersweet smile, she quietly urges you to make things right with Chisato when the dust settles, leaving her own unspoken feelings tucked neatly behind her loyalty."
+            );
+        }
+
         if (qid === "Q33BCD" && takafujiState.answeredChoices && takafujiState.answeredChoices["Q30-1-3"] && ch.index === 4) {
             previewOut.feedback = "You and Isara spend the entire day making the rounds with your shaken clubmates and volunteers to own up to the HR blunder, apologize directly, and clear the air. Seeing you swallow your pride alongside Isara's quiet sincerity gradually melts the lingering tension in HQ. By sunset, the whole team is back on the same page, pulling your campaign back from the brink";
         }
@@ -8649,8 +8657,16 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             );
         }
 
-        if (qid === "Q35"   && takafujiState.Route === "E"  && ch.index === 3) previewOut.feedback  = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");
-        if (qid === "Q38E"  && F["Q37E-2"]                  && ch.index === 1) chText               = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
+        if (qid === "Q35" && takafujiState.Route === "E"  && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("You lead your team out the back exit,", "You slip out the back exit alone,");
+
+        if (qid === "Q38ABCD" && takafujiState.Chisato <= -50 && ch.index === 2) {
+            previewOut.feedback = previewOut.feedback.replace(
+                ", while Chisato hovers anxiously by the doorway in case the midnight stress gets to Mifuyu's fragile health",
+                ", pushing through visible fatigue despite her fragile health"
+            );
+        }
+
+        if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",                   "before Chisato quietly tells you to save your voice for tomorrow");
@@ -9436,7 +9452,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) {
         promptText = promptText.replace(
             "Late at night, a heavily intoxicated Hazuki calls you.",
-            "Not long after you return from a quiet, off-campus evening in Ginji-cho—chocolate, Kopiko, and an unexpectedly warm date with Yuuki—a heavily intoxicated Hazuki calls you late at night."
+            "Not long after you return from a quiet, off-campus evening in Ginji-cho—foreign pastries, Kopiko, and an unexpectedly warm date with Yuuki—a heavily intoxicated Hazuki calls you late at night."
         );
     }
 
