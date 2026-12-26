@@ -493,8 +493,8 @@ def parse_social_media(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: raw = f.read()
 
     posts       = []
-    header_re   = re.compile(r"^\[([^|\]]+)\|\s*([^|\]]+)(?:\|\s*[^\]]+)?\]\s*(.+?)\s*\((@[^)]+)\)\s*$")
-    reply_re    = re.compile(r"^(>+)\s*(?:\[\+(\d+)\]\s*)?(.+?)\s*\((@[^)]+)\)\s*:\s*(.+)$")
+    header_re   = re.compile(r"^\[([^|\]]+)\|\s*([^|\]]+)(?:\|\s*([^\]]+))?\]\s*(.+?)\s*\((@[^)]+)\)\s*$")
+    reply_re    = re.compile(r"^(>+)\s*(?:\[\+?(\d+)\]\s*)?(.+?)\s*\((@[^)]+)\)\s*:\s*(.+)$")
 
     def find_avatar(author_name):
         for term in GLOSSARY_IMAGE_TERMS:
@@ -510,10 +510,11 @@ def parse_social_media(filepath):
         m = header_re.match(lines[0])
         if not m: continue
 
-        trigger     = m.group(1).strip()
-        scope       = m.group(2).strip().lower()
-        author      = m.group(3).strip()
-        handle      = m.group(4).strip()
+        scope       = m.group(1).strip().lower()
+        trigger     = m.group(2).strip()
+        gate        = (m.group(3) or "").strip()
+        author      = m.group(4).strip()
+        handle      = m.group(5).strip()
         body_lines  = []
         replies     = []
 
@@ -542,8 +543,9 @@ def parse_social_media(filepath):
 
         posts.append({
             "id"        : len(posts),
-            "trigger"   : trigger,
             "scope"     : scope,
+            "trigger"   : trigger,
+            "gate"      : gate,
             "author"    : author,
             "handle"    : handle,
             "text"      : body,
@@ -4204,37 +4206,100 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return Math.max(0, Math.min(100, Math.round((slot / Math.max(1, total - 1)) * 100)));
     }
 
-    function isTweetUnlocked(post) {
-        if (!post) return false;
+    function hasQidNum(mapObj, trgNum) {
+        if (!mapObj) return false;
+        const re = new RegExp("^Q0*" + trgNum + "(?:$|[^0-9])", "i");
 
-        const mode = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
-        if (post.scope && post.scope !== "all" && post.scope !== mode) return false;
+        for (const k in mapObj) {
+            if (mapObj[k] && re.test(k)) return true;
+        }
 
-        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
-        const trig  = String(post.trigger || "0%").trim();
+        return false;
+    }
 
-        const pctMatch = trig.match(/^(\d+(?:\.\d+)?)%$/);
+    function evalTweetAtom(rawAtom, st, mode) {
+        const atom = String(rawAtom || "").trim();
+        if (!atom) return true;
+
+        const pctMatch = atom.match(/^(\d+(?:\.\d+)?)%$/);
         if (pctMatch) return getTweetProgressPct() >= parseFloat(pctMatch[1]);
 
-        if (/^Q\d/i.test(trig)) {
-            if (st.currentQid === trig)             return true;
-            if (st.seenQids && st.seenQids[trig])   return true;
+        const qTrig = atom.match(/^([BA])([YS])(Q\d+(?:[A-Za-z0-9\-()/]+)?)$/i);
+
+        if (qTrig) {
+            const when      = qTrig[1].toUpperCase();
+            const trgMode   = qTrig[2].toUpperCase() === "Y" ? "yuuki" : "satsuki";
+            const qid       = qTrig[3];
+
+            if (trgMode !== mode) return false;
+
+            const isBare = /^Q\d+$/i.test(qid);
+
+            if (!isBare) {
+                if (when === "A") return Boolean(st.answeredQids && st.answeredQids[qid]);
+                return st.currentQid === qid || Boolean(st.seenQids && st.seenQids[qid]) || Boolean(st.answeredQids && st.answeredQids[qid]);
+            }
+
+            const trgNum    = parseInt(qid.slice(1), 10);
+            const curM      = String(st.currentQid || "").match(/^Q(\d+)/i);
+            const curNum    = curM ? parseInt(curM[1], 10) : 0;
+
+            if (when === "A") return curNum > trgNum || hasQidNum(st.answeredQids, trgNum);
+            return curNum >= trgNum || hasQidNum(st.seenQids, trgNum) || hasQidNum(st.answeredQids, trgNum);
+        }
+
+        const chGate = atom.match(/^([YS])?(Q[0-9A-Za-z\-()/]+)-(\d+|\[[0-9]+\])$/i);
+
+        if (chGate) {
+            const chMode = chGate[1] ? (chGate[1].toUpperCase() === "Y" ? "yuuki" : "satsuki") : mode;
+            if (chMode !== mode) return false;
+
+            const qid       = chGate[2];
+            const idxSpec   = chGate[3];
+            const ansMap    = st.answeredChoices || {};
+
+            if (idxSpec.startsWith("[")) {
+                const digits = idxSpec.slice(1, -1);
+
+                for (let i = 0; i < digits.length; i++) {
+                    if (ansMap[qid + "-" + digits[i]]) return true;
+                }
+
+                return false;
+            }
+
+            return Boolean(ansMap[qid + "-" + idxSpec]);
+        }
+
+        if (/^Q\d/i.test(atom)) {
+            if (st.currentQid === atom)             return true;
+            if (st.seenQids && st.seenQids[atom])   return true;
 
             const curM = String(st.currentQid || "").match(/^Q(\d+)/i);
-            const trgM = trig.match(/^Q(\d+)$/i);
+            const trgM = atom.match(/^Q(\d+)$/i);
 
             if (curM && trgM && parseInt(curM[1], 10) >= parseInt(trgM[1], 10)) return true;
             return false;
         }
 
-        if (trig === "PrimaryPassed")   return Boolean(st.primaryPassed);
-        if (trig === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
-        if (trig === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
+        if (atom === "PrimaryPassed")   return Boolean(st.primaryPassed);
+        if (atom === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
+        if (atom === "AmiDismissed")    return Boolean(st.flags && st.flags["AmiDismissed"]);
+        if (atom === "MoheijiRumors")   return Boolean(st.flags && st.flags["MoheijiRumors"]);
+        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
 
-        const routeMatch = trig.match(/^Route\s*=\s*([A-E])$/i);
-        if (routeMatch) return String(st.Route || "").toUpperCase() === routeMatch[1].toUpperCase();
+        const routeMatch = atom.match(/^Route\s*(=|==|!=)\s*([A-E](?:\s*,\s*[A-E])*)$/i);
 
-        const cmpMatch = trig.match(/^([A-Za-z]+)\s*(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
+        if (routeMatch) {
+            const op        = routeMatch[1];
+            const targets   = routeMatch[2].toUpperCase().split(",").map(s => s.trim());
+            const curR      = String(st.Route || "").toUpperCase();
+            const hit       = targets.includes(curR);
+
+            return op === "!=" ? !hit : hit;
+        }
+
+        const cmpMatch = atom.match(/^([A-Za-z]+)\s*(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
 
         if (cmpMatch) {
             const curVal    = Number(st[cmpMatch[1]]) || 0;
@@ -4250,7 +4315,141 @@ table.takafuji-styled-table .takafuji-table-swatch {
             return curVal === rhs;
         }
 
+        if (st.flags && Object.prototype.hasOwnProperty.call(st.flags, atom)) return Boolean(st.flags[atom]);
         return false;
+    }
+
+    function evalTweetExpr(rawExpr, st, mode) {
+        const expr = String(rawExpr || "").trim();
+        if (!expr) return true;
+
+        if (expr.includes("/") && !/^[BA][YS]Q\d+\([^)]*\/[^)]*\)$/i.test(expr)) {
+            const parts = expr.split("/").map(s => s.trim()).filter(Boolean);
+
+            for (let i = 0; i < parts.length; i++) {
+                const pm = parts[i].match(/^([YS])\s*:\s*(.+)$/i);
+
+                if (pm) {
+                    const pMode = pm[1].toUpperCase() === "Y" ? "yuuki" : "satsuki";
+                    if (pMode === mode) return evalTweetExpr(pm[2], st, mode);
+                } else if (evalTweetExpr(parts[i], st, mode)) return true;
+            }
+
+            return false;
+        }
+
+        const tokens = [];
+        let i = 0;
+
+        while (i < expr.length) {
+            if (/\s/.test(expr[i])) {
+                i++;
+                continue;
+            }
+
+            if (expr[i] === "(" || expr[i] === ")" || expr[i] === "!") {
+                if (expr[i] === "!" && expr[i + 1] === "=") {
+                    // part of != inside an atom
+                } else {
+                    tokens.push(expr[i]);
+                    i++;
+                    continue;
+                }
+            }
+
+            if (expr.slice(i, i + 2) === "&&") {
+                tokens.push("AND");
+                i += 2;
+                continue;
+            }
+
+            if (expr.slice(i, i + 2) === "||") {
+                tokens.push("OR");
+                i += 2;
+                continue;
+            }
+
+            const kw = expr.slice(i).match(/^(and|or)\b/i);
+
+            if (kw && (tokens.length > 0)) {
+                tokens.push(kw[1].toUpperCase());
+                i += kw[1].length;
+                continue;
+            }
+
+            let start = i;
+
+            while (i < expr.length) {
+                if (expr[i] === "(" || expr[i] === ")") break;
+                if (expr.slice(i, i + 2) === "&&" || expr.slice(i, i + 2) === "||") break;
+                if (/\s/.test(expr[i]) && /^\s+(?:and|or)\b/i.test(expr.slice(i))) break;
+                i++;
+            }
+
+            const chunk = expr.slice(start, i).trim();
+            if (chunk) tokens.push(chunk);
+        }
+
+        let pos = 0;
+
+        function parseOr() {
+            let val = parseAnd();
+
+            while (pos < tokens.length && tokens[pos] === "OR") {
+                pos++;
+                const rhs = parseAnd();
+                val = val || rhs;
+            }
+
+            return val;
+        }
+
+        function parseAnd() {
+            let val = parseNot();
+
+            while (pos < tokens.length && tokens[pos] === "AND") {
+                pos++;
+                const rhs = parseNot();
+                val = val && rhs;
+            }
+
+            return val;
+        }
+
+        function parseNot() {
+            if (pos < tokens.length && tokens[pos] === "!") {
+                pos++;
+                return !parseNot();
+            }
+
+            if (pos < tokens.length && tokens[pos] === "(") {
+                pos++;
+                const val = parseOr();
+                if (pos < tokens.length && tokens[pos] === ")") pos++;
+                return val;
+            }
+
+            if (pos < tokens.length) return evalTweetAtom(tokens[pos++], st, mode);
+            return false;
+        }
+
+        return parseOr();
+    }
+
+    function isTweetUnlocked(post) {
+        if (!post) return false;
+
+        const mode = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+        if (post.scope && post.scope !== "all" && post.scope !== mode) return false;
+
+        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+        const trig  = String(post.trigger || "0%").trim();
+        const gate  = String(post.gate || "").trim();
+
+        if (!evalTweetExpr(trig, st, mode))         return false;
+        if (gate && !evalTweetExpr(gate, st, mode)) return false;
+
+        return true;
     }
 
     function syncTweetSeen() {
@@ -7311,6 +7510,8 @@ const takafujiState = {
     flags               : {},
     nuked               : {},
     seenQids            : {"Q01": true},
+    answeredQids        : {},
+    answeredChoices     : {},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
     slot                : 0,
@@ -8124,6 +8325,7 @@ function finalizeTakafujiPrimary() {
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
 
     takafujiState.currentQid = nextQid;
+    if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
     syncCandidateEndingMessages();
 }
@@ -8163,6 +8365,9 @@ cyoAdventure = function (a) {
 
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
+
+    if (takafujiState.answeredQids)     takafujiState.answeredQids[takafujiState.currentQid]                    = true;
+    if (takafujiState.answeredChoices)  takafujiState.answeredChoices[takafujiState.currentQid + "-" + choiceIdx] = true;
 
     if (takafujiState.currentQid === "Q08"          && choiceIdx === 3) takafujiState.flags["mouriRejected"]        = true;
     if (takafujiState.currentQid === "Q14A"         && choiceIdx === 3) takafujiState.flags["Q14A-3"]               = true;
@@ -8395,6 +8600,8 @@ const takafujiState = {
     flags               : {},
     nuked               : {},
     seenQids            : {"Q01": true},
+    answeredQids        : {},
+    answeredChoices     : {},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
     slot                : 0,
@@ -8851,6 +9058,9 @@ cyoAdventure = function (a) {
 
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
+
+    if (takafujiState.answeredQids)     takafujiState.answeredQids[takafujiState.currentQid]                    = true;
+    if (takafujiState.answeredChoices)  takafujiState.answeredChoices[takafujiState.currentQid + "-" + choiceIdx] = true;
     const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
 
     if (unlockAch) {

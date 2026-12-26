@@ -8835,8 +8835,9 @@ const TAKAFUJI_MODE = "satsuki";
 const TAKAFUJI_SOCIAL_MEDIA = [
     {
         "id": 0,
-        "trigger": "0%",
         "scope": "all",
+        "trigger": "BYQ01/BSQ01",
+        "gate": "",
         "author": "Takafuji Commuter",
         "handle": "@meijo_line_pain",
         "text": "Meijo Line was packed like sardines again and everyone is playing Pokemon B&W on their DS. Meanwhile I'm just trying to stay awake before homeroom",
@@ -8871,7 +8872,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 4,
                 "author": "Dorm 304",
                 "handle": "@dorm_304",
-                "text": "Watch your mouth, smugleaf has aura",
+                "text": "Watch your mouth, smugleaf is pure class",
                 "avatar": ""
             },
             {
@@ -8934,8 +8935,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 1,
-        "trigger": "0%",
         "scope": "all",
+        "trigger": "BYQ01/BSQ01",
+        "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "BREAKING: Following Oosawa Yuina's resignation and probation, Security has confirmed it will NOT field an official candidate for #Takafuji2010",
@@ -9049,8 +9051,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 2,
-        "trigger": "0%",
         "scope": "all",
+        "trigger": "BYQ01/BSQ01",
+        "gate": "",
         "author": "Dokkei256",
         "handle": "@dokkei256",
         "text": "Preliminary #Takafuji2010 model: Satsuki +4.4%, Moheiji close 2nd. The Runoff has not been cleared by a non-Big Three ticket since Daiki Santoso in 2003",
@@ -9124,8 +9127,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 3,
-        "trigger": "0%",
         "scope": "all",
+        "trigger": "BYQ01/BSQ01",
+        "gate": "",
         "author": "Library Sleeper",
         "handle": "@quiet_stack_4f",
         "text": "Finally cooled down enough to walk from the Metro without melting. Can we like, not, with this heat?",
@@ -9167,8 +9171,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 4,
-        "trigger": "0%",
         "scope": "satsuki",
+        "trigger": "ASQ06",
+        "gate": "!SQ06-2",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Head Treasurer Shinonome Satsuki has formally launched her presidential bid. Her manifesto promises strict ROI audits and potential dissolution for underperforming clubs #Takafuji2010",
@@ -9275,7 +9280,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 5,
                 "author": "Veritas",
                 "handle": "@veritas_0x00",
-                "text": "lmao ratiod by a finaid, pack it up @track_bench",
+                "text": "lmao owned by a finaid, pack it up @track_bench",
                 "avatar": ""
             },
             {
@@ -9298,8 +9303,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 5,
-        "trigger": "0%",
         "scope": "satsuki",
+        "trigger": "BSQ07",
+        "gate": "",
         "author": "KitsuNews",
         "handle": "@kitsunews_tk",
         "text": "EXCLUSIVE: Is the Ice Queen plotting to turn the AHW into a parking lot? Read our 12-page exposé—and try KitsuFocus Exam Drops!",
@@ -9365,8 +9371,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 6,
-        "trigger": "Q07",
         "scope": "yuuki",
+        "trigger": "BYQ07",
+        "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "LATE FILING: Second-year Ooshima Yuuki of the Culinary Research Club has filed Primary paperwork to oppose Satsuki's Club Reform Plan. Yes, the snack club #Takafuji2010",
@@ -9480,8 +9487,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 7,
-        "trigger": "5%",
         "scope": "all",
+        "trigger": "BYQ03/BSQ02",
+        "gate": "",
         "author": "Kopiko Fiend",
         "handle": "@kopiko_addict",
         "text": "Takos is out of Kopiko AGAIN. Swear to god GA buys out the truck just to spite me",
@@ -9539,8 +9547,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 8,
-        "trigger": "6%",
         "scope": "all",
+        "trigger": "BYQ04/BSQ03",
+        "gate": "",
         "author": "Takos Campus Store",
         "handle": "@takos_official",
         "text": "[PROMO] Freshly stocked for 2nd-period break! Melonpan ¥190, Yakisoba Bread ¥230, and limited-time Autumn Chestnut Rolls! Reminder: Registered clubs receive official itemized receipts for Council audits!",
@@ -9582,8 +9591,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 9,
-        "trigger": "8%",
         "scope": "all",
+        "trigger": "BYQ05/BSQ04",
+        "gate": "",
         "author": "Veritas",
         "handle": "@veritas_0x00",
         "text": "twitter rolled out the new two-pane web ui and half of campus is still getting the fail whale on school wifi. also whoever is torrenting halo reach in the dorms please cap your upload",
@@ -9649,11 +9659,12 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 10,
-        "trigger": "10%",
         "scope": "all",
+        "trigger": "BYQ06/BSQ05",
+        "gate": "",
         "author": "Ariake Mieru",
         "handle": "@ariake_doujin",
-        "text": "Just finished the K-On movie and I am NOT okay. DO NOT talk to me tomorrow unless you brought tissues or election gossip",
+        "text": "Just finished K-On and I am NOT okay. DO NOT talk to me tomorrow unless you brought tissues or election gossip",
         "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Ariake.webp",
         "replies": [
             {
@@ -9716,8 +9727,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 11,
-        "trigger": "12%",
         "scope": "all",
+        "trigger": "BYQ08/BSQ06",
+        "gate": "",
         "author": "Canteen Regular",
         "handle": "@canteen_curry",
         "text": "Can the Ginji-cho arcade stop playing Heavy Rotation every friggin time?",
@@ -9759,8 +9771,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 12,
-        "trigger": "14%",
         "scope": "all",
+        "trigger": "BYQ09/BSQ07",
+        "gate": "",
         "author": "FREE RINGTONES 2010",
         "handle": "@ringtone_jp_99",
         "text": "[AD] DOWNLOAD AKB48, K-ON & ANIME CHAKU-UTA RINGTONES FREE FOR YOUR FLIP PHONE!! NO SIGNUP!! https://shorturl.at/A2von #Japan #Music #Takafuji2010",
@@ -9794,8 +9807,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 13,
-        "trigger": "15%",
         "scope": "yuuki",
+        "trigger": "AYQ13BCD/AYQ13A",
+        "gate": "!YQ13BCD-3 and (Route != A or YQ13A-3)",
         "author": "Saga Reiji",
         "handle": "@reiji_gk",
         "text": "If Treasury guts the hobby clubs over \"ROI\" then half the AHW is dead by winter. GK is #WithYuuki—at least the guy knows what a clubroom is for #Takafuji2010",
@@ -9885,8 +9899,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 14,
-        "trigger": "15%",
         "scope": "satsuki",
+        "trigger": "ASQ06",
+        "gate": "!SQ06-2",
         "author": "Asahara Tomoki",
         "handle": "@asahara_256",
         "text": "Our model estimates that Satsuki's proposal would trim outlays over the baseline window, though transition costs and coalition pushback could partially offset savings",
@@ -9960,8 +9975,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 15,
-        "trigger": "Route = A",
         "scope": "yuuki",
+        "trigger": "AYQ09A",
+        "gate": "Route = A",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "SHOCK: The Oojima campaign has unveiled its \"Contract with Takafuji\"—remarkably polished for a snack club. Rumors of Security backing intensify #Takafuji2010",
@@ -10043,8 +10059,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 16,
-        "trigger": "18%",
         "scope": "all",
+        "trigger": "BYQ11/BSQ08",
+        "gate": "",
         "author": "Dorm 304",
         "handle": "@dorm_304",
         "text": "Heard cigarettes are getting more expensive. Faculty lounge is gonna be a warzone next month",
@@ -10086,8 +10103,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 17,
-        "trigger": "20%",
         "scope": "all",
+        "trigger": "BYQ12/BSQ08",
+        "gate": "",
         "author": "Shiohama Hidaka",
         "handle": "@hidaka_asougi",
         "text": "POLL: Why does Moheiji always look like that? Asking for a feature piece #Takafuji2010",
@@ -10146,7 +10164,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "Moheiji Enjoyer",
                 "handle": "@moheiji_fanclub",
-                "text": "Peak aura. Treasury could never",
+                "text": "Pure swagger. Treasury could never",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Moheiji.webp"
             },
             {
@@ -10177,8 +10195,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 18,
-        "trigger": "22%",
         "scope": "all",
+        "trigger": "BYQ13/BSQ09",
+        "gate": "",
         "author": "FinAid Student",
         "handle": "@finaid_anon",
         "text": "Track Team knocked my tray over in the canteen again and walked off laughing. Funny how nobody remembers their last trophy is from 1994",
@@ -10252,8 +10271,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 19,
-        "trigger": "24%",
         "scope": "all",
+        "trigger": "BYQ14/BSQ09",
+        "gate": "",
         "author": "Ginji-cho Cram Prep",
         "handle": "@ginjicho_juku",
         "text": "[SPONSORED] Takafuji 2nd & 3rd years! Winter mock exams are 6 weeks away. Book a FREE trial math & English intensive—2 minutes from Ginji-cho Station! #Takafuji",
@@ -10287,8 +10307,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 20,
-        "trigger": "25%",
         "scope": "all",
+        "trigger": "BYQ15/BSQ10",
+        "gate": "",
         "author": "Takafuji Commuter",
         "handle": "@meijo_line_pain",
         "text": "Saw someone trying to run Minecraft Alpha on the lab PC and the table literally melted. Not just the PC; the table too",
@@ -10338,8 +10359,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 21,
-        "trigger": "28%",
         "scope": "all",
+        "trigger": "BYQ16/BSQ10",
+        "gate": "",
         "author": "Monkeys",
         "handle": "@monkeys_crc",
         "text": "THREE CANS OF FRENZY MAX AND WE CAN HEAR COLORS!! WHO NEEDS SLEEP WHEN YOU HAVE FLYER STAPLING AT 11PM!!",
@@ -10413,8 +10435,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 22,
-        "trigger": "32%",
         "scope": "all",
+        "trigger": "BYQ19/BSQ11",
+        "gate": "",
         "author": "Dorm 304",
         "handle": "@dorm_304",
         "text": "Somebody at the Main Hall just asked if the spinning top at the end of Inception fell over and started a 40-minute argument in the middle of the hallway",
@@ -10480,8 +10503,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 23,
-        "trigger": "35%",
         "scope": "yuuki",
+        "trigger": "BYQ15",
+        "gate": "!YQ13BCD-3 and (Route != A or YQ13A-3)",
         "author": "Ariake Mieru",
         "handle": "@ariake_doujin",
         "text": "Primary booths are going up across the quad! Come to the CRC booth for Oojima Rolls and cosplay! #Takafuji2010 #WithYuuki",
@@ -10547,8 +10571,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 24,
-        "trigger": "35%",
         "scope": "satsuki",
+        "trigger": "BSQ09",
+        "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Primary Day tomorrow with over 100 registered candidates. Satsuki and Moheiji remain heavy favorites to make the Runoff; all eyes on whether an Independent can crack 10% #Takafuji2010",
@@ -10614,8 +10639,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 25,
-        "trigger": "PrimaryPassed",
         "scope": "yuuki",
+        "trigger": "PrimaryPassed",
+        "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "HISTORIC UPSET: Oojima Yuuki has cleared the 10% Primary threshold—the first Independent since 2003! The Big Three has a real fight on its hands #Takafuji2010",
@@ -10658,7 +10684,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "Dorm 304",
                 "handle": "@dorm_304",
-                "text": "bro deleted his drafts and went straight to cope lmao",
+                "text": "dude deleted his tweets and went straight to making excuses lmao",
                 "avatar": ""
             },
             {
@@ -10666,7 +10692,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "AHW Survivor",
                 "handle": "@ahw_survivor",
-                "text": "WE ARE SO BACK!! NOBODY IS CLOSING OUR CLUBROOMS!!",
+                "text": "HELL YEAH!! NOBODY IS CLOSING OUR CLUBROOMS!!",
                 "avatar": ""
             },
             {
@@ -10713,8 +10739,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 26,
-        "trigger": "38%",
         "scope": "all",
+        "trigger": "BYQ20/BSQ11",
+        "gate": "",
         "author": "Takafuji Lost & Found",
         "handle": "@tf_lostfound",
         "text": "[NOTICE] Turned in today: 1 clear vinyl umbrella (3rd-Year stairs), 1 silver DS Lite stylus (Library 4F), and a half-eaten bag of Yaoi Sticks (Main Hall foyer). Claim at General Affairs desk",
@@ -10733,7 +10760,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "Dorm 304",
                 "handle": "@dorm_304",
-                "text": "bro you couldn't waterboard that confession out of me",
+                "text": "dude you couldn't torture that confession out of me",
                 "avatar": ""
             },
             {
@@ -10748,8 +10775,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 27,
-        "trigger": "42%",
         "scope": "all",
+        "trigger": "BYQ21/BSQ11",
+        "gate": "",
         "author": "Ginji-cho Regular",
         "handle": "@ginjicho_eats",
         "text": "Grabbed cheap palm sugar and pandan rolls in Little Jakarta before catching the Meijo back. Why does Takos charge double for the exact same stuff?",
@@ -10799,8 +10827,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 28,
-        "trigger": "45%",
         "scope": "all",
+        "trigger": "BYQ22/BSQ11",
+        "gate": "",
         "author": "Library Sleeper",
         "handle": "@quiet_stack_4f",
         "text": "Making a wish that midterms get canceled and the vending machine stops eating my 100-yen coins",
@@ -10850,11 +10879,12 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 29,
-        "trigger": "48%",
         "scope": "all",
+        "trigger": "BYQ23/BSQ12",
+        "gate": "",
         "author": "Veritas",
         "handle": "@veritas_0x00",
-        "text": "reminder that the 80% rule was written before half of ginji-cho's malls even existed. forcing clubs to buy overpriced supplies from takos is literally a captive monopoly #Takafuji2010 #WithYuuki",
+        "text": "reminder that the 80% rule was written before half of ginji-cho's malls even existed. forcing clubs to buy overpriced supplies from takos is literally a captive monopoly #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -10941,8 +10971,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 30,
-        "trigger": "50%",
         "scope": "all",
+        "trigger": "BYQ24/BSQ12",
+        "gate": "",
         "author": "Jakarta Mart",
         "handle": "@jakarta_ginjicho",
         "text": "[AD] Fresh pandan extract, palm sugar, Indomie, and ice-cold Kopiko 6-packs back in stock! Show your Takafuji student ID for 10% off—4 min walk from Ginji-cho Station!",
@@ -10968,11 +10999,12 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 31,
-        "trigger": "52%",
         "scope": "all",
+        "trigger": "BYQ25/BSQ13",
+        "gate": "",
         "author": "Canteen Regular",
         "handle": "@canteen_curry",
-        "text": "WHEN IS GTR5 ACTUALLY COMING OUT??? At this rate that stupid monorail will be done before the game is",
+        "text": "WHEN IS GT5 ACTUALLY COMING OUT??? At this rate that stupid monorail will be done before the game is",
         "avatar": "",
         "replies": [
             {
@@ -11011,11 +11043,12 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 32,
-        "trigger": "55%",
         "scope": "all",
+        "trigger": "BYQ26/BSQ13",
+        "gate": "",
         "author": "Takafuji Commuter",
         "handle": "@meijo_line_pain",
-        "text": "Everyone is glued to their phones watching GeGeGe no Nyobo. Should I watch it too?",
+        "text": "Everyone is still glued to their phones catching up on the GeGeGe no Nyobo finale. Should I watch it too?",
         "avatar": "",
         "replies": [
             {
@@ -11031,15 +11064,16 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 3,
                 "author": "Piano Practice",
                 "handle": "@piano_practice",
-                "text": "my mom makes me watch it at breakfast every morning, weirdly wholesome",
+                "text": "my mom made me watch it at breakfast every morning, weirdly wholesome",
                 "avatar": ""
             }
         ]
     },
     {
         "id": 33,
-        "trigger": "58%",
         "scope": "all",
+        "trigger": "BYQ27/BSQ12",
+        "gate": "",
         "author": "Shiohama Hidaka",
         "handle": "@hidaka_asougi",
         "text": "Town Hall coming up! Asougi, Dokkei256, and KitsuNews (ew) all have floor mics. Bring popcorns #Takafuji2010",
@@ -11097,8 +11131,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 34,
-        "trigger": "60%",
         "scope": "all",
+        "trigger": "BYQ28/BSQ13",
+        "gate": "",
         "author": "KitsuFocus Official",
         "handle": "@kitsufocus_jp",
         "text": "[SPONSORED] Can't stay awake during 3-hour Town Hall debates? Pop two KitsuFocus Exam Drops for LASER-SHARP* concentration! Available at select campus kiosks & KitsuNews back pages! *Not evaluated by Takafuji Medical Annex",
@@ -11132,8 +11167,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 35,
-        "trigger": "62%",
         "scope": "all",
+        "trigger": "AYQ30/ASQ15",
+        "gate": "",
         "author": "Asahara Tomoki",
         "handle": "@asahara_256",
         "text": "Town Hall recap: Fiscal questions received mostly rhetorical deflections. Full transcript and precinct-weighted issue scores imminently",
@@ -11191,8 +11227,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 36,
-        "trigger": "65%",
         "scope": "all",
+        "trigger": "AYQ29/ASQ14",
+        "gate": "",
         "author": "Kirsche Verstahl",
         "handle": "@kirsche_kn",
         "text": "My Town Hall question had the entire Main Hall gasping! Mainstream campus media like @asougi_news would NEVER dare ask the real questions~ #KitsuNews",
@@ -11242,8 +11279,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 37,
-        "trigger": "Eighty > 0",
         "scope": "yuuki",
+        "trigger": "Eighty > 0",
+        "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "TENSE: Oojima's pledge to repeal the 80% Rule has ignited fierce pushback from campus vendor loyalists at Takos—while drawing loud cheers from cash-strapped hobby clubs #Takafuji2010",
@@ -11309,8 +11347,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 38,
-        "trigger": "68%",
         "scope": "all",
+        "trigger": "AYQ32/ASQ16",
+        "gate": "",
         "author": "Kopiko Fiend",
         "handle": "@kopiko_addict",
         "text": "Metro Station turnstiles were pure chaos this morning. Stop shoving flyers and just let me buy bread in peace!",
@@ -11352,8 +11391,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 39,
-        "trigger": "70%",
         "scope": "all",
+        "trigger": "BYQ33/BSQ17",
+        "gate": "",
         "author": "2nd-Year Textbook Swap",
         "handle": "@tf_textbooks",
         "text": "Selling barely-used Modern Japanese II workbook + highlighted Chemistry notes from last term, ¥400 OBO. Meet by Main Canteen at lunch. Need money for winter Comiket",
@@ -11387,8 +11427,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 40,
-        "trigger": "72%",
         "scope": "all",
+        "trigger": "BYQ34/BSQ18",
+        "gate": "",
         "author": "Ariake Mieru",
         "handle": "@ariake_doujin",
         "text": "Fall season is stacked—Bakuman and Index II are already eating into my winter Comiket schedule. Send more Frenzy MAX",
@@ -11399,7 +11440,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "Oreimo started too, my sleep schedule is cooked",
+                "text": "Oreimo started too, my sleep schedule is totally wrecked",
                 "avatar": ""
             },
             {
@@ -11414,8 +11455,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 41,
-        "trigger": "Route = E",
         "scope": "yuuki",
+        "trigger": "AYQ30-1",
+        "gate": "Route = E",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "SHOCKING: Following a bitter split with his own club, Oojima Yuuki has been spotted entering General Affairs HQ for closed-door talks with Tatsumi Moheiji #Takafuji2010",
@@ -11489,8 +11531,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 42,
-        "trigger": "DateRevealed",
         "scope": "satsuki",
+        "trigger": "DateRevealed",
+        "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "BOMBSHELL: Head Treasurer Shinonome Satsuki has publicly acknowledged a personal relationship with rival candidate Oojima Yuuki during the live Main Hall debate! #Takafuji2010",
@@ -11612,8 +11655,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 43,
-        "trigger": "YuukiOut",
         "scope": "satsuki",
+        "trigger": "YuukiOut",
+        "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "With Independent Oojima Yuuki out of the race, the Runoff narrows to a fierce head-to-head clash between Treasury's Shinonome Satsuki and General Affairs' Tatsumi Moheiji #Takafuji2010",
@@ -11671,8 +11715,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 44,
-        "trigger": "76%",
         "scope": "all",
+        "trigger": "AYQ35/ASQ19",
+        "gate": "",
         "author": "Shiohama Hidaka",
         "handle": "@hidaka_asougi",
         "text": "Annex Hall spin room after the final debate is an absolute zoo. Surrogates yelling over each other while cameras roll—this is why I live for election season #Takafuji2010",
@@ -11722,8 +11767,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 45,
-        "trigger": "82%",
         "scope": "all",
+        "trigger": "BYQ36BCD-Alt/BSQ20",
+        "gate": "",
         "author": "Dorm 304",
         "handle": "@dorm_304",
         "text": "Did anyone else hear a huge bang near AHW last night? Security taped off the corridor before breakfast and nobody's saying a word",
@@ -11797,8 +11843,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 46,
-        "trigger": "85%",
         "scope": "all",
+        "trigger": "BYQ37/BSQ21",
+        "gate": "",
         "author": "Frenzy MAX Japan",
         "handle": "@frenzymax_drink",
         "text": "[SPONSORED] ALL-NIGHTER SEASON IS HERE! Grab Frenzy MAX Green Voltage—now with 147% more taurine (probably)! Look for the glowing green button in Takafuji's back-corridor machines! #FrenzyMAX",
@@ -11832,8 +11879,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 47,
-        "trigger": "88%",
         "scope": "all",
+        "trigger": "AYQ36/ASQ20",
+        "gate": "",
         "author": "Dokkei256",
         "handle": "@dokkei256",
         "text": "Final Runoff model: Satsuki +2.1, Library turnout crucial #Takafuji2010",
@@ -11891,8 +11939,9 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 48,
-        "trigger": "94%",
         "scope": "all",
+        "trigger": "AYQ37/ASQ21",
+        "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Election Day tomorrow. Six thousand students, eighteen precincts—one Student Council President #Takafuji2010",
@@ -11919,7 +11968,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "Whatever happens tomorrow, thank you to everyone who stopped by our booth and believed in us!!",
+                "text": "Whatever happens tomorrow, please don't dissolve our club!!",
                 "avatar": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Oboro.webp"
             },
             {
@@ -11967,7 +12016,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 5,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "read the room ong",
+                "text": "read the room seriously",
                 "avatar": ""
             }
         ]
@@ -15241,37 +15290,100 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return Math.max(0, Math.min(100, Math.round((slot / Math.max(1, total - 1)) * 100)));
     }
 
-    function isTweetUnlocked(post) {
-        if (!post) return false;
+    function hasQidNum(mapObj, trgNum) {
+        if (!mapObj) return false;
+        const re = new RegExp("^Q0*" + trgNum + "(?:$|[^0-9])", "i");
 
-        const mode = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
-        if (post.scope && post.scope !== "all" && post.scope !== mode) return false;
+        for (const k in mapObj) {
+            if (mapObj[k] && re.test(k)) return true;
+        }
 
-        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
-        const trig  = String(post.trigger || "0%").trim();
+        return false;
+    }
 
-        const pctMatch = trig.match(/^(\d+(?:\.\d+)?)%$/);
+    function evalTweetAtom(rawAtom, st, mode) {
+        const atom = String(rawAtom || "").trim();
+        if (!atom) return true;
+
+        const pctMatch = atom.match(/^(\d+(?:\.\d+)?)%$/);
         if (pctMatch) return getTweetProgressPct() >= parseFloat(pctMatch[1]);
 
-        if (/^Q\d/i.test(trig)) {
-            if (st.currentQid === trig)             return true;
-            if (st.seenQids && st.seenQids[trig])   return true;
+        const qTrig = atom.match(/^([BA])([YS])(Q\d+(?:[A-Za-z0-9\-()/]+)?)$/i);
+
+        if (qTrig) {
+            const when      = qTrig[1].toUpperCase();
+            const trgMode   = qTrig[2].toUpperCase() === "Y" ? "yuuki" : "satsuki";
+            const qid       = qTrig[3];
+
+            if (trgMode !== mode) return false;
+
+            const isBare = /^Q\d+$/i.test(qid);
+
+            if (!isBare) {
+                if (when === "A") return Boolean(st.answeredQids && st.answeredQids[qid]);
+                return st.currentQid === qid || Boolean(st.seenQids && st.seenQids[qid]) || Boolean(st.answeredQids && st.answeredQids[qid]);
+            }
+
+            const trgNum    = parseInt(qid.slice(1), 10);
+            const curM      = String(st.currentQid || "").match(/^Q(\d+)/i);
+            const curNum    = curM ? parseInt(curM[1], 10) : 0;
+
+            if (when === "A") return curNum > trgNum || hasQidNum(st.answeredQids, trgNum);
+            return curNum >= trgNum || hasQidNum(st.seenQids, trgNum) || hasQidNum(st.answeredQids, trgNum);
+        }
+
+        const chGate = atom.match(/^([YS])?(Q[0-9A-Za-z\-()/]+)-(\d+|\[[0-9]+\])$/i);
+
+        if (chGate) {
+            const chMode = chGate[1] ? (chGate[1].toUpperCase() === "Y" ? "yuuki" : "satsuki") : mode;
+            if (chMode !== mode) return false;
+
+            const qid       = chGate[2];
+            const idxSpec   = chGate[3];
+            const ansMap    = st.answeredChoices || {};
+
+            if (idxSpec.startsWith("[")) {
+                const digits = idxSpec.slice(1, -1);
+
+                for (let i = 0; i < digits.length; i++) {
+                    if (ansMap[qid + "-" + digits[i]]) return true;
+                }
+
+                return false;
+            }
+
+            return Boolean(ansMap[qid + "-" + idxSpec]);
+        }
+
+        if (/^Q\d/i.test(atom)) {
+            if (st.currentQid === atom)             return true;
+            if (st.seenQids && st.seenQids[atom])   return true;
 
             const curM = String(st.currentQid || "").match(/^Q(\d+)/i);
-            const trgM = trig.match(/^Q(\d+)$/i);
+            const trgM = atom.match(/^Q(\d+)$/i);
 
             if (curM && trgM && parseInt(curM[1], 10) >= parseInt(trgM[1], 10)) return true;
             return false;
         }
 
-        if (trig === "PrimaryPassed")   return Boolean(st.primaryPassed);
-        if (trig === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
-        if (trig === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
+        if (atom === "PrimaryPassed")   return Boolean(st.primaryPassed);
+        if (atom === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
+        if (atom === "AmiDismissed")    return Boolean(st.flags && st.flags["AmiDismissed"]);
+        if (atom === "MoheijiRumors")   return Boolean(st.flags && st.flags["MoheijiRumors"]);
+        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
 
-        const routeMatch = trig.match(/^Route\s*=\s*([A-E])$/i);
-        if (routeMatch) return String(st.Route || "").toUpperCase() === routeMatch[1].toUpperCase();
+        const routeMatch = atom.match(/^Route\s*(=|==|!=)\s*([A-E](?:\s*,\s*[A-E])*)$/i);
 
-        const cmpMatch = trig.match(/^([A-Za-z]+)\s*(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
+        if (routeMatch) {
+            const op        = routeMatch[1];
+            const targets   = routeMatch[2].toUpperCase().split(",").map(s => s.trim());
+            const curR      = String(st.Route || "").toUpperCase();
+            const hit       = targets.includes(curR);
+
+            return op === "!=" ? !hit : hit;
+        }
+
+        const cmpMatch = atom.match(/^([A-Za-z]+)\s*(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
 
         if (cmpMatch) {
             const curVal    = Number(st[cmpMatch[1]]) || 0;
@@ -15287,7 +15399,141 @@ table.takafuji-styled-table .takafuji-table-swatch {
             return curVal === rhs;
         }
 
+        if (st.flags && Object.prototype.hasOwnProperty.call(st.flags, atom)) return Boolean(st.flags[atom]);
         return false;
+    }
+
+    function evalTweetExpr(rawExpr, st, mode) {
+        const expr = String(rawExpr || "").trim();
+        if (!expr) return true;
+
+        if (expr.includes("/") && !/^[BA][YS]Q\d+\([^)]*\/[^)]*\)$/i.test(expr)) {
+            const parts = expr.split("/").map(s => s.trim()).filter(Boolean);
+
+            for (let i = 0; i < parts.length; i++) {
+                const pm = parts[i].match(/^([YS])\s*:\s*(.+)$/i);
+
+                if (pm) {
+                    const pMode = pm[1].toUpperCase() === "Y" ? "yuuki" : "satsuki";
+                    if (pMode === mode) return evalTweetExpr(pm[2], st, mode);
+                } else if (evalTweetExpr(parts[i], st, mode)) return true;
+            }
+
+            return false;
+        }
+
+        const tokens = [];
+        let i = 0;
+
+        while (i < expr.length) {
+            if (/\s/.test(expr[i])) {
+                i++;
+                continue;
+            }
+
+            if (expr[i] === "(" || expr[i] === ")" || expr[i] === "!") {
+                if (expr[i] === "!" && expr[i + 1] === "=") {
+                    // part of != inside an atom
+                } else {
+                    tokens.push(expr[i]);
+                    i++;
+                    continue;
+                }
+            }
+
+            if (expr.slice(i, i + 2) === "&&") {
+                tokens.push("AND");
+                i += 2;
+                continue;
+            }
+
+            if (expr.slice(i, i + 2) === "||") {
+                tokens.push("OR");
+                i += 2;
+                continue;
+            }
+
+            const kw = expr.slice(i).match(/^(and|or)\b/i);
+
+            if (kw && (tokens.length > 0)) {
+                tokens.push(kw[1].toUpperCase());
+                i += kw[1].length;
+                continue;
+            }
+
+            let start = i;
+
+            while (i < expr.length) {
+                if (expr[i] === "(" || expr[i] === ")") break;
+                if (expr.slice(i, i + 2) === "&&" || expr.slice(i, i + 2) === "||") break;
+                if (/\s/.test(expr[i]) && /^\s+(?:and|or)\b/i.test(expr.slice(i))) break;
+                i++;
+            }
+
+            const chunk = expr.slice(start, i).trim();
+            if (chunk) tokens.push(chunk);
+        }
+
+        let pos = 0;
+
+        function parseOr() {
+            let val = parseAnd();
+
+            while (pos < tokens.length && tokens[pos] === "OR") {
+                pos++;
+                const rhs = parseAnd();
+                val = val || rhs;
+            }
+
+            return val;
+        }
+
+        function parseAnd() {
+            let val = parseNot();
+
+            while (pos < tokens.length && tokens[pos] === "AND") {
+                pos++;
+                const rhs = parseNot();
+                val = val && rhs;
+            }
+
+            return val;
+        }
+
+        function parseNot() {
+            if (pos < tokens.length && tokens[pos] === "!") {
+                pos++;
+                return !parseNot();
+            }
+
+            if (pos < tokens.length && tokens[pos] === "(") {
+                pos++;
+                const val = parseOr();
+                if (pos < tokens.length && tokens[pos] === ")") pos++;
+                return val;
+            }
+
+            if (pos < tokens.length) return evalTweetAtom(tokens[pos++], st, mode);
+            return false;
+        }
+
+        return parseOr();
+    }
+
+    function isTweetUnlocked(post) {
+        if (!post) return false;
+
+        const mode = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+        if (post.scope && post.scope !== "all" && post.scope !== mode) return false;
+
+        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+        const trig  = String(post.trigger || "0%").trim();
+        const gate  = String(post.gate || "").trim();
+
+        if (!evalTweetExpr(trig, st, mode))         return false;
+        if (gate && !evalTweetExpr(gate, st, mode)) return false;
+
+        return true;
     }
 
     function syncTweetSeen() {
@@ -18343,6 +18589,8 @@ const takafujiState = {
     flags               : {},
     nuked               : {},
     seenQids            : {"Q01": true},
+    answeredQids        : {},
+    answeredChoices     : {},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
     slot                : 0,
@@ -18799,6 +19047,9 @@ cyoAdventure = function (a) {
 
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
+
+    if (takafujiState.answeredQids)     takafujiState.answeredQids[takafujiState.currentQid]                    = true;
+    if (takafujiState.answeredChoices)  takafujiState.answeredChoices[takafujiState.currentQid + "-" + choiceIdx] = true;
     const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
 
     if (unlockAch) {
