@@ -19251,7 +19251,7 @@ function formatSatsukiEndingHtml(code) {
             );
         }
 
-        if (takafujiState.Hazuki < 2) {
+        if (takafujiState.Hazuki < 2 && !(takafujiState.flags && takafujiState.flags["hazukiReconciled"])) {
             html = html.replace(
                 "<p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced, both for Takafuji, and for your own peace of mind.</p>",
                 "<p>Later that evening, your phone rests quietly beside your desk—the rift with Hazuki still hasn't thawed, a reminder that some ledgers take longer to balance than a school budget. Still, looking out over the lit courtyard below, you know you've started your term on firmer, fairer ground.</p>"
@@ -19310,8 +19310,8 @@ function syncCandidateEndingMessages() {
 
     let winCode = "S1";
 
-    if      (takafujiState.flags["DateRevealed"])                   winCode = "S3";
-    else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) winCode = "S2";
+    if      (takafujiState.flags["DateRevealed"])                                                               winCode = "S3";
+    else if (takafujiState.Hazuki >= 2 || takafujiState.flags["hazukiReconciled"] || takafujiState.Yuuki >= 3)  winCode = "S2";
 
     satsuki.fields.electoral_victory_message        = formatSatsukiEndingHtml(winCode);
     satsuki.fields.no_electoral_majority_message    = formatSatsukiEndingHtml("SY");
@@ -19663,8 +19663,9 @@ cyoAdventure = function (a) {
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
 
-    if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
-    if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
+    if (takafujiState.answeredQids)                                                 takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
+    if (takafujiState.answeredChoices)                                              takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
+    if (takafujiState.currentQid === "Q17" && (choiceIdx === 1 || choiceIdx === 3)) takafujiState.flags             ["hazukiReconciled"]                            = true;
 
     const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
 
@@ -19722,9 +19723,9 @@ function resolveSatsukiEndingCode(overall_results) {
     const winner = sorted[0] ? sorted[0].candidate : 1002;
 
     if (winner === 1002) {
-        if      (takafujiState.flags["DateRevealed"])                   return "S3";
-        else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) return "S2";
-        else                                                            return "S1";
+        if      (takafujiState.flags["DateRevealed"])                                                               return "S3";
+        else if (takafujiState.Hazuki >= 2 || takafujiState.flags["hazukiReconciled"] || takafujiState.Yuuki >= 3)  return "S2";
+        else                                                                                                        return "S1";
     } else if (winner === 1001) return "SY";
 
     return "SM";

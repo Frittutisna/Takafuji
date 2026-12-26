@@ -13415,7 +13415,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Chisato looks at you like she barely recognizes you. She buries her face in her hands, crying quietly, not out of anger, just heartbreak over what this race has turned you into. She doesn't walk out, yet the heavy silence drains what's left of the club's spirit"
+                        "feedback": "Chisato looks at you like she barely recognizes you. She buries her face in her hands, crying quietly, not out of anger, just heartbreak over what this race has turned you into. She doesn't say another word, and the heavy silence drains what's left of the club's spirit"
                     }
                 ]
             },
@@ -25099,6 +25099,30 @@ function formatYuukiEndingHtml(code) {
         for (const [from, to] of (swaps[code] || [])) html = html.replace(from, to);
     }
 
+    if (F["nonchanLeft"]) {
+        if (code === "B1") {
+            html = html.replace(
+                "while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.",
+                "while Mifuyu and Hazuki clap and crowd around the desk—though Non-chan's empty seat still lingers after your chat with Moheiji."
+            );
+
+            html = html.replace(
+                "Mifuyu, Non-chan, and Hazuki clap and crowd around the desk,",
+                "Mifuyu and Hazuki clap and crowd around the desk,"
+            );
+        } else if (code === "C1") {
+            html = html.replace(
+                "while Mifuyu, Non-chan, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse.",
+                "while Mifuyu, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse—even if Non-chan never quite came back after your chat with Moheiji."
+            );
+
+            html = html.replace(
+                "Mifuyu, Non-chan, Oboro, and the rest of the team",
+                "Mifuyu, Oboro, and the rest of the team"
+            );
+        }
+    }
+
     if (takafujiState.Satsuki >= 4) {
         if (code === "A3") {
             html = html.replace(
@@ -25157,7 +25181,7 @@ function choiceAllowed(cond, choiceText) {
 
     if (c === "Route = B")      return takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]));
     if (c === "Route = A")      return takafujiState.Route === "A";
-    if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]));
+    if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && (takafujiState.flags["mouriRejected"] || takafujiState.flags["Q33-3BCD-3"])));
 
     if (c === "Still a member") {
         const F = takafujiState.flags || {};
@@ -25905,6 +25929,8 @@ cyoAdventure = function (a) {
     const hadMouriBefore = takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !takafujiState.flags["mouriRejected"]);
 
     if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2) takafujiState.flags["mouriRejected"]        = false;
+    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2) takafujiState.flags["nonchanLeft"]          = true;
+    if (takafujiState.currentQid === "Q33BCD"       && choiceIdx === 4) takafujiState.flags["nonchanLeft"]          = false;
     if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3) takafujiState.flags["Q33-3BCD-3"]           = true;
     if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"]         = true;
     if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;

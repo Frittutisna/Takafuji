@@ -1317,7 +1317,7 @@ With tears welling in her eyes, she asks if you really sold out everything you s
 [ ] Tell her the blunt truth: principles don't save club budgets, leverage does. This was the only way to protect our home
 (Chisato looks at you like she barely recognizes you.
 She buries her face in her hands, crying quietly, not out of anger, just heartbreak over what this race has turned you into.
-She doesn't walk out, yet the heavy silence drains what's left of the club's spirit)
+She doesn't say another word, and the heavy silence drains what's left of the club's spirit)
 {Chisato -= 5, CRC -= 5, Poise -= 2}
 [Q37E-2] Reassure her in secret that it's a trap—I'm going to blow up Moheiji's deal live on stage tomorrow
 (You lean in and whisper the truth: you fed Moheiji a line to keep him relaxed, and tomorrow you're exposing the whole scheme in front of the school.

@@ -8052,6 +8052,30 @@ function formatYuukiEndingHtml(code) {
         for (const [from, to] of (swaps[code] || [])) html = html.replace(from, to);
     }
 
+    if (F["nonchanLeft"]) {
+        if (code === "B1") {
+            html = html.replace(
+                "while Mifuyu, Non-chan, and Hazuki clap and crowd around the desk.",
+                "while Mifuyu and Hazuki clap and crowd around the desk—though Non-chan's empty seat still lingers after your chat with Moheiji."
+            );
+
+            html = html.replace(
+                "Mifuyu, Non-chan, and Hazuki clap and crowd around the desk,",
+                "Mifuyu and Hazuki clap and crowd around the desk,"
+            );
+        } else if (code === "C1") {
+            html = html.replace(
+                "while Mifuyu, Non-chan, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse.",
+                "while Mifuyu, Oboro (nearly tackling you in a celebratory hug), and the rest of the team cheer themselves hoarse—even if Non-chan never quite came back after your chat with Moheiji."
+            );
+
+            html = html.replace(
+                "Mifuyu, Non-chan, Oboro, and the rest of the team",
+                "Mifuyu, Oboro, and the rest of the team"
+            );
+        }
+    }
+
     if (takafujiState.Satsuki >= 4) {
         if (code === "A3") {
             html = html.replace(
@@ -8110,7 +8134,7 @@ function choiceAllowed(cond, choiceText) {
 
     if (c === "Route = B")      return takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]));
     if (c === "Route = A")      return takafujiState.Route === "A";
-    if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]));
+    if (c === "Route = A, B")   return takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && (takafujiState.flags["mouriRejected"] || takafujiState.flags["Q33-3BCD-3"])));
 
     if (c === "Still a member") {
         const F = takafujiState.flags || {};
@@ -8858,6 +8882,8 @@ cyoAdventure = function (a) {
     const hadMouriBefore = takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !takafujiState.flags["mouriRejected"]);
 
     if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2) takafujiState.flags["mouriRejected"]        = false;
+    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2) takafujiState.flags["nonchanLeft"]          = true;
+    if (takafujiState.currentQid === "Q33BCD"       && choiceIdx === 4) takafujiState.flags["nonchanLeft"]          = false;
     if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3) takafujiState.flags["Q33-3BCD-3"]           = true;
     if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"]         = true;
     if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
@@ -9227,7 +9253,7 @@ function formatSatsukiEndingHtml(code) {
             );
         }
 
-        if (takafujiState.Hazuki < 2) {
+        if (takafujiState.Hazuki < 2 && !(takafujiState.flags && takafujiState.flags["hazukiReconciled"])) {
             html = html.replace(
                 "<p>Later that evening, a quiet knock sounds at your office door. Hazuki steps inside carrying a small thermos of warm tea, her usual guarded sarcasm nowhere in sight. For the first time in years, there are no sharp deflections or unspoken walls between you. As you pour two cups and look out over the lit courtyard below, the ledger finally feels balanced, both for Takafuji, and for your own peace of mind.</p>",
                 "<p>Later that evening, your phone rests quietly beside your desk—the rift with Hazuki still hasn't thawed, a reminder that some ledgers take longer to balance than a school budget. Still, looking out over the lit courtyard below, you know you've started your term on firmer, fairer ground.</p>"
@@ -9286,8 +9312,8 @@ function syncCandidateEndingMessages() {
 
     let winCode = "S1";
 
-    if      (takafujiState.flags["DateRevealed"])                   winCode = "S3";
-    else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) winCode = "S2";
+    if      (takafujiState.flags["DateRevealed"])                                                               winCode = "S3";
+    else if (takafujiState.Hazuki >= 2 || takafujiState.flags["hazukiReconciled"] || takafujiState.Yuuki >= 3)  winCode = "S2";
 
     satsuki.fields.electoral_victory_message        = formatSatsukiEndingHtml(winCode);
     satsuki.fields.no_electoral_majority_message    = formatSatsukiEndingHtml("SY");
@@ -9639,8 +9665,9 @@ cyoAdventure = function (a) {
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
 
-    if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
-    if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
+    if (takafujiState.answeredQids)                                                 takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
+    if (takafujiState.answeredChoices)                                              takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
+    if (takafujiState.currentQid === "Q17" && (choiceIdx === 1 || choiceIdx === 3)) takafujiState.flags             ["hazukiReconciled"]                            = true;
 
     const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
 
@@ -9698,9 +9725,9 @@ function resolveSatsukiEndingCode(overall_results) {
     const winner = sorted[0] ? sorted[0].candidate : 1002;
 
     if (winner === 1002) {
-        if      (takafujiState.flags["DateRevealed"])                   return "S3";
-        else if (takafujiState.Hazuki >= 2 || takafujiState.Yuuki >= 3) return "S2";
-        else                                                            return "S1";
+        if      (takafujiState.flags["DateRevealed"])                                                               return "S3";
+        else if (takafujiState.Hazuki >= 2 || takafujiState.flags["hazukiReconciled"] || takafujiState.Yuuki >= 3)  return "S2";
+        else                                                                                                        return "S1";
     } else if (winner === 1001) return "SY";
 
     return "SM";
