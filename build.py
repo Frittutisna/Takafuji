@@ -234,13 +234,6 @@ def _hsl_rgba(hue, sat, lit, alpha):
     r, g, b = _hsl_to_rgb255(hue, sat, lit)
     return f"rgba({r}, {g}, {b}, {alpha})"
 
-def _rel_luminance(hex_color):
-    h   = hex_color.lstrip("#")
-    rgb = [int(h[i:i + 2], 16) / 255.0 for i in (0, 2, 4)]
-    lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]
-
-    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
-
 def _select_arrow_url(hex_color):
     enc = "%23" + hex_color.lstrip("#")
     return f"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='{enc}' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E\")"
@@ -455,6 +448,12 @@ MUSIC_BASE_URL      = "https://file.garden/agPr6wzKlhVH5W33/TCT/Music"
 ELECTION_MUSIC_URL  = f"{MUSIC_BASE_URL}/21.mp3"
 ENDING_MUSIC_URL    = f"{MUSIC_BASE_URL}/22.mp3"
 
+MUSIC_PLAYLISTS = [
+    {"id": "flashback", "name": "Flashback",    "min": 1,   "max": 20},
+    {"id": "koichoco",  "name": "KoiChoco",     "min": 23,  "max": 51},
+    {"id": "artist",    "name": "Artist",       "min": 52,  "max": 69},
+]
+
 def parse_achievements(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: raw = f.read()
     items = {}
@@ -568,14 +567,17 @@ def parse_music(filepath):
         m = line_re.match(line)
         if not m: continue
 
+        num     = int(m.group(1))
         num_str = m.group(1).zfill(2)
         rest    = m.group(2).strip()
+        pl_id   = next((p["id"] for p in MUSIC_PLAYLISTS if p["min"] <= num <= p["max"]), "")
 
         if " by " in rest   : title, artist = rest.rsplit(" by ", 1)
         else                : title, artist = rest, ""
 
         tracks.append({
             "id"        : num_str,
+            "playlist"  : pl_id,
             "title"     : title.strip(),
             "artist"    : artist.strip(),
             "url"       : f"{MUSIC_BASE_URL}/{num_str}.mp3",
@@ -2605,6 +2607,46 @@ table.takafuji-styled-table .takafuji-table-swatch {
     flex        : 0 0 auto;
 }
 
+#takafuji_music_player .tk-mp-playlist {
+    height              : 28px;
+    padding             : 0 22px 0 8px;
+    margin              : 0 2px 0 0;
+    border              : 1px solid var(--tk-mp-badge-border, rgba(110, 195, 195, 0.3));
+    border-radius       : 5px;
+    background-color    : var(--tk-mp-badge-bg, rgba(0, 20, 22, 0.55));
+    background-image    : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23cdeaea' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E");
+    background-repeat   : no-repeat;
+    background-position : right 6px center;
+    background-size     : 10px 10px;
+    color               : var(--tk-mp-btn-fg, #cdeaea);
+    font-family         : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    font-size           : 11.5px;
+    font-weight         : 600;
+    line-height         : 26px;
+    cursor              : pointer;
+    outline             : none;
+    appearance          : none;
+    -webkit-appearance  : none;
+    box-sizing          : border-box;
+    transition          : background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+#takafuji_music_player .tk-mp-playlist:hover {
+    background-color    : rgba(255, 255, 255, 0.11);
+    border-color        : var(--tk-mp-btn-hover-border, rgba(140, 215, 215, 0.28));
+    color               : #ffffff;
+}
+
+#takafuji_music_player .tk-mp-playlist:focus-visible {
+    border-color    : var(--tk-mp-btn-focus-border, #7ee0e0);
+    box-shadow      : none;
+}
+
+#takafuji_music_player .tk-mp-playlist option {
+    background-color    : var(--tk-deepest, #002e2e);
+    color               : #ffffff;
+}
+
 .tk-mp-deck {
     display     : flex;
     align-items : center;
@@ -2846,6 +2888,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
     .tk-mp-top {
         padding : 7px 10px 6px;
         gap     : 8px;
+    }
+
+    #takafuji_music_player .tk-mp-playlist {
+        font-size   : 11px;
+        padding     : 0 20px 0 6px;
     }
 
     .tk-mp-deck {
@@ -6891,7 +6938,35 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         const saved         = loadSaved();
-        const baseTracks    = TAKAFUJI_MUSIC_TRACKS.slice();
+        const playlistDefs  = (typeof TAKAFUJI_MUSIC_PLAYLISTS !== "undefined" && Array.isArray(TAKAFUJI_MUSIC_PLAYLISTS) && TAKAFUJI_MUSIC_PLAYLISTS.length)
+            ? TAKAFUJI_MUSIC_PLAYLISTS
+            : [{id: "all", name: "All"}];
+
+        const playlists = playlistDefs.map(function (pl) {
+            const tracks = pl.id === "all"
+                ? TAKAFUJI_MUSIC_TRACKS.slice()
+                : TAKAFUJI_MUSIC_TRACKS.filter(function (t) {return t.playlist === pl.id});
+
+            return {id: pl.id, name: pl.name, tracks: tracks};
+        }).filter(function (pl) {return pl.tracks.length > 0});
+
+        if (!playlists.length) playlists.push({id: "all", name: "All", tracks: TAKAFUJI_MUSIC_TRACKS.slice()});
+
+        function findPlaylist(id) {return playlists.find(function (pl) {return pl.id === id}) || playlists[0]}
+
+        let activePlaylist = playlists[0];
+
+        if (saved.playlistId && playlists.some(function (pl) {return pl.id === saved.playlistId})) {
+            activePlaylist = findPlaylist(saved.playlistId);
+        } else if (saved.lastTrackId) {
+            const byTrack = playlists.find(function (pl) {
+                return pl.tracks.some(function (t) {return t.id === saved.lastTrackId});
+            });
+
+            if (byTrack) activePlaylist = byTrack;
+        }
+
+        let baseTracks      = activePlaylist.tracks.slice();
         let isShuffle       = Boolean(saved.shuffle);
         let repeatMode      = ["all", "one", "none"].includes(saved.repeatMode) ? saved.repeatMode : "all";
         let volume          = (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 1) ? saved.volume : 0.1;
@@ -6928,6 +7003,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         root.setAttribute("role",       "region");
         root.setAttribute("aria-label", "Soundtrack Player");
 
+        const playlistOptsHtml = playlists.map(function (pl) {return '<option value="' + pl.id + '"' + (pl.id === activePlaylist.id ? ' selected' : '') + '>' + pl.name + '</option>'}).join("");
+
         root.innerHTML =
             '<div class="tk-mp-top">' +
                 '<div class="tk-mp-meta">' +
@@ -6938,6 +7015,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     '<div class="tk-mp-track-text" role="status" aria-live="polite"></div>' +
                 '</div>' +
                 '<div class="tk-mp-modes">' +
+                    '<select class="tk-mp-playlist" title="Playlist" aria-label="Playlist">' + playlistOptsHtml + '</select>' +
                     '<button type="button" class="tk-mp-btn tk-mp-fav" title="Favorite" aria-label="Favorite" aria-pressed="false">' + SVG.heart + '</button>' +
                     '<button type="button" class="tk-mp-btn tk-mp-shuffle" title="Shuffle" aria-label="Shuffle" aria-pressed="false">' + SVG.shuffle + '</button>' +
                     '<button type="button" class="tk-mp-btn tk-mp-repeat" title="Repeat" aria-label="Repeat">' + SVG.repeat + '</button>' +
@@ -6979,6 +7057,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         const idxEl         = root.querySelector(".tk-mp-idx");
         const trackTextEl   = root.querySelector(".tk-mp-track-text");
+        const playlistSel   = root.querySelector(".tk-mp-playlist");
         const favBtn        = root.querySelector(".tk-mp-fav");
         const shufBtn       = root.querySelector(".tk-mp-shuffle");
         const repBtn        = root.querySelector(".tk-mp-repeat");
@@ -7205,6 +7284,26 @@ table.takafuji-styled-table .takafuji-table-swatch {
             loadTrack(currentIndex - 1, !mainAudio.paused);
         }
 
+        function selectPlaylist(id, autoPlay) {
+            const nextPl = findPlaylist(id);
+            if (!nextPl || nextPl.id === activePlaylist.id) return;
+
+            activePlaylist  = nextPl;
+            baseTracks      = activePlaylist.tracks.slice();
+            order           = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
+            currentIndex    = 0;
+
+            if (playlistSel && playlistSel.value !== activePlaylist.id) playlistSel.value = activePlaylist.id;
+
+            saveState({playlistId: activePlaylist.id});
+            loadTrack(0, autoPlay);
+        }
+
+        if (playlistSel) playlistSel.addEventListener("change", function () {
+            const wasPlaying = !mainAudio.paused && !mainAudio.ended;
+            selectPlaylist(playlistSel.value, wasPlaying);
+        });
+
         playBtn.addEventListener("click", togglePlay);
         nextBtn.addEventListener("click", function () {playNext(!mainAudio.paused)});
         prevBtn.addEventListener("click", playPrev);
@@ -7330,8 +7429,23 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 return;
             }
 
-            if (repeatMode === "all" || currentIndex < order.length - 1) loadTrack(currentIndex + 1, true);
-            else {
+            if (repeatMode === "all") {
+                if (isShuffle && currentIndex >= order.length - 1 && baseTracks.length > 1) {
+                    const lastId    = currentTrack() ? currentTrack().id : "";
+                    order           = shuffleCopy(baseTracks);
+
+                    if (order[0] && order[0].id === lastId) {
+                        const swapIdx   = 1 + Math.floor(Math.random() * (order.length - 1));
+                        const tmp       = order[0];
+                        order[0]        = order[swapIdx];
+                        order[swapIdx]  = tmp;
+                    }
+
+                    loadTrack(0, true);
+                } else loadTrack(currentIndex + 1, true);
+            } else if (currentIndex < order.length - 1) {
+                loadTrack(currentIndex + 1, true);
+            } else {
                 updateProgressUI    (100, 100);
                 syncPlayStateUI     ();
             }
@@ -9718,29 +9832,30 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
 
     chunks = [
         f"// Takafuji Campaign Trail: Code 2 ({mode.capitalize()}), auto-generated by Build.py", "", *ticket_header, "",
-        f"const TAKAFUJI_THEME = {json                                  .dumps(theme_data,                                      indent = 4, ensure_ascii = False)};", "",
-        f"const TAKAFUJI_STATE_SHAPES = {json                           .dumps(usmap_shapes,                                    indent = 4, ensure_ascii = False)};", "",
-        f"const TAKAFUJI_MAP_LABELS = {json                             .dumps(usmap_labels,                                    indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.states_json = {json                        .dumps(build_states_json                        (),     indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.issues_json = {json                        .dumps(build_issues_json                        (),     indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.state_issue_score_json = {json             .dumps(build_state_issue_score_json             (),     indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.candidate_issue_score_json = {json         .dumps(build_candidate_issue_score_json         (),     indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.running_mate_issue_score_json = {json      .dumps(build_running_mate_issue_score_json      (),     indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.candidate_state_multiplier_json = {json    .dumps(build_candidate_state_multiplier_json    (mode), indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.questions_json = {json                     .dumps(q_json,                                          indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.answers_json = {json                       .dumps(a_json,                                          indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.answer_feedback_json = {json               .dumps(fb_json,                                         indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.answer_score_global_json = {json           .dumps(sg_json,                                         indent = 4, ensure_ascii = False)};", "",
-        f"campaignTrail_temp.answer_score_issue_json = {json            .dumps(si_json,                                         indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_THEME = {json                                  .dumps(theme_data,                                                      indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_STATE_SHAPES = {json                           .dumps(usmap_shapes,                                                    indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_MAP_LABELS = {json                             .dumps(usmap_labels,                                                    indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.states_json = {json                        .dumps(build_states_json                        (),                     indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.issues_json = {json                        .dumps(build_issues_json                        (),                     indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.state_issue_score_json = {json             .dumps(build_state_issue_score_json             (),                     indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.candidate_issue_score_json = {json         .dumps(build_candidate_issue_score_json         (),                     indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.running_mate_issue_score_json = {json      .dumps(build_running_mate_issue_score_json      (),                     indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.candidate_state_multiplier_json = {json    .dumps(build_candidate_state_multiplier_json    (mode),                 indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.questions_json = {json                     .dumps(q_json,                                                          indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.answers_json = {json                       .dumps(a_json,                                                          indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.answer_feedback_json = {json               .dumps(fb_json,                                                         indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.answer_score_global_json = {json           .dumps(sg_json,                                                         indent = 4, ensure_ascii = False)};", "",
+        f"campaignTrail_temp.answer_score_issue_json = {json            .dumps(si_json,                                                         indent = 4, ensure_ascii = False)};", "",
         "campaignTrail_temp.answer_score_state_json = [];","",
-        f"tooltipList = {json                                           .dumps(glossary,                                        indent = 4, ensure_ascii = False)};", "",
-        f"const takafujiBank = {json                                    .dumps(bank,                                            indent = 4, ensure_ascii = False)};", "",
-        f"const takafujiEndings = {json                                 .dumps(endings,                                         indent = 4, ensure_ascii = False)};", "",
-        f"const TAKAFUJI_MODE = {json                                   .dumps(mode,                                            indent = 4, ensure_ascii = False)};", "",
-        f"const TAKAFUJI_SOCIAL_MEDIA = {json                           .dumps(social_media,                                    indent = 4, ensure_ascii = False)};", "",
-        f"const TAKAFUJI_MUSIC_TRACKS = {json                           .dumps(music_tracks,                                    indent = 4, ensure_ascii = False)};", "",
-        f"const TAKAFUJI_ELECTION_MUSIC_URL = {json                     .dumps(ELECTION_MUSIC_URL,                              indent = 4, ensure_ascii = False)};", "",
-        f"const TAKAFUJI_ENDING_MUSIC_URL = {json                       .dumps(ENDING_MUSIC_URL,                                indent = 4, ensure_ascii = False)};", "",
+        f"tooltipList = {json                                           .dumps(glossary,                                                        indent = 4, ensure_ascii = False)};", "",
+        f"const takafujiBank = {json                                    .dumps(bank,                                                            indent = 4, ensure_ascii = False)};", "",
+        f"const takafujiEndings = {json                                 .dumps(endings,                                                         indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_MODE = {json                                   .dumps(mode,                                                            indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_SOCIAL_MEDIA = {json                           .dumps(social_media,                                                    indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_MUSIC_PLAYLISTS = {json                        .dumps([{'id': p['id'], 'name': p['name']} for p in MUSIC_PLAYLISTS],   indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_MUSIC_TRACKS = {json                           .dumps(music_tracks,                                                    indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_ELECTION_MUSIC_URL = {json                     .dumps(ELECTION_MUSIC_URL,                                              indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_ENDING_MUSIC_URL = {json                       .dumps(ENDING_MUSIC_URL,                                                indent = 4, ensure_ascii = False)};", "",
         SHARED_UI_JS.strip(), "", cyoa_js.strip()
     ]
 

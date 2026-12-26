@@ -17594,126 +17594,490 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     }
 ];
 
+const TAKAFUJI_MUSIC_PLAYLISTS = [
+    {
+        "id": "flashback",
+        "name": "Flashback"
+    },
+    {
+        "id": "koichoco",
+        "name": "KoiChoco"
+    },
+    {
+        "id": "artist",
+        "name": "Artist"
+    }
+];
+
 const TAKAFUJI_MUSIC_TRACKS = [
     {
         "id": "01",
+        "playlist": "flashback",
         "title": "Gravity",
         "artist": "Aqua Timez",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/01.mp3"
     },
     {
         "id": "02",
+        "playlist": "flashback",
         "title": "Sakasama no Chou",
         "artist": "SNoW",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/02.mp3"
     },
     {
         "id": "03",
+        "playlist": "flashback",
         "title": "CHU-BURA",
         "artist": "KELUN",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/03.mp3"
     },
     {
         "id": "04",
+        "playlist": "flashback",
         "title": "Tanpopo no Uta",
         "artist": "THE ALFEE",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/04.mp3"
     },
     {
         "id": "05",
+        "playlist": "flashback",
         "title": "SHINE",
         "artist": "L'Arc-en-Ciel",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/05.mp3"
     },
     {
         "id": "06",
+        "playlist": "flashback",
         "title": "Complication",
         "artist": "ROOKiEZ is PUNK'D",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/06.mp3"
     },
     {
         "id": "07",
+        "playlist": "flashback",
         "title": "HIT IN THE USA",
         "artist": "BEAT CRUSADERS",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/07.mp3"
     },
     {
         "id": "08",
+        "playlist": "flashback",
         "title": "Ai to, Yuuki o.",
         "artist": "Golden Breeze",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/08.mp3"
     },
     {
         "id": "09",
+        "playlist": "flashback",
         "title": "Tsukiakari no Michishirube",
         "artist": "Stereopony",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/09.mp3"
     },
     {
         "id": "10",
+        "playlist": "flashback",
         "title": "COLORS",
         "artist": "FLOW",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/10.mp3"
     },
     {
         "id": "11",
+        "playlist": "flashback",
         "title": "Bokura",
         "artist": "BAZRA",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/11.mp3"
     },
     {
         "id": "12",
+        "playlist": "flashback",
         "title": "only my railgun",
         "artist": "fripSide",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/12.mp3"
     },
     {
         "id": "13",
+        "playlist": "flashback",
         "title": "Rashinban",
         "artist": "AUDIO RULEZ",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/13.mp3"
     },
     {
         "id": "14",
+        "playlist": "flashback",
         "title": "We're not alone",
         "artist": "coldrain",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/14.mp3"
     },
     {
         "id": "15",
+        "playlist": "flashback",
         "title": "PAPERMOON",
         "artist": "Tommy heavenly6",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/15.mp3"
     },
     {
         "id": "16",
+        "playlist": "flashback",
         "title": "Anemoi",
         "artist": "eufonius",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/16.mp3"
     },
     {
         "id": "17",
+        "playlist": "flashback",
         "title": "secret base ~Kimi ga Kureta Mono~",
         "artist": "Friends",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/17.mp3"
     },
     {
         "id": "18",
+        "playlist": "flashback",
         "title": "Toumei datta Sekai",
         "artist": "Motohiro Hata",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/18.mp3"
     },
     {
         "id": "19",
+        "playlist": "flashback",
         "title": "Lonely in Gorgeous",
         "artist": "Tommy february6",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/19.mp3"
     },
     {
         "id": "20",
+        "playlist": "flashback",
         "title": "Super Driver",
         "artist": "Aya Hirano",
         "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/20.mp3"
+    },
+    {
+        "id": "23",
+        "playlist": "koichoco",
+        "title": "Sawayaka na Asa no Kaze",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/23.mp3"
+    },
+    {
+        "id": "24",
+        "playlist": "koichoco",
+        "title": "Classmate",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/24.mp3"
+    },
+    {
+        "id": "25",
+        "playlist": "koichoco",
+        "title": "Cafeteria",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/25.mp3"
+    },
+    {
+        "id": "26",
+        "playlist": "koichoco",
+        "title": "Shokken",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/26.mp3"
+    },
+    {
+        "id": "27",
+        "playlist": "koichoco",
+        "title": "Magic Hour",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/27.mp3"
+    },
+    {
+        "id": "28",
+        "playlist": "koichoco",
+        "title": "Hitori no Theme",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/28.mp3"
+    },
+    {
+        "id": "29",
+        "playlist": "koichoco",
+        "title": "Kachiki na Osananajimi",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/29.mp3"
+    },
+    {
+        "id": "30",
+        "playlist": "koichoco",
+        "title": "Mukiryoku no Bed",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/30.mp3"
+    },
+    {
+        "id": "31",
+        "playlist": "koichoco",
+        "title": "Zessan Donbikichuu",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/31.mp3"
+    },
+    {
+        "id": "32",
+        "playlist": "koichoco",
+        "title": "Fukitsu na Yokan",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/32.mp3"
+    },
+    {
+        "id": "33",
+        "playlist": "koichoco",
+        "title": "Koi no Mebae",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/33.mp3"
+    },
+    {
+        "id": "34",
+        "playlist": "koichoco",
+        "title": "Na, Nan Dattee",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/34.mp3"
+    },
+    {
+        "id": "35",
+        "playlist": "koichoco",
+        "title": "Iza Shutsujin",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/35.mp3"
+    },
+    {
+        "id": "36",
+        "playlist": "koichoco",
+        "title": "Boke wa Muyou",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/36.mp3"
+    },
+    {
+        "id": "37",
+        "playlist": "koichoco",
+        "title": "Afureru Omoi",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/37.mp3"
+    },
+    {
+        "id": "38",
+        "playlist": "koichoco",
+        "title": "Omoide no Kobako",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/38.mp3"
+    },
+    {
+        "id": "39",
+        "playlist": "koichoco",
+        "title": "Kimagure Tenshi",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/39.mp3"
+    },
+    {
+        "id": "40",
+        "playlist": "koichoco",
+        "title": "Omoi, Musubarete",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/40.mp3"
+    },
+    {
+        "id": "41",
+        "playlist": "koichoco",
+        "title": "Atsukute Amakute Yawarakai",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/41.mp3"
+    },
+    {
+        "id": "42",
+        "playlist": "koichoco",
+        "title": "Boku ga Ite, Kimi ga Ite",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/42.mp3"
+    },
+    {
+        "id": "43",
+        "playlist": "koichoco",
+        "title": "Senkyo Senkyo Senkyo",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/43.mp3"
+    },
+    {
+        "id": "44",
+        "playlist": "koichoco",
+        "title": "Pure Suite",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/44.mp3"
+    },
+    {
+        "id": "45",
+        "playlist": "koichoco",
+        "title": "Gekijou",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/45.mp3"
+    },
+    {
+        "id": "46",
+        "playlist": "koichoco",
+        "title": "Furusato",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/46.mp3"
+    },
+    {
+        "id": "47",
+        "playlist": "koichoco",
+        "title": "Zetsubou no Fuchi de",
+        "artist": "Daisuke Kikuta",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/47.mp3"
+    },
+    {
+        "id": "48",
+        "playlist": "koichoco",
+        "title": "Signal Graph",
+        "artist": "Annabel",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/48.mp3"
+    },
+    {
+        "id": "49",
+        "playlist": "koichoco",
+        "title": "Kaze no Naka no Primrose",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/49.mp3"
+    },
+    {
+        "id": "50",
+        "playlist": "koichoco",
+        "title": "Hello Mellow",
+        "artist": "Annabel",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/50.mp3"
+    },
+    {
+        "id": "51",
+        "playlist": "koichoco",
+        "title": "Jewelry Time",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/51.mp3"
+    },
+    {
+        "id": "52",
+        "playlist": "artist",
+        "title": "Taishou a",
+        "artist": "Annabel",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/52.mp3"
+    },
+    {
+        "id": "53",
+        "playlist": "artist",
+        "title": "Manazashi",
+        "artist": "Annabel",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/53.mp3"
+    },
+    {
+        "id": "54",
+        "playlist": "artist",
+        "title": "My heaven",
+        "artist": "Annabel",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/54.mp3"
+    },
+    {
+        "id": "55",
+        "playlist": "artist",
+        "title": "Akashi",
+        "artist": "Annabel",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/55.mp3"
+    },
+    {
+        "id": "56",
+        "playlist": "artist",
+        "title": "Light of Dawn",
+        "artist": "Annabel",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/56.mp3"
+    },
+    {
+        "id": "57",
+        "playlist": "artist",
+        "title": "anamnesis",
+        "artist": "Annabel",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/57.mp3"
+    },
+    {
+        "id": "58",
+        "playlist": "artist",
+        "title": "Above your hand",
+        "artist": "Annabel",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/58.mp3"
+    },
+    {
+        "id": "59",
+        "playlist": "artist",
+        "title": "Madoromi no Rakuen",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/59.mp3"
+    },
+    {
+        "id": "60",
+        "playlist": "artist",
+        "title": "Binkan na Fuukei",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/60.mp3"
+    },
+    {
+        "id": "61",
+        "playlist": "artist",
+        "title": "mellow melody",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/61.mp3"
+    },
+    {
+        "id": "62",
+        "playlist": "artist",
+        "title": "espacio",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/62.mp3"
+    },
+    {
+        "id": "63",
+        "playlist": "artist",
+        "title": "Hikari to Yami to Toki no Hate",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/63.mp3"
+    },
+    {
+        "id": "64",
+        "playlist": "artist",
+        "title": "Kokoro no Tsubasa",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/64.mp3"
+    },
+    {
+        "id": "65",
+        "playlist": "artist",
+        "title": "Centifolia",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/65.mp3"
+    },
+    {
+        "id": "66",
+        "playlist": "artist",
+        "title": "Last Inferno",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/66.mp3"
+    },
+    {
+        "id": "67",
+        "playlist": "artist",
+        "title": "Truth Of My Destiny",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/67.mp3"
+    },
+    {
+        "id": "68",
+        "playlist": "artist",
+        "title": "Energy",
+        "artist": "Ceui",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/68.mp3"
+    },
+    {
+        "id": "69",
+        "playlist": "artist",
+        "title": "Stardust Melodia",
+        "artist": "",
+        "url": "https://file.garden/agPr6wzKlhVH5W33/TCT/Music/69.mp3"
     }
 ];
 
@@ -19260,6 +19624,46 @@ table.takafuji-styled-table .takafuji-table-swatch {
     flex        : 0 0 auto;
 }
 
+#takafuji_music_player .tk-mp-playlist {
+    height              : 28px;
+    padding             : 0 22px 0 8px;
+    margin              : 0 2px 0 0;
+    border              : 1px solid var(--tk-mp-badge-border, rgba(110, 195, 195, 0.3));
+    border-radius       : 5px;
+    background-color    : var(--tk-mp-badge-bg, rgba(0, 20, 22, 0.55));
+    background-image    : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23cdeaea' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E");
+    background-repeat   : no-repeat;
+    background-position : right 6px center;
+    background-size     : 10px 10px;
+    color               : var(--tk-mp-btn-fg, #cdeaea);
+    font-family         : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    font-size           : 11.5px;
+    font-weight         : 600;
+    line-height         : 26px;
+    cursor              : pointer;
+    outline             : none;
+    appearance          : none;
+    -webkit-appearance  : none;
+    box-sizing          : border-box;
+    transition          : background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+#takafuji_music_player .tk-mp-playlist:hover {
+    background-color    : rgba(255, 255, 255, 0.11);
+    border-color        : var(--tk-mp-btn-hover-border, rgba(140, 215, 215, 0.28));
+    color               : #ffffff;
+}
+
+#takafuji_music_player .tk-mp-playlist:focus-visible {
+    border-color    : var(--tk-mp-btn-focus-border, #7ee0e0);
+    box-shadow      : none;
+}
+
+#takafuji_music_player .tk-mp-playlist option {
+    background-color    : var(--tk-deepest, #002e2e);
+    color               : #ffffff;
+}
+
 .tk-mp-deck {
     display     : flex;
     align-items : center;
@@ -19501,6 +19905,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
     .tk-mp-top {
         padding : 7px 10px 6px;
         gap     : 8px;
+    }
+
+    #takafuji_music_player .tk-mp-playlist {
+        font-size   : 11px;
+        padding     : 0 20px 0 6px;
     }
 
     .tk-mp-deck {
@@ -23546,7 +23955,35 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         const saved         = loadSaved();
-        const baseTracks    = TAKAFUJI_MUSIC_TRACKS.slice();
+        const playlistDefs  = (typeof TAKAFUJI_MUSIC_PLAYLISTS !== "undefined" && Array.isArray(TAKAFUJI_MUSIC_PLAYLISTS) && TAKAFUJI_MUSIC_PLAYLISTS.length)
+            ? TAKAFUJI_MUSIC_PLAYLISTS
+            : [{id: "all", name: "All"}];
+
+        const playlists = playlistDefs.map(function (pl) {
+            const tracks = pl.id === "all"
+                ? TAKAFUJI_MUSIC_TRACKS.slice()
+                : TAKAFUJI_MUSIC_TRACKS.filter(function (t) {return t.playlist === pl.id});
+
+            return {id: pl.id, name: pl.name, tracks: tracks};
+        }).filter(function (pl) {return pl.tracks.length > 0});
+
+        if (!playlists.length) playlists.push({id: "all", name: "All", tracks: TAKAFUJI_MUSIC_TRACKS.slice()});
+
+        function findPlaylist(id) {return playlists.find(function (pl) {return pl.id === id}) || playlists[0]}
+
+        let activePlaylist = playlists[0];
+
+        if (saved.playlistId && playlists.some(function (pl) {return pl.id === saved.playlistId})) {
+            activePlaylist = findPlaylist(saved.playlistId);
+        } else if (saved.lastTrackId) {
+            const byTrack = playlists.find(function (pl) {
+                return pl.tracks.some(function (t) {return t.id === saved.lastTrackId});
+            });
+
+            if (byTrack) activePlaylist = byTrack;
+        }
+
+        let baseTracks      = activePlaylist.tracks.slice();
         let isShuffle       = Boolean(saved.shuffle);
         let repeatMode      = ["all", "one", "none"].includes(saved.repeatMode) ? saved.repeatMode : "all";
         let volume          = (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 1) ? saved.volume : 0.1;
@@ -23583,6 +24020,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         root.setAttribute("role",       "region");
         root.setAttribute("aria-label", "Soundtrack Player");
 
+        const playlistOptsHtml = playlists.map(function (pl) {return '<option value="' + pl.id + '"' + (pl.id === activePlaylist.id ? ' selected' : '') + '>' + pl.name + '</option>'}).join("");
+
         root.innerHTML =
             '<div class="tk-mp-top">' +
                 '<div class="tk-mp-meta">' +
@@ -23593,6 +24032,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     '<div class="tk-mp-track-text" role="status" aria-live="polite"></div>' +
                 '</div>' +
                 '<div class="tk-mp-modes">' +
+                    '<select class="tk-mp-playlist" title="Playlist" aria-label="Playlist">' + playlistOptsHtml + '</select>' +
                     '<button type="button" class="tk-mp-btn tk-mp-fav" title="Favorite" aria-label="Favorite" aria-pressed="false">' + SVG.heart + '</button>' +
                     '<button type="button" class="tk-mp-btn tk-mp-shuffle" title="Shuffle" aria-label="Shuffle" aria-pressed="false">' + SVG.shuffle + '</button>' +
                     '<button type="button" class="tk-mp-btn tk-mp-repeat" title="Repeat" aria-label="Repeat">' + SVG.repeat + '</button>' +
@@ -23634,6 +24074,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         const idxEl         = root.querySelector(".tk-mp-idx");
         const trackTextEl   = root.querySelector(".tk-mp-track-text");
+        const playlistSel   = root.querySelector(".tk-mp-playlist");
         const favBtn        = root.querySelector(".tk-mp-fav");
         const shufBtn       = root.querySelector(".tk-mp-shuffle");
         const repBtn        = root.querySelector(".tk-mp-repeat");
@@ -23860,6 +24301,26 @@ table.takafuji-styled-table .takafuji-table-swatch {
             loadTrack(currentIndex - 1, !mainAudio.paused);
         }
 
+        function selectPlaylist(id, autoPlay) {
+            const nextPl = findPlaylist(id);
+            if (!nextPl || nextPl.id === activePlaylist.id) return;
+
+            activePlaylist  = nextPl;
+            baseTracks      = activePlaylist.tracks.slice();
+            order           = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
+            currentIndex    = 0;
+
+            if (playlistSel && playlistSel.value !== activePlaylist.id) playlistSel.value = activePlaylist.id;
+
+            saveState({playlistId: activePlaylist.id});
+            loadTrack(0, autoPlay);
+        }
+
+        if (playlistSel) playlistSel.addEventListener("change", function () {
+            const wasPlaying = !mainAudio.paused && !mainAudio.ended;
+            selectPlaylist(playlistSel.value, wasPlaying);
+        });
+
         playBtn.addEventListener("click", togglePlay);
         nextBtn.addEventListener("click", function () {playNext(!mainAudio.paused)});
         prevBtn.addEventListener("click", playPrev);
@@ -23985,8 +24446,23 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 return;
             }
 
-            if (repeatMode === "all" || currentIndex < order.length - 1) loadTrack(currentIndex + 1, true);
-            else {
+            if (repeatMode === "all") {
+                if (isShuffle && currentIndex >= order.length - 1 && baseTracks.length > 1) {
+                    const lastId    = currentTrack() ? currentTrack().id : "";
+                    order           = shuffleCopy(baseTracks);
+
+                    if (order[0] && order[0].id === lastId) {
+                        const swapIdx   = 1 + Math.floor(Math.random() * (order.length - 1));
+                        const tmp       = order[0];
+                        order[0]        = order[swapIdx];
+                        order[swapIdx]  = tmp;
+                    }
+
+                    loadTrack(0, true);
+                } else loadTrack(currentIndex + 1, true);
+            } else if (currentIndex < order.length - 1) {
+                loadTrack(currentIndex + 1, true);
+            } else {
                 updateProgressUI    (100, 100);
                 syncPlayStateUI     ();
             }
