@@ -15316,7 +15316,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const qid       = qTrig[3];
 
             if (trgMode !== mode) return false;
-
             const isBare = /^Q\d+$/i.test(qid);
 
             if (!isBare) {
@@ -15422,8 +15421,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             return false;
         }
 
-        const tokens = [];
-        let i = 0;
+        const tokens    = [];
+        let i           = 0;
 
         while (i < expr.length) {
             if (/\s/.test(expr[i])) {
@@ -15432,11 +15431,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
 
             if (expr[i] === "(" || expr[i] === ")" || expr[i] === "!") {
-                if (expr[i] === "!" && expr[i + 1] === "=") {
-                    // part of != inside an atom
-                } else {
+                if (expr[i] === "!" && expr[i + 1] === "=") {}
+                else {
                     tokens.push(expr[i]);
                     i++;
+
                     continue;
                 }
             }
@@ -15444,12 +15443,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (expr.slice(i, i + 2) === "&&") {
                 tokens.push("AND");
                 i += 2;
+
                 continue;
             }
 
             if (expr.slice(i, i + 2) === "||") {
                 tokens.push("OR");
                 i += 2;
+
                 continue;
             }
 
@@ -15458,15 +15459,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (kw && (tokens.length > 0)) {
                 tokens.push(kw[1].toUpperCase());
                 i += kw[1].length;
+
                 continue;
             }
 
             let start = i;
 
             while (i < expr.length) {
-                if (expr[i] === "(" || expr[i] === ")") break;
+                if (expr[i] === "(" || expr[i] === ")")                             break;
                 if (expr.slice(i, i + 2) === "&&" || expr.slice(i, i + 2) === "||") break;
-                if (/\s/.test(expr[i]) && /^\s+(?:and|or)\b/i.test(expr.slice(i))) break;
+                if (/\s/.test(expr[i]) && /^\s+(?:and|or)\b/i.test(expr.slice(i)))  break;
+
                 i++;
             }
 
@@ -15508,8 +15511,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             if (pos < tokens.length && tokens[pos] === "(") {
                 pos++;
+
                 const val = parseOr();
                 if (pos < tokens.length && tokens[pos] === ")") pos++;
+
                 return val;
             }
 
@@ -19048,8 +19053,9 @@ cyoAdventure = function (a) {
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
 
-    if (takafujiState.answeredQids)     takafujiState.answeredQids[takafujiState.currentQid]                    = true;
-    if (takafujiState.answeredChoices)  takafujiState.answeredChoices[takafujiState.currentQid + "-" + choiceIdx] = true;
+    if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
+    if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
+
     const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
 
     if (unlockAch) {
