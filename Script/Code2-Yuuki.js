@@ -7091,7 +7091,7 @@ tooltipList = [
     },
     {
         "searchString": "Hazuki",
-        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC, as well as Satsuki's estranged older half-sister. Once a valedictorian, she cut ties with the Shinonome family over a bitter family rift and often resorts to heavy drinking to cope with her burdens. Her playful, occasionally flirty teasing of Yuuki and her late-night antics sometimes create awkward situations for the club, though she genuinely looks out for her students.",
+        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC, as well as Satsuki's estranged older half-sister. Former Takafuji valedictorian, she cut ties with the Shinonome family over a bitter family rift and often resorts to heavy drinking to cope with her burdens. Her playful, occasionally flirty teasing of Yuuki and her late-night antics sometimes create awkward situations for the club, though she genuinely looks out for her students.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hazuki.webp"
     },
     {
@@ -7151,7 +7151,7 @@ tooltipList = [
     },
     {
         "searchString": "1994",
-        "explanationText": "The last election in which someone won an outright Primary majority. Eto Batara doubled as Head Treasurer and an Olympic figure skater, taking home two gold medals in Lillehammer. His historic performance carried him to election stardom and 73% of the Primary vote."
+        "explanationText": "The last election in which someone won an outright Primary majority. Takanori Kono doubled as Head Treasurer and an Olympic Nordic combined skier, taking home two gold medals in Lillehammer. His historic performance carried him to election stardom and 73% of the Primary vote."
     },
     {
         "searchString": "2003",
