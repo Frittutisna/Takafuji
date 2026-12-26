@@ -8052,7 +8052,7 @@ function formatYuukiEndingHtml(code, overall_results) {
             ],
             Z2: [["\"I'm sorry...\" Chisato whispers, voice shaking. \"You went through all of that for me... and we lost the whole campaign.\"", "\"I'm sorry...\" Chisato whispers, voice shaking. Even after walking away from the campaign, she can't look away from the cast on your arm. \"You still came for me... and you lost the whole election.\""]],
             Z3: [
-                ["Chisato: \"Show me where Clause 11-D is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"", "You: \"Show me where Clause 11-D is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, sir. Please wait while I confirm Candidate Oojima's badge number.\"<br> You: \"My name is literally on the Runoff poster behind your head!\""],
+                ["Chisato: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"", "You: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, sir. Please wait while I confirm Candidate Oojima's badge number.\"<br> You: \"My name is literally on the Runoff poster behind your head!\""],
                 ["Chisato drops into an empty chair in the front row.", "You drop into an empty chair in the front row."]
             ]
         };

@@ -479,9 +479,9 @@ Kii and Ai's bicycle sprint ended outside the clinic doors instead of the Main H
 You squeeze her hand back.
 Behind the curtain, a nurse rattles a steel tray and calls your name for the next check.
 
-Z3: Clause 11-D
+Z3: Clause 38-C
 
-Chisato: "Show me where Clause 11-D is in the handbook."<br>
+Chisato: "Show me where Clause 38-C is in the handbook."<br>
 General Affairs Marshal: "I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number."<br>
 Chisato: "His name is literally on the Runoff poster behind your head!"<br>
 General Affairs Marshal: "Protocol is protocol. Just one more minute."
