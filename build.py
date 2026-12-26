@@ -7895,7 +7895,7 @@ function formatYuukiEndingHtml(code) {
 
             html = html.replace(
                 "Before the broadcast wraps up, two Security aides stop by to collect the files and copies tied to Mouri's internal investigation. They don't raise their voices, just a quick, thorough sweep that leaves your desk bare. Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that the matter is closed.",
-                "Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that her monitoring detail is closed. Even in defeat, she stays beside you quietly—grateful you told her the truth when Mouri wouldn't."
+                "Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that her monitoring detail is closed—along with the hospital room number she's been searching for. Even in defeat, she stays beside you quietly, harmonica tucked in her palm, grateful you told her the truth when Mouri wouldn't."
             );
         } else {
             html = html.replace(
@@ -7910,12 +7910,17 @@ function formatYuukiEndingHtml(code) {
             "You didn't win this race on idealism alone; you won it by digging into the Katagiri-General Affairs mess, trading on sensitive files, and using Security's leverage to undercut your rivals when it counted.",
             "You didn't win this race by playing Mouri's game—you defied his ultimatum to bring Michiru the truth about Kana, yet you still learned too much about the Katagiri-General Affairs mess to walk away clean."
         );
+
+        html = html.replace(
+            "You won the election, though to keep the peace—and keep everyone protected—you've stepped straight into the same backroom politics you once wanted to escape.",
+            "You won the election, though to keep the peace—and keep everyone protected—you've stepped straight into the same backroom politics you once wanted to escape. Still, the quiet photo Michiru texts you that evening—her harmonica resting beside a vase of flowers in Kana's hospital room—reminds you that some bargains were worth the weight."
+        );
     }
 
     if (code === "D2" && F["Q33-3BCD-3"]) {
         html = html.replace(
             "You protected your friends, yet you did it by cutting a silent truce with the very backroom politics you tried to expose—safe for now, as long as everyone keeps their side of the bargain.",
-            "Even after defying Mouri to tell Michiru the truth, you ended up accepting a quiet standoff with the very backroom politics you tried to expose—keeping Kana and the CRC safe for now, as long as everyone holds their fire."
+            "Even after defying Mouri to tell Michiru the truth, you ended up accepting a quiet standoff with the very backroom politics you tried to expose—keeping the CRC safe, and buying Michiru the quiet evenings she finally gets to spend playing her harmonica at Kana's bedside."
         );
     }
 

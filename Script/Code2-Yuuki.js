@@ -2921,7 +2921,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, but also to hear directly from a FinAid student about what's happening on the ground. Before you can even say sorry, she shyly hands you a small paper bag of surprisingly delicious homemade cookies—improvised from pancake batter and salted margarine from the 100-yen store—to thank the club for letting her leave early. Still, her gentle smile fades when the election comes up: she fears Satsuki will turn FinAid grants into heavy loans, yet begs you not to put her personal plight at the center of your campaign. How do you handle it?",
+            "description": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, but also to hear directly from a FinAid student about what's happening on the ground. Before you can even say sorry, she shyly hands you a small paper bag of surprisingly delicious homemade cookies—improvised from pancake batter and salted margarine from the 100-yen store—to thank the club for letting her leave early. Still, her gentle smile fades when the election comes up: she fears Satsuki will turn FinAid grants into heavy loans, yet begs you not to put her personal plight at the center of your campaign—if Asougi or Security starts digging into her life, they'll uncover the off-campus fast food job she works in secret to feed her family, violating FinAid rules and costing her scholarship. How do you handle it?",
             "likelihood": 1.0
         }
     },
@@ -5142,7 +5142,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10104,
             "candidate": 1001,
-            "answer_feedback": "You and Michiru take a walk through town to catch your breath. You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff. Between her quiet, delayed reactions, she fingers the worn harmonica in her pocket and murmurs that your color is a warm yellow—nothing like the pure black she grew up with before the foster home. She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her. As you get back to the CRC room at dusk, she finally confesses something to you..."
+            "answer_feedback": "You and Michiru take a walk through town to catch your breath. You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff. Between her quiet, delayed reactions, she fingers the worn harmonica in her pocket—taught to her by Kana, her only friend from the foster home, who vanished before Michiru came to Takafuji looking for her—and murmurs that your color is a warm yellow, nothing like the deep black she grew up with. She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her. As you get back to the CRC room at dusk, she finally confesses something to you..."
         }
     },
     {
@@ -7043,7 +7043,7 @@ tooltipList = [
     },
     {
         "searchString": "Michiru",
-        "explanationText": "Morishita Michiru is a quiet, cat-like first-year student who lives in the campus dormitories and joins the CRC right as election season begins. Shaped by a rough, lonely upbringing before landing in a foster home, she is taciturn, aloof, and rarely displays emotion, though she has an uncanny knack for reading people's moods like \"colors.\" She carries a worn harmonica she plays a single melody on—taught to her by her only friend, Kana, whom she came to Takafuji hoping to find—and has a habit of showing up in unexpected places around campus.",
+        "explanationText": "Morishita Michiru is a quiet, cat-like first-year student who lives in the campus dormitories and joins the CRC right as election season begins. Shaped by a rough, guarded past, she is taciturn, aloof, and rarely displays emotion, though she has an uncanny knack for reading people's moods like \"colors.\" She carries a worn harmonica she plays a single melody on—taught to her by someone she came to Takafuji hoping to find—and has a habit of showing up in unexpected places around campus.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Michiru.webp"
     },
     {
@@ -7065,7 +7065,7 @@ tooltipList = [
     },
     {
         "searchString": "Satsuki",
-        "explanationText": "Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President. Widely respected for her brilliant mind, unwavering composure, and strict fiscal discipline, Satsuki governs through raw numbers and administrative precision. Raised in a traditional family that runs a renowned wagashi (Japanese sweets) shop, harbors a closely guarded weakness for foreign pastries and desserts she rarely gets to eat at home—a quiet contrast to Yuuki's Indonesian-inspired Oojima Rolls. Her flagship Club Reform Plan, aimed at defunding unproductive student groups, makes her the central political rival to the CRC, setting up a sharp ideological clash between cold corporate austerity and grassroots student life.",
+        "explanationText": "Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President. Widely respected for her brilliant mind, unwavering composure, and strict fiscal discipline, Satsuki governs through raw numbers and administrative precision. Raised in a traditional family that runs a renowned wagashi (Japanese sweets) shop, she harbors a closely guarded weakness for foreign pastries and desserts she rarely gets to eat at home—a quiet contrast to Yuuki's Indonesian-inspired Oojima Rolls. Her flagship Club Reform Plan, aimed at defunding unproductive student groups, makes her the central political rival to the CRC, setting up a sharp ideological clash between cold corporate austerity and grassroots student life.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
     },
     {
@@ -7087,11 +7087,11 @@ tooltipList = [
     },
     {
         "searchString": "FinAid",
-        "explanationText": "Short for Financial Aid, referring to the student demographic in Takafuji receiving subsidized tuition and welfare support. Originally issued as a mundane administrative ID to track subsidized meals and General Affairs' mandatory unpaid maintenance shifts, the distinct FinAid badge has devolved into a social scarlet letter. FinAid students face pervasive systemic classism, hallway harassment, and discriminatory accusations, turning their welfare status into a major ideological battleground every election cycle."
+        "explanationText": "Short for Financial Aid, referring to the student demographic in Takafuji receiving subsidized tuition and welfare support. Originally issued as a mundane administrative ID to track subsidized meals and General Affairs' mandatory unpaid maintenance shifts, the distinct FinAid badge has devolved into a social scarlet letter. Worse, strict school bylaws bar FinAid recipients from holding off-campus part-time jobs—trapping struggling families in a Catch-22 between making ends meet and risking revocation of their aid. FinAid students face pervasive systemic classism, hallway harassment, and discriminatory accusations, turning their welfare status into a major ideological battleground every election cycle."
     },
     {
         "searchString": "Hazuki",
-        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC, as well as Satsuki's estranged older half-sister. Once a valedictorian, she cut ties with the Shinonome family after learning the painful truth about her birth and often resorts to heavy drinking to cope with her burdens. Her playful, occasionally flirty teasing of Yuuki and her late-night antics sometimes create awkward situations for the club, though she genuinely looks out for her students.",
+        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC, as well as Satsuki's estranged older half-sister. Once a valedictorian, she cut ties with the Shinonome family over a bitter family rift and often resorts to heavy drinking to cope with her burdens. Her playful, occasionally flirty teasing of Yuuki and her late-night antics sometimes create awkward situations for the club, though she genuinely looks out for her students.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hazuki.webp"
     },
     {
@@ -7105,7 +7105,7 @@ tooltipList = [
     },
     {
         "searchString": "Mifuyu",
-        "explanationText": "Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC. Originally from Hokkaido, she's actually a year older than her classmates after recurring fragile health forced her to repeat a grade—leaving her socially isolated until Chisato pulled her into the club and became her closest friend. Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits. Fiercely loyal to Chisato above all else, she quietly puts her friend's happiness ahead of her own unspoken feelings, providing the calm anchor balancing Chisato's fiery energy.",
+        "explanationText": "Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC. Originally from Hokkaido, she's actually a year older than her classmates after recurring fragile health forced her to repeat a grade—leaving her socially isolated until Chisato pulled her into the club and became her closest friend. Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits. Fiercely loyal to Chisato above all else, she quietly puts her friend's happiness ahead of her own.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mifuyu.webp"
     },
     {
@@ -7122,12 +7122,12 @@ tooltipList = [
     },
     {
         "searchString": "Isara",
-        "explanationText": "Aomi Isara is a quiet, resilient first-year FinAid student who works part-time at a fast food restaurant and around campus to support her mother and two younger brothers, Nii and Chii. Frequently targeted by campus bullies due to her FinAid badge, she still keeps a gentle, determined smile and is a surprisingly resourceful cook—able to turn cheap pantry staples into homemade treats for her family. Her daily struggles highlight the human cost of Takafuji's institutional classism, yet she hates being treated like a charity case.",
+        "explanationText": "Aomi Isara is a quiet, resilient first-year FinAid student who secretly works part-time at an off-campus fast food restaurant in Ginji-cho—technically a violation of FinAid rules—on top of her campus shifts to support her mother and two younger brothers, Nii and Chii. Frequently targeted by campus bullies due to her FinAid badge, she still keeps a gentle, determined smile and is a surprisingly resourceful cook—able to turn cheap pantry staples into homemade treats for her family. Her daily struggles highlight the human cost of Takafuji's institutional classism, yet she hates being treated like a charity case.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Isara.webp"
     },
     {
         "searchString": "Mouri",
-        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama. Beneath the polished chessmaster exterior, however, he is deeply loyal to the few people he lets close—including Non-chan and Michiru's missing friend Kana—and all too willing to shoulder Takafuji's dirty work alone to keep them safe.",
+        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama. Beneath the polished chessmaster exterior, however, he is deeply loyal to the few people he lets close—including Non-chan—and all too willing to shoulder Takafuji's dirty work alone to keep them safe.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mouri.webp"
     },
     {
@@ -10079,7 +10079,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, but also to hear directly from a FinAid student about what's happening on the ground. Before you can even say sorry, she shyly hands you a small paper bag of surprisingly delicious homemade cookies—improvised from pancake batter and salted margarine from the 100-yen store—to thank the club for letting her leave early. Still, her gentle smile fades when the election comes up: she fears Satsuki will turn FinAid grants into heavy loans, yet begs you not to put her personal plight at the center of your campaign. How do you handle it?"
+        "prompt": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, but also to hear directly from a FinAid student about what's happening on the ground. Before you can even say sorry, she shyly hands you a small paper bag of surprisingly delicious homemade cookies—improvised from pancake batter and salted margarine from the 100-yen store—to thank the club for letting her leave early. Still, her gentle smile fades when the election comes up: she fears Satsuki will turn FinAid grants into heavy loans, yet begs you not to put her personal plight at the center of your campaign—if Asougi or Security starts digging into her life, they'll uncover the off-campus fast food job she works in secret to feed her family, violating FinAid rules and costing her scholarship. How do you handle it?"
     },
     "Q22": {
         "id": "Q22",
@@ -11737,7 +11737,7 @@ const takafujiBank = {
                     {
                         "cond": "",
                         "effects": [],
-                        "feedback": "You and Michiru take a walk through town to catch your breath. You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff. Between her quiet, delayed reactions, she fingers the worn harmonica in her pocket and murmurs that your color is a warm yellow—nothing like the pure black she grew up with before the foster home. She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her. As you get back to the CRC room at dusk, she finally confesses something to you..."
+                        "feedback": "You and Michiru take a walk through town to catch your breath. You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff. Between her quiet, delayed reactions, she fingers the worn harmonica in her pocket—taught to her by Kana, her only friend from the foster home, who vanished before Michiru came to Takafuji looking for her—and murmurs that your color is a warm yellow, nothing like the deep black she grew up with. She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her. As you get back to the CRC room at dusk, she finally confesses something to you..."
                     }
                 ]
             },
@@ -11972,7 +11972,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Recalling the shadow trailing you outside the grocery store, everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears. Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri. There, Mouri drops his usual polish and lays his cards on the table with quiet, tired candor: Kana—the only friend Michiru ever had in the foster home, and the one who taught her that harmonica song—was also Mouri's close friend. After Kana was hit-and-run and left comatose while digging into the Katagiri-General Affairs deal, Mouri quietly diverted Security funds to keep her hidden and on life support, bringing Michiru to Takafuji under a monitoring detail to keep watch over both the election and the only other person Kana left behind. His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day. How do you respond?"
+        "prompt": "Recalling the shadow trailing you outside the grocery store, everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears. Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri. There, Mouri drops his usual polish with quiet, tired candor: Kana was his close friend too. After a hit-and-run left her comatose while digging into the Katagiri-General Affairs deal, he quietly diverted Security funds to keep her hidden on life support—and brought Michiru to Takafuji to watch over both the election and the only person Kana left behind. His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day. How do you respond?"
     },
     "Q33E": {
         "id": "Q33E",
@@ -24942,7 +24942,7 @@ function formatYuukiEndingHtml(code) {
 
             html = html.replace(
                 "Before the broadcast wraps up, two Security aides stop by to collect the files and copies tied to Mouri's internal investigation. They don't raise their voices, just a quick, thorough sweep that leaves your desk bare. Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that the matter is closed.",
-                "Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that her monitoring detail is closed. Even in defeat, she stays beside you quietly—grateful you told her the truth when Mouri wouldn't."
+                "Mouri doesn't come in person; Michiru's phone simply buzzes with a brief confirmation that her monitoring detail is closed—along with the hospital room number she's been searching for. Even in defeat, she stays beside you quietly, harmonica tucked in her palm, grateful you told her the truth when Mouri wouldn't."
             );
         } else {
             html = html.replace(
@@ -24957,12 +24957,17 @@ function formatYuukiEndingHtml(code) {
             "You didn't win this race on idealism alone; you won it by digging into the Katagiri-General Affairs mess, trading on sensitive files, and using Security's leverage to undercut your rivals when it counted.",
             "You didn't win this race by playing Mouri's game—you defied his ultimatum to bring Michiru the truth about Kana, yet you still learned too much about the Katagiri-General Affairs mess to walk away clean."
         );
+
+        html = html.replace(
+            "You won the election, though to keep the peace—and keep everyone protected—you've stepped straight into the same backroom politics you once wanted to escape.",
+            "You won the election, though to keep the peace—and keep everyone protected—you've stepped straight into the same backroom politics you once wanted to escape. Still, the quiet photo Michiru texts you that evening—her harmonica resting beside a vase of flowers in Kana's hospital room—reminds you that some bargains were worth the weight."
+        );
     }
 
     if (code === "D2" && F["Q33-3BCD-3"]) {
         html = html.replace(
             "You protected your friends, yet you did it by cutting a silent truce with the very backroom politics you tried to expose—safe for now, as long as everyone keeps their side of the bargain.",
-            "Even after defying Mouri to tell Michiru the truth, you ended up accepting a quiet standoff with the very backroom politics you tried to expose—keeping Kana and the CRC safe for now, as long as everyone holds their fire."
+            "Even after defying Mouri to tell Michiru the truth, you ended up accepting a quiet standoff with the very backroom politics you tried to expose—keeping the CRC safe, and buying Michiru the quiet evenings she finally gets to spend playing her harmonica at Kana's bedside."
         );
     }
 

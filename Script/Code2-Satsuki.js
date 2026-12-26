@@ -5502,7 +5502,7 @@ tooltipList = [
     },
     {
         "searchString": "Michiru",
-        "explanationText": "Morishita Michiru is a quiet, cat-like first-year student who lives in the campus dormitories and joins the CRC right as election season begins. Shaped by a rough, lonely upbringing before landing in a foster home, she is taciturn, aloof, and rarely displays emotion, though she has an uncanny knack for reading people's moods like \"colors.\" She carries a worn harmonica she plays a single melody on—taught to her by her only friend, Kana, whom she came to Takafuji hoping to find—and has a habit of showing up in unexpected places around campus.",
+        "explanationText": "Morishita Michiru is a quiet, cat-like first-year student who lives in the campus dormitories and joins the CRC right as election season begins. Shaped by a rough, guarded past, she is taciturn, aloof, and rarely displays emotion, though she has an uncanny knack for reading people's moods like \"colors.\" She carries a worn harmonica she plays a single melody on—taught to her by someone she came to Takafuji hoping to find—and has a habit of showing up in unexpected places around campus.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Michiru.webp"
     },
     {
@@ -5524,7 +5524,7 @@ tooltipList = [
     },
     {
         "searchString": "Satsuki",
-        "explanationText": "Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President. Widely respected for her brilliant mind, unwavering composure, and strict fiscal discipline, Satsuki governs through raw numbers and administrative precision. Raised in a traditional family that runs a renowned wagashi (Japanese sweets) shop, harbors a closely guarded weakness for foreign pastries and desserts she rarely gets to eat at home—a quiet contrast to Yuuki's Indonesian-inspired Oojima Rolls. Her flagship Club Reform Plan, aimed at defunding unproductive student groups, makes her the central political rival to the CRC, setting up a sharp ideological clash between cold corporate austerity and grassroots student life.",
+        "explanationText": "Shinonome Satsuki is the immaculate Head Treasurer and the consensus front-runner for Student Council President. Widely respected for her brilliant mind, unwavering composure, and strict fiscal discipline, Satsuki governs through raw numbers and administrative precision. Raised in a traditional family that runs a renowned wagashi (Japanese sweets) shop, she harbors a closely guarded weakness for foreign pastries and desserts she rarely gets to eat at home—a quiet contrast to Yuuki's Indonesian-inspired Oojima Rolls. Her flagship Club Reform Plan, aimed at defunding unproductive student groups, makes her the central political rival to the CRC, setting up a sharp ideological clash between cold corporate austerity and grassroots student life.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Satsuki.webp"
     },
     {
@@ -5546,11 +5546,11 @@ tooltipList = [
     },
     {
         "searchString": "FinAid",
-        "explanationText": "Short for Financial Aid, referring to the student demographic in Takafuji receiving subsidized tuition and welfare support. Originally issued as a mundane administrative ID to track subsidized meals and General Affairs' mandatory unpaid maintenance shifts, the distinct FinAid badge has devolved into a social scarlet letter. FinAid students face pervasive systemic classism, hallway harassment, and discriminatory accusations, turning their welfare status into a major ideological battleground every election cycle."
+        "explanationText": "Short for Financial Aid, referring to the student demographic in Takafuji receiving subsidized tuition and welfare support. Originally issued as a mundane administrative ID to track subsidized meals and General Affairs' mandatory unpaid maintenance shifts, the distinct FinAid badge has devolved into a social scarlet letter. Worse, strict school bylaws bar FinAid recipients from holding off-campus part-time jobs—trapping struggling families in a Catch-22 between making ends meet and risking revocation of their aid. FinAid students face pervasive systemic classism, hallway harassment, and discriminatory accusations, turning their welfare status into a major ideological battleground every election cycle."
     },
     {
         "searchString": "Hazuki",
-        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC, as well as Satsuki's estranged older half-sister. Once a valedictorian, she cut ties with the Shinonome family after learning the painful truth about her birth and often resorts to heavy drinking to cope with her burdens. Her playful, occasionally flirty teasing of Yuuki and her late-night antics sometimes create awkward situations for the club, though she genuinely looks out for her students.",
+        "explanationText": "Shinonome Hazuki is a faculty advisor and teacher in Takafuji, closely affiliated with the CRC, as well as Satsuki's estranged older half-sister. Once a valedictorian, she cut ties with the Shinonome family over a bitter family rift and often resorts to heavy drinking to cope with her burdens. Her playful, occasionally flirty teasing of Yuuki and her late-night antics sometimes create awkward situations for the club, though she genuinely looks out for her students.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Hazuki.webp"
     },
     {
@@ -5564,7 +5564,7 @@ tooltipList = [
     },
     {
         "searchString": "Mifuyu",
-        "explanationText": "Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC. Originally from Hokkaido, she's actually a year older than her classmates after recurring fragile health forced her to repeat a grade—leaving her socially isolated until Chisato pulled her into the club and became her closest friend. Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits. Fiercely loyal to Chisato above all else, she quietly puts her friend's happiness ahead of her own unspoken feelings, providing the calm anchor balancing Chisato's fiery energy.",
+        "explanationText": "Kiba Mifuyu is Yuuki's level-headed, gentle classmate and a dedicated member of the CRC. Originally from Hokkaido, she's actually a year older than her classmates after recurring fragile health forced her to repeat a grade—leaving her socially isolated until Chisato pulled her into the club and became her closest friend. Serving as the campaign's chief accountant, speechwriter, and administrative backbone, she keeps the club's financial ledgers spotless and shields the team from Election Committee audits. Fiercely loyal to Chisato above all else, she quietly puts her friend's happiness ahead of her own.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mifuyu.webp"
     },
     {
@@ -5581,12 +5581,12 @@ tooltipList = [
     },
     {
         "searchString": "Isara",
-        "explanationText": "Aomi Isara is a quiet, resilient first-year FinAid student who works part-time at a fast food restaurant and around campus to support her mother and two younger brothers, Nii and Chii. Frequently targeted by campus bullies due to her FinAid badge, she still keeps a gentle, determined smile and is a surprisingly resourceful cook—able to turn cheap pantry staples into homemade treats for her family. Her daily struggles highlight the human cost of Takafuji's institutional classism, yet she hates being treated like a charity case.",
+        "explanationText": "Aomi Isara is a quiet, resilient first-year FinAid student who secretly works part-time at an off-campus fast food restaurant in Ginji-cho—technically a violation of FinAid rules—on top of her campus shifts to support her mother and two younger brothers, Nii and Chii. Frequently targeted by campus bullies due to her FinAid badge, she still keeps a gentle, determined smile and is a surprisingly resourceful cook—able to turn cheap pantry staples into homemade treats for her family. Her daily struggles highlight the human cost of Takafuji's institutional classism, yet she hates being treated like a charity case.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Isara.webp"
     },
     {
         "searchString": "Mouri",
-        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama. Beneath the polished chessmaster exterior, however, he is deeply loyal to the few people he lets close—including Non-chan and Michiru's missing friend Kana—and all too willing to shoulder Takafuji's dirty work alone to keep them safe.",
+        "explanationText": "Mouri Yakumo is the Acting Security Commissioner, as well as the incumbent Student Council President. Taking power following the fallout of the Oosawa Scandal, Mouri oversees campus order, logistics, and administrative infrastructure. A shrewd, cunning strategist with a calm, courteous demeanor, he operates quietly behind the scenes to preserve institutional balance and protect Security's influence without resorting to needless drama. Beneath the polished chessmaster exterior, however, he is deeply loyal to the few people he lets close—including Non-chan—and all too willing to shoulder Takafuji's dirty work alone to keep them safe.",
         "imageUrl": "https://file.garden/agPr6wzKlhVH5W33/TCT/Image/Mouri.webp"
     },
     {

@@ -619,7 +619,8 @@ It's partly to apologize for the Monkeys' behavior earlier, but also to hear dir
 Before you can even say sorry, she shyly hands you a small paper bag of surprisingly delicious homemade cookies—
 improvised from pancake batter and salted margarine from the 100-yen store—to thank the club for letting her leave early.
 Still, her gentle smile fades when the election comes up: she fears Satsuki will turn FinAid grants into heavy loans,
-yet begs you not to put her personal plight at the center of your campaign.
+yet begs you not to put her personal plight at the center of your campaign—if Asougi or Security starts digging into her life,
+they'll uncover the off-campus fast food job she works in secret to feed her family, violating FinAid rules and costing her scholarship.
 How do you handle it?
 [ ] Stand openly behind FinAid students and make their treatment a core plank of our campaign
 (You promise Isara that you'll speak up for FinAid students no matter the cost, putting the issue front and center in your platform.
@@ -987,7 +988,9 @@ The quiet afternoon lifts club morale and steadies your nerves)
 [ ] Michiru
 (You and Michiru take a walk through town to catch your breath.
 You watch a very average movie, eat lunch at a diner, and pick out a small necklace for her, all the usual date stuff.
-Between her quiet, delayed reactions, she fingers the worn harmonica in her pocket and murmurs that your color is a warm yellow—nothing like the pure black she grew up with before the foster home.
+Between her quiet, delayed reactions, she fingers the worn harmonica in her pocket—taught to her by Kana,
+her only friend from the foster home, who vanished before Michiru came to Takafuji looking for her—
+and murmurs that your color is a warm yellow, nothing like the deep black she grew up with.
 She wears a faint, quiet smile the whole time, yet you can't shake the feeling that something is weighing on her.
 As you get back to the CRC room at dusk, she finally confesses something to you...)
 [ ] Isara
@@ -1028,11 +1031,9 @@ You avoid any tabloid risk, though turning down the favor leaves the rest of you
 Q33-3BCD. [Black] Recalling the shadow trailing you outside the grocery store,
 everything clicks the moment Michiru confesses she was a Security plant—then bolts from the room in tears.
 Minutes later, Security officers quietly intercept you outside and escort you to a private room to see Mouri.
-There, Mouri drops his usual polish and lays his cards on the table with quiet, tired candor:
-Kana—the only friend Michiru ever had in the foster home, and the one who taught her that harmonica song—was also Mouri's close friend.
-After Kana was hit-and-run and left comatose while digging into the Katagiri-General Affairs deal,
-Mouri quietly diverted Security funds to keep her hidden and on life support,
-bringing Michiru to Takafuji under a monitoring detail to keep watch over both the election and the only other person Kana left behind.
+There, Mouri drops his usual polish with quiet, tired candor: Kana was his close friend too.
+After a hit-and-run left her comatose while digging into the Katagiri-General Affairs deal,
+he quietly diverted Security funds to keep her hidden on life support—and brought Michiru to Takafuji to watch over both the election and the only person Kana left behind.
 His offer is blunt and pragmatic: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day.
 How do you respond?
 [ ] Tell the CRC everything right away—I won't cover for Mouri even if he claims he's protecting Kana and Michiru
