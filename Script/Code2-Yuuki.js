@@ -6949,7 +6949,7 @@ tooltipList = [
     },
     {
         "searchString": "Clause 14-B",
-        "explanationText": "The strict forfeiture rule governing Takafuji's final Presidential addresses. Any candidate who fails to report to the Main Hall podium before the closing bell automatically forfeits their speaking slot—no extensions, no exceptions, regardless of what kept them away."
+        "explanationText": "The strict forfeiture rule governing Takafuji's final Presidential addresses. Any candidate who fails to report to the Main Hall podium before the closing bell automatically forfeits their speaking slot and candidacy."
     },
     {
         "searchString": "Debate Club",
