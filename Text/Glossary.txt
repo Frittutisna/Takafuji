@@ -1,0 +1,350 @@
+1994:
+The last election in which someone won an outright Primary majority.
+Takanori Kono doubled as Head Treasurer and an Olympic Nordic combined skier, taking home a gold and a silver from Lillehammer.
+His historic performance carried him to election stardom and 73% of the Primary vote.
+
+2003:
+The last election in which someone from outside the Big Three cleared the 10% Primary threshold.
+Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest wave against the tripartisan poll tax proposal before getting crushed in the Runoff.
+
+80% Rule:
+A Student Council purchasing rule requiring registered clubs to spend at least 80% of their budget at school-sanctioned vendors, mainly Takos.
+It started decades ago to standardize receipts for Treasury audits, then became a protectionist wall once Ginji-cho's big-box stores started undercutting on-campus prices.
+Critics say it inflates club costs and traps hobby groups in a captive monopoly.
+
+Ai:
+Sarue Ai is a loud, hyperactive CRC member and one half of the Monkeys alongside Monzennaka Kii.
+She complains constantly, though she'll still haul boxes and run errands if somebody pushes her in the right direction.
+
+Ami:
+Tomoshita Ami is Satsuki's Chief Advisor.
+Known for her light blue hair and large, round glasses that never seem to sit right on her nose, she's a fierce defender of "the Treasury way," in the most traditional meaning of the term.
+
+Annex Hall:
+The smaller secondary auditorium inside the Main Hall, used for press briefings and Asougi's post-debate spin room.
+Once the stage lights go off, surrogates and reporters pack its marble foyer to fight over the next morning's headlines.
+
+Ariake:
+Ariake Mieru is the President of the Doujin Club, a key leader in Yuuki's Supporters' Association, as well as Yuuki's classmate.
+When she's not rallying behind Yuuki, she's often busy with gossip and yaoi doujins.
+
+Asahara:
+Asahara Tomoki is a dry, stoic student reporter for Dokkei256.
+He seems to "enjoy" drilling down the numbers, though few would ever associate his face with "enjoy."
+He presses candidates on club budgets and raw fiscal figures and has zero interest in campus gossip.
+
+Asougi:
+Takafuji's main news and broadcast network.
+Loud, aggressive, and addicted to gotcha profiles, Asougi swings campus sentiment faster than any department.
+It claims to be neutral, though its editorial board clearly prefers Treasury's technocrats over General Affairs,
+and its staff regularly abuses loopholes in the Election Committee's gender-parity press quotas.
+
+Ayame:
+Shirakawa Ayame is a prominent Independent running in the Primary.
+Because she pulls from the same anti-establishment pool as Yuuki, having her on the ballot makes clearing 10% a lot messier.
+
+Big Three:
+The three departments that actually run Takafuji: General Affairs, Security, and Treasury.
+Between campus budgets, club permits, and heavy campaign subsidies, beating their machine as an Independent is close to impossible.
+
+Chisato:
+Sumiyoshi Chisato is Yuuki's childhood friend, the manager of the CRC, and his campaign manager.
+She always carries a chocolate bar on her, though almost nobody has ever seen her eat one.
+She runs the campaign on sheer stubbornness and loyalty to the club, which keeps the team moving even when her temper gets ahead of her.
+
+Clause 7-C:
+The Election Bylaw barring Takafuji faculty from endorsing candidates, donating money, or interfering in student campaigns.
+Its narrow wording leaves a gray area around private, zero-interest personal loans, though that loophole rarely survives once Asougi finds a paper trail.
+
+Clause 9-A:
+The Election Bylaw barring students from skipping classes to campaign or hold canvassing spots.
+Rival field teams cite it during turf wars, and enforcement usually lands hardest on FinAid workers pressured by field captains.
+
+Clause 12-C:
+The Election Bylaw letting the Election Committee summon any campaign for a snap audit after an allegation of off-book funding.
+Miss the deadline at 6AM on Election Day, and your ticket is automatically pulled from the ballot.
+
+Clause 14-A:
+The Election Bylaw allowing an executive officer or debate moderator to call a short procedural recess during an administrative emergency.
+It's strictly capped, which still buys a few useful minutes when something goes sideways backstage.
+
+Clause 14-B:
+The forfeiture rule for Takafuji's Final Presidential Address.
+Any candidate who fails to reach the Main Hall podium before the closing bell forfeits their slot and candidacy on the spot.
+
+Club Reform Plan:
+One of Satsuki's core planks: using strict financial audits to defund or dissolve low-output student organizations.
+Fiscal hawks and varsity sports teams love it, but it puts small hobby clubs like the CRC first on the chopping block.
+
+coding and English assistance:
+Gemini assisted with the custom UI/CYOA code and ESL copy-editing.
+All scenario design, branching, Takafuji lore, and initial drafts were created by @Frittutisna.
+
+Contract with Takafuji:
+Manifesto published by the Security-aligned Yuuki campaign.
+The contract details actions that the campaign promised to take if Yuuki becomes President,
+specifically eight reforms and ten bills they promised to bring to floor debate and votes.
+Most of its policy ideas originated from Mouri's wing of Security.
+
+CRC:
+A small hobby club at Takafuji that doubles as campaign HQ for the Oojima ticket.
+Despite being a snack club, chocolate is strictly banned from the room.
+It started out as a place to bake and eat gourmet snacks like Oojima Rolls,
+then got dragged in the mess of campus politics when Satsuki's Club Reform Plan marked it for disbandment.
+
+Debate:
+The main Runoff clash held in the Main Hall, where qualifying candidates cross-examine one another live before Asougi's cameras and a packed auditorium.
+Immediately afterward, surrogates and reporters flood the Annex Hall spin room to fight over the next morning's headlines.
+
+Debate Club:
+Takafuji's newest club, established in 2008.
+Its members debate constantly, which usually leaves them with few friends outside the club.
+Even so, they have already proven their worth, with five members on Japan's high school debate team.
+
+Dokkei256:
+Takafuji's second-tier broadsheet, founded by Math and Computer Club wonks who named it after sixteen to the second power.
+It skips Asougi's drama in favor of raw budget tables and turnout math.
+Hardly anyone reads it, though Satsuki reportedly goes through every issue cover to cover.
+
+Election Committee:
+The supposedly neutral student body that runs Takafuji's Student Council elections.
+It enforces bylaws, audits spending, runs Primary and Runoff voting, and can fine or disqualify rule-breaking tickets.
+
+FinAid:
+Short for Financial Aid, referring to Takafuji students on subsidized tuition and welfare support.
+Their ID badge started as a way to track subsidized meals and General Affairs' unpaid maintenance shifts, but has since become a social scarlet letter.
+Worse, school bylaws ban FinAid students from holding off-campus part-time jobs, forcing struggling families to choose between paying bills and losing their aid.
+Hallway harassment and classist rumors follow the badge every election cycle.
+
+Final Presidential Address:
+The closing Election Day ceremony in the Main Hall, where each Runoff finalist delivers one last speech in lot-drawn order before the polls open.
+Under Clause 14-B, missing your podium slot before the closing bell results in automatic forfeiture.
+
+Fiscal Modernization:
+Satsuki's least controversial core plank: administrative reform aimed at streamlining departmental overhead,
+standardizing budget reporting, and guaranteeing long-term financial stability across all Student Council departments.
+
+Frenzy MAX:
+A suspiciously bright energy drink stocked in Takafuji's back-corridor vending machines and unofficially banned by athletic coaches.
+Exam crammers and the hackers in Veritas drink it by the case, and even Treasury refuses to audit the ingredient list.
+Takafuji is split down the middle on which is the "better" drink: Frenzy MAX or Kopiko.
+
+General Affairs:
+One of Takafuji's Big Three, led by Tatsumi Moheiji.
+It controls campus logistics, maintenance, and student work shifts, giving it massive reach across the school.
+Rivals say the friendly populism is just cover for backroom deals and old-school machine politics.
+
+Ginji-cho:
+The most convenient commercial district for Takafuji students.
+It's reachable in 15 minutes using the Meijo Metro Line, or in 40 minutes by a bus that comes every 15 minutes at peak times.
+It has many towering malls, cozy cafes, and international restaurants.
+It's also known as Little Jakarta, since many Indonesian immigrants settled there during the 1960s, mostly working in the service industry.
+
+Grant Conversion:
+Satsuki's most controversial core plank: converting non-performing FinAid grants to structured,
+interest-bearing loans to enforce accountability and keep the budget solvent.
+
+Hazuki:
+Shinonome Hazuki is a Takafuji teacher, the CRC's faculty advisor, and Satsuki's estranged older half-sister.
+A former valedictorian, she broke with the Shinonome family years ago and drinks way too much to deal with it.
+Her flirty teasing of Yuuki and late-night hangovers make things awkward for the club, though she still looks out for her students when it counts.
+
+Hidaka:
+Shiohama Hidaka is the persistent, sharp-nosed reporter for Asougi.
+They seem to alternate between wearing male and female uniforms on campus due to Asougi headcount rules.
+
+HR Department:
+A minor administrative office tucked under the Student Council, nominally there to mediate student conduct complaints.
+Security sidelined it years ago, so any talk of expanding its power immediately sets off complaints about speech policing.
+
+Isara:
+Aomi Isara is a first-year FinAid student who secretly works part-time at a fast food joint in Ginji-cho on top of her campus shifts to support her mother and two younger brothers, Nii and Chii.
+Bullies single her out for her FinAid badge, and she hates being treated like a charity case.
+On a good day, she can turn cheap pantry scraps into homemade snacks for her brothers.
+
+Katagiri:
+The Katagiri Faction is a hardline rogue clique inside Security.
+Rumored to run outside President Mouri's direct control, their unauthorized meddling makes them a messy wildcard during.
+
+Kii:
+Monzennaka Kii is a loud, hyperactive CRC member and one half of the Monkeys alongside Sarue Ai.
+She complains constantly, though she'll still haul boxes and run errands if somebody pushes her in the right direction.
+
+Kirsche:
+Kirsche Verstahl is an eccentric, sharp-tongued student reporter for KitsuNews.
+Born in Dusseldorf, Germany, she spent most of her early years there before moving to Japan, slipping into German whenever she gets worked up.
+Known for her theatrical delivery, smug grin, and loud anti-establishment tirades against "campus bureaucrats" and "Big Three elitists,"
+she ambushes candidates with bizarre, loaded questions at public forums while hawking exam tonics.
+
+KitsuNews:
+Takafuji's fringe tabloid.
+Almost nobody admits to reading it, yet the paper stays afloat selling dubious exam-focus tonics and mail-order wellness pills in the back pages.
+If any outlet on campus annoys candidates more than Asougi, it's this one.
+
+Kopiko:
+A sweet drink made from coffee, pandan, condensed milk, and palm sugar.
+Students on a diet usually avoid its high sugar content, yet it remains popular at Takafuji.
+Reportedly, Moheiji keeps staff on payroll whose sole job is keeping his HQ stocked.
+Takafuji is split down the middle on which is the "better" drink: Kopiko or Frenzy MAX.
+
+Medical Annex:
+Takafuji's campus infirmary in the southeast corner of the Dormitories.
+Licensed nurses handle sports injuries, heatstroke, and the occasional election-season mishap.
+
+Metro Station:
+The transit hub directly outside Takafuji's main gates, funneling thousands of commuters through a single turnstile twice a day.
+Because it's the school's biggest bottleneck and the direct line to Ginji-cho, holding the spot outside its entrance is one of the ugliest turf fights of election season.
+
+Michiru:
+Morishita Michiru is a cat-like first-year dorm student who joins the CRC right as election season starts.
+Blunt and hard to read, she rarely shows emotion, though she has an uncanny habit of reading people's moods like "colors."
+She carries a worn harmonica she plays a single tune on, taught to her by someone she came to Takafuji hoping to find, and turns up in odd places around campus.
+
+Mifuyu:
+Kiba Mifuyu is Yuuki's level-headed classmate and a core member of the CRC,
+handling the campaign's books and speeches with ledgers clean enough to survive Election Committee audits.
+Originally from Hokkaido, she is a year older than her classmates after recurring health trouble forced her to repeat a grade.
+That isolation ended when Chisato dragged her into the club, leaving her deferential to Chisato to a fault.
+
+Moheiji:
+Tatsumi Moheiji is a second-year student, Head of General Affairs, and a major presidential contender.
+Hard to miss in his eccentric mask, he's genuinely funny and easygoing in the hallways, always ready with a joke or a wave.
+Rivals see him as That Guy: a slick operator who cuts backroom deals through General Affairs' campus network.
+
+Monkeys:
+The CRC's nickname for the joined-at-the-hip duo of Monzennaka Kii and Sarue Ai.
+They're loud, petty, and constantly causing headaches in the clubroom, though they still pitch in with bicycle runs and event setup when push comes to shove.
+
+Mouri:
+Mouri Yakumo is Acting Security Commissioner and incumbent Student Council President.
+He took over after the Oosawa Scandal and runs campus policing and logistics without raising his voice.
+Calm and calculating, he prefers keeping the campus balance of power intact from behind the curtain.
+He's also fiercely protective of the handful of people he lets close,
+including Non-chan, and is fine doing Takafuji's dirty work alone to keep them out of it.
+
+Non-chan:
+Edagawa Nozomi is a third-year student and former President of the CRC.
+Bright, weird, and smarter than she lets on, she splits her time between technical gadgets and eating Oojima Rolls.
+She hates shady political compromises and usually notices when the club is drifting off course before anyone else does.
+Mouri may look like her polar opposite, but they actually know each other well.
+She even calls him "Yakkun."
+
+Oboro:
+Yumeshima Oboro is an upbeat first-year, Vice President of the CRC, and Yuuki's close friend.
+As one of only two boys in the club, he gets stuck with most of the heavy lifting and never complains about it.
+His father runs Umachin, the confectionery company behind Yaoi Sticks, so the clubroom never runs dry.
+His overly affectionate teasing of Yuuki causes constant misunderstandings, to Yuuki's misery and the Doujin Club's delight.
+
+Oojima Rolls:
+Yuuki's signature homemade dessert: a rolled sponge cake filled with whipped cream and tropical fruit.
+He sometimes swaps in palm sugar, agar, or condensed milk picked up cheap from Indonesian grocers in Ginji-cho, though never chocolate.
+They're a staple of CRC meetings and occasionally double as campaign bribery.
+
+Oosawa:
+Oosawa Yuina is the former Security Commissioner.
+She overstepped her authority during a high-profile investigation,
+and her public testimony triggered a crisis that wrecked student trust in Security.
+Forced onto administrative probation and out of office, she was replaced by Mouri Yakumo.
+
+Ooshima:
+A recurring mispronunciation of Yuuki's surname by classmates, reporters, and voters across Takafuji, to his endless annoyance.
+
+Oversight Committee:
+A secondary Student Council panel that technically reviews departmental budgets and FinAid administration.
+In practice, the Big Three hand its seats out as polite consolation prizes to keep ambitious outsiders busy without giving them real power.
+
+P45:
+The Election Committee's all-purpose separation form, used for both withdrawal and dismissal purposes.
+"Getting handed a P45" is Takafuji shorthand for being shown the door before Election Day.
+
+Primary:
+The first round of the Student Council Presidential Election, which doubles as Takafuji's annual campus festival.
+Over 100 candidates enter, and you need at least 10% of the vote to reach the Runoff.
+Festival booths started as a way for campaigns to raise money, though most of them now belong to joke tickets just looking for free quad space.
+No candidate has won the Primary outright since 1994.
+
+Records:
+The lowest rung inside Treasury, tucked away in a windowless basement room of filing cabinets and old club receipts.
+Staffed by first-years and anyone who annoyed Ami, getting transferred to Records is Treasury's polite way of putting you out of sight without handing you a P45.
+
+Reiji:
+Saga Reiji is the President of the Garage Kit Club, a key leader in Yuuki's Supporters' Association, as well as Yuuki's classmate.
+Since his club is also high on Satsuki's chopping block, he's eager to help Yuuki's campaign.
+
+River Lock Gate:
+An aging floodgate along the canal on the far edge of Takafuji's grounds.
+Far from Main Hall cameras and Security patrols, it's a decent spot to catch some air, and a terrible spot to get cornered.
+
+Runoff:
+The second round of the Student Council Presidential Election, restricted to candidates who cleared 10% in the Primary.
+Compared to the festival chaos of the Primary, the Runoff is a grind of Main Hall debates, rallies, and nonstop Asougi coverage.
+No candidate from outside the Big Three has made the Runoff since 2003.
+
+Satsuki:
+Shinonome Satsuki is the Head Treasurer and front-runner for Student Council President.
+Sharp, composed, and allergic to sloppy math, she runs Treasury strictly by the numbers.
+She grew up in a traditional family that owns a renowned wagashi shop,
+though she has a secret weakness for foreign pastries she never gets to eat at home.
+Her Club Reform Plan puts her on a direct collision course with the CRC.
+
+Scandal:
+The Oosawa Scandal is the administrative crisis still hanging over Takafuji.
+After former Security Commissioner Oosawa Yuina mishandled a high-profile incident involving a FinAid student,
+student trust cratered and Security was forced to sit out the 2010 cycle.
+
+Security:
+One of Takafuji's Big Three, handling campus policing and surveillance.
+Led by Mouri Yakumo after the Oosawa Scandal, it still has deep backend logistics and intel networks.
+Security can't field a public candidate this year, which just makes its behind-the-scenes backing even more valuable.
+
+Shinonome:
+The traditional family name shared by Head Treasurer Satsuki and her estranged older half-sister, Hazuki.
+Between a prestigious wagashi house and generations of Student Council leaders,
+the name comes with heavy expectations that neither likes talking about in public.
+
+Student Council:
+The top governing body for Takafuji's 6,000+ students.
+Led by the Student Council President, it controls budget allocations, club permits, welfare programs, and campus rules.
+Winning the chair lets you either tighten the screws on spending or rewrite school policy from the top.
+
+Supporters' Association:
+A coalition of friendly clubs and volunteers backing a presidential ticket with manpower and flyers.
+
+Takafuji:
+Takafuji Academy is a prestigious high school of more than 6,000 students.
+What started as a post-war faculty experiment in student self-governance snowballed as enrollment boomed,
+leaving the Student Council with near-municipal power over budgets and campus commerce.
+Behind the spotless academic reputation sit Big Three rivalries and a blunt class divide between regular students and FinAid recipients.
+
+Takos:
+The main campus grocery store and general supplier.
+Run by a local vendor, Takos is the main beneficiary of the 80% Rule, which keeps its doors open as Ginji-cho's big-box stores squeeze its margins.
+Students rely on it for lunches and CRC snack runs, though its exclusive contract often draws heat over vendor monopolies.
+
+That Guy:
+An exasperated nickname rivals and insiders use for Tatsumi Moheiji, Head of General Affairs.
+Regular students find his jokes likable, but anyone who's been burned by his backroom deals just calls him That Guy.
+
+Track Team:
+Takafuji's track-and-field club.
+Their trophies line the walls of the Main Hall, though the newest dates all the way back to 1998.
+Their members have a reputation for short tempers and frequently bully FinAid students for kicks.
+
+Treasury:
+One of Takafuji's Big Three, led by Shinonome Satsuki.
+It handles audits and budget distribution across every student organization, running on strict austerity and spreadsheet discipline.
+It's the engine behind the Club Reform Plan.
+
+Veritas:
+Takafuji's barely registered, all-girls computer club, tucked inside a dark room in the Arts and Hobbies Wing.
+Running on server hum and cases of Frenzy MAX, its members frequently poke holes in campus firewalls and track Big Three's hidden memos,
+even though they're also the ones who made those firewalls to begin with.
+
+Yaoi Sticks:
+A bizarre snack made by Umachin, the confectionery company run by Oboro's family, which is why the CRC has endless crates of them.
+Despite the name, they're a staple of late-night clubroom sessions alongside Yuuki's Oojima Rolls.
+
+Yuuki:
+Oojima Yuuki is an ordinary second-year student running for Student Council President under the CRC banner.
+He only wanted to eat snacks with his friends until Satsuki's Club Reform Plan threatened to shut the club down.
+In the clubroom, he's mostly known for baking Oojima Rolls, a rolled sponge cake filled with whipped cream and tropical fruit.

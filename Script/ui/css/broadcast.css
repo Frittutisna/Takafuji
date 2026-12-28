@@ -1,0 +1,338 @@
+@keyframes tkLivePulse {
+    0%, 100%    {opacity: 1}
+    50%         {opacity: 0.35}
+}
+
+@keyframes tkStampPop {
+    0% {
+        opacity     : 0;
+        transform   : scale(1.35);
+    }
+
+    100% {
+        opacity     : 1;
+        transform   : scale(1);
+    }
+}
+
+@keyframes tkF1MoveUp {
+    0% {
+        background-color    : rgba(46, 204, 113, 0.34);
+        box-shadow          : inset 3px 0 0 #2ecc71;
+    }
+
+    65% {
+        background-color    : rgba(46, 204, 113, 0.14);
+        box-shadow          : inset 3px 0 0 rgba(46, 204, 113, 0.6);
+    }
+
+    100% {
+        background-color    : transparent;
+        box-shadow          : inset 0 0 0 transparent;
+    }
+}
+
+@keyframes tkF1MoveDown {
+    0% {
+        background-color    : rgba(231, 76, 60, 0.28);
+        box-shadow          : inset 3px 0 0 #e74c3c;
+    }
+
+    65% {
+        background-color    : rgba(231, 76, 60, 0.10);
+        box-shadow          : inset 3px 0 0 rgba(231, 76, 60, 0.5);
+    }
+
+    100% {
+        background-color    : transparent;
+        box-shadow          : inset 0 0 0 transparent;
+    }
+}
+
+#takafuji_tv_broadcast {
+    width           : 100%;
+    box-sizing      : border-box;
+    background      : var(--tk-tv-bg-top, rgba(0, 32, 36, 0.96));
+    border          : 1.5px solid var(--tk-tv-border, rgba(110, 195, 195, 0.36));
+    border-top      : 3px solid var(--tk-base, #006464);
+    border-radius   : 7px;
+    box-shadow      : none;
+    color           : var(--tk-tv-text, #f2fafa);
+    overflow        : hidden;
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    text-align      : left;
+}
+
+.tk-tv-head {
+    display         : flex;
+    align-items     : center;
+    justify-content : space-between;
+    gap             : 12px;
+    padding         : 7px 14px;
+    background      : var(--tk-tv-head-2, #00353a);
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.tk-tv-brand {
+    display     : flex;
+    align-items : center;
+    gap         : 9px;
+}
+
+.tk-tv-live {
+    display                 : inline-flex;
+    align-items             : center;
+    gap                     : 5px;
+    background              : #c83232;
+    color                   : #ffffff;
+    font-size               : 10.5px;
+    font-weight             : 700;
+    letter-spacing          : 0.9px;
+    font-variant-numeric    : tabular-nums;
+    white-space             : nowrap;
+    padding                 : 2px 7px;
+    border-radius           : 3px;
+}
+
+.tk-tv-live-dot {
+    width           : 6px;
+    height          : 6px;
+    border-radius   : 50%;
+    background      : #ffffff;
+    animation       : tkLivePulse 1s ease-in-out infinite;
+}
+
+.tk-tv-title {
+    font-size       : 14.5px;
+    font-weight     : 700;
+    letter-spacing  : 0.4px;
+    color           : #ffffff;
+}
+
+.tk-tv-meta {
+    display                 : flex;
+    align-items             : center;
+    gap                     : 10px;
+    font-size               : 12px;
+    color                   : var(--tk-tv-meta, #cbe8e8);
+    font-variant-numeric    : tabular-nums;
+}
+
+#takafuji_tv_broadcast #final_result_button {
+    height      : 24px      !important;
+    line-height : 20px      !important;
+    padding     : 0 11px    !important;
+    font-size   : 12px      !important;
+    margin      : 0         !important;
+}
+
+.tk-tv-prog-wrap {
+    width           : 92px;
+    height          : 6px;
+    background      : rgba(255, 255, 255, 0.14);
+    border-radius   : 99px;
+    overflow        : hidden;
+}
+
+.tk-tv-prog-fill {
+    height      : 100%;
+    width       : 0%;
+    background  : var(--tk-base, #006464);
+    transition  : width 0.45s ease;
+}
+
+.tk-tv-rows {
+    display         : flex;
+    flex-direction  : column;
+    padding         : 8px 14px 10px;
+    gap             : 7px;
+}
+
+.tk-tv-row {
+    position                : relative;
+    display                 : grid;
+    grid-template-columns   : 36px 175px 1fr 96px;
+    align-items             : center;
+    gap                     : 10px;
+    padding                 : 4px 6px;
+    border-radius           : 5px;
+    background              : rgba(255, 255, 255, 0.035);
+    transition              : background-color 0.25s ease;
+    will-change             : transform;
+}
+
+.tk-tv-row.is-leader {background: rgba(255, 255, 255, 0.075)}
+
+.tk-tv-row.is-move-up {
+    z-index     : 2;
+    animation   : tkF1MoveUp 2s ease-out;
+}
+
+.tk-tv-row.is-move-down {
+    z-index     : 1;
+    animation   : tkF1MoveDown 2s ease-out;
+}
+
+.tk-tv-delta {
+    position        : absolute;
+    inset           : 0;
+    display         : none;
+    align-items     : center;
+    justify-content : center;
+    color           : #ffffff;
+    font-size       : 16px;
+    font-weight     : 700;
+    line-height     : 1;
+    pointer-events  : none;
+    animation       : tkStampPop 0.25s ease-out forwards;
+}
+
+.tk-tv-delta.is-up {
+    display     : flex;
+    background  : #229954;
+}
+
+.tk-tv-delta.is-down {
+    display     : flex;
+    background  : #c83232;
+}
+
+.tk-tv-avatar {
+    position        : relative;
+    width           : 36px;
+    height          : 36px;
+    border-radius   : 5px;
+    border          : 2px solid var(--tk-border, #5f9696);
+    object-fit      : cover;
+    object-position : top center;
+    background      : var(--tk-tv-avatar-bg, #0c2628);
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    font-size       : 13px;
+    font-weight     : 700;
+    color           : #ffffff;
+    box-sizing      : border-box;
+    overflow        : hidden;
+}
+
+.tk-tv-avatar img {
+    width           : 100%;
+    height          : 100%;
+    object-fit      : cover;
+    object-position : top center;
+    display         : block;
+}
+
+.tk-tv-name-col {
+    display         : flex;
+    flex-direction  : column;
+    min-width       : 0;
+}
+
+.tk-tv-name-line {
+    display     : flex;
+    align-items : center;
+    gap         : 6px;
+}
+
+.tk-tv-name {
+    font-size       : 13.5px;
+    font-weight     : 700;
+    color           : #ffffff;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-tv-party {
+    font-size       : 11px;
+    color           : var(--tk-tv-sub, #9cc6c6);
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-tv-stamp {
+    display         : none;
+    align-items     : center;
+    justify-content : center;
+    background      : var(--tk-header-mid, #005757);
+    border          : 1px solid var(--tk-tooltip-border, #4aa3a3);
+    color           : #ffffff;
+    font-size       : 10.5px;
+    font-weight     : 700;
+    letter-spacing  : 0.4px;
+    padding         : 1px 6px;
+    border-radius   : 3px;
+    line-height     : 1.25;
+    animation       : tkStampPop 0.25s ease-out forwards;
+}
+
+.tk-tv-stamp.is-called {display: inline-flex}
+
+.tk-tv-track {
+    position        : relative;
+    height          : 18px;
+    background      : rgba(255, 255, 255, 0.08);
+    border-radius   : 3px;
+    overflow        : hidden;
+}
+
+.tk-tv-bar {
+    height          : 100%;
+    width           : 0%;
+    border-radius   : 3px;
+    transition      : width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tk-tv-stats {
+    display                 : flex;
+    flex-direction          : column;
+    align-items             : flex-end;
+    font-variant-numeric    : tabular-nums;
+    line-height             : 1.18;
+}
+
+.tk-tv-pct {
+    font-size   : 15px;
+    font-weight : 700;
+    color       : #ffffff;
+}
+
+.tk-tv-votes {
+    font-size   : 11px;
+    color       : var(--tk-tv-sub, #9cc6c6);
+}
+
+.tk-tv-counted-mobile {display: none}
+
+@keyframes tkTickerRoll {
+    0%      {transform: translateX(0)}
+    100%    {transform: translateX(-50%)}
+}
+
+.tk-tv-ticker-dup {display: none}
+
+.tk-tv-ticker {
+    display         : flex;
+    align-items     : center;
+    justify-content : space-between;
+    gap             : 10px;
+    padding         : 6px 14px;
+    background      : var(--tk-tv-ticker-bg, rgba(0, 14, 18, 0.72));
+    border-top      : 1px solid rgba(255, 255, 255, 0.1);
+    font-size       : 12px;
+    color           : var(--tk-tv-ticker-fg, #c6e6e6);
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-tv-ticker-track {
+    display         : flex;
+    align-items     : center;
+    justify-content : space-between;
+    gap             : 10px;
+    width           : 100%;
+}

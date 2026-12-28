@@ -1,0 +1,253 @@
+#overall_result_container, #state_result_container, #overall_result, #state_result, #state_info, #state_result_data_summary {
+    height              : auto !important;
+    min-height          : 0 !important;
+    margin              : 0 !important;
+    padding             : 0 4px !important;
+    background          : transparent !important;
+    background-color    : transparent !important;
+    border              : none !important;
+    box-shadow          : none !important;
+    color               : #ffffff !important;
+    text-shadow         : none !important;
+}
+
+#state_info                                                                                                                 {margin-top : 16px !important}
+#overall_result > h3, #overall_result_container > h3, #state_info > h3, #state_result_container > h3, #state_result > h3    {display    : none !important}
+
+#overall_result ul {
+    list-style  : none  !important;
+    padding     : 0     !important;
+    margin      : 0     !important;
+    text-align  : left  !important;
+}
+
+#overall_result li {
+    color       : #ffffff !important;
+    font-size   : 13.5px !important;
+    line-height : 1.24 !important;
+    margin      : 1px 0 !important;
+    padding     : 0 !important;
+}
+
+#state_info p.takafuji-keep, #state_result_data_summary p.takafuji-keep, #state_info h4                                 {display: none !important}
+#main_content_area:has(#map_container) #state_result, #main_content_area:has(#map_container) #state_result_data_summary {display: none !important}
+
+.takafuji-map-place-name {
+    color       : #ffffff !important;
+    font-weight : 700 !important;
+    font-size   : 16px !important;
+    margin      : 0 0 16px 0 !important;
+    text-align  : left !important;
+    text-shadow : none !important;
+}
+
+#state_info ul, #state_result_data_summary ul {
+    list-style  : none  !important;
+    padding     : 0     !important;
+    margin      : 0     !important;
+    text-align  : left  !important;
+}
+
+#state_info li, #state_result_data_summary li {
+    color       : var(--tk-ink-light-bright, #e4f5f5) !important;
+    font-size   : 13.5px !important;
+    line-height : 1.28 !important;
+    padding     : 0 !important;
+    margin      : 0 !important;
+}
+
+#state_info .tooltip, #state_result_data_summary .tooltip {
+    display         : inline !important;
+    background      : transparent !important;
+    border          : none !important;
+    color           : #ffffff !important;
+    font-weight     : 700 !important;
+    cursor          : default !important;
+    padding         : 0 !important;
+    text-decoration : none !important;
+}
+
+#state_info .tooltip .tooltiptext, #state_result_data_summary .tooltip .tooltiptext {display: none !important}
+
+#map_footer {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+    gap             : 10px          !important;
+    padding         : 4px 14px 0    !important;
+    margin          : 0             !important;
+}
+
+#results_container {
+    height      : auto !important;
+    padding     : 6px 20px 2px !important;
+    box-sizing  : border-box !important;
+    color       : #ffffff !important;
+}
+
+#results_container::after {
+    content : "";
+    display : table;
+    clear   : both;
+}
+
+#results_container > br, #overall_vote_statistics br {display: none !important}
+
+#results_container:has(#final_results_description) {display: block !important}
+
+#results_container img.person_image {display: none !important}
+
+#final_results_description {
+    min-width   : 0 !important;
+    color       : #ffffff !important;
+    font-size   : 14.5px !important;
+    line-height : 1.56 !important;
+    text-align  : justify !important;
+}
+
+#final_results_description h3 {
+    color           : #ffffff !important;
+    font-size       : 1.45em !important;
+    font-weight     : 700 !important;
+    line-height     : 1.2 !important;
+    text-align      : center !important;
+    margin          : 0 0 14px 0 !important;
+    padding         : 0 !important;
+    text-shadow     : none !important;
+}
+
+#final_results_description p {
+    color       : #ffffff !important;
+    margin      : 0 0 10px 0 !important;
+    text-align  : justify !important;
+}
+
+#final_results_description p:last-child {margin-bottom  : 8px       !important}
+#overall_vote_statistics                {margin-top     : 14px      !important}
+.person_image                           {object-fit     : contain   !important}
+
+.takafuji-end-nav {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+    gap             : 8px           !important;
+    margin          : 6px auto 2px  !important;
+    padding         : 0             !important;
+}
+
+.takafuji-end-nav button {margin: 0 !important}
+
+#map_footer.takafuji-end-nav {
+    gap     : 8px           !important;
+    padding : 6px 14px 2px  !important;
+    margin  : 0             !important;
+}
+
+table.takafuji-styled-table {
+    border-collapse : separate !important;
+    border-spacing  : 0 !important;
+    margin          : 8px auto 6px auto !important;
+    width           : auto !important;
+    min-width       : 0 !important;
+    max-width       : 92% !important;
+    background      : var(--tk-surface-bot, #f2f8f8) !important;
+    border          : 1.5px solid var(--tk-border, #5f9696) !important;
+    border-radius   : 6px !important;
+    overflow        : hidden !important;
+    box-shadow      : none !important;
+    color           : var(--tk-ink, #142828) !important;
+    text-shadow     : none !important;
+}
+
+table.takafuji-styled-table *, table.takafuji-styled-table th, table.takafuji-styled-table td, table.takafuji-styled-table span {text-shadow: none !important}
+
+table.takafuji-styled-table th {
+    background      : var(--tk-head-bot, #d2eaea) !important;
+    color           : var(--tk-ink-strong, #0b3a3a) !important;
+    border          : none !important;
+    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf) !important;
+    font-weight     : 600 !important;
+    font-size       : 13.5px !important;
+    padding         : 7px 16px !important;
+    text-align      : center !important;
+}
+
+table.takafuji-styled-table td {
+    background      : transparent !important;
+    color           : var(--tk-ink, #142828) !important;
+    border          : none !important;
+    border-bottom   : 1px solid var(--tk-border-row, #dceaea) !important;
+    font-size       : 13.5px !important;
+    padding         : 6px 16px !important;
+    text-align      : center !important;
+    vertical-align  : middle !important;
+}
+
+table.takafuji-styled-table td:first-child {
+    text-align      : left !important;
+    padding-left    : 10px !important;
+}
+
+table.takafuji-styled-table tr:nth-child(even)  td {background      : var(--tk-surface-alt, #f5fbfb) !important}
+table.takafuji-styled-table tr:last-child       td {border-bottom   : none !important}
+
+table.takafuji-styled-table .takafuji-table-swatch {
+    display         : inline-block                  !important;
+    width           : 12px                          !important;
+    height          : 12px                          !important;
+    min-width       : 12px                          !important;
+    min-height      : 12px                          !important;
+    padding         : 0                             !important;
+    margin          : 0 6px 0 0                     !important;
+    vertical-align  : middle                        !important;
+    border-radius   : 2px                           !important;
+    border          : 1px solid rgba(0, 0, 0, 0.25) !important;
+    box-sizing      : border-box                    !important;
+    line-height     : 12px                          !important;
+}
+
+#drop_down_area_state {
+    width       : 100%          !important;
+    margin      : 0             !important;
+    padding     : 0             !important;
+    box-sizing  : border-box    !important;
+}
+
+#sort_tab_area, #state_tab_area {
+    text-align  : center    !important;
+    margin      : 0         !important;
+    padding     : 0         !important;
+}
+
+#game_window:not(:has(#map_container)) #state_result_container,
+#game_window:not(:has(#map_container)) #state_result_data_summary,
+#game_window:not(:has(#map_container)) #state_result_data_details,
+#game_window:not(:has(#map_container)) :has(.takafuji-state-controls) {
+    width           : 100%          !important;
+    max-width       : 100%          !important;
+    float           : none          !important;
+    margin-left     : 0             !important;
+    margin-right    : 0             !important;
+    padding-left    : 0             !important;
+    padding-right   : 0             !important;
+    box-sizing      : border-box    !important;
+    text-align      : center        !important;
+}
+
+.takafuji-state-controls {
+    display         : flex              !important;
+    justify-content : center            !important;
+    align-items     : center            !important;
+    flex-wrap       : wrap              !important;
+    gap             : 8px               !important;
+    width           : 100%              !important;
+    float           : none              !important;
+    clear           : both              !important;
+    margin          : 2px auto 10px     !important;
+    padding         : 0                 !important;
+    box-sizing      : border-box        !important;
+}
+
+#game_window .takafuji-state-controls select, .takafuji-state-controls select {margin: 0 !important}

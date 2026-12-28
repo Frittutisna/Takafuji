@@ -1,0 +1,174 @@
+.mytooltip {
+    display         : inline;
+    border-bottom   : 1.5px solid currentColor;
+    color           : var(--tk-tooltip-link, #004d4d);
+    cursor          : help;
+    font-weight     : 600;
+}
+
+#results_container .mytooltip, #final_results_description .mytooltip {
+    color               : inherit       !important;
+    border-bottom-color : currentColor  !important;
+}
+
+#final_results_description h3 .mytooltip {font-weight: inherit}
+
+#takafuji_floating_tooltip {
+    position            : fixed;
+    z-index             : 999999;
+    max-width           : 320px;
+    background-color    : var(--tk-tooltip-bg, #122828);
+    color               : var(--tk-tooltip-fg, #f4fafa);
+    text-align          : justify;
+    font-family         : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    font-weight         : normal;
+    font-size           : 13px;
+    line-height         : 1.45;
+    border-radius       : 6px;
+    border              : 1.5px solid var(--tk-tooltip-border, #4aa3a3);
+    padding             : 9px 12px;
+    box-shadow          : none;
+    pointer-events      : none;
+    display             : none;
+}
+
+#takafuji_floating_tooltip.has-img {max-width: calc(100vw - 24px)}
+
+#takafuji_floating_tooltip .tk-tooltip-body {
+    display     : flex;
+    align-items : flex-start;
+    gap         : 10px;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-img {
+    display         : block;
+    flex            : 0 0 auto;
+    width           : auto;
+    max-width       : none;
+    object-fit      : contain;
+    border-radius   : 4px;
+    border          : 1px solid var(--tk-tooltip-border, #4aa3a3);
+    background      : rgba(255, 255, 255, 0.06);
+    box-sizing      : border-box;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-text {
+    display     : block;
+    flex        : 1 1 auto;
+    min-width   : 0;
+    text-align  : justify;
+}
+
+#takafuji_floating_tooltip.has-img .tk-tooltip-text {
+    flex        : 0 0 auto;
+    width       : 296px;
+    max-width   : calc(100vw - 48px);
+}
+
+.inner_window_question {
+    background      : var(--tk-surface-bot, #f2f8f8) !important;
+    border          : 1px solid var(--tk-card-border-alpha, rgba(0, 100, 100, 0.32)) !important;
+    border-radius   : 6px !important;
+    box-shadow      : none !important;
+    margin          : 16px 16px 0 16px !important;
+    padding         : 0 0 12px 0 !important;
+    color           : var(--tk-ink, #142828) !important;
+    height          : auto !important;
+    min-height      : 0 !important;
+    max-height      : none !important;
+    overflow        : visible !important;
+    box-sizing      : border-box !important;
+}
+
+.inner_window_question > .inner_inner_window {
+    height  : auto  !important;
+    margin  : 0     !important;
+    padding : 0     !important;
+}
+
+.inner_window_question h3 {
+    background      : var(--tk-head-bot, #d2eaea) !important;
+    border          : none !important;
+    border-bottom   : 1px solid var(--tk-border-soft, #a9cfcf) !important;
+    border-radius   : 5px 5px 0 0 !important;
+    color           : var(--tk-ink-strong, #0b3a3a) !important;
+    font-size       : 1.04em !important;
+    font-weight     : 600 !important;
+    line-height     : 1.44 !important;
+    margin          : 0 0 8px 0 !important;
+    padding         : 10px 16px !important;
+    box-sizing      : border-box !important;
+    text-align      : justify !important;
+    text-transform  : none !important;
+}
+
+#question_form {
+    margin  : 0         !important;
+    padding : 0 14px    !important;
+}
+
+#question_form br {display: none !important}
+
+#question_form form {
+    display                 : grid      !important;
+    grid-template-columns   : auto 1fr  !important;
+    align-items             : start     !important;
+    row-gap                 : 2px       !important;
+    max-width               : 100%      !important;
+    margin                  : 0         !important;
+    padding                 : 0         !important;
+    text-align              : left      !important;
+}
+
+#question_form input[type="radio"] {
+    grid-column     : 1 !important;
+    margin          : 6px 4px 0 2px !important;
+    cursor          : pointer !important;
+    accent-color    : var(--tk-base, #006464) !important;
+}
+
+#question_form input[type="radio"] + label {
+    grid-column     : 2 !important;
+    display         : block !important;
+    padding         : 5px 8px 5px 4px !important;
+    margin          : 0 !important;
+    font-size       : 14px !important;
+    font-weight     : 400 !important;
+    line-height     : 1.38 !important;
+    color           : var(--tk-ink, #142828) !important;
+    border-bottom   : none !important;
+    border-radius   : 4px !important;
+    cursor          : pointer !important;
+    transition      : background-color 0.14s ease !important;
+}
+
+#question_form input[type="radio"] + label:hover {
+    background-color    : var(--tk-hover-bg, #eef7f7) !important;
+    font-size           : 14px !important;
+    font-weight         : 400 !important;
+}
+
+#question_form input[type="radio"]:checked + label {
+    background-color    : var(--tk-checked-bg,  #dff0f0) !important;
+    color               : var(--tk-ink-checked, #062b2b) !important;
+    font-size           : 14px !important;
+    font-weight         : 400 !important;
+}
+
+#question_form .vs-inline {
+    background  : var(--tk-base, #006464) !important;
+    color       : #ffffff !important;
+    border      : 1px solid var(--tk-base, #006464) !important;
+    font-family : inherit !important;
+}
+
+.inner_window_question p:has(#answer_select_button), .inner_window_question p:last-of-type:has(button) {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    gap             : 10px          !important;
+    margin          : 10px auto 0   !important;
+    padding         : 0 14px        !important;
+}
+
+#answer_select_button, #view_electoral_map, #takafuji_tweet_btn {margin: 0 !important}

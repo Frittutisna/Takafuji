@@ -1,0 +1,452 @@
+@keyframes tkEqBar1 {
+    0%, 100%    {height: 4px}
+    50%         {height: 13px}
+}
+
+@keyframes tkEqBar2 {
+    0%, 100%    {height: 11px}
+    45%         {height: 4px}
+    80%         {height: 14px}
+}
+
+@keyframes tkEqBar3 {
+    0%, 100%    {height: 6px}
+    35%         {height: 12px}
+    70%         {height: 3px}
+}
+
+#takafuji_music_player {
+    width           : 100%;
+    box-sizing      : border-box;
+    margin          : 0 auto 0.35em;
+    background      : var(--tk-mp-bg-top, rgba(0, 44, 46, 0.96));
+    border          : 1px solid rgba(255, 255, 255, 0.24);
+    border-top      : 2px solid var(--tk-bright, #007777);
+    border-radius   : 6px;
+    box-shadow      : none;
+    color           : var(--tk-tv-text, #eef9f9);
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    overflow        : hidden;
+    user-select     : none;
+    outline         : none;
+}
+
+#takafuji_music_player.tk-mp-hidden {display: none !important}
+
+.tk-mp-top {
+    display         : flex;
+    align-items     : center;
+    justify-content : space-between;
+    gap             : 12px;
+    padding         : 8px 14px 7px;
+    background      : var(--tk-mp-top-2, rgba(0, 52, 54, 0.35));
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.tk-mp-meta {
+    display     : flex;
+    align-items : center;
+    gap         : 10px;
+    min-width   : 0;
+    flex        : 1 1 auto;
+}
+
+.tk-mp-badge {
+    display                 : inline-flex;
+    align-items             : center;
+    gap                     : 5px;
+    padding                 : 2px 5px;
+    border-radius           : 4px;
+    background              : var(--tk-mp-badge-bg, rgba(0, 20, 22, 0.55));
+    border                  : 1px solid var(--tk-mp-badge-border, rgba(110, 195, 195, 0.3));
+    font-size               : 11px;
+    font-weight             : 600;
+    color                   : var(--tk-mp-badge-fg, #a9dede);
+    font-variant-numeric    : tabular-nums;
+    flex                    : 0 0 auto;
+    letter-spacing          : 0.4px;
+}
+
+.tk-mp-eq {
+    display     : inline-flex;
+    align-items : flex-end;
+    gap         : 2px;
+    height      : 14px;
+    width       : 10px;
+}
+
+.tk-mp-eq span {
+    display         : block;
+    width           : 2px;
+    flex            : 0 0 2px;
+    height          : 4px;
+    border-radius   : 1px;
+    background      : var(--tk-mp-eq, #6fd3d3);
+    transition      : height 0.18s ease, opacity 0.18s ease;
+    opacity         : 0.55;
+}
+
+#takafuji_music_player.is-playing .tk-mp-eq span                    {opacity    : 1}
+#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(1)       {animation  : tkEqBar1 0.85s ease-in-out infinite}
+#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(2)       {animation  : tkEqBar2 0.72s ease-in-out infinite}
+#takafuji_music_player.is-playing .tk-mp-eq span:nth-child(3)       {animation  : tkEqBar3 0.94s ease-in-out infinite}
+
+@keyframes tkMpMarquee {
+    0%      {transform: translateX(0)}
+    100%    {transform: translateX(-50%)}
+}
+
+.tk-mp-track-text {
+    display         : flex;
+    flex-direction  : column;
+    justify-content : center;
+    min-width       : 0;
+    flex            : 1 1 auto;
+    line-height     : 1.22;
+    gap             : 1px;
+}
+
+.tk-mp-track-title {
+    font-size       : 14px;
+    font-weight     : 700;
+    color           : #ffffff;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-mp-track-title.is-overflow {text-overflow: clip}
+
+.tk-mp-track-title-inner {
+    display     : inline-flex;
+    white-space : nowrap;
+}
+
+.tk-mp-track-title-seg {
+    display     : inline-block;
+    white-space : nowrap;
+}
+
+.tk-mp-track-title-seg.is-dup                                   {display        : none}
+.tk-mp-track-title.is-overflow .tk-mp-track-title-seg           {padding-right  : 20px}
+.tk-mp-track-title.is-overflow .tk-mp-track-title-seg.is-dup    {display        : inline-block}
+.tk-mp-track-title.is-overflow .tk-mp-track-title-inner         {animation      : tkMpMarquee 7s linear infinite}
+
+.tk-mp-track-artist {
+    font-size       : 11px;
+    font-weight     : 400;
+    color           : var(--tk-mp-artist, #a6d4d4);
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-mp-modes {
+    display     : flex;
+    align-items : center;
+    gap         : 4px;
+    flex        : 0 0 auto;
+}
+
+#takafuji_music_player .tk-mp-playlist {
+    height              : 28px;
+    padding             : 0 22px 0 8px;
+    margin              : 0 2px 0 0;
+    border              : 1px solid var(--tk-mp-badge-border, rgba(110, 195, 195, 0.3));
+    border-radius       : 5px;
+    background-color    : var(--tk-mp-badge-bg, rgba(0, 20, 22, 0.55));
+    background-image    : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23cdeaea' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M2.5 4.5L6 8l3.5-3.5'/%3E%3C/svg%3E");
+    background-repeat   : no-repeat;
+    background-position : right 6px center;
+    background-size     : 10px 10px;
+    color               : var(--tk-mp-btn-fg, #cdeaea);
+    font-family         : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    font-size           : 11.5px;
+    font-weight         : 600;
+    line-height         : 26px;
+    cursor              : pointer;
+    outline             : none;
+    appearance          : none;
+    -webkit-appearance  : none;
+    box-sizing          : border-box;
+    transition          : background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+#takafuji_music_player .tk-mp-playlist:hover {
+    background-color    : rgba(255, 255, 255, 0.11);
+    border-color        : var(--tk-mp-btn-hover-border, rgba(140, 215, 215, 0.28));
+    color               : #ffffff;
+}
+
+#takafuji_music_player .tk-mp-playlist:focus-visible {
+    border-color    : var(--tk-mp-btn-focus-border, #7ee0e0);
+    box-shadow      : none;
+}
+
+#takafuji_music_player .tk-mp-playlist option {
+    background-color    : var(--tk-deepest, #002e2e);
+    color               : #ffffff;
+}
+
+.tk-mp-deck {
+    display     : flex;
+    align-items : center;
+    gap         : 14px;
+    padding     : 8px 14px 9px;
+}
+
+.tk-mp-transport {
+    display     : flex;
+    align-items : center;
+    gap         : 6px;
+    flex        : 0 0 auto;
+}
+
+.tk-mp-btn {
+    position        : relative;
+    display         : inline-flex;
+    align-items     : center;
+    justify-content : center;
+    width           : 28px;
+    height          : 28px;
+    padding         : 0;
+    margin          : 0;
+    border          : 1px solid transparent;
+    border-radius   : 5px;
+    background      : transparent;
+    color           : var(--tk-mp-btn-fg, #cdeaea);
+    cursor          : pointer;
+    transition      : background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease, transform 0.1s ease;
+    box-sizing      : border-box;
+    outline         : none;
+}
+
+.tk-mp-btn:hover {
+    background      : rgba(255, 255, 255, 0.11);
+    border-color    : var(--tk-mp-btn-hover-border, rgba(140, 215, 215, 0.28));
+    color           : #ffffff;
+}
+
+.tk-mp-btn:active {transform: none}
+
+.tk-mp-btn:focus-visible {
+    border-color    : var(--tk-mp-btn-focus-border, #7ee0e0);
+    box-shadow      : none;
+}
+
+.tk-mp-btn svg {
+    width           : 16px;
+    height          : 16px;
+    display         : block;
+    pointer-events  : none;
+}
+
+.tk-mp-btn.is-active {
+    background      : var(--tk-mp-btn-active-bg, rgba(0, 128, 128, 0.45));
+    border-color    : var(--tk-mp-btn-active-border, rgba(111, 211, 211, 0.55));
+    color           : #ffffff;
+}
+
+.tk-mp-btn.tk-mp-play {
+    width           : 34px;
+    height          : 34px;
+    border-radius   : 50%;
+    background      : var(--tk-mp-play-bot, #005b5b);
+    border          : 1.5px solid var(--tk-mp-play-border, rgba(152, 232, 232, 0.52));
+    color           : #ffffff;
+    box-shadow      : none;
+}
+
+.tk-mp-btn.tk-mp-play:hover {
+    background      : var(--tk-mp-play-hover-bot, #006a6a);
+    border-color    : var(--tk-mp-play-hover-border, rgba(190, 245, 245, 0.78));
+}
+
+.tk-mp-btn.tk-mp-play svg {
+    width   : 17px;
+    height  : 17px;
+}
+
+.tk-mp-scrub {
+    display     : flex;
+    align-items : center;
+    gap         : 9px;
+    flex        : 1 1 auto;
+    min-width   : 140px;
+}
+
+.tk-mp-time {
+    font-size               : 11px;
+    color                   : var(--tk-mp-time, #a4d1d1);
+    min-width               : 34px;
+    text-align              : center;
+    font-variant-numeric    : tabular-nums;
+    flex                    : 0 0 auto;
+}
+
+.tk-mp-bar-wrap {
+    position    : relative;
+    flex        : 1 1 auto;
+    height      : 20px;
+    display     : flex;
+    align-items : center;
+    cursor      : pointer;
+}
+
+.tk-mp-bar-track {
+    position        : absolute;
+    left            : 0;
+    right           : 0;
+    height          : 5px;
+    border-radius   : 99px;
+    background      : rgba(255, 255, 255, 0.14);
+    overflow        : hidden;
+    pointer-events  : none;
+}
+
+.tk-mp-bar-buf {
+    position            : absolute;
+    inset               : 0;
+    background          : var(--tk-mp-buf, rgba(154, 224, 224, 0.26));
+    transform-origin    : left center;
+    transform           : scaleX(0);
+    pointer-events      : none;
+}
+
+.tk-mp-bar-fill {
+    position            : absolute;
+    inset               : 0;
+    background          : var(--tk-mp-fill, #4dc8c8);
+    transform-origin    : left center;
+    transform           : scaleX(0);
+    pointer-events      : none;
+}
+
+.tk-mp-bar-thumb {
+    position        : absolute;
+    left            : 0;
+    width           : 12px;
+    height          : 12px;
+    margin-left     : -6px;
+    border-radius   : 50%;
+    background      : var(--tk-mp-thumb-bg, #eafafa);
+    border          : 2px solid var(--tk-base, #006464);
+    box-shadow      : none;
+    pointer-events  : none;
+    transform       : translate3d(0, 0, 0);
+    box-sizing      : border-box;
+    transition      : width 0.12s ease, height 0.12s ease, margin-left 0.12s ease;
+}
+
+.tk-mp-bar-wrap:hover .tk-mp-bar-thumb {
+    width       : 14px;
+    height      : 14px;
+    margin-left : -7px;
+}
+
+.tk-mp-seeker {
+    position    : absolute;
+    inset       : 0;
+    width       : 100%;
+    height      : 100%;
+    margin      : 0;
+    opacity     : 0;
+    cursor      : pointer;
+    z-index     : 2;
+}
+
+.tk-mp-vol {
+    display     : flex;
+    align-items : center;
+    gap         : 6px;
+    flex        : 0 0 auto;
+}
+
+.tk-mp-vol-wrap {
+    position    : relative;
+    width       : 76px;
+    height      : 18px;
+    display     : flex;
+    align-items : center;
+    cursor      : pointer;
+}
+
+.tk-mp-vol-track {
+    position        : absolute;
+    left            : 0;
+    right           : 0;
+    height          : 4px;
+    border-radius   : 99px;
+    background      : rgba(255, 255, 255, 0.18);
+    overflow        : hidden;
+    pointer-events  : none;
+}
+
+.tk-mp-vol-fill {
+    position            : absolute;
+    inset               : 0;
+    background          : var(--tk-mp-fill, #4dc8c8);
+    transform-origin    : left center;
+    transform           : scaleX(0.25);
+    pointer-events      : none;
+}
+
+.tk-mp-vol-thumb {
+    position        : absolute;
+    left            : 25%;
+    width           : 11px;
+    height          : 11px;
+    margin-left     : -5.5px;
+    border-radius   : 50%;
+    background      : var(--tk-mp-thumb-bg, #eafafa);
+    border          : 1.5px solid var(--tk-header-mid, #005757);
+    box-shadow      : none;
+    pointer-events  : none;
+    box-sizing      : border-box;
+}
+
+.tk-mp-vol-slider {
+    position    : absolute;
+    inset       : 0;
+    width       : 100%;
+    height      : 100%;
+    margin      : 0;
+    padding     : 0;
+    opacity     : 0;
+    cursor      : pointer;
+    z-index     : 2;
+}
+
+.tk-mp-vol-pct {
+    font-size               : 11px;
+    color                   : var(--tk-mp-time, #a4d1d1);
+    min-width               : 30px;
+    text-align              : right;
+    font-variant-numeric    : tabular-nums;
+}
+
+@media only screen and (max-width: 768px) {
+    .tk-mp-top {
+        padding : 7px 10px 6px;
+        gap     : 8px;
+    }
+
+    #takafuji_music_player .tk-mp-playlist {
+        font-size   : 11px;
+        padding     : 0 20px 0 6px;
+    }
+
+    .tk-mp-deck {
+        flex-wrap       : wrap;
+        gap             : 8px 10px;
+        padding         : 7px 10px 8px;
+        justify-content : space-between;
+    }
+
+    .tk-mp-scrub {
+        order   : -1;
+        flex    : 1 0 100%;
+    }
+
+    .tk-mp-vol-wrap {width: 64px}
+}

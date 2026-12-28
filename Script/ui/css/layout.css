@@ -1,0 +1,180 @@
+.takafuji-bottom-strip {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    gap             : 12px          !important;
+    margin          : 16px auto 0   !important;
+    padding         : 0 16px        !important;
+    width           : 100%          !important;
+    box-sizing      : border-box    !important;
+}
+
+img#candidate_pic, img#running_mate_pic {
+    border          : 2px solid var(--tk-base, #006464) !important;
+    border-radius   : 5px !important;
+    box-shadow      : none !important;
+    background      : #ffffff !important;
+    object-fit      : contain !important;
+    padding         : 0 !important;
+    width           : 170px !important;
+    height          : 170px !important;
+    box-sizing      : border-box !important;
+    flex            : 0 0 auto !important;
+}
+
+img#candidate_pic {
+    float   : left              !important;
+    margin  : 14px 0 0 150px    !important;
+}
+
+img#running_mate_pic {
+    float   : right             !important;
+    margin  : 14px 150px 0 0    !important;
+}
+
+.takafuji-bottom-strip img#candidate_pic,
+.takafuji-bottom-strip img#running_mate_pic {
+    float   : none  !important;
+    margin  : 0     !important;
+}
+
+.inner_window_sign_display {
+    background      : transparent           !important;
+    border          : none                  !important;
+    box-shadow      : none                  !important;
+    display         : flex                  !important;
+    flex-direction  : column                !important;
+    align-items     : center                !important;
+    justify-content : center                !important;
+    gap             : 0                     !important;
+    width           : auto                  !important;
+    height          : 170px                 !important;
+    min-height      : 170px                 !important;
+    margin          : 14px 326px 0 326px    !important;
+    padding         : 0                     !important;
+    flex            : 0 0 auto              !important;
+}
+
+.takafuji-bottom-strip .inner_window_sign_display {
+    margin  : 0 !important;
+    padding : 0 !important;
+}
+
+.inner_window_sign_display.tk-banner-hidden, #campaign_sign.tk-banner-hidden    {display: none !important}
+#progress_bar                                                                   {display: none !important}
+
+#campaign_sign {
+    background-position : center        !important;
+    background-size     : contain       !important;
+    background-repeat   : no-repeat     !important;
+    background-color    : transparent   !important;
+    border              : none          !important;
+    box-shadow          : none          !important;
+    height              : 170px         !important;
+    width               : auto          !important;
+    min-width           : 0             !important;
+    margin              : 0             !important;
+    padding             : 0             !important;
+    display             : flex          !important;
+    align-items         : center        !important;
+    justify-content     : center        !important;
+}
+
+#campaign_sign img.takafuji-banner-img {
+    display         : block !important;
+    height          : 170px !important;
+    width           : auto !important;
+    max-width       : 380px !important;
+    border          : 2px solid var(--tk-base, #006464) !important;
+    border-radius   : 5px !important;
+    box-shadow      : none !important;
+    box-sizing      : border-box !important;
+    margin          : 0 !important;
+    padding         : 0 !important;
+}
+
+#campaign_sign p {
+    color       : transparent   !important;
+    visibility  : hidden        !important;
+    margin      : 0             !important;
+    line-height : 0             !important;
+    font-size   : 0             !important;
+}
+
+.visit_text, #margin_switcher, #difficulty_mult, #overall_details_button, #recommended_reading_button   {display: none !important}
+#state_info p:not(.takafuji-keep), #state_result_data_summary p:not(.takafuji-keep)                     {display: none !important}
+
+#game_window h3, #game_window h4 {text-transform : none !important}
+
+#overall_result_container   button,
+#state_result_container     button,
+#overall_result             button,
+#state_result               button,
+#pvswitcher, #ev_est {display: none !important}
+
+#main_content_area {
+    height      : auto          !important;
+    margin      : 0             !important;
+    box-sizing  : border-box    !important;
+}
+
+#main_content_area:has(#map_container):not([style*="display: none"]) {
+    display     : flex          !important;
+    align-items : flex-start    !important;
+    gap         : 4px           !important;
+    padding     : 10px 12px 0   !important;
+    box-sizing  : border-box    !important;
+}
+
+#game_window:has(#map_container), #game_window:has(#results_container) {padding-bottom: 10px !important}
+
+#map_container {
+    background          : transparent   !important;
+    background-color    : transparent   !important;
+    border              : none          !important;
+    box-shadow          : none          !important;
+    float               : none          !important;
+    margin              : 0             !important;
+    height              : auto          !important;
+    min-height          : 0             !important;
+    flex                : 1 1 75%       !important;
+}
+
+#menu_container {
+    background          : transparent !important;
+    background-color    : transparent !important;
+    border              : none !important;
+    box-shadow          : none !important;
+    float               : none !important;
+    margin              : 0 !important;
+    display             : flex !important;
+    flex-direction      : column !important;
+    gap                 : 0 !important;
+    padding             : 4px 4px 4px 0 !important;
+    color               : #ffffff !important;
+    flex                : 0 0 22% !important;
+    width               : auto !important;
+    box-sizing      : border-box !important;
+}
+
+#game_window:has(#final_result_button) #menu_container, #main_content_area.takafuji-election-night #menu_container {display: none !important}
+
+#game_window:has(#final_result_button) #main_content_area:has(#map_container), #main_content_area.takafuji-election-night:has(#map_container) {
+    flex-direction  : column        !important;
+    align-items     : stretch       !important;
+    justify-content : flex-start    !important;
+    gap             : 4px           !important;
+    padding         : 12px 14px 4px !important;
+}
+
+#game_window:has(#final_result_button), #game_window:has(#main_content_area.takafuji-election-night)                            {padding-bottom : 6px   !important}
+#game_window:has(#final_result_button) #map_footer, #game_window:has(#main_content_area.takafuji-election-night) #map_footer    {display        : none  !important}
+
+#game_window:has(#final_result_button) #map_container, #main_content_area.takafuji-election-night #map_container {
+    margin      : 0         !important;
+    width       : 100%      !important;
+    max-width   : 100%      !important;
+    flex        : 0 0 auto  !important;
+}
+
+#map_footer:empty {display: none !important}
