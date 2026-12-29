@@ -15,7 +15,7 @@ Q02. [Survey] She refuses to let you leave without bringing up President Mouri a
 Oosawa's testimony pointed straight at the President, yet Mouri insists on riding out his term with his promised structural reforms still stalled.
 As Head Treasurer inside his administration, how do you frame Mouri's record?
 [ ] The Scandal damaged trust in this academy. I believe he should step down immediately
-(Her pen nearly tore through the paper. Your quote spread like wildfire, and hallway patrols stop making eye contact with your staff.)
+(Her pen nearly tore through the paper. Your quote spread like wildfire, and hallway patrols stopped making eye contact with your staff.)
 {Poll += 2, Gov -= 2, Poise += 1}
 [ ] While the allegations are deeply concerning, destabilizing the executive branch weeks before an election helps no one
 ("Boooooooooooooooooooooriiiiiiing," she said.)
@@ -50,7 +50,7 @@ Isara gathers her books and rushes off after bowing once.)
 {Gov += 1, Optics += 1}
 [ ] Note their identities for a future budget review, but stay out of sight 
 (You memorize their faces as Isara picks up her notebooks.
-"When's the last time they've won anything again?," you thought at the back of your mind)
+"When's the last time they've won anything again?" you thought at the back of your mind.)
 {FinAid += 3, Staff += 1, Poll -= 1}
 
 Q05. [Manifesto] Back in HQ, your advisory team gathers to finalize your election manifesto layout.
@@ -94,7 +94,7 @@ How do you address your classmates?
 ("Finally," the tennis captain mutters from the window seat.)
 {Clubs += 3, Poll += 1}
 [ ] Keep it brief: thank them for their support, point to my record, and urge them to vote
-(Ninety seconds on the dot. Even the miliseconds say "000."
+(Ninety seconds on the dot. Even the milliseconds say "000."
 Half the class looks genuinely relieved not to sit through a stump speech before first period.)
 {Poll += 2, Optics -= 1, Poise += 1}
 
@@ -177,7 +177,7 @@ You let him sit on the floor until the footsteps fade, staring at the ceiling lo
 "Don't do anything this stupid ever again," you said, before ushering him out as the footsteps fade.)
 {Yuuki += 1, Poise += 1}
 
-Q11-1. [Hazuki] With Yuuki disqualifed due to the late-night scandal,
+Q11-1. [Hazuki] With Yuuki disqualified due to the late-night scandal,
 the Runoff is now a two-way race between you and Moheiji.
 His exit also leaves his voters without a candidate,
 and Moheiji is already working them with his easy routine and generous promises.
@@ -211,7 +211,7 @@ Worse, you glance up at the hall clock to hit your mark to the exact second, and
 {Gov -= 1, Optics += 2, Poise -= 2, Poll -= 3}
 
 Q13. [Town Hall] Asahara from Dokkei256 steps up to the mic:
-"Over recent years, club allocations have stayed essentially flat, failing to keep pace with neither inflation nor the growing student body.
+"Over recent years, club allocations have stayed essentially flat, failing to keep pace with either inflation or the growing student body.
 Every year, active clubs submit formal requests to cover rising costs, and every year, your Treasury turns them down.
 How do you justify freezing funding for groups that are actively expanding?"
 [ ] Budget allocations aren't participation trophies. I expect clubs to demonstrate real results before asking for real money
@@ -280,7 +280,7 @@ Do you take the deal?
 She pours two glasses of water, sits back down, and starts talking about your mother, her birth, and the Shinonome name until the sun comes up.)
 {Hazuki += 5, Poise -= 1, Poll -= 1}
 [ ] Reject her ultimatum. I'm not gambling the Treasury's future on a personal vendetta
-("Do you really expect me to-," the line goes dead before you can finish the sentence.)
+("Do you really expect me to—" The line goes dead before you can finish the sentence.)
 {Hazuki -= 5, Optics += 2, Poll += 1}
 [ ] Counter offer: hear her out, but insist she get professional help for her drinking either way
 (Silence on the other end for ten full seconds.
@@ -320,7 +320,7 @@ What do you press him with?
 [ ] You promise to increase funding for student organizations, yet your campaign hasn't released its costings. Where, specifically, is that money coming from?
 (Silence, then a vague wave for "surplus reserves." You let the silence do the rest.)
 {Econ += 2, Optics += 2, Poise += 1, Poll += 2, YuukiPoll -= 2}
-[ ] With zero experience nor grasp of administrative law, isn't your candidacy an insult to this school?
+[ ] With zero experience or grasp of administrative law, isn't your candidacy an insult to this school?
 (Did you sleep wrong today? He talks about representing regular students, then the balcony practically blows the roof off.)
 {Optics += 3, Poise -= 2, Poll -= 3, YuukiPoll += 4}
 
@@ -350,7 +350,7 @@ Moheiji spreads his hands at the crowd like he just won a bet.)
 {Poise -= 2, Poll -= 4, MoheijiPoll += 3}
 [ ] Give the bare minimum: state that it was private, personal business with an acquaintance
 ("Personal business with an acquaintance. No Council matters were discussed."
-"You know I trust you on this, but you do look shifty when you said that.")
+"You know I trust you on this, but you do look shifty when you say that.")
 {Poise -= 1, Poll -= 1, Optics += 1}
 [ ] Come clean about the date and relationship with Yuuki
 ("I was in Ginji-cho on a private date with Oojima-kun. We had foreign pastries and Kopiko."
@@ -463,7 +463,7 @@ Half the hall boos Moheiji before he even steps up.)
 Yuuki still doesn't make it back before the moderator calls Clause 14-B.)
 {Gov += 1, Optics -= 1, Poise += 2, Poll += 3, YuukiPoll -= 100}
 [Yuuki < 3] Follow the lot order to the letter
-(You stay in your seat as the Clause 14-B inches on him.
+(You stay in your seat as Clause 14-B inches on him.
 As you step up, the whispers in the front rows sound pointed.)
 {Gov += 2, Optics += 3, Poll -= 3, YuukiPoll -= 100}
 
