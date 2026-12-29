@@ -1,43 +1,40 @@
 Q01. [Survey] You're walking through the halls when an Asougi reporter corners you.
 She shoves a clipboard in your face, demanding to know if, or when, you'll announce your run for Student Council President.
 [ ] I'm running. The Treasury's record speaks for itself, and I intend to bring that discipline to the Presidency
-(ASOUGI EXTRA: "TREASURER DECLARES EARLY; RIVALS LEFT FLAT-FOOTED."
-Ami prints two copies before lunch: one for the filing cabinet, one for the bulletin board.)
+(Asougi: "Shinonome Satsuki calls on 'courageous conservatives' to rise up as she announces Presidential run."
+Ami buys two copies before lunch: one for the filing cabinet, and one for the bulletin board.)
 {Poll += 2, Poise += 1, Econ += 1, Optics += 1}
 [ ] We're currently finishing the mid-year budget audit. Any official announcements will come in due time
-(She sighs, scribbles "non-committal" in the margin, and moves on to the next question.)
+(She sighs, scribbles "boring" in the margin, then moves on to the next question.)
 {Optics += 1, Poise += 1}
 [ ] Speculating on the election right now is premature and a distraction from my duties. Please excuse me
-(She sidesteps to block you, then writes "coy" in capital letters.)
+(She blocks you anyway as she writes "COY" in her notes.)
 {Poll -= 1, Optics += 2, Gov += 1}
 
 Q02. [Survey] She refuses to let you leave without bringing up President Mouri and the Oosawa Scandal.
 Oosawa's testimony pointed straight at the President, yet Mouri insists on riding out his term with his promised structural reforms still stalled.
 As Head Treasurer inside his administration, how do you frame Mouri's record?
 [ ] The Scandal damaged trust in this academy. I believe he should step down immediately
-(Her pen nearly tears the paper.
-By third period, half the school has read the quote, and Security's hallway patrol stops making eye contact with your staff.)
+(Her pen nearly tore through the paper. Your quote spread like wildfire, and hallway patrols stop making eye contact with your staff.)
 {Poll += 2, Gov -= 2, Poise += 1}
 [ ] While the allegations are deeply concerning, destabilizing the executive branch weeks before an election helps no one
-(Her face sours.
-She wanted blood, but you gave her a bylaw.)
+("Boooooooooooooooooooooriiiiiiing," she said.)
 {Optics += 1, Gov += 1}
 [ ] I'd rather focus on systemic solutions than personal drama; strong institutions outlast individual missteps
-(She rolls her eyes hard enough to hurt as you pivot back to Q2 surplus figures.
-Security appreciates the cover, but reform voters do not.)
+(She rolls her eyes hard enough to hurt as you pivot back to Q2 surplus figures. Mouri's camp appreciated the cover, at least.)
 {Poll -= 1, Optics += 2, Gov += 2}
 
 Q03. [Survey] Last question: What do you have to say for Moheiji and the crowded field of Independents?
 [ ] General Affairs relies on backroom favors and crowd-pleasing promises. This campus can't run on charm and shaky math
-(She practically beams as she writes it down.
-General Affairs will have a snappy comeback printed by afternoon, naturally.)
+(She practically beams as she writes it down. Expect a clapback from them anytime now.)
 {Poll += 1, MoheijiPoll -= 2, Gov -= 1, Econ += 1}
 [ ] I respect the enthusiasm, but Independents lack the experience needed to run a school of 6,000 students
-("Untested amateurs," the evening column quotes, underlined in red.
-Accurate, if a little harsh for the Arts and Hobbies Wing.)
+("You cannot take a risk for the Presidency on character, on inexperience.
+Theirs do not add up and don't meet the demands of this high office that I'm honored to hold," you elaborated further.
+Fair point, but don't say it out loud.)
 {Poll -= 1, Gov += 2, Optics += 3, YuukiPoll -= 1}
 [ ] I welcome an open debate on fiscal reality and proven track records
-("You had a clean shot at Tatsumi and you passed," Ami mutters, tapping her pen against the desk.)
+("You had a clean shot at him and you whiffed," Ami mutters, tapping her pen against the desk.)
 {Poll -= 1, Staff -= 1, Optics += 1, Poise += 1}
 
 Q04. [Isara] Heading back to HQ, you hear raised voices near the lockers.
@@ -49,56 +46,55 @@ The girl introduces herself as Aomi Isara, bows once, and hurries down the stair
 {FinAid -= 1, Poise += 1, Gov += 1}
 [ ] Call Security and request a patrol to clear the hallway
 (They hear you reading off the hallway number and scatter before Security can respond.
-Isara bows from three paces away and gathers her books.)
+Isara gathers her books and rushes off after bowing once.)
 {Gov += 1, Optics += 1}
 [ ] Note their identities for a future budget review, but stay out of sight 
 (You memorize their faces as Isara picks up her notebooks.
-Ami calls it disciplined, but sophomores in the stairwell call it heartless.)
+"When's the last time they've won anything again?," you thought at the back of your mind)
 {FinAid += 3, Staff += 1, Poll -= 1}
 
 Q05. [Manifesto] Back in HQ, your advisory team gathers to finalize your election manifesto layout.
 Your flagship proposals are all in the white paper, but whichever plank sits on the front cover defines how the campus reads your campaign.
 Which plank goes there?
 [ ] Club Reform Plan
-(Ami signs off immediately.
-Half the Arts and Hobbies Wing is already panicking before the ink dries.)
+(Ami signs it off immediately. Half the Arts and Hobbies Wing is already panicking before the ink dries.)
 {Clubs += 4, Econ += 2, Staff += 3, Poll -= 1}
 [ ] Fiscal Modernization
-(Boring enough to keep the peace, sharp enough to pass an audit.)
+(This offends no one. It's also as exciting as watching paint dry, though.)
 {Econ += 2, Gov += 2, Optics += 2, Staff += 2, Poll += 1}
 [ ] FinAid Grant Conversion
-(The room goes dead silent before Ami finally nods.
-Even two of your juniors look like they'd rather be transferred to Records.)
+(Your staff exchange awkward looks before Ami finally nods.
+Two of your juniors look like they'd rather be transferred to Records.)
 {FinAid += 5, Econ += 3, Staff -= 1, Poll -= 3}
 
 Q06. [Manifesto] With the manifesto locked in, Ami raises a tactical question: timing.
 Publishing early dominates the news cycle, but it also gives rival camps and panicked fringe clubs like Veritas or the CRC time to organize a counter-push.
 When do you release it?
 [ ] Immediately. A front-runner leads from the front; let them react on our terms
-(Your staff pulls an all-nighter.
+(An emergency order of Frenzy MAX and a sleepless night later, your manifesto is out and running.
 The next morning, the CRC wakes up to a disbandment threat on line three.
 Nobody in HQ is smiling, including the printer.)
 {Poll += 2, Staff -= 3, Clubs += 1, Poise += 1}
 [ ] Hold it until Primary Day to maximize impact and leave rivals no time to counter
-(Ami locks the master copy in the safe.
-The rumor mill fills the silence in the meantime.)
+(Ami locks the master copy in the safe. Asougi's rumor mill fills the silence in the meantime.)
 {Staff += 3, Poll -= 1, Optics += 1}
 [ ] Leak key details strategically through Asougi to gauge reaction before the formal release
-(Asougi prints the "exclusive" before dawn.
-A few sharp-eyed seniors recognize your formatting immediately, which is half the point.)
+("Now, let's be clear. This is not abolition, this is not disbandment.
+This is not a path to austerity. It's not a permanent fix.
+This is a temporary measure that lets us focus our resources wisely.")
 {Poll += 2, Gov += 2, Optics += 1}
 
 Q07. [Primary] Election talk is everywhere in your class, but most peers have only seen your campaign through official Treasury notices.
 During morning homeroom, your teacher pauses and gives you the floor.
 How do you address your classmates?
 [ ] Deliver a structured breakdown of our economic model, outlining how fiscal discipline safeguards long-term future
-(By Slide 17/33, the back row is asleep and the class rep is taking notes.)
+(Slide 17/33 is what kills your last classmate, except for Asahara, that is.)
 {Gov += 1, Econ += 1, Optics += 2, Poise += 1}
 [ ] Frame the Club Reform Plan as a fair measure to ensure active, hard-working students aren't subsidizing unproductive groups
 ("Finally," the tennis captain mutters from the window seat.)
 {Clubs += 3, Poll += 1}
 [ ] Keep it brief: thank them for their support, point to my record, and urge them to vote
-(Ninety seconds, zero slogans.
+(Ninety seconds on the dot. Even the miliseconds say "000."
 Half the class looks genuinely relieved not to sit through a stump speech before first period.)
 {Poll += 2, Optics -= 1, Poise += 1}
 
@@ -112,12 +108,12 @@ How do you respond?
 The evening paper prints the quote verbatim.)
 {Optics += 2, Gov += 1, Poise += 1, Poll += 1}
 [ ] My platform is built on fairness and accountability. Students who contribute to Takafuji have nothing to fear from a transparent Treasury
-(Clean pivot.
-Hidaka tries to bait a follow-up, gets a policy number instead, and gives up.)
+(This is a clean pivot.
+Hidaka tries to bait a follow-up, gets a policy number instead, then gives up.)
 {Clubs += 1, Econ += 2, Poise += 1, Poll += 1}
 [ ] I think Asougi would do better to report actual policy instead of personality checks. Good day
-(ASOUGI EVENING COLUMN: "ICE QUEEN WALKS OUT ON SIMPLE QUESTION."
-"Good," Ami says, reading it over your shoulder. "Let them whine.")
+(Asougi: "ICE QUEEN WALKS OUT ON SIMPLE QUESTION."
+"Good," Ami says, reading it back to you. "Let them whine," she continues, ripping it in half.)
 {Poll -= 3, Optics += 2, Staff += 2}
 
 Q09. [Primary] After a Frenzy MAX-fueled all-nighter, your design team brings over the Primary pamphlet draft.
@@ -127,10 +123,10 @@ Your volunteers are beaming with pride.
 How do you handle it?
 [ ] Approve it as-is. If an eye-catching visual gets more students to actually read the policy text, it serves its purpose
 (The print run vanishes off the tables before third period.
-Half the Men's Dormitory is folding the cover in their notebooks; whether they read page two is another matter.)
+Half the Men's Dormitory is slipping their copy in their notebooks, but whether they read page two is another matter.)
 {Staff += 5, Optics -= 3, Poll += 2}
 [ ] Swap it for a standard portrait. We're running a Presidential campaign, not marketing a Visual Novel
-(The design lead looks like you just shot her dog, then quietly swaps in the ID photo.)
+(The design lead looks like you just shot her dog, then quietly swaps in your ID photo.)
 {Staff -= 2, Optics += 2, Poise += 1}
 [ ] Scrap it. The manifesto should rely strictly on its merits
 (Two hundred copies of twelve-point tables sit untouched on the hallway stand by 5PM.
@@ -142,21 +138,21 @@ Just as you wait in the speech queue, your phone buzzes: Hazuki curtly texts tha
 Worse, you spot her across the venue standing near the CRC booth.
 With your turn coming up, what do you do?
 [ ] Pull Hazuki aside for a face-to-face
-50%: (She crosses her arms, gives you three clipped answers, and leaves.
-You make your slot with forty seconds left.)
+50%: (She crosses her arms, gives you three clipped answers, then leaves.
+You make your slot with just six seconds left.)
 {Hazuki -= 3, Poise -= 1}
 25%: (The argument turns south right beside the CRC booth.
-Neither of you notices the Asougi photographer ten feet away until the flash goes off.)
+Worse, neither of you noticed the Asougi photographer ten feet away until the flash went off.)
 {Hazuki -= 4, Poll -= 3, Poise -= 2}
-25%: (You pull her to the back hallway and neither of you gives an inch.
+25%: (You gesture her to the corridors. Neither of you gives an inch.
 By the time you're done with her, the queue is already over.)
 {Hazuki -= 4, Poll -= 6, Poise -= 3}
 [ ] Ignore her and focus on the speech
-[Poise >= 2]: (You pocket your phone, step up to the mic, and hit every line on schedule.
+[Poise >= 2]: (You pocket your phone, step up to the mic, and hit every line as planned.
 Hazuki is gone from the CRC booth by the time you come back.)
 {Hazuki -= 1, Optics += 2, Staff += 2, Gov += 2, Poise += 2, Poll += 2}
 [Poise < 2]: (Midway through paragraph two, your eyes drift to the CRC seats.
-You catch sight of Hazuki, lose your place for a split second, and have to restart the sentence.)
+You catch sight of Hazuki, lose your bearings for a split second, and have to restart the sentence.)
 {Hazuki -= 1, Optics -= 1, Staff -= 1, Poise -= 2, Poll -= 1}
 [ ] Send her a brief reply
 ("Understood. We'll talk again later."
@@ -177,36 +173,37 @@ By morning, Yuuki's P45 is on the Election Committee desk, and Hazuki walks past
 You let him sit on the floor until the footsteps fade, staring at the ceiling long after he leaves.)
 {Yuuki += 5, Hazuki += 1, Optics -= 1}
 [ ] Get only the bare minimum explanation needed, then send him out ASAP
-(Two minutes behind the wardrobe, one terse warning at the stairwell, and the hallway is quiet again.)
+("I was just out to get some fresh air when I saw her scrambling like a zombie."
+"Don't do anything this stupid ever again," you said, before ushering him out as the footsteps fade.)
 {Yuuki += 1, Poise += 1}
 
-Q11-1. [Hazuki] With Yuuki withdrawing after the late-night scandal,
+Q11-1. [Hazuki] With Yuuki disqualifed due to the late-night scandal,
 the Runoff is now a two-way race between you and Moheiji.
-The exit also leaves his voters without a candidate,
+His exit also leaves his voters without a candidate,
 and Moheiji is already working them with his easy routine and generous promises.
 How do you address the restless bloc?
 [ ] Offer an olive branch and reframe the Club Reform Plan around transparent audits that protect active clubs
 (You lay out the exact threshold criteria on the projector.
-Ami grumbles about softening the plank, but at least half the moderate club captains stop glaring at you.)
+Ami grumbles about softening the plank, but at least half the moderate club captains stop giving you death stares.)
 {Clubs -= 2, Optics -= 1, Staff -= 1, Poll += 2}
 [ ] Challenge Tatsumi's pitch directly, warning that the generous promises don't add up on paper
 (You spend ten minutes taking Tatsumi's budget math apart line by line.
 He'll still win the jokes, but he won't win the IMO anytime soon.)
 {Econ += 2, Gov += 1, MoheijiPoll -= 2, Poise += 1}
 [ ] Double down on fiscal discipline and make it clear that stability requires hard choices
-(Zero concessions.
-The displaced Independents file out before Q&A, straight to Moheiji's camp.)
+(Dokkei256: "Post-Disqualification Yuuki Voters: Moheiji 53%, Satsuki 12%")
 {Clubs += 2, Econ += 2, Gov += 2, Poll -= 1, MoheijiPoll += 2}
 
 Q12. [Town Hall] The stage is set for the Town Hall.
 Having drawn the first lot backstage, the moderator hands you the floor for your opening statement.
 How do you open?
 [ ] Fiscal discipline isn't ideology, it's survival. My record proves structure and accountability deliver real results
-(Dry, exact, and three seconds under the buzzer.
-Nobody cheers, and nobody argues with the numbers either.)
+("I want the students watching at home to think about this.
+That's what not having a human soul does.
+The memorized 25-second speech that is exactly what Ami gave her," Moheiji said.)
 {Econ += 2, Optics += 2, Poise += 1, Poll += 1}
 [ ] My platform is about protecting student life so active, productive organizations get the resources they deserve
-(Sports captains nod in the front row, but the hobby clubs in the balcony are already gesturing for the exits.)
+(It's a clean split: sports captains nod in the front row, but the hobby clubs in the balcony are already gesturing for the exits.)
 {Clubs += 1, Optics -= 1, Poll += 0}
 [ ] Takafuji Academy stands at a crossroads between modernization and outdated machine politics
 (Lecturing the hall about machine politics while wearing the Head Treasurer's pin goes about as well as expected.
@@ -218,12 +215,10 @@ Q13. [Town Hall] Asahara from Dokkei256 steps up to the mic:
 Every year, active clubs submit formal requests to cover rising costs, and every year, your Treasury turns them down.
 How do you justify freezing funding for groups that are actively expanding?"
 [ ] Budget allocations aren't participation trophies. I expect clubs to demonstrate real results before asking for real money
-(Faculty auditors nod from the wings, but half the club officers in the middle rows groan out loud.)
+("Tight rhyming," your advisor gestures from the background.)
 {Clubs += 3, Econ += 2, Optics += 2, Poll -= 1}
 [ ] Our current model is bloated. My Club Reform Plan will free up wasted funds and redirect them to high-performing groups
-(The balcony boos.
-The athletic rows clap.
-Standard Treasury math.)
+(The balcony boos. The athletes clap. Standard Treasury math.)
 {Clubs += 2, Econ += 1, Poll += 1}
 [ ] Under my administration, the Treasury will explore performance-based grant programs so growing clubs can apply for supplemental funding
 ("Explore" is doing a lot of work in that sentence, and Asahara knows it.)
@@ -231,35 +226,31 @@ Standard Treasury math.)
 
 Q14. [Town Hall] The Town Hall takes a sharp turn to the absurd.
 Kirsche from KitsuNews steps up to the mic, grinning smugly:
-"Ach, spare us the technocrat spin! Between the Oosawa cover-up and the Big Three's cozy little cartel,
+"ACH, spare us the technocrat spin! Between the Oosawa cover-up and the Big Three's cozy little cartel,
 real students are rightfully demanding President Mouri's long-form birth certificate.
 What do you have to say on the matter?"
 [ ] Next question
-(You don't even look up from your notes.
-Kirsche's grin dies on the spot.)
+(You don't even look up from your notes. Kirsche's grin dies on the spot.)
 {Optics += 2, Poise += 2, Poll += 1}
 [ ] President Mouri's record should be judged on his stalled reforms, not his birth registry
-(Clean deflection, straight into Mouri's ribs.
-Kirsche is left holding an empty mic.)
+(Clean deflection, straight into Mouri's ribs. Kirsche is left holding an empty mic.)
 {Gov -= 1, Optics += 1, Poise += 2, Poll += 2}
 [ ] I suggest you start with your own journalistic standards
-(Deadpan delivery, and the whole auditorium laughs at Kirsche's expense.
+(The whole auditorium laughs at Kirsche's expense.
 KitsuNews will be petty about this, but it was completely worth it.)
 {Optics -= 2, Poise += 1, Poll += 1}
 
 Q15. [Town Hall] Hidaka steps up to the mic, steering the debate to the campus' sharpest social flashpoint: economic inequality and the FinAid program.
 How do you answer critics who say that your Grant Conversion plan would turn a vital safety net into a debt trap?
 [ ] Unchecked welfare is an unsustainable leak; structured loans instill accountability and keep the program solvent
-(A low hiss runs through the FinAid section.
-Even two of your own precinct captains look down at their shoes.)
+(A low hiss runs through the FinAid section. Even two of your own precinct captains look down at their shoes.)
 {FinAid += 4, Econ += 2, Optics += 2, Poll -= 3}
 [ ] My model expands access: recycling low-interest repayments lets us fund twice as many students as current grants allow
 (Repackaging austerity as expansion catches Hidaka off guard.
 They flip through their notes for a rebuttal that isn't there.)
 {FinAid += 1, Econ += 2, Poise += 2, Poll += 2}
 [ ] I'm open to high-achievement waivers and income-contingent repayment caps so no student is ever burdened beyond their means
-(The middle rows visibly relax.
-Backstage, Ami's pen snaps in half against her pad.)
+(The middle rows visibly relax. Somehow, you can hear Ami's pen snap in half.)
 {FinAid -= 2, Optics -= 2, Staff -= 1, Poll += 2}
 
 Q16. [Runoff] Ami sent a FinAid worker to claim the prime campaign spot outside the Metro Station before lunch.
@@ -271,11 +262,12 @@ How do you handle this mess?
 Your field captains dock the kid's shift pay anyway, and word reaches the FinAid Office before dinner.)
 {Gov += 2, Optics += 2, FinAid += 3, Poise += 1}
 [ ] Step in to mediate and offer to share the space
-(You split the plaza down the middle and keep the kid's name off any disciplinary sheet.
-Back at HQ, Ami fixes her slipping glasses back up and mutters that coddling violators makes you look soft.)
+(You split the plaza down the middle and keep the kid's name off the sheets.
+Back at HQ, Ami fixes her slipping glasses back up and mutters about you "getting doughy.")
 {FinAid -= 3, Optics -= 2, Poll += 2}
 [ ] Order the team to stand down and relocate
-(No disciplinary report, no scene, and no Metro Station traffic at lunch.)
+(You hustle your team somewhere else.
+They forgot to bring the speaker with them.)
 {FinAid -= 1, Optics -= 1, Poll -= 1, Staff += 1}
 
 Q17. [Runoff] "Satsuki... Satsuki... Com'ere."
@@ -288,7 +280,7 @@ Do you take the deal?
 She pours two glasses of water, sits back down, and starts talking about your mother, her birth, and the Shinonome name until the sun comes up.)
 {Hazuki += 5, Poise -= 1, Poll -= 1}
 [ ] Reject her ultimatum. I'm not gambling the Treasury's future on a personal vendetta
-("The election belongs to the student bo-," the line goes dead before you can finish the sentence.)
+("Do you really expect me to-," the line goes dead before you can finish the sentence.)
 {Hazuki -= 5, Optics += 2, Poll += 1}
 [ ] Counter offer: hear her out, but insist she get professional help for her drinking either way
 (Silence on the other end for ten full seconds.
@@ -298,8 +290,13 @@ She pours two glasses of water, sits back down, and starts talking about your mo
 Q18. [Debate, Q11-[23]] The Main Hall is buzzing as the moderator turns to you for your opening cross-examination in the Runoff Debate.
 Who will you target with your first attack?
 [ ] Moheiji
+("Good. Let's rip that mask off.")
+{Staff += 1}
 [ ] Yuuki
+("I'd rather not give him relevance, but it's your call")
+{Staff -= 1}
 [ ] Both
+("Just make sure to keep it tight.")
 
 Q18-1. [Debate] You turn your focus to Moheiji.
 What do you press him with?
@@ -308,7 +305,7 @@ What do you press him with?
 {Econ += 2, Poise += 2, Poll += 2, MoheijiPoll -= 3}
 [ ] Isn't your plan to expand club budgets subsidized by leaning on unpaid student labor?
 (Moheiji grins behind his mask and calls it "community spirit."
-Half the hall buys it, but the FinAid row does not.)
+You can tell even he thinks he whiffed.)
 {FinAid -= 1, MoheijiPoll -= 1}
 [ ] Do you care to explain why General Affairs treats election bylaws like suggestions?
 (Moheiji tilts his head, chuckles, and asks how your Metro Station shift worked out yesterday.
@@ -321,12 +318,10 @@ What do you press him with?
 (He stammers through half a defense of club culture with the front rows exchanging amused looks.)
 {Clubs += 2, Optics += 2, Poll += 2, YuukiPoll -= 2}
 [ ] You promise to increase funding for student organizations, yet your campaign hasn't released its costings. Where, specifically, is that money coming from?
-(Silence, then a vague wave for "surplus reserves."
-You let the silence do the rest.)
+(Silence, then a vague wave for "surplus reserves." You let the silence do the rest.)
 {Econ += 2, Optics += 2, Poise += 1, Poll += 2, YuukiPoll -= 2}
 [ ] With zero experience nor grasp of administrative law, isn't your candidacy an insult to this school?
-(Overplayed.
-He answers about representing regular students, and the balcony practically blows the roof off.)
+(Did you sleep wrong today? He talks about representing regular students, then the balcony practically blows the roof off.)
 {Optics += 3, Poise -= 2, Poll -= 3, YuukiPoll += 4}
 
 Q18-3. [Debate, Q11-[23]] You gesture toward both of them.
@@ -338,8 +333,7 @@ How do you press them together?
 (The timer cuts you off halfway through connecting the two, leaving the comparison muddled.)
 {FinAid -= 1, Poise -= 1}
 [ ] Neither of you is prepared to run a school of 6,000 students. I'd rather we stop wasting time and get back to serious policy
-(The moderator kills your mic mid-sentence and cites debate decorum.
-Ami covers her eyes in the front row.)
+(The moderator kills your mic mid-sentence and cites debate decorum. Ami covers her eyes in the front row.)
 {Optics += 2, Poise -= 3, Poll -= 5}
 
 Q18-1-A. [Debate, Q18-1 or Q18-3] Moheiji adjusts his mask with a chuckle.
@@ -349,20 +343,18 @@ My ears aren't the best, but I heard two rival candidates were spotted having a 
 Whispers ripple across the Main Hall at the cheeky insinuation of backroom electioneering with Yuuki.
 How do you respond?
 [ ] Reject the questioning, declare that private whereabouts have no place in a policy debate, and ask the moderator to intervene
-[Poise >= 4]: (You stare him down until the moderator taps the gavel and tells him to stick to policy.
-Moheiji shrugs and backs off.)
+[Poise >= 4]: (You stare him down until the moderator taps the gavel and tells him to stick to policy. Moheiji shrugs and backs off.)
 {Poise += 2, Optics += 2, Poll += 2, MoheijiPoll -= 2}
 [Poise < 4]: (The moderator hesitates, noting that off-campus meetings touch on transparency.
 Moheiji spreads his hands at the crowd like he just won a bet.)
 {Poise -= 2, Poll -= 4, MoheijiPoll += 3}
 [ ] Give the bare minimum: state that it was private, personal business with an acquaintance
 ("Personal business with an acquaintance. No Council matters were discussed."
-Technically airtight, but politically suspicious.)
+"You know I trust you on this, but you do look shifty when you said that.")
 {Poise -= 1, Poll -= 1, Optics += 1}
 [ ] Come clean about the date and relationship with Yuuki
 ("I was in Ginji-cho on a private date with Oojima-kun. We had foreign pastries and Kopiko."
-Gasps, then a roar from the balcony that drowns out Moheiji completely.
-Ami lost consciousness for seven seconds.)
+Gasps, then a roar from the balcony that drowns out Moheiji completely. Ami lost consciousness for seven seconds.)
 {Yuuki += 3, Optics -= 4, Poll += 4, MoheijiPoll -= 4, Staff -= 4}
 
 Q19. [Debate] The Debate wraps up, and Asougi sets up cameras in the Annex Hall for the spin room.
@@ -376,15 +368,14 @@ As the Head Treasurer and front-runner, how do you deploy your surrogates?
 The broadsheet column next morning is dull, thorough, and mildly favorable.)
 {FinAid -= 1, Optics += 1, Poll += 1}
 [ ] Skip the spin room
-(You usher your staff out the side exit, leaving the Annex Hall entirely to Moheiji and Yuuki.
+(You usher your staff out the side exit.
 By morning, the papers have written your post-mortem.)
 {Poise -= 2, Poll -= 4, Staff -= 2}
 [ ] Face the press pool myself
-[Poise >= 4]: (Half the Asougi reporters freeze when the Head Treasurer actually walks up to their mics.
+[Poise >= 4]: (Cameras quickly swivel as the Head Treasurer walks up to their mics.
 You take six straight questions on the Club Reform Plan and leave them with nothing to twist.)
 {Poise += 2, Optics -= 1, Poll += 3}
 [Poise < 4]: (You step straight and face the scrum without a buffer.
-Asougi reporters crowd in with rapid-fire questions.
 You lose your cool for one question, and that six-second clip runs all morning.)
 {Poise -= 2, Optics += 2, Poll -= 4}
 
@@ -392,12 +383,12 @@ Q18-1-A-3. [Debate] Your candid confession neutralized Moheiji's trap, but it sp
 Audio of a heated argument with Ami has leaked to Asougi; her shouting that dating Yuuki will alienate your traditionalist and male base.
 With "Queen of Heart-break" set for Asougi's front page tomorrow morning, how do you respond?
 [ ] Dismiss her immediately and release a statement on personal integrity
-(You slide a P45 onto Ami's desk before midnight, pull her office key, and issue two sentences to the press.
-Half your staff looks shell-shocked, but the rest of campus eats it up.)
+(You slide a P45 onto Ami's desk before midnight, pull her office key, then issue two sentences to the press.
+Expect a lot of traffic on the Treasury website tonight.)
 {Staff -= 2, Poise += 2, Optics -= 2, Poll += 2}
 [ ] Reframe the story and pitch the relationship as proof of reaching across the aisle
 ("If I can share coffee with Oojima-kun, I can govern across factions."
-Corny enough to work on moderates.)
+Corny, but it works on moderates.)
 {Optics -= 1, Poll += 1}
 [ ] Issue a brief reminder that personal life changes neither the math nor the Club Reform Plan
 (Trying to pivot back to budget tables in the middle of a leaked screaming match makes you look blind.)
@@ -408,15 +399,14 @@ Asougi runs a front-page bombshell claiming Yuuki blackmailed you into the relat
 It's pure fabrication, leaked directly by Ami in retaliation.
 With paranoia tearing your remaining team from within, how do you handle the revolt?
 [ ] Clean house immediately and purge every staffer tied to Ami
-(Seven desks are empty by lunch.
-The leaks stop dead, and HQ feels half-abandoned.)
+(Seven desks are empty by lunch. The leaks stop, but HQ feels like Pompeii.)
 {Staff -= 4, Gov += 2, Optics += 2, Poll -= 1}
 [ ] Hold a joint press conference to debunk the claim and expose the leak
 (Side by side with Yuuki, you hand reporters the timestamped copy of Ami's P45.
 By evening, the story is about dirty Treasury insiders, not your dating life.)
 {Yuuki += 3, Poise += 2, Optics -= 2, Poll += 3, Staff += 2}
 [ ] Take full responsibility for the chaos, apologize to the student body, and withdraw from the race
-(One minute and forty-seven seconds at the Annex Hall mic, zero excuses.
+(Dokkei256: "Satsuki exits race as 2010 reshapes."
 You hand your P45 to the Election Committee and leave the Runoff to Moheiji and Yuuki.)
 {Poll -= 100, Poise += 2, Ending: SX}
 
@@ -427,8 +417,7 @@ Mifuyu files the CRC's damage inventory at your office in spotless handwriting, 
 Rumors swirl around a half-burned warning note found near the debris, but Security remains tight-lipped on the matter.
 How does your campaign react?
 [ ] Condemn the attack and ask Security to step up their protection
-(Clean, official, and out before the morning bell.
-Even Asougi has to admit you didn't try to score cheap points off a bombing.)
+(As expected from a professional. Even Asougi has to admit you didn't try to score cheap points off a bombing.)
 {Gov += 2, Optics += 2, Poise += 2, Poll += 2}
 [ ] Quietly offer the club a spare room
 (No press release; you just slide a spare room key across the desk.
@@ -450,8 +439,8 @@ How do you handle this?
 It calms some nerves over vendor contracts, at least.)
 {Econ -= 2, Poll -= 1, YuukiPoll += 1}
 [ ] Maintain the status quo and defend existing supplier contracts
-(Supply lines stay untouched.
-Asougi's column accuses you of protecting cozy contracts anyway.)
+(Takos fans can eat their lunch in peace for now,
+though Asougi's column accuses you of protecting cozy contracts.)
 {Econ += 2, Gov += 2, Poll -= 1}
 [ ] Open an immediate audit of Takos' past ledgers
 (Auditing the school's favorite store forty-eight hours before polls open goes over like a fire drill during Suneung.)
@@ -466,7 +455,7 @@ With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, h
 You take the podium early so Yuuki has a window to get back.)
 {Yuuki += 3, Optics -= 2, Poise += 2, Poll += 3}
 [Fail]: (Moheiji puts on his best aw-shucks routine and tells the Election Committee that rules are rules.
-Without unanimous consent, the moderator denies the swap and disqualifies Yuuki under Clause 14-B.
+Without unanimous consent, the moderator begrudgingly denies the swap and disqualifies Yuuki under Clause 14-B.
 Half the hall boos Moheiji before he even steps up.)
 {Yuuki += 1, Optics -= 1, Poll += 2, MoheijiPoll -= 2, YuukiPoll -= 100}
 [ ] Invoke Clause 14-A to request a brief procedural recess
@@ -474,8 +463,8 @@ Half the hall boos Moheiji before he even steps up.)
 Yuuki still doesn't make it back before the moderator calls Clause 14-B.)
 {Gov += 1, Optics -= 1, Poise += 2, Poll += 3, YuukiPoll -= 100}
 [Yuuki < 3] Follow the lot order to the letter
-(You stay in your seat as the clock runs down to Clause 14-B.
-Procedurally spotless, but the whispering in the front rows says the rest.)
+(You stay in your seat as the Clause 14-B inches on him.
+As you step up, the whispers in the front rows sound pointed.)
 {Gov += 2, Optics += 3, Poll -= 3, YuukiPoll -= 100}
 
 Q23. [Crisis] The moderator hands you the mic, and the hall falls silent.
@@ -487,8 +476,8 @@ How do you approach your Final Presidential Address?
 For once, the applause starts in the middle rows before the Treasury section even stands up.)
 {Econ += 2, FinAid -= 1, Optics -= 1, Poise += 2, Poll += 4}
 [ ] Double down on austerity. Hard sacrifices are necessary for long-term survival
-(Zero concessions, eleven minutes of pure arithmetic.
-Faculty advisors nod approvingly as half the freshmen check their watches.)
+(You brought back the 33-slide PowerPoint.
+Faculty advisors nod approvingly as half the freshmen scroll through Twitter.)
 {Clubs += 3, Econ += 3, Optics += 3, Poll -= 3}
 [ ] Pivot to a personal address, speaking candidly about growth, family, and hope for a united campus
 (You set your note cards face-down on the podium and talk about the school you actually grew up in.
