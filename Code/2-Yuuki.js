@@ -9274,7 +9274,7 @@ tooltipList = [
     },
     {
         "searchString": "Isara",
-        "explanationText": "Aomi Isara is a first-year FinAid student who secretly works part-time at a fast food joint in Ginji-cho on top of her campus shifts to support her mother and two younger brothers, Nii and Chii. Bullies single her out for her FinAid badge, and she hates being treated like a charity case. On a good day, she can turn cheap pantry scraps into homemade snacks for her brothers.",
+        "explanationText": "Aomi Isara is a first-year FinAid student who secretly works part-time at a fast food joint in Ginji-cho on top of her campus shifts to support her mother and two younger brothers, Nii and Chii. Bullies single her out for her FinAid badge, yet she hates being treated like a charity case. On a good day, she can turn cheap pantry scraps into homemade snacks for her brothers.",
         "imageUrl": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Isara.webp"
     },
     {
@@ -13927,7 +13927,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You two had fun perusing through Melonbook, far away from any campaign poster. Isara lights up swapping 100-yen cooking tricks and stories about her little brothers, Nii and Chii."
+                        "feedback": "You two had fun perusing through Melonbooks, far away from any campaign poster. Isara lights up swapping 100-yen cooking tricks and stories about her little brothers, Nii and Chii."
                     }
                 ]
             }

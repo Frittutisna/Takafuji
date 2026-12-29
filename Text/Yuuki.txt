@@ -807,7 +807,7 @@ As you two walk back under the sunset, she finally confesses something to you...
 (Q30-1): (You and Isara spend all day knocking on doors and eating crow across campus.
 Half your crew is still grumpy about the HR mess, but by sunset most of them show back up at HQ anyway.)
 {CRC += 25}
-Else: (You two had fun perusing through Melonbook, far away from any campaign poster.
+Else: (You two had fun perusing through Melonbooks, far away from any campaign poster.
 Isara lights up swapping 100-yen cooking tricks and stories about her little brothers, Nii and Chii.)
 {CRC += 1, FinAid -= 1}
 
