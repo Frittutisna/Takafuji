@@ -1,4 +1,4 @@
-import json, os
+import json, os, sys
 
 from .campus_map import build_usmap_shapes
 
@@ -37,8 +37,9 @@ from .parsers import (
     sync_code1_credits_tooltip,
 )
 
-from .theme import build_theme_from_hex
-from .ui    import SHARED_UI_JS
+from .swap_validator    import validate_all_swaps
+from .theme             import build_theme_from_hex
+from .ui                import SHARED_UI_JS
 
 def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tracks, social_media, cyoa_js):
     player_pk                                           = 1001 if mode == "yuuki" else 1002
@@ -123,6 +124,17 @@ def main():
     _, y_bank       = parse_script          (os.path.join(TEXT_DIR, "Yuuki.txt"))
     _, s_bank       = parse_script          (os.path.join(TEXT_DIR, "Satsuki.txt"))
 
+    checked_swaps, stale_swaps = validate_all_swaps(endings, y_bank, s_bank)
+
+    if stale_swaps:
+        print(f"[!] Found {len(stale_swaps)} stale swap(s) out of {checked_swaps} checked. Aborting build (Code/1.js and Code/2-*.js were not modified):", file = sys.stderr)
+
+        for idx, item in enumerate(stale_swaps, 1):
+            print(f"{idx}. {item['file']}:{item['line']} [{item['target']}]",   file = sys.stderr)
+            print(f"Missing text: {item['needle']!r}",                          file = sys.stderr)
+
+        sys.exit(1)
+
     sync_code1_achievements     (os.path.join(SCRIPT_DIR, "1.js"), achievements)
     sync_code1_credits_tooltip  (os.path.join(SCRIPT_DIR, "1.js"), glossary)
 
@@ -134,6 +146,7 @@ def main():
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Two Independents:"
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt_two_ind"],   "Q18BD two_ind still has Two Independents:"
 
+    print(f"Verified {checked_swaps} swaps with no stale")
     print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings, {len(music_tracks)} music tracks, {len(social_media)} tweets, and {len(achievements)} achievements")
     print(f"Yuuki   : {len(y_bank)} questions, Code/2-Yuuki.js")
     print(f"Satsuki : {len(s_bank)} questions, Code/2-Satsuki.js")
