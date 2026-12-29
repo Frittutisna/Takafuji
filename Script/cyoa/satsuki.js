@@ -481,14 +481,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     );
 
     if (qid === "Q19") {
-        if (!sLeading)  promptText = promptText.replace("As the Head Treasurer and front-runner,",                                                      "As Head Treasurer,");
-        if (yuukiOut)   promptText = promptText.replace("Moheiji's affable PR representatives and Yuuki's clubmates are already working the reporters", "Moheiji's affable PR representatives are already working the reporters");
+        if (!sLeading)  promptText = promptText.replace("As the Head Treasurer and front-runner,",                                      "As Head Treasurer,");
+        if (yuukiOut)   promptText = promptText.replace("Moheiji's PR people and Yuuki's clubmates are already working the reporters",  "Moheiji's PR people are already working the reporters");
     }
 
-    if (qid === "Q20" && yuukiOut) promptText = promptText.replace("sweeps scorched flyers out of their room", "sweeps scorched papers out of their room");
-
-    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots to a brewing scandal implicating Chisato's father.", "pivots to Yuuki's push to repeal the mandate and a brewing scandal implicating Chisato's father.");
-    else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a new rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this?";
+    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots to a new scandal implicating Chisato's father.", "pivots to Yuuki's push to repeal the mandate and a new scandal implicating Chisato's father.");
+    else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi pivots to a new rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, they're looking to you for a clear stance on campus vendors.";
 
     if (qid === "Q23") {
         const yuukiWithdrawn = takafujiState.Yuuki <= -50;

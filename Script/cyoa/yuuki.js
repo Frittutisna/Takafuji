@@ -922,8 +922,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q39E" && F["Q37E-2"]) promptText = promptText.replace("Because you're under Moheiji's wing,", "Because Moheiji still thinks you're playing along with his endorsement deal,");
 
     if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"]) promptText = promptText.replace(
-        "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. Thousands of stunned eyes turn to you. Your uniform is rumpled and your breath is ragged, but you stride straight up to the mic.",
-        "After slipping past General Affairs' lobby stall with seconds to spare, you stride out onto the stage just before the moderator can close the program. Thousands of eyes turn to you as you catch your breath and step up to the mic."
+        "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. The whole auditorium turns around in shock. Your uniform is rumpled and you're barely catching your breath as you make your way up the podium.",
+        "After slipping past General Affairs' lobby stall with seconds to spare, you walk out onto the stage just before the moderator can close the program. The whole auditorium turns to you as you catch your breath and step up to the mic."
     );
 
     if (qid === "Q40E" && F["Q37E-3"]) promptText = promptText.replace(

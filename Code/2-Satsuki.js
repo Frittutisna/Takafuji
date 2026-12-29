@@ -3357,7 +3357,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1015,
         "fields": {
             "priority": 14,
-            "description": "Hidaka steps up to the mic, steering the debate to the campus' sharpest social flashpoint: economic inequality and the FinAid program. How do you answer critics who say that your Grant Conversion plan would turn a vital safety net into a debt trap?",
+            "description": "Hidaka steps up to the mic and steers the debate straight to FinAid and campus inequality. How do you answer critics who say that your Grant Conversion plan would turn a vital safety net into a debt trap?",
             "likelihood": 1.0
         }
     },
@@ -3402,7 +3402,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1020,
         "fields": {
             "priority": 19,
-            "description": "The Debate wraps up, and Asougi sets up cameras in the Annex Hall for the spin room. Moheiji's affable PR representatives and Yuuki's clubmates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, how do you deploy your surrogates?",
+            "description": "The Debate wraps up, and Asougi sets up cameras in the Annex Hall for the spin room. Moheiji's PR people and Yuuki's clubmates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, how do you deploy your surrogates?",
             "likelihood": 1.0
         }
     },
@@ -3411,7 +3411,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1021,
         "fields": {
             "priority": 20,
-            "description": "Returning from a grueling day of policy briefs, news breaks that the CRC's clubroom was targeted in a violent, late-night attack. A live firework explosive was detonated inside, leaving singed debris, damaged property, and a thoroughly rattled club in its wake. Mifuyu files the CRC's damage inventory at your office in spotless handwriting, and Oboro sweeps scorched flyers out of their room. Rumors swirl around a half-burned warning note found near the debris, but Security remains tight-lipped on the matter. How does your campaign react?",
+            "description": "You're just getting back from a long day of policy briefs when news breaks that the CRC's clubroom was hit in a late-night attack. Someone set off a firework explosive inside, charring the walls and rattling the whole club. Rumors swirl around a half-burned warning note found near the debris, but Security remains tight-lipped on the matter. How does your campaign react?",
             "likelihood": 1.0
         }
     },
@@ -3420,7 +3420,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father. Smear flyers allege a personal vendetta aimed at uprooting Takos, panicking regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this?",
+            "description": "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi pivots to a new scandal implicating Chisato's father. Smear flyers allege a personal vendetta to run Takos off campus, panicking regular students who rely on the store daily. As Head Treasurer, students are looking to you for a clear stance on campus vendors.",
             "likelihood": 1.0
         }
     },
@@ -3713,7 +3713,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10019,
         "fields": {
             "question": 1007,
-            "description": "Deliver a structured breakdown of our economic model, outlining how fiscal discipline safeguards long-term future",
+            "description": "Deliver a structured breakdown of our economic model, outlining how fiscal discipline safeguards the academy's future",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -3974,7 +3974,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10034,
         "fields": {
             "question": 1012,
-            "description": "Fiscal discipline isn't ideology, it's survival. My record proves structure and accountability deliver real results",
+            "description": "Fiscal discipline isn't optional, it's how you keep a school of 6,000 running. My record proves structure and accountability work",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4004,7 +4004,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10036,
         "fields": {
             "question": 1012,
-            "description": "Takafuji Academy stands at a crossroads between modernization and outdated machine politics",
+            "description": "Takafuji Academy has to choose between modernizing the Council or sticking with outdated machine politics",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -4578,7 +4578,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10073,
         "fields": {
             "question": 1024,
-            "description": "Pivot to a personal address, speaking candidly about growth, family, and hope for a united campus",
+            "description": "Pivot to a personal address, talking candidly about my family and why I care about this school",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -8180,7 +8180,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Deliver a structured breakdown of our economic model, outlining how fiscal discipline safeguards long-term future",
+                "text": "Deliver a structured breakdown of our economic model, outlining how fiscal discipline safeguards the academy's future",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8834,7 +8834,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Fiscal discipline isn't ideology, it's survival. My record proves structure and accountability deliver real results",
+                "text": "Fiscal discipline isn't optional, it's how you keep a school of 6,000 running. My record proves structure and accountability work",
                 "outcomes": [
                     {
                         "cond": "",
@@ -8895,7 +8895,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Takafuji Academy stands at a crossroads between modernization and outdated machine politics",
+                "text": "Takafuji Academy has to choose between modernizing the Council or sticking with outdated machine politics",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9224,7 +9224,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Hidaka steps up to the mic, steering the debate to the campus' sharpest social flashpoint: economic inequality and the FinAid program. How do you answer critics who say that your Grant Conversion plan would turn a vital safety net into a debt trap?"
+        "prompt": "Hidaka steps up to the mic and steers the debate straight to FinAid and campus inequality. How do you answer critics who say that your Grant Conversion plan would turn a vital safety net into a debt trap?"
     },
     "Q16": {
         "id": "Q16",
@@ -9886,7 +9886,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Moheiji adjusts his mask with a chuckle. \"Now, now, Head Treasurer, budgets are great and all, but let's talk about something folks actually care about. Just out of friendly curiosity, where were you yesterday from 7PM to 9PM, and who were you with? My ears aren't the best, but I heard two rival candidates were spotted having a cozy chat in Ginji-cho.\" Whispers ripple across the Main Hall at the cheeky insinuation of backroom electioneering with Yuuki. How do you respond?"
+        "prompt": "Moheiji adjusts his mask with a chuckle. \"Now, now, Head Treasurer, budgets are great and all, but let's talk about something folks actually care about. Just out of friendly curiosity, where were you yesterday from 7PM to 9PM, and who were you with? My ears aren't the best, but I heard two rival candidates were spotted having a cozy chat in Ginji-cho.\" Murmurs spread across the Main Hall at the cheeky insinuation of backroom electioneering. How do you respond?"
     },
     "Q19": {
         "id": "Q19",
@@ -10036,7 +10036,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The Debate wraps up, and Asougi sets up cameras in the Annex Hall for the spin room. Moheiji's affable PR representatives and Yuuki's clubmates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, how do you deploy your surrogates?"
+        "prompt": "The Debate wraps up, and Asougi sets up cameras in the Annex Hall for the spin room. Moheiji's PR people and Yuuki's clubmates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, how do you deploy your surrogates?"
     },
     "Q18-1-A-3": {
         "id": "Q18-1-A-3",
@@ -10132,7 +10132,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your candid confession neutralized Moheiji's trap, but it sparked a firestorm backstage. Audio of a heated argument with Ami has leaked to Asougi; her shouting that dating Yuuki will alienate your traditionalist and male base. With \"Queen of Heart-break\" set for Asougi's front page tomorrow morning, how do you respond?"
+        "prompt": "Your candid confession neutralized Moheiji's trap, but backstage is in chaos. Audio of a heated argument with Ami has leaked to Asougi; her shouting that dating Yuuki will alienate your traditionalist and male base. With \"Queen of Heart-break\" set for Asougi's front page tomorrow morning, how do you respond?"
     },
     "Q18-1-A-3-1": {
         "id": "Q18-1-A-3-1",
@@ -10238,7 +10238,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The fallout from your relationship continues. Asougi runs a front-page bombshell claiming Yuuki blackmailed you into the relationship and coerced your confession on stage. It's pure fabrication, leaked directly by Ami in retaliation. With paranoia tearing your remaining team from within, how do you handle the revolt?"
+        "prompt": "The fallout from your relationship continues. Asougi runs a front-page bombshell claiming Yuuki blackmailed you into the relationship and coerced your confession on stage. It's pure fabrication, leaked directly by Ami in retaliation. With your remaining staff pointing fingers at each other, how do you handle the revolt?"
     },
     "Q20": {
         "id": "Q20",
@@ -10339,7 +10339,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Returning from a grueling day of policy briefs, news breaks that the CRC's clubroom was targeted in a violent, late-night attack. A live firework explosive was detonated inside, leaving singed debris, damaged property, and a thoroughly rattled club in its wake. Mifuyu files the CRC's damage inventory at your office in spotless handwriting, and Oboro sweeps scorched flyers out of their room. Rumors swirl around a half-burned warning note found near the debris, but Security remains tight-lipped on the matter. How does your campaign react?"
+        "prompt": "You're just getting back from a long day of policy briefs when news breaks that the CRC's clubroom was hit in a late-night attack. Someone set off a firework explosive inside, charring the walls and rattling the whole club. Rumors swirl around a half-burned warning note found near the debris, but Security remains tight-lipped on the matter. How does your campaign react?"
     },
     "Q21": {
         "id": "Q21",
@@ -10435,7 +10435,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a brewing scandal implicating Chisato's father. Smear flyers allege a personal vendetta aimed at uprooting Takos, panicking regular students who rely on the store daily. As Head Treasurer, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this?"
+        "prompt": "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi pivots to a new scandal implicating Chisato's father. Smear flyers allege a personal vendetta to run Takos off campus, panicking regular students who rely on the store daily. As Head Treasurer, students are looking to you for a clear stance on campus vendors."
     },
     "Q22": {
         "id": "Q22",
@@ -10657,7 +10657,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Pivot to a personal address, speaking candidly about growth, family, and hope for a united campus",
+                "text": "Pivot to a personal address, talking candidly about my family and why I care about this school",
                 "outcomes": [
                     {
                         "cond": "",
@@ -23414,14 +23414,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     );
 
     if (qid === "Q19") {
-        if (!sLeading)  promptText = promptText.replace("As the Head Treasurer and front-runner,",                                                      "As Head Treasurer,");
-        if (yuukiOut)   promptText = promptText.replace("Moheiji's affable PR representatives and Yuuki's clubmates are already working the reporters", "Moheiji's affable PR representatives are already working the reporters");
+        if (!sLeading)  promptText = promptText.replace("As the Head Treasurer and front-runner,",                                      "As Head Treasurer,");
+        if (yuukiOut)   promptText = promptText.replace("Moheiji's PR people and Yuuki's clubmates are already working the reporters",  "Moheiji's PR people are already working the reporters");
     }
 
-    if (qid === "Q20" && yuukiOut) promptText = promptText.replace("sweeps scorched flyers out of their room", "sweeps scorched papers out of their room");
-
-    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots to a brewing scandal implicating Chisato's father.", "pivots to Yuuki's push to repeal the mandate and a brewing scandal implicating Chisato's father.");
-    else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a new rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this?";
+    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots to a new scandal implicating Chisato's father.", "pivots to Yuuki's push to repeal the mandate and a new scandal implicating Chisato's father.");
+    else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi pivots to a new rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, they're looking to you for a clear stance on campus vendors.";
 
     if (qid === "Q23") {
         const yuukiWithdrawn = takafujiState.Yuuki <= -50;

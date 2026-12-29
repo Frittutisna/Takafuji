@@ -3240,7 +3240,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1002,
         "fields": {
             "priority": 1,
-            "description": "The Oosawa Scandal has cast a long shadow over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists on riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?",
+            "description": "The Oosawa Scandal has been hanging over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists on riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?",
             "likelihood": 1.0
         }
     },
@@ -3276,7 +3276,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1006,
         "fields": {
             "priority": 5,
-            "description": "With Moheiji rejected and Satsuki practically signing your club's disbandment notice, the room falls silent for a moment. Suddenly, Chisato and Hazuki pitch a wild alternative: Instead of hunting through a sea of hopeless Independents, why don't you run for Student Council President yourself? Paper ballots are quickly distributed across the table for the CRC internal primary. Who gets your vote?",
+            "description": "With Moheiji rejected and Satsuki practically signing your club's disbandment notice, the room falls silent for a moment. Suddenly, Chisato and Hazuki pitch a wild alternative: Instead of picking through a pile of hopeless Independents, why don't you run for Student Council President yourself? Paper ballots are quickly distributed across the table for the CRC internal primary. Who gets your vote?",
             "likelihood": 1.0
         }
     },
@@ -3294,7 +3294,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1008,
         "fields": {
             "priority": 7,
-            "description": "President Mouri steps in with a business-like proposition. Non-chan gives him a brief, guarded nod, \"Yakkun,\" and for a split second Mouri's usual composure softens. \"Good to see you too, Nozomi,\" Non-chan steps back to watch. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing power to Treasury or General Affairs, Mouri wants to back your campaign from behind the scenes. His department can supply logistics, permits, and strategy; a huge leg up for a rookie ticket. Do you accept?",
+            "description": "President Mouri steps in with a business-like proposition. Non-chan gives him a brief, guarded nod. \"Yakkun.\" For a split second Mouri's usual composure softens. \"Good to see you too, Nozomi,\" he says, before Non-chan steps back to watch. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing power to Treasury or General Affairs, Mouri wants to back your campaign from behind the scenes. His department can supply logistics, permits, and strategy; a huge leg up for a rookie ticket. Do you accept?",
             "likelihood": 1.0
         }
     },
@@ -3555,7 +3555,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1037,
         "fields": {
             "priority": 36,
-            "description": "The Debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy advisors and Moheiji's affable PR representatives are already working the reporters, so how do you coordinate your own surrogates?",
+            "description": "The Debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy aides and Moheiji's PR people are already working the reporters, so how do you coordinate your own surrogates?",
             "likelihood": 1.0
         }
     },
@@ -3573,7 +3573,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1039,
         "fields": {
             "priority": 38,
-            "description": "The final flyers have been stamped, campaign materials are locked up, and the campus quad is finally still. Inside the CRC room, you gather around the desk for a potluck dinner. Everyone chips in with their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team on the eve of Election Day?",
+            "description": "Inside the CRC room, you gather around the desk for a potluck dinner on Election Eve. Everyone chips in with their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team on the eve of Election Day?",
             "likelihood": 1.0
         }
     },
@@ -3582,7 +3582,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1040,
         "fields": {
             "priority": 39,
-            "description": "As the clock strikes midnight, an emergency notice arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. Citing Clause 12-C, they allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. Clear your books by 6AM, or your campaign will be over. How do you survive this?",
+            "description": "Right at midnight, an emergency notice arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. Citing Clause 12-C, they allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. Clear your books by 6AM, or your campaign will be over. How do you survive this?",
             "likelihood": 1.0
         }
     }
@@ -4820,7 +4820,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10080,
         "fields": {
             "question": 1028,
-            "description": "The biggest problem facing Takafuji Academy isn't a shortage of funds. It's institutional complacency",
+            "description": "Takafuji Academy doesn't have a funding shortage. It has a Council that stopped listening",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -5000,7 +5000,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10091,
         "fields": {
             "question": 1031,
-            "description": "The answer isn't loan traps nor unpaid shifts: repeal the mandatory labor requirement and issue standard grants instead",
+            "description": "The answer isn't loan traps or unpaid shifts: repeal the mandatory labor requirement and issue standard grants instead",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": []
         }
@@ -5059,7 +5059,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10095,
         "fields": {
             "question": 1032,
-            "description": "Meet with Reiji, Ariake, and the other volunteer leaders privately to reaffirm our shared vision",
+            "description": "Meet with Reiji, Ariake, and the other volunteer leaders privately to make sure everyone's still on the same page",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -9455,7 +9455,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The Oosawa Scandal has cast a long shadow over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists on riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?"
+        "prompt": "The Oosawa Scandal has been hanging over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists on riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?"
     },
     "Q03": {
         "id": "Q03",
@@ -9837,7 +9837,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "With Moheiji rejected and Satsuki practically signing your club's disbandment notice, the room falls silent for a moment. Suddenly, Chisato and Hazuki pitch a wild alternative: Instead of hunting through a sea of hopeless Independents, why don't you run for Student Council President yourself? Paper ballots are quickly distributed across the table for the CRC internal primary. Who gets your vote?"
+        "prompt": "With Moheiji rejected and Satsuki practically signing your club's disbandment notice, the room falls silent for a moment. Suddenly, Chisato and Hazuki pitch a wild alternative: Instead of picking through a pile of hopeless Independents, why don't you run for Student Council President yourself? Paper ballots are quickly distributed across the table for the CRC internal primary. Who gets your vote?"
     },
     "Q07": {
         "id": "Q07",
@@ -10049,7 +10049,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "President Mouri steps in with a business-like proposition. Non-chan gives him a brief, guarded nod, \"Yakkun,\" and for a split second Mouri's usual composure softens. \"Good to see you too, Nozomi,\" Non-chan steps back to watch. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing power to Treasury or General Affairs, Mouri wants to back your campaign from behind the scenes. His department can supply logistics, permits, and strategy; a huge leg up for a rookie ticket. Do you accept?"
+        "prompt": "President Mouri steps in with a business-like proposition. Non-chan gives him a brief, guarded nod. \"Yakkun.\" For a split second Mouri's usual composure softens. \"Good to see you too, Nozomi,\" he says, before Non-chan steps back to watch. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing power to Treasury or General Affairs, Mouri wants to back your campaign from behind the scenes. His department can supply logistics, permits, and strategy; a huge leg up for a rookie ticket. Do you accept?"
     },
     "Q09A": {
         "id": "Q09A",
@@ -11150,7 +11150,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Mouri's office wires 70,000 yen for your campaign ledger, no questions asked, no repayment required. While other Independents scrape by on bake sales and pocket money, you're suddenly flush. Still, Mifuyu warns that untraceable Security cash is a double-edged sword: spend too flashily, and Asougi's auditors will come sniffing. How do you allocate this?"
+        "prompt": "Mouri's office wires 70,000 yen for your campaign ledger: no questions asked, no repayment required. While other Independents scrape by on bake sales and pocket money, you're suddenly flush. Still, Mifuyu warns that untraceable Security cash is risky: spend too flashily, and Asougi will come sniffing. How do you allocate this?"
     },
     "Q14BCD": {
         "id": "Q14BCD",
@@ -11711,7 +11711,7 @@ const takafujiBank = {
             }
         ],
         "prompt": "Against all odds, you made the Runoff alongside the Big Three! Better yet, you're the only Independent left standing, since Shirakawa Ayame narrowly missed the 10% cut. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. Before the celebration can truly begin, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?",
-        "prompt_two_ind": "Against all odds, you made the Runoff alongside the Big Three! But as the initial wave hits the room, a heavy cloud settles over the CRC. Against all odds, a second Independent candidate, Shirakawa Ayame, has also cleared the 10% cut. The bittersweet victory leaves the room in a hush. Before anyone can even process the tactical headache ahead, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?"
+        "prompt_two_ind": "Against all odds, you made the Runoff alongside the Big Three! The celebration doesn't last long, though. A second Independent, Shirakawa Ayame, also cleared the 10% cut, splitting the anti-establishment vote. Before anyone can even process the headache, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?"
     },
     "Q18C": {
         "id": "Q18C",
@@ -11775,7 +11775,7 @@ const takafujiBank = {
             }
         ],
         "prompt": "Against all odds, you made the Runoff alongside the Big Three! Better yet, you're the only Independent left standing. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. As the others try to take in the momentous night, Chisato drops a Runoff task list on the exhausted team. How do you run the night?",
-        "prompt_two_ind": "Against all odds, you made the Runoff alongside the Big Three! But as the initial wave hits the room, a heavy cloud settles over the CRC. Against all odds, a second Independent candidate, Shirakawa Ayame, has also cleared the 10% cut. The bittersweet victory leaves the room in a hush. Before anyone can even process the tactical headache ahead, Chisato drops a Runoff task list on the exhausted team. How do you run the night?"
+        "prompt_two_ind": "Against all odds, you made the Runoff alongside the Big Three! The celebration doesn't last long, though. A second Independent, Shirakawa Ayame, also cleared the 10% cut, splitting the anti-establishment vote. Before anyone can even process the headache, Chisato drops a Runoff task list on the exhausted team. How do you run the night?"
     },
     "Q19A": {
         "id": "Q19A",
@@ -12058,7 +12058,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Arriving early to clean up the Primary mess, you find Chisato alone at her desk, staring at an empty sheet. Without Mouri's Security apparatus, the full weight of fighting two political machines rests on her shoulders as campaign manager. Looking up anxiously, she asks if a true Independent can survive the Runoff. How do you reassure her?"
+        "prompt": "Arriving early to clean up the Primary mess, you find Chisato alone at her desk, staring at an empty sheet. Without Mouri's apparatus, fighting two political machines falls on her as campaign manager. Looking up anxiously, she asks if a true Independent can survive the Runoff. How do you reassure her?"
     },
     "Q20": {
         "id": "Q20",
@@ -12783,7 +12783,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "The biggest problem facing Takafuji Academy isn't a shortage of funds. It's institutional complacency",
+                "text": "Takafuji Academy doesn't have a funding shortage. It has a Council that stopped listening",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13172,7 +13172,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "The answer isn't loan traps nor unpaid shifts: repeal the mandatory labor requirement and issue standard grants instead",
+                "text": "The answer isn't loan traps or unpaid shifts: repeal the mandatory labor requirement and issue standard grants instead",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13437,7 +13437,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Meet with Reiji, Ariake, and the other volunteer leaders privately to reaffirm our shared vision",
+                "text": "Meet with Reiji, Ariake, and the other volunteer leaders privately to make sure everyone's still on the same page",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13615,7 +13615,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your HR proposal has blown up catastrophically, leaving the clubroom barren. Sensing an opening, Moheiji strolls in with a friendly wave and a can of Kopiko. Flash-grinning beneath his mask, he cracks a joke about tough news cycles and offers to sit down for a private chat. How do you respond to his overture?"
+        "prompt": "Your HR proposal has blown up catastrophically, leaving the clubroom barren. Sensing an opening, Moheiji strolls in with a friendly wave and a can of Kopiko. Grinning behind his mask, he cracks a joke about tough news cycles and offers to sit down for a private chat. How do you respond to his overture?"
     },
     "Q32": {
         "id": "Q32",
@@ -14682,7 +14682,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The Debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy advisors and Moheiji's affable PR representatives are already working the reporters, so how do you coordinate your own surrogates?"
+        "prompt": "The Debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy aides and Moheiji's PR people are already working the reporters, so how do you coordinate your own surrogates?"
     },
     "Q36ABCD": {
         "id": "Q36ABCD",
@@ -15116,7 +15116,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The final flyers have been stamped, campaign materials are locked up, and the campus quad is finally still. Inside the CRC room, you gather around the desk for a potluck dinner. Everyone chips in with their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team on the eve of Election Day?"
+        "prompt": "Inside the CRC room, you gather around the desk for a potluck dinner on Election Eve. Everyone chips in with their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team on the eve of Election Day?"
     },
     "Q37BCD-Alt": {
         "id": "Q37BCD-Alt",
@@ -15235,7 +15235,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "High-gloss smear flyers suddenly flood campus. Capitalizing on the tension around your 80% Rule stance, headlines claim that Chisato's father, who was friends with the founder of Takos before a bitter falling out, is using his daughter to wage a grudge to shut it down. How do you counter this smear?"
+        "prompt": "High-gloss smear flyers suddenly flood campus. Piling onto the fight over your 80% Rule stance, headlines claim that Chisato's father, who was friends with the founder of Takos before a bitter falling out, is using his daughter to settle an old grudge and shut the store down. How do you counter this smear?"
     },
     "Q37E": {
         "id": "Q37E",
@@ -15559,7 +15559,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "As the clock strikes midnight, an emergency notice arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. Citing Clause 12-C, they allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. Clear your books by 6AM, or your campaign will be over. How do you survive this?"
+        "prompt": "Right at midnight, an emergency notice arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. Citing Clause 12-C, they allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. Clear your books by 6AM, or your campaign will be over. How do you survive this?"
     },
     "Q38E": {
         "id": "Q38E",
@@ -15568,7 +15568,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Tell her the blunt truth: principles don't save club budgets, leverage does. This was the only way to protect our home",
+                "text": "Tell her the blunt truth: we needed leverage to save the club, not speeches. This was the only way to protect our home",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15837,7 +15837,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Election Day arrives, and a nightmare unfolds: your phone rings, and a voice tells you Chisato has been kidnapped. You race from one end of campus to the other, led on a wild goose chase meant to burn the clock and make you miss your speech. Finally reaching the River Lock Gate, you find a ringing phone with Oosawa on the other end. How do you deal with her over the phone to rescue Chisato and make it to your speech?"
+        "prompt": "Election Day starts with the worst call imaginable: someone on the line tells you Chisato has been kidnapped. You race from one end of campus to the other, led on a wild goose chase meant to burn the clock and make you miss your speech. Finally reaching the River Lock Gate, you find a ringing phone with Oosawa on the other end. How do you deal with her over the phone to rescue Chisato and make it to your speech?"
     },
     "Q39(BC/E-Alt)": {
         "id": "Q39(BC/E-Alt)",
@@ -16100,7 +16100,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Election Day arrives, and a nightmare unfolds: your phone rings, and a mysterious voice tells you Chisato has been kidnapped. You race from one end of campus to the other, led on a wild goose chase meant to burn the clock and make you miss your speech. Reaching the River Lock Gate, you find Chisato blindfolded with a box-cutter held near her throat by none other than the Takos shopkeeper. How do you break the standoff?"
+        "prompt": "Election Day starts with a nerve-racking call: an unknown voice tells you Chisato has been kidnapped. You race from one end of campus to the other, led on a wild goose chase meant to burn the clock and make you miss your speech. Reaching the River Lock Gate, you find Chisato blindfolded with a box-cutter held near her throat by none other than the Takos shopkeeper. How do you break the standoff?"
     },
     "Q39E": {
         "id": "Q39E",
@@ -16132,7 +16132,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "Q37E-2",
-                "text": "Ride the adrenaline and lock in the exact moment to tear his script in half",
+                "text": "Steady my nerves and wait for the right moment to tear his script in half",
                 "outcomes": [
                     {
                         "cond": "",
@@ -16282,7 +16282,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. Thousands of stunned eyes turn to you. Your uniform is rumpled and your breath is ragged, but you stride straight up to the mic. How do you deliver your Final Presidential Address?"
+        "prompt": "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. The whole auditorium turns around in shock. Your uniform is rumpled and you're barely catching your breath as you make your way up the podium. How do you deliver your Final Presidential Address?"
     },
     "Q40E": {
         "id": "Q40E",
@@ -16444,7 +16444,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The moderator introduces you, and thousands of eyes in the packed auditorium turn to the podium. Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod. Satsuki waits in silence across the aisle. The student body holds its breath, waiting to hear what the Independent has to say. How do you close out your campaign?"
+        "prompt": "The moderator calls your name, and the packed auditorium goes quiet. Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod. Satsuki waits in silence across the aisle. How do you close out your campaign?"
     }
 };
 
@@ -29611,8 +29611,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q39E" && F["Q37E-2"]) promptText = promptText.replace("Because you're under Moheiji's wing,", "Because Moheiji still thinks you're playing along with his endorsement deal,");
 
     if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"]) promptText = promptText.replace(
-        "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. Thousands of stunned eyes turn to you. Your uniform is rumpled and your breath is ragged, but you stride straight up to the mic.",
-        "After slipping past General Affairs' lobby stall with seconds to spare, you stride out onto the stage just before the moderator can close the program. Thousands of eyes turn to you as you catch your breath and step up to the mic."
+        "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. The whole auditorium turns around in shock. Your uniform is rumpled and you're barely catching your breath as you make your way up the podium.",
+        "After slipping past General Affairs' lobby stall with seconds to spare, you walk out onto the stage just before the moderator can close the program. The whole auditorium turns to you as you catch your breath and step up to the mic."
     );
 
     if (qid === "Q40E" && F["Q37E-3"]) promptText = promptText.replace(
