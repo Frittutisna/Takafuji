@@ -653,9 +653,9 @@ function renderTweetWindowContent() {
             '</div>' +
             '<div class="tk-tw-text">' + formatTweetBodyHtml(getDynamicTweetText(post, meta)) + '</div>' +
             '<div class="tk-tw-actions">' +
-                '<span class="tk-tw-act tk-tw-act-like" title="Likes">'         + TW_ICON_LIKE      + '<span>' + counts.favorites   + '</span></span>' +
-                '<span class="tk-tw-act tk-tw-act-comment" title="Comments">'   + TW_ICON_COMMENT   + '<span>' + counts.comments    + '</span></span>' +
-                '<span class="tk-tw-act tk-tw-act-repost" title="Reposts">'     + TW_ICON_REPOST    + '<span>' + counts.reposts     + '</span></span>' +
+                '<span class="tk-tw-act tk-tw-act-like" title="Favorites">'      + TW_ICON_LIKE      + '<span>' + counts.favorites   + '</span></span>' +
+                '<span class="tk-tw-act tk-tw-act-comment" title="Replies">'    + TW_ICON_COMMENT   + '<span>' + counts.comments    + '</span></span>' +
+                '<span class="tk-tw-act tk-tw-act-repost" title="Retweets">'    + TW_ICON_REPOST    + '<span>' + counts.reposts     + '</span></span>' +
                 '<span class="tk-tw-act tk-tw-act-bookmark" title="Bookmarks">' + TW_ICON_BOOKMARK  + '<span>' + counts.bookmarks   + '</span></span>' +
             '</div>';
 

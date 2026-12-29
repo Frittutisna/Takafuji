@@ -10853,28 +10853,28 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "got elbowed in the ribs twice by some kid trying to catch a Blitzle"
+                "text": "got elbowed in the ribs twice by some kid trying to catch a Shimama"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "picked Snivy and immediately regretted it at the first gym"
+                "text": "picked Tsutarja and immediately regretted it at the first gym"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "shota",
                 "handle": "@shota_2a",
-                "text": "Oshawott clears easily"
+                "text": "Mijumaru > all"
             },
             {
                 "depth": 2,
                 "delay": 3,
                 "author": "daiki",
                 "handle": "@daiki_b",
-                "text": "nobody picks Tepig??"
+                "text": "nobody picks Pokabu??"
             },
             {
                 "depth": 3,
@@ -11003,7 +11003,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "bro doesn't know what margin of error is"
+                "text": "dude doesn't even know what margin of error is"
             },
             {
                 "depth": 1,
@@ -11283,7 +11283,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "yui",
                 "handle": "@yui_piano",
-                "text": "azusa crying wrecked me. cant even look at a guitar case rn"
+                "text": "azusa crying wrecked me. cant even look at a guitar case right now"
             },
             {
                 "depth": 1,
@@ -11620,7 +11620,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "FREE RINGTONES 2010",
         "handle": "@ringtone_jp_99",
-        "text": "[AD] DOWNLOAD AKB48, K-ON & ANIME CHAKU-UTA RINGTONES FREE FOR YOUR FLIP PHONE!! NO SIGNUP!! https://tinyurl.com/akb-keion #Japan #Music #Takafuji2010",
+        "text": "[AD] DOWNLOAD AKB48, K-ON & ANIME CHAKU-UTA RINGTONES FREE FOR YOUR FLIP PHONE!! NO SIGNUP!! http://tinyurl.com/akb-keion #Japan #Music #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -12472,7 +12472,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima Yuuki clears the 10% Primary threshold—first Independent since 2003. It's a three-way Runoff #Takafuji2010",
+        "text": "Oojima Yuuki clears the 10% Primary threshold, first Independent since 2003. It's a three-way Runoff #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -12812,7 +12812,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "keiko",
                 "handle": "@keiko_takos",
-                "text": "stay in your lane"
+                "text": "back off, thief"
             }
         ]
     },
@@ -13347,7 +13347,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "Oreimo started too, sleep schedule is cooked"
+                "text": "Oreimo started too, sleep schedule is wrecked"
             },
             {
                 "depth": 1,
@@ -13373,7 +13373,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Ariake Mieru",
                 "handle": "@ariake_doujin",
-                "text": "MY SHIP IS CANON?!?! SCREAMING IN THE DORMS!!"
+                "text": "MY OTP IS CANON?!?! SCREAMING IN THE DORMS!!"
             },
             {
                 "depth": 2,
@@ -13415,7 +13415,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "taka",
                 "handle": "@taka_208",
-                "text": "she's dating her opponent bro let people react"
+                "text": "man she's dating her opponent, let people react"
             },
             {
                 "depth": 1,
@@ -18251,9 +18251,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 '</div>' +
                 '<div class="tk-tw-text">' + formatTweetBodyHtml(getDynamicTweetText(post, meta)) + '</div>' +
                 '<div class="tk-tw-actions">' +
-                    '<span class="tk-tw-act tk-tw-act-like" title="Likes">'         + TW_ICON_LIKE      + '<span>' + counts.favorites   + '</span></span>' +
-                    '<span class="tk-tw-act tk-tw-act-comment" title="Comments">'   + TW_ICON_COMMENT   + '<span>' + counts.comments    + '</span></span>' +
-                    '<span class="tk-tw-act tk-tw-act-repost" title="Reposts">'     + TW_ICON_REPOST    + '<span>' + counts.reposts     + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-like" title="Favorites">'      + TW_ICON_LIKE      + '<span>' + counts.favorites   + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-comment" title="Replies">'    + TW_ICON_COMMENT   + '<span>' + counts.comments    + '</span></span>' +
+                    '<span class="tk-tw-act tk-tw-act-repost" title="Retweets">'    + TW_ICON_REPOST    + '<span>' + counts.reposts     + '</span></span>' +
                     '<span class="tk-tw-act tk-tw-act-bookmark" title="Bookmarks">' + TW_ICON_BOOKMARK  + '<span>' + counts.bookmarks   + '</span></span>' +
                 '</div>';
 
