@@ -15,13 +15,13 @@ Q02. [Survey] She refuses to let you leave without bringing up President Mouri a
 Oosawa's testimony pointed straight at the President, yet Mouri insists on riding out his term with his promised structural reforms still stalled.
 As Head Treasurer inside his administration, how do you frame Mouri's record?
 [ ] The Scandal damaged trust in this academy. I believe he should step down immediately
-(Her pen nearly tore through the paper. Your quote spread like wildfire, and hallway patrols stopped making eye contact with your staff.)
+(Her pen nearly tears through the paper. Your quote spreads like wildfire, and hallway patrols stop making eye contact with your staff.)
 {Poll += 2, Gov -= 2, Poise += 1}
 [ ] While the allegations are deeply concerning, destabilizing the executive branch weeks before an election helps no one
-("Boooooooooooooooooooooriiiiiiing," she said.)
+("Boooooooooooooooooooooriiiiiiing," she says.)
 {Optics += 1, Gov += 1}
 [ ] I'd rather focus on systemic solutions than personal drama; strong institutions outlast individual missteps
-(She rolls her eyes hard enough to hurt as you pivot back to Q2 surplus figures. Mouri's camp appreciated the cover, at least.)
+(She rolls her eyes hard enough to hurt as you pivot back to Q2 surplus figures. Mouri's camp appreciates the cover, at least.)
 {Poll -= 1, Optics += 2, Gov += 2}
 
 Q03. [Survey] Last question: What do you have to say for Moheiji and the crowded field of Independents?
@@ -30,7 +30,7 @@ Q03. [Survey] Last question: What do you have to say for Moheiji and the crowded
 {Poll += 1, MoheijiPoll -= 2, Gov -= 1, Econ += 1}
 [ ] I respect the enthusiasm, but Independents lack the experience needed to run a school of 6,000 students
 ("You cannot take a risk for the Presidency on character, on inexperience.
-Theirs do not add up and don't meet the demands of this high office that I'm honored to hold," you elaborated further.
+Theirs do not add up and don't meet the demands of this high office that I'm honored to hold," you elaborate further.
 Fair point, but don't say it out loud.)
 {Poll -= 1, Gov += 2, Optics += 3, YuukiPoll -= 1}
 [ ] I welcome an open debate on fiscal reality and proven track records
@@ -50,7 +50,7 @@ Isara gathers her books and rushes off after bowing once.)
 {Gov += 1, Optics += 1}
 [ ] Note their identities for a future budget review, but stay out of sight 
 (You memorize their faces as Isara picks up her notebooks.
-"When's the last time they've won anything again?" you thought at the back of your mind.)
+"When's the last time they've won anything again?" you think at the back of your mind.)
 {FinAid += 3, Staff += 1, Poll -= 1}
 
 Q05. [Manifesto] Back in HQ, your advisory team gathers to finalize your election manifesto layout.
@@ -142,7 +142,7 @@ With your turn coming up, what do you do?
 You make your slot with just six seconds left.)
 {Hazuki -= 3, Poise -= 1}
 25%: (The argument turns south right beside the CRC booth.
-Worse, neither of you noticed the Asougi photographer ten feet away until the flash went off.)
+Worse, neither of you notices the Asougi photographer ten feet away until the flash goes off.)
 {Hazuki -= 4, Poll -= 3, Poise -= 2}
 25%: (You gesture her to the corridors. Neither of you gives an inch.
 By the time you're done with her, the queue is already over.)
@@ -174,7 +174,7 @@ You let him sit on the floor until the footsteps fade, staring at the ceiling lo
 {Yuuki += 5, Hazuki += 1, Optics -= 1}
 [ ] Get only the bare minimum explanation needed, then send him out ASAP
 ("I was just out to get some fresh air when I saw her scrambling like a zombie."
-"Don't do anything this stupid ever again," you said, before ushering him out as the footsteps fade.)
+"Don't do anything this stupid ever again," you say, before ushering him out as the footsteps fade.)
 {Yuuki += 1, Poise += 1}
 
 Q11-1. [Hazuki] With Yuuki disqualified due to the late-night scandal,
@@ -200,7 +200,7 @@ How do you open?
 [ ] Fiscal discipline isn't ideology, it's survival. My record proves structure and accountability deliver real results
 ("I want the students watching at home to think about this.
 That's what not having a human soul does.
-The memorized 25-second speech that is exactly what Ami gave her," Moheiji said.)
+The memorized 25-second speech that is exactly what Ami gave her," Moheiji says.)
 {Econ += 2, Optics += 2, Poise += 1, Poll += 1}
 [ ] My platform is about protecting student life so active, productive organizations get the resources they deserve
 (It's a clean split: sports captains nod in the front row, but the hobby clubs in the balcony are already gesturing for the exits.)
@@ -293,7 +293,7 @@ Who will you target with your first attack?
 ("Good. Let's rip that mask off.")
 {Staff += 1}
 [ ] Yuuki
-("I'd rather not give him relevance, but it's your call")
+("I'd rather not give him relevance, but it's your call.")
 {Staff -= 1}
 [ ] Both
 ("Just make sure to keep it tight.")
@@ -354,7 +354,7 @@ Moheiji spreads his hands at the crowd like he just won a bet.)
 {Poise -= 1, Poll -= 1, Optics += 1}
 [ ] Come clean about the date and relationship with Yuuki
 ("I was in Ginji-cho on a private date with Oojima-kun. We had foreign pastries and Kopiko."
-Gasps, then a roar from the balcony that drowns out Moheiji completely. Ami lost consciousness for seven seconds.)
+Gasps, then a roar from the balcony that drowns out Moheiji completely. Ami loses consciousness for seven seconds.)
 {Yuuki += 3, Optics -= 4, Poll += 4, MoheijiPoll -= 4, Staff -= 4}
 
 Q19. [Debate] The Debate wraps up, and Asougi sets up cameras in the Annex Hall for the spin room.
@@ -463,7 +463,7 @@ Half the hall boos Moheiji before he even steps up.)
 Yuuki still doesn't make it back before the moderator calls Clause 14-B.)
 {Gov += 1, Optics -= 1, Poise += 2, Poll += 3, YuukiPoll -= 100}
 [Yuuki < 3] Follow the lot order to the letter
-(You stay in your seat as Clause 14-B inches on him.
+(You stay in your seat as Clause 14-B closes in on him.
 As you step up, the whispers in the front rows sound pointed.)
 {Gov += 2, Optics += 3, Poll -= 3, YuukiPoll -= 100}
 
@@ -476,7 +476,7 @@ How do you approach your Final Presidential Address?
 For once, the applause starts in the middle rows before the Treasury section even stands up.)
 {Econ += 2, FinAid -= 1, Optics -= 1, Poise += 2, Poll += 4}
 [ ] Double down on austerity. Hard sacrifices are necessary for long-term survival
-(You brought back the 33-slide PowerPoint.
+(You bring back the 33-slide PowerPoint.
 Faculty advisors nod approvingly as half the freshmen scroll through Twitter.)
 {Clubs += 3, Econ += 3, Optics += 3, Poll -= 3}
 [ ] Pivot to a personal address, speaking candidly about growth, family, and hope for a united campus

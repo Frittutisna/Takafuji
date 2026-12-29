@@ -1067,7 +1067,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",   "before Chisato tells you to save your voice for tomorrow");
-            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, staring at the ceramics.",                      "Chisato watches silently.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, staring at the floor tiles.",                   "Chisato watches silently.");
         }
 
         campaignTrail_temp.answers_json.push({

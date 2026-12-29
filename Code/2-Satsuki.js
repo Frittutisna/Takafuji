@@ -4628,7 +4628,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10004,
             "candidate": 1002,
-            "answer_feedback": "Her pen nearly tore through the paper. Your quote spread like wildfire, and hallway patrols stopped making eye contact with your staff."
+            "answer_feedback": "Her pen nearly tears through the paper. Your quote spreads like wildfire, and hallway patrols stop making eye contact with your staff."
         }
     },
     {
@@ -4637,7 +4637,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10005,
             "candidate": 1002,
-            "answer_feedback": "\"Boooooooooooooooooooooriiiiiiing,\" she said."
+            "answer_feedback": "\"Boooooooooooooooooooooriiiiiiing,\" she says."
         }
     },
     {
@@ -4646,7 +4646,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10006,
             "candidate": 1002,
-            "answer_feedback": "She rolls her eyes hard enough to hurt as you pivot back to Q2 surplus figures. Mouri's camp appreciated the cover, at least."
+            "answer_feedback": "She rolls her eyes hard enough to hurt as you pivot back to Q2 surplus figures. Mouri's camp appreciates the cover, at least."
         }
     },
     {
@@ -4664,7 +4664,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10008,
             "candidate": 1002,
-            "answer_feedback": "\"You cannot take a risk for the Presidency on character, on inexperience. Theirs do not add up and don't meet the demands of this high office that I'm honored to hold,\" you elaborated further. Fair point, but don't say it out loud."
+            "answer_feedback": "\"You cannot take a risk for the Presidency on character, on inexperience. Theirs do not add up and don't meet the demands of this high office that I'm honored to hold,\" you elaborate further. Fair point, but don't say it out loud."
         }
     },
     {
@@ -4700,7 +4700,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10012,
             "candidate": 1002,
-            "answer_feedback": "You memorize their faces as Isara picks up her notebooks. \"When's the last time they've won anything again?\" you thought at the back of your mind."
+            "answer_feedback": "You memorize their faces as Isara picks up her notebooks. \"When's the last time they've won anything again?\" you think at the back of your mind."
         }
     },
     {
@@ -4889,7 +4889,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10033,
             "candidate": 1002,
-            "answer_feedback": "\"I was just out to get some fresh air when I saw her scrambling like a zombie.\" \"Don't do anything this stupid ever again,\" you said, before ushering him out as the footsteps fade."
+            "answer_feedback": "\"I was just out to get some fresh air when I saw her scrambling like a zombie.\" \"Don't do anything this stupid ever again,\" you say, before ushering him out as the footsteps fade."
         }
     },
     {
@@ -4898,7 +4898,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10034,
             "candidate": 1002,
-            "answer_feedback": "\"I want the students watching at home to think about this. That's what not having a human soul does. The memorized 25-second speech that is exactly what Ami gave her,\" Moheiji said."
+            "answer_feedback": "\"I want the students watching at home to think about this. That's what not having a human soul does. The memorized 25-second speech that is exactly what Ami gave her,\" Moheiji says."
         }
     },
     {
@@ -5069,7 +5069,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10053,
             "candidate": 1002,
-            "answer_feedback": "\"I'd rather not give him relevance, but it's your call\""
+            "answer_feedback": "\"I'd rather not give him relevance, but it's your call.\""
         }
     },
     {
@@ -5222,7 +5222,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10070,
             "candidate": 1002,
-            "answer_feedback": "You stay in your seat as Clause 14-B inches on him. As you step up, the whispers in the front rows sound pointed."
+            "answer_feedback": "You stay in your seat as Clause 14-B closes in on him. As you step up, the whispers in the front rows sound pointed."
         }
     },
     {
@@ -5240,7 +5240,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10072,
             "candidate": 1002,
-            "answer_feedback": "You brought back the 33-slide PowerPoint. Faculty advisors nod approvingly as half the freshmen scroll through Twitter."
+            "answer_feedback": "You bring back the 33-slide PowerPoint. Faculty advisors nod approvingly as half the freshmen scroll through Twitter."
         }
     },
     {
@@ -7716,7 +7716,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Her pen nearly tore through the paper. Your quote spread like wildfire, and hallway patrols stopped making eye contact with your staff."
+                        "feedback": "Her pen nearly tears through the paper. Your quote spreads like wildfire, and hallway patrols stop making eye contact with your staff."
                     }
                 ]
             },
@@ -7739,7 +7739,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"Boooooooooooooooooooooriiiiiiing,\" she said."
+                        "feedback": "\"Boooooooooooooooooooooriiiiiiing,\" she says."
                     }
                 ]
             },
@@ -7767,7 +7767,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "She rolls her eyes hard enough to hurt as you pivot back to Q2 surplus figures. Mouri's camp appreciated the cover, at least."
+                        "feedback": "She rolls her eyes hard enough to hurt as you pivot back to Q2 surplus figures. Mouri's camp appreciates the cover, at least."
                     }
                 ]
             }
@@ -7840,7 +7840,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"You cannot take a risk for the Presidency on character, on inexperience. Theirs do not add up and don't meet the demands of this high office that I'm honored to hold,\" you elaborated further. Fair point, but don't say it out loud."
+                        "feedback": "\"You cannot take a risk for the Presidency on character, on inexperience. Theirs do not add up and don't meet the demands of this high office that I'm honored to hold,\" you elaborate further. Fair point, but don't say it out loud."
                     }
                 ]
             },
@@ -7959,7 +7959,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You memorize their faces as Isara picks up her notebooks. \"When's the last time they've won anything again?\" you thought at the back of your mind."
+                        "feedback": "You memorize their faces as Isara picks up her notebooks. \"When's the last time they've won anything again?\" you think at the back of your mind."
                     }
                 ]
             }
@@ -8500,7 +8500,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "The argument turns south right beside the CRC booth. Worse, neither of you noticed the Asougi photographer ten feet away until the flash went off."
+                        "feedback": "The argument turns south right beside the CRC booth. Worse, neither of you notices the Asougi photographer ten feet away until the flash goes off."
                     },
                     {
                         "cond": "25%",
@@ -8709,7 +8709,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"I was just out to get some fresh air when I saw her scrambling like a zombie.\" \"Don't do anything this stupid ever again,\" you said, before ushering him out as the footsteps fade."
+                        "feedback": "\"I was just out to get some fresh air when I saw her scrambling like a zombie.\" \"Don't do anything this stupid ever again,\" you say, before ushering him out as the footsteps fade."
                     }
                 ]
             }
@@ -8860,7 +8860,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"I want the students watching at home to think about this. That's what not having a human soul does. The memorized 25-second speech that is exactly what Ami gave her,\" Moheiji said."
+                        "feedback": "\"I want the students watching at home to think about this. That's what not having a human soul does. The memorized 25-second speech that is exactly what Ami gave her,\" Moheiji says."
                     }
                 ]
             },
@@ -9454,7 +9454,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"I'd rather not give him relevance, but it's your call\""
+                        "feedback": "\"I'd rather not give him relevance, but it's your call.\""
                     }
                 ]
             },
@@ -9881,7 +9881,7 @@ const takafujiBank = {
                                 "val": -4
                             }
                         ],
-                        "feedback": "\"I was in Ginji-cho on a private date with Oojima-kun. We had foreign pastries and Kopiko.\" Gasps, then a roar from the balcony that drowns out Moheiji completely. Ami lost consciousness for seven seconds."
+                        "feedback": "\"I was in Ginji-cho on a private date with Oojima-kun. We had foreign pastries and Kopiko.\" Gasps, then a roar from the balcony that drowns out Moheiji completely. Ami loses consciousness for seven seconds."
                     }
                 ]
             }
@@ -10572,7 +10572,7 @@ const takafujiBank = {
                                 "val": -100
                             }
                         ],
-                        "feedback": "You stay in your seat as Clause 14-B inches on him. As you step up, the whispers in the front rows sound pointed."
+                        "feedback": "You stay in your seat as Clause 14-B closes in on him. As you step up, the whispers in the front rows sound pointed."
                     }
                 ]
             }
@@ -10650,7 +10650,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You brought back the 33-slide PowerPoint. Faculty advisors nod approvingly as half the freshmen scroll through Twitter."
+                        "feedback": "You bring back the 33-slide PowerPoint. Faculty advisors nod approvingly as half the freshmen scroll through Twitter."
                     }
                 ]
             },

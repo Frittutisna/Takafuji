@@ -5571,7 +5571,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10004,
             "candidate": 1001,
-            "answer_feedback": "\"Boooooooooooooooooooooriiiiiiing,\" she said."
+            "answer_feedback": "\"Boooooooooooooooooooooriiiiiiing,\" she says."
         }
     },
     {
@@ -5679,7 +5679,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10016,
             "candidate": 1001,
-            "answer_feedback": "Non-chan unfolds the slips one by one. \"WOOOOOOOOOOOH! LANDSLIDE!\" Oboro yelled."
+            "answer_feedback": "Non-chan unfolds the slips one by one. \"WOOOOOOOOOOOH! LANDSLIDE!\" Oboro yells."
         }
     },
     {
@@ -5715,7 +5715,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10020,
             "candidate": 1001,
-            "answer_feedback": "Hazuki swallows her beer jug wrong. \"Do you think money grows on trees?\" Chisato said. Before you can answer, a sharp knock hits the door."
+            "answer_feedback": "Hazuki swallows her beer jug wrong. \"Do you think money grows on trees?\" Chisato says. Before you can answer, a sharp knock hits the door."
         }
     },
     {
@@ -5877,7 +5877,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10038,
             "candidate": 1001,
-            "answer_feedback": "They still print your name as \"Ooshima\", but at least your actual quote made it in."
+            "answer_feedback": "They still print your name as \"Ooshima,\" but at least your actual quote makes it in."
         }
     },
     {
@@ -5931,7 +5931,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10044,
             "candidate": 1001,
-            "answer_feedback": "Your arms feel like lead from whipping cream until midnight. Worth it: the booth sold out before lunch with 50,000 yen in pure profit and a line that wraps around the Athletic Field."
+            "answer_feedback": "Your arms feel like lead from whipping cream until midnight. Worth it: the booth sells out before lunch with 50,000 yen in pure profit and a line that wraps around the Athletic Field."
         }
     },
     {
@@ -6129,7 +6129,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10066,
             "candidate": 1001,
-            "answer_feedback": "You get her safely inside her room, but you came out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down, beeline the first unlocked door you find, and realize too late you just barged into Satsuki's room."
+            "answer_feedback": "You get her safely inside her room, but you come out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down, beeline the first unlocked door you find, and realize too late you just barged into Satsuki's room."
         }
     },
     {
@@ -6201,7 +6201,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10074,
             "candidate": 1001,
-            "answer_feedback": "She lifts up, folds her knees, then sinks her head in it for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
+            "answer_feedback": "She lifts up, folds her knees, then sinks her head into them for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
         }
     },
     {
@@ -6363,7 +6363,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10092,
             "candidate": 1001,
-            "answer_feedback": "\"Did you steal Satsuki's notes, Non-chan?\" said Mifuyu."
+            "answer_feedback": "\"Did you steal Satsuki's notes, Non-chan?\" asks Mifuyu."
         }
     },
     {
@@ -6462,7 +6462,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10104,
             "candidate": 1001,
-            "answer_feedback": "\"How was it?\" Between her delayed replies, she fingers the worn harmonica in her pocket. \"The pasta was good. The rest was... long. I'm hungry...\" You treated her to Joyfull and bought her a cheap necklace. When you ask her about the harmonica, she tells you about Kana, her only friend from the foster home before she vanished, then murmurs that your color is \"warm yellow.\" As you two walk back under the sunset, she finally confesses something to you..."
+            "answer_feedback": "\"How was it?\" Between her delayed replies, she fingers the worn harmonica in her pocket. \"The pasta was good. The rest was... long. I'm hungry...\" You treat her to Joyfull and buy her a cheap necklace. When you ask her about the harmonica, she tells you about Kana, her only friend from the foster home before she vanished, then murmurs that your color is \"warm yellow.\" As you two walk back under the sunset, she finally confesses something to you..."
         }
     },
     {
@@ -9422,7 +9422,7 @@ const takafujiBank = {
                     {
                         "cond": "",
                         "effects": [],
-                        "feedback": "\"Boooooooooooooooooooooriiiiiiing,\" she said."
+                        "feedback": "\"Boooooooooooooooooooooriiiiiiing,\" she says."
                     }
                 ]
             },
@@ -9776,7 +9776,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Non-chan unfolds the slips one by one. \"WOOOOOOOOOOOH! LANDSLIDE!\" Oboro yelled."
+                        "feedback": "Non-chan unfolds the slips one by one. \"WOOOOOOOOOOOH! LANDSLIDE!\" Oboro yells."
                     }
                 ]
             },
@@ -9905,7 +9905,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Hazuki swallows her beer jug wrong. \"Do you think money grows on trees?\" Chisato said. Before you can answer, a sharp knock hits the door."
+                        "feedback": "Hazuki swallows her beer jug wrong. \"Do you think money grows on trees?\" Chisato says. Before you can answer, a sharp knock hits the door."
                     }
                 ]
             },
@@ -10473,7 +10473,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You talked the nocturnal techies in Veritas into running off extra flyers on their club printer. By sunset, the hallway looks like a festival alley."
+                        "feedback": "You talk the nocturnal techies in Veritas into running off extra flyers on their club printer. By sunset, the hallway looks like a festival alley."
                     }
                 ]
             },
@@ -10536,7 +10536,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Michiru blinks at the warm milk can like you handed her an alien artifact, then takes it anyway. \"I like that one, especially with grated apples,\" she said, pointing at a curry roux."
+                        "feedback": "Michiru blinks at the warm milk can like you handed her an alien artifact, then takes it anyway. \"I like that one, especially with grated apples,\" she says, pointing at a curry roux."
                     }
                 ]
             },
@@ -10789,7 +10789,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "They still print your name as \"Ooshima\", but at least your actual quote made it in."
+                        "feedback": "They still print your name as \"Ooshima,\" but at least your actual quote makes it in."
                     }
                 ]
             },
@@ -11112,7 +11112,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "You told Mifuyu to bring her own stapler. Mouri's aide texts once asking why half the budget is still sitting in the account."
+                        "feedback": "You tell Mifuyu to bring her own stapler. Mouri's aide texts once asking why half the budget is still sitting in the account."
                     }
                 ]
             },
@@ -11208,7 +11208,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Your arms feel like lead from whipping cream until midnight. Worth it: the booth sold out before lunch with 50,000 yen in pure profit and a line that wraps around the Athletic Field."
+                        "feedback": "Your arms feel like lead from whipping cream until midnight. Worth it: the booth sells out before lunch with 50,000 yen in pure profit and a line that wraps around the Athletic Field."
                     }
                 ]
             },
@@ -11407,7 +11407,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You stumbled on your words a little bit, but the crowd claps at the end anyway."
+                        "feedback": "You stumble on your words a little bit, but the crowd claps at the end anyway."
                     },
                     {
                         "cond": "[Poise < 0]",
@@ -12291,7 +12291,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You get her safely inside her room, but you came out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down, beeline the first unlocked door you find, and realize too late you just barged into Satsuki's room."
+                        "feedback": "You get her safely inside her room, but you come out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down, beeline the first unlocked door you find, and realize too late you just barged into Satsuki's room."
                     }
                 ]
             }
@@ -12567,7 +12567,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "She lifts up, folds her knees, then sinks her head in it for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
+                        "feedback": "She lifts up, folds her knees, then sinks her head into them for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
                     }
                 ]
             },
@@ -13236,7 +13236,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"Did you steal Satsuki's notes, Non-chan?\" said Mifuyu."
+                        "feedback": "\"Did you steal Satsuki's notes, Non-chan?\" asks Mifuyu."
                     }
                 ]
             },
@@ -13610,7 +13610,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"Can't blame a guy for trying,\" Moheiji laughs, ambling back down the hall. \"Phew, I thought you'd lost it there,\" Non-chan said."
+                        "feedback": "\"Can't blame a guy for trying,\" Moheiji laughs, ambling back down the hall. \"Phew, I thought you'd lost it there,\" Non-chan says."
                     }
                 ]
             }
@@ -13784,7 +13784,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You walk through the dorm park with Chisato, away from the flyers. \"I'm not scared of losing, Yuuki,\" she says, kicking a pebble. \"I'm scared Mouri's going to chew us out like gum.\""
+                        "feedback": "You walk through the dorm park with Chisato, away from the flyers. \"I'm not scared of losing, Yuuki,\" she says, kicking a pebble. \"I'm scared Mouri's going to chew us up like gum.\""
                     }
                 ]
             },
@@ -13893,7 +13893,7 @@ const takafujiBank = {
                     {
                         "cond": "",
                         "effects": [],
-                        "feedback": "\"How was it?\" Between her delayed replies, she fingers the worn harmonica in her pocket. \"The pasta was good. The rest was... long. I'm hungry...\" You treated her to Joyfull and bought her a cheap necklace. When you ask her about the harmonica, she tells you about Kana, her only friend from the foster home before she vanished, then murmurs that your color is \"warm yellow.\" As you two walk back under the sunset, she finally confesses something to you..."
+                        "feedback": "\"How was it?\" Between her delayed replies, she fingers the worn harmonica in her pocket. \"The pasta was good. The rest was... long. I'm hungry...\" You treat her to Joyfull and buy her a cheap necklace. When you ask her about the harmonica, she tells you about Kana, her only friend from the foster home before she vanished, then murmurs that your color is \"warm yellow.\" As you two walk back under the sunset, she finally confesses something to you..."
                     }
                 ]
             },
@@ -13927,7 +13927,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You two had fun perusing through Melonbooks, far away from any campaign poster. Isara lights up swapping 100-yen cooking tricks and stories about her little brothers, Nii and Chii."
+                        "feedback": "You two have fun perusing Melonbooks, far away from any campaign poster. Isara lights up swapping 100-yen cooking tricks and stories about her little brothers, Nii and Chii."
                     }
                 ]
             }
@@ -13978,7 +13978,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Somebody snaps a photo at the altar and posts it before dinner. Luckily, Asougi runs it as \"wholesome community volunteering,\" and half the Women's Dormitory melt over it."
+                        "feedback": "Somebody snaps a photo at the altar and posts it before dinner. Luckily, Asougi runs it as \"wholesome community volunteering,\" and half the Women's Dormitory melts over it."
                     },
                     {
                         "cond": "25%",
@@ -14186,7 +14186,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Moheiji laughs like you just told a great joke. \"Partners bring voters, kid. What are you bringing? An empty clubroom?\" sliding his talking points across the desk anyway."
+                        "feedback": "Moheiji laughs like you just told a great joke. \"Partners bring voters, kid. What are you bringing? An empty clubroom?\" He slides his talking points across the desk anyway."
                     }
                 ]
             }
@@ -15326,7 +15326,7 @@ const takafujiBank = {
                                 "val": 0
                             }
                         ],
-                        "feedback": "\"Shame, kid, I really liked you.\" By dinner, General Affairs has pulled your permits, tripped your posters, and locked the equipment closet."
+                        "feedback": "\"Shame, kid, I really liked you.\" By dinner, General Affairs has pulled your permits, stripped your posters, and locked the equipment closet."
                     }
                 ]
             }
@@ -15708,7 +15708,7 @@ const takafujiBank = {
                                 "val": -4
                             }
                         ],
-                        "feedback": "You slide down the hallway wall with nothing left for tomorrow's stage. Chisato sits beside you, staring at the ceramics."
+                        "feedback": "You slide down the hallway wall with nothing left for tomorrow's stage. Chisato sits beside you, staring at the floor tiles."
                     }
                 ]
             }
@@ -15945,7 +15945,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You argued bylaws with the lackeys, then shouldered past them with seconds to spare."
+                        "feedback": "You argue bylaws with the lackeys, then shoulder past them with seconds to spare."
                     },
                     {
                         "cond": "[Fail]",
@@ -16439,7 +16439,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You muster whatever courage you had left and yell into the mic. \"VOTE WITH YOUR EYES OPEN EVERYONE!!!\" The rumble spreads all the way to the Metro Station."
+                        "feedback": "You muster whatever courage you have left and yell into the mic. \"VOTE WITH YOUR EYES OPEN EVERYONE!!!\" The rumble spreads all the way to the Metro Station."
                     }
                 ]
             }
@@ -29756,7 +29756,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",   "before Chisato tells you to save your voice for tomorrow");
-            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, staring at the ceramics.",                      "Chisato watches silently.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, staring at the floor tiles.",                   "Chisato watches silently.");
         }
 
         campaignTrail_temp.answers_json.push({

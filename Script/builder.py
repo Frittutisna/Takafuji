@@ -146,7 +146,7 @@ def main():
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Two Independents:"
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt_two_ind"],   "Q18BD two_ind still has Two Independents:"
 
-    print(f"Verified {checked_swaps} swaps with no stale")
+    print(f"Verified {checked_swaps} swaps with no stales")
     print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings, {len(music_tracks)} music tracks, {len(social_media)} tweets, and {len(achievements)} achievements")
     print(f"Yuuki   : {len(y_bank)} questions, Code/2-Yuuki.js")
     print(f"Satsuki : {len(s_bank)} questions, Code/2-Satsuki.js")
