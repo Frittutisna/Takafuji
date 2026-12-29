@@ -65,7 +65,7 @@ campaignTrail_temp.candidate_json = [{
         "party"                         : "Independent",
         "state"                         : "CRC",
         "priority"                      : 1,
-        "description"                   : "<b style=\"color: #006464;\">[Main Route]</b> A second-year member of the Culinary Research Club who had zero interest in campus politics until Shinonome Satsuki put his club near the top of her dissolution list. Talked into running by his childhood friend Chisato, Yuuki is launching an Independent bid mostly to keep their clubroom open. Depending on how he plays it, the campaign can stay a scrappy single-issue protest or turn into a real headache for the Big Three. First, though, he has to survive the Primary free-for-all and clear 10%. Nobody outside the Big Three has pulled that off since 2003.",
+        "description"                   : "<b style=\"color: #006464;\">[Start Here]</b> A second-year member of the Culinary Research Club who had zero interest in campus politics until Shinonome Satsuki put his club near the top of her dissolution list. Talked into running by his childhood friend Chisato, Yuuki is launching an Independent bid mostly to keep their clubroom open. Depending on how he plays it, the campaign can stay a scrappy single-issue protest or turn into a real headache for the Big Three. First, though, he has to survive the Primary free-for-all and clear 10%. Nobody outside the Big Three has pulled that off since 2003.",
         "color_hex"                     : "#d4882a",
         "secondary_color_hex"           : null,
         "is_active"                     : 1,
