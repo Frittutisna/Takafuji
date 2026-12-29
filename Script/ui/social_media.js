@@ -355,45 +355,34 @@ function getDynamicReplyText(reply, meta) {
     const h = String(reply.handle || "").toLowerCase();
 
     if (!snap.isFinal) {
-        if (h === "@track_bench" && /\+\d/.test(reply.text)) {
-            if (snap.firstName === "Satsuki") return "+" + snap.margin.toFixed(1) + "% already? Wrap it up, Treasury sweep incoming";
-            return snap.firstName + " up +" + snap.margin.toFixed(1) + "%? Wait till real turnout hits, Satsuki still sweeps this";
+        if (h === "@shohei_track" && /\+\d/.test(reply.text)) {
+            if (snap.firstName === "Satsuki") return "+" + snap.margin.toFixed(1) + "% already? wrap it up";
+            return snap.firstName + " up +" + snap.margin.toFixed(1) + "%? wait till real ballots drop, Satsuki still takes it";
         }
-
-        if (h === "@track_bench" && /Nerd talk\./i.test(reply.text) && snap.firstName !== "Satsuki") return "Nerd talk. Once the real ballots drop, Satsuki still has the Main Hall locked down";
 
         if (h === "@asahara_256") {
-            if (snap.margin <= 6) {
-                return "Minor tickets and undecideds still sit at " + snap.restPct.toFixed(1) + "%, heavily concentrated in the 1st-Year and Arts and Hobbies Wings. +" +
-                    snap.margin.toFixed(1) + "% is well within historical volatility";
-            }
-
-            if (snap.margin <= 12) {
-                return "Minor tickets and undecideds still sit at " + snap.restPct.toFixed(1) + "%, heavily concentrated in the 1st-Year and Arts and Hobbies Wings. +" +
-                    snap.margin.toFixed(1) + "% is a solid cushion, though early Primary numbers have swung before";
-            }
-
-            return "Minor tickets and undecideds sit at " + snap.restPct.toFixed(1) + "%, heavily concentrated in the 1st-Year and Arts and Hobbies Wings. +" +
-                snap.margin.toFixed(1) + "% is a commanding early lead, though turnout shocks can still narrow it";
+            if (snap.margin <= 6)   return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is within baseline variance";
+            if (snap.margin <= 12)  return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a measurable margin, though early Primary figures remain volatile";
+                                    return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a wide early lead, subject to turnout variance";
         }
     } else {
-        if (h === "@asahara_256" && /margin of error/i.test(reply.text)) {
-            if (snap.margin <= 2.8) return "Margin of error is ±2.8%. This election is a statistical toss-up; precinct-level ground game in "               + snap.closestName + " will decide it";
-            if (snap.margin <= 8)   return "Margin of error is ±2.8%. " + snap.firstName + " sits outside the error band, though a late turnout swing in "  + snap.closestName + " could still tighten it";
+        if (h === "@asahara_256" && /margin of error|MoE/i.test(reply.text)) {
+            if (snap.margin <= 2.8) return "MoE ±2.8%. Statistical toss-up; ground game in "                                    + snap.closestName + " decides it";
+            if (snap.margin <= 8)   return "MoE ±2.8%. " + snap.firstName + " leads outside the error band, though turnout in " + snap.closestName + " could still narrow it";
 
-            return "Margin of error is ±2.8%. At +" + snap.margin.toFixed(1) + "%, " + snap.firstName + " sits well outside the error band; it would take a major turnout collapse to flip this";
+            return "MoE ±2.8%. At +" + snap.margin.toFixed(1) + "%, " + snap.firstName + " sits well outside the error band barring a turnout collapse";
         }
 
         if (h === "@asahara_256" && /^Correct\./i.test(reply.text) && snap.margin > 2.8) return "Models still assume normal turnout. Please vote";
 
-        if (h === "@canteen_curry") {
-            if (snap.margin <= 2.8) return "+" + snap.margin.toFixed(1) + "% with a 2.8 margin of error is just a fancy way of saying \"we have no idea\"";
-            if (snap.margin <= 8)   return "+" + snap.margin.toFixed(1) + "%? Watch " + snap.firstName + " still find a way to sweat it out tomorrow";
+        if (h === "@shota_2a") {
+            if (snap.margin <= 2.8) return "+" + snap.margin.toFixed(1) + "% with a 2.8 margin is just \"we have no idea\"";
+            if (snap.margin <= 8)   return "+" + snap.margin.toFixed(1) + "%? watch " + snap.firstName + " still sweat it out tomorrow";
 
-            return "+" + snap.margin.toFixed(1) + "%? Yeah okay, nobody's sweating tomorrow's count";
+            return "+" + snap.margin.toFixed(1) + "%? yeah nobody's sweating tomorrow's count";
         }
 
-        if (h === "@quiet_stack_4f" && snap.closestName !== "Library") return "Oh great, everyone's staring at " + snap.closestName + " tomorrow while we just try to survive midterms";
+        if (h === "@mio_4f" && snap.closestName !== "Library") return "everyone's staring at " + snap.closestName + " tomorrow while we just try to survive midterms";
     }
 
     return reply.text;
