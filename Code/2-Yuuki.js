@@ -5544,7 +5544,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10001,
             "candidate": 1001,
-            "answer_feedback": "She beams and immediately starts running through her questionnaire."
+            "answer_feedback": "\"Awesome! Let me see...\""
         }
     },
     {
@@ -5562,7 +5562,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10003,
             "candidate": 1001,
-            "answer_feedback": "Her eyes light up like you just handed her free candy. She circles her note before you even finish the sentence."
+            "answer_feedback": "Her eyes light up like you just handed her free candy. She circles the quote twice before you even finish the sentence."
         }
     },
     {
@@ -5580,7 +5580,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10005,
             "candidate": 1001,
-            "answer_feedback": "She rolls her eyes hard enough to see the ceiling and scribbles down \"bootlicker\" in the margin."
+            "answer_feedback": "She rolls her eyes hard enough to see the ceiling, then scribbles down \"bootlicker\" in the margin."
         }
     },
     {
@@ -5589,7 +5589,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10006,
             "candidate": 1001,
-            "answer_feedback": "She beams and circles Satsuki's name with flourish. Good thing your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud."
+            "answer_feedback": "She beams and circles Satsuki's name with flourish. Good thing they're too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud."
         }
     },
     {
@@ -5598,7 +5598,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10007,
             "candidate": 1001,
-            "answer_feedback": "Her nose wrinkles as she writes his name down, then she glares at you as if you were born yesterday."
+            "answer_feedback": "\"Just out of curiosity, were you born here yesterday?\""
         }
     },
     {
@@ -5616,7 +5616,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10009,
             "candidate": 1001,
-            "answer_feedback": "She lets out a theatrical sigh and scratches down \"Undecided\" like you just wasted five years of her life."
+            "answer_feedback": "\"Uh uh, sure. Cool, I guess.\""
         }
     },
     {
@@ -5634,7 +5634,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10011,
             "candidate": 1001,
-            "answer_feedback": "Nobody wants a Security mark during election season. They huff off, and Isara bows once before hurrying down the hall."
+            "answer_feedback": "Nobody wants a Security mark during election season. They huff off, then Isara bows once before hurrying down the hall."
         }
     },
     {
@@ -5643,7 +5643,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10012,
             "candidate": 1001,
-            "answer_feedback": "You tell yourself it's not your fight. The thud of her bag hitting the floor stings."
+            "answer_feedback": "\"Not your fight. What you can't see can't hurt you.\" The thud of her bag hitting the floor still stings all the same."
         }
     },
     {
@@ -5661,7 +5661,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10014,
             "candidate": 1001,
-            "answer_feedback": "\"Are you kidding me?\" Chisato shoots it down before you finish the sentence. \"He always comes with a bill.\""
+            "answer_feedback": "\"Are you kidding me? That Guy??!\""
         }
     },
     {
@@ -5688,7 +5688,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10017,
             "candidate": 1001,
-            "answer_feedback": "Your slip is the only one without your name. She turns bright red and shoves the stack back across the table. \"Nice try, buddy. You're running.\""
+            "answer_feedback": "Your slip is the only one without your name. She turns bright red and pushes the ballot box aside. \"Nice try, buddy. You're running.\""
         }
     },
     {
@@ -5706,7 +5706,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10019,
             "candidate": 1001,
-            "answer_feedback": "Chisato nods, happy to keep it simple. \"Okay, but why would a kid with no clubs care?\" Mifuyu asks, right before a sharp knock hits the door."
+            "answer_feedback": "Chisato nods, happy to keep it simple. \"Okay, but why would a kid with no clubs care, though?\" Mifuyu asks. The door knocks before you can reply."
         }
     },
     {
@@ -5724,7 +5724,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10021,
             "candidate": 1001,
-            "answer_feedback": "You're still thinking about that girl by the lockers. Chisato tries to open her mouth and ask if this is getting off-topic, but a sharp knock silences the room."
+            "answer_feedback": "You're still thinking about that girl by the lockers. Chisato tries to open her mouth and ask if this is getting off-topic, but a sharp knock cuts her short."
         }
     },
     {
@@ -5742,7 +5742,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10023,
             "candidate": 1001,
-            "answer_feedback": "\"Trial basis. Our rules.\" Mouri looks almost amused. \"Fair enough, Oojima. Let's see how far you get.\""
+            "answer_feedback": "\"Trial basis. Our rules.\" \"Fair enough. Let's see what you've got.\""
         }
     },
     {
@@ -5769,7 +5769,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10026,
             "candidate": 1001,
-            "answer_feedback": "Mouri raises an eyebrow at the Perot reference, then lets a small chuckle. \"I had no idea you watched Larry King Live too.\""
+            "answer_feedback": "Mouri raises an eyebrow at the Perot reference, then lets out a small chuckle. \"I had no idea you watched Larry King Live too.\""
         }
     },
     {
@@ -5787,7 +5787,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10028,
             "candidate": 1001,
-            "answer_feedback": "Oboro clings to your arm all afternoon as he's passing out Yaoi Sticks. The Doujin Club practically tramples each other to sign, but everyone else looks deeply confused."
+            "answer_feedback": "Oboro clings to your arm all afternoon as he's passing out Yaoi Sticks. The Doujin Club practically tramples each other to sign, which leaves everyone else even more confused."
         }
     },
     {
@@ -5796,7 +5796,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10029,
             "candidate": 1001,
-            "answer_feedback": "She stands next to you, staring, without saying a word. Students cross to the other side of the courtyard to avoid making eye contact."
+            "answer_feedback": "\"...\" \"Uh, Michiru?\" \"...Oh... What do I say?\""
         }
     },
     {
@@ -5805,7 +5805,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10030,
             "candidate": 1001,
-            "answer_feedback": "Non-chan works the courtyard like a street magician, coming back with a pile of signatures and three marriage proposals."
+            "answer_feedback": "Non-chan works the courtyard like a street magician, and somehow she comes back with a pile of signatures and three marriage proposals."
         }
     },
     {
@@ -5814,7 +5814,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10031,
             "candidate": 1001,
-            "answer_feedback": "Kii and Ai insist on coming as a pair and spend the whole lunch period screaming at each other over who holds the pen. Disaster."
+            "answer_feedback": "Kii and Ai insist on coming as a pair anyway. It goes as well as you'd expect."
         }
     },
     {
@@ -5832,7 +5832,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10033,
             "candidate": 1001,
-            "answer_feedback": "You speed up and don't look back. Whoever it was stops following before you hit the stairs."
+            "answer_feedback": "You channel your inner Jared Tallent. Whoever that was stops following before you hit the stairs."
         }
     },
     {
@@ -5841,7 +5841,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10034,
             "candidate": 1001,
-            "answer_feedback": "Half the class laughs, then starts clapping anyway. \"At least he's honest,\" somebody yells from the back."
+            "answer_feedback": "\"AT LEAST HE'S HONEST!\""
         }
     },
     {
@@ -5850,7 +5850,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10035,
             "candidate": 1001,
-            "answer_feedback": "They've watched you sleep through third-period math for a year. Suddenly talking like a TV pundit just gets you weird looks."
+            "answer_feedback": "You're just not that cool, sorry."
         }
     },
     {
@@ -5859,7 +5859,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10036,
             "candidate": 1001,
-            "answer_feedback": "Satsuki's fans in the back row don't even bother hiding their snickering. You sit down fast."
+            "answer_feedback": "Satsuki's fans in the back don't even bother to hide their snickering."
         }
     },
     {
@@ -5886,7 +5886,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10039,
             "candidate": 1001,
-            "answer_feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you \"thin-skinned\" and spells it \"Oshima\" anyway."
+            "answer_feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you \"Oshima\" anyway."
         }
     },
     {
@@ -5904,7 +5904,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10041,
             "candidate": 1001,
-            "answer_feedback": "They shrug and take the back half of the table. You get the help, minus the full Comiket hustle."
+            "answer_feedback": "\"Alright,\" they say, voice as flat as Kansas."
         }
     },
     {
@@ -5922,7 +5922,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10043,
             "candidate": 1001,
-            "answer_feedback": "Everyone dumps their wallets onto the table. You barely hit 30,000 yen, but nobody is eating anything fancier than Indomie this month."
+            "answer_feedback": "You barely hit 30,000 yen, but nobody is eating anything fancier than Indomie this month."
         }
     },
     {
@@ -5940,7 +5940,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10045,
             "candidate": 1001,
-            "answer_feedback": "She checks Clause 7-C, confirms that a zero-interest personal loan is technically legal, and hands over 30,000 yen. \"Teacher-backed candidate\" leaks to Asougi before the ink dries."
+            "answer_feedback": "\"Why did we have this loophole again?\" Hazuki wonders as she hands you 30,000 yen. \"Teacher-backed candidate\" leaks to Asougi before the ink dries."
         }
     },
     {
@@ -5958,7 +5958,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10047,
             "candidate": 1001,
-            "answer_feedback": "You blank on the second budget number, try to guess, and hear Mifuyu wince from nine yards out."
+            "answer_feedback": "You stall by opening with \"Who am I? Why am I here?\" which only makes the crowd wonder if you're genuinely lost. You hear Mifuyu wince from field goal range."
         }
     },
     {
@@ -5985,7 +5985,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10050,
             "candidate": 1001,
-            "answer_feedback": "You wave them in. Oboro immediately tries to photobomb the lens, then Chisato hisses at him to sit down."
+            "answer_feedback": "\"Come on in!\" \"Cheeeeeeeeeese! Yoooo! Hallo every-\" \"SIT DOWN OBORO\" \"Owww, do you really need the spatula?\""
         }
     },
     {
@@ -5994,7 +5994,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10051,
             "candidate": 1001,
-            "answer_feedback": "You shut the door on Hidaka's indignant squawk. Chisato collapses back onto the couch. \"Thank god.\""
+            "answer_feedback": "\"No, thanks.\" [inaudible] \"Nope, not doing this.\" Chisato collapses back onto the couch. \"Thank god.\""
         }
     },
     {
@@ -6003,7 +6003,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10052,
             "candidate": 1001,
-            "answer_feedback": "600... 700... 800... The anchors stall with exit polls and class margins as everyone in the clubroom stares at the bar creeping up."
+            "answer_feedback": "600... 700... 800... The anchors waffle along the lines of \"feeling like a too small bathing suit on a too long ride back from the beach,\" whatever that means."
         }
     },
     {
@@ -6021,7 +6021,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10054,
             "candidate": 1001,
-            "answer_feedback": "You borrow Chisato's phone, bump the meeting to tomorrow morning, and lock the clubroom door. Oboro immediately pops the soda cans."
+            "answer_feedback": "\"I'd love to go, but Yuuki says he's holding a party tonight. Sorry.\" You slide her phone back her way."
         }
     },
     {
@@ -6030,7 +6030,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10055,
             "candidate": 1001,
-            "answer_feedback": "Mouri nods, relieved you didn't blow up the partnership. Within hours, Security moves to sideline Ayame, and Asougi's morning paper has a field day with the sloppy cover-up."
+            "answer_feedback": "\"I'm glad you understand.\" Within hours, Security moves to sideline Ayame. Asougi has a field day with the sloppy cover-up, though."
         }
     },
     {
@@ -6057,7 +6057,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10058,
             "candidate": 1001,
-            "answer_feedback": "Kii and Ai blink, caught off guard by you actually having a spine. They sulk in the corner all afternoon, and nobody talks for an hour."
+            "answer_feedback": "Kii and Ai freeze, caught off guard by you actually having a spine. They sulk in the corner all afternoon, and nobody talks for an hour."
         }
     },
     {
@@ -6066,7 +6066,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10059,
             "candidate": 1001,
-            "answer_feedback": "Chisato tears both of them for thirty seconds straight. They're back at their desks before she finishes."
+            "answer_feedback": "Chisato tears into both of them for thirty seconds straight. They're back at their desks before she finishes."
         }
     },
     {
@@ -6075,7 +6075,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10060,
             "candidate": 1001,
-            "answer_feedback": "You drop a giant stack of voter sheets on their table. They groan and shut up, and nobody brings up Isara again."
+            "answer_feedback": "You drop a giant stack of voter sheets on their table. They groan and shut up. Nobody brings up Isara again."
         }
     },
     {
@@ -6102,7 +6102,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1001,
-            "answer_feedback": "Isara's shoulders drop in relief at not being put on a poster, and Chisato nods in agreement."
+            "answer_feedback": "Isara's shoulders drop in relief at not being put on a poster. \"Yeah, let's save that for later,\" Chisato says."
         }
     },
     {
@@ -6138,7 +6138,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10067,
             "candidate": 1001,
-            "answer_feedback": "Could be better, could be worse."
+            "answer_feedback": "\"Could be better, could be worse.\""
         }
     },
     {
@@ -6147,7 +6147,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10068,
             "candidate": 1001,
-            "answer_feedback": "A little stiff for a snack club, but it makes you look like a real ticket."
+            "answer_feedback": "\"Come on Oboro, make it cooler.\""
         }
     },
     {
@@ -6156,7 +6156,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10069,
             "candidate": 1001,
-            "answer_feedback": "\"Now THAT'S a poster,\" Oboro yells, taping three copies straight to the clubroom door."
+            "answer_feedback": "\"Now THAT'S a poster,\" Oboro yells, taping three copies straight to the clubroom door. \"Surely one is enough?\" Non-chan asks. \"NO! One's for showing, one's if the first one gets dirty, one's to actually dirty!\" \"What do you mean?\""
         }
     },
     {
@@ -6183,7 +6183,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10072,
             "candidate": 1001,
-            "answer_feedback": "\"Sorry...,\" she nods once without looking up, her breathing still shallow all the way to your front door."
+            "answer_feedback": "\"Sorry... I should've...\" You try to say something else, but Chisato just sinks her head down."
         }
     },
     {
@@ -6192,7 +6192,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10073,
             "candidate": 1001,
-            "answer_feedback": "You pull her close until the shaking stops. Between sobs, it all finally comes out: her younger brother's accident, the chocolate bar he never got to eat, and the screech of brakes. When her breathing evens out, she wipes her eyes on your sleeve and mutters that she already called both sets of parents. \"I'm staying here for a while. Don't argue.\""
+            "answer_feedback": "You pull her close until the shaking stops. Between sobs, it all finally comes out: her younger brother's accident, the chocolate bar he never got to eat, and the screech of brakes. When her breathing evens out, she wipes her eyes on your sleeve. \"I called our parents. I'll be here for a while. Don't argue.\""
         }
     },
     {
@@ -6228,7 +6228,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10077,
             "candidate": 1001,
-            "answer_feedback": "You admit the budget matters, drawing a hard line against dissolving clubs. It's not a barnburner, but half the undecided commuters nod along anyway."
+            "answer_feedback": "You admit the budget matters, drawing a hard line against dissolving clubs. \"I don't know why, but I thought that would've been worse,\" Chisato says."
         }
     },
     {
@@ -6246,7 +6246,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10079,
             "candidate": 1001,
-            "answer_feedback": "The FinAid kids near the benches cheer themselves hoarse. Two club captains in the front row trade puzzled looks and wander off to the station."
+            "answer_feedback": "The FinAid kids near the benches cheer themselves hoarse. \"I thought this was the club guy?\" someone carrying a tennis racket mutters."
         }
     },
     {
@@ -6264,7 +6264,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10081,
             "candidate": 1001,
-            "answer_feedback": "Satsuki's posture stiffens and Moheiji's grin flattens for half a second as the underclassman rows cheer. Policy nerds in the front row still want numbers, though."
+            "answer_feedback": "Both of them freeze for half a second as the underclassman rows cheer. Policy nerds in the front row still want numbers, though."
         }
     },
     {
@@ -6282,7 +6282,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10083,
             "candidate": 1001,
-            "answer_feedback": "Club officers cheer from the balcony. Satsuki immediately starts writing notes to wreck your math."
+            "answer_feedback": "Club officers cheer from the balcony. Just try not to look to your left; Medusa is there."
         }
     },
     {
@@ -6300,7 +6300,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10085,
             "candidate": 1001,
-            "answer_feedback": "Letting clubs shop off-campus costs the school zero yen, and the hall nods along. Mouri's face goes stone-cold, and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder."
+            "answer_feedback": "Letting clubs shop off-campus costs the school zero yen, you say. Mouri's face goes stone-cold, and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder."
         }
     },
     {
@@ -6309,7 +6309,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10086,
             "candidate": 1001,
-            "answer_feedback": "\"I don't care if Mouri was born in Takafuji or on Mars; I care about his stalled reforms.\" The hall chuckles, and Mouri actually looks amused at the jab from the front row."
+            "answer_feedback": "\"I don't care if Mouri was born in Takafuji or on Mars; I care about his stalled reforms.\" The hall chuckles, and Mouri actually looks amused at the jab."
         }
     },
     {
@@ -6318,7 +6318,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10087,
             "candidate": 1001,
-            "answer_feedback": "Half the auditorium cracks up. In the front row, Mouri's faint smile vanishes."
+            "answer_feedback": "\"Why bother about his birth certificate if he already lives by the first rule of spending: why buy one padlock when you can have two at twice the price?\""
         }
     },
     {
@@ -6354,7 +6354,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10091,
             "candidate": 1001,
-            "answer_feedback": "Loud cheers from the FinAid row, dead silent otherwise."
+            "answer_feedback": "FinAid students cheer as if Haru Urara won a race."
         }
     },
     {
@@ -6399,7 +6399,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10096,
             "candidate": 1001,
-            "answer_feedback": "Creative clubs love the idea of open-market shopping, but you just crossed Mouri's red line. By evening, Mouri pulls Security's people out and leaves you running solo."
+            "answer_feedback": "Creative clubs love the idea of open-market shopping. Mouri is the opposite of \"creative clubs,\" though. By evening, he pulls his people out and leaves you running solo."
         }
     },
     {
@@ -6408,7 +6408,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10097,
             "candidate": 1001,
-            "answer_feedback": "Three fringe clubs take Moheiji's money and stop showing up to flyer shifts."
+            "answer_feedback": "The Origami Club, Radio Archive, and Model Railroading take Moheiji's money and stop showing up to flyer shifts."
         }
     },
     {
@@ -6444,7 +6444,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10101,
             "candidate": 1001,
-            "answer_feedback": "You pack up and haul the table down the walkway. Giving up the busy Metro Station frustrates your volunteers, but Satsuki actually sends a two-word nod your way at lunch."
+            "answer_feedback": "You pack up and haul the table down the walkway. \"Hey Oboro, I keep having this nagging feeling that I've forgotten something.\" \"Hey, if you've forgotten it, then it probably wasn't all that important.\" \"Yeah, I guess...\" [Sometime later] \"Ami, is this our speaker?\""
         }
     },
     {
@@ -6471,7 +6471,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10105,
             "candidate": 1001,
-            "answer_feedback": "You and Isara spend all day knocking on doors and eating crow across campus. Half your crew is still grumpy about the HR mess, but by sunset most of them show back up at HQ anyway."
+            "answer_feedback": "You and Isara spend all day knocking on doors and eating crow around town. Half your crew is still grumpy about the HR mess, but by sunset most of them show back up at HQ anyway."
         }
     },
     {
@@ -6507,7 +6507,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10109,
             "candidate": 1001,
-            "answer_feedback": "Satsuki fires back with budget discipline, but the balcony still boos her the second she finishes."
+            "answer_feedback": "For some reason, a tomato stand just appeared outside the Main Hall. They say it's free for AHW students."
         }
     },
     {
@@ -6516,7 +6516,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10110,
             "candidate": 1001,
-            "answer_feedback": "Satsuki repeats her solvency line verbatim. FinAid cheers you as the middle rows sit on their hands."
+            "answer_feedback": "Satsuki repeats her solvency line verbatim. \"Does she work for Navient?\" you think to yourself."
         }
     },
     {
@@ -6534,7 +6534,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10112,
             "candidate": 1001,
-            "answer_feedback": "Chisato marches straight to the Annex Hall and shoves two Treasury aides at once until the cameras swing her way."
+            "answer_feedback": "Chisato marches straight to the Annex Hall and shoves two Treasury aides aside."
         }
     },
     {
@@ -6552,7 +6552,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10114,
             "candidate": 1001,
-            "answer_feedback": "You lead your team out the back exit, leaving the Annex Hall entirely to Treasury and General Affairs. Tomorrow's front page acts like you barely showed up."
+            "answer_feedback": "\"Are you really, really, really sure about this?\" Mifuyu says, mustering as much power as she can to push you back, failing anyway."
         }
     },
     {
@@ -6588,7 +6588,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10118,
             "candidate": 1001,
-            "answer_feedback": "Non-chan rolls out a custom-wired podium with a salvaged PA array, blinking voltage meters, and a mic stand that hums like a microwave. A line of students vents about the Council through it until the bell rings."
+            "answer_feedback": "Non-chan rolls out a custom-wired podium with a salvaged PA array and a mic stand that hums like a microwave. A line of students vents about the Council through it until the bell rings."
         }
     },
     {
@@ -6615,7 +6615,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10121,
             "candidate": 1001,
-            "answer_feedback": "Not sentimental, but by midnight everyone knows their morning post by heart."
+            "answer_feedback": "Not sentimental, but now everyone knows their morning post by heart."
         }
     },
     {
@@ -9357,7 +9357,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "She beams and immediately starts running through her questionnaire."
+                        "feedback": "\"Awesome! Let me see...\""
                     }
                 ]
             },
@@ -9410,7 +9410,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Her eyes light up like you just handed her free candy. She circles her note before you even finish the sentence."
+                        "feedback": "Her eyes light up like you just handed her free candy. She circles the quote twice before you even finish the sentence."
                     }
                 ]
             },
@@ -9450,7 +9450,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "She rolls her eyes hard enough to see the ceiling and scribbles down \"bootlicker\" in the margin."
+                        "feedback": "She rolls her eyes hard enough to see the ceiling, then scribbles down \"bootlicker\" in the margin."
                     }
                 ]
             }
@@ -9495,7 +9495,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "She beams and circles Satsuki's name with flourish. Good thing your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud."
+                        "feedback": "She beams and circles Satsuki's name with flourish. Good thing they're too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud."
                     }
                 ]
             },
@@ -9523,7 +9523,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Her nose wrinkles as she writes his name down, then she glares at you as if you were born yesterday."
+                        "feedback": "\"Just out of curiosity, were you born here yesterday?\""
                     }
                 ]
             },
@@ -9574,7 +9574,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "She lets out a theatrical sigh and scratches down \"Undecided\" like you just wasted five years of her life."
+                        "feedback": "\"Uh uh, sure. Cool, I guess.\""
                     }
                 ]
             }
@@ -9632,7 +9632,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Nobody wants a Security mark during election season. They huff off, and Isara bows once before hurrying down the hall."
+                        "feedback": "Nobody wants a Security mark during election season. They huff off, then Isara bows once before hurrying down the hall."
                     }
                 ]
             },
@@ -9655,7 +9655,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You tell yourself it's not your fight. The thud of her bag hitting the floor stings."
+                        "feedback": "\"Not your fight. What you can't see can't hurt you.\" The thud of her bag hitting the floor still stings all the same."
                     }
                 ]
             }
@@ -9713,7 +9713,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "\"Are you kidding me?\" Chisato shoots it down before you finish the sentence. \"He always comes with a bill.\""
+                        "feedback": "\"Are you kidding me? That Guy??!\""
                     }
                 ]
             },
@@ -9804,7 +9804,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Your slip is the only one without your name. She turns bright red and shoves the stack back across the table. \"Nice try, buddy. You're running.\""
+                        "feedback": "Your slip is the only one without your name. She turns bright red and pushes the ballot box aside. \"Nice try, buddy. You're running.\""
                     }
                 ]
             },
@@ -9872,7 +9872,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Chisato nods, happy to keep it simple. \"Okay, but why would a kid with no clubs care?\" Mifuyu asks, right before a sharp knock hits the door."
+                        "feedback": "Chisato nods, happy to keep it simple. \"Okay, but why would a kid with no clubs care, though?\" Mifuyu asks. The door knocks before you can reply."
                     }
                 ]
             },
@@ -9938,7 +9938,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You're still thinking about that girl by the lockers. Chisato tries to open her mouth and ask if this is getting off-topic, but a sharp knock silences the room."
+                        "feedback": "You're still thinking about that girl by the lockers. Chisato tries to open her mouth and ask if this is getting off-topic, but a sharp knock cuts her short."
                     }
                 ]
             }
@@ -10011,7 +10011,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"Trial basis. Our rules.\" Mouri looks almost amused. \"Fair enough, Oojima. Let's see how far you get.\""
+                        "feedback": "\"Trial basis. Our rules.\" \"Fair enough. Let's see what you've got.\""
                     }
                 ]
             },
@@ -10099,7 +10099,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "Security's ground game rolls out like clockwork. Your clubmates hate it, and two sophomores ask if you're angling for a Security gig too."
+                        "feedback": "Your clubmates hate the stuffiness, and two sophomores ask if you're angling for a Security gig."
                     }
                 ]
             },
@@ -10263,7 +10263,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Mouri raises an eyebrow at the Perot reference, then lets a small chuckle. \"I had no idea you watched Larry King Live too.\""
+                        "feedback": "Mouri raises an eyebrow at the Perot reference, then lets out a small chuckle. \"I had no idea you watched Larry King Live too.\""
                     }
                 ]
             },
@@ -10326,7 +10326,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Oboro clings to your arm all afternoon as he's passing out Yaoi Sticks. The Doujin Club practically tramples each other to sign, but everyone else looks deeply confused."
+                        "feedback": "Oboro clings to your arm all afternoon as he's passing out Yaoi Sticks. The Doujin Club practically tramples each other to sign, which leaves everyone else even more confused."
                     }
                 ]
             },
@@ -10349,7 +10349,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "She stands next to you, staring, without saying a word. Students cross to the other side of the courtyard to avoid making eye contact."
+                        "feedback": "\"...\" \"Uh, Michiru?\" \"...Oh... What do I say?\""
                     }
                 ]
             },
@@ -10372,7 +10372,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "Non-chan works the courtyard like a street magician, coming back with a pile of signatures and three marriage proposals."
+                        "feedback": "Non-chan works the courtyard like a street magician, and somehow she comes back with a pile of signatures and three marriage proposals."
                     }
                 ]
             },
@@ -10395,7 +10395,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "Kii and Ai insist on coming as a pair and spend the whole lunch period screaming at each other over who holds the pen. Disaster."
+                        "feedback": "Kii and Ai insist on coming as a pair anyway. It goes as well as you'd expect."
                     }
                 ]
             }
@@ -10440,7 +10440,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Non-chan's \"soapbox\" turns out to be a motorized riser wired with salvaged directional speakers and a sketchy battery pack that smells faintly of ozone. Half the quad stops just to see if it'll catch fire, and by fourth period you've got a real crowd listening."
+                        "feedback": "Non-chan's \"soapbox\" turns out to be a motorized riser wired with salvaged directional speakers and a sketchy battery pack that smells faintly of ozone. Half the quad stops just to see if it'll catch fire. It doesn't, but now the Athletic Field has a suspiciously soapbox-sized hole that's 3 feet deep."
                     }
                 ]
             },
@@ -10473,7 +10473,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You talk the nocturnal techies in Veritas into running off extra flyers on their club printer. By sunset, the hallway looks like a festival alley."
+                        "feedback": "You talk the Veritas girls into printing extra flyers on their club printer. By sunset, the hallway looks like a festival alley."
                     }
                 ]
             },
@@ -10501,7 +10501,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Passing Security officers watch you like a hawk. The FinAid kids look stunned that a candidate actually walked down their hallway."
+                        "feedback": "The FinAid kids look stunned that a candidate actually walked down their hallway."
                     }
                 ]
             }
@@ -10577,7 +10577,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "She clams up immediately and stares at a shelf of soy sauce until you stop asking."
+                        "feedback": "\"... Do you like Kikkoman?\""
                     }
                 ]
             }
@@ -10620,7 +10620,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You speed up and don't look back. Whoever it was stops following before you hit the stairs."
+                        "feedback": "You channel your inner Jared Tallent. Whoever that was stops following before you hit the stairs."
                     }
                 ]
             }
@@ -10660,7 +10660,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Half the class laughs, then starts clapping anyway. \"At least he's honest,\" somebody yells from the back."
+                        "feedback": "\"AT LEAST HE'S HONEST!\""
                     }
                 ]
             },
@@ -10698,7 +10698,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "They've watched you sleep through third-period math for a year. Suddenly talking like a TV pundit just gets you weird looks."
+                        "feedback": "You're just not that cool, sorry."
                     }
                 ]
             },
@@ -10731,7 +10731,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Satsuki's fans in the back row don't even bother hiding their snickering. You sit down fast."
+                        "feedback": "Satsuki's fans in the back don't even bother to hide their snickering."
                     }
                 ]
             }
@@ -10817,7 +10817,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you \"thin-skinned\" and spells it \"Oshima\" anyway."
+                        "feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you \"Oshima\" anyway."
                     }
                 ]
             }
@@ -11001,7 +11001,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "They shrug and take the back half of the table. You get the help, minus the full Comiket hustle."
+                        "feedback": "\"Alright,\" they say, voice as flat as Kansas."
                     }
                 ]
             },
@@ -11145,7 +11145,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Oboro nearly cries when the new snack crates arrive. Mifuyu stares at the ledger line and mutters that you're going to get audited."
+                        "feedback": "\"This is gonna come back to us, Yuuki,\" Mifuyu warns."
                     }
                 ]
             }
@@ -11175,7 +11175,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Everyone dumps their wallets onto the table. You barely hit 30,000 yen, but nobody is eating anything fancier than Indomie this month."
+                        "feedback": "You barely hit 30,000 yen, but nobody is eating anything fancier than Indomie this month."
                     }
                 ]
             },
@@ -11236,7 +11236,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "She checks Clause 7-C, confirms that a zero-interest personal loan is technically legal, and hands over 30,000 yen. \"Teacher-backed candidate\" leaks to Asougi before the ink dries."
+                        "feedback": "\"Why did we have this loophole again?\" Hazuki wonders as she hands you 30,000 yen. \"Teacher-backed candidate\" leaks to Asougi before the ink dries."
                     }
                 ]
             },
@@ -11290,7 +11290,7 @@ const takafujiBank = {
                                 "val": -4
                             }
                         ],
-                        "feedback": "Asougi catches wind of the transfer mid-wire. Mouri kills the payment on the spot, denies ever knowing you, and pulls Security's people out before lunch."
+                        "feedback": "Asougi catches wind of the transfer. Mouri kills it on the spot, denies ever knowing you, and pulls Security's people out before lunch."
                     }
                 ]
             }
@@ -11325,7 +11325,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You blank on the second budget number, try to guess, and hear Mifuyu wince from nine yards out."
+                        "feedback": "You stall by opening with \"Who am I? Why am I here?\" which only makes the crowd wonder if you're genuinely lost. You hear Mifuyu wince from field goal range."
                     }
                 ]
             },
@@ -11407,7 +11407,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You stumble on your words a little bit, but the crowd claps at the end anyway."
+                        "feedback": "You stumble on your words a little bit. The crowd appreciates the honesty, at least."
                     },
                     {
                         "cond": "[Poise < 0]",
@@ -11458,7 +11458,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You wave them in. Oboro immediately tries to photobomb the lens, then Chisato hisses at him to sit down."
+                        "feedback": "\"Come on in!\" \"Cheeeeeeeeeese! Yoooo! Hallo every-\" \"SIT DOWN OBORO\" \"Owww, do you really need the spatula?\""
                     }
                 ]
             },
@@ -11481,7 +11481,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You shut the door on Hidaka's indignant squawk. Chisato collapses back onto the couch. \"Thank god.\""
+                        "feedback": "\"No, thanks.\" [inaudible] \"Nope, not doing this.\" Chisato collapses back onto the couch. \"Thank god.\""
                     }
                 ]
             }
@@ -11511,7 +11511,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Chisato pulls the chairs around the TV. Michiru cracks open a box of Yaoi Sticks as Mifuyu pours chamomile tea for everyone."
+                        "feedback": "\"Oboro, can you bring the anchovy ones in the corner?\" \"Anchovy? You sure?\" \"Yeah, not feeling anything sweet right now.\""
                     }
                 ]
             },
@@ -11553,7 +11553,7 @@ const takafujiBank = {
                     {
                         "cond": "",
                         "effects": [],
-                        "feedback": "600... 700... 800... The anchors stall with exit polls and class margins as everyone in the clubroom stares at the bar creeping up."
+                        "feedback": "600... 700... 800... The anchors waffle along the lines of \"feeling like a too small bathing suit on a too long ride back from the beach,\" whatever that means."
                     }
                 ]
             }
@@ -11705,7 +11705,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You borrow Chisato's phone, bump the meeting to tomorrow morning, and lock the clubroom door. Oboro immediately pops the soda cans."
+                        "feedback": "\"I'd love to go, but Yuuki says he's holding a party tonight. Sorry.\" You slide her phone back her way."
                     }
                 ]
             }
@@ -11746,7 +11746,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Halfway to dawn, Chisato catches Mifuyu looking pale over the budget sheets and drapes a blanket over her shoulders with chamomile tea. Everyone shows up to first period looking like zombies, each carrying 800 flyers."
+                        "feedback": "Halfway to dawn, Chisato catches Mifuyu looking pale over the budget sheets and drapes a blanket over her shoulders. Everyone shows up to first period looking like zombies, each carrying 800 flyers."
                     }
                 ]
             },
@@ -11769,7 +11769,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"Go home,\" you tell Chisato, taking the marker out of her hand. She doesn't even argue."
+                        "feedback": "\"Go home.\" \"Yeah, good idea.\""
                     }
                 ]
             }
@@ -11843,7 +11843,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You give Asougi nothing to work with and talk about club budgets until they wander off."
+                        "feedback": "You talk about club budgets until they doze off. Not as cool as Satsuki, but hey, it gets the job done."
                     }
                 ]
             },
@@ -11911,7 +11911,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Mouri nods, relieved you didn't blow up the partnership. Within hours, Security moves to sideline Ayame, and Asougi's morning paper has a field day with the sloppy cover-up."
+                        "feedback": "\"I'm glad you understand.\" Within hours, Security moves to sideline Ayame. Asougi has a field day with the sloppy cover-up, though."
                     }
                 ]
             },
@@ -12030,7 +12030,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You pull up a chair and start splitting her list between Mifuyu, Non-chan, Oboro, and yourself. Halfway through, she actually laughs."
+                        "feedback": "\"Let Non-chan handle the 3rd-Years, Mifuyu... Mifuyu can go to the Asougi Office, Oboro and I handle the Metro Station. What do you think?\" She giggles for a while."
                     }
                 ]
             },
@@ -12053,7 +12053,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You lay out the precinct totals on the table. A little dry for 7AM, but she still nods and gets back to work."
+                        "feedback": "\"Not the sentimental guy, huh? Roger, Boss!\""
                     }
                 ]
             }
@@ -12088,7 +12088,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Kii and Ai blink, caught off guard by you actually having a spine. They sulk in the corner all afternoon, and nobody talks for an hour."
+                        "feedback": "Kii and Ai freeze, caught off guard by you actually having a spine. They sulk in the corner all afternoon, and nobody talks for an hour."
                     }
                 ]
             },
@@ -12111,7 +12111,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Chisato tears both of them for thirty seconds straight. They're back at their desks before she finishes."
+                        "feedback": "Chisato tears into both of them for thirty seconds straight. They're back at their desks before she finishes."
                     }
                 ]
             },
@@ -12134,7 +12134,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You drop a giant stack of voter sheets on their table. They groan and shut up, and nobody brings up Isara again."
+                        "feedback": "You drop a giant stack of voter sheets on their table. They groan and shut up. Nobody brings up Isara again."
                     }
                 ]
             }
@@ -12230,7 +12230,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Isara's shoulders drop in relief at not being put on a poster, and Chisato nods in agreement."
+                        "feedback": "Isara's shoulders drop in relief at not being put on a poster. \"Yeah, let's save that for later,\" Chisato says."
                     }
                 ]
             }
@@ -12316,7 +12316,7 @@ const takafujiBank = {
                                 "val": -100
                             }
                         ],
-                        "feedback": "You tell her everything, including that drunken kiss way before the election. Satsuki doesn't raise her voice once. She just unlocks the door when the hall clears. \"Get out.\""
+                        "feedback": "You tell her everything, including that drunken kiss from way before the election. \"...\" \"I think they're done?\" \"Good. Get out.\""
                     }
                 ]
             },
@@ -12334,7 +12334,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss. Satsuki studies your face for ten long seconds, then agrees to help you until the hall clears."
+                        "feedback": "You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss. She stares at you, unblinking, then lets you stay until the coast clears."
                     }
                 ]
             },
@@ -12357,7 +12357,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Satsuki freezes for a split second. Outside, searching footsteps and hushed voices sweep past her door. Instead of turning you in, she locks it and offers you shelter on one strict condition: you tell her the whole truth about your relationship with her half-sister, Hazuki. What do you do?"
+        "prompt": "Satsuki freezes for a split second. Outside, searching footsteps and hushed voices sweep past her door. Instead of turning you in, she locks it and offers you shelter on one strict condition: tell her the whole truth about your relationship with her half-sister, Hazuki. What do you do?"
     },
     "Q23": {
         "id": "Q23",
@@ -12392,7 +12392,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Could be better, could be worse."
+                        "feedback": "\"Could be better, could be worse.\""
                     }
                 ]
             },
@@ -12420,7 +12420,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "A little stiff for a snack club, but it makes you look like a real ticket."
+                        "feedback": "\"Come on Oboro, make it cooler.\""
                     }
                 ]
             },
@@ -12448,7 +12448,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "\"Now THAT'S a poster,\" Oboro yells, taping three copies straight to the clubroom door."
+                        "feedback": "\"Now THAT'S a poster,\" Oboro yells, taping three copies straight to the clubroom door. \"Surely one is enough?\" Non-chan asks. \"NO! One's for showing, one's if the first one gets dirty, one's to actually dirty!\" \"What do you mean?\""
                     }
                 ]
             },
@@ -12519,7 +12519,7 @@ const takafujiBank = {
                                 "val": -4
                             }
                         ],
-                        "feedback": "\"Sorry...,\" she nods once without looking up, her breathing still shallow all the way to your front door."
+                        "feedback": "\"Sorry... I should've...\" You try to say something else, but Chisato just sinks her head down."
                     }
                 ]
             }
@@ -12544,7 +12544,7 @@ const takafujiBank = {
                                 "val": 6
                             }
                         ],
-                        "feedback": "You pull her close until the shaking stops. Between sobs, it all finally comes out: her younger brother's accident, the chocolate bar he never got to eat, and the screech of brakes. When her breathing evens out, she wipes her eyes on your sleeve and mutters that she already called both sets of parents. \"I'm staying here for a while. Don't argue.\""
+                        "feedback": "You pull her close until the shaking stops. Between sobs, it all finally comes out: her younger brother's accident, the chocolate bar he never got to eat, and the screech of brakes. When her breathing evens out, she wipes her eyes on your sleeve. \"I called our parents. I'll be here for a while. Don't argue.\""
                     }
                 ]
             },
@@ -12688,7 +12688,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You admit the budget matters, drawing a hard line against dissolving clubs. It's not a barnburner, but half the undecided commuters nod along anyway."
+                        "feedback": "You admit the budget matters, drawing a hard line against dissolving clubs. \"I don't know why, but I thought that would've been worse,\" Chisato says."
                     }
                 ]
             },
@@ -12769,7 +12769,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "The FinAid kids near the benches cheer themselves hoarse. Two club captains in the front row trade puzzled looks and wander off to the station."
+                        "feedback": "The FinAid kids near the benches cheer themselves hoarse. \"I thought this was the club guy?\" someone carrying a tennis racket mutters."
                     }
                 ]
             }
@@ -12837,7 +12837,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Satsuki's posture stiffens and Moheiji's grin flattens for half a second as the underclassman rows cheer. Policy nerds in the front row still want numbers, though."
+                        "feedback": "Both of them freeze for half a second as the underclassman rows cheer. Policy nerds in the front row still want numbers, though."
                     }
                 ]
             },
@@ -12920,7 +12920,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Club officers cheer from the balcony. Satsuki immediately starts writing notes to wreck your math."
+                        "feedback": "Club officers cheer from the balcony. Just try not to look to your left; Medusa is there."
                     }
                 ]
             },
@@ -12996,7 +12996,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Letting clubs shop off-campus costs the school zero yen, and the hall nods along. Mouri's face goes stone-cold, and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder."
+                        "feedback": "Letting clubs shop off-campus costs the school zero yen, you say. Mouri's face goes stone-cold, and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder."
                     }
                 ]
             }
@@ -13036,7 +13036,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "\"I don't care if Mouri was born in Takafuji or on Mars; I care about his stalled reforms.\" The hall chuckles, and Mouri actually looks amused at the jab from the front row."
+                        "feedback": "\"I don't care if Mouri was born in Takafuji or on Mars; I care about his stalled reforms.\" The hall chuckles, and Mouri actually looks amused at the jab."
                     }
                 ]
             },
@@ -13064,7 +13064,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Half the auditorium cracks up. In the front row, Mouri's faint smile vanishes."
+                        "feedback": "\"Why bother about his birth certificate if he already lives by the first rule of spending: why buy one padlock when you can have two at twice the price?\""
                     }
                 ]
             },
@@ -13193,7 +13193,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Loud cheers from the FinAid row, dead silent otherwise."
+                        "feedback": "FinAid students cheer as if Haru Urara won a race."
                     }
                 ]
             },
@@ -13496,7 +13496,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Creative clubs love the idea of open-market shopping, but you just crossed Mouri's red line. By evening, Mouri pulls Security's people out and leaves you running solo."
+                        "feedback": "Creative clubs love the idea of open-market shopping. Mouri is the opposite of \"creative clubs,\" though. By evening, he pulls his people out and leaves you running solo."
                     }
                 ]
             },
@@ -13524,7 +13524,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Three fringe clubs take Moheiji's money and stop showing up to flyer shifts."
+                        "feedback": "The Origami Club, Radio Archive, and Model Railroading take Moheiji's money and stop showing up to flyer shifts."
                     }
                 ]
             }
@@ -13582,7 +13582,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You listen to his pitch and turn him down flat. Sitting down with him at all is enough for Non-chan. She picks up her bag and leaves anyway."
+                        "feedback": "\"... I know where I am... but I just can't. Sorry.\" Entertaining him at all is enough for Non-chan. She picks up her bag and leaves anyway."
                     }
                 ]
             },
@@ -13749,7 +13749,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You pack up and haul the table down the walkway. Giving up the busy Metro Station frustrates your volunteers, but Satsuki actually sends a two-word nod your way at lunch."
+                        "feedback": "You pack up and haul the table down the walkway. \"Hey Oboro, I keep having this nagging feeling that I've forgotten something.\" \"Hey, if you've forgotten it, then it probably wasn't all that important.\" \"Yeah, I guess...\" [Sometime later] \"Ami, is this our speaker?\""
                     }
                 ]
             }
@@ -13812,7 +13812,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You take your assigned minder out for lunch in town. Away from campus, her shoulders drop an inch, and she actually mutters \"Thanks\" over apple pie."
+                        "feedback": "You take your assigned minder out for lunch in town. Away from campus, her shoulders drop an inch, then she mutters \"Thanks\" over apple pie."
                     }
                 ]
             },
@@ -13911,7 +13911,7 @@ const takafujiBank = {
                                 "val": 25
                             }
                         ],
-                        "feedback": "You and Isara spend all day knocking on doors and eating crow across campus. Half your crew is still grumpy about the HR mess, but by sunset most of them show back up at HQ anyway."
+                        "feedback": "You and Isara spend all day knocking on doors and eating crow around town. Half your crew is still grumpy about the HR mess, but by sunset most of them show back up at HQ anyway."
                     },
                     {
                         "cond": "Else",
@@ -14067,7 +14067,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You lay everything out on the clubroom table. By morning, Security immediately pulls the plug, leaving you on a shoestring budget."
+                        "feedback": "You lay everything out on the clubroom table. Next morning, Security immediately pulls the plug, leaving you stranded."
                     }
                 ]
             },
@@ -14100,7 +14100,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You make up a weak excuse for disappearing and pocket the files. Working with Mouri strains your bond with Chisato and the club, but General Affairs is left scrambling to explain the leak."
+                        "feedback": "\"Sorry for being late! I got stuck in uh... traffic. Yeah.\" You're really bad at lying."
                     }
                 ]
             },
@@ -14123,7 +14123,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You slip past Security's watch and find Michiru by the River Lock Gate, clutching Kana's harmonica to her chest. When you tell her Kana is alive, she stops crying and stares at you like the ground just shifted."
+                        "feedback": "You slip past Security's watch and find Michiru by the River Lock Gate, clutching Kana's harmonica to her chest. \"Michiru! Michiru! I've got... I've got... [hyperventilating] She's here! Kana!\" She rushes you, bawling her eyes out."
                     }
                 ]
             }
@@ -14186,7 +14186,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Moheiji laughs like you just told a great joke. \"Partners bring voters, kid. What are you bringing? An empty clubroom?\" He slides his talking points across the desk anyway."
+                        "feedback": "Moheiji laughs like you just told a great joke. \"Partners bring voters, kid. What are you bringing? Empty clubroom?\" He slides his talking points across the desk anyway."
                     }
                 ]
             }
@@ -14269,7 +14269,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Satsuki fires back with budget discipline, but the balcony still boos her the second she finishes."
+                        "feedback": "For some reason, a tomato stand just appeared outside the Main Hall. They say it's free for AHW students."
                     }
                 ]
             },
@@ -14302,7 +14302,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Satsuki repeats her solvency line verbatim. FinAid cheers you as the middle rows sit on their hands."
+                        "feedback": "Satsuki repeats her solvency line verbatim. \"Does she work for Navient?\" you think to yourself."
                     }
                 ]
             },
@@ -14365,7 +14365,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Moheiji laughs it off as \"friendly networking,\" and half the undecideds clearly don't buy it."
+                        "feedback": "\"Friendly networking, of course...\" \"...\" \"Please clap.\""
                     }
                 ]
             },
@@ -14456,7 +14456,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Your corner cheers, but the two trade one look and dismiss it as slogan-slinging."
+                        "feedback": "They trade one look and dismiss it as slogan-slinging."
                     }
                 ]
             },
@@ -14527,7 +14527,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "The moderator kills your mic mid-sentence and reads the decorum rule out loud. Oboro winces so hard he snaps the Yaoi Stick in his hand."
+                        "feedback": "\"Please maintain decorum in the chamber, Candidate.\" Oboro winces so hard he snaps the Yaoi Stick in his hand."
                     }
                 ]
             }
@@ -14567,7 +14567,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Chisato marches straight to the Annex Hall and shoves two Treasury aides at once until the cameras swing her way."
+                        "feedback": "Chisato marches straight to the Annex Hall and shoves two Treasury aides aside."
                     }
                 ]
             },
@@ -14623,7 +14623,7 @@ const takafujiBank = {
                                 "val": -4
                             }
                         ],
-                        "feedback": "You lead your team out the back exit, leaving the Annex Hall entirely to Treasury and General Affairs. Tomorrow's front page acts like you barely showed up."
+                        "feedback": "\"Are you really, really, really sure about this?\" Mifuyu says, mustering as much power as she can to push you back, failing anyway."
                     }
                 ]
             },
@@ -14763,7 +14763,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Non-chan rolls out a custom-wired podium with a salvaged PA array, blinking voltage meters, and a mic stand that hums like a microwave. A line of students vents about the Council through it until the bell rings."
+                        "feedback": "Non-chan rolls out a custom-wired podium with a salvaged PA array and a mic stand that hums like a microwave. A line of students vents about the Council through it until the bell rings."
                     }
                 ]
             }
@@ -14832,7 +14832,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Security logs the damage by the book. You doubt they understood that a bombing just happened on campus."
+                        "feedback": "Security logs the damage by the book. \"Do you think they understand we just got bombed?\" Chisato whispers."
                     },
                     {
                         "cond": "(Route = D)",
@@ -14866,7 +14866,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "The shopkeeper tears up behind the counter, insisting somebody must have lifted her key ring while she was stocking shelves."
+                        "feedback": "The shopkeeper tears up behind the counter, insisting somebody must have lifted her key ring while she was stocking the shelves."
                     }
                 ]
             },
@@ -14992,7 +14992,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You wrap his lines inside your own. Moheiji chuckles when he hears the recording, happy enough as long as Satsuki bleeds."
+                        "feedback": "You wrap his lines inside your own. Moheiji chuckles when he hears the recording."
                     }
                 ]
             },
@@ -15025,7 +15025,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You mumble through his bullet points with zero energy. Before seventh period ends, Moheiji texts: \"Wake up, kid. We had a deal.\""
+                        "feedback": "\"As I was saying... this is why... uh... we need to make sure... Satsuki doesn't win. Yeah.\" Before seventh period ends, Moheiji texts: \"Wake up, kid. We had a deal.\""
                     }
                 ]
             }
@@ -15111,7 +15111,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Not sentimental, but by midnight everyone knows their morning post by heart."
+                        "feedback": "Not sentimental, but now everyone knows their morning post by heart."
                     }
                 ]
             }
@@ -15293,7 +15293,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You nod along and take his draft speech. Moheiji buys it completely, patting your back as he walks out."
+                        "feedback": "You nod along and take his drafted speech. \"Good kid.\""
                     }
                 ]
             },
@@ -15326,7 +15326,7 @@ const takafujiBank = {
                                 "val": 0
                             }
                         ],
-                        "feedback": "\"Shame, kid, I really liked you.\" By dinner, General Affairs has pulled your permits, stripped your posters, and locked the equipment closet."
+                        "feedback": "\"Shame, kid, I really liked you.\" By dinner, your clubroom somehow looks even more barren than it already was."
                     }
                 ]
             }
@@ -15451,7 +15451,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Mifuyu walks in with her binders full of colors. Chisato hovers anxiously by the doorway in case the midnight stress gets to her fragile health. In just 33 minutes, every single yen checks out and the Election Committee members look shellshocked."
+                        "feedback": "Mifuyu walks in with her binders full of colors. Chisato hovers anxiously by the doorway in case the midnight stress gets to her fragile health. In just 33 minutes, every single yen checks out and the Election Committee members leave looking shellshocked."
                     }
                 ]
             },
@@ -15554,7 +15554,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Six cans of Frenzy MAX and a borrowed Veritas macro later, you turn in an airtight sheet at 5:57AM. Everyone looks half-dead, but your name stays on the ballot."
+                        "feedback": "A borrowed Veritas macro later, you turn in an airtight sheet at 5:57AM. Everyone looks half-dead, but at least your name stays on the ballot."
                     }
                 ]
             }
@@ -15589,7 +15589,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Chisato stares at you like she doesn't know who's standing in the doorway, then puts her face in her hands and stops talking."
+                        "feedback": "\"Who are you...\" \"Don't... just... don't say anything,\" she follows, her face buried."
                     }
                 ]
             },
@@ -15657,7 +15657,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You sit down under the fluorescent lights and start lettering signs on scrap cardboard with a dying marker. Chisato grabs a second marker and sits next to you."
+                        "feedback": "You sit down under the fluorescent lights and start lettering signs on scrap cardboard with a dying marker. Chisato grabs a second marker and sits next to you. \"Gimme that.\""
                     }
                 ]
             },
@@ -15793,7 +15793,7 @@ const takafujiBank = {
                                 "val": "Z1"
                             }
                         ],
-                        "feedback": "She catches on to you rushing, laughs once, and kills the line. You find Chisato ten minutes too late for the podium."
+                        "feedback": "\"If it isn't Mr. Cheeky on the line...\" She never stops rambling. You find Chisato ten minutes too late for the podium."
                     }
                 ]
             },
@@ -15867,7 +15867,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You yell loud enough to make every Asougi camera in the foyer spin around. The marshals step aside fast."
+                        "feedback": "\"OOOOOOOOOIII! OOOOIIII!! HIDAKA!!!!\" The marshals step aside fast."
                     },
                     {
                         "cond": "[Fail]",
@@ -16109,7 +16109,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "Q37E-1",
-                "text": "Swallow my pride, take a steady breath, and play the part I agreed to",
+                "text": "Swallow my pride and play the part I agreed to",
                 "outcomes": [
                     {
                         "cond": "",
@@ -16125,7 +16125,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You straighten your blazer and walk with his script folded in your hand."
+                        "feedback": "\"Sorry, everyone,\" you say, smashing your head against the mirror backstage. You see red."
                     }
                 ]
             },
@@ -16153,7 +16153,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Election Day arrives. Because you're under Moheiji's wing, General Affairs escorts greet you at your door and guide you smoothly to the Main Hall. Students in the hallway trade sideways looks, assuming you've become Moheiji's sidekick. In the wings of the stage, Moheiji flashes you an easy, expectant thumbs-up. Satsuki watches you coolly from across the aisle."
+        "prompt": "Election Day arrives. Because you're under Moheiji's wing, General Affairs escorts greet you at your door and guide you smoothly to the Main Hall. Students in the hallway trade sideways looks, assuming you've become Moheiji's sidekick. What do you do?"
     },
     "Q40ABCD": {
         "id": "Q40ABCD",
@@ -16249,7 +16249,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You straighten your collar and lay out fair club audits and FinAid reform without letting your voice shake once. Satsuki actually nods from the front row."
+                        "feedback": "You straighten your collar and lay out your reforms without letting your voice shake once. Satsuki actually nods from the front row."
                     }
                 ]
             },
@@ -27197,12 +27197,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"] && ch.index === 1) chText = "Let her go. We can't just ignore what Mouri knows";
 
         if (qid === "Q19BD") {
-            if (!takafujiState  .ayamePassed && ch.index    === 1)                      previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame,", "Within hours, Security disciplines the Katagiri officers,");
+            if (!takafujiState  .ayamePassed && ch.index    === 1)                      previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame.", "Within hours, Security disciplines the Katagiri officers.");
             if (takafujiState   .ayamePassed && (ch.index   === 2 || ch.index === 3))   previewOut.feedback = (previewOut.feedback || "").trim() + " Overnight, Security disqualifies Ayame on procedural grounds anyway, leaving a clean three-way Runoff.";
 
             if (takafujiState.Route === "D" && F["mouriRejected"]) {
-                if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("relieved you didn't blow up the partnership.", "relieved you didn't pick a fight with Security.");
-
                 if (ch.index === 2) {
                     chText              = chText                .replace("demand full control",                     "demand access to Security's resources without strings");
                     previewOut.feedback = previewOut.feedback   .replace("signed over full control and unlocked",   "unlocked");
@@ -27223,10 +27221,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                     "Double down on your Town Hall pledge to abolish the 80% Rule"
                 );
 
-                previewOut.feedback = previewOut.feedback.replace(
-                    "Creative clubs love the idea of open-market shopping, but you just crossed Mouri's red line.",
-                    "Creative clubs rally behind your doubled-down pledge, and that's the final straw for Mouri."
-                );
+                previewOut.feedback = previewOut.feedback.replace("Creative clubs love the idea of open-market shopping.", "Creative clubs rally behind your doubled-down pledge.");
             }
 
             if ((takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
@@ -27238,8 +27233,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) previewOut.feedback = "You take Michiru out for lunch in town. Away from campus, she relaxes a little and actually mutters \"Thanks\" over apple pie.";
 
         if (qid === "Q32" && takafujiState.Route === "E") {
-            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,",   "You get the prime spot,");
-            if (ch.index === 4) previewOut.feedback = previewOut.feedback.replace("frustrates your volunteers,",                "costs you lunch-hour traffic,");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,", "You get the prime spot,");
+            if (ch.index === 4) previewOut.feedback = "You pack up and haul the table down the walkway yourself. [Sometime later] \"Ami, is this our speaker?\"";
         }
 
         if (qid === "Q33BCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
@@ -27263,14 +27258,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q33-3BCD") {
             if (F["mouriRejected"] && ch.index === 1) {
                 previewOut.feedback = previewOut.feedback.replace(
-                    "By morning, Security immediately pulls the plug, leaving you on a shoestring budget.",
-                    "By morning, Security starts hassling your volunteers and leaves you scrambling on your own."
+                    "Next morning, Security immediately pulls the plug, leaving you stranded.",
+                    "Next morning, Security starts hassling your volunteers and leaves you scrambling on your own."
                 );
 
                 previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
             }
-
-            if (takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("strains your bond with Chisato and the club", "strains your bond with the club");
         }
 
         if (qid === "Q34-2ABCD" && !(takafujiState.seenQids && (takafujiState.seenQids["Q31A"] || takafujiState.seenQids["Q31BCD"])) && ch.index === 1) chText = chText.replace(
@@ -27280,8 +27273,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q35" && takafujiState.Route === "E") {
             if (ch.index === 3) {
-                chText              = chText                .replace("so let's pack up and head home",          "so I'm packing up and heading home");
-                previewOut.feedback = previewOut.feedback   .replace("You lead your team out the back exit,",   "You slip out the back exit alone,");
+                chText              = chText.replace("so let's pack up and head home", "so I'm packing up and heading home");
+                previewOut.feedback = "You slip out the back exit alone. Tomorrow's front page acts like you barely showed up.";
             }
 
             if (ch.index === 4) chText = chText.replace("Why send surrogates?", "No surrogates left? Fine.");

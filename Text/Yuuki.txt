@@ -146,7 +146,7 @@ Do you go ahead with this strategy?
 (Asougi: "Yuuki asks volunteers to sign blood oaths.")
 {Mouri += 2, Poise += 1, Poll -= 1, Clubs += 2, Gov += 2}
 [ ] Rebrand it like '92 Perot: collect grassroots petition signatures showing students want us in this fight
-(Mouri raises an eyebrow at the Perot reference, then lets a small chuckle.
+(Mouri raises an eyebrow at the Perot reference, then lets out a small chuckle.
 "I had no idea you watched Larry King Live too.")
 {Mouri += 1, Poise += 1, Poll += 1, Optics -= 1}
 [ ] No way. This is a high school election, not a recruitment drive
@@ -294,7 +294,7 @@ Dokkei256: "What political ads are Takafujians seeing online? Astroturfing, fake
 Mouri's aide texts once asking why half the budget is still sitting in the account.)
 {Poll += 1, Mouri -= 1, Poise += 1, Optics += 1, Budget = 3}
 [ ] Shift some to the CRC's club budget for supplies and snacks
-("This is gonna come back to us, Yuuki," Mifuyu warned.)
+("This is gonna come back to us, Yuuki," Mifuyu warns.)
 {CRC += 4, Mouri -= 2, Gov += 1, Budget = 2}
 
 Q14BCD. [Primary] Mifuyu sits you down to go over the state of the campaign coffers, and the math is sobering.
@@ -359,7 +359,7 @@ Unlike the major campaign HQs where news crews are crammed wall-to-wall, no broa
 How do you spend the final hours?
 [ ] Gather the team, put on the Asougi broadcast, and face whatever comes together as a club
 ("Oboro, can you bring the anchovy ones in the corner?"
-"Anchovy? You sure?" "Yeah, not feeling anything sweet right now")
+"Anchovy? You sure?" "Yeah, not feeling anything sweet right now.")
 {CRC += 2, Poise += 1}
 [ ] Send everyone home for the night. There's no point making them sit through a slow, painful loss
 ("Nuh uh," Chisato says, crossing her arms. Nobody moves an inch.)
@@ -371,7 +371,7 @@ Whatever happens next is in the student body's hands now.
 [] ...
 (600... 700... 800...
 The anchors waffle along the lines of
-"feelling like a too small bathing suit on a too long ride back from the beach,"
+"feeling like a too small bathing suit on a too long ride back from the beach,"
 whatever that means.)
 
 Q18A. [Primary]
@@ -487,7 +487,7 @@ They probably won't listen to you, but what about Chisato?
 They sulk in the corner all afternoon, and nobody talks for an hour.)
 {CRC -= 2, FinAid -= 3, Poise += 1}
 [ ] Let Chisato handle them. She's the only one they'll actually listen to anyway
-(Chisato tears both of them for thirty seconds straight.
+(Chisato tears into both of them for thirty seconds straight.
 They're back at their desks before she finishes.)
 {CRC -= 1, FinAid -= 1}
 [ ] Redirect their energy towards the huge stack of paperwork
@@ -512,7 +512,7 @@ How do you handle it?
 {Mouri -= 2, FinAid += 2, Gov -= 1}
 [ ] Keep FinAid off the flyers for now and address it from the office once we win
 (Isara's shoulders drop in relief at not being put on a poster.
-"Yeah, let's save that for later," Chisato said.)
+"Yeah, let's save that for later," Chisato says.)
 {CRC += 2, FinAid += 1, Gov += 2, Optics += 1}
 
 Q22. [Runoff] The FinAid issue stays stuck in the back of your mind.
@@ -562,7 +562,7 @@ Which one do you go with?
 {Poll += 1, Clubs -= 1, Optics += 1}
 [ ] Vote Outside The Box
 ("Now THAT'S a poster," Oboro yells, taping three copies straight to the clubroom door.
-"Surely one is enough?" Non-chan asked.
+"Surely one is enough?" Non-chan asks.
 "NO! One's for showing, one's if the first one gets dirty, one's to actually dirty!"
 "What do you mean?")
 {Poll += 2, CRC += 1, Gov -= 2}
@@ -581,7 +581,7 @@ How do you handle the ride home?
 ("Hey, at least the primers made it." "You idiot...")
 {Chisato -= 5}
 [ ] Apologize softly and promise you won't do anything that reckless again
-("Sorry... I should've..." You tried to say something else, but Chisato just sinks her head down.)
+("Sorry... I should've..." You try to say something else, but Chisato just sinks her head down.)
 {Chisato -= 4}
 
 Q25. [Chisato] Every time you close your eyes, those blinding headlights flash back, leaving a cold dread that you might not wake up if you fall asleep.
@@ -612,7 +612,7 @@ How do you address the crowd?
 {Poise += 2, Poll += 3, Clubs -= 2, Gov -= 4, Satsuki -= 1}
 [ ] Focus on practical compromise, offering a balanced vision that protects clubs and keeps realistic budget standards
 (You admit the budget matters, drawing a hard line against dissolving clubs.
-"I don't know why, but I thought that would've been worse," Chisato said.)
+"I don't know why, but I thought that would've been worse," Chisato says.)
 {Poise += 1, Poll += 2, Clubs -= 1, Econ += 2, Optics += 2, Satsuki += 2}
 [ ] Make a personal, grassroots appeal and share why the CRC matters to us and to ordinary student life
 (You shove your notes in your pocket and talk about hanging out over cheap snacks after class.
@@ -727,7 +727,7 @@ Mouri is the opposite of "creative clubs," though.
 By evening, he pulls his people out and leaves you running solo.)
 {Route = C, Budget = 1, Mouri -= 100, Clubs -= 2, Econ -= 2, Eighty += 1}
 [ ] Ignore the rumors and keep focused on reaching everyday voters across campus
-(The Origami Club, Radio Archive, and Model Railroading took Moheiji's money and stop showing up to flyer shifts.)
+(The Origami Club, Radio Archive, and Model Railroading take Moheiji's money and stop showing up to flyer shifts.)
 {CRC -= 1, Poll -= 3, Clubs += 2}
 
 Q30-1. [Town Hall] Your HR proposal has blown up catastrophically, leaving the clubroom barren.
@@ -886,7 +886,7 @@ What do you hit her with?
 (For some reason, a tomato stand just appeared outside the Main Hall. They say it's free for AHW students.)
 {Clubs -= 3, Poll += 2, SatsukiPoll -= 1, Satsuki -= 2}
 [ ] How can you talk about fiscal fairness when your Grant Conversion plan traps struggling students in debt?
-(Satsuki repeats her solvency line verbatim. "Does she work for Navient?" you thought to yourself.)
+(Satsuki repeats her solvency line verbatim. "Does she work for Navient?" you think to yourself.)
 {FinAid -= 3, Gov -= 1, Econ -= 1, Satsuki -= 1}
 [ ] Why do you insist on enforcing the 80% Rule instead of letting student clubs shop on the open market?
 (Bad call picking a fight on procurement law. She cites three bylaws off memory and buries you alive.)
@@ -1035,7 +1035,7 @@ How do you respond?
 {Poise += 3, Gov -= 3, MoheijiPoll += 1}
 [ ] Refuse him to his face
 ("Shame, kid, I really liked you."
-By dinner, your clubroom somehow looks even more barren than it already is.)
+By dinner, your clubroom somehow looks even more barren than it already was.)
 {MoheijiPoll -= 3, Gov -= 4, CRC -= 5, Budget = 0}
 
 Q38ABCD. [Crisis] Right at midnight, an emergency notice arrives from the Election Committee.
@@ -1181,7 +1181,7 @@ Because you're under Moheiji's wing, General Affairs escorts greet you at your d
 Students in the hallway trade sideways looks, assuming you've become Moheiji's sidekick.
 What do you do?
 [Q37E-1] Swallow my pride and play the part I agreed to
-("Sorry, everyone." You say, smashing your head against the mirror backstage. You see red.)
+("Sorry, everyone," you say, smashing your head against the mirror backstage. You see red.)
 {Poise -= 2, Optics += 1}
 [Q37E-2] Steady my nerves and wait for the right moment to tear his script in half
 (You nod back at Moheiji's wave in the wings, thumb hooked under the top corner of his speech.)

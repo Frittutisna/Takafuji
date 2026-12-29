@@ -960,12 +960,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"] && ch.index === 1) chText = "Let her go. We can't just ignore what Mouri knows";
 
         if (qid === "Q19BD") {
-            if (!takafujiState  .ayamePassed && ch.index    === 1)                      previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame,", "Within hours, Security disciplines the Katagiri officers,");
+            if (!takafujiState  .ayamePassed && ch.index    === 1)                      previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame.", "Within hours, Security disciplines the Katagiri officers.");
             if (takafujiState   .ayamePassed && (ch.index   === 2 || ch.index === 3))   previewOut.feedback = (previewOut.feedback || "").trim() + " Overnight, Security disqualifies Ayame on procedural grounds anyway, leaving a clean three-way Runoff.";
 
             if (takafujiState.Route === "D" && F["mouriRejected"]) {
-                if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("relieved you didn't blow up the partnership.", "relieved you didn't pick a fight with Security.");
-
                 if (ch.index === 2) {
                     chText              = chText                .replace("demand full control",                     "demand access to Security's resources without strings");
                     previewOut.feedback = previewOut.feedback   .replace("signed over full control and unlocked",   "unlocked");
@@ -986,10 +984,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                     "Double down on your Town Hall pledge to abolish the 80% Rule"
                 );
 
-                previewOut.feedback = previewOut.feedback.replace(
-                    "Creative clubs love the idea of open-market shopping, but you just crossed Mouri's red line.",
-                    "Creative clubs rally behind your doubled-down pledge, and that's the final straw for Mouri."
-                );
+                previewOut.feedback = previewOut.feedback.replace("Creative clubs love the idea of open-market shopping.", "Creative clubs rally behind your doubled-down pledge.");
             }
 
             if ((takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
@@ -1001,8 +996,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) previewOut.feedback = "You take Michiru out for lunch in town. Away from campus, she relaxes a little and actually mutters \"Thanks\" over apple pie.";
 
         if (qid === "Q32" && takafujiState.Route === "E") {
-            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,",   "You get the prime spot,");
-            if (ch.index === 4) previewOut.feedback = previewOut.feedback.replace("frustrates your volunteers,",                "costs you lunch-hour traffic,");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,", "You get the prime spot,");
+            if (ch.index === 4) previewOut.feedback = "You pack up and haul the table down the walkway yourself. [Sometime later] \"Ami, is this our speaker?\"";
         }
 
         if (qid === "Q33BCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
@@ -1026,14 +1021,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q33-3BCD") {
             if (F["mouriRejected"] && ch.index === 1) {
                 previewOut.feedback = previewOut.feedback.replace(
-                    "By morning, Security immediately pulls the plug, leaving you on a shoestring budget.",
-                    "By morning, Security starts hassling your volunteers and leaves you scrambling on your own."
+                    "Next morning, Security immediately pulls the plug, leaving you stranded.",
+                    "Next morning, Security starts hassling your volunteers and leaves you scrambling on your own."
                 );
 
                 previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
             }
-
-            if (takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("strains your bond with Chisato and the club", "strains your bond with the club");
         }
 
         if (qid === "Q34-2ABCD" && !(takafujiState.seenQids && (takafujiState.seenQids["Q31A"] || takafujiState.seenQids["Q31BCD"])) && ch.index === 1) chText = chText.replace(
@@ -1043,8 +1036,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q35" && takafujiState.Route === "E") {
             if (ch.index === 3) {
-                chText              = chText                .replace("so let's pack up and head home",          "so I'm packing up and heading home");
-                previewOut.feedback = previewOut.feedback   .replace("You lead your team out the back exit,",   "You slip out the back exit alone,");
+                chText              = chText.replace("so let's pack up and head home", "so I'm packing up and heading home");
+                previewOut.feedback = "You slip out the back exit alone. Tomorrow's front page acts like you barely showed up.";
             }
 
             if (ch.index === 4) chText = chText.replace("Why send surrogates?", "No surrogates left? Fine.");
