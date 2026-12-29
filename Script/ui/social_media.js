@@ -340,12 +340,12 @@ function getDynamicTweetText(post, meta) {
 
     if (!snap.isFinal) {
         return "Preliminary #Takafuji2010 model: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% over " + snap.secondName +
-            " (" + snap.firstPct.toFixed(1) + "%–" + snap.secondPct.toFixed(1) + "%). No non-Big Three ticket has cleared the Primary since Daiki Santoso in 2003";
+            " (" + snap.firstPct.toFixed(1) + "%–" + snap.secondPct.toFixed(1) + "%)";
     }
 
     return "Final Runoff model: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% (" +
-        snap.firstPct.toFixed(1) + "% to " + snap.secondName + "'s " + snap.secondPct.toFixed(1) + "%), " +
-        snap.closestName + " turnout crucial #Takafuji2010";
+        snap.firstPct.toFixed(1)    + "% to " + snap.secondName + "'s " + snap.secondPct.toFixed(1) + "%) with MoE ±2.8%, " +
+        snap.closestName            + " turnout crucial #Takafuji2010";
 }
 
 function getDynamicReplyText(reply, meta) {
@@ -366,13 +366,6 @@ function getDynamicReplyText(reply, meta) {
                                     return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a wide early lead, subject to turnout variance";
         }
     } else {
-        if (h === "@asahara_256" && /margin of error|MoE/i.test(reply.text)) {
-            if (snap.margin <= 2.8) return "MoE ±2.8%. Statistical toss-up; ground game in "                                    + snap.closestName + " decides it";
-            if (snap.margin <= 8)   return "MoE ±2.8%. " + snap.firstName + " leads outside the error band, though turnout in " + snap.closestName + " could still narrow it";
-
-            return "MoE ±2.8%. At +" + snap.margin.toFixed(1) + "%, " + snap.firstName + " sits well outside the error band barring a turnout collapse";
-        }
-
         if (h === "@asahara_256" && /^Correct\./i.test(reply.text) && snap.margin > 2.8) return "Models still assume normal turnout. Please vote";
 
         if (h === "@shota_2a") {
@@ -381,8 +374,6 @@ function getDynamicReplyText(reply, meta) {
 
             return "+" + snap.margin.toFixed(1) + "%? yeah nobody's sweating tomorrow's count";
         }
-
-        if (h === "@mio_4f" && snap.closestName !== "Library") return "everyone's staring at " + snap.closestName + " tomorrow while we just try to survive midterms";
     }
 
     return reply.text;
