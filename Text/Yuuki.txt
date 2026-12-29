@@ -1,5 +1,5 @@
 Q01. [Survey] You're walking through the halls when you're cornered by a persistent Asougi reporter.
-She thrusts a clipboard on your face, eager to get your thoughts for her latest campus-wide opinion poll.
+She thrusts a clipboard in your face, eager to get your thoughts for her latest campus-wide opinion poll.
 Do you want to take it?
 [ ] Sure, I guess I have a few minutes to spare
 (She beams and immediately starts running through her questionnaire.)
@@ -15,7 +15,7 @@ Given that record, do you think his legacy is ruined and he should resign immedi
 (Her eyes light up like you just handed her free candy. She circles her note before you even finish the sentence.)
 {Poll += 1, Gov -= 1}
 [ ] He's clearly flawed, but demanding a resignation weeks before an election is just political theater
-(""Boooooooooooooooooooooriiiiiiing," she said.)
+("Boooooooooooooooooooooriiiiiiing," she said.)
 [ ] No. I want a proper investigation, but one incident shouldn't erase everything he's done
 (She rolls her eyes hard enough to see the ceiling and scribbles down "bootlicker" in the margin.)
 {Poll -= 1, Gov += 1, Optics += 1}
@@ -26,7 +26,7 @@ Choose from the following options she gave you:
 (She beams and circles Satsuki's name with flourish. Good thing your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud.)
 {Poll += 1, Gov += 2, Optics += 1, CRC -= 1, Satsuki += 1}
 [ ] Tatsumi Moheiji, General Affairs
-(Her nose wrinkles as she writes his name down, then she glares at you as if you're born yesterday.)
+(Her nose wrinkles as she writes his name down, then she glares at you as if you were born yesterday.)
 {Poll -= 1, Gov += 1, CRC -= 2}
 [ ] One of the Independent candidates
 (She almost drops her pen and stares at you as if you just left a baby in a hot car.)
@@ -74,10 +74,10 @@ Instead of hunting through a sea of hopeless Independents, why don't you run for
 Paper ballots are quickly distributed across the table for the CRC internal primary.
 Who gets your vote?
 [ ] I'll vote for myself. Challenging the Treasury takes nerve, and I'm ready to step up
-(Non-chan unfolds the slips one by one. "WOOOOOOOOOOOH! LANDSLIDE!," Oboro yelled.)
+(Non-chan unfolds the slips one by one. "WOOOOOOOOOOOH! LANDSLIDE!" Oboro yelled.)
 {Poise += 2, CRC += 2, Gov -= 1}
 [ ] I'll vote for Chisato. Her passion is stronger than anyone else's, and I think she's the heart of this fight
-(Your slip is the only one withour your name. She turns bright red and shoves the stack back across the table.
+(Your slip is the only one without your name. She turns bright red and shoves the stack back across the table.
 "Nice try, buddy. You're running.")
 {Poise -= 1, CRC += 3, Optics -= 1}
 [ ] I'll vote for Mifuyu. She's level-headed and organized; exactly the steadying presence we need against Satsuki
@@ -95,7 +95,7 @@ What will be the main priority of your campaign?
 {CRC += 2, Clubs -= 2, Optics -= 1, Poise -= 1}
 [ ] Out-promise the opposition: pledge to double funding for every student organization on campus
 (Hazuki swallows her beer jug wrong.
-"Do you think money grows on trees?," Chisato said.
+"Do you think money grows on trees?" Chisato said.
 Before you can answer, a sharp knock hits the door.)
 {CRC -= 1, Clubs -= 4, Econ -= 4, Poise += 1}
 [ ] Make FinAid anti-discrimination reform our cornerstone
@@ -279,7 +279,7 @@ You get the help, minus the full Comiket hustle.)
 {CRC += 1, Clubs += 1, Poll += 1}
 [ ] No, thanks. That's gonna make my campaign look like a joke
 (Reiji and Ariake trade one flat look and walk out.
-"Who's gonna staple all these papers then?," Mifuyu asks.)
+"Who's gonna staple all these papers then?" Mifuyu asks.)
 {CRC -= 3, Clubs += 2, Poll -= 3}
 
 Q14A. [Primary] Mouri's office wires 70,000 yen for your campaign ledger, no questions asked, no repayment required.
@@ -470,7 +470,7 @@ Without Mouri's Security apparatus, the full weight of fighting two political ma
 Looking up anxiously, she asks if a true Independent can survive the Runoff.
 How do you reassure her?
 [ ] Remind her that our independence is our biggest strength. We don't owe favors to anyone, and regular students respect that
-("When did you get so smart all of a sudden?," she teases, grabbing a pen.)
+("When did you get so smart all of a sudden?" she teases, grabbing a pen.)
 {Poise += 2, Gov -= 2, CRC += 1}
 [ ] Reassure her that she doesn't have to carry the workload alone
 (You pull up a chair and start splitting her list between Mifuyu, Non-chan, Oboro, and yourself.
@@ -530,7 +530,7 @@ Do you step in to help her?
 {CRC += 1}
 [ ] Escort her all the way up the stairs to make sure she doesn't pass out on the way
 (You get her safely inside her room, but you came out at the worst possible time.
-"INTRUDER!" echo down the hallways at 2AM.
+"INTRUDER!" echoes down the hallways at 2AM.
 You bolt down, beeline the first unlocked door you find, and realize too late you just barged into Satsuki's room.)
 {Satsuki -= 1}
 
@@ -553,7 +553,7 @@ She lets you wait out the monitors, eyeing you like a suspect the entire time.)
 {Satsuki -= 1}
 
 Q23. [Runoff] Through gritted teeth and three cans of Frenzy MAX apiece,
-Kii and Ai have surprisingly put real effort on the campaign poster, and the visual design is practically done.
+Kii and Ai have surprisingly put real effort into the campaign poster, and the visual design is practically done.
 All that's left is picking the final slogan to print across the top banner.
 Which one do you go with?
 [ ] Fight for Unity
@@ -566,7 +566,7 @@ Which one do you go with?
 ("Now THAT'S a poster," Oboro yells, taping three copies straight to the clubroom door.)
 {Poll += 2, CRC += 1, Gov -= 2}
 [ ] Yes We Can
-(Asougi: "Yuuki remembers that 2008 exist."
+(Asougi: "Yuuki remembers that 2008 exists."
 The Monkeys still insist it's genius.)
 {Poll -= 3, Poise -= 1, Gov -= 1}
 
@@ -645,7 +645,7 @@ As an Independent running to save student organizations, how will you handle clu
 (Club officers cheer from the balcony. Satsuki immediately starts writing notes to wreck your math.)
 {Poise -= 1, Poll += 2, Clubs -= 4, Econ -= 3, Satsuki -= 1}
 [ ] End Treasury freezes with a participatory budgeting council where club representatives vote directly on surplus funds
-("MORE COMMITTEES?," someone yells from the bleachers before being escorted out.)
+("MORE COMMITTEES?" someone yells from the bleachers before being escorted out.)
 {Poll += 1, Clubs -= 2, Gov -= 1, Econ -= 1}
 [ ] Skip unfunded hikes and abolish the 80% Rule so clubs can stretch their budgets shopping off-campus
 (Letting clubs shop off-campus costs the school zero yen, and the hall nods along.
@@ -686,7 +686,7 @@ At least only half your clubmates are hiding under their desks.)
 (Loud cheers from the FinAid row, dead silent otherwise.)
 {Gov -= 3, FinAid -= 4, Econ -= 2}
 [ ] Reform the Oversight Committee first: without fixing how funds are managed, big promises are empty talk
-("Did you steal Satsuki's notes, Non-chan?," said Mifuyu)
+("Did you steal Satsuki's notes, Non-chan?" said Mifuyu.)
 {Optics += 2, Econ += 1, Gov += 1, FinAid -= 1, Poll += 1, Satsuki += 1}
 [ ] Strictly enforce current anti-bullying rules to protect FinAid students and prevent dropouts
 (Calling out bullies on stage just makes the hallway teasing nastier by third period.)
@@ -743,7 +743,7 @@ She picks up her bag and leaves anyway.)
 {CRC -= 5, Poll -= 1}
 [ ] Turn him down immediately and ask him to leave
 ("Can't blame a guy for trying," Moheiji laughs, ambling back down the hall.
-"Phew, I thought you've lost it there," Non-chan said.)
+"Phew, I thought you'd lost it there," Non-chan said.)
 {Poise += 1, CRC += 1, Gov -= 1}
 
 Q32. [Runoff] Oboro had the period right before lunch off,
@@ -863,7 +863,7 @@ How do you handle your new partner?
 {Poise -= 2, MoheijiPoll += 1, Gov += 2}
 [ ] Show up, but insist he treat me as an equal partner
 (Moheiji laughs like you just told a great joke.
-"Partners bring voters, kid. What are you bringing? Empty clubroom?,"
+"Partners bring voters, kid. What are you bringing? An empty clubroom?"
 sliding his talking points across the desk anyway.)
 {Poise -= 2, MoheijiPoll += 1, Gov += 2}
 
@@ -980,7 +980,7 @@ He makes the arrangement clear with a pat on the back: for the next 48 hours,
 you hammer Satsuki's budget record so General Affairs can scoop up her wavering voters.
 How do you carry out his plan?
 [ ] Stick to his script word-for-word
-(You read Moheiji's lines on cue. "Nice mask, Oojima!," someone yells from five yards out.)
+(You read Moheiji's lines on cue. "Nice mask, Oojima!" someone yells from five yards out.)
 {MoheijiPoll += 2, SatsukiPoll -= 2, Gov += 3, Poise -= 2, Poll -= 2, Satsuki -= 3}
 [ ] Soften the tone and blend his anti-Treasury points with our own message
 (You wrap his lines inside your own.
@@ -1227,5 +1227,5 @@ Q38E-2: (You hold up Moheiji's papers and rip them in half. In the wings, Moheij
 {Gov -= 8, Poise += 3, Poll += 6, MoheijiPoll -= 10, SatsukiPoll -= 3}
 [Q37E-3] Deliver an honest, unscripted farewell to student independence before the polls open
 (You muster whatever courage you had left and yell into the mic.
-"VOTE WITH YOUR EYES OPEN EVERYONE!!!" The rumble spreads all the way to the Metro Station)
+"VOTE WITH YOUR EYES OPEN EVERYONE!!!" The rumble spreads all the way to the Metro Station.)
 {Gov -= 10, Poise += 5, CRC += 5, Poll += 5, SatsukiPoll += 3, Satsuki += 2}
