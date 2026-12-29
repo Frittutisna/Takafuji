@@ -28,6 +28,7 @@ from .data_builders import (
 
 from .parsers import (
     parse_achievements,
+    parse_code1_text,
     parse_endings,
     parse_glossary,
     parse_music,
@@ -35,6 +36,7 @@ from .parsers import (
     parse_social_media,
     sync_code1_achievements,
     sync_code1_credits_tooltip,
+    sync_code1_text,
 )
 
 from .swap_validator    import validate_all_swaps
@@ -121,6 +123,7 @@ def main():
     music_tracks    = parse_music           (os.path.join(TEXT_DIR, "Music.txt"))
     social_media    = parse_social_media    (os.path.join(TEXT_DIR, "SocialMedia.txt"))
     achievements    = parse_achievements    (os.path.join(TEXT_DIR, "Achievement.txt"))
+    code1_text      = parse_code1_text      (os.path.join(TEXT_DIR, "Code1.txt"))
     _, y_bank       = parse_script          (os.path.join(TEXT_DIR, "Yuuki.txt"))
     _, s_bank       = parse_script          (os.path.join(TEXT_DIR, "Satsuki.txt"))
 
@@ -137,6 +140,7 @@ def main():
 
     sync_code1_achievements     (os.path.join(SCRIPT_DIR, "1.js"), achievements)
     sync_code1_credits_tooltip  (os.path.join(SCRIPT_DIR, "1.js"), glossary)
+    sync_code1_text             (os.path.join(SCRIPT_DIR, "1.js"), code1_text)
 
     write_code2(os.path.join(SCRIPT_DIR, "2-Yuuki.js"),     "yuuki",    y_bank, YUUKI_DEFAULT_QUESTIONS,    endings, glossary, music_tracks, social_media, YUUKI_CYOA_JS)
     write_code2(os.path.join(SCRIPT_DIR, "2-Satsuki.js"),   "satsuki",  s_bank, SATSUKI_DEFAULT_QUESTIONS,  endings, glossary, music_tracks, social_media, SATSUKI_CYOA_JS)

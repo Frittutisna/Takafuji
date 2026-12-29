@@ -85,6 +85,103 @@ def sync_code1_credits_tooltip(code1_path, glossary):
     assert count == 1, "[!] Could not locate TAKAFUJI_CREDITS_ASSISTANCE_TIP in Code/1.js"
     with open(code1_path, "w", encoding = "utf-8") as f: f.write(new_src)
 
+CODE1_SECTIONS = ("Prologue", "Election", "Yuuki", "Satsuki", "Moheiji", "Difficulty")
+
+def parse_code1_text(filepath):
+    with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
+
+    raw_sections    = {}
+    cur_section     = None
+
+    for line in lines:
+        stripped = line.strip()
+
+        if not line.startswith(" ") and stripped.endswith(":") and stripped[:-1] in CODE1_SECTIONS:
+            cur_section                 = stripped[:-1]
+            raw_sections[cur_section]   = []
+        elif cur_section is not None: raw_sections[cur_section].append(line)
+
+    parsed = {}
+
+    for name in CODE1_SECTIONS:
+        assert name in raw_sections, f"[!] Missing '{name}:' section in {filepath}"
+
+        if name == "Difficulty": parsed[name] = [ln.strip() for ln in raw_sections[name] if ln.strip()]
+        else:
+            paragraphs  = []
+            buf         = []
+
+            for ln in raw_sections[name]:
+                if ln.strip(): buf.append(ln)
+                elif buf:
+                    paragraphs.append(join_text_lines(buf))
+                    buf = []
+
+            if buf: paragraphs.append(join_text_lines(buf))
+            parsed[name] = paragraphs
+
+        assert parsed[name], f"[!] Empty '{name}:' section in {filepath}"
+
+    return parsed
+
+def sync_code1_text(code1_path, sections):
+    with open(code1_path, "r", encoding = "utf-8") as f: src = f.read()
+
+    def bold_names(text, tag):
+        for name in ("Shinonome Satsuki", "Tatsumi Moheiji", "Oojima Yuuki"): text = re.sub(rf"(?<!<b>)(?<!<strong>)(?<!\w){re.escape(name)}(?!\w)", f"<{tag}>{name}</{tag}>", text)
+        return text
+
+    def replace_once(pattern, repl_fn, label):
+        nonlocal src
+        src, count = re.subn(pattern, repl_fn, src, count = 1)
+        assert count == 1, f"[!] Could not locate {label} in Code/1.js"
+
+    site_paras      = []
+    prologue_paras  = []
+    raw_prologue    = sections["Prologue"]
+
+    for idx, para in enumerate(raw_prologue):
+        s_para = bold_names(para, "b")
+        p_para = bold_names(para, "b")
+
+        if idx == 0 and s_para.startswith("Takafuji Academy"):
+            s_para = '<span style="float: left; font-weight: 700; font-size: 3.3em; line-height: 0.78; margin: 2px 6px 0 0; color: #006464;">T</span><b style="color: #006464;">akafuji Academy</b>' + s_para[len("Takafuji Academy"):]
+            p_para = "<b>Takafuji Academy</b>" + p_para[len("Takafuji Academy"):]
+
+        margin = "0 0 8px 0" if idx < len(raw_prologue) - 1 else "0"
+
+        site_paras      .append(f'<p style="margin: {margin};">{s_para}</p>')
+        prologue_paras  .append(f"<p>{p_para}</p>")
+
+    site_desc_html = '<div style="text-align: justify; line-height: 1.5; padding: 2px 4px;">' + "".join(site_paras) + "</div>"
+    replace_once(r'("site_description"\s*:\s*)"(?:\\.|[^"\\])*"', lambda m: m.group(1) + json.dumps(site_desc_html, ensure_ascii = False), "election_json site_description")
+
+    prologue_js = "const prologueHtml =\n" + " +\n".join(f"                {json.dumps(p, ensure_ascii = False)}" for p in prologue_paras) + ";"
+    replace_once(r'const prologueHtml\s*=\s*(?:"(?:\\.|[^"\\])*"(?:\s*\+\s*)?)+;', lambda _m: prologue_js, "patchIntroScreen prologueHtml")
+
+    election_html = "".join(f"<p>{bold_names(p, 'strong')}</p>" for p in sections["Election"])
+    replace_once(r'("summary"\s*:\s*)"(?:\\.|[^"\\])*"', lambda m: m.group(1) + json.dumps(election_html, ensure_ascii = False), "election_json summary")
+
+    for pk, key in ((1001, "Yuuki"), (1002, "Satsuki"), (1003, "Moheiji")):
+        desc = "<br><br>".join(sections[key])
+        desc = re.sub(r"^(\[[^\]]+\])", r'<b style="color: #006464;">\1</b>', desc)
+
+        replace_once(rf'("pk"\s*:\s*{pk}[\s\S]*?"description"\s*:\s*)"(?:\\.|[^"\\])*"', lambda m, val = desc: m.group(1) + json.dumps(val, ensure_ascii = False), f"{key} (pk {pk}) description")
+
+    diff_lines = []
+
+    for idx, line in enumerate(sections["Difficulty"]):
+        fmt = re.sub(r"^([A-Za-z][A-Za-z0-9 ]*:)(?=\s)", r"<strong>\1</strong>", line)
+        fmt = re.sub(r"(?<!\w)(\d+%)", r"<strong>\1</strong>", fmt)
+
+        if idx < len(sections["Difficulty"]) - 1: fmt += "<br>"
+        diff_lines.append(fmt)
+
+    diff_js = "if (descBox) descBox.innerHTML =\n" + " +\n".join(f"                {json.dumps(ln, ensure_ascii = False)}" for ln in diff_lines) + ";"
+    replace_once(r'if \(descBox\) descBox\.innerHTML\s*=\s*(?:"(?:\\.|[^"\\])*"(?:\s*\+\s*)?)+;', lambda _m: diff_js, "patchSetupScreens descBox.innerHTML")
+
+    with open(code1_path, "w", encoding = "utf-8") as f: f.write(src)
+
 def parse_social_media(filepath):
     if not os.path.exists(filepath): return []
     with open(filepath, "r", encoding = "utf-8") as f: raw = f.read()
