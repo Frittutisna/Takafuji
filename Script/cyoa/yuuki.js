@@ -859,7 +859,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q13A" && F["Q09A-3"]) {
         promptText = promptText.replace(
             "two uniformed Security members enter the CRC room carrying heavy equipment crates. They inform you that per Mouri's directive,",
-            "two uniformed Security members knock politely outside the CRC door, leaving heavy equipment crates in the hallway in deference to your earlier boundary. They inform you that per Mouri's directive,"
+            "two uniformed Security members knock outside the CRC door, leaving the heavy equipment crates in the hallway just like you asked. They inform you that per Mouri's directive,"
         );
     }
 
@@ -874,7 +874,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     );
 
     if (qid === "Q19C"  && takafujiState.ayamePassed)   promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
-    if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you caught Michiru sitting alone by the dorm wall playing a single repetitive melody on her worn harmonica, flinching when a passing senior shouted before slipping back into her usual blank mask. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
+    if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) promptText = promptText.replace(
         "your team sets up a makeshift stage at the park near the Metro Station, a strategic bottleneck to catch spillover from the Big Three's bigger, well-funded rallies.",
@@ -928,7 +928,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q40E" && F["Q37E-3"]) promptText = promptText.replace(
         "Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod.",
-        "Moheiji watches coolly from the wings, his mask tilted in wary silence after his marshals failed to keep you off the stage."
+        "Moheiji watches from the wings, his usual grin nowhere in sight after his marshals failed to keep you off the stage."
     );
 
     if (!campaignTrail_temp.questions_json[slotIdx]) {
@@ -988,19 +988,17 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
                 previewOut.feedback = previewOut.feedback.replace(
                     "Creative clubs love the idea of open-market shopping, but you just crossed Mouri's red line.",
-                    "Creative clubs rally behind your doubled-down pledge, but seeing you actually mean it is the final straw for Mouri."
+                    "Creative clubs rally behind your doubled-down pledge, and that's the final straw for Mouri."
                 );
             }
 
             if ((takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
-                previewOut.feedback = "Creative clubs love open-market shopping, and with no Security backing left to lose, Mouri can only watch from the sidelines.";
+                previewOut.feedback = "Creative clubs love open-market shopping, and since you've already cut ties with Security, Mouri can't do a thing about it.";
                 previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget" && e.var !== "Mouri");
             }
         }
 
-        if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) {
-            previewOut.feedback = "You take Michiru out for lunch in town. Away from campus, her shoulders drop an inch, and she actually mutters \"Thanks\" over corn soup.";
-        }
+        if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) previewOut.feedback = "You take Michiru out for lunch in town. Away from campus, she relaxes a little and actually mutters \"Thanks\" over apple pie.";
 
         if (qid === "Q32" && takafujiState.Route === "E") {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,",   "You get the prime spot,");
@@ -1019,7 +1017,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q33BCD" && takafujiState.Route !== "D" && ch.index === 3) {
             previewOut.feedback = previewOut.feedback.replace(
                 "As you two walk back under the sunset, she finally confesses something to you...",
-                "As you two walk back under the sunset, she offers a brief nod and slips away before you can ask what's on her mind."
+                "As you two walk back under the sunset, she gives you a quick wave and heads off before you can ask what's on her mind."
             );
 
             previewOut.effects = [{var: "CRC", op: "add", val: 1}, {var: "Poise", op: "add", val: 1}];
@@ -1029,7 +1027,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (F["mouriRejected"] && ch.index === 1) {
                 previewOut.feedback = previewOut.feedback.replace(
                     "By morning, Security immediately pulls the plug, leaving you on a shoestring budget.",
-                    "By morning, Security tightens the screws and leaves your campaign fighting uphill on its own."
+                    "By morning, Security starts hassling your volunteers and leaves you scrambling on your own."
                 );
 
                 previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
@@ -1056,14 +1054,14 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q38ABCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
             "Chisato hovers anxiously by the doorway in case the midnight stress gets to her fragile health.",
-            "She pushes through visible fatigue despite her fragile health."
+            "She looks half-asleep on her feet, but she doesn't miss a single receipt."
         );
 
         if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",   "before Chisato tells you to save your voice for tomorrow");
-            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, staring at the floor tiles.",                   "Chisato watches silently.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, staring at the floor tiles.",                   "Chisato just stands by the doorway watching.");
         }
 
         campaignTrail_temp.answers_json.push({
@@ -1310,7 +1308,7 @@ cyoAdventure = function (a) {
     const mouriDropped = applyEffects(outcome.effects);
 
     if (mouriDropped) {
-        const dropNote      = "After one too many clashes, Mouri pulls Security's backing and freezes your extra funding, leaving you to finish the race on your own.";
+        const dropNote      = "That's the last straw for Mouri. Security pulls its backing and freezes your extra funding, leaving you on your own.";
         outcome.feedback    = (outcome.feedback || "").trim() ? (outcome.feedback.trim() + " " + dropNote) : dropNote;
     }
 

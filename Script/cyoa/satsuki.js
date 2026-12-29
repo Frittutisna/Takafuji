@@ -472,12 +472,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) promptText = promptText.replace(
         "\"Satsuki... Satsuki... Com'ere.\" Drunk and tired of the hostility, Hazuki calls you at midnight",
-        "Not long after you get back from an off-campus evening in Ginji-cho (foreign pastries, Kopiko, and an unexpectedly warm date with Yuuki), your phone rings. \"Satsuki... Satsuki... Com'ere.\" Drunk and tired of the hostility, Hazuki calls you at midnight"
+        "Not long after you get back from an off-campus evening in Ginji-cho (foreign pastries, Kopiko, and a surprisingly decent date with Yuuki), your phone rings. \"Satsuki... Satsuki... Com'ere.\" Drunk and tired of the hostility, Hazuki calls you at midnight"
     );
 
     if (qid === "Q18" && !yuukiOut && takafujiState.Yuuki >= 3) promptText = promptText.replace(
         "Who will you target with your first attack?",
-        "Across the stage, Moheiji flashes you an unusually knowing wave, making you briefly wonder if he knows something you don't. Who will you target with your first attack?"
+        "Across the stage, Moheiji gives you a smug little wave that puts you on edge. Who will you target with your first attack?"
     );
 
     if (qid === "Q19") {
@@ -488,7 +488,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q20" && yuukiOut) promptText = promptText.replace("sweeps scorched flyers out of their room", "sweeps scorched papers out of their room");
 
     if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots to a brewing scandal implicating Chisato's father.", "pivots to Yuuki's push to repeal the mandate and a brewing scandal implicating Chisato's father.");
-    else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a fresh rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this?";
+    else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi's ever-fleeting sensationalism pivots to a new rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, the student body looks to you for an authoritative stance on the vendor ecosystem. How do you handle this?";
 
     if (qid === "Q23") {
         const yuukiWithdrawn = takafujiState.Yuuki <= -50;
@@ -529,12 +529,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q20" && ch.index === 3) {
-            if (yuukiOut) {
-                previewOut.feedback = previewOut.feedback.replace(
-                    "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your advisors wince at the unscripted detour and grumble about lost campaign hours, but Asougi prints you favorably in the evening runs.",
-                    "You keep the visit brief and formal, verifying everyone is unharmed and promising Treasury will process their damage inventory promptly. Your advisors grumble about lost campaign hours, but Asougi prints you favorably in the evening runs."
-                );
-            } else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "drawing a warm grin from Yuuki as Chisato rolls her eyes.");
+            if (yuukiOut) {previewOut.feedback = previewOut.feedback.replace(
+                "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your advisors wince at the unscripted detour and grumble about lost campaign hours, but Asougi prints you favorably in the evening runs.",
+                "You keep the visit brief, check that nobody's hurt, and tell Mifuyu that Treasury will fast-track their damage claim. Your advisors grumble about lost campaign hours, but Asougi prints you favorably in the evening runs."
+            )} else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "and Yuuki grins right back while Chisato rolls her eyes.");
         }
 
         if (qid === "Q21" && yuukiOut && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("borrowing a plank from Yuuki's platform, framing it as a late scramble.", "borrowing a fringe talking point, framing it as a late scramble.");
