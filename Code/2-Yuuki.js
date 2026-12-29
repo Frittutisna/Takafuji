@@ -16983,7 +16983,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "kota",
                 "handle": "@kota_brass",
-                "text": "easy to say when your parents has a fancy shop"
+                "text": "easy to say when your parents have a fancy shop"
             },
             {
                 "depth": 1,

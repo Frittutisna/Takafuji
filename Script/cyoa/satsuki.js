@@ -521,19 +521,19 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         let chText          = ch.text;
 
         if (qid === "Q19") {
-            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("By morning, the papers have written your post-mortem.",                                           "By morning, Moheiji is all the papers want to talk about.");
+            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("The morning papers all rake you over the coals for it.",                                          "By morning, Moheiji is all the papers want to talk about.");
             if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six straight questions on the Club Reform Plan and leave them with nothing to twist.",   "You take six straight questions on your surprise on-stage confession and leave them with nothing to twist.");
             else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six straight questions on the Club Reform Plan and leave them with nothing to twist.",   "You take six straight questions on the rumors Moheiji raised and leave them with nothing to twist.");
         }
 
         if (qid === "Q20" && ch.index === 3) {
             if (yuukiOut) {previewOut.feedback = previewOut.feedback.replace(
-                "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your advisors wince at the unscripted detour and grumble about lost campaign hours, but Asougi prints you favorably in the evening runs.",
-                "You keep the visit brief, check that nobody's hurt, and tell Mifuyu that Treasury will fast-track their damage claim. Your advisors grumble about lost campaign hours, but Asougi prints you favorably in the evening runs."
+                "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs.",
+                "You keep the visit brief, check that nobody's hurt, and tell Mifuyu that Treasury will fast-track their damage claim. Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs."
             )} else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "and Yuuki grins right back while Chisato rolls her eyes.");
         }
 
-        if (qid === "Q21" && yuukiOut && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("borrowing a plank from Yuuki's platform, framing it as a late scramble.", "borrowing a fringe talking point, framing it as a late scramble.");
+        if (qid === "Q21" && yuukiOut && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Satsuki, Yuuki, and Takos", "Satsuki and Takos");
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",

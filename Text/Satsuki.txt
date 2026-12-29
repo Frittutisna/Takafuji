@@ -145,7 +145,7 @@ Worse, neither of you notices the Asougi photographer ten feet away until the fl
 25%: (By the time you're done with her, the queue is already over.)
 {Hazuki -= 4, Poll -= 6, Poise -= 3}
 [ ] Ignore her and focus on the speech
-[Poise >= 2]: (You resist your urges and made a decent speech.
+[Poise >= 2]: (You resist your urges and make a decent speech.
 Hazuki is gone from the CRC booth by the time you come back.)
 {Hazuki -= 1, Optics += 2, Staff += 2, Gov += 2, Poise += 2, Poll += 2}
 [Poise < 2]: (Midway through paragraph two, your eyes drift to the CRC seats.
@@ -166,8 +166,8 @@ By morning, Yuuki's P45 is on the Election Committee desk, and Hazuki walks past
 {Yuuki -= 100, Hazuki -= 5, Poll += 2, Gov += 2}
 [ ] Lock the door and hear him out. Demand every detail about his connection to Hazuki in exchange for the help
 ("Sorrysorrysorrysorrysorrysorrysorry. Isawhazukiscramblinglikeazombieandthenandthen-"
-You let him catch his breath before explaining everything.
-You woke up with neck pain from staring at the ceiling all night long.)
+You let him catch his breath before he explains everything.
+You wake up with neck pain from staring at the ceiling all night long.)
 {Yuuki += 5, Hazuki += 1, Optics -= 1}
 [ ] Get only the bare minimum explanation needed, then send him out ASAP
 ("I was just out to get some fresh air when I saw her scrambling like a zombie."
@@ -231,8 +231,8 @@ What do you have to say on the matter?"
 (You pivot straight into Mouri's record, leaving Kirsche sputtering at a dead mic.)
 {Gov -= 1, Optics += 1, Poise += 2, Poll += 2}
 [ ] I suggest you start with your own journalistic standards
-(Guess how many times KitsuNews printed "ELITE MAINSTREAM" in their evening run.
-Trick question: the answer was "too much.")
+(Guess how many times KitsuNews printed "LAMESTREAM" in their evening run?
+Trick question: the answer was "too many.")
 {Optics -= 2, Poise += 1, Poll += 1}
 
 Q15. [Town Hall] Hidaka steps up to the mic and steers the debate straight to FinAid and campus inequality.
@@ -300,7 +300,7 @@ Who will you target with your first attack?
 Q18-1. [Debate] You turn your focus to Moheiji.
 What do you press him with?
 [ ] Your promises require massive capital, yet General Affairs has provided zero costings. How exactly do you intend to fund these programs?
-("I'd love to get down to the numbers, sweetheart, but-".
+("I'd love to get down to the numbers, sweetheart, but-"
 Either his mask actually ate him whole, or he just ran out of tokens.)
 {Econ += 2, Poise += 2, Poll += 2, MoheijiPoll -= 3}
 [ ] Isn't your plan to expand club budgets subsidized by leaning on unpaid student labor?
@@ -344,7 +344,7 @@ My ears aren't the best, but I heard two rival candidates were spotted having a 
 Murmurs spread across the Main Hall at the cheeky insinuation of backroom electioneering.
 How do you respond?
 [ ] Reject the questioning, declare that private whereabouts have no place in a policy debate, and ask the moderator to intervene
-[Poise >= 4]: (You gesture the moderator to tell him to stick to policy. Moheiji shrugs and backs off.)
+[Poise >= 4]: (You gesture to the moderator to tell him to stick to policy. Moheiji shrugs and backs off.)
 {Poise += 2, Optics += 2, Poll += 2, MoheijiPoll -= 2}
 [Poise < 4]: (The moderator hesitates, then allows it anyway.
 Moheiji spreads his hands at the crowd like he just won a bet.)
@@ -356,14 +356,14 @@ Moheiji spreads his hands at the crowd like he just won a bet.)
 [ ] Come clean about the date and relationship with Yuuki
 ("I was in Ginji-cho on a private date with Oojima-kun. We had foreign pastries and Kopiko."
 "HUUUUUUUUUUUUUUUUUUUUUUUUUUUH?!" somebody yells.
-Ami lost consciousness for seven seconds.)
+Ami loses consciousness for seven seconds.)
 {Yuuki += 3, Optics -= 4, Poll += 4, MoheijiPoll -= 4, Staff -= 4}
 
 Q19. [Debate] The Debate wraps up, and Asougi sets up cameras in the Annex Hall for the spin room.
 Moheiji's PR people and Yuuki's clubmates are already working the reporters to shape tomorrow's headlines.
 As the Head Treasurer and front-runner, how do you deploy your surrogates?
 [ ] Press our fiscal figures and highlight the holes in Moheiji's math
-(Your senior staff rush the scrum with a bunch of manila and spend twenty minutes dismantling General Affairs on camera.)
+(Your senior staff rush the scrum with a bunch of manila folders and spend twenty minutes dismantling General Affairs on camera.)
 {Econ += 2, Optics += 1, Staff += 2, Poll += 2, MoheijiPoll -= 2}
 [ ] Walk broadsheet reporters through potential merit-based waiver safeguards
 (Ami skips the Asougi scrum and hands Asahara a 14-page annex over coffee.
@@ -371,13 +371,13 @@ Dokkei256 runs a three-column breakdown the next morning that nobody under a 4.1
 {FinAid -= 1, Optics += 1, Poll += 1}
 [ ] Skip the spin room
 (You usher your staff out the side exit.
-The morning papers all rake you over the coal for it.)
+The morning papers all rake you over the coals for it.)
 {Poise -= 2, Poll -= 4, Staff -= 2}
 [ ] Face the press pool myself
 [Poise >= 4]: (Cameras quickly swivel as the Head Treasurer walks up to their mics.
 You take six straight questions on the Club Reform Plan and leave them with nothing to twist.)
 {Poise += 2, Optics -= 1, Poll += 3}
-[Poise < 4]: (You step straight and face the scrum without a buffer.
+[Poise < 4]: (You step straight in and face the scrum without a buffer.
 You lose your cool for one question, and that six-second clip runs all morning.)
 {Poise -= 2, Optics += 2, Poll -= 4}
 
