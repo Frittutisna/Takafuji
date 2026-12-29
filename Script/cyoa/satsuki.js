@@ -523,9 +523,9 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         let chText          = ch.text;
 
         if (qid === "Q19") {
-            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("leaving the Annex Hall entirely to Moheiji and Yuuki.",   "leaving the Annex Hall entirely to Moheiji.");
-            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("Asougi reporters crowd in with rapid-fire questions.",    "Asougi reporters crowd in with rapid-fire questions about your surprise on-stage confession.");
-            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("Asougi reporters crowd in with rapid-fire questions.",    "Asougi reporters crowd in with rapid-fire questions about the rumors Moheiji raised.");
+            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("By morning, the papers have written your post-mortem.",                                           "By morning, Moheiji is all the papers want to talk about.");
+            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six straight questions on the Club Reform Plan and leave them with nothing to twist.",   "You take six straight questions on your surprise on-stage confession and leave them with nothing to twist.");
+            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six straight questions on the Club Reform Plan and leave them with nothing to twist.",   "You take six straight questions on the rumors Moheiji raised and leave them with nothing to twist.");
         }
 
         if (qid === "Q20" && ch.index === 3) {
