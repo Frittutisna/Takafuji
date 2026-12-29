@@ -11138,7 +11138,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ01-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "EXTRA: Head Treasurer Shinonome Satsuki declares early for Student Council President, catching rival camps flat-footed #Takafuji2010",
+        "text": "EXTRA: Shinonome Satsuki calls on \"courageous conservatives\" to rise up as she announces an early Presidential run #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -11160,7 +11160,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Moheiji Fanclub",
                 "handle": "@moheiji_fanclub",
-                "text": "Declaring early just means more time for people to actually read her cut list"
+                "text": "\"Courageous conservatives\" lol. Declaring early just means more time for people to actually read her cut list"
             },
             {
                 "depth": 2,
@@ -12097,7 +12097,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ09B-1",
         "author": "Dorm 304",
         "handle": "@dorm_304",
-        "text": "Why did the snack club guy just ask me to sign a \"voter commitment card\" in the hallway? #Takafuji2010",
+        "text": "Why did the snack club guy just ask me to sign a \"voter commitment card\" in the hallway? Asougi is already calling them blood oaths #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -12119,14 +12119,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Veritas",
                 "handle": "@veritas_0x00",
-                "text": "loyalty cards in a high school primary lol"
+                "text": "blood oaths in a high school primary lol"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "Dorm 208",
                 "handle": "@dorm_208",
-                "text": "wait if i sign it do i get a stamp card for free melonpan or what"
+                "text": "wait if i sign in ink do i get a stamp card for free melonpan or what"
             },
             {
                 "depth": 3,
@@ -12140,7 +12140,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "It's just to make sure people remember to vote!! Come get a free roll at our booth!!"
+                "text": "IT'S NOT A BLOOD OATH!! It's just to make sure people remember to vote!! Come get a free roll at our booth!!"
             },
             {
                 "depth": 2,
@@ -12890,46 +12890,11 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "scope": "yuuki",
         "trigger": "AYQ14A",
         "gate": "YQ14A-1",
-        "author": "Asougi Campus Desk",
-        "handle": "@asougi_news",
-        "text": "SIDEBAR: Glossy full-color banners and PA towers for the Culinary Research Club? When did a snack club get so fancy? #Takafuji2010",
+        "author": "Dokkei256",
+        "handle": "@dokkei256",
+        "text": "Report: What political ads are Takafujians seeing online? Astroturfing, fake grassroots groups, and outright falsehoods #Takafuji2010",
         "avatar": "",
         "replies": [
-            {
-                "depth": 1,
-                "delay": 0,
-                "author": "Satsuki Defense Force",
-                "handle": "@satsuki_defense",
-                "text": "\"Grassroots\" with an ad-agency print run. Sure. Totally not Security money"
-            },
-            {
-                "depth": 2,
-                "delay": 1,
-                "author": "Dorm 304",
-                "handle": "@dorm_304",
-                "text": "My club can't even afford colored chalk"
-            },
-            {
-                "depth": 1,
-                "delay": 0,
-                "author": "Dokkei256",
-                "handle": "@dokkei256",
-                "text": "Estimated print and rental cost exceeds the CRC's entire annual allocation by roughly 480%"
-            },
-            {
-                "depth": 1,
-                "delay": 1,
-                "author": "Veritas",
-                "handle": "@veritas_0x00",
-                "text": "follow the toner cartridges, folks"
-            },
-            {
-                "depth": 2,
-                "delay": 2,
-                "author": "Treasury Intern",
-                "handle": "@treasury_desk",
-                "text": "Unexplained off-budget spending is precisely why the Club Reform Plan exists"
-            },
             {
                 "depth": 1,
                 "delay": 1,
@@ -13793,7 +13758,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ23-4",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "SIDEBAR: \"Yes We Can?\" No We Can't! #Takafuji2010",
+        "text": "\"Yes We Can\": Oojima Yuuki remembers that 2008 exists #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -13804,7 +13769,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "text": "LMAOOO WHO APPROVED THAT SLOGAN?!"
             },
             {
-                "depth": 1,
+                "depth": 2,
                 "delay": 0,
                 "author": "Monkeys",
                 "handle": "@monkeys_crc",
@@ -14221,7 +14186,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ30-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "BACKLASH: Oojima's Town Hall pitch to expand the HR Department draws fierce pushback over speech policing #Takafuji2010",
+        "text": "TENSE: Oojima's Town Hall pitch to expand the HR Department draws fierce backlash as critics blast \"draconian speech police\" #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -14397,7 +14362,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ31A-[12",
         "author": "] Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "CAUGHT: Leaked records show GA lieutenants dangling inflated club budgets to poach Oojima's fringe club volunteers #Takafuji2010",
+        "text": "CAUGHT: Leaked records show GA lieutenants dangling ¥10,000 stipends and inflated club budgets to poach Oojima's fringe club volunteers #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -14841,7 +14806,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ18-1-A-3-1-2",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "BREAKING: Shinonome Satsuki and Oojima Yuuki hold rare joint press conference to debunk blackmail rumors #Takafuji2010",
+        "text": "BREAKING: Ex-Treasury aide caught fabricating blackmail smear as Shinonome Satsuki and Oojima Yuuki hold rare joint press conference #Takafuji2010",
         "avatar": "",
         "replies": [
             {

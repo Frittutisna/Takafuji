@@ -46,10 +46,10 @@ Finally cooled down enough to walk from the Metro without melting. Can summer pl
 > [2] Dorm 208 (@dorm_208): seriously
 
 [Satsuki | ASQ01 | SQ01-1] Asougi Campus Desk (@asougi_news)
-EXTRA: Head Treasurer Shinonome Satsuki declares early for Student Council President, catching rival camps flat-footed #Takafuji2010
+EXTRA: Shinonome Satsuki calls on "courageous conservatives" to rise up as she announces an early Presidential run #Takafuji2010
 > [0] Satsuki Defense Force (@satsuki_defense): Already out in front before Moheiji even finishes his morning Kopiko. Let's go!!
 >> [1] Kopiko Fiend (@kopiko_addict): Leave Kopiko out of your campaign drama!!
-> [0] Moheiji Fanclub (@moheiji_fanclub): Declaring early just means more time for people to actually read her cut list
+> [0] Moheiji Fanclub (@moheiji_fanclub): "Courageous conservatives" lol. Declaring early just means more time for people to actually read her cut list
 >> [1] Satsuki Defense Force (@satsuki_defense): Some of us actually like reading past page one
 > [1] Confused 1st-Year (@y1_confused): wait isn't the election in october?? why are there posters up already
 >> [2] Dorm 304 (@dorm_304): welcome to Takafuji, kid. by next week you won't be able to see the hallway walls
@@ -201,13 +201,13 @@ SHOCK: The Oojima campaign has unveiled its "Contract with Takafuji," remarkably
 > [2] Confused 1st-Year (@y1_confused): wait i read the pamphlet and honestly the club protections sound kinda nice?? why is everyone mad
 
 [Yuuki | AYQ09B | YQ09B-1] Dorm 304 (@dorm_304)
-Why did the snack club guy just ask me to sign a "voter commitment card" in the hallway? #Takafuji2010
+Why did the snack club guy just ask me to sign a "voter commitment card" in the hallway? Asougi is already calling them blood oaths #Takafuji2010
 > [0] Kenji 2-B (@class2b_kenji): i thought he was an independent, why does his clipboard have Mouri's exact formatting
 >> [1] Dorm 304 (@dorm_304): Right?! It even had the little checkbox at the bottom!!
-> [1] Veritas (@veritas_0x00): loyalty cards in a high school primary lol
->> [2] Dorm 208 (@dorm_208): wait if i sign it do i get a stamp card for free melonpan or what
+> [1] Veritas (@veritas_0x00): blood oaths in a high school primary lol
+>> [2] Dorm 208 (@dorm_208): wait if i sign in ink do i get a stamp card for free melonpan or what
 >>> [2] Melonpan Fan (@melonpan_enjoyer): Hold on, you might be onto something
-> [1] Oboro (@oboro_crc): It's just to make sure people remember to vote!! Come get a free roll at our booth!!
+> [1] Oboro (@oboro_crc): IT'S NOT A BLOOD OATH!! It's just to make sure people remember to vote!! Come get a free roll at our booth!!
 >> [2] Canteen Regular (@canteen_curry): Okay fine, bribery with cake actually works on me
 >>> [3] Late for 1st (@late_for_1st): I signed three different petitions today just for the free pens tbh
 
@@ -329,13 +329,8 @@ WAIT DID ANYONE SEE SATSUKI'S NEW PAMPHLET COVER?! #Takafuji2010
 > [2] Dorm 208 (@dorm_208): anyone actually go here? my mom keeps leaving their flyers on my desk
 >> [3] Brass Section (@band_trombone): went last winter. teacher talks at 2x speed but the free vending machine cocoa is amazing
 
-[Yuuki | AYQ14A | YQ14A-1] Asougi Campus Desk (@asougi_news)
-SIDEBAR: Glossy full-color banners and PA towers for the Culinary Research Club? When did a snack club get so fancy? #Takafuji2010
-> [0] Satsuki Defense Force (@satsuki_defense): "Grassroots" with an ad-agency print run. Sure. Totally not Security money
->> [1] Dorm 304 (@dorm_304): My club can't even afford colored chalk
-> [0] Dokkei256 (@dokkei256): Estimated print and rental cost exceeds the CRC's entire annual allocation by roughly 480%
-> [1] Veritas (@veritas_0x00): follow the toner cartridges, folks
->> [2] Treasury Intern (@treasury_desk): Unexplained off-budget spending is precisely why the Club Reform Plan exists
+[Yuuki | AYQ14A | YQ14A-1] Dokkei256 (@dokkei256)
+Report: What political ads are Takafujians seeing online? Astroturfing, fake grassroots groups, and outright falsehoods #Takafuji2010
 > [1] Kirsche Verstahl (@kirsche_kn): Dark money in Takafuji!! Big Three slush funds exposed! Read KitsuNews tomorrow!
 >> [2] Kitsu Coupon Guy (@kitsu_coupon_guy): does tomorrow's issue have the BOGO drop coupon again or just the 10% one
 
@@ -478,9 +473,9 @@ reminder that the 80% rule was written before half of ginji-cho's malls even exi
 > [2] Dorm 208 (@dorm_208): why are high schoolers arguing like economists on here
 
 [Yuuki | AYQ23 | YQ23-4] Asougi Campus Desk (@asougi_news)
-SIDEBAR: "Yes We Can?" No We Can't! #Takafuji2010
+"Yes We Can": Oojima Yuuki remembers that 2008 exists #Takafuji2010
 > [0] Dorm 304 (@dorm_304): LMAOOO WHO APPROVED THAT SLOGAN?!
-> [0] Monkeys (@monkeys_crc): IT'S EPIC!! YOU GUYS JUST HAVE ZERO VISION!!
+>> [0] Monkeys (@monkeys_crc): IT'S EPIC!! YOU GUYS JUST HAVE ZERO VISION!!
 
 [All | BYQ24/BSQ12] Jakarta Mart (@jakarta_ginjicho)
 [AD] Fresh pandan extract, palm sugar, Indomie, and ice-cold Kopiko 6-packs back in stock! Show your Takafuji student ID for 10% off, 4 min walk from Ginji-cho Station!
@@ -552,7 +547,7 @@ Town Hall recap: Fiscal questions received mostly rhetorical deflections. Full t
 >>> [2] Satsuki Defense Force (@satsuki_defense): Jokes don't balance a 6,000-student budget
 
 [Yuuki | AYQ30 | YQ30-1] Asougi Campus Desk (@asougi_news)
-BACKLASH: Oojima's Town Hall pitch to expand the HR Department draws fierce pushback over speech policing #Takafuji2010
+TENSE: Oojima's Town Hall pitch to expand the HR Department draws fierce backlash as critics blast "draconian speech police" #Takafuji2010
 > [0] Dorm 304 (@dorm_304): Wait, expanding the HR Department?! Nobody wants hall monitors policing what we say in the canteen!
 >> [1] Brass Section (@band_trombone): seriously, HR hasn't been relevant since middle school, why are we giving them a budget
 > [0] Kirsche Verstahl (@kirsche_kn): ACH! There it is! Als sie die Memes holten... Total bootlicking nonsense!
@@ -581,7 +576,7 @@ SHOCKING: Following a bitter split with his own club, Oojima Yuuki has been spot
 > [2] Moheiji Fanclub (@moheiji_fanclub): Big tent coalition!! Welcome aboard Oojima!!
 
 [Yuuki | AYQ31A | YQ31A-[12]] Asougi Campus Desk (@asougi_news)
-CAUGHT: Leaked records show GA lieutenants dangling inflated club budgets to poach Oojima's fringe club volunteers #Takafuji2010
+CAUGHT: Leaked records show GA lieutenants dangling ¥10,000 stipends and inflated club budgets to poach Oojima's fringe club volunteers #Takafuji2010
 > [0] Saga Reiji (@reiji_gk): Oh, THAT'S why two GA guys showed up yesterday
 >> [1] Kopiko Fiend (@kopiko_addict): WAIT THEY'RE GIVING OUT FREE KOPIKO?! TELL THEM IM COMING
 >>> [2] Artroom Paint (@artroom_paint): sellout!!
@@ -656,7 +651,7 @@ SHAKEUP: Following leaked backstage audio, Shinonome Satsuki has dismissed Chief
 >> [3] Brass Section (@band_trombone): somebody tell her world history isn't until next semester
 
 [Satsuki | ASQ18-1-A-3-1 | SQ18-1-A-3-1-2] Asougi Campus Desk (@asougi_news)
-BREAKING: Shinonome Satsuki and Oojima Yuuki hold rare joint press conference to debunk blackmail rumors #Takafuji2010
+BREAKING: Ex-Treasury aide caught fabricating blackmail smear as Shinonome Satsuki and Oojima Yuuki hold rare joint press conference #Takafuji2010
 > [0] Ariake Mieru (@ariake_doujin): STANDING SIDE BY SIDE AT THE MICS?! MY HEART CAN'T TAKE THIS!!
 >> [2] Kenji 2-B (@class2b_kenji): honestly coldest couple in school history
 > [1] Shiohama Hidaka (@hidaka_asougi): How many times do we have to rewrite our paper??
