@@ -5733,7 +5733,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10022,
             "candidate": 1001,
-            "answer_feedback": "Mouri nods once and pulls out his phone before he's even out the door. Chisato watches him leave with her arms crossed."
+            "answer_feedback": "Mouri is already dialing someone before he's even out the door. Chisato stares at the doorway with her arms crossed."
         }
     },
     {
@@ -5751,7 +5751,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10024,
             "candidate": 1001,
-            "answer_feedback": "Mouri blinks once, bows politely, and leaves without arguing. Chisato grins until Mifuyu clears her throat and points at the empty budget tin."
+            "answer_feedback": "\"Suit yourself,\" Mouri says, slipping his hands into his pockets on the way out. Chisato is grinning until Mifuyu points to the empty budget tin."
         }
     },
     {
@@ -5949,7 +5949,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10046,
             "candidate": 1001,
-            "answer_feedback": "Overnight, 50,000 yen worth of paper and sound gear lands outside the CRC door. Of course, Mouri never gives anything away for free."
+            "answer_feedback": "Overnight, 50,000 yen worth of paper and sound gear lands outside the CRC door. \"Make sure it's worth it,\" the note says."
         }
     },
     {
@@ -6039,7 +6039,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10056,
             "candidate": 1001,
-            "answer_feedback": "Mouri's eyes narrow, then he actually grins. With his department's blunder sitting on the table, he concedes full control and opens his top printing network to your team."
+            "answer_feedback": "Mouri stares at you for a beat, then chuckles under his breath. By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included"
         }
     },
     {
@@ -6237,7 +6237,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10078,
             "candidate": 1001,
-            "answer_feedback": "You ditch the note cards and talk about eating cheap snacks with your friends after class. The park goes dead quiet until you put the mic down, then breaks into loud cheers."
+            "answer_feedback": "You shove your notes in your pocket and talk about hanging out over cheap snacks after class. Half the commuters actually stop walking to listen, and a few even stick around to clap."
         }
     },
     {
@@ -6273,7 +6273,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10082,
             "candidate": 1001,
-            "answer_feedback": "Dead silence, then a roar from the FinAid section. The middle rows look like you just threw a plate at Gordon Ramsay."
+            "answer_feedback": "The FinAid section explodes into cheers while the middle rows look like you just threw a plate at Gordon Ramsay."
         }
     },
     {
@@ -6480,7 +6480,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10106,
             "candidate": 1001,
-            "answer_feedback": "Backstage, Mifuyu taps her tabbed Treasury binder and hands you her sharpest notes: Satsuki's Club Reform closures, the Grant Conversion math, and the 80% Rule procurement clauses."
+            "answer_feedback": "\"She's expecting you to swing at her,\" Mifuyu says, slapping a binder thick enough to dent a desk into your hands. \"Don't miss.\""
         }
     },
     {
@@ -6489,7 +6489,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10107,
             "candidate": 1001,
-            "answer_feedback": "Backstage, Mifuyu slides over a slim folder of General Affairs memos: volunteer poaching rumors and the unpaid FinAid shift schedules propping up Moheiji's generous club promises."
+            "answer_feedback": "\"Careful with him,\" Mifuyu warns, sliding over her General Affairs folder. \"He'll try to laugh anything off if you let him.\""
         }
     },
     {
@@ -6498,7 +6498,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10108,
             "candidate": 1001,
-            "answer_feedback": "Backstage, Mifuyu hands you a two-column cheat sheet comparing Treasury's cuts against General Affairs' backroom favors. \"Keep it tight,\" she stresses. \"You only get one clock.\""
+            "answer_feedback": "\"Two targets, one clock,\" Mifuyu stresses, handing you a single index card. \"Keep it tight.\""
         }
     },
     {
@@ -6543,7 +6543,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10113,
             "candidate": 1001,
-            "answer_feedback": "Mifuyu ignores the TV cameras, pulls Asahara aside with her audit notes, and lands a marginally positive write-up by morning."
+            "answer_feedback": "Mifuyu skips the TV cameras and corners Asahara with her colorful binder. Next morning, Dokkei256 says your plan \"has merits,\" which from them is practically an endorsement."
         }
     },
     {
@@ -6651,7 +6651,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10125,
             "candidate": 1001,
-            "answer_feedback": "Six cans of Frenzy MAX and a borrowed Veritas macro later, the Committee still flags Hazuki's loan. You barely reclassify it in time to stay on the ballot."
+            "answer_feedback": "Six cans of Frenzy MAX later, the Committee still flags Hazuki's loan. You barely reclassify it in time to stay on the ballot."
         }
     }
 ];
@@ -9978,7 +9978,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Mouri nods once and pulls out his phone before he's even out the door. Chisato watches him leave with her arms crossed."
+                        "feedback": "Mouri is already dialing someone before he's even out the door. Chisato stares at the doorway with her arms crossed."
                     }
                 ]
             },
@@ -10044,7 +10044,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Mouri blinks once, bows politely, and leaves without arguing. Chisato grins until Mifuyu clears her throat and points at the empty budget tin."
+                        "feedback": "\"Suit yourself,\" Mouri says, slipping his hands into his pockets on the way out. Chisato is grinning until Mifuyu points to the empty budget tin."
                     }
                 ]
             }
@@ -10900,7 +10900,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Security hauls crates and runs the printer in the back; Chisato and Oboro hand out snacks out front. Best of both worlds."
+                        "feedback": "Security hauls crates and runs the printer in the back while Chisato and Oboro hand out snacks out front. For once, nobody is complaining."
                     }
                 ]
             },
@@ -11269,7 +11269,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Overnight, 50,000 yen worth of paper and sound gear lands outside the CRC door. Of course, Mouri never gives anything away for free."
+                        "feedback": "Overnight, 50,000 yen worth of paper and sound gear lands outside the CRC door. \"Make sure it's worth it,\" the note says."
                     },
                     {
                         "cond": "[Mouri < 1]",
@@ -11598,7 +11598,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Mouri nods once. Within hours, Security moves to clear Ayame off the board. Nobody looks eager to ask how."
+                        "feedback": "\"Leave it to me,\" Mouri says. Within hours, Ayame's name is off the board, and nobody in the clubroom asks how."
                     }
                 ]
             },
@@ -11641,7 +11641,7 @@ const takafujiBank = {
                                 "val": "C"
                             }
                         ],
-                        "feedback": "Mouri doesn't argue. He bows once and walks out. By morning, Security's gear and permits are gone, and Chisato is grinning like you just won the whole thing."
+                        "feedback": "Mouri just checks his watch and walks out. By morning, Security's gear and permits are gone, and Chisato is grinning like you just won the whole thing."
                     }
                 ]
             }
@@ -11815,7 +11815,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You read Security's talking points verbatim. Defending Ayame's convenient disqualification makes you sound like his press secretary."
+                        "feedback": "You read Security's talking points verbatim. \"Did Mouri write that for you, Oojima?\" Hidaka asks before you even finish."
                     }
                 ]
             },
@@ -11939,7 +11939,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Mouri's eyes narrow, then he actually grins. With his department's blunder sitting on the table, he concedes full control and opens his top printing network to your team."
+                        "feedback": "Mouri stares at you for a beat, then chuckles under his breath. By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included"
                     }
                 ]
             },
@@ -12726,7 +12726,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You ditch the note cards and talk about eating cheap snacks with your friends after class. The park goes dead quiet until you put the mic down, then breaks into loud cheers."
+                        "feedback": "You shove your notes in your pocket and talk about hanging out over cheap snacks after class. Half the commuters actually stop walking to listen, and a few even stick around to clap."
                     }
                 ]
             },
@@ -12875,7 +12875,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Dead silence, then a roar from the FinAid section. The middle rows look like you just threw a plate at Gordon Ramsay."
+                        "feedback": "The FinAid section explodes into cheers while the middle rows look like you just threw a plate at Gordon Ramsay."
                     }
                 ]
             }
@@ -14205,7 +14205,7 @@ const takafujiBank = {
                     {
                         "cond": "",
                         "effects": [],
-                        "feedback": "Backstage, Mifuyu taps her tabbed Treasury binder and hands you her sharpest notes: Satsuki's Club Reform closures, the Grant Conversion math, and the 80% Rule procurement clauses."
+                        "feedback": "\"She's expecting you to swing at her,\" Mifuyu says, slapping a binder thick enough to dent a desk into your hands. \"Don't miss.\""
                     }
                 ]
             },
@@ -14217,7 +14217,7 @@ const takafujiBank = {
                     {
                         "cond": "",
                         "effects": [],
-                        "feedback": "Backstage, Mifuyu slides over a slim folder of General Affairs memos: volunteer poaching rumors and the unpaid FinAid shift schedules propping up Moheiji's generous club promises."
+                        "feedback": "\"Careful with him,\" Mifuyu warns, sliding over her General Affairs folder. \"He'll try to laugh anything off if you let him.\""
                     }
                 ]
             },
@@ -14229,7 +14229,7 @@ const takafujiBank = {
                     {
                         "cond": "",
                         "effects": [],
-                        "feedback": "Backstage, Mifuyu hands you a two-column cheat sheet comparing Treasury's cuts against General Affairs' backroom favors. \"Keep it tight,\" she stresses. \"You only get one clock.\""
+                        "feedback": "\"Two targets, one clock,\" Mifuyu stresses, handing you a single index card. \"Keep it tight.\""
                     }
                 ]
             }
@@ -14600,7 +14600,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Mifuyu ignores the TV cameras, pulls Asahara aside with her audit notes, and lands a marginally positive write-up by morning."
+                        "feedback": "Mifuyu skips the TV cameras and corners Asahara with her colorful binder. Next morning, Dokkei256 says your plan \"has merits,\" which from them is practically an endorsement."
                     }
                 ]
             },
@@ -15151,7 +15151,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Open bidding keeps lunch prices cheap and lets Takos compete on merit. Hard to panic over a store closure when nobody's closing the store."
+                        "feedback": "Open bidding keeps lunch prices down and leaves Takos right where it is. The smear flyers lose most of their bite before fourth period."
                     }
                 ]
             },
@@ -15512,7 +15512,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Six cans of Frenzy MAX and a borrowed Veritas macro later, the Committee still flags Hazuki's loan. You barely reclassify it in time to stay on the ballot."
+                        "feedback": "Six cans of Frenzy MAX later, the Committee still flags Hazuki's loan. You barely reclassify it in time to stay on the ballot."
                     },
                     {
                         "cond": "Q14A-3",
@@ -15533,7 +15533,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Six cans of Frenzy MAX and a borrowed Veritas macro later, the Committee still catches the Security cash spent on CRC snacks. You barely pass it off as clubroom overhead."
+                        "feedback": "Even with a borrowed Veritas spreadsheet macro, the Committee still catches the Security cash spent on CRC snacks. You barely pass it off as clubroom overhead."
                     },
                     {
                         "cond": "Else",
@@ -16183,7 +16183,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Still gasping for air, you tell the whole auditorium what just happened. Dead silence, then a roar loud enough to rattle the roof."
+                        "feedback": "Still gasping for air, you tell the whole auditorium what just happened. Half the hall is on its feet shouting before you even step back from the mic."
                     }
                 ]
             },
@@ -16211,7 +16211,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You skip the notes and talk about Chisato, Mifuyu, the FinAid kids, and the people who actually share these halls. Even the back rows stop whispering."
+                        "feedback": "You leave your notes in your pocket and talk about Chisato, Mifuyu, the FinAid kids, and why this school is worth fighting for. Even the back rows put their phones away."
                     }
                 ]
             },
@@ -29643,12 +29643,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
         let chText          = ch.text;
 
-        if (qid === "Q18A" && !takafujiState.ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("moves to clear Ayame off the board", "moves to discipline the rogue Katagiri officers");
-
-        if (qid === "Q19A" && !takafujiState.ayamePassed) {
-            if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Defending Ayame's convenient disqualification", "Defending Mouri's internal housecleaning");
-            if (ch.index === 3) chText              = "Express sympathy for the students caught in the power struggle";
-        }
+        if (qid === "Q18A" && !takafujiState.ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Ayame's name is off the board", "Security disciplines the rogue Katagiri officers");
+        if (qid === "Q19A" && !takafujiState.ayamePassed && ch.index === 3) chText              = "Express sympathy for the students caught in the power struggle";
 
         if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"] && ch.index === 1) chText = "Let her go. We can't just ignore what Mouri knows";
 
@@ -29660,8 +29656,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("relieved you didn't blow up the partnership.", "relieved you didn't pick a fight with Security.");
 
                 if (ch.index === 2) {
-                    chText              = chText.replace("demand full control", "demand access to Security's resources without strings");
-                    previewOut.feedback = previewOut.feedback.replace("he concedes full control and opens", "he concedes and opens");
+                    chText              = chText                .replace("demand full control",                     "demand access to Security's resources without strings");
+                    previewOut.feedback = previewOut.feedback   .replace("signed over full control and unlocked",   "unlocked");
                 }
 
                 if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Losing Security's backing leaves your team", "Cutting off Security leaves your team");

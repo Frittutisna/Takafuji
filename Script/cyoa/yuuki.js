@@ -954,12 +954,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
         let chText          = ch.text;
 
-        if (qid === "Q18A" && !takafujiState.ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("moves to clear Ayame off the board", "moves to discipline the rogue Katagiri officers");
-
-        if (qid === "Q19A" && !takafujiState.ayamePassed) {
-            if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Defending Ayame's convenient disqualification", "Defending Mouri's internal housecleaning");
-            if (ch.index === 3) chText              = "Express sympathy for the students caught in the power struggle";
-        }
+        if (qid === "Q18A" && !takafujiState.ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Ayame's name is off the board", "Security disciplines the rogue Katagiri officers");
+        if (qid === "Q19A" && !takafujiState.ayamePassed && ch.index === 3) chText              = "Express sympathy for the students caught in the power struggle";
 
         if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"] && ch.index === 1) chText = "Let her go. We can't just ignore what Mouri knows";
 
@@ -971,8 +967,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("relieved you didn't blow up the partnership.", "relieved you didn't pick a fight with Security.");
 
                 if (ch.index === 2) {
-                    chText              = chText.replace("demand full control", "demand access to Security's resources without strings");
-                    previewOut.feedback = previewOut.feedback.replace("he concedes full control and opens", "he concedes and opens");
+                    chText              = chText                .replace("demand full control",                     "demand access to Security's resources without strings");
+                    previewOut.feedback = previewOut.feedback   .replace("signed over full control and unlocked",   "unlocked");
                 }
 
                 if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Losing Security's backing leaves your team", "Cutting off Security leaves your team");

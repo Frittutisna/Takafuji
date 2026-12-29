@@ -4961,7 +4961,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10041,
             "candidate": 1002,
-            "answer_feedback": "Clean deflection, straight into Mouri's ribs. Kirsche is left holding an empty mic."
+            "answer_feedback": "You pivot straight into Mouri's record, leaving Kirsche sputtering at a dead mic."
         }
     },
     {
@@ -4988,7 +4988,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10044,
             "candidate": 1002,
-            "answer_feedback": "Repackaging austerity as expansion catches Hidaka off guard. They flip through their notes for a rebuttal that isn't there."
+            "answer_feedback": "Hidaka flips two pages back in their notepad, then awkwardly moves on to the next question."
         }
     },
     {
@@ -5123,7 +5123,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10059,
             "candidate": 1002,
-            "answer_feedback": "Ami skips the Asougi scrum and sits down with Asahara. The broadsheet column next morning is dull, thorough, and mildly favorable."
+            "answer_feedback": "Ami skips the Asougi scrum and hands Asahara a 14-page annex over coffee. Dokkei256 runs a three-column breakdown the next morning that nobody under a 4.1 GPA will finish reading."
         }
     },
     {
@@ -5159,7 +5159,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1002,
-            "answer_feedback": "No press release; you just slide a spare room key across the desk. Kept away from Asougi's cameras, the temporary workspace lets the CRC get back on their feet."
+            "answer_feedback": "No press release; you just slide a spare room key across the desk. Mifuyu bows twice and slips it into her pocket before anyone from Asougi sees."
         }
     },
     {
@@ -5231,7 +5231,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10071,
             "candidate": 1002,
-            "answer_feedback": "Hard budget targets paired with real waiver caps. For once, the applause starts in the middle rows before the Treasury section even stands up."
+            "answer_feedback": "You lay out the budget targets right beside the waiver caps. Halfway through, the middle rows start clapping before your own Treasury section can."
         }
     },
     {
@@ -5249,7 +5249,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10073,
             "candidate": 1002,
-            "answer_feedback": "You set your note cards face-down on the podium and talk about the school you actually grew up in. The hall goes dead silent until you finish, then erupts."
+            "answer_feedback": "You close your binder and talk about the campus your family grew up in. Even the balcony stays quiet until you step back from the mic."
         }
     }
 ];
@@ -9085,7 +9085,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Clean deflection, straight into Mouri's ribs. Kirsche is left holding an empty mic."
+                        "feedback": "You pivot straight into Mouri's record, leaving Kirsche sputtering at a dead mic."
                     }
                 ]
             },
@@ -9186,7 +9186,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Repackaging austerity as expansion catches Hidaka off guard. They flip through their notes for a rebuttal that isn't there."
+                        "feedback": "Hidaka flips two pages back in their notepad, then awkwardly moves on to the next question."
                     }
                 ]
             },
@@ -9635,7 +9635,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Silence, then a vague wave for \"surplus reserves.\" You let the silence do the rest."
+                        "feedback": "\"Uh, surplus reserves?\" he offers weakly. A few Treasury juniors in the front row don't even bother hiding their smirks."
                     }
                 ]
             },
@@ -9954,7 +9954,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Ami skips the Asougi scrum and sits down with Asahara. The broadsheet column next morning is dull, thorough, and mildly favorable."
+                        "feedback": "Ami skips the Asougi scrum and hands Asahara a 14-page annex over coffee. Dokkei256 runs a three-column breakdown the next morning that nobody under a 4.1 GPA will finish reading."
                     }
                 ]
             },
@@ -10205,7 +10205,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Side by side with Yuuki, you hand reporters the timestamped copy of Ami's P45. By evening, the story is about dirty Treasury insiders, not your dating life."
+                        "feedback": "Side by side with Yuuki, you hand reporters the timestamped copy of Ami's P45. Asougi: \"Ex-Treasury aide caught fabricating blackmail smear.\""
                     }
                 ]
             },
@@ -10301,7 +10301,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "No press release; you just slide a spare room key across the desk. Kept away from Asougi's cameras, the temporary workspace lets the CRC get back on their feet."
+                        "feedback": "No press release; you just slide a spare room key across the desk. Mifuyu bows twice and slips it into her pocket before anyone from Asougi sees."
                     }
                 ]
             },
@@ -10617,7 +10617,7 @@ const takafujiBank = {
                                 "val": 4
                             }
                         ],
-                        "feedback": "Hard budget targets paired with real waiver caps. For once, the applause starts in the middle rows before the Treasury section even stands up."
+                        "feedback": "You lay out the budget targets right beside the waiver caps. Halfway through, the middle rows start clapping before your own Treasury section can."
                     }
                 ]
             },
@@ -10683,7 +10683,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "You set your note cards face-down on the podium and talk about the school you actually grew up in. The hall goes dead silent until you finish, then erupts."
+                        "feedback": "You close your binder and talk about the campus your family grew up in. Even the balcony stays quiet until you step back from the mic."
                     }
                 ]
             }

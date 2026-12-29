@@ -233,7 +233,7 @@ What do you have to say on the matter?"
 (You don't even look up from your notes. Kirsche's grin dies on the spot.)
 {Optics += 2, Poise += 2, Poll += 1}
 [ ] President Mouri's record should be judged on his stalled reforms, not his birth registry
-(Clean deflection, straight into Mouri's ribs. Kirsche is left holding an empty mic.)
+(You pivot straight into Mouri's record, leaving Kirsche sputtering at a dead mic.)
 {Gov -= 1, Optics += 1, Poise += 2, Poll += 2}
 [ ] I suggest you start with your own journalistic standards
 (The whole auditorium laughs at Kirsche's expense.
@@ -246,8 +246,7 @@ How do you answer critics who say that your Grant Conversion plan would turn a v
 (A low hiss runs through the FinAid section. Even two of your own precinct captains look down at their shoes.)
 {FinAid += 4, Econ += 2, Optics += 2, Poll -= 3}
 [ ] My model expands access: recycling low-interest repayments lets us fund twice as many students as current grants allow
-(Repackaging austerity as expansion catches Hidaka off guard.
-They flip through their notes for a rebuttal that isn't there.)
+(Hidaka flips two pages back in their notepad, then awkwardly moves on to the next question.)
 {FinAid += 1, Econ += 2, Poise += 2, Poll += 2}
 [ ] I'm open to high-achievement waivers and income-contingent repayment caps so no student is ever burdened beyond their means
 (The middle rows visibly relax. Somehow, you can hear Ami's pen snap in half.)
@@ -318,7 +317,7 @@ What do you press him with?
 (He stammers through half a defense of club culture with the front rows exchanging amused looks.)
 {Clubs += 2, Optics += 2, Poll += 2, YuukiPoll -= 2}
 [ ] You promise to increase funding for student organizations, yet your campaign hasn't released its costings. Where, specifically, is that money coming from?
-(Silence, then a vague wave for "surplus reserves." You let the silence do the rest.)
+("Uh, surplus reserves?" he offers weakly. A few Treasury juniors in the front row don't even bother hiding their smirks.)
 {Econ += 2, Optics += 2, Poise += 1, Poll += 2, YuukiPoll -= 2}
 [ ] With zero experience or grasp of administrative law, isn't your candidacy an insult to this school?
 (Did you sleep wrong today? He talks about representing regular students, then the balcony practically blows the roof off.)
@@ -364,8 +363,8 @@ As the Head Treasurer and front-runner, how do you deploy your surrogates?
 (Your senior treasurers bring laminated deficit charts and spend twenty minutes dismantling General Affairs on camera.)
 {Econ += 2, Optics += 1, Staff += 2, Poll += 2, MoheijiPoll -= 2}
 [ ] Walk broadsheet reporters through potential merit-based waiver safeguards
-(Ami skips the Asougi scrum and sits down with Asahara.
-The broadsheet column next morning is dull, thorough, and mildly favorable.)
+(Ami skips the Asougi scrum and hands Asahara a 14-page annex over coffee.
+Dokkei256 runs a three-column breakdown the next morning that nobody under a 4.1 GPA will finish reading.)
 {FinAid -= 1, Optics += 1, Poll += 1}
 [ ] Skip the spin room
 (You usher your staff out the side exit.
@@ -403,7 +402,7 @@ With paranoia tearing your remaining team from within, how do you handle the rev
 {Staff -= 4, Gov += 2, Optics += 2, Poll -= 1}
 [ ] Hold a joint press conference to debunk the claim and expose the leak
 (Side by side with Yuuki, you hand reporters the timestamped copy of Ami's P45.
-By evening, the story is about dirty Treasury insiders, not your dating life.)
+Asougi: "Ex-Treasury aide caught fabricating blackmail smear.")
 {Yuuki += 3, Poise += 2, Optics -= 2, Poll += 3, Staff += 2}
 [ ] Take full responsibility for the chaos, apologize to the student body, and withdraw from the race
 (Dokkei256: "Satsuki exits race as 2010 reshapes."
@@ -421,7 +420,7 @@ How does your campaign react?
 {Gov += 2, Optics += 2, Poise += 2, Poll += 2}
 [ ] Quietly offer the club a spare room
 (No press release; you just slide a spare room key across the desk.
-Kept away from Asougi's cameras, the temporary workspace lets the CRC get back on their feet.)
+Mifuyu bows twice and slips it into her pocket before anyone from Asougi sees.)
 {Yuuki += 3, Optics -= 1, Poise += 1}
 [ ] Pause the campaign and visit the CRC clubroom
 (You cancel an afternoon briefing and walk over yourself.
@@ -472,14 +471,14 @@ Thousands of students, from sports captains to anxious club officers and FinAid 
 stare up at the podium, waiting for your closing pitch before the polls open later today.
 How do you approach your Final Presidential Address?
 [ ] Deliver a balanced pitch that pairs strict fiscal discipline with practical safety nets
-(Hard budget targets paired with real waiver caps.
-For once, the applause starts in the middle rows before the Treasury section even stands up.)
+(You lay out the budget targets right beside the waiver caps.
+Halfway through, the middle rows start clapping before your own Treasury section can.)
 {Econ += 2, FinAid -= 1, Optics -= 1, Poise += 2, Poll += 4}
 [ ] Double down on austerity. Hard sacrifices are necessary for long-term survival
 (You bring back the 33-slide PowerPoint.
 Faculty advisors nod approvingly as half the freshmen scroll through Twitter.)
 {Clubs += 3, Econ += 3, Optics += 3, Poll -= 3}
 [ ] Pivot to a personal address, speaking candidly about growth, family, and hope for a united campus
-(You set your note cards face-down on the podium and talk about the school you actually grew up in.
-The hall goes dead silent until you finish, then erupts.)
+(You close your binder and talk about the campus your family grew up in.
+Even the balcony stays quiet until you step back from the mic.)
 {Optics -= 4, Hazuki += 2, Poise += 2, Poll += 3}
