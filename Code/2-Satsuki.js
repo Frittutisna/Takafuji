@@ -4925,7 +4925,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10037,
             "candidate": 1002,
-            "answer_feedback": "\"Tight rhyming,\" your advisor gestures from the background."
+            "answer_feedback": "\"Tight rhyming,\" your junior advisor gestures from the background."
         }
     },
     {
@@ -8961,7 +8961,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"Tight rhyming,\" your advisor gestures from the background."
+                        "feedback": "\"Tight rhyming,\" your junior advisor gestures from the background."
                     }
                 ]
             },

@@ -453,7 +453,7 @@ and Asougi's morning paper has a field day with the sloppy cover-up.)
 {CRC -= 1, Mouri += 1, Poll -= 1}
 [ ] Use his slip-up as leverage to demand full control
 (Mouri stares at you for a beat, then chuckles under his breath.
-By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included)
+By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included.)
 {Mouri += 2, Budget = 4, Poll += 2}
 [ ] Make it clear that we no longer trust him
 ("I understand. Just close the door on your way out."

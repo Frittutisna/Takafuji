@@ -215,7 +215,7 @@ Q13. [Town Hall] Asahara from Dokkei256 steps up to the mic:
 Every year, active clubs submit formal requests to cover rising costs, and every year, your Treasury turns them down.
 How do you justify freezing funding for groups that are actively expanding?"
 [ ] Budget allocations aren't participation trophies. I expect clubs to demonstrate real results before asking for real money
-("Tight rhyming," your advisor gestures from the background.)
+("Tight rhyming," your junior advisor gestures from the background.)
 {Clubs += 3, Econ += 2, Optics += 2, Poll -= 1}
 [ ] Our current model is bloated. My Club Reform Plan will free up wasted funds and redirect them to high-performing groups
 (The balcony boos. The athletes clap. Standard Treasury math.)

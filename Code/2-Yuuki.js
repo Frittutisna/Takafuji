@@ -6039,7 +6039,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10056,
             "candidate": 1001,
-            "answer_feedback": "Mouri stares at you for a beat, then chuckles under his breath. By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included"
+            "answer_feedback": "Mouri stares at you for a beat, then chuckles under his breath. By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included."
         }
     },
     {
@@ -11939,7 +11939,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Mouri stares at you for a beat, then chuckles under his breath. By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included"
+                        "feedback": "Mouri stares at you for a beat, then chuckles under his breath. By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included."
                     }
                 ]
             },
