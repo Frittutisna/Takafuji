@@ -13,7 +13,6 @@ Meijo Line packed like sardines again and half the car is playing Pokemon Black 
 Following Oosawa Yuina's resignation and probation, Security confirms it will not field an official candidate for #Takafuji2010
 > [0] riku (@riku_304): notice they said "official"
 >> [0] Veritas (@veritas_0x00): give mouri two weeks and he'll be running somebody by remote from the basement
->>> [1] Treasury Intern (@treasury_desk): Security filed formal neutrality paperwork with the Election Committee.
 >> [1] haruka (@haruka_1c): what did oosawa even do? i just got here in april
 >>> [1] taka (@taka_208): long story, dont ask
 > [0] kazu (@kazu_3b): probation for what Oosawa pulled is a joke. normal student would be expelled by lunch
@@ -27,11 +26,6 @@ Preliminary #Takafuji2010 model: Satsuki +4.4, Moheiji close 2nd. No non-Big Thr
 >> [2] Kenji 2-B (@class2b_kenji): dude doesn't even know what margin of error is
 > [1] Saga Reiji (@reiji_gk): Big Three have no idea how pissed AHW is right now
 >> [2] Dokkei256 (@dokkei256): AHW is 359 of 6,000 ballots (5.98%). Not enough for the 10% cutoff on its own
-
-[All | BYQ01/BSQ01] mio (@mio_4f)
-Finally cool enough to walk from the Metro without melting. Summer better stay dead
-> [1] yuta (@yuta_meijo): gonna spike back to 37 the exact day we switch to winter uniforms watch
->> [2] shota (@shota_2a): meanwhile the Main Hall AC is set to Antarctica
 
 [Satsuki | ASQ01 | SQ01-1] Asougi Campus Desk (@asougi_news)
 Shinonome Satsuki calls on "courageous conservatives" to rise up as she announces an early Presidential run #Takafuji2010
@@ -84,7 +78,6 @@ Shinonome Satsuki puts FinAid Grant Conversion on her manifesto cover, drawing i
 >> [1] sora (@sora_102): half my dorm floor is talking about a walkout at lunch
 > [0] Satsuki Defense Force (@satsuki_defense): Budgets don't balance themselves. Someone has to say it
 >> [1] kota (@kota_brass): easy to talk when your parents pay full tuition
-> [1] Dokkei256 (@dokkei256): Leading with Grant Conversion projects a double-digit decline in Treasury's FinAid favorability
 > [2] haruka (@haruka_1c): does this hit the canteen meal ticket discount or just tuition?? someone tell me
 >> [3] shota (@shota_2a): touch the ¥280 curry bowl and there's gonna be a riot
 
@@ -111,8 +104,6 @@ Can the Ginji-cho arcade stop playing Heavy Rotation every five minutes
 Head Treasurer Shinonome Satsuki formally launches her presidential bid, promising strict ROI audits and dissolution for underperforming clubs #Takafuji2010
 > [0] Saga Reiji (@reiji_gk): calling hobby clubs "underperforming" like we're a factory floor
 >> [1] mai (@mai_art): we share 4 easels and a sink, what "ROI" does she want from us
->>> [1] Treasury Intern (@treasury_desk): Exhibitions and contest entries count under Section 4-B. Active clubs have nothing to worry about.
->>>> [2] mai (@mai_art): im not filling out a 9-page form to buy watercolor paper
 > [0] shohei (@shohei_track): Good. Half those clubs just eat snacks on Council yen
 >> [1] Oboro (@oboro_crc): EXCUSE YOU?? Those Oojima Rolls are campus culture!
 >>> [1] shohei (@shohei_track): your club got flagged for 3 boxes of "pandan" whatever that is
@@ -120,13 +111,6 @@ Head Treasurer Shinonome Satsuki formally launches her presidential bid, promisi
 >> [1] sora (@sora_102): funny how nobody ever audits the Track Team
 > [1] haruka (@haruka_1c): is badminton safe?? pls tell me badminton is safe
 >> [2] kota (@kota_brass): you're in the gym, you're fine. pray for the 3-person origami club though
-
-[Satsuki | ASQ06 | !SQ06-2] Asahara Tomoki (@asahara_256)
-Model indicates Satsuki's proposal reduces baseline outlays, though transition costs and club pushback offset much of the net savings #Takafuji2010
-> [0] Monkeys (@monkeys_crc): say that again in English?
->> [0] Asahara Tomoki (@asahara_256): The sentence above is in English
-> [1] Kirsche Verstahl (@kirsche_kn): Ach, so there ARE hidden costs! Typical Treasury cover-up. What else is in the appendices?
->> [2] Asahara Tomoki (@asahara_256): Appendix D is three pages of chalk and toner depreciation. Please stop @-ing me
 
 [All | BYQ09/BSQ07] FREE RINGTONES 2010 (@ringtone_jp_99)
 [AD] DOWNLOAD AKB48, K-ON & ANIME CHAKU-UTA RINGTONES FREE FOR YOUR FLIP PHONE!! NO SIGNUP!! http://tinyurl.com/akb-keion #Japan #Music #Takafuji2010
@@ -226,11 +210,6 @@ DID ANYONE SEE SATSUKI'S NEW PAMPHLET COVER?!
 >>> [3] Ariake Mieru (@ariake_doujin): too late
 > [2] 2nd-Year Textbook Swap (@tf_textbooks): Trading mint-condition Satsuki pamphlet (uncreased) for Modern Japanese II notes, serious offers only
 
-[All | BYQ14/BSQ09] Ginji-cho Cram Prep (@ginjicho_juku)
-[SPONSORED] Takafuji 2nd & 3rd years! Winter mock exams are 6 weeks away. Book a FREE trial math & English intensive, 2 min from Ginji-cho Station! #Takafuji
-> [2] taka (@taka_208): anyone actually go here? mom keeps leaving their flyers on my desk
->> [3] kota (@kota_brass): teacher talks at 2x speed but the free vending machine cocoa is great
-
 [Yuuki | AYQ14A | YQ14A-1] Dokkei256 (@dokkei256)
 What political ads are Takafujians seeing online? Astroturfing, fake grassroots groups, and outright falsehoods #Takafuji2010
 > [1] Kirsche Verstahl (@kirsche_kn): Mein Gott, Big Three slush funds exposed! Read KitsuNews tomorrow!
@@ -240,7 +219,6 @@ What political ads are Takafujians seeing online? Astroturfing, fake grassroots 
 Unconfirmed leak alleges a 30,000-yen personal loan to the Oojima campaign from faculty advisor Shinonome Hazuki #Takafuji2010
 > [0] Satsuki Defense Force (@satsuki_defense): SATSUKI'S OWN SISTER is bankrolling her opponent?!
 >> [0] riku (@riku_304): New Year's at the Shinonome house is gonna be rough
-> [1] Treasury Intern (@treasury_desk): If accurate, Clause 7-C prohibits faculty election interference. The "personal loan" loophole needs review.
 > [1] shota (@shota_2a): Sensei definitely has 30k sitting around if she skips beer for one weekend
 
 [All | BYQ15/BSQ10] yuta (@yuta_meijo)
@@ -302,8 +280,7 @@ After Security disqualified rival Independent Shirakawa Ayame on "procedural vio
 [Satsuki | YuukiOut] Asougi Campus Desk (@asougi_news)
 With Independent Oojima Yuuki out, the Runoff narrows to Shinonome Satsuki vs. Tatsumi Moheiji #Takafuji2010
 > [0] Saga Reiji (@reiji_gk): great. back to picking between trash and garbage
->> [1] Dokkei256 (@dokkei256): Primary variable now: whether Oojima voters realign to Moheiji or abstain
->>> [2] hana (@hana_ahw): might just skip voting honestly
+>> [1] hana (@hana_ahw): might just skip voting honestly
 > [1] shohei (@shohei_track): Two-way race, Treasury walks it
 
 [All | BYQ20/BSQ11] Takafuji Lost & Found (@tf_lostfound)
@@ -318,16 +295,10 @@ Grabbed cheap palm sugar and pandan rolls in Little Jakarta before the Meijo bac
 >> [2] jun (@jun_kitchen): plain onigiri went up 30 yen from last month. 200 yen for plain rice is insane
 > [3] aya (@aya_pan): whats the bakery in Little Jakarta called
 
-[All | BYQ22/BSQ11] mio (@mio_4f)
-Wish midterms got canceled and the vending machine stopped eating my 100-yen coins
-> [1] riku (@riku_304): the one by 2nd-Year stairs owes me at least 400 this year
->> [2] naoki (@naoki_kpk): GA is supposed to maintain those. Moheiji should fix the coin slot before running for President
-
 [All | BYQ23/BSQ12] Veritas (@veritas_0x00)
 the 80% rule is older than half of ginji-cho. forcing clubs to buy marked-up supplies at takos is a scam
 > [0] keiko (@keiko_takos): without the 80% Rule Takos closes in six months, good luck finding lunch between 4th and 5th period
 >> [0] fajar (@fajar_gjc): maybe Takos wouldn't go broke if flour wasn't marked up 45%
->>> [1] Treasury Intern (@treasury_desk): Standardized vendor receipts are how Treasury audits 90+ clubs without hiring 50 more auditors.
 > [0] Saga Reiji (@reiji_gk): half my club budget goes to resin and glue at Takos markup. scrap it
 > [1] kota (@kota_brass): paid 800 yen extra per box for reed packs through Takos last term. garbage rule
 
@@ -335,11 +306,6 @@ the 80% rule is older than half of ginji-cho. forcing clubs to buy marked-up sup
 "Yes We Can": Oojima Yuuki remembers that 2008 exists #Takafuji2010
 > [0] riku (@riku_304): who approved this slogan lol
 >> [0] Monkeys (@monkeys_crc): IT'S GOOD!! YOU HAVE ZERO VISION!!
-
-[All | BYQ24/BSQ12] Jakarta Mart (@jakarta_ginjicho)
-[AD] Fresh pandan extract, palm sugar, Indomie, and ice-cold Kopiko 6-packs back in stock! Show your Takafuji ID for 10% off, 4 min from Ginji-cho Station!
-> [1] naoki (@naoki_kpk): omw after 6th, save me two packs
-> [2] keiko (@keiko_takos): back off, thief
 
 [All | BYQ25/BSQ13] shota (@shota_2a)
 WHEN IS GT5 COMING OUT??? That stupid monorail is gonna finish before the game does
@@ -365,11 +331,6 @@ Town Hall coming up! Asougi, Dokkei256, and KitsuNews (ew) all have floor mics #
 > [0] Asahara Tomoki (@asahara_256): Dokkei256 has prepared fourteen fiscal tables. Please do not throw popcorn at the press row
 >> [1] Kenji 2-B (@class2b_kenji): fourteen tables??
 
-[All | BYQ28/BSQ13] KitsuFocus Official (@kitsufocus_jp)
-[SPONSORED] Can't stay awake during 3-hour Town Hall debates? Pop two KitsuFocus Exam Drops for LASER-SHARP* focus! *Not evaluated by Takafuji Medical Annex
-> [1] daichi (@daichi_kitsu): code KIRSCHE20 still works for 20% off
-> [2] renji (@renji_chem): saw the school nurse tossing sample packs straight in the trash last week
-
 [Yuuki | Eighty > 0] Asougi Campus Desk (@asougi_news)
 Oojima's pledge to repeal the 80% Rule sparks pushback from Takos loyalists #Takafuji2010
 > [0] keiko (@keiko_takos): Keep the 80% Rule. Don't kill campus businesses for applause
@@ -383,13 +344,6 @@ Mein Gott, my Town Hall question had Main Hall gasping! @asougi_news would NEVER
 > [0] Shiohama Hidaka (@hidaka_asougi): They were gasping because you plugged exam tonics for two minutes first
 >> [1] riku (@riku_304): moderator was two seconds from cutting your mic
 > [1] daichi (@daichi_kitsu): did she drop a new promo code at the end? missed it
-
-[All | AYQ30/ASQ15] Asahara Tomoki (@asahara_256)
-Town Hall recap: Fiscal questions received mostly rhetorical deflections. Full transcript and issue scores shortly #Takafuji2010
-> [0] Treasury Intern (@treasury_desk): Satsuki gave exact yen figures on three questions. Did we watch the same Town Hall?
->> [1] Asahara Tomoki (@asahara_256): Gross projections without net transition liabilities. Footnote 14
-> [1] mio (@mio_4f): Moheiji told two jokes, waved at the balcony, and got the loudest applause
->> [1] Moheiji Fanclub (@moheiji_fanclub): Because he talks like a human being!
 
 [Yuuki | AYQ30 | YQ30-1] Asougi Campus Desk (@asougi_news)
 Oojima's Town Hall pitch to expand the HR Department draws backlash as critics warn of "draconian speech police" #Takafuji2010
@@ -504,12 +458,6 @@ Shinonome Satsuki clears afternoon schedule to visit the damaged CRC clubroom fo
 >> [1] Ariake Mieru (@ariake_doujin): WHAT WAS IN THE BOX OBORO?!
 > [1] mai (@mai_art): okay she gets one point for that, still not letting her audit our easels
 
-[All | BYQ37/BSQ21] Frenzy MAX Japan (@frenzymax_drink)
-[SPONSORED] ALL-NIGHTER SEASON IS HERE! Grab Frenzy MAX Green Voltage, now with 447% more taurine (probably)! Look for the glowing green button in Takafuji's back-corridor machines! #FrenzyMAX
-> [0] Monkeys (@monkeys_crc): OUR LORD AND SAVIOR!!
-> [1] riku (@riku_304): what does "447% more taurine (probably)" even mean
-> [1] Veritas (@veritas_0x00): treasury audited 90 clubs and still won't audit whatever is in this can
-
 [All | AYQ37/ASQ21] Asougi Campus Desk (@asougi_news)
 Election Day tomorrow. Six thousand students, nineteen precincts, one Student Council President #Takafuji2010
 > [0] naoki (@naoki_kpk): Finally. No more flyers at the turnstiles
@@ -531,7 +479,6 @@ Treasury just opened an emergency audit on Takos FORTY-EIGHT HOURS before Electi
 > [0] aya (@aya_pan): leave the lunch bread alone!! two days before polls open?!
 >> [1] naoki (@naoki_kpk): if this delays the Kopiko restock im done
 > [0] riku (@riku_304): even the Treasury fans in my class are groaning
-> [1] Dokkei256 (@dokkei256): Takos precinct polling for Treasury has dropped sharply over the past three hours
 
 [Yuuki | AYQ38ABCD | YQ38ABCD-3] Shiohama Hidaka (@hidaka_asougi)
 Oojima dragged our night crew straight to the Election Committee doors to expose General Affairs' snap audit #Takafuji2010
