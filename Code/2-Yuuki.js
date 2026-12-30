@@ -17019,7 +17019,7 @@ const takafujiEndings = {
     },
     "B1": {
         "title": "Split the Check",
-        "html": "<h3>B1: Split the Check</h3><p>Oboro drags the celebratory Yaoi Sticks out of the corner before the last precinct even finishes loading. When the gold banner hits the screen, the room gets so loud somebody bangs on the wall. Chisato grabs you in a headlock, laughing so hard she almost chokes, while Mifuyu, Non-chan, and Hazuki pile around the table.</p><p>Not long after, someone knocks. Mouri steps in by himself, empty-handed. \"Well played, President Oojima. Honestly didn't think you had it in you.\" He gives a quick nod and heads back down the hall.</p><p>Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"</p>"
+        "html": "<h3>B1: Split the Check</h3><p>Oboro drags the celebratory Yaoi Sticks out of the corner before the last precinct even finishes loading. Chisato grabs you in a headlock, laughing so hard she almost chokes, while Mifuyu, Non-chan, and Hazuki pile around the table.</p><p>Not long after, someone knocks. Mouri steps in by himself, empty-handed. \"Well played, President Oojima. Honestly didn't think you had it in you.\" He gives a quick nod and heads back down the hall.</p><p>Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"</p>"
     },
     "B2": {
         "title": "Line-Item Veto",

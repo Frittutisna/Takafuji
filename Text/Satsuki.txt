@@ -21,7 +21,7 @@ Asougi's wire into a 26-page exclusive on Koalitionsdisziplin.)
 ("Boooooooooooooooooooooriiiiiiing," she says.)
 {Optics += 1, Gov += 1}
 [ ] My focus is on strong institutions that guard against personal drama
-(She rolls her eyes hard enough to hurt as you pivot back to Q2 surplus figures.)
+("Ugh, do you *always* talk like this?")
 {Poll -= 1, Optics += 2, Gov += 2}
 
 Q03. [Survey] Finally: any word for Moheiji and the Independents?
@@ -242,7 +242,8 @@ What do you have to say on the matter?"
 (You keep eye contact for five seconds. Kirsche's grin dies on second three.)
 {Optics += 2, Poise += 2, Poll += 1}
 [ ] President Mouri's record should be judged on his stalled reforms, not his birth registry
-(You sidestep the question and talk about Mouri's record, leaving Kirsche sputtering at a dead mic.)
+(You sidestep the question and talk about Mouri's record.
+She rambles German nonsense until the moderator cuts her mic.)
 {Gov -= 1, Optics += 1, Poise += 2, Poll += 2}
 [ ] I suggest you start with your own journalistic standards
 (Guess how many times KitsuNews printed "LAMESTREAM" in their evening run?
@@ -271,8 +272,7 @@ He skipped class to get there first, a clear violation of Clause 9-A.
 When Oboro, on a legitimately free period, showed up to find the spot taken, an argument broke out.
 How do you handle this mess?
 [ ] Enforce strict compliance and self-report to the Election Committee
-(You file the self-report in 5 minutes. Unfortunately, your field captain docks his pay anyway.
-FinAid students won't be happy about this.)
+(You file the self-report in 5 minutes. Unfortunately, your field captain docks his pay anyway.)
 {Gov += 2, Optics += 2, FinAid += 3, Poise += 1}
 [ ] Step in to mediate and offer to share the space
 (You split the plaza down the middle and keep the kid's name off the sheets.
