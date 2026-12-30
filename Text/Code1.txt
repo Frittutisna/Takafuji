@@ -1,13 +1,13 @@
 Prologue:
 
-Takafuji Academy has six thousand students, its own Metro Station, and a faculty that mostly stays out of the way.
-That leaves the Student Council with near-municipal power over campus budgets, vendor contracts, and club charters.
-For years, power has been split between the Big Three: General Affairs, Treasury, and Security.
+Takafuji Academy has six thousand students, its own Metro Station, and a faculty that mostly stays out of student business.
+That leaves the Student Council running campus budgets, vendor contracts, and club charters almost like a city government.
+For years, three departments have split the whole thing: General Affairs, Treasury, and Security.
 
-That balance broke this fall. The Oosawa Scandal forced Security out of contention, leaving President Mouri without an official successor.
+That setup broke this fall. The Oosawa Scandal knocked Security out of the race, leaving President Mouri without an heir apparent.
 Head Treasurer Shinonome Satsuki enters as the clear front-runner,
-campaigning on a Club Reform Plan that audits student organizations and dissolves the ones that fail to earn their keep.
-Running against her, General Affairs' masked chief Tatsumi Moheiji is leaning on his campus network to block the cuts and take the office himself.
+running on a Club Reform Plan to audit student clubs and shut down any that don't pull their weight.
+Running against her, General Affairs' masked boss Tatsumi Moheiji is leaning on his campus network to block the cuts and take the chair himself.
 
 The Culinary Research Club is near the top of Satsuki's cut list, and second-year Oojima Yuuki has been roped into an Independent run just to keep the clubroom open.
 For context: no outsider has cleared the 10% Primary cutoff since 2003.
@@ -19,9 +19,9 @@ With Security unable to field a candidate after the Oosawa Scandal,
 the 2010 Takafuji Student Council Presidential Election leaves Treasury and General Affairs fighting for Mouri's seat.
 The winner controls departmental budgets, club charters, vendor contracts, and student aid for 6,000 students.
 
-Shinonome Satsuki enters as the front-runner, pushing her Club Reform Plan while trying not to spook moderate voters who think Treasury has gone too far.
-Tatsumi Moheiji trails in early polls, counting on General Affairs' campus network and backlash to Satsuki's cuts to close the gap.
-Meanwhile, Oojima Yuuki has to clear the 10% Primary cutoff just to stay on the ballot and keep the Culinary Research Club from getting dissolved.
+Shinonome Satsuki starts ahead, pushing her Club Reform Plan while trying not to scare off moderates who think Treasury is going overboard.
+Tatsumi Moheiji trails in early polls, betting on General Affairs' campus network and anger over Satsuki's cuts to close the gap.
+Meanwhile, Oojima Yuuki has to clear the 10% Primary cutoff just to stay on the ballot and keep the Culinary Research Club from getting shut down.
 
 Yuuki:
 
@@ -33,18 +33,18 @@ Nobody outside the Big Three has pulled that off since 2003.
 
 Satsuki:
 
-Head Treasurer and the clear front-runner, Satsuki runs her department by the book and expects the rest of Takafuji to follow.
-Her campaign centers on the Club Reform Plan: full financial audits of every campus club, with dead weight defunded or dissolved.
-She has also floated converting underperforming FinAid grants into interest-bearing loans to plug budget leaks, which has given her opponents plenty of ammunition.
-Holding her lead means keeping her base in line, handling Asougi's press coverage, and making sure her feud with her half-sister Hazuki stays out of the headlines.
+Head Treasurer and the clear front-runner, Satsuki runs her department by the book and expects the rest of Takafuji to do the same.
+Her campaign centers on the Club Reform Plan: full audits of every campus club, with inactive groups defunded or disbanded.
+She has also floated turning underperforming FinAid grants into loans to close the budget gap, which gave her rivals an easy target.
+Keeping her lead means keeping her base happy, dealing with Asougi's press coverage, and keeping her feud with her half-sister Hazuki out of the papers.
 
 Moheiji:
 
-[WIP] Head of General Affairs and impossible to miss in the full-face mask he never takes off,
-Tatsumi Moheiji ("That Guy" to his critics) plays the loud, approachable defender of regular students against Satsuki's budget cuts.
-Behind the act is General Affairs' entire campus operation: logistics, maintenance, and student work programs, giving him a ground game no outsider can match.
+[WIP] Head of General Affairs and hard to miss in the full-face mask he refuses to take off,
+Tatsumi Moheiji ("That Guy" to his critics) plays the loud, friendly defender of regular students against Satsuki's cuts.
+Behind the jokes is General Affairs' campus machine: logistics, maintenance, and student work shifts, giving him a ground game no outsider can touch.
 With Security sitting out the race after the Oosawa Scandal, Moheiji is Treasury's main rival for the presidency.
-He trails Satsuki by some margin in early polling, so he'll have to work for it.
+He trails Satsuki by some margin in early polling, so he'll have to work hard for it.
 
 Difficulty:
 

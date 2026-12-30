@@ -297,8 +297,8 @@ function formatSatsukiEndingHtml(code) {
         );
 
         if (takafujiState.Hazuki < 2 && !(takafujiState.flags && takafujiState.flags["hazukiReconciled"])) html = html.replace(
-            "<p>Later that evening, someone knocks once at your door. Hazuki steps inside holding a battered thermos of hot tea, her usual barbed tone absent for once. She sets two paper cups beside your ledger and opens the curtain. \"You're going to ruin your eyes reading in this light, Satsuki.\"</p>",
-            "<p>Later that evening, the hallway outside your office goes quiet. Hazuki hasn't stopped by since the Primary. Down in the courtyard, the last of the clubroom lights click off one by one.</p>"
+            "<p>Later that evening, someone knocks once at your door. Hazuki steps inside holding a battered thermos of hot tea, not even teasing you for once. She sets two paper cups beside your ledger and opens the curtain. \"You're going to ruin your eyes reading in this light, Satsuki.\"</p>",
+            "<p>Later that evening, the hallway outside your office is dead quiet. Hazuki hasn't stopped by once since the Primary. You turn your desk lamp up and get back to the Q3 ledger.</p>"
         );
     }
 
@@ -330,7 +330,7 @@ function formatSatsukiEndingHtml(code) {
         if (code === "SM") {
             html = html.replace(
                 "Beside you, Ami adjusts her glasses, already listing General Affairs' uncosted promises on a yellow pad.",
-                "Even after dismissing Ami and rebuilding your inner circle from scratch, your remaining staff falls into step beside you."
+                "Even with Ami gone, your remaining staff are already lined up beside you with their notebooks out."
             );
 
             html = html.replace("\"Start with the maintenance bids,\" you tell her.", "\"Start with the maintenance bids,\" you tell your deputy.");
@@ -344,7 +344,7 @@ function formatSatsukiEndingHtml(code) {
 
     if (code === "SY" && takafujiState.flags["DateRevealed"]) html = html.replace(
         "Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean handshake in front of the cameras. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, watching his smile stiffen for half a second. \"Try not to bankrupt the school in your first month.\"",
-        "Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a formal handshake in front of the cameras. You keep your expression strictly businesslike even as he gives your fingers a quick squeeze. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, catching the sheepish grin behind his stiffened smile. \"Try not to bankrupt the school in your first month.\""
+        "Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a formal handshake in front of the cameras. You keep a straight face even when he squeezes your hand a little longer than necessary. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, watching him blink. \"Try not to bankrupt the school in your first month.\""
     );
 
     return html;
@@ -544,7 +544,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if      (qid === "Q20" && yuukiOut)     promptText = promptText.replace("since the team was still busy campaigning around campus,", "since the club had already packed up for the night,");
     if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots into a new scandal implicating Chisato's father,",  "pivots into Yuuki's push to repeal the 80% Rule and a new scandal implicating Chisato's father,");
-    else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi pivots to a new rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, they're looking to you for a clear stance on campus vendors.";
+    else if (qid === "Q21" && yuukiOut)     promptText = "Asougi smells blood over the 80% Rule and pivots to anonymous flyers accusing Treasury of protecting Takos' campus monopoly at students' expense. With campus split on whether the store is ripping them off or keeping lunch affordable, everyone is waiting on the Head Treasurer's take.";
 
     if (qid === "Q23") {
         const yuukiWithdrawn = takafujiState.Yuuki <= -50;

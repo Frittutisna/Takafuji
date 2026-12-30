@@ -269,10 +269,11 @@ How do you handle this?
 (Asougi: "Fringe nobody storms off when asked basic questions." Ouch.)
 {Poll -= 3, Poise -= 1}
 [ ] Ignore the botched name and stay on message
-(They still print your name as "Ooshima," which drives Oboro crazy, but at least your actual quote makes it in.)
+(They still print your name as "Ooshima" anyway, but at least your quote made it in.)
 {Poll += 1, Poise += 1, Optics += 1}
 [ ] It's Oo-JI-ma. Firmly correct them and make sure they get my name right
-(You spend ninety seconds on phonetics. Tomorrow's blurb calls you thin-skinned and prints your name as "Oshima" anyway.)
+("Oo. JI. ma. Not Ooshima. JI! JI! There's the itty bitty bits there."
+Tomorrow's paper calls you "Oshima" anyway.)
 {Poll -= 2, Poise -= 2, Optics -= 2}
 
 Q13A. [Primary] Two Security officers enter the CRC room carrying heavy equipment crates.
@@ -284,12 +285,13 @@ How do you deploy them?
 Your clubmates get to sit down for once, though passing students keep asking if Mouri is running through a puppet.)
 {CRC += 1, Poise += 1, Poll += 1, Clubs += 2, Gov += 2, Optics += 1}
 [ ] Put them strictly on backend logistics
-(Security hauls crates and runs the printer in the back while Chisato and Oboro hand out snacks out front.
-For once, nobody is complaining.)
+("Box three goes left, flyer stack goes right."
+Chisato and Oboro run the front table while Security hauls crates in the back.
+It surprisingly works pretty well.)
 {CRC += 3, Poise += 1, Poll += 2, Clubs -= 1}
 [ ] Invite the fringe clubs to share the booth anyway
-(Stone-faced Security officers stand elbow-to-elbow with hobbyists hawking hentai and gundam.
-Asougi mocks the circus, but half the festival lines up in awe.)
+(Two stone-faced Security guys end up standing right next to hentai and gundam.
+Asougi calls it a circus, though the line doesn't seem to mind.)
 {CRC += 2, Clubs -= 2, Optics -= 2, Poll += 2}
 
 Q13BCD. [Primary] You need to have a Supporters' Association to help you get your word out.
@@ -519,16 +521,17 @@ suddenly falls ill while her mother is stuck on a double shift.
 The Monkeys immediately grumble about "lack of discipline" and "slacking off on FinAid duty."
 They probably won't listen to you, but what about Chisato?
 [ ] Step in and firmly tell them to knock it off
-(Kii and Ai freeze, caught off guard by you actually having a spine.
-They sulk in the corner all afternoon, and nobody talks for an hour.)
+("Hey, her little brother is sick. Drop it."
+Kii and Ai blink at you like the table just spoke,
+then shut up and sulk in the corner for an hour.)
 {CRC -= 2, FinAid -= 3, Poise += 1}
 [ ] Let Chisato handle them. She's the only one they'll actually listen to anyway
-(Chisato tears into both of them for thirty seconds straight.
-They're back at their desks before she finishes.)
+("You two done?!" Chisato doesn't even let them answer
+before shoving them back toward the stapler table.)
 {CRC -= 1, Chisato += 1, FinAid -= 1}
 [ ] Redirect their energy towards the huge stack of paperwork
-(You drop a giant stack of voter sheets on their table.
-They groan and shut up. Nobody brings up Isara again.)
+(You dump a brick of precinct sheets right between them.
+"Oh, come on!" They complain about the papers instead of Isara.)
 {CRC += 2, FinAid += 1}
 
 Q21. [Isara] Later that night, you and Chisato invite Isara for a walk around campus.
@@ -560,15 +563,17 @@ Near the Dormitories, you spot a familiar figure weaving under the streetlights:
 Hazuki, clearly drunk and walking in the wrong direction.
 Do you step in to help her?
 [ ] No. She's an adult. Getting involved will only invite trouble
-(You turn back and go to bed. Next morning, Hazuki walks past with dark sunglasses and doesn't look at you once.)
+(You head back to your room. Next morning, Hazuki walks past you in sunglasses without saying a word.)
 {CRC -= 2}
 [ ] Yes, but only to the dorm entrance
-(She mutters half a lecture about SLAPP suits and Mr. Nutterbutter, fumbles her keycard twice, then makes it through the lobby doors.)
+(She spends the whole walk rambling about SLAPP suits and Mr. Nutterbutter,
+drops her keycard twice, then stumbles inside.)
 {CRC += 1}
 [ ] Yes, all the way to her room. I know her door's PIN code anyway
-(You get her safely inside her room, but you come out at the worst possible time.
-"INTRUDER!" echoes down the hallways at 2AM.
-You bolt down the hall, beeline for the first unlocked door you find, and realize too late that you just barged into Satsuki's room.)
+(You dump her onto her bed and step back into the hall at the worst possible second.
+"HEY! THERE'S A GUY IN HERE!"
+You bolt down the corridor, duck into the first unlocked door you see,
+and find yourself staring straight at Satsuki.)
 {Satsuki -= 1}
 
 Q22-3. [Runoff] "Where did that guy go?" "I don't know, he was here a second ago." "Check the upper floors."
@@ -646,8 +651,8 @@ She packs her bag before sunrise and texts you at seven about Town Hall prep lik
 ("Fine. Do it yourself then." By noon, her desk is already empty.)
 {Chisato -= 100, CRC -= 5, Poise -= 3, Poll -= 5}
 
-Q26. [Runoff] Your team wheels out Non-chan's soapbox—now upgraded with a wider wooden deck,
-salvaged floodlights, and dual battery packs—to the park near the Metro Station
+Q26. [Runoff] Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck,
+salvaged floodlights, and dual battery packs) to the park near the Metro Station
 to catch spillover traffic from Satsuki and Moheiji's rallies.
 You look out into the crowd and find two things: people who expect a real candidate now,
 as well as Oosawa, watching your stage with a cold stare before disappearing into the masses.
@@ -719,8 +724,8 @@ why buy one padlock when you can have two at twice the price?")
 (Kirsche huffs and sits down. Tomorrow's KitsuNews calls you "Mouris Schoßhund mit Klemmbrett.")
 {Poll -= 1, Mouri += 2, Optics += 1}
 [ ] No comment
-(You copy Satsuki's poker face and wave for the next question.
-It looks way less cool when you do it.)
+(You try Satsuki's deadpan nod-and-wave.
+It's not nearly as cool when you do it.)
 {Poll -= 1, Mouri += 1, Optics += 2}
 
 Q30. [Town Hall] Hidaka now has the mic, and they ask:
@@ -808,12 +813,14 @@ Clause 9-A to reserve the spot. How do you handle the standoff?
 Passersby stare at you like you're Alison Ettel.)
 {Mouri += 1, Gov += 2, FinAid += 2, Clubs += 1, Satsuki -= 2}
 [ ] File a complaint with the Election Committee and demand they forfeit the spot
-(The Election Committee rules in your favor, and Satsuki's field captains dock the FinAid kid's pay for losing the spot.
-Your clubmates are glad to get the spot, even if it feels like setting a lemonade stand on fire.)
+(The Committee kicks Satsuki's kid off the plaza,
+and you hear later that Treasury docked his shift pay over it.
+Oboro gets the corner, though nobody feels great about how.)
 {FinAid += 2, Satsuki -= 2, CRC += 1, Gov += 1}
 [ ] Offer a peaceful compromise
-(Turns out Satsuki's field captains threatened his shift pay if he lost the spot.
-You split the plaza down the middle, and by evening, half the FinAid Office has heard about it.)
+("Wait, they dock your pay if you lose the spot?"
+You split the sidewalk down the middle and share the outlet.
+Word gets back to the FinAid Office by dinner.)
 {FinAid -= 2, Satsuki += 1, Poll += 1}
 [ ] Drop the issue and set up elsewhere
 (You pack up and haul the table down the walkway.
@@ -826,21 +833,21 @@ You split the plaza down the middle, and by evening, half the FinAid Office has 
 Q33A. [Runoff] You have a rare day off in the middle of the hectic Runoff.
 Who do you choose to spend your day off with?
 [Still a member] Chisato
-(You walk through the dorm park with Chisato, away from the flyers.
-"I'm not scared of losing, Yuuki," she says, kicking a pebble.
-"I'm scared Mouri's going to chew us up like gum.")
+(You walk through the dorm park with Chisato, far away from any flyer stacks.
+"I'm not even worried about losing," she says, kicking a stray bottle cap.
+"I just don't like how Mouri talks about us like we're borrowed furniture.")
 {Chisato += 3, CRC += 2, Poise += 1}
 [ ] Michiru
-(You take your assigned minder out for lunch in town.
-Away from campus, her shoulders drop an inch, then she mutters "Thanks" over apple pie.)
+(You drag your assigned minder to Bikkuri Donkey.
+She stares at the menu for five minutes, then asks "...where's the donkey?")
 {Poise += 1, Mouri += 1, CRC += 1}
 [ ] Mouri
-(You spend the afternoon going over precinct maps at Security HQ.
-Mouri hands you papers about Treasury's weak points like you've been doing this for years.)
+(You spend the afternoon hunched over precinct maps at Security HQ.
+Mouri points out Treasury's weak dorms in red pen like he's grading a midterm.)
 {Mouri += 3, Poise += 2, Gov += 2, Poll += 1}
 [ ] Oboro
-(You spend the afternoon raiding a Ginji-cho arcade with Oboro and stuffing your faces with cheap ramen.
-For three hours, nobody says the word "precinct" once.)
+(You and Oboro blow half your allowance at a Ginji-cho arcade and grab kwetiaw after.
+Neither of you mentions the election once, which feels illegal at this point.)
 {CRC += 2, Poise += 1}
 
 Q33BCD. [Runoff] You have a rare day off in the middle of the hectic Runoff.
@@ -956,10 +963,10 @@ Q34-2ABCD. [Debate] You turn to Moheiji for your Debate cross-examination. What 
 ("Friendly networking, of course..." "..." "...Please clap.")
 {Gov -= 1, MoheijiPoll -= 2}
 [ ] Have you ever said "sorry" once to the FinAid students "working" for you?
-(For the first time all night, Moheiji's banter stalls for two full seconds. Even his own section looks uncomfortable.)
+("Well, you know, we—" Moheiji actually stalls for a second. Even the GA guys in the third row stop grinning.)
 {Optics += 1, FinAid -= 2, MoheijiPoll -= 3}
 [ ] You pitch yourself as a friend to regular students, so why does General Affairs treat FinAid workers like cheap labor?
-("Hands-on experience and community spirit!" Moheiji beams, and casual viewers nod right along.)
+("We call that hands-on experience, buddy!" Moheiji waves it off, and a bunch of people in the back actually buy it.)
 {Gov += 1, FinAid += 1}
 
 Q34-3ABCD. [Debate] You walk to the center of the stage for your Debate cross-examination.
@@ -1001,16 +1008,15 @@ Q36ABCD. [Runoff, Route = A or (Route = B, C, D and Eighty = 0)] The morning aft
 Dokkei256 publishes their final pre-polling numbers, putting you within shouting distance of the lead.
 Where do you reach out for one last push before Election Day?
 [ ] Launch an all-out flyer blitz across busy hubs like the Metro Station and the Main Canteen
-(By fourth period, you can't walk ten feet without stepping over one of your yellow flyers.)
+(By fourth period, the Metro stairs are basically yellow wallpaper. You're lucky metro janitors can't vote.)
 {Poll += 2, Clubs -= 2}
 [ ] Reach out to neutral, mid-sized groups like the Debate Club to earn their endorsements
-(Half an hour of actual policy talk and another half debating Inception later,
-you walk out with the endorsement Satsuki was counting on.)
+(You sit through thirty minutes of policy questions and fifty minutes of them arguing about the ending of Inception.
+Somehow you walk out with their endorsement anyway.)
 {Poll += 2, Clubs -= 1, Optics += 1}
 [ ] Hold an open-mic rally in the Athletic Field to keep the pressure on the Big Three
-(Non-chan rolls out her latest soapbox upgrade—now sporting a full concert PA stack
-and blinking hazard lights, loud enough to rattle windows across the quad.
-A line of students vent-yell about the Council through it until either the bell rings or your own ears do.)
+(Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights.
+Half the quad lines up to vent-yell about cafeteria prices and the Council until the either the bell or your ear rings.)
 {Poll += 2, Gov -= 3, Optics -= 1}
 
 Q36BCD-Alt. [Crisis, Eighty > 0] As your team is still busy campaigning around campus,
@@ -1027,8 +1033,8 @@ Your clubroom is safe now, though nobody from the other clubs wants to hang out 
 (Route = C): (Security logs the damage by the book.
 "Do you think they understand we just got bombed?" Chisato whispers.)
 {Gov += 3, Optics += 1}
-(Route = D): (Mouri posts a round-the-clock watch outside your clubroom.
-You can't tell if they're keeping tabs on the attacker or on you.)
+(Route = D): (Mouri stations two guys outside your door in shifts.
+You're not totally sure whether they're watching the hallway or watching you.)
 {Gov += 1, Mouri += 1}
 [ ] Comfort the team and stop by Takos to visit the shopkeeper
 (The shopkeeper tears up behind the counter, deeply apologizing for the attack and
@@ -1056,7 +1062,7 @@ Q37ABCD. [Runoff, Q36ABCD or Q36BCD-Alt-4] Inside the CRC room, you gather aroun
 Everyone chips in their favorite dishes, with chocolates decidedly absent from the dessert section.
 How do you address your team ahead of Election Day?
 [ ] Thank everyone and remind them that whatever happens tomorrow, what we built together was worth it
-(Oboro wipes his eyes on a paper napkin and swears it's just the smell of sambal.)
+("Who put extra chili in this?!" Oboro yells, wiping his face with a tissue. Nobody's buying it.)
 {CRC += 2, Poise += 1, Optics -= 1}
 [ ] Keep everyone focused and warn them that the Big Three will pull out all the stops in the final hours
 ("Don't pop the soda yet," you warn them. "They're gonna throw everything and the kitchen sink at us.")
@@ -1065,8 +1071,7 @@ How do you address your team ahead of Election Day?
 (Not sentimental, but now everyone knows their morning post by heart.)
 {Poise += 1, Optics += 2, Poll += 1}
 [ ] Just enjoy the Oojima Rolls and let us be a normal club for one night
-(Nobody mentions polls, budgets, or Satsuki for two hours straight.
-Kii and Ai immediately start fighting over the last slice anyway.)
+(You ban election talk for the night. Five minutes later, Kii and Ai are wrestling over the last slice anyway.)
 {CRC += 3, Optics -= 1}
 
 Q37BCD-Alt. [Crisis, Q36BCD-Alt-[123]] Piling onto the fight over your 80% Rule stance,
@@ -1081,7 +1086,7 @@ The smear flyers lose most of their bite before fourth period.)
 Doing damage control on your last day takes a chunk out of your polling, though.)
 {Chisato += 2, Poll -= 1}
 [ ] Ignore the smear and keep the campaign focused on our core message
-(By lunch, half the freshmen are convinced you're paving paradise.)
+(By lunch, half the 1st-years think you're paving paradise.)
 {Chisato -= 1, Poll -= 2, Econ += 1}
 [ ] Back down and release a statement promising Takos will never be touched
 (Asougi: "Yuuki scrambles to walk back vendor plan.")
@@ -1120,19 +1125,20 @@ Chisato hovers anxiously by the doorway in case the midnight stress gets to her 
 In just 47 minutes, every single yen checks out and the Election Committee members leave looking shellshocked.)
 {Poise += 2, CRC += 2, Optics += 2, Poll += 2}
 [ ] Make a public scene and call the audit Moheiji's attempt to rig the race
-(You drag Asougi's night crew straight to the Election Committee doors.
-Nobody wants to look like Moheiji's hit squad on camera, so the audit gets postponed to after Election Day.)
+(You call Hidaka at 1AM and march their camera crew straight up to the Election Committee door.
+Turns out nobody wants to explain a midnight audit on tape, so they kick it to after Election Day.)
 {Poise += 2, Gov -= 4, Poll += 2, Optics -= 2}
 [ ] Stay up all night auditing every receipt with the team
-Q14BCD-3: (Six cans of Frenzy MAX later, the Committee still flags Hazuki's loan.
-You barely reclassify it in time to stay on the ballot.)
+Q14BCD-3: (Six cans of Frenzy MAX later, the Committee still circles Hazuki's 30,000 yen in red.
+You barely talk them into letting you refile it before 6AM.)
 {CRC -= 3, Poise -= 1, Poll -= 2}
-Q14A-3: (Even with a borrowed Veritas spreadsheet macro,
-the Committee still catches the Security cash spent on CRC snacks.
-You barely pass it off as clubroom overhead.)
+Q14A-3: (Even with a spreadsheet macro you begged off Veritas,
+the Committee spots the Security cash that went to CRC snacks.
+You barely pass it off as shared room costs.)
 {CRC -= 2, Poise -= 1, Poll -= 2}
-Else: (A borrowed Veritas macro later, you turn in an airtight sheet at 5:57AM.
-Everyone looks half-dead, but at least your name stays on the ballot.)
+Else: (With a borrowed Veritas macro and a lot of bad coffee,
+you slide the final sheet under the door at 5:57AM.
+Everyone looks wrecked, but your name stays on the ballot.)
 {CRC -= 2, Poise += 1, Optics += 1}
 
 Q38E. [GA-Puppet, Q37E-[12]] You find yourself ambling back to the barren CRC clubroom.
@@ -1171,23 +1177,25 @@ Oosawa called to let you know that she has been kidnapped. You race from one end
 breath ragged, tripping several times as she keeps egging and stalling. Finally reaching the River Lock Gate,
 you find a public phone already ringing with her on the other end of the line. How do you rescue Chisato and make the address on time?
 [ ] Call her bluff and cut through her bitter monologue
-[Poise >= 5 or CRC >= 6, else 70%]: (Rattled at losing control of the call, she snaps out "the old storehouse" and hangs up.
-You untie Chisato, hop onto Kii and Ai's bicycles, and tear back to the Main Hall.)
+[Poise >= 5 or CRC >= 6, else 70%]: ("You're stalling. Where is she?"
+She loses her cool, snaps out "the old storehouse," and slams the receiver down.
+You untie Chisato, pile onto Kii and Ai's bikes, and gun it back to the Main Hall.)
 {Poise += 2, Poll += 2, Gov -= 2}
-[Fail]: (She hangs up. By the time you find Chisato in the storehouse, the Main Hall doors have already shut.)
+[Fail]: (Click. Dead air. You check three buildings before finding Chisato in the storehouse,
+well after the Main Hall doors shut.)
 {Ending: Z1}
 [ ] Play along with her rant
-[Poise >= 3 or CRC >= 4, else 90%]: (You let her vent about "that scum" until she slips and mentions the control room.
-You kick the latch open, grab Chisato, and jump onto the Monkeys' bikes with seconds left.)
+[Poise >= 3 or CRC >= 4, else 90%]: (You let her go off about "that scum" until she slips and mentions the control room.
+You kick the door latch open, grab Chisato, and hop onto the Monkeys' bikes with seconds left.)
 {Poise += 2, Poll += 2, Gov -= 2}
-[Fail]: ("If it isn't Mr. Cheeky on the line..." She never stops rambling.
-You find Chisato ten minutes too late for the podium.)
+[Fail]: ("If it isn't Mr. Cheeky on the line..." She doesn't stop talking for fifteen minutes.
+By the time you find Chisato, your slot is long gone.)
 {Ending: Z1}
 [ ] Threaten to hand this call straight to the Election Committee and Asougi
-[Poise >= 6 or CRC >= 8, else 60%]: (One mention of their involvement breaks her nerve, then she blurts out the room and runs.
+[Poise >= 6 or CRC >= 8, else 60%]: ("Go on, tell Hidaka!" Her voice cracks anyway as she blurts out the room and hangs up.
 You grab Chisato and jump onto the back pegs of the Monkeys' bikes.)
 {Poise += 2, Poll += 3, Gov -= 3}
-[Fail]: ("What do I have to lose?" she laughs, burning the clock before hanging up.)
+[Fail]: ("What do I have to lose?" she laughs, and just leaves the line open until the clock runs out.)
 {Ending: Z1}
 
 Q39(BC/E-Alt). [Crisis/GA-Puppet, (Route = B, C and (Q37ABCD or Q36BCD-Alt-4 or Q37BCD-Alt-4)) or Q37E-3] On the morning
@@ -1199,18 +1207,18 @@ How do you make your way through?
 [Poise >= 5, else 80%]: ("OOOOOOOOOIII! OOOOIIII!! HIDAKA!!!!"
 The marshals step aside fast.)
 {Poll += 3, Gov -= 3, Poise += 2}
-[Fail]: (Four General Affairs staffers crowd in and drown you out with polite cross-talk until the bell rings.)
+[Fail]: (Four GA guys crowd around you, all talking over you at once about "lobby etiquette" until the bell rings.)
 {Ending: Z3}
 [Still a member] Have Chisato create a distraction so I can slip past
-[Chisato >= 6, else 90%]: (Chisato throws an entire box of flyers onto an officer's face.
-You duck past the mess and sprint backstage right as your name is called.)
+[Chisato >= 6, else 90%]: (Chisato chucks an entire box of flyers straight into the lead guy's face.
+You duck under his arm and sprint backstage right as they call your name.)
 {Chisato += 2, Poise += 2, Poll += 1}
-[Fail]: (They don't even look down at the flyers. Two staffers block the side door until the moderator closes the stage.)
+[Fail]: (The flyers hit the floor and nobody flinches. Two guys step in front of the side door until the moderator calls time.)
 {Ending: Z3}
 [ ] Try to reason with them using the election bylaws
-[Poise >= 6, else 70%]: (You argue bylaws with the lackeys, then shoulder past them with seconds to spare.)
+[Poise >= 6, else 70%]: (You argue with them for three minutes, then just shoulder past them with seconds left.)
 {Poise -= 2, Poll -= 2, Optics -= 1}
-[Fail]: (They bury you in paperwork checks until the timer runs out.)
+[Fail]: ("Let's check Section 45, subsection B-13..." They stall you with clipboards until the timer runs out.)
 {Ending: Z3}
 
 Q39BC-Alt. [Crisis, Route != D, Q37BCD-Alt-[123]] Chisato is surprisingly late for your Final Presidential Address,
@@ -1219,25 +1227,25 @@ You race from one end of the campus to the other, breath ragged, tripping severa
 There, you find Chisato blindfolded, mouth shut, with a box-cutter held near her throat by none other than the Takos shopkeeper.
 How do you break the standoff?
 [ ] Charge straight in to disarm her
-[CRC >= 6, else 80%]: (The blade grazes your sleeve as you knock her clear and kick the cutter as far as you can.
-Kii and Ai skid up on their bikes, and you tear back to the Main Hall.)
+[CRC >= 6, else 80%]: (You lunge before she can react.
+The cutter catches your sleeve as you knock her back and kick it into the weeds.
+Kii and Ai skid up on their bikes right as you untie Chisato.)
 {Poise += 2, Poll += 3, Gov -= 3, CRC += 2}
-[Fail]: (She panics and slashes wildly, running her blade deep into Chisato's arm and yours before you tackle her.
-When the Monkeys skid up, the bikes head straight for the Medical Annex.)
+[Fail]: (She panics and swings wildly, deeply running through both Chisato's arm and yours before you get her to the ground.
+When the Monkeys pull up, you're heading to the Medical Annex, not the Main Hall.)
 {Ending: Z2}
 [ ] Play along with her lecture to buy time and watch for an opening
-[Poise >= 4 or CRC >= 5, else 90%]: (You keep your hands low and let her rant until her grip loosens,
-then yank Chisato clear. Kii and Ai skid up right on cue.)
+[Poise >= 4 or CRC >= 5, else 90%]: (You keep your hands up and let her shout about Takos until her wrist drops an inch.
+You yank Chisato clear just as Kii and Ai skid up behind you.)
 {Poise += 2, Poll += 2, Gov -= 2, CRC += 1}
-[Fail]: (Your voice cracks as she shoves Chisato down,
-and the blade catches both of you before you wrench it free.
-There's no making the Main Hall now.)
+[Fail]: (Your voice cracks mid-sentence. She shoves Chisato down and the blade catches both of you before you wrench it out of her hand.
+Forget the Main Hall.)
 {Ending: Z2}
 [ ] Appeal to her better nature and remind her of all the years she's known the CRC and the school
-[CRC >= 8, else 70%]: (Mentioning the afternoon snack runs makes her hesitate for one second.
-Just enough time to wrestle the cutter loose and throw Chisato onto the back of Ai's bike.)
+[CRC >= 8, else 70%]: ("You used to give us extra curry bread after club!"
+She freezes for one second, just long enough for you to knock the cutter away and haul Chisato onto Ai's bike.)
 {Poise += 2, Poll += 2, CRC += 3, Gov -= 1}
-[Fail]: (It only sets her off harder. She shoves Chisato and catches your forearm deep.
+[Fail]: (She yells louder, shoves Chisato aside, and slices deep into your forearm.
 Kii and Ai haul you straight to the Medical Annex.)
 {Ending: Z2}
 
@@ -1248,7 +1256,8 @@ What do you do?
 ("Sorry, everyone," you say, smashing your head against the mirror backstage. You see red.)
 {Poise -= 2, Optics += 1}
 [Q37E-2] Steady my nerves and wait for the right moment to tear his script in half
-(You nod back at Moheiji's wave in the wings, thumb hooked under the top corner of his speech.)
+(Moheiji gives you a little two-finger salute from the wings.
+You nod back, folding the corner of his script between your fingers.)
 {Poise += 4, Gov -= 2}
 
 Q40ABCD. [Crisis, Q39(AD/(BC/E-Alt)/BC-Alt)-Success] Thanks to the Election Committee
@@ -1256,20 +1265,19 @@ delaying your slot for ten agonizing minutes, you made it back in time with seco
 drawing shocked gasps from the Main Hall audience. You're still catching your breath and your clothes have seen better days,
 but there's no time to waste: what do you have to say to Takafuji students? 
 [ ] Lay out what just happened live on stage and call for an end to dirty campus politics
-(Still gasping for air, you tell the whole auditorium what just happened.
-Half the hall is on its feet shouting before you even step back from the mic.)
+(Still wheezing into the mic, you tell the whole room what just happened by the River Lock Gate.
+Half the hall is yelling before you even finish.)
 {Gov -= 3, Poll += 3, Poise += 2}
 [ ] Set politics aside and speak from the heart about protecting our shared home
-(You leave your notes in your pocket and talk about Chisato,
-Mifuyu, the FinAid kids, and why this school is worth fighting for.
-Even the back rows put their phones away.)
+(You forget the notes and just talk about Chisato, Mifuyu, the FinAid kids, and the clubroom.
+Even the guys in the back stop checking their phones.)
 {Poll += 3, CRC += 3, Optics -= 3}
 [ ] Deliver a calm, focused policy address to prove intimidation can't rattle me
-(You straighten your crooked collar as best you can and lay out your reforms without letting your voice shake once.
-Satsuki actually nods from the front row.)
+(You catch your breath and go through your platform line by line.
+Satsuki gives you one small nod from the front row.)
 {Poll += 3, Optics += 3, FinAid -= 1, Clubs -= 1, Satsuki += 1}
 [ ] Dedicate the final minutes to calling out the class divide over FinAid once and for all
-(The FinAid section is on its feet before you even finish the sentence.)
+(The FinAid rows start clapping before you're even done with the sentence.)
 {Poll += 2, FinAid -= 5, Gov -= 2}
 
 Q40E. [GA-Puppet, Q39E or Q39(BC/E-Alt)-Success] The booing only intensifies as you're being called to the podium.
@@ -1279,11 +1287,10 @@ Moheiji's script is in your hands: Do you read it?
 "BOOOOOOOOOOO!!! TURNCOAT!!! SELLOUT!! GET OUT OF HERE!!!!")
 {Poll -= 100, MoheijiPoll += 5, Gov += 10, Poise -= 5, Satsuki -= 3}
 [Q37E-2] Tear up Moheiji's script live on stage, expose his deal, and call an end to dirty politics
-Q38E-1: (You hold up Moheiji's papers and rip them straight down the middle.
-Asougi's camera catches Chisato in the front row realizing why you kept her in the dark
-as her tears turn to cheers that set off the entire Main Hall.)
+Q38E-1: (You hold Moheiji's script as high as you can, then rip it clean.
+In the front row, Chisato's jaw drops, then she's on her feet yelling louder than the whole balcony.)
 {Chisato += 15, Gov -= 5, Poise += 5, Poll += 8, MoheijiPoll -= 10, SatsukiPoll -= 3}
-Q38E-2: (You hold up Moheiji's papers and rip them in half. In the wings, Moheiji stops clapping.)
+Q38E-2: (You hold Moheiji's script up and rip it down the middle. Back in the wings, Moheiji stops clapping.)
 {Gov -= 8, Poise += 3, Poll += 6, MoheijiPoll -= 10, SatsukiPoll -= 3}
 [Q37E-3] Deliver an honest, unscripted farewell to student independence before the polls open
 (You muster whatever courage you have left and yell into the mic.

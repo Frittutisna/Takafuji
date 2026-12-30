@@ -115,7 +115,7 @@ How do you respond?
 "Just out of curiosity, do you win staring contests a lot?")
 {Optics += 2, Gov += 1, Poise += 1, Poll += 1}
 [ ] Students who contribute to Takafuji have nothing to fear from a transparent Treasury
-(Hidaka tries to bait a follow-up, gets a policy number instead, then gives up.)
+(You rattle off three Q2 budget clauses in a row. Hidaka stops writing halfway through the second one.)
 {Clubs += 1, Econ += 2, Poise += 1, Poll += 1}
 [ ] I think Asougi would do better to report actual policy instead of personality checks. Good day
 (Asougi: "ICE QUEEN WALKS OUT ON SIMPLE QUESTION."
@@ -132,11 +132,11 @@ How do you handle it?
 Half the Men's Dormitory is folding the cover into their notebooks by third period.)
 {Staff += 5, Optics -= 3, Poll += 2}
 [ ] Swap it for a standard portrait. We're running a Presidential campaign, not marketing a Visual Novel
-(The design lead looks like you just shot her dog, then quietly swaps in your ID photo.)
+("...Yes, ma'am." She closes her CS5 window, opens your student ID scan,
+and doesn't say another word for the rest of the shift.)
 {Staff -= 2, Optics += 2, Poise += 1}
 [ ] Scrap it. The manifesto should rely strictly on its merits
-(Two hundred copies of 12-point budget tables sit untouched on the hallway stand by 5PM.
-Your design lead doesn't even stay for the debrief.)
+("Can we at least make the font interesting?" "Arial.")
 {Staff -= 5, Optics += 3, Poll -= 3}
 
 Q10. [Hazuki] It's now Primary Day.
@@ -146,21 +146,25 @@ She's going to miss your mother's memorial service.
 Worse, you spot her across the venue standing near the CRC booth.
 With your turn coming up, what do you do?
 [ ] Pull Hazuki aside for a face-to-face
-50%: (She crosses her arms, gives you three clipped answers, then leaves.
-You make your slot with just six seconds left.)
+50%: ("I told you, I'm not going. Drop it."
+She turns back toward the booth before you can say anything else.
+You barely make it back to the mic in time.)
 {Hazuki -= 3, Poise -= 1}
-25%: (Voices rise fast right beside the CRC booth.
-Neither of you notices Hidaka's camera until the flash goes off.)
+25%: ("You're really doing this right here?"
+Neither of you notices Hidaka's camera
+until the flash goes off right next to the CRC table.)
 {Hazuki -= 4, Poll -= 3, Poise -= 2}
-25%: (You drag her into the back hallway, and neither of you gives an inch.
-By the time she walks off, the Main Hall is already wrapping up.)
+25%: (You drag her into the back hallway, and neither of you backs down.
+By the time she walks off, the queue is already over.)
 {Hazuki -= 4, Poll -= 6, Poise -= 3}
 [ ] Ignore her and focus on the speech
-[Poise >= 2]: (You pocket your phone, step up to the mic, and hit every line on schedule.
-By the time you step down, Hazuki is already gone from the CRC booth.)
+[Poise >= 2]: (You shove the phone back in your pocket
+and walk up to the podium without looking left.
+Hazuki is already gone from the booth by the time you're done with your speech.)
 {Hazuki -= 1, Optics += 2, Staff += 2, Gov += 2, Poise += 2, Poll += 2}
-[Poise < 2]: (Midway through paragraph two, your eyes drift to the CRC booth.
-You catch sight of Hazuki, lose your place for half a second, and have to restart the sentence.)
+[Poise < 2]: (You make the mistake of looking up during paragraph two.
+You see Hazuki up in the bleachers, making you stutter through your line.
+"I guess you're not *that* good at staring contests, huh?")
 {Hazuki -= 1, Optics -= 1, Staff -= 1, Poise -= 2, Poll -= 1}
 [ ] Send her a brief reply
 ("Understood. We'll talk again later.")
@@ -223,10 +227,10 @@ How do you justify freezing funding for groups that are actively expanding?"
 ("Tight rhyming," your junior advisor gestures from the background. Ami disagrees.)
 {Clubs += 3, Econ += 2, Optics += 2, Poll -= 1}
 [ ] It's because our current model is bloated. My plan frees up wasted funds and redirects them to high-performing groups
-(The balcony boos. The athletes clap. Standard Treasury math.)
+(Someone in the balcony yells "BOO!" and a row of track jackets claps over them.)
 {Clubs += 2, Econ += 1, Poll += 1}
 [ ] Under my administration, the Treasury will explore performance-based grant programs so growing clubs can apply for supplemental funding
-("Explore" is doing a lot of work in that sentence, and Asahara knows it.)
+(Asahara adjusts his glasses, writes down "explore" with a question mark next to it, and moves on.)
 {Clubs -= 1, Econ += 1, Poll += 0}
 
 Q14. [Town Hall] The mic now passes to Kirsche from KitsuNews, grinning smugly as she stands up:
@@ -345,7 +349,7 @@ How do you press them together?
 (They briefly team up to call your Club Reform Plan heartless. It doesn't really work.)
 {Econ += 2, Clubs += 2, Poll += 1}
 [ ] How can either of you talk about student dignity when one abuses FinAid labor for fun and the other thinks FinAid is a charity case?
-(The timer cuts you off halfway through, leaving the comparison muddled.)
+(The buzzer goes off right before you get to the second half of that sentence, so it just hangs there.)
 {FinAid -= 1, Poise -= 1}
 [ ] Neither of you is prepared to run a school of 6,000 students. I'd rather we stop wasting time and get back to serious policy
 ("Mmmmmmmmmaybe let's not do that next time... Baby steps.")

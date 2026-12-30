@@ -58,8 +58,7 @@ Chisato snaps a chocolate bar in half, shoving the bigger piece into your hand b
 B2: Line-Item Veto
 
 Close enough to hurt, still second to Satsuki.
-The final tally freezes on the TV, and for a full minute the only sound in the CRC room is the mini-fridge rattling.
-Then somebody knocks.
+Nobody in the CRC room says anything for a full minute until somebody knocks.
 It's Ami from Satsuki's camp, already looking to cut a deal before tomorrow morning.
 The CRC budget line stays intact, and FinAid gets a real slot on the council agenda.
 
@@ -83,11 +82,11 @@ C1: Twelve Thousand Yen
 
 [BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET
 
-The yell from the CRC room rattles the windowpanes.
+Oboro yells loud enough that someone in the hall bangs on the wall.
 Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse.
 "We did that on twelve thousand yen!" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks.
 
-Later that evening, Mouri walks past your open office, pauses half a second to give you a single nod, and keeps going.
+Later that evening, Mouri walks past your open office door, gives you one quick nod, and keeps walking.
 Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front.
 Chisato hands you the presidential seal and tears open a chocolate bar with her teeth.
 "Okay," she says around a mouthful. "Now what?"
@@ -124,7 +123,7 @@ D1: Shadow Minister
 "You're the first person to walk in here without knocking, Mouri."<br>
 "Habit.<br>
 You got more mileage out of those files than I expected.<br>
-Just don't confuse a ballot count with a pardon."<br>
+Just don't think winning the vote makes us even."<br>
 "What's in the folder?"<br>
 "Off-book accounts and back-channel contacts.<br>
 Read the red tabs first."
@@ -166,12 +165,13 @@ E1: Hostile Takeover
 [BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN SHOCKING UPSET
 
 General Affairs HQ goes dead silent.
-In the Main Hall, confused applause slowly spreads across the rows.
-In the wings, Moheiji stands unusually still, his mask angled straight at you with none of his usual bob and weave.
-"Well, now, look at you," he says, voice warm as porch light.
-"A man throws a drowning kid a rope, next thing he knows the kid's driving the boat.
+In the Main Hall, confused clapping slowly spreads across the rows.
+In the wings, Moheiji stands unusually still,
+his mask pointed straight at you with none of his usual cavalier attitude.
+"Well, look at you," he says, still keeping his voice friendly.
+"I throw you a lifeline, and next thing I know you're taking MY chair.
 Good for you, Oojima. Really."
-He claps your shoulder a little too hard and strolls off, chuckling once under his breath.
+He pats your shoulder a little too hard and walks off, chuckling once under his breath.
 
 Back at the CRC room, most of the chairs are pushed neatly under the table.
 Non-chan quit when you made the deal, Reiji and Ariake walked away, and Chisato sits near the window with her coat already on.
@@ -181,7 +181,7 @@ E2: Frankenstein Gambit
 
 In the General Affairs HQ, aides scramble over precinct sheets as Satsuki's victory banner flashes on the wall monitor.
 Moheiji stands by the board with his mask dead-level, the tally beneath his name sitting in third.
-"Well, how about that," he says, voice dry as chalk.
+"Well, how about that," he says, completely flat.
 "I drew up checkdowns, kid, and you went slinging hero balls, right past my own sideline."
 
 Finishing second behind Satsuki still buys enough leverage to keep the CRC safe next term.
@@ -276,16 +276,14 @@ PS: First-Round Audit
 [BREAKING NEWS] SHINONOME SATSUKI WINS OUTRIGHT PRIMARY MAJORITY
 
 Nobody in the CRC room is even looking at your percentage anymore.
-Clearing 10% doesn't matter when the Runoff is dead before it starts.
-On television, the Asougi anchors keep mentioning 1994 as the split-screen shows the barren General Affairs gala.
-All the anti-establishment noise canceled itself out across a dozen micro-tickets,
-leaving Satsuki's coalition intact and every audit challenge dead on arrival.
+Clearing 10% doesn't matter when the Runoff is already dead.
+On television, the Asougi anchors keep bringing up 1994 while the split-screen shows the empty General Affairs party.
+A dozen small protest tickets split the anti-Treasury vote to pieces, leaving Satsuki over 50% on the first ballot.
 
 Chisato drops her marker onto the table, leaving a wet streak across the rebuttal sheet.
-"We didn't even get to debate her," she mutters.
-Nobody reaches for the binder.
-With a flat majority and no Runoff to trade in,
-Satsuki's Club Reform Plan doesn't need a compromise, just a signature in the morning.
+"We didn't even get to debate her," she mutters. Nobody reaches for the binder.
+With an outright majority and no Runoff left,
+Satsuki doesn't have to negotiate her Club Reform Plan with anyone.
 
 PX: Missing Piece
 
@@ -352,7 +350,7 @@ Even Yuuki stops by the Student Council hallway with a revised club charter, off
 Ami files a transfer request back to Records rather than sit on a softer cabinet, and you sign it later that afternoon.
 
 Later that evening, someone knocks once at your door.
-Hazuki steps inside holding a battered thermos of hot tea, her usual barbed tone absent for once.
+Hazuki steps inside holding a battered thermos of hot tea, not even teasing you for once.
 She sets two paper cups beside your ledger and opens the curtain.
 "You're going to ruin your eyes reading in this light, Satsuki."
 
@@ -377,10 +375,12 @@ SM: Deficit Spending
 The crimson banner locks onto the monitor at Treasury HQ.
 Across the quad, music and loud cheers from General Affairs nearly drown out Asougi's commentary.
 The shift starts by Monday.
-Moheiji signs off on loosely budgeted grants for the clubs that backed him,
-hands out maintenance contracts on handshakes, and shoves the Club Reform Plan into a bottom drawer.
+Moheiji signs off on bloated grants for the clubs that backed him,
+hands out maintenance contracts to his friends,
+and buries the Club Reform Plan in a drawer.
 
-From the Treasury window, you watch him wave to passing students and joke with reporters as if the debt ceiling doesn't exist.
+From the Treasury window, you watch him wave to passing students
+and joke with reporters without a care for the budget.
 Beside you, Ami adjusts her glasses, already listing General Affairs' uncosted promises on a yellow pad.
 You straighten your cufflinks and uncap your red pen.
 "Start with the maintenance bids," you tell her.
@@ -390,10 +390,10 @@ SX: Voluntary Audit
 
 [BREAKING NEWS] SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING LEAK
 
-The camera shutters in the Annex Hall fire in stunned silence as you step back from the mic.
+Nobody in the Annex Hall says a word as you step back from the mic, just camera shutters going off.
 You took responsibility for Ami's fabricated blackmail leak, issued a brief apology to the student body, and withdrew.
 Outside, the hallways buzz as pollsters scramble to model a two-way Runoff between Moheiji and Yuuki.
-Asougi's evening editorial, clearly braced for a meltdown, ends up praising the composure of the exit.
+Asougi's evening column, clearly expecting a meltdown, ends up sounding weirdly respectful about how you handled it.
 
 Back in your dorm room at dusk, you drape your Treasury blazer over a chair as the kettle shuts off.
 Your phone lights up on the desk: one message from Yuuki asking if you're alright, and another from Hazuki.
@@ -421,16 +421,22 @@ XS: Bongcloud Opening
 This article is a stub. You can help the modder by [reporting the choice sequence that broke the script].
 
 The Bongcloud Opening is an unconventional chess opening that consists of the moves: 1. e4 e5 2. Ke2?
-It is considered a joke opening because it violates all normal principles of good opening play, and is associated with internet chess humor.
-Former World Champion Magnus Carlsen and Grandmaster (GM) Hikaru Nakamura have used it in online blitz chess, including in games against high-level opponents and Twitch streamers.
+It is considered a joke opening because it violates all normal principles of good opening play,
+and is associated with internet chess humor.
+Former World Champion Magnus Carlsen and Grandmaster (GM) Hikaru Nakamura have used it in online blitz chess,
+including in games against high-level opponents and Twitch streamers.
 
-On 15 March 2021, GM Magnus Carlsen, playing White, led with the Bongcloud in a game against Nakamura at the Magnus Carlsen Invitational.
+On 15 March 2021, GM Magnus Carlsen, playing White,
+led with the Bongcloud in a game against Nakamura at the Magnus Carlsen Invitational.
 Nakamura mirrored the opening with 2...Ke7?, leading to a position nicknamed the Double Bongcloud.
-The game was intentionally drawn by threefold repetition after the players shuffled their kings back and forth, and the opening was later jokingly named the Bongcloud Countergambit: Hotbox Variation.
-The game occurred in the last round of the preliminary stage of the tournament, and both players had already qualified for the following knockout stage, making the game a dead rubber.
+The game was intentionally drawn by threefold repetition after the players shuffled their kings back and forth,
+and the opening was later jokingly named the Bongcloud Countergambit: Hotbox Variation.
+The game occurred in the last round of the preliminary stage of the tournament,
+and both players had already qualified for the following knockout stage, making the game a dead rubber.
 It marked the first recorded occurrence of 1.e4 e5 2.Ke2 Ke7 in a major tournament.
 
-The first use of the joke opening in a FIDE-rated game between top grandmasters occurred during the Chess.com Global Championship finals in November 2022, which was an in-person rapid event played on Chess.com.
+The first use of the joke opening in a FIDE-rated game between top grandmasters occurred during the Chess.com Global Championship finals in November 2022,
+which was an in-person rapid event played on Chess.com.
 Trailing 3–0 in his knockout match against Hikaru Nakamura, Polish GM Jan-Krzysztof Duda played 1.e3 and 2.Ke2.
 Duda lost the game after missing some chances to equalise.
 
@@ -453,19 +459,17 @@ See also: [Irregular Election Outcome]
 
 Z1: 11:15
 
-The heavy doors at the back of the Main Hall swing open with a dull echo.
-You and Chisato stumble your way in, chests heaving from a dead sprint across campus.
+You push open the back doors of the Main Hall, both of you wheezing from sprinting across campus.
 You straighten your uniform and grip your crumpled speech notes.
 The hall is nearly empty, spotlights off.
-Stagehands coil mic cables around their arms.
+A couple of stagehands are already packing up the mics.
 The digital clock above the stage reads 11:15.
 You missed the bell by under ten minutes.
 
-The moderator steps down from the platform with his hands tucked in his pockets.
+The moderator steps down from the platform with his hands in his pockets.
 He doesn't ask where you were or why Chisato is still catching her breath beside you.
-Under the bylaws, only the clock counts.
-"Candidate Oojima," he says.
-"Under Clause 14-B of the Election Bylaws, failing to report to the podium before the closing bell counts as a formal forfeiture of your Final Presidential Address."
+"Candidate Oojima. Under Clause 14-B of the Election Bylaws,
+failing to report to the podium before the closing bell counts as a formal forfeiture of your Final Presidential Address."
 
 Your crumpled notes slip out of your hand.
 Satsuki and Moheiji have already wrapped up, and the press won't need five minutes to spin this as a rookie no-show.
@@ -474,7 +478,7 @@ Up on stage, a stagehand unplugs the last mic and asks if you two need the light
 
 Z2: Kenkou Hoken
 
-The steady beep of a heart monitor wakes you up under the fluorescent lights of the Medical Annex.
+You wake up to the beep of a monitor under the Medical Annex lights.
 A dull throb runs down your arm from the box-cutter at the River Lock Gate.
 Your torn uniform shirt sits folded on a chair in the corner.
 Chisato is sitting beside the bed with fresh gauze wrapped around a scrape on her arm, eyes red.

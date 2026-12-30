@@ -9,8 +9,9 @@ Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest w
 
 80% Rule:
 A Student Council purchasing rule requiring registered clubs to spend at least 80% of their budget at school-sanctioned vendors, mainly Takos.
-It started decades ago to standardize receipts for Treasury audits, then became a protectionist wall once Ginji-cho's big-box stores started undercutting on-campus prices.
-Critics say it inflates club costs and traps hobby groups in a captive monopoly.
+It started decades ago to keep receipts uniform for Treasury audits,
+then turned into a shield for Takos once Ginji-cho's big-box stores started beating on-campus prices.
+Critics say it jacks up club expenses and locks hobby groups into one overpriced store.
 
 AHW:
 Short for the Arts and Hobbies Wing, the aging side building housing Takafuji's smaller cultural and hobby clubs,
@@ -23,11 +24,12 @@ She complains constantly, though she'll still haul boxes and run errands if some
 
 Ami:
 Tomoshita Ami is Satsuki's Chief Advisor.
-Known for her light blue hair and large, round glasses that never seem to sit right on her nose, she's a fierce defender of "the Treasury way," in the most traditional meaning of the term.
+Known for her light blue hair and large, round glasses that never seem to sit right on her nose,
+she's a fierce defender of "the Treasury way," in the most traditional meaning of the term.
 
 Annex Hall:
-The smaller secondary auditorium inside the Main Hall, used for press briefings and Asougi's post-debate spin room.
-Once the stage lights go off, surrogates and reporters pack its marble foyer to fight over the next morning's headlines.
+The smaller secondary auditorium attached to the Main Hall, used for press briefings and Asougi's post-debate spin room.
+Right after debates, campaign aides and reporters cram into the foyer to argue over tomorrow's front page.
 
 Ariake:
 Ariake Mieru is the President of the Doujin Club, a key leader in Yuuki's Supporters' Association, as well as Yuuki's classmate.
@@ -62,7 +64,8 @@ She runs the campaign on sheer stubbornness and loyalty to the club, which keeps
 
 Clause 7-C:
 The Election Bylaw barring Takafuji faculty from endorsing candidates, donating money, or interfering in student campaigns.
-Its narrow wording leaves a gray area around private, zero-interest personal loans, though that loophole rarely survives once Asougi finds a paper trail.
+Its narrow wording leaves a gray area around private, zero-interest personal loans,
+though that loophole rarely survives once Asougi finds a paper trail.
 
 Clause 9-A:
 The Election Bylaw barring students from skipping classes to campaign or hold canvassing spots.
@@ -73,8 +76,8 @@ The Election Bylaw letting the Election Committee summon any campaign for a snap
 Miss the deadline at 6AM on Election Day, and your ticket is automatically pulled from the ballot.
 
 Clause 14-A:
-The Election Bylaw allowing an executive officer or debate moderator to call a short procedural recess during an administrative emergency.
-It's strictly capped, which still buys a few useful minutes when something goes sideways backstage.
+The Election Bylaw allowing an executive officer or debate moderator to call a short recess during an emergency.
+It's capped at just 10 minutes, which is still enough time to stall if something goes wrong backstage.
 
 Clause 14-B:
 The forfeiture rule for Takafuji's Final Presidential Address.
@@ -101,8 +104,9 @@ It started out as a place to bake and eat gourmet snacks like Oojima Rolls,
 then got dragged in the mess of campus politics when Satsuki's Club Reform Plan marked it for disbandment.
 
 Debate:
-The main Runoff clash held in the Main Hall, where qualifying candidates cross-examine one another live before Asougi's cameras and a packed auditorium.
-Immediately afterward, surrogates and reporters flood the Annex Hall spin room to fight over the next morning's headlines.
+The main Runoff clash in the Main Hall, where candidates cross-examine each other
+live in front of Asougi's cameras and a packed crowd.
+Right after it wraps, everybody moves to the Annex Hall spin room to work the reporters.
 
 Debate Club:
 Takafuji's newest club, established in 2008.
@@ -120,7 +124,7 @@ It enforces bylaws, audits spending, runs Primary and Runoff voting, and can fin
 
 FinAid:
 Short for Financial Aid, referring to Takafuji students on subsidized tuition and welfare support.
-Their ID badge started as a way to track subsidized meals and General Affairs' unpaid maintenance shifts, but has since become a social scarlet letter.
+Their ID badge started as a way to track subsidized meals and General Affairs' unpaid maintenance shifts, though bullie treat it like a target.
 Worse, school bylaws ban FinAid students from holding off-campus part-time jobs, forcing struggling families to choose between paying bills and losing their aid.
 Hallway harassment and classist rumors follow the badge every election cycle.
 
@@ -129,8 +133,8 @@ The closing Election Day ceremony in the Main Hall, where each Runoff finalist d
 Under Clause 14-B, missing your podium slot before the closing bell results in automatic forfeiture.
 
 Fiscal Modernization:
-Satsuki's least controversial core plank: administrative reform aimed at streamlining departmental overhead,
-standardizing budget reporting, and guaranteeing long-term financial stability across all Student Council departments.
+Satsuki's safest core plank: cutting departmental waste, cleaning up budget reports,
+and balancing the Council's books without picking a fight with anyone.
 
 Frenzy MAX:
 A suspiciously bright energy drink stocked in Takafuji's back-corridor vending machines and unofficially banned by athletic coaches.
@@ -166,7 +170,8 @@ A minor administrative office tucked under the Student Council, nominally there 
 Security sidelined it years ago, so any talk of expanding its power immediately sets off complaints about speech policing.
 
 Isara:
-Aomi Isara is a first-year FinAid student who secretly works part-time at a fast food joint in Ginji-cho on top of her campus shifts to support her mother and two younger brothers, Nii and Chii.
+Aomi Isara is a first-year FinAid student who secretly works part-time at a fast food joint in Ginji-cho
+on top of her campus shifts to support her mother and two younger brothers, Nii and Chii.
 Bullies single her out for her FinAid badge, yet she hates being treated like a charity case.
 On a good day, she can turn cheap pantry scraps into homemade snacks for her brothers.
 
@@ -287,8 +292,9 @@ Saga Reiji is the President of the Garage Kit Club, a key leader in Yuuki's Supp
 Since his club is also high on Satsuki's chopping block, he's eager to help Yuuki's campaign.
 
 River Lock Gate:
-An aging floodgate along the canal on the far edge of Takafuji's grounds.
-Far from Main Hall cameras and Security patrols, it's a decent spot to catch some air, and a terrible spot to get cornered.
+An old floodgate along the canal on the far edge of Takafuji's grounds.
+Way out past the Main Hall cameras and Security patrols,
+so nobody goes there unless they want to be left alone.
 
 Runoff:
 The second round of the Student Council Presidential Election, restricted to candidates who cleared 10% in the Primary.
@@ -297,10 +303,9 @@ No candidate from outside the Big Three has made the Runoff since 2003.
 
 Satsuki:
 Shinonome Satsuki is the Head Treasurer and front-runner for Student Council President.
-Sharp, composed, and allergic to sloppy math, she runs Treasury strictly by the numbers.
-She grew up in a traditional family that owns a renowned wagashi shop,
-though she has a secret weakness for foreign pastries she never gets to eat at home.
-Her Club Reform Plan puts her on a direct collision course with the CRC.
+Strict, blunt, and obsessed with clean ledgers, she runs Treasury strictly by the numbers.
+Her family owns a traditional wagashi shop, though she has a secret weakness for foreign pastries she never gets to eat at home.
+Her Club Reform Plan puts her straight in the CRC's path.
 
 Scandal:
 The Oosawa Scandal is the administrative crisis still hanging over Takafuji.
@@ -327,9 +332,10 @@ A coalition of friendly clubs and volunteers backing a presidential ticket with 
 
 Takafuji:
 Takafuji Academy is a prestigious high school of more than 6,000 students.
-What started as a post-war faculty experiment in student self-governance snowballed as enrollment boomed,
-leaving the Student Council with near-municipal power over budgets and campus commerce.
-Behind the spotless academic reputation sit Big Three rivalries and a blunt class divide between regular students and FinAid recipients.
+What started as a post-war faculty experiment in student self-governance got way out of hand as enrollment grew,
+leaving the Student Council running campus budgets and store contracts almost on its own.
+Underneath the fancy reputation sit Big Three turf wars
+and an ugly class divide between regular students and FinAid kids.
 
 Takos:
 The main campus grocery store and general supplier.
@@ -352,8 +358,8 @@ It's the engine behind the Club Reform Plan.
 
 Veritas:
 Takafuji's barely registered, all-girls computer club, tucked inside a dark room in the Arts and Hobbies Wing.
-Running on server hum and cases of Frenzy MAX, its members frequently poke holes in campus firewalls and track Big Three's hidden memos,
-even though they're also the ones who made those firewalls to begin with.
+Living off cases of Frenzy MAX, its members routinely poke holes in campus firewalls and read Big Three's hidden memos,
+even though they're the ones who built those firewalls in the first place.
 
 Yaoi Sticks:
 A bizarre snack made by Umachin, the confectionery company run by Oboro's family, which is why the CRC has endless crates of them.

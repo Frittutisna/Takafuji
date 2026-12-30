@@ -3465,7 +3465,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1027,
         "fields": {
             "priority": 26,
-            "description": "Your team wheels out Non-chan's soapbox—now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies. You look out into the crowd and find two things: people who expect a real candidate now, as well as Oosawa, watching your stage with a cold stare before disappearing into the masses. How do you address the crowd?",
+            "description": "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies. You look out into the crowd and find two things: people who expect a real candidate now, as well as Oosawa, watching your stage with a cold stare before disappearing into the masses. How do you address the crowd?",
             "likelihood": 1.0
         }
     },
@@ -6041,7 +6041,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10041,
             "candidate": 1001,
-            "answer_feedback": "They still print your name as \"Ooshima,\" which drives Oboro crazy, but at least your actual quote makes it in."
+            "answer_feedback": "They still print your name as \"Ooshima\" anyway, but at least your quote made it in."
         }
     },
     {
@@ -6050,7 +6050,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10042,
             "candidate": 1001,
-            "answer_feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you thin-skinned and prints your name as \"Oshima\" anyway."
+            "answer_feedback": "\"Oo. JI. ma. Not Ooshima. JI! JI! There's the itty bitty bits there.\" Tomorrow's paper calls you \"Oshima\" anyway."
         }
     },
     {
@@ -6221,7 +6221,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10061,
             "candidate": 1001,
-            "answer_feedback": "Kii and Ai freeze, caught off guard by you actually having a spine. They sulk in the corner all afternoon, and nobody talks for an hour."
+            "answer_feedback": "\"Hey, her little brother is sick. Drop it.\" Kii and Ai blink at you like the table just spoke, then shut up and sulk in the corner for an hour."
         }
     },
     {
@@ -6230,7 +6230,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10062,
             "candidate": 1001,
-            "answer_feedback": "Chisato tears into both of them for thirty seconds straight. They're back at their desks before she finishes."
+            "answer_feedback": "\"You two done?!\" Chisato doesn't even let them answer before shoving them back toward the stapler table."
         }
     },
     {
@@ -6239,7 +6239,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1001,
-            "answer_feedback": "You drop a giant stack of voter sheets on their table. They groan and shut up. Nobody brings up Isara again."
+            "answer_feedback": "You dump a brick of precinct sheets right between them. \"Oh, come on!\" They complain about the papers instead of Isara."
         }
     },
     {
@@ -6275,7 +6275,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10067,
             "candidate": 1001,
-            "answer_feedback": "You turn back and go to bed. Next morning, Hazuki walks past with dark sunglasses and doesn't look at you once."
+            "answer_feedback": "You head back to your room. Next morning, Hazuki walks past you in sunglasses without saying a word."
         }
     },
     {
@@ -6284,7 +6284,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10068,
             "candidate": 1001,
-            "answer_feedback": "She mutters half a lecture about SLAPP suits and Mr. Nutterbutter, fumbles her keycard twice, then makes it through the lobby doors."
+            "answer_feedback": "She spends the whole walk rambling about SLAPP suits and Mr. Nutterbutter, drops her keycard twice, then stumbles inside."
         }
     },
     {
@@ -6293,7 +6293,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10069,
             "candidate": 1001,
-            "answer_feedback": "You get her safely inside her room, but you come out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down the hall, beeline for the first unlocked door you find, and realize too late that you just barged into Satsuki's room."
+            "answer_feedback": "You dump her onto her bed and step back into the hall at the worst possible second. \"HEY! THERE'S A GUY IN HERE!\" You bolt down the corridor, duck into the first unlocked door you see, and find yourself staring straight at Satsuki."
         }
     },
     {
@@ -6509,7 +6509,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10093,
             "candidate": 1001,
-            "answer_feedback": "You copy Satsuki's poker face and wave for the next question. It looks way less cool when you do it."
+            "answer_feedback": "You try Satsuki's deadpan nod-and-wave. It's not nearly as cool when you do it."
         }
     },
     {
@@ -6599,7 +6599,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10103,
             "candidate": 1001,
-            "answer_feedback": "The Election Committee rules in your favor, and Satsuki's field captains dock the FinAid kid's pay for losing the spot. Your clubmates are glad to get the spot, even if it feels like setting a lemonade stand on fire."
+            "answer_feedback": "The Committee kicks Satsuki's kid off the plaza, and you hear later that Treasury docked his shift pay over it. Oboro gets the corner, though nobody feels great about how."
         }
     },
     {
@@ -6608,7 +6608,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10104,
             "candidate": 1001,
-            "answer_feedback": "Turns out Satsuki's field captains threatened his shift pay if he lost the spot. You split the plaza down the middle, and by evening, half the FinAid Office has heard about it."
+            "answer_feedback": "\"Wait, they dock your pay if you lose the spot?\" You split the sidewalk down the middle and share the outlet. Word gets back to the FinAid Office by dinner."
         }
     },
     {
@@ -6752,7 +6752,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10121,
             "candidate": 1001,
-            "answer_feedback": "By fourth period, you can't walk ten feet without stepping over one of your yellow flyers."
+            "answer_feedback": "By fourth period, the Metro stairs are basically yellow wallpaper. You're lucky metro janitors can't vote."
         }
     },
     {
@@ -6761,7 +6761,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10122,
             "candidate": 1001,
-            "answer_feedback": "Half an hour of actual policy talk and another half debating Inception later, you walk out with the endorsement Satsuki was counting on."
+            "answer_feedback": "You sit through thirty minutes of policy questions and fifty minutes of them arguing about the ending of Inception. Somehow you walk out with their endorsement anyway."
         }
     },
     {
@@ -6770,7 +6770,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10123,
             "candidate": 1001,
-            "answer_feedback": "Non-chan rolls out her latest soapbox upgrade—now sporting a full concert PA stack and blinking hazard lights, loud enough to rattle windows across the quad. A line of students vent-yell about the Council through it until either the bell rings or your own ears do."
+            "answer_feedback": "Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights. Half the quad lines up to vent-yell about cafeteria prices and the Council until the either the bell or your ear rings."
         }
     },
     {
@@ -6779,7 +6779,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10124,
             "candidate": 1001,
-            "answer_feedback": "Oboro wipes his eyes on a paper napkin and swears it's just the smell of sambal."
+            "answer_feedback": "\"Who put extra chili in this?!\" Oboro yells, wiping his face with a tissue. Nobody's buying it."
         }
     },
     {
@@ -6806,7 +6806,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10127,
             "candidate": 1001,
-            "answer_feedback": "Nobody mentions polls, budgets, or Satsuki for two hours straight. Kii and Ai immediately start fighting over the last slice anyway."
+            "answer_feedback": "You ban election talk for the night. Five minutes later, Kii and Ai are wrestling over the last slice anyway."
         }
     },
     {
@@ -6833,7 +6833,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10130,
             "candidate": 1001,
-            "answer_feedback": "You drag Asougi's night crew straight to the Election Committee doors. Nobody wants to look like Moheiji's hit squad on camera, so the audit gets postponed to after Election Day."
+            "answer_feedback": "You call Hidaka at 1AM and march their camera crew straight up to the Election Committee door. Turns out nobody wants to explain a midnight audit on tape, so they kick it to after Election Day."
         }
     },
     {
@@ -6842,7 +6842,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10131,
             "candidate": 1001,
-            "answer_feedback": "Six cans of Frenzy MAX later, the Committee still flags Hazuki's loan. You barely reclassify it in time to stay on the ballot."
+            "answer_feedback": "Six cans of Frenzy MAX later, the Committee still circles Hazuki's 30,000 yen in red. You barely talk them into letting you refile it before 6AM."
         }
     }
 ];
@@ -9308,7 +9308,7 @@ tooltipList = [
     },
     {
         "searchString": "Fiscal Modernization",
-        "explanationText": "Satsuki's least controversial core plank: administrative reform aimed at streamlining departmental overhead, standardizing budget reporting, and guaranteeing long-term financial stability across all Student Council departments."
+        "explanationText": "Satsuki's safest core plank: cutting departmental waste, cleaning up budget reports, and balancing the Council's books without picking a fight with anyone."
     },
     {
         "searchString": "Oversight Committee",
@@ -9332,7 +9332,7 @@ tooltipList = [
     },
     {
         "searchString": "River Lock Gate",
-        "explanationText": "An aging floodgate along the canal on the far edge of Takafuji's grounds. Far from Main Hall cameras and Security patrols, it's a decent spot to catch some air, and a terrible spot to get cornered."
+        "explanationText": "An old floodgate along the canal on the far edge of Takafuji's grounds. Way out past the Main Hall cameras and Security patrols, so nobody goes there unless they want to be left alone."
     },
     {
         "searchString": "Student Council",
@@ -9364,7 +9364,7 @@ tooltipList = [
     },
     {
         "searchString": "Clause 14-A",
-        "explanationText": "The Election Bylaw allowing an executive officer or debate moderator to call a short procedural recess during an administrative emergency. It's strictly capped, which still buys a few useful minutes when something goes sideways backstage."
+        "explanationText": "The Election Bylaw allowing an executive officer or debate moderator to call a short recess during an emergency. It's capped at just 10 minutes, which is still enough time to stall if something goes wrong backstage."
     },
     {
         "searchString": "Clause 14-B",
@@ -9380,7 +9380,7 @@ tooltipList = [
     },
     {
         "searchString": "Annex Hall",
-        "explanationText": "The smaller secondary auditorium inside the Main Hall, used for press briefings and Asougi's post-debate spin room. Once the stage lights go off, surrogates and reporters pack its marble foyer to fight over the next morning's headlines."
+        "explanationText": "The smaller secondary auditorium attached to the Main Hall, used for press briefings and Asougi's post-debate spin room. Right after debates, campaign aides and reporters cram into the foyer to argue over tomorrow's front page."
     },
     {
         "searchString": "Clause 7-C",
@@ -9424,7 +9424,7 @@ tooltipList = [
     },
     {
         "searchString": "80% Rule",
-        "explanationText": "A Student Council purchasing rule requiring registered clubs to spend at least 80% of their budget at school-sanctioned vendors, mainly Takos. It started decades ago to standardize receipts for Treasury audits, then became a protectionist wall once Ginji-cho's big-box stores started undercutting on-campus prices. Critics say it inflates club costs and traps hobby groups in a captive monopoly."
+        "explanationText": "A Student Council purchasing rule requiring registered clubs to spend at least 80% of their budget at school-sanctioned vendors, mainly Takos. It started decades ago to keep receipts uniform for Treasury audits, then turned into a shield for Takos once Ginji-cho's big-box stores started beating on-campus prices. Critics say it jacks up club expenses and locks hobby groups into one overpriced store."
     },
     {
         "searchString": "Katagiri",
@@ -9441,7 +9441,7 @@ tooltipList = [
     },
     {
         "searchString": "Takafuji",
-        "explanationText": "Takafuji Academy is a prestigious high school of more than 6,000 students. What started as a post-war faculty experiment in student self-governance snowballed as enrollment boomed, leaving the Student Council with near-municipal power over budgets and campus commerce. Behind the spotless academic reputation sit Big Three rivalries and a blunt class divide between regular students and FinAid recipients."
+        "explanationText": "Takafuji Academy is a prestigious high school of more than 6,000 students. What started as a post-war faculty experiment in student self-governance got way out of hand as enrollment grew, leaving the Student Council running campus budgets and store contracts almost on its own. Underneath the fancy reputation sit Big Three turf wars and an ugly class divide between regular students and FinAid kids."
     },
     {
         "searchString": "That Guy",
@@ -9492,7 +9492,7 @@ tooltipList = [
     },
     {
         "searchString": "Satsuki",
-        "explanationText": "Shinonome Satsuki is the Head Treasurer and front-runner for Student Council President. Sharp, composed, and allergic to sloppy math, she runs Treasury strictly by the numbers. She grew up in a traditional family that owns a renowned wagashi shop, though she has a secret weakness for foreign pastries she never gets to eat at home. Her Club Reform Plan puts her on a direct collision course with the CRC.",
+        "explanationText": "Shinonome Satsuki is the Head Treasurer and front-runner for Student Council President. Strict, blunt, and obsessed with clean ledgers, she runs Treasury strictly by the numbers. Her family owns a traditional wagashi shop, though she has a secret weakness for foreign pastries she never gets to eat at home. Her Club Reform Plan puts her straight in the CRC's path.",
         "imageUrl": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp"
     },
     {
@@ -9501,7 +9501,7 @@ tooltipList = [
     },
     {
         "searchString": "Veritas",
-        "explanationText": "Takafuji's barely registered, all-girls computer club, tucked inside a dark room in the Arts and Hobbies Wing. Running on server hum and cases of Frenzy MAX, its members frequently poke holes in campus firewalls and track Big Three's hidden memos, even though they're also the ones who made those firewalls to begin with."
+        "explanationText": "Takafuji's barely registered, all-girls computer club, tucked inside a dark room in the Arts and Hobbies Wing. Living off cases of Frenzy MAX, its members routinely poke holes in campus firewalls and read Big Three's hidden memos, even though they're the ones who built those firewalls in the first place."
     },
     {
         "searchString": "Ariake",
@@ -9514,11 +9514,11 @@ tooltipList = [
     },
     {
         "searchString": "Debate",
-        "explanationText": "The main Runoff clash held in the Main Hall, where qualifying candidates cross-examine one another live before Asougi's cameras and a packed auditorium. Immediately afterward, surrogates and reporters flood the Annex Hall spin room to fight over the next morning's headlines."
+        "explanationText": "The main Runoff clash in the Main Hall, where candidates cross-examine each other live in front of Asougi's cameras and a packed crowd. Right after it wraps, everybody moves to the Annex Hall spin room to work the reporters."
     },
     {
         "searchString": "FinAid",
-        "explanationText": "Short for Financial Aid, referring to Takafuji students on subsidized tuition and welfare support. Their ID badge started as a way to track subsidized meals and General Affairs' unpaid maintenance shifts, but has since become a social scarlet letter. Worse, school bylaws ban FinAid students from holding off-campus part-time jobs, forcing struggling families to choose between paying bills and losing their aid. Hallway harassment and classist rumors follow the badge every election cycle."
+        "explanationText": "Short for Financial Aid, referring to Takafuji students on subsidized tuition and welfare support. Their ID badge started as a way to track subsidized meals and General Affairs' unpaid maintenance shifts, though bullie treat it like a target. Worse, school bylaws ban FinAid students from holding off-campus part-time jobs, forcing struggling families to choose between paying bills and losing their aid. Hallway harassment and classist rumors follow the badge every election cycle."
     },
     {
         "searchString": "Hazuki",
@@ -11180,7 +11180,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "They still print your name as \"Ooshima,\" which drives Oboro crazy, but at least your actual quote makes it in."
+                        "feedback": "They still print your name as \"Ooshima\" anyway, but at least your quote made it in."
                     }
                 ]
             },
@@ -11208,7 +11208,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you thin-skinned and prints your name as \"Oshima\" anyway."
+                        "feedback": "\"Oo. JI. ma. Not Ooshima. JI! JI! There's the itty bitty bits there.\" Tomorrow's paper calls you \"Oshima\" anyway."
                     }
                 ]
             }
@@ -11291,7 +11291,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Security hauls crates and runs the printer in the back while Chisato and Oboro hand out snacks out front. For once, nobody is complaining."
+                        "feedback": "\"Box three goes left, flyer stack goes right.\" Chisato and Oboro run the front table while Security hauls crates in the back. It surprisingly works pretty well."
                     }
                 ]
             },
@@ -11324,7 +11324,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Stone-faced Security officers stand elbow-to-elbow with hobbyists hawking hentai and gundam. Asougi mocks the circus, but half the festival lines up in awe."
+                        "feedback": "Two stone-faced Security guys end up standing right next to hentai and gundam. Asougi calls it a circus, though the line doesn't seem to mind."
                     }
                 ]
             }
@@ -12527,7 +12527,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Kii and Ai freeze, caught off guard by you actually having a spine. They sulk in the corner all afternoon, and nobody talks for an hour."
+                        "feedback": "\"Hey, her little brother is sick. Drop it.\" Kii and Ai blink at you like the table just spoke, then shut up and sulk in the corner for an hour."
                     }
                 ]
             },
@@ -12555,7 +12555,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Chisato tears into both of them for thirty seconds straight. They're back at their desks before she finishes."
+                        "feedback": "\"You two done?!\" Chisato doesn't even let them answer before shoving them back toward the stapler table."
                     }
                 ]
             },
@@ -12578,7 +12578,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You drop a giant stack of voter sheets on their table. They groan and shut up. Nobody brings up Isara again."
+                        "feedback": "You dump a brick of precinct sheets right between them. \"Oh, come on!\" They complain about the papers instead of Isara."
                     }
                 ]
             }
@@ -12709,7 +12709,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You turn back and go to bed. Next morning, Hazuki walks past with dark sunglasses and doesn't look at you once."
+                        "feedback": "You head back to your room. Next morning, Hazuki walks past you in sunglasses without saying a word."
                     }
                 ]
             },
@@ -12727,7 +12727,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "She mutters half a lecture about SLAPP suits and Mr. Nutterbutter, fumbles her keycard twice, then makes it through the lobby doors."
+                        "feedback": "She spends the whole walk rambling about SLAPP suits and Mr. Nutterbutter, drops her keycard twice, then stumbles inside."
                     }
                 ]
             },
@@ -12745,7 +12745,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You get her safely inside her room, but you come out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down the hall, beeline for the first unlocked door you find, and realize too late that you just barged into Satsuki's room."
+                        "feedback": "You dump her onto her bed and step back into the hall at the worst possible second. \"HEY! THERE'S A GUY IN HERE!\" You bolt down the corridor, duck into the first unlocked door you see, and find yourself staring straight at Satsuki."
                     }
                 ]
             }
@@ -13251,7 +13251,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your team wheels out Non-chan's soapbox—now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies. You look out into the crowd and find two things: people who expect a real candidate now, as well as Oosawa, watching your stage with a cold stare before disappearing into the masses. How do you address the crowd?"
+        "prompt": "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies. You look out into the crowd and find two things: people who expect a real candidate now, as well as Oosawa, watching your stage with a cold stare before disappearing into the masses. How do you address the crowd?"
     },
     "Q27": {
         "id": "Q27",
@@ -13597,7 +13597,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You copy Satsuki's poker face and wave for the next question. It looks way less cool when you do it."
+                        "feedback": "You try Satsuki's deadpan nod-and-wave. It's not nearly as cool when you do it."
                     }
                 ]
             }
@@ -14165,7 +14165,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "The Election Committee rules in your favor, and Satsuki's field captains dock the FinAid kid's pay for losing the spot. Your clubmates are glad to get the spot, even if it feels like setting a lemonade stand on fire."
+                        "feedback": "The Committee kicks Satsuki's kid off the plaza, and you hear later that Treasury docked his shift pay over it. Oboro gets the corner, though nobody feels great about how."
                     }
                 ]
             },
@@ -14193,7 +14193,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Turns out Satsuki's field captains threatened his shift pay if he lost the spot. You split the plaza down the middle, and by evening, half the FinAid Office has heard about it."
+                        "feedback": "\"Wait, they dock your pay if you lose the spot?\" You split the sidewalk down the middle and share the outlet. Word gets back to the FinAid Office by dinner."
                     }
                 ]
             },
@@ -14261,7 +14261,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You walk through the dorm park with Chisato, away from the flyers. \"I'm not scared of losing, Yuuki,\" she says, kicking a pebble. \"I'm scared Mouri's going to chew us up like gum.\""
+                        "feedback": "You walk through the dorm park with Chisato, far away from any flyer stacks. \"I'm not even worried about losing,\" she says, kicking a stray bottle cap. \"I just don't like how Mouri talks about us like we're borrowed furniture.\""
                     }
                 ]
             },
@@ -14289,7 +14289,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You take your assigned minder out for lunch in town. Away from campus, her shoulders drop an inch, then she mutters \"Thanks\" over apple pie."
+                        "feedback": "You drag your assigned minder to Bikkuri Donkey. She stares at the menu for five minutes, then asks \"...where's the donkey?\""
                     }
                 ]
             },
@@ -14322,7 +14322,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You spend the afternoon going over precinct maps at Security HQ. Mouri hands you papers about Treasury's weak points like you've been doing this for years."
+                        "feedback": "You spend the afternoon hunched over precinct maps at Security HQ. Mouri points out Treasury's weak dorms in red pen like he's grading a midterm."
                     }
                 ]
             },
@@ -14345,7 +14345,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You spend the afternoon raiding a Ginji-cho arcade with Oboro and stuffing your faces with cheap ramen. For three hours, nobody says the word \"precinct\" once."
+                        "feedback": "You and Oboro blow half your allowance at a Ginji-cho arcade and grab kwetiaw after. Neither of you mentions the election once, which feels illegal at this point."
                     }
                 ]
             }
@@ -14916,7 +14916,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "For the first time all night, Moheiji's banter stalls for two full seconds. Even his own section looks uncomfortable."
+                        "feedback": "\"Well, you know, we—\" Moheiji actually stalls for a second. Even the GA guys in the third row stop grinning."
                     }
                 ]
             },
@@ -14939,7 +14939,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"Hands-on experience and community spirit!\" Moheiji beams, and casual viewers nod right along."
+                        "feedback": "\"We call that hands-on experience, buddy!\" Moheiji waves it off, and a bunch of people in the back actually buy it."
                     }
                 ]
             }
@@ -15235,7 +15235,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "By fourth period, you can't walk ten feet without stepping over one of your yellow flyers."
+                        "feedback": "By fourth period, the Metro stairs are basically yellow wallpaper. You're lucky metro janitors can't vote."
                     }
                 ]
             },
@@ -15263,7 +15263,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Half an hour of actual policy talk and another half debating Inception later, you walk out with the endorsement Satsuki was counting on."
+                        "feedback": "You sit through thirty minutes of policy questions and fifty minutes of them arguing about the ending of Inception. Somehow you walk out with their endorsement anyway."
                     }
                 ]
             },
@@ -15291,7 +15291,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Non-chan rolls out her latest soapbox upgrade—now sporting a full concert PA stack and blinking hazard lights, loud enough to rattle windows across the quad. A line of students vent-yell about the Council through it until either the bell rings or your own ears do."
+                        "feedback": "Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights. Half the quad lines up to vent-yell about cafeteria prices and the Council until the either the bell or your ear rings."
                     }
                 ]
             }
@@ -15376,7 +15376,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Mouri posts a round-the-clock watch outside your clubroom. You can't tell if they're keeping tabs on the attacker or on you."
+                        "feedback": "Mouri stations two guys outside your door in shifts. You're not totally sure whether they're watching the hallway or watching you."
                     }
                 ]
             },
@@ -15588,7 +15588,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Oboro wipes his eyes on a paper napkin and swears it's just the smell of sambal."
+                        "feedback": "\"Who put extra chili in this?!\" Oboro yells, wiping his face with a tissue. Nobody's buying it."
                     }
                 ]
             },
@@ -15662,7 +15662,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Nobody mentions polls, budgets, or Satsuki for two hours straight. Kii and Ai immediately start fighting over the last slice anyway."
+                        "feedback": "You ban election talk for the night. Five minutes later, Kii and Ai are wrestling over the last slice anyway."
                     }
                 ]
             }
@@ -15753,7 +15753,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "By lunch, half the freshmen are convinced you're paving paradise."
+                        "feedback": "By lunch, half the 1st-years think you're paving paradise."
                     }
                 ]
             },
@@ -16040,7 +16040,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You drag Asougi's night crew straight to the Election Committee doors. Nobody wants to look like Moheiji's hit squad on camera, so the audit gets postponed to after Election Day."
+                        "feedback": "You call Hidaka at 1AM and march their camera crew straight up to the Election Committee door. Turns out nobody wants to explain a midnight audit on tape, so they kick it to after Election Day."
                     }
                 ]
             },
@@ -16068,7 +16068,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Six cans of Frenzy MAX later, the Committee still flags Hazuki's loan. You barely reclassify it in time to stay on the ballot."
+                        "feedback": "Six cans of Frenzy MAX later, the Committee still circles Hazuki's 30,000 yen in red. You barely talk them into letting you refile it before 6AM."
                     },
                     {
                         "cond": "Q14A-3",
@@ -16089,7 +16089,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Even with a borrowed Veritas spreadsheet macro, the Committee still catches the Security cash spent on CRC snacks. You barely pass it off as clubroom overhead."
+                        "feedback": "Even with a spreadsheet macro you begged off Veritas, the Committee spots the Security cash that went to CRC snacks. You barely pass it off as shared room costs."
                     },
                     {
                         "cond": "Else",
@@ -16110,7 +16110,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "A borrowed Veritas macro later, you turn in an airtight sheet at 5:57AM. Everyone looks half-dead, but at least your name stays on the ballot."
+                        "feedback": "With a borrowed Veritas macro and a lot of bad coffee, you slide the final sheet under the door at 5:57AM. Everyone looks wrecked, but your name stays on the ballot."
                     }
                 ]
             }
@@ -16299,7 +16299,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Rattled at losing control of the call, she snaps out \"the old storehouse\" and hangs up. You untie Chisato, hop onto Kii and Ai's bicycles, and tear back to the Main Hall."
+                        "feedback": "\"You're stalling. Where is she?\" She loses her cool, snaps out \"the old storehouse,\" and slams the receiver down. You untie Chisato, pile onto Kii and Ai's bikes, and gun it back to the Main Hall."
                     },
                     {
                         "cond": "[Fail]",
@@ -16310,7 +16310,7 @@ const takafujiBank = {
                                 "val": "Z1"
                             }
                         ],
-                        "feedback": "She hangs up. By the time you find Chisato in the storehouse, the Main Hall doors have already shut."
+                        "feedback": "Click. Dead air. You check three buildings before finding Chisato in the storehouse, well after the Main Hall doors shut."
                     }
                 ]
             },
@@ -16338,7 +16338,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You let her vent about \"that scum\" until she slips and mentions the control room. You kick the latch open, grab Chisato, and jump onto the Monkeys' bikes with seconds left."
+                        "feedback": "You let her go off about \"that scum\" until she slips and mentions the control room. You kick the door latch open, grab Chisato, and hop onto the Monkeys' bikes with seconds left."
                     },
                     {
                         "cond": "[Fail]",
@@ -16349,7 +16349,7 @@ const takafujiBank = {
                                 "val": "Z1"
                             }
                         ],
-                        "feedback": "\"If it isn't Mr. Cheeky on the line...\" She never stops rambling. You find Chisato ten minutes too late for the podium."
+                        "feedback": "\"If it isn't Mr. Cheeky on the line...\" She doesn't stop talking for fifteen minutes. By the time you find Chisato, your slot is long gone."
                     }
                 ]
             },
@@ -16377,7 +16377,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "One mention of their involvement breaks her nerve, then she blurts out the room and runs. You grab Chisato and jump onto the back pegs of the Monkeys' bikes."
+                        "feedback": "\"Go on, tell Hidaka!\" Her voice cracks anyway as she blurts out the room and hangs up. You grab Chisato and jump onto the back pegs of the Monkeys' bikes."
                     },
                     {
                         "cond": "[Fail]",
@@ -16388,7 +16388,7 @@ const takafujiBank = {
                                 "val": "Z1"
                             }
                         ],
-                        "feedback": "\"What do I have to lose?\" she laughs, burning the clock before hanging up."
+                        "feedback": "\"What do I have to lose?\" she laughs, and just leaves the line open until the clock runs out."
                     }
                 ]
             }
@@ -16434,7 +16434,7 @@ const takafujiBank = {
                                 "val": "Z3"
                             }
                         ],
-                        "feedback": "Four General Affairs staffers crowd in and drown you out with polite cross-talk until the bell rings."
+                        "feedback": "Four GA guys crowd around you, all talking over you at once about \"lobby etiquette\" until the bell rings."
                     }
                 ]
             },
@@ -16462,7 +16462,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Chisato throws an entire box of flyers onto an officer's face. You duck past the mess and sprint backstage right as your name is called."
+                        "feedback": "Chisato chucks an entire box of flyers straight into the lead guy's face. You duck under his arm and sprint backstage right as they call your name."
                     },
                     {
                         "cond": "[Fail]",
@@ -16473,7 +16473,7 @@ const takafujiBank = {
                                 "val": "Z3"
                             }
                         ],
-                        "feedback": "They don't even look down at the flyers. Two staffers block the side door until the moderator closes the stage."
+                        "feedback": "The flyers hit the floor and nobody flinches. Two guys step in front of the side door until the moderator calls time."
                     }
                 ]
             },
@@ -16501,7 +16501,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You argue bylaws with the lackeys, then shoulder past them with seconds to spare."
+                        "feedback": "You argue with them for three minutes, then just shoulder past them with seconds left."
                     },
                     {
                         "cond": "[Fail]",
@@ -16512,7 +16512,7 @@ const takafujiBank = {
                                 "val": "Z3"
                             }
                         ],
-                        "feedback": "They bury you in paperwork checks until the timer runs out."
+                        "feedback": "\"Let's check Section 45, subsection B-13...\" They stall you with clipboards until the timer runs out."
                     }
                 ]
             }
@@ -16552,7 +16552,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "The blade grazes your sleeve as you knock her clear and kick the cutter as far as you can. Kii and Ai skid up on their bikes, and you tear back to the Main Hall."
+                        "feedback": "You lunge before she can react. The cutter catches your sleeve as you knock her back and kick it into the weeds. Kii and Ai skid up on their bikes right as you untie Chisato."
                     },
                     {
                         "cond": "[Fail]",
@@ -16563,7 +16563,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "She panics and slashes wildly, running her blade deep into Chisato's arm and yours before you tackle her. When the Monkeys skid up, the bikes head straight for the Medical Annex."
+                        "feedback": "She panics and swings wildly, deeply running through both Chisato's arm and yours before you get her to the ground. When the Monkeys pull up, you're heading to the Medical Annex, not the Main Hall."
                     }
                 ]
             },
@@ -16596,7 +16596,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You keep your hands low and let her rant until her grip loosens, then yank Chisato clear. Kii and Ai skid up right on cue."
+                        "feedback": "You keep your hands up and let her shout about Takos until her wrist drops an inch. You yank Chisato clear just as Kii and Ai skid up behind you."
                     },
                     {
                         "cond": "[Fail]",
@@ -16607,7 +16607,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "Your voice cracks as she shoves Chisato down, and the blade catches both of you before you wrench it free. There's no making the Main Hall now."
+                        "feedback": "Your voice cracks mid-sentence. She shoves Chisato down and the blade catches both of you before you wrench it out of her hand. Forget the Main Hall."
                     }
                 ]
             },
@@ -16640,7 +16640,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Mentioning the afternoon snack runs makes her hesitate for one second. Just enough time to wrestle the cutter loose and throw Chisato onto the back of Ai's bike."
+                        "feedback": "\"You used to give us extra curry bread after club!\" She freezes for one second, just long enough for you to knock the cutter away and haul Chisato onto Ai's bike."
                     },
                     {
                         "cond": "[Fail]",
@@ -16651,7 +16651,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "It only sets her off harder. She shoves Chisato and catches your forearm deep. Kii and Ai haul you straight to the Medical Annex."
+                        "feedback": "She yells louder, shoves Chisato aside, and slices deep into your forearm. Kii and Ai haul you straight to the Medical Annex."
                     }
                 ]
             }
@@ -16704,7 +16704,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You nod back at Moheiji's wave in the wings, thumb hooked under the top corner of his speech."
+                        "feedback": "Moheiji gives you a little two-finger salute from the wings. You nod back, folding the corner of his script between your fingers."
                     }
                 ]
             }
@@ -16739,7 +16739,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Still gasping for air, you tell the whole auditorium what just happened. Half the hall is on its feet shouting before you even step back from the mic."
+                        "feedback": "Still wheezing into the mic, you tell the whole room what just happened by the River Lock Gate. Half the hall is yelling before you even finish."
                     }
                 ]
             },
@@ -16767,7 +16767,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You leave your notes in your pocket and talk about Chisato, Mifuyu, the FinAid kids, and why this school is worth fighting for. Even the back rows put their phones away."
+                        "feedback": "You forget the notes and just talk about Chisato, Mifuyu, the FinAid kids, and the clubroom. Even the guys in the back stop checking their phones."
                     }
                 ]
             },
@@ -16805,7 +16805,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You straighten your crooked collar as best you can and lay out your reforms without letting your voice shake once. Satsuki actually nods from the front row."
+                        "feedback": "You catch your breath and go through your platform line by line. Satsuki gives you one small nod from the front row."
                     }
                 ]
             },
@@ -16833,7 +16833,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "The FinAid section is on its feet before you even finish the sentence."
+                        "feedback": "The FinAid rows start clapping before you're even done with the sentence."
                     }
                 ]
             }
@@ -16921,7 +16921,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You hold up Moheiji's papers and rip them straight down the middle. Asougi's camera catches Chisato in the front row realizing why you kept her in the dark as her tears turn to cheers that set off the entire Main Hall."
+                        "feedback": "You hold Moheiji's script as high as you can, then rip it clean. In the front row, Chisato's jaw drops, then she's on her feet yelling louder than the whole balcony."
                     },
                     {
                         "cond": "Q38E-2",
@@ -16952,7 +16952,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You hold up Moheiji's papers and rip them in half. In the wings, Moheiji stops clapping."
+                        "feedback": "You hold Moheiji's script up and rip it down the middle. Back in the wings, Moheiji stops clapping."
                     }
                 ]
             },
@@ -17023,7 +17023,7 @@ const takafujiEndings = {
     },
     "B2": {
         "title": "Line-Item Veto",
-        "html": "<h3>B2: Line-Item Veto</h3><p>Close enough to hurt, still second to Satsuki. The final tally freezes on the TV, and for a full minute the only sound in the CRC room is the mini-fridge rattling. Then somebody knocks. It's Ami from Satsuki's camp, already looking to cut a deal before tomorrow morning. The CRC budget line stays intact, and FinAid gets a real slot on the council agenda.</p><p>Mouri stops by the open doorway on his way out of the building. \"You didn't take the chair,\" he says, \"but you kept enough of the floor to make the transition messy.\" Chisato starts tossing leftover flyers in the recycling bin. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\"</p>"
+        "html": "<h3>B2: Line-Item Veto</h3><p>Close enough to hurt, still second to Satsuki. Nobody in the CRC room says anything for a full minute until somebody knocks. It's Ami from Satsuki's camp, already looking to cut a deal before tomorrow morning. The CRC budget line stays intact, and FinAid gets a real slot on the council agenda.</p><p>Mouri stops by the open doorway on his way out of the building. \"You didn't take the chair,\" he says, \"but you kept enough of the floor to make the transition messy.\" Chisato starts tossing leftover flyers in the recycling bin. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\"</p>"
     },
     "B3": {
         "title": "Split the Difference",
@@ -17031,7 +17031,7 @@ const takafujiEndings = {
     },
     "C1": {
         "title": "Twelve Thousand Yen",
-        "html": "<h3>C1: Twelve Thousand Yen</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>The yell from the CRC room rattles the windowpanes. Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse. \"We did that on twelve thousand yen!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks.</p><p>Later that evening, Mouri walks past your open office, pauses half a second to give you a single nod, and keeps going. Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front. Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"</p>"
+        "html": "<h3>C1: Twelve Thousand Yen</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>Oboro yells loud enough that someone in the hall bangs on the wall. Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse. \"We did that on twelve thousand yen!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks.</p><p>Later that evening, Mouri walks past your open office door, gives you one quick nod, and keeps walking. Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front. Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"</p>"
     },
     "C2": {
         "title": "Ninety-Eight Votes",
@@ -17043,7 +17043,7 @@ const takafujiEndings = {
     },
     "D1": {
         "title": "Shadow Minister",
-        "html": "<h3>D1: Shadow Minister</h3><p>\"Congratulations, President Oojima.\"<br> \"You're the first person to walk in here without knocking, Mouri.\"<br> \"Habit.<br> You got more mileage out of those files than I expected.<br> Just don't confuse a ballot count with a pardon.\"<br> \"What's in the folder?\"<br> \"Off-book accounts and back-channel contacts.<br> Read the red tabs first.\"</p><p>\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"</p>"
+        "html": "<h3>D1: Shadow Minister</h3><p>\"Congratulations, President Oojima.\"<br> \"You're the first person to walk in here without knocking, Mouri.\"<br> \"Habit.<br> You got more mileage out of those files than I expected.<br> Just don't think winning the vote makes us even.\"<br> \"What's in the folder?\"<br> \"Off-book accounts and back-channel contacts.<br> Read the red tabs first.\"</p><p>\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"</p>"
     },
     "D2": {
         "title": "Non-Disclosure",
@@ -17055,11 +17055,11 @@ const takafujiEndings = {
     },
     "E1": {
         "title": "Hostile Takeover",
-        "html": "<h3>E1: Hostile Takeover</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN SHOCKING UPSET</p><p>General Affairs HQ goes dead silent. In the Main Hall, confused applause slowly spreads across the rows. In the wings, Moheiji stands unusually still, his mask angled straight at you with none of his usual bob and weave. \"Well, now, look at you,\" he says, voice warm as porch light. \"A man throws a drowning kid a rope, next thing he knows the kid's driving the boat. Good for you, Oojima. Really.\" He claps your shoulder a little too hard and strolls off, chuckling once under his breath.</p><p>Back at the CRC room, most of the chairs are pushed neatly under the table. Non-chan quit when you made the deal, Reiji and Ariake walked away, and Chisato sits near the window with her coat already on. \"Congrats,\" she says, without getting up.</p>"
+        "html": "<h3>E1: Hostile Takeover</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN SHOCKING UPSET</p><p>General Affairs HQ goes dead silent. In the Main Hall, confused clapping slowly spreads across the rows. In the wings, Moheiji stands unusually still, his mask pointed straight at you with none of his usual cavalier attitude. \"Well, look at you,\" he says, still keeping his voice friendly. \"I throw you a lifeline, and next thing I know you're taking MY chair. Good for you, Oojima. Really.\" He pats your shoulder a little too hard and walks off, chuckling once under his breath.</p><p>Back at the CRC room, most of the chairs are pushed neatly under the table. Non-chan quit when you made the deal, Reiji and Ariake walked away, and Chisato sits near the window with her coat already on. \"Congrats,\" she says, without getting up.</p>"
     },
     "E2": {
         "title": "Frankenstein Gambit",
-        "html": "<h3>E2: Frankenstein Gambit</h3><p>In the General Affairs HQ, aides scramble over precinct sheets as Satsuki's victory banner flashes on the wall monitor. Moheiji stands by the board with his mask dead-level, the tally beneath his name sitting in third. \"Well, how about that,\" he says, voice dry as chalk. \"I drew up checkdowns, kid, and you went slinging hero balls, right past my own sideline.\"</p><p>Finishing second behind Satsuki still buys enough leverage to keep the CRC safe next term. Walking back down the hallway to the clubroom, though, nobody is waiting by the door. You flick the overhead switch on, and one of the fluorescent tubes starts buzzing.</p>"
+        "html": "<h3>E2: Frankenstein Gambit</h3><p>In the General Affairs HQ, aides scramble over precinct sheets as Satsuki's victory banner flashes on the wall monitor. Moheiji stands by the board with his mask dead-level, the tally beneath his name sitting in third. \"Well, how about that,\" he says, completely flat. \"I drew up checkdowns, kid, and you went slinging hero balls, right past my own sideline.\"</p><p>Finishing second behind Satsuki still buys enough leverage to keep the CRC safe next term. Walking back down the hallway to the clubroom, though, nobody is waiting by the door. You flick the overhead switch on, and one of the fluorescent tubes starts buzzing.</p>"
     },
     "E3": {
         "title": "Thanks, Kid",
@@ -17091,7 +17091,7 @@ const takafujiEndings = {
     },
     "PS": {
         "title": "First-Round Audit",
-        "html": "<h3>PS: First-Round Audit</h3><p>[BREAKING NEWS] SHINONOME SATSUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Nobody in the CRC room is even looking at your percentage anymore. Clearing 10% doesn't matter when the Runoff is dead before it starts. On television, the Asougi anchors keep mentioning 1994 as the split-screen shows the barren General Affairs gala. All the anti-establishment noise canceled itself out across a dozen micro-tickets, leaving Satsuki's coalition intact and every audit challenge dead on arrival.</p><p>Chisato drops her marker onto the table, leaving a wet streak across the rebuttal sheet. \"We didn't even get to debate her,\" she mutters. Nobody reaches for the binder. With a flat majority and no Runoff to trade in, Satsuki's Club Reform Plan doesn't need a compromise, just a signature in the morning.</p>"
+        "html": "<h3>PS: First-Round Audit</h3><p>[BREAKING NEWS] SHINONOME SATSUKI WINS OUTRIGHT PRIMARY MAJORITY</p><p>Nobody in the CRC room is even looking at your percentage anymore. Clearing 10% doesn't matter when the Runoff is already dead. On television, the Asougi anchors keep bringing up 1994 while the split-screen shows the empty General Affairs party. A dozen small protest tickets split the anti-Treasury vote to pieces, leaving Satsuki over 50% on the first ballot.</p><p>Chisato drops her marker onto the table, leaving a wet streak across the rebuttal sheet. \"We didn't even get to debate her,\" she mutters. Nobody reaches for the binder. With an outright majority and no Runoff left, Satsuki doesn't have to negotiate her Club Reform Plan with anyone.</p>"
     },
     "PX": {
         "title": "Missing Piece",
@@ -17107,7 +17107,7 @@ const takafujiEndings = {
     },
     "S2": {
         "title": "Probation Track",
-        "html": "<h3>S2: Probation Track</h3><p>The applause in the Main Hall reaches past Treasury's usual rows into the FinAid section. Over the first month, probation windows and targeted merit waivers replace blanket dissolutions on the blueprint. Even Yuuki stops by the Student Council hallway with a revised club charter, offering a crooked grin before heading downstairs. Ami files a transfer request back to Records rather than sit on a softer cabinet, and you sign it later that afternoon.</p><p>Later that evening, someone knocks once at your door. Hazuki steps inside holding a battered thermos of hot tea, her usual barbed tone absent for once. She sets two paper cups beside your ledger and opens the curtain. \"You're going to ruin your eyes reading in this light, Satsuki.\"</p>"
+        "html": "<h3>S2: Probation Track</h3><p>The applause in the Main Hall reaches past Treasury's usual rows into the FinAid section. Over the first month, probation windows and targeted merit waivers replace blanket dissolutions on the blueprint. Even Yuuki stops by the Student Council hallway with a revised club charter, offering a crooked grin before heading downstairs. Ami files a transfer request back to Records rather than sit on a softer cabinet, and you sign it later that afternoon.</p><p>Later that evening, someone knocks once at your door. Hazuki steps inside holding a battered thermos of hot tea, not even teasing you for once. She sets two paper cups beside your ledger and opens the curtain. \"You're going to ruin your eyes reading in this light, Satsuki.\"</p>"
     },
     "S3": {
         "title": "Queen of Hearts",
@@ -17115,11 +17115,11 @@ const takafujiEndings = {
     },
     "SM": {
         "title": "Deficit Spending",
-        "html": "<h3>SM: Deficit Spending</h3><p>The crimson banner locks onto the monitor at Treasury HQ. Across the quad, music and loud cheers from General Affairs nearly drown out Asougi's commentary. The shift starts by Monday. Moheiji signs off on loosely budgeted grants for the clubs that backed him, hands out maintenance contracts on handshakes, and shoves the Club Reform Plan into a bottom drawer.</p><p>From the Treasury window, you watch him wave to passing students and joke with reporters as if the debt ceiling doesn't exist. Beside you, Ami adjusts her glasses, already listing General Affairs' uncosted promises on a yellow pad. You straighten your cufflinks and uncap your red pen. \"Start with the maintenance bids,\" you tell her. \"By November he'll be nineteen percent over.\"</p>"
+        "html": "<h3>SM: Deficit Spending</h3><p>The crimson banner locks onto the monitor at Treasury HQ. Across the quad, music and loud cheers from General Affairs nearly drown out Asougi's commentary. The shift starts by Monday. Moheiji signs off on bloated grants for the clubs that backed him, hands out maintenance contracts to his friends, and buries the Club Reform Plan in a drawer.</p><p>From the Treasury window, you watch him wave to passing students and joke with reporters without a care for the budget. Beside you, Ami adjusts her glasses, already listing General Affairs' uncosted promises on a yellow pad. You straighten your cufflinks and uncap your red pen. \"Start with the maintenance bids,\" you tell her. \"By November he'll be nineteen percent over.\"</p>"
     },
     "SX": {
         "title": "Voluntary Audit",
-        "html": "<h3>SX: Voluntary Audit</h3><p>[BREAKING NEWS] SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING LEAK</p><p>The camera shutters in the Annex Hall fire in stunned silence as you step back from the mic. You took responsibility for Ami's fabricated blackmail leak, issued a brief apology to the student body, and withdrew. Outside, the hallways buzz as pollsters scramble to model a two-way Runoff between Moheiji and Yuuki. Asougi's evening editorial, clearly braced for a meltdown, ends up praising the composure of the exit.</p><p>Back in your dorm room at dusk, you drape your Treasury blazer over a chair as the kettle shuts off. Your phone lights up on the desk: one message from Yuuki asking if you're alright, and another from Hazuki. \"Dinner tonight? My treat.\" You pour the tea, leave it on the counter, and reach for your coat.</p>"
+        "html": "<h3>SX: Voluntary Audit</h3><p>[BREAKING NEWS] SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING LEAK</p><p>Nobody in the Annex Hall says a word as you step back from the mic, just camera shutters going off. You took responsibility for Ami's fabricated blackmail leak, issued a brief apology to the student body, and withdrew. Outside, the hallways buzz as pollsters scramble to model a two-way Runoff between Moheiji and Yuuki. Asougi's evening column, clearly expecting a meltdown, ends up sounding weirdly respectful about how you handled it.</p><p>Back in your dorm room at dusk, you drape your Treasury blazer over a chair as the kettle shuts off. Your phone lights up on the desk: one message from Yuuki asking if you're alright, and another from Hazuki. \"Dinner tonight? My treat.\" You pour the tea, leave it on the counter, and reach for your coat.</p>"
     },
     "SY": {
         "title": "Margin of Error",
@@ -17135,11 +17135,11 @@ const takafujiEndings = {
     },
     "Z1": {
         "title": "11:15",
-        "html": "<h3>Z1: 11:15</h3><p>The heavy doors at the back of the Main Hall swing open with a dull echo. You and Chisato stumble your way in, chests heaving from a dead sprint across campus. You straighten your uniform and grip your crumpled speech notes. The hall is nearly empty, spotlights off. Stagehands coil mic cables around their arms. The digital clock above the stage reads 11:15. You missed the bell by under ten minutes.</p><p>The moderator steps down from the platform with his hands tucked in his pockets. He doesn't ask where you were or why Chisato is still catching her breath beside you. Under the bylaws, only the clock counts. \"Candidate Oojima,\" he says. \"Under Clause 14-B of the Election Bylaws, failing to report to the podium before the closing bell counts as a formal forfeiture of your Final Presidential Address.\"</p><p>Your crumpled notes slip out of your hand. Satsuki and Moheiji have already wrapped up, and the press won't need five minutes to spin this as a rookie no-show. Chisato sinks onto an empty chair and buries her face in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two need the lights left on.</p>"
+        "html": "<h3>Z1: 11:15</h3><p>You push open the back doors of the Main Hall, both of you wheezing from sprinting across campus. You straighten your uniform and grip your crumpled speech notes. The hall is nearly empty, spotlights off. A couple of stagehands are already packing up the mics. The digital clock above the stage reads 11:15. You missed the bell by under ten minutes.</p><p>The moderator steps down from the platform with his hands in his pockets. He doesn't ask where you were or why Chisato is still catching her breath beside you. \"Candidate Oojima. Under Clause 14-B of the Election Bylaws, failing to report to the podium before the closing bell counts as a formal forfeiture of your Final Presidential Address.\"</p><p>Your crumpled notes slip out of your hand. Satsuki and Moheiji have already wrapped up, and the press won't need five minutes to spin this as a rookie no-show. Chisato sinks onto an empty chair and buries her face in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two need the lights left on.</p>"
     },
     "Z2": {
         "title": "Kenkou Hoken",
-        "html": "<h3>Z2: Kenkou Hoken</h3><p>The steady beep of a heart monitor wakes you up under the fluorescent lights of the Medical Annex. A dull throb runs down your arm from the box-cutter at the River Lock Gate. Your torn uniform shirt sits folded on a chair in the corner. Chisato is sitting beside the bed with fresh gauze wrapped around a scrape on her arm, eyes red. The moment you blink awake, her shoulders drop and she grabs your uninjured hand.</p><p>[BREAKING NEWS] INDEPENDENT CANDIDATE OOJIMA FORFEITS RUNOFF DUE TO MEDICAL EMERGENCY</p><p>On the wall opposite the bed, a muted TV scrolls the Asougi ticker as the moderator gives a brief closing remark before cutting to commercial. Kii and Ai's bicycle sprint ended outside the clinic doors instead of the Main Hall. \"I'm sorry...\" Chisato whispers, voice shaking. \"You went through all of that for me... and we lost the whole campaign.\" You squeeze her hand back. Behind the curtain, a nurse rattles a steel tray and calls your name for the next check.</p>"
+        "html": "<h3>Z2: Kenkou Hoken</h3><p>You wake up to the beep of a monitor under the Medical Annex lights. A dull throb runs down your arm from the box-cutter at the River Lock Gate. Your torn uniform shirt sits folded on a chair in the corner. Chisato is sitting beside the bed with fresh gauze wrapped around a scrape on her arm, eyes red. The moment you blink awake, her shoulders drop and she grabs your uninjured hand.</p><p>[BREAKING NEWS] INDEPENDENT CANDIDATE OOJIMA FORFEITS RUNOFF DUE TO MEDICAL EMERGENCY</p><p>On the wall opposite the bed, a muted TV scrolls the Asougi ticker as the moderator gives a brief closing remark before cutting to commercial. Kii and Ai's bicycle sprint ended outside the clinic doors instead of the Main Hall. \"I'm sorry...\" Chisato whispers, voice shaking. \"You went through all of that for me... and we lost the whole campaign.\" You squeeze her hand back. Behind the curtain, a nurse rattles a steel tray and calls your name for the next check.</p>"
     },
     "Z3": {
         "title": "Clause 38-C",
@@ -17157,7 +17157,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "yuta",
         "handle": "@yuta_meijo",
-        "text": "Meijo Line packed like sardines again",
+        "text": "stuck at horita for 15 mins already. gonna be late to homeroom again",
         "avatar": "",
         "replies": [
             {
@@ -17165,14 +17165,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "mio",
                 "handle": "@mio_4f",
-                "text": "another \"personal injury accident\" on the line?"
+                "text": "signal check or the usual?"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "yuta",
                 "handle": "@yuta_meijo",
-                "text": "apparently. they say its in horita"
+                "text": "conductor just said \"personal injury\" so yeah the usual"
             }
         ]
     },
@@ -17183,7 +17183,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Following Oosawa Yuina's resignation and probation, Security confirms it will not field an official candidate for #Takafuji2010",
+        "text": "Security confirms it will not field a candidate for #Takafuji2010 following Oosawa Yuina's resignation and probation",
         "avatar": "",
         "replies": [
             {
@@ -17191,42 +17191,35 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "\"official\" huh"
+                "text": "notice they didn't say mouri's sitting it out"
             },
             {
                 "depth": 2,
                 "delay": 0,
                 "author": "Veritas",
                 "handle": "@veritas_0x00",
-                "text": "give him a week and we'll have makumo youri running"
+                "text": "betting 500 yen makumo youri files by friday"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "haruka",
                 "handle": "@haruka_1c",
-                "text": "what did she do i just got here"
-            },
-            {
-                "depth": 3,
-                "delay": 1,
-                "author": "taka",
-                "handle": "@taka_208",
-                "text": "long story, dont ask"
+                "text": "wait who is oosawa? did i miss something"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "kazu",
                 "handle": "@kazu_3b",
-                "text": "Just probation? This school is so unserious"
+                "text": "probation lol. alright then"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Moheiji Fanclub",
                 "handle": "@moheiji_fanclub",
-                "text": "Wide open lane for GA this year!! Go Moheiji!!"
+                "text": "GA's year!! Let's go Moheiji!!"
             }
         ]
     },
@@ -17237,7 +17230,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Dokkei256",
         "handle": "@dokkei256",
-        "text": "Preliminary #Takafuji2010 model: Satsuki +4.4, Moheiji close 2nd",
+        "text": "Early #Takafuji2010 tracking: Shinonome Satsuki +4.4 over Tatsumi Moheiji",
         "avatar": "",
         "replies": [
             {
@@ -17245,21 +17238,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "ren",
                 "handle": "@ren_sleepy",
-                "text": "election already? feels like summer ended yesterday"
+                "text": "wait its election season already?"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "shohei",
                 "handle": "@shohei_track",
-                "text": "+4.4 already? wrap it up"
+                "text": "pack it up, treasury wins again"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "Asahara Tomoki",
                 "handle": "@asahara_256",
-                "text": "Undecideds stand at 19%, concentrated in 1st-Years and AHW. +4.4 is within baseline variance"
+                "text": "19% undecided, mostly 1st-Years and AHW. Margin of error is wider than the lead"
             },
             {
                 "depth": 2,
@@ -17280,14 +17273,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "Big Three have no idea how pissed AHW is right now"
+                "text": "nobody in main hall ever sets foot in AHW and it shows"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "Dokkei256",
                 "handle": "@dokkei256",
-                "text": "AHW is 359 of 6,000 ballots (5.98%)"
+                "text": "AHW accounts for 359 of 6,000 eligible ballots (5.98%)"
             }
         ]
     },
@@ -17298,7 +17291,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ01-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Shinonome Satsuki calls on \"courageous conservatives\" to rise up as she announces an early Presidential run #Takafuji2010",
+        "text": "Shinonome Satsuki declares early for President, urging \"courageous conservatives\" to step forward #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -17306,21 +17299,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Satsuki Defense Force",
                 "handle": "@satsuki_defense",
-                "text": "Out in front, let's go!"
+                "text": "First out the gate!"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "Moheiji Fanclub",
                 "handle": "@moheiji_fanclub",
-                "text": "\"courageous conservatives\" lol. thanks for the easy picking though!"
+                "text": "\"courageous conservatives\" lmao ok"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "haruka",
                 "handle": "@haruka_1c",
-                "text": "isn't the election in october? why are the posters up already"
+                "text": "why are there already posters on the shoe lockers its barely september"
             }
         ]
     },
@@ -17331,7 +17324,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "naoki",
         "handle": "@naoki_kpk",
-        "text": "Takos is out of Kopiko AGAIN. Pretty sure GA buys out the truck just to mess with me",
+        "text": "walked into takos at 8:05 and the kopiko shelf was completely empty. why do i even bother",
         "avatar": "",
         "replies": [
             {
@@ -17339,35 +17332,35 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "taka",
                 "handle": "@taka_208",
-                "text": "get there before 7 then"
+                "text": "gotta beat the 7:30 rush man"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "fajar",
                 "handle": "@fajar_gjc",
-                "text": "just buy a 6-pack in Little Jakarta on the way home, half the price"
+                "text": "just grab a pack in little jkt after school, way cheaper anyway"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "naoki",
                 "handle": "@naoki_kpk",
-                "text": "doesn't help when I'm dying before 4th period"
+                "text": "cool let me just time travel to 4th period"
             },
             {
                 "depth": 3,
                 "delay": 3,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "saw two GA guys hauling three crates of it up to Moheiji's office at 7:45 lol"
+                "text": "pretty sure i saw two GA guys carrying boxes of it up the stairs earlier"
             },
             {
                 "depth": 4,
                 "delay": 4,
                 "author": "naoki",
                 "handle": "@naoki_kpk",
-                "text": "I KNEW IT. IMPEACHMENT!!"
+                "text": "moheiji is on my list now"
             }
         ]
     },
@@ -17378,7 +17371,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ02-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Shinonome Satsuki calls for Acting President Mouri to step down immediately over the Oosawa Scandal #Takafuji2010",
+        "text": "In hallway interview, Shinonome Satsuki says Acting President Mouri should resign over the Oosawa Scandal #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -17386,28 +17379,28 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "she actually said that?!"
+                "text": "wait she actually said that??"
             },
             {
                 "depth": 2,
                 "delay": 0,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "yeah my friend saw the whole thing"
+                "text": "my buddy in 2-C heard her from the doorway"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "kazu",
                 "handle": "@kazu_3b",
-                "text": "she's not wrong"
+                "text": "honestly good"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "jun",
                 "handle": "@jun_kitchen",
-                "text": "watch Security suddenly \"audit\" them tomorrow"
+                "text": "security guys in the hallway looked mad as hell after 2nd period"
             }
         ]
     },
@@ -17426,21 +17419,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "naoki",
                 "handle": "@naoki_kpk",
-                "text": "WHERE. IS. THE. KOPIKO."
+                "text": "restock the kopiko pls"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "Takos Campus Store",
                 "handle": "@takos_official",
-                "text": "Unfortunately out of stock due to high demand"
+                "text": "Apologies, currently out of stock due to high demand."
             },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "aya",
                 "handle": "@aya_pan",
-                "text": "¥190 for melonpan is robbery, it was ¥160 last month"
+                "text": "¥190 for melonpan?? it was ¥160 like two weeks ago"
             },
             {
                 "depth": 2,
@@ -17458,7 +17451,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Veritas",
         "handle": "@veritas_0x00",
-        "text": "whoever is torrenting halo cap your upload pls thx",
+        "text": "whoever is seeding halo on dorm wifi cap your upload",
         "avatar": "",
         "replies": [
             {
@@ -17466,21 +17459,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "is THAT why pages take 40 seconds to load"
+                "text": "oh so thats why youtube wont load"
             },
             {
                 "depth": 1,
                 "delay": 3,
                 "author": "Veritas",
                 "handle": "@veritas_0x00",
-                "text": "@class2b_kenji i can see your mac address. 10 minutes before i throttle your port to dial-up"
+                "text": "@class2b_kenji i have your mac address. 10 mins before i cut your port"
             },
             {
                 "depth": 2,
                 "delay": 3,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "ITS AT 94 GIVE ME FIVE MINUTES"
+                "text": "ITS AT 94 CHILL"
             }
         ]
     },
@@ -17491,7 +17484,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Ariake Mieru",
         "handle": "@ariake_doujin",
-        "text": "Just finished K-On and I am NOT okay. Do not talk to me tomorrow unless you brought tissues",
+        "text": "just finished k-on ep 24 and im actually crying at my desk",
         "avatar": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ariake.webp",
         "replies": [
             {
@@ -17499,14 +17492,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "yui",
                 "handle": "@yui_piano",
-                "text": "azusa crying wrecked me. cant even look at a guitar case right now"
+                "text": "tenshi ni fureta yo ruined my whole week"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "Bringing emergency Oojima Rolls to the Doujin room at lunch!! Hang in there!!"
+                "text": "bringing leftover rolls to the doujin room at lunch!!"
             }
         ]
     },
@@ -17517,7 +17510,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ05-3 and !SQ06-2",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Shinonome Satsuki puts FinAid Grant Conversion on her manifesto cover, drawing immediate backlash #Takafuji2010",
+        "text": "Treasury manifesto puts FinAid Grant Conversion on page one, drawing immediate pushback from scholarship students #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -17525,28 +17518,28 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "jun",
                 "handle": "@jun_kitchen",
-                "text": "wow shes not even hiding it"
+                "text": "right on the cover huh"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "Satsuki Defense Force",
                 "handle": "@satsuki_defense",
-                "text": "Budgets don't balance themselves. Someone has to say it"
+                "text": "the deficit's been growing for three years, what else is she supposed to do"
             },
             {
                 "depth": 3,
                 "delay": 2,
                 "author": "kota",
                 "handle": "@kota_brass",
-                "text": "easy to say when your parents have a fancy shop"
+                "text": "idk maybe cut the track team's new mats first"
             },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "haruka",
                 "handle": "@haruka_1c",
-                "text": "what about the meal tickets??"
+                "text": "does this affect meal tickets too or just tuition"
             }
         ]
     },
@@ -17557,7 +17550,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Second-year Ooshima Yuuki of the Culinary Research Club files Primary paperwork to oppose Satsuki's Club Reform Plan. Yes, the snack club #Takafuji2010",
+        "text": "Culinary Research Club's Ooshima Yuuki files Primary papers to oppose Satsuki's Club Reform Plan #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -17565,14 +17558,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "who?"
+                "text": "who"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "taka",
                 "handle": "@taka_208",
-                "text": "i think it's the guy who smells like vanilla?"
+                "text": "isnt that the guy who bakes stuff in the annex"
             },
             {
                 "depth": 1,
@@ -17586,28 +17579,28 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "shohei",
                 "handle": "@shohei_track",
-                "text": "Not even hitting 1% I'm sure"
+                "text": "dude's not even getting 1%"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "Ariake Mieru",
                 "handle": "@ariake_doujin",
-                "text": "saving this for later"
+                "text": "screenshotting this"
             },
             {
                 "depth": 3,
                 "delay": 2,
                 "author": "shohei",
                 "handle": "@shohei_track",
-                "text": "I'll eat a chalk eraser if he does"
+                "text": "ok if he gets 1% ill eat a chalk eraser"
             },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "aya",
                 "handle": "@aya_pan",
-                "text": "free cake at the primary booth? im listening"
+                "text": "wait is he handing out free cake or not"
             }
         ]
     },
@@ -17618,7 +17611,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "shota",
         "handle": "@shota_2a",
-        "text": "Can the Ginji-cho arcade stop playing Heavy Rotation every five minutes",
+        "text": "if the ginji-cho arcade plays heavy rotation one more time im leaving",
         "avatar": "",
         "replies": [
             {
@@ -17644,7 +17637,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "!SQ06-2",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Head Treasurer Shinonome Satsuki formally launches her presidential bid, promising strict ROI audits and dissolution for underperforming clubs #Takafuji2010",
+        "text": "Shinonome Satsuki officially enters the race, pledging club ROI audits and disbandment for inactive groups #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -17652,49 +17645,49 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "who does she think we are? sagawa couriers??"
+                "text": "ROI?? we're a high school club not nikkei"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "mai",
                 "handle": "@mai_art",
-                "text": "we share 4 easels and a sink what roi does she want from us"
+                "text": "we have four easels and a broken sink what does she want from us"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "shohei",
                 "handle": "@shohei_track",
-                "text": "Good. Half those clubs just eat snacks on Council yen"
+                "text": "finally. half those rooms are just nap lounges"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "EXCUSE YOU?? Those Oojima Rolls are campus culture!"
+                "text": "HEY!! our rolls are campus heritage!!"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "sora",
                 "handle": "@sora_102",
-                "text": "funny how nobody ever audits the Track Team"
+                "text": "easy to say when track never gets audited"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "haruka",
                 "handle": "@haruka_1c",
-                "text": "is badminton safe?? pls tell me badminton is safe"
+                "text": "wait is badminton safe? someone tell me badminton is safe"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "kota",
                 "handle": "@kota_brass",
-                "text": "you're probably fine. pray for the origami club though"
+                "text": "badminton has like 30 people youre fine"
             }
         ]
     },
@@ -17713,7 +17706,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Veritas",
                 "handle": "@veritas_0x00",
-                "text": "dont click that unless you want your keitai billing 900 yen a month for horoscopes"
+                "text": "dont click that unless you want 900 yen a month in horoscope charges"
             },
             {
                 "depth": 2,
@@ -17731,29 +17724,15 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "KitsuNews",
         "handle": "@kitsunews_tk",
-        "text": "Is the Ice Queen paving paradise to put up a parking lot? Read our 12-page exposé, and try KitsuFocus Exam Drops! #Takafuji2010",
+        "text": "Is the Ice Queen paving paradise to put up a parking lot? Read our 12-page special, and pick up KitsuFocus Exam Drops! #Takafuji2010",
         "avatar": "",
         "replies": [
-            {
-                "depth": 1,
-                "delay": 0,
-                "author": "Treasury Intern",
-                "handle": "@treasury_desk",
-                "text": "High school students aren't allowed to drive to campus. What parking lot?"
-            },
-            {
-                "depth": 2,
-                "delay": 0,
-                "author": "Kirsche Verstahl",
-                "handle": "@kirsche_kn",
-                "text": "A parking lot for Treasury's bureaucracy, natürlich!"
-            },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "renji",
                 "handle": "@renji_chem",
-                "text": "do not eat this. the third ingredient on the label is literally \"good stuff\""
+                "text": "do not eat those drops. the third ingredient literally says \"good stuff\""
             },
             {
                 "depth": 2,
@@ -17771,7 +17750,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "Route = A",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima campaign unveils \"Contract with Takafuji,\" unusually slick for a snack club. Rumors of Security backing grow #Takafuji2010",
+        "text": "Oojima campaign releases 196-page \"Contract with Takafuji,\" fueling rumors of Security backing #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -17779,21 +17758,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Satsuki Defense Force",
                 "handle": "@satsuki_defense",
-                "text": "Didn't even take two weeks"
+                "text": "yeah sure, the snack club wrote 196 pages overnight"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "dont care who made it as long as my clubroom stays open"
-            },
-            {
-                "depth": 2,
-                "delay": 2,
-                "author": "kazu",
-                "handle": "@kazu_3b",
-                "text": "yeah well some of us remember what Security's \"help\" costs"
+                "text": "whoever printed it, if it keeps our room open i dont care"
             }
         ]
     },
@@ -17804,7 +17776,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ09B-1",
         "author": "riku",
         "handle": "@riku_304",
-        "text": "why is the snack guy making me sign blood oaths? creepy",
+        "text": "why did the snack guy ask me to sign a pledge card in the hallway lol",
         "avatar": "",
         "replies": [
             {
@@ -17812,21 +17784,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "taka",
                 "handle": "@taka_208",
-                "text": "if i sign it do i get a stamp card or something"
+                "text": "do you get free cake if you sign it or what"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "IT'S NOT A BLOOD OATH!! Come get a free roll at our booth!!"
+                "text": "IT'S NOT A PLEDGE CARD IT'S A PETITION!! Come get a free roll at our booth!!"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "shota",
                 "handle": "@shota_2a",
-                "text": "bribery with cake works on me tbh"
+                "text": "ok free cake works on me"
             }
         ]
     },
@@ -17837,7 +17809,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ09C-1",
         "author": "shota",
         "handle": "@shota_2a",
-        "text": "Someone dragged a thingamajig with a sketchy battery to the field. Smells like ozone",
+        "text": "someone wheeled a sketchy wooden box with car batteries onto the field. smells like ozone",
         "avatar": "",
         "replies": [
             {
@@ -17845,14 +17817,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "renji",
                 "handle": "@renji_chem",
-                "text": "if you smell ozone from a battery pack, step back before it catches fire"
+                "text": "if a battery smells like ozone pls walk away from it"
             },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "gotta be Non-chan-senpai's wiring. nobody else solders like that"
+                "text": "thats 100% Non-chan-senpai's wiring"
             }
         ]
     },
@@ -17871,14 +17843,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "haruka",
                 "handle": "@haruka_1c",
-                "text": "are they dating or is this a campaign thing??"
+                "text": "wait are they dating or is this a campaign thing"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "jokes aside the anchovy ones actually rule"
+                "text": "ngl the anchovy ones are actually good"
             }
         ]
     },
@@ -17889,7 +17861,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Shiohama Hidaka",
         "handle": "@hidaka_asougi",
-        "text": "Why does Moheiji always wear that mask? Asking for a feature piece #Takafuji2010",
+        "text": "Why does Moheiji always wear that mask? #Takafuji2010",
         "avatar": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hidaka.webp",
         "replies": [
             {
@@ -17897,7 +17869,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "i heard he lost a bet in middle school and just rolled with it"
+                "text": "heard he lost a bet in middle school and just kept it on"
             },
             {
                 "depth": 1,
@@ -17918,7 +17890,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "mio",
                 "handle": "@mio_4f",
-                "text": "i dunno but it works. who doesn't know that guy?"
+                "text": "idk why he wears it but everyone knows who he is so it works"
             }
         ]
     },
@@ -17948,7 +17920,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ08-3",
         "author": "Shiohama Hidaka",
         "handle": "@hidaka_asougi",
-        "text": "\"Ice Queen Walks Out on Simple Question.\" Asked about campus perception, Shinonome Satsuki cut the interview short #Takafuji2010",
+        "text": "Asked about her \"Ice Queen\" reputation, Shinonome Satsuki cut our hallway interview short #Takafuji2010",
         "avatar": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hidaka.webp",
         "replies": [
             {
@@ -17956,28 +17928,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Satsuki Defense Force",
                 "handle": "@satsuki_defense",
-                "text": "Ask a budget question next time"
+                "text": "maybe ask about the budget instead"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "Shiohama Hidaka",
                 "handle": "@hidaka_asougi",
-                "text": "\"Are you approachable\" is a basic question when you want 3,000 votes"
+                "text": "Asking if voters find you approachable is normal coverage"
             },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "shota",
                 "handle": "@shota_2a",
-                "text": "walked past and somehow made the photo"
-            },
-            {
-                "depth": 2,
-                "delay": 3,
-                "author": "taka",
-                "handle": "@taka_208",
-                "text": "frame it"
+                "text": "wait im in the background holding melonpan"
             }
         ]
     },
@@ -17988,7 +17953,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "sora",
         "handle": "@sora_102",
-        "text": "Track Team knocked my tray over in the canteen again",
+        "text": "track guys knocked my lunch tray over in the canteen again",
         "avatar": "",
         "replies": [
             {
@@ -17996,14 +17961,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "shohei",
                 "handle": "@shohei_track",
-                "text": "watch where you're walking next time"
+                "text": "look where youre going next time"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "swing by the CRC room after 4th if you're still hungry! we always have extra rolls"
+                "text": "stop by the CRC room after 4th if youre still hungry!"
             }
         ]
     },
@@ -18014,7 +17979,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Primary Day tomorrow with over 100 registered candidates. Satsuki and Moheiji remain heavy favorites; all eyes on whether an Independent can crack 10% #Takafuji2010",
+        "text": "Primary Day tomorrow: Over 100 registered names on the ballot, with Satsuki and Moheiji favored to make the Runoff #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18022,7 +17987,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Dokkei256",
                 "handle": "@dokkei256",
-                "text": "96 of those are single-issue festival booth permits. Only 4-5 tickets are actually campaigning"
+                "text": "96 of those are festival booth permits. Only 4-5 tickets are actively campaigning"
             },
             {
                 "depth": 2,
@@ -18036,14 +18001,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "taka",
                 "handle": "@taka_208",
-                "text": "nah the move 1st period to 12PM guy"
+                "text": "nah the move 1st period to noon guy"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Moheiji Fanclub",
                 "handle": "@moheiji_fanclub",
-                "text": "Free yakisoba by the gym steps, come say hi to Big M!!"
+                "text": "Free yakisoba by the gym steps tomorrow, stop by!!"
             }
         ]
     },
@@ -18054,7 +18019,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "!YQ13BCD-3 and (Route != A or YQ13A-3)",
         "author": "Saga Reiji",
         "handle": "@reiji_gk",
-        "text": "If Treasury guts hobby clubs over \"ROI\" then half of AHW is dead by winter. GK is #WithYuuki, at least he knows what a clubroom is for #Takafuji2010",
+        "text": "Treasury's ROI audit would wipe out half of AHW by winter. GK is #WithYuuki #Takafuji2010",
         "avatar": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Reiji.webp",
         "replies": [
             {
@@ -18069,7 +18034,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "masaru",
                 "handle": "@masaru_kendo",
-                "text": "some of those tiny clubs just use their room to nap and play monhan tho"
+                "text": "half those rooms really are just people playing monhan though"
             }
         ]
     },
@@ -18080,7 +18045,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ09-1",
         "author": "Kenji 2-B",
         "handle": "@class2b_kenji",
-        "text": "DID ANYONE SEE SATSUKI'S NEW PAMPHLET COVER?!",
+        "text": "WHO DESIGNED SATSUKI'S PANPHLET COVER LMAO",
         "avatar": "",
         "replies": [
             {
@@ -18088,35 +18053,28 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "guys in my dorm are grabbing it like a gravure insert"
+                "text": "guys in my dorm are taking two copies each"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Ariake Mieru",
                 "handle": "@ariake_doujin",
-                "text": "their design team accidentally made the hottest doujin for C79"
+                "text": "treasury accidentally dropped the best cover of C79"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "please don't draw fanart of a campaign manifesto"
-            },
-            {
-                "depth": 3,
-                "delay": 3,
-                "author": "Ariake Mieru",
-                "handle": "@ariake_doujin",
-                "text": "too late"
+                "text": "please do not draw fanart of a manifesto"
             },
             {
                 "depth": 1,
-                "delay": 2,
+                "delay": 4,
                 "author": "Himika",
                 "handle": "@himika2293",
-                "text": "Trading mint-condition Satsuki pamphlet (uncreased), 3000 yen OBO"
+                "text": "trading uncreased satsuki pamphlet, 5000 yen OBO"
             }
         ]
     },
@@ -18138,7 +18096,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ14BCD-3",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Unconfirmed leak alleges personal loan to the Oojima campaign from faculty advisor Shinonome Hazuki #Takafuji2010",
+        "text": "Leak alleges faculty advisor Shinonome Hazuki gave a personal loan to the Oojima campaign #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18146,14 +18104,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Satsuki Defense Force",
                 "handle": "@satsuki_defense",
-                "text": "SATSUKI'S OWN SISTER is bankrolling her opponent?!"
+                "text": "wait satsuki's own sister is funding him??"
             },
             {
                 "depth": 2,
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "New Year's at the Shinonome house is gonna be rough"
+                "text": "awkward thanksgiving... wait we dont have thanksgiving. awkward new years"
             }
         ]
     },
@@ -18164,7 +18122,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "yuta",
         "handle": "@yuta_meijo",
-        "text": "Someone tried to run Minecraft Alpha on the lab PC and the table melted. Not the PC, the table",
+        "text": "someone tried running minecraft alpha on the lab pc and the desk literally melted",
         "avatar": "",
         "replies": [
             {
@@ -18172,7 +18130,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 4,
                 "author": "renji",
                 "handle": "@renji_chem",
-                "text": "explains why 2F smelled like burning plastic during 3rd period"
+                "text": "oh THATS why 2F smelled like burnt plastic during 3rd"
             }
         ]
     },
@@ -18183,7 +18141,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "reijiJoined or YQ13A-3",
         "author": "Ariake Mieru",
         "handle": "@ariake_doujin",
-        "text": "Primary booths are up! Come to the CRC booth for Oojima Rolls! #Takafuji2010 #WithYuuki",
+        "text": "Primary booths are open! Grab Oojima Rolls at the CRC table! #Takafuji2010 #WithYuuki",
         "avatar": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ariake.webp",
         "replies": [
             {
@@ -18191,21 +18149,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "Fresh batch out of the oven right now!! First fifty get free Yaoi Sticks!!"
+                "text": "Fresh batch out right now!! First fifty get Yaoi Sticks!!"
             },
             {
                 "depth": 2,
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "free WHAT sticks?!"
+                "text": "free WHAT"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "shota",
                 "handle": "@shota_2a",
-                "text": "line's halfway to Main Hall. if they run out before 3rd im voting Moheiji out of spite"
+                "text": "line's halfway to main hall. if they run out before 3rd im voting moheiji"
             },
             {
                 "depth": 2,
@@ -18230,7 +18188,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ15-3",
         "author": "Shiohama Hidaka",
         "handle": "@hidaka_asougi",
-        "text": "Independent Oojima Yuuki ditched his notes mid-queue and winged his entire Main Hall address #Takafuji2010",
+        "text": "Independent Oojima Yuuki ditched his notes mid-queue and winged his entire Primary speech #Takafuji2010",
         "avatar": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hidaka.webp",
         "replies": [
             {
@@ -18238,14 +18196,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "beats listening to 40 booth-stunt candidates read off index cards"
+                "text": "better than listening to 40 guys read off index cards"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "ren",
                 "handle": "@ren_sleepy",
-                "text": "hey the legalize sleeping in 1st period guy had a really good PowerPoint"
+                "text": "hey the legalize napping in 1st period guy had a solid powerpoint"
             }
         ]
     },
@@ -18289,7 +18247,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima Yuuki clears the 10% Primary threshold, first Independent since 2003. The Big Three won't have the Runoff to themselves #Takafuji2010",
+        "text": "Oojima Yuuki clears the 10% Primary cutoff, the first Independent since 2003 #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18297,21 +18255,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Ariake Mieru",
                 "handle": "@ariake_doujin",
-                "text": "@shohei_track REMEMBER WHEN YOU SAID HE WOULDN'T CLEAR 1%?!"
+                "text": "@shohei_track REMEMBER THAT CHALK ERASER BET?!"
             },
             {
                 "depth": 2,
                 "delay": 0,
                 "author": "Monkeys",
                 "handle": "@monkeys_crc",
-                "text": "CHALK ERASER TIME @shohei_track!!"
+                "text": "ERASER TIME @shohei_track!!"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "WE DID IT!! FREE OOJIMA ROLLS!!"
+                "text": "WE MADE IT!! FREE ROLLS TOMORROW!!"
             },
             {
                 "depth": 1,
@@ -18325,7 +18283,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "haruka",
                 "handle": "@haruka_1c",
-                "text": "i voted for him cuz the cake was good, did i just make history??"
+                "text": "wait i only voted for him because the roll was good"
             }
         ]
     },
@@ -18336,7 +18294,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ19A-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima Yuuki publicly backs Security's handling of the Shirakawa Ayame affair, reading Mouri's talking points verbatim #Takafuji2010",
+        "text": "Oojima Yuuki backs Security's handling of the Shirakawa Ayame disqualification, echoing Mouri's statement #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18344,14 +18302,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "hana",
                 "handle": "@hana_ahw",
-                "text": "why is he sounding like mouris press sec"
+                "text": "why does he sound like his press secretary now"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "Ayame was trying to split our vote anyway, not gonna lose sleep over it"
+                "text": "Ayame was splitting our vote anyway, whatever"
             }
         ]
     },
@@ -18362,7 +18320,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "With Independent Oojima Yuuki out, the Runoff narrows to Shinonome Satsuki vs. Tatsumi Moheiji #Takafuji2010",
+        "text": "With Oojima Yuuki eliminated, the Runoff comes down to Shinonome Satsuki vs. Tatsumi Moheiji #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18370,14 +18328,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "great. back to picking between trash and garbage"
+                "text": "cool, back to picking between trash and garbage"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "hana",
                 "handle": "@hana_ahw",
-                "text": "might just skip voting honestly"
+                "text": "probably just staying home tbh"
             }
         ]
     },
@@ -18403,14 +18361,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "why would you say that in public"
+                "text": "man you did not have to admit that"
             },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "yui",
                 "handle": "@yui_piano",
-                "text": "lemme know if anyone sees a blue music folder near Cultural Annex"
+                "text": "if anyone finds a blue music folder near the annex pls lmk"
             }
         ]
     },
@@ -18429,14 +18387,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "keiko",
                 "handle": "@keiko_takos",
-                "text": "because Takos pays campus rent and stays open during 10-min breaks?"
+                "text": "because takos pays campus rent and stays open during 10-min breaks"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "jun",
                 "handle": "@jun_kitchen",
-                "text": "plain onigiri went up 30 yen from last month. 200 yen for plain rice is insane"
+                "text": "plain onigiri went up 30 yen since last month though, 200 yen for rice is wild"
             }
         ]
     },
@@ -18455,7 +18413,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "who approved this slogan lol"
+                "text": "who let him print that lmao"
             },
             {
                 "depth": 2,
@@ -18500,14 +18458,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Ariake Mieru",
                 "handle": "@ariake_doujin",
-                "text": "YES!! even my grandma and I agree on something for once"
+                "text": "YES!! even my grandma likes it"
             },
             {
                 "depth": 1,
                 "delay": 3,
                 "author": "yui",
                 "handle": "@yui_piano",
-                "text": "mom made me watch it at breakfast every day, actually really good"
+                "text": "my mom puts it on at breakfast every day, actually pretty good"
             }
         ]
     },
@@ -18551,7 +18509,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima's pledge to repeal the 80% Rule sparks pushback from Takos loyalists #Takafuji2010",
+        "text": "Oojima's push to drop the 80% Rule draws pushback from Takos regulars #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18559,28 +18517,28 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "keiko",
                 "handle": "@keiko_takos",
-                "text": "Keep the 80% Rule. Don't kill businesses for applause"
+                "text": "leave the 80% rule alone, takos is the only reason we have lunch between classes"
             },
             {
                 "depth": 2,
                 "delay": 0,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "open bidding isn't killing anyone, it's making a monopoly compete"
+                "text": "open bidding isn't shutting them down, it just lets clubs buy cheaper supplies"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "aya",
                 "handle": "@aya_pan",
-                "text": "wait if takos closes tho? where do we buy lunch bread"
+                "text": "wait what if takos closes tho? where do we buy lunch bread"
             },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "masaru",
                 "handle": "@masaru_kendo",
-                "text": "we don't buy shinai at Takos anyway, let clubs shop wherever"
+                "text": "kendo doesn't buy shinai at takos anyway"
             }
         ]
     },
@@ -18610,7 +18568,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ30-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima's Town Hall pitch to expand the HR Department draws backlash as critics warn of \"draconian speech police\" #Takafuji2010",
+        "text": "Oojima's Town Hall proposal to expand the HR Department draws backlash over \"speech police\" concerns #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18618,7 +18576,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "expanding HR? nobody wants hall monitors policing canteen talk"
+                "text": "expanding HR? yeah no thanks"
             }
         ]
     },
@@ -18629,7 +18587,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ15-3",
         "author": "Dokkei256",
         "handle": "@dokkei256",
-        "text": "Town Hall pivot: Shinonome Satsuki signals openness to merit waivers and income-contingent caps on Grant Conversion #Takafuji2010",
+        "text": "Town Hall note: Shinonome Satsuki signals openness to merit waivers and income-contingent caps on Grant Conversion #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18637,21 +18595,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "mio",
                 "handle": "@mio_4f",
-                "text": "that's huge no?"
+                "text": "wait that's actually huge no?"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "kazu",
                 "handle": "@kazu_3b",
-                "text": "better than flat loans I spose"
-            },
-            {
-                "depth": 1,
-                "delay": 0,
-                "author": "riku",
-                "handle": "@riku_304",
-                "text": "think I heard something snapping backstage when she said that"
+                "text": "better than flat loans i guess"
             }
         ]
     },
@@ -18662,7 +18613,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "Route = E",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Following Oojima Yuuki's split with his club, Tatsumi Moheiji has been spotted leaving the CRC room after closed-door talks #Takafuji2010",
+        "text": "After Oojima Yuuki's split with the CRC, Tatsumi Moheiji was spotted leaving the clubroom following closed-door talks #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18677,21 +18628,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "You've gotta be kidding me"
+                "text": "are you serious right now"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "hana",
                 "handle": "@hana_ahw",
-                "text": "stayed up till 2am stapling flyers for this guy. sick to my stomach"
+                "text": "i stayed up till 2am stapling flyers for this guy"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Moheiji Fanclub",
                 "handle": "@moheiji_fanclub",
-                "text": "Big tent coalition!! Welcome aboard Oojima!!"
+                "text": "Welcome aboard Oojima!!"
             }
         ]
     },
@@ -18702,7 +18653,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ31A-[12",
         "author": "] Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Leaked records show GA lieutenants offering stipends and inflated club budgets to poach Oojima's volunteers #Takafuji2010",
+        "text": "Leaked records show GA lieutenants offering stipends and extra club funds to poach Oojima volunteers #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18710,7 +18661,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 3,
                 "author": "Komori",
                 "handle": "@sumika_komori",
-                "text": "Oh THAT'S why two GA guys showed up at our door yesterday"
+                "text": "oh THATS why two GA guys showed up at our room yesterday"
             }
         ]
     },
@@ -18721,7 +18672,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "naoki",
         "handle": "@naoki_kpk",
-        "text": "Stop shoving flyers at me and let me buy bread",
+        "text": "stop shoving flyers in my face and let me buy bread",
         "avatar": "",
         "replies": [
             {
@@ -18729,14 +18680,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "yuta",
                 "handle": "@yuta_meijo",
-                "text": "got handed four leaflets today, two from moheiji"
+                "text": "got handed four leaflets just walking from the gate"
             },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "ren",
                 "handle": "@ren_sleepy",
-                "text": "giant headphones + stare at the ground, works 60% of the time every time"
+                "text": "big headphones + stare at the floor, works 60% of the time every time"
             }
         ]
     },
@@ -18747,7 +18698,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ32-[12",
         "author": "and Route != E] kazu",
         "handle": "@kazu_3b",
-        "text": "Oojima's camp got our buddy kicked off the Metro plaza today. Thought he was supposed to be different",
+        "text": "oojima's people got our guy kicked off the metro plaza today. cool",
         "avatar": "",
         "replies": [
             {
@@ -18755,14 +18706,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "SORRY!! We didn't know Treasury would dock his pay!!"
+                "text": "SORRY!! we didn't know treasury would dock his pay!!"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "sora",
                 "handle": "@sora_102",
-                "text": "maybe ask why next time"
+                "text": "maybe ask next time"
             }
         ]
     },
@@ -18781,7 +18732,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "haruka",
                 "handle": "@haruka_1c",
-                "text": "got World History too? lost mine on the Meijo Line"
+                "text": "got world history too? left mine on the meijo line"
             },
             {
                 "depth": 2,
@@ -18795,7 +18746,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "Ariake Mieru",
                 "handle": "@ariake_doujin",
-                "text": "check out booth E-14 if you make it!"
+                "text": "stop by booth E-14 if you make it!"
             }
         ]
     },
@@ -18825,7 +18776,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Head Treasurer Shinonome Satsuki publicly acknowledges a personal relationship with rival candidate Oojima Yuuki during live Main Hall debate #Takafuji2010",
+        "text": "Shinonome Satsuki confirms personal relationship with rival candidate Oojima Yuuki during live Main Hall debate #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18840,21 +18791,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "ren",
                 "handle": "@ren_sleepy",
-                "text": "the ONE debate i skip to nap and THIS happens?!"
+                "text": "the ONE debate i skip to nap"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "Satsuki Defense Force",
                 "handle": "@satsuki_defense",
-                "text": "Who she dates is nobody's business. Read the manifesto"
+                "text": "who she dates doesn't change the budget. read the manifesto"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Asahara Tomoki",
                 "handle": "@asahara_256",
-                "text": "Updating turnout model to account for... romance? Unclear how to weight this"
+                "text": "Unclear how to weight... a date? Leaving the turnout model as-is"
             },
             {
                 "depth": 1,
@@ -18868,7 +18819,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 2,
                 "author": "haruka",
                 "handle": "@haruka_1c",
-                "text": "if she wins does she still ban the club or is that awkward at dinner"
+                "text": "wait if she wins does she still disband his club"
             }
         ]
     },
@@ -18905,7 +18856,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ35-4",
         "author": "Shiohama Hidaka",
         "handle": "@hidaka_asougi",
-        "text": "Instead of sending surrogates, Oojima Yuuki walked straight into the spin room himself #Takafuji2010",
+        "text": "Oojima Yuuki skipped surrogates and walked straight into the Annex Hall spin room himself #Takafuji2010",
         "avatar": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hidaka.webp",
         "replies": [
             {
@@ -18913,14 +18864,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "no handlers?"
+                "text": "no handlers at all?"
             },
             {
                 "depth": 1,
                 "delay": 2,
                 "author": "shota",
                 "handle": "@shota_2a",
-                "text": "half the surrogates just repeat the same three lines anyway, might as well talk himself"
+                "text": "honestly better than watching surrogates anyway"
             }
         ]
     },
@@ -18931,7 +18882,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "AmiDismissed",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Following leaked backstage audio, Shinonome Satsuki dismisses Chief Advisor Tomoshita Ami #Takafuji2010",
+        "text": "Shinonome Satsuki dismisses Chief Advisor Tomoshita Ami following leaked backstage audio #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18939,21 +18890,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Treasury Intern",
                 "handle": "@treasury_desk",
-                "text": "Half the office is staring at the wall in silence. Not paid enough for this"
+                "text": "nobody in the office has spoken since 3rd period. someone get me out of here"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "taka",
                 "handle": "@taka_208",
-                "text": "aren't you unpaid"
-            },
-            {
-                "depth": 3,
-                "delay": 3,
-                "author": "Treasury Intern",
-                "handle": "@treasury_desk",
-                "text": "Exactly."
+                "text": "wait are you guys even getting club credit for this"
             }
         ]
     },
@@ -18964,7 +18908,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ18-1-A-3-1-2",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Ex-Treasury aide caught fabricating blackmail smear as Shinonome Satsuki and Oojima Yuuki hold joint press conference #Takafuji2010",
+        "text": "Joint press conference: Satsuki and Oojima debunk blackmail claim as ex-Treasury aide fabrication #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -18979,14 +18923,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Shiohama Hidaka",
                 "handle": "@hidaka_asougi",
-                "text": "How many times do we have to rewrite the front page??"
+                "text": "third front-page rewrite today. my wrists hurt"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "Moheiji Fanclub",
                 "handle": "@moheiji_fanclub",
-                "text": "Why are they getting brownie points for their own staff melting down?!"
+                "text": "so her own staff blows up and somehow she gets good press for it??"
             }
         ]
     },
@@ -18997,7 +18941,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "riku",
         "handle": "@riku_304",
-        "text": "Did anyone else hear a huge bang near AHW last night? Security taped off the corridor before breakfast",
+        "text": "did anyone else hear a huge bang near AHW last night? whole hallway's taped off now",
         "avatar": "",
         "replies": [
             {
@@ -19012,7 +18956,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Veritas",
                 "handle": "@veritas_0x00",
-                "text": "smelled like black powder in the stairwell"
+                "text": "smelled like smoke in the stairwell"
             },
             {
                 "depth": 2,
@@ -19044,7 +18988,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Dokkei256",
         "handle": "@dokkei256",
-        "text": "Final Runoff model: Satsuki +2.1 with MoE ±2.8%, Library turnout crucial #Takafuji2010",
+        "text": "Final Runoff projection: Satsuki +2.1 (MoE ±2.8%). Library and 1st-Year turnout decisive #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -19052,14 +18996,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "shota",
                 "handle": "@shota_2a",
-                "text": "isnt that just saying \"i have no idea\""
+                "text": "so basically a coin flip"
             },
             {
                 "depth": 2,
                 "delay": 2,
                 "author": "Asahara Tomoki",
                 "handle": "@asahara_256",
-                "text": "Correct. Please vote"
+                "text": "Statistically, yes"
             }
         ]
     },
@@ -19070,7 +19014,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ36ABCD-2",
         "author": "riku",
         "handle": "@riku_304",
-        "text": "THE DEBATE CLUB ENDORSED OOJIMA?!",
+        "text": "wait the debate club endorsed oojima??",
         "avatar": "",
         "replies": [
             {
@@ -19078,14 +19022,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "Satsuki Defense Force",
                 "handle": "@satsuki_defense",
-                "text": "How did the snack club pull that off?!"
+                "text": "how did the snack club get debate"
             },
             {
                 "depth": 2,
                 "delay": 1,
                 "author": "Kenji 2-B",
                 "handle": "@class2b_kenji",
-                "text": "apparently he survived them arguing about Inception"
+                "text": "heard he sat through them arguing about inception for an hour"
             }
         ]
     },
@@ -19096,7 +19040,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ20-3 and !YuukiOut",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Shinonome Satsuki clears afternoon schedule to visit the damaged CRC clubroom following bombing #Takafuji2010",
+        "text": "Shinonome Satsuki cancels afternoon briefing to visit the damaged CRC clubroom #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -19111,7 +19055,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "mai",
                 "handle": "@mai_art",
-                "text": "okay she gets one point for that"
+                "text": "ok fair, ill give her that one"
             }
         ]
     },
@@ -19122,7 +19066,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ20-3 and YuukiOut",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Shinonome Satsuki clears afternoon schedule to visit the damaged CRC clubroom following bombing #Takafuji2010",
+        "text": "Shinonome Satsuki cancels afternoon briefing to visit the damaged CRC clubroom #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -19137,7 +19081,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "mai",
                 "handle": "@mai_art",
-                "text": "okay she gets one point for that"
+                "text": "ok fair, ill give her that one"
             }
         ]
     },
@@ -19148,7 +19092,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Election Day tomorrow. Six thousand students, nineteen precincts, one Student Council President #Takafuji2010",
+        "text": "Polls open tomorrow morning for #Takafuji2010. 19 precincts across campus, voting closes at 6PM sharp",
         "avatar": "",
         "replies": [
             {
@@ -19156,35 +19100,35 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "naoki",
                 "handle": "@naoki_kpk",
-                "text": "finally no more flyers at the turnstiles"
+                "text": "thank god, no more people blocking the metro stairs"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "Whatever happens tomorrow, please don't dissolve our club!!"
+                "text": "please vote tomorrow i really like having a clubroom!!"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "ren",
                 "handle": "@ren_sleepy",
-                "text": "what time do polls close again"
+                "text": "wait do we need our student ID or just the slip"
             },
             {
                 "depth": 2,
                 "delay": 0,
                 "author": "Dokkei256",
                 "handle": "@dokkei256",
-                "text": "6PM sharp. If you're in line by 6 you can still vote"
+                "text": "Both. If you're in line by 6PM they have to let you vote"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "taka",
                 "handle": "@taka_208",
-                "text": "whoever wins fix the 2nd-year vending machine"
+                "text": "whoever wins please fix the 2nd-year vending machine"
             }
         ]
     },
@@ -19195,7 +19139,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "!YQ37BCD-Alt-4",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "High-gloss flyers flooded hallways overnight alleging Oojima's 80% Rule repeal is a vendetta against Takos by Chisato's father #Takafuji2010",
+        "text": "Overnight flyers hit dorm hallways alleging Oojima's 80% Rule repeal is a personal grudge against Takos #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -19203,21 +19147,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "aya",
                 "handle": "@aya_pan",
-                "text": "wait is that true?"
+                "text": "wait is that actually true?"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "someone slid one of those under my dorm door while I was brushing my teeth"
+                "text": "woke up to one jammed under my door"
             },
             {
                 "depth": 1,
                 "delay": 1,
                 "author": "keiko",
                 "handle": "@keiko_takos",
-                "text": "don't care who printed it, hands off Takos"
+                "text": "dont care who printed it, leave takos alone"
             }
         ]
     },
@@ -19228,7 +19172,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ21-3",
         "author": "keiko",
         "handle": "@keiko_takos",
-        "text": "Treasury just opened an audit on Takos FORTY-EIGHT HOURS before Election Day?!",
+        "text": "treasury really opened a takos audit TWO DAYS before election day??",
         "avatar": "",
         "replies": [
             {
@@ -19236,21 +19180,21 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "aya",
                 "handle": "@aya_pan",
-                "text": "what is she thinking?????"
+                "text": "what is she doing???"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "naoki",
                 "handle": "@naoki_kpk",
-                "text": "if this delays the Kopiko restock im done"
+                "text": "if this messes up the kopiko delivery im voting moheiji"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "riku",
                 "handle": "@riku_304",
-                "text": "even the Treasury fans in my class are groaning"
+                "text": "even the treasury kids in my homeroom looked confused"
             }
         ]
     },
@@ -19261,7 +19205,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ38ABCD-3",
         "author": "Shiohama Hidaka",
         "handle": "@hidaka_asougi",
-        "text": "Oojima dragged our night crew straight to the Election Committee doors to expose General Affairs' snap audit #Takafuji2010",
+        "text": "Oojima called our night desk at 1AM and brought cameras straight to the Election Committee doors over GA's snap audit #Takafuji2010",
         "avatar": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hidaka.webp",
         "replies": [
             {
@@ -19269,14 +19213,14 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 0,
                 "author": "ren",
                 "handle": "@ren_sleepy",
-                "text": "supposed to be studying for chem but now this"
+                "text": "supposed to be studying for chem and now this"
             },
             {
                 "depth": 1,
                 "delay": 0,
                 "author": "shota",
                 "handle": "@shota_2a",
-                "text": "why are you awake at 1am? does Asougi ever sleep"
+                "text": "why is asougi awake at 1am anyway"
             }
         ]
     }
@@ -27232,13 +27176,13 @@ function formatYuukiEndingHtml(code, overall_results) {
         } else if (code === "E2") {
             if (winMoheiji) {
                 html = html.replace(
-                    "In the General Affairs HQ, aides scramble over precinct sheets as Satsuki's victory banner flashes on the wall monitor. Moheiji stands by the board with his mask dead-level, the tally beneath his name sitting in third. \"Well, how about that,\" he says, voice dry as chalk. \"I drew up checkdowns, kid, and you went slinging hero balls, right past my own sideline.\"",
-                    "General Affairs HQ erupts as Moheiji's crimson banner locks onto the wall monitor, Satsuki's tally sitting stunned in third. Moheiji lingers by the precinct board, tapping the second-place line beside your name with a dry chuckle. \"Well, how about that,\" he says, voice easy as ever. \"I drew up checkdowns, kid, and you went slinging hero balls, almost ran right past my own sideline. Good thing I still own the stadium.\""
+                    "In the General Affairs HQ, aides scramble over precinct sheets as Satsuki's victory banner flashes on the wall monitor. Moheiji stands by the board with his mask dead-level, the tally beneath his name sitting in third. \"Well, how about that,\" he says, completely flat. \"I drew up checkdowns, kid, and you went slinging hero balls, right past my own sideline.\"",
+                    "General Affairs HQ erupts as Moheiji's crimson banner hits the wall monitor, Satsuki sitting stunned in third. Moheiji taps the second-place line beside your name with a dry chuckle. \"Well, how about that,\" he says. \"I drew up checkdowns, kid, and you went slinging hero balls, almost ran right past my own sideline. Good thing I still own the stadium.\""
                 );
 
                 html = html.replace(
                     "Finishing second behind Satsuki still buys enough leverage to keep the CRC safe next term.",
-                    "Finishing second behind Moheiji keeps the CRC off the chopping block, mostly because he can't afford to make a martyr out of his runner-up."
+                    "Finishing second behind Moheiji keeps the CRC safe next term, mostly because he doesn't want to pick a fight with his runner-up on day one."
                 );
             } else {
                 html = html.replace("as Satsuki's victory banner flashes on the wall monitor.",                                     "as "                       + wName + "'s victory banner flashes on the wall monitor.");
@@ -27285,8 +27229,8 @@ function formatYuukiEndingHtml(code, overall_results) {
     }
 
     if (code === "D1" && !sawDReveal) html = html.replace(
-        "You got more mileage out of those files than I expected.<br> Just don't confuse a ballot count with a pardon.",
-        "You noticed the shadow behind your campaign and chose not to pull the thread.<br> Smart. Most people don't want to see what runs this school until they're sitting in that chair."
+        "You got more mileage out of those files than I expected.<br> Just don't think winning the vote makes us even.",
+        "You knew Security was hovering around your campaign and decided not to poke at it.<br> Smart. Most people don't want to know how this school actually runs until they're sitting in that chair."
     );
 
     if (code === "D2" && !sawDReveal) html = html.replace(
@@ -27317,7 +27261,7 @@ function formatYuukiEndingHtml(code, overall_results) {
             );
         } else html = html.replace(
             "Mouri never had to touch you in public. His office just choked your permits until your ground game died out.",
-            "Playing along with Mouri's bargain got you intel on General Affairs, though keeping secrets from your own club drained the room dry."
+            "Going along with Mouri got you dirt on General Affairs, though keeping secrets from your own club wrecked the mood in HQ."
         );
     }
 
@@ -27326,8 +27270,8 @@ function formatYuukiEndingHtml(code, overall_results) {
 
     if (code === "E1" && F["Q37E-3"]) {
         html = html.replace(
-            "\"A man throws a drowning kid a rope, next thing he knows the kid's driving the boat. Good for you, Oojima. Really.\"",
-            "\"A man strips your clubroom, pulls your permits, and locks the doors, next thing he knows the kid's driving the boat. Good for you, Oojima. Really.\""
+            "\"I throw you a lifeline, and next thing I know you're taking MY chair. Good for you, Oojima. Really.\"",
+            "\"I gut your clubroom, pull your permits, and lock the doors, and next thing I know you're taking MY chair. Good for you, Oojima. Really.\""
         );
 
         if (!chisatoLeft) html = html.replace(
@@ -27411,7 +27355,7 @@ function formatYuukiEndingHtml(code, overall_results) {
                 ["\"Was it worth it?\" she asks, without looking up. You open your mouth, then hear the janitor's cart rattling down the hall.", "Out in the corridor, the janitor's cart rattles past the door."]
             ],
             Z1: [
-                ["You and Chisato stumble your way in, chests heaving from a dead sprint across campus.", "You stumble your way in, chest heaving from a dead sprint across campus after getting Chisato to safety."],
+                ["You push open the back doors of the Main Hall, both of you wheezing from sprinting across campus.", "You push open the back doors of the Main Hall, wheezing from sprinting across campus after getting Chisato to safety."],
                 ["He doesn't ask where you were or why Chisato is still catching her breath beside you.", "He doesn't ask where you were or why you're still catching your breath."],
                 ["Chisato sinks onto an empty chair and buries her face in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two need the lights left on.", "You sink onto an empty chair. Up on stage, a stagehand unplugs the last mic and asks if you need the lights left on."]
             ],
@@ -27806,8 +27750,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) promptText = promptText.replace(
-        "Your team wheels out Non-chan's soapbox—now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
-        "Your team wheels out Non-chan's soapbox—now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
+        "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
+        "Your team wheels out Non-chan's soapbox (now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
     );
 
     if (qid === "Q32" && takafujiState.Route === "E") promptText = promptText.replace(
@@ -27862,7 +27806,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"]) promptText = promptText.replace(
         "Thanks to the Election Committee delaying your slot for ten agonizing minutes, you made it back in time with seconds to spare, drawing shocked gasps from the Main Hall audience. You're still catching your breath and your clothes have seen better days,",
-        "After slipping past General Affairs' lobby stall with seconds to spare, you walk out onto the stage just before the moderator can close the program. You're still catching your breath as the whole auditorium turns to you,"
+        "After getting past General Affairs' lobby stall with seconds left, you make it onto the stage right before the moderator calls forfeiture. You're still catching your breath as the whole hall turns to look,"
     );
 
     if (qid === "Q40E" && F["Q37E-3"]) promptText = promptText.replace(
@@ -27934,10 +27878,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) previewOut.feedback = "You take Michiru out for lunch in town. Away from campus, she relaxes a little and actually mutters \"Thanks\" over apple pie.";
+        if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) previewOut.feedback = "You drag Michiru to a family restaurant in town. She stares at the menu for five minutes, orders apple pie, and mumbles \"Thanks.\"";
 
         if (qid === "Q32" && takafujiState.Route === "E") {
-            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,", "You get the prime spot,");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Oboro gets the corner,", "You get the corner,");
             if (ch.index === 4) previewOut.feedback = "You pack up and haul the table down the walkway yourself. [Sometime later] \"Ami, is this our speaker?\"";
         }
 
@@ -27980,7 +27924,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q37BCD-Alt" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
             "Chisato squeezes your arm when you hand out the fact sheets.",
-            "Even from across the quad, Chisato gives you a quiet nod when she sees the fact sheets."
+            "From across the quad, Chisato spots the fact sheets and gives you one small nod."
         );
 
         if (qid === "Q38ABCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
@@ -28204,7 +28148,7 @@ cyoAdventure = function (a) {
     const mouriDropped = applyEffects(outcome.effects);
 
     if (mouriDropped) {
-        const dropNote      = "That's the last straw for Mouri. Security pulls its backing and freezes your extra funding, leaving you on your own.";
+        const dropNote      = "Mouri's had enough. Security pulls its people and cuts off your extra funds, leaving you on your own.";
         outcome.feedback    = (outcome.feedback || "").trim() ? (outcome.feedback.trim() + " " + dropNote) : dropNote;
     }
 

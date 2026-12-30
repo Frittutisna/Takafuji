@@ -371,13 +371,13 @@ function formatYuukiEndingHtml(code, overall_results) {
         } else if (code === "E2") {
             if (winMoheiji) {
                 html = html.replace(
-                    "In the General Affairs HQ, aides scramble over precinct sheets as Satsuki's victory banner flashes on the wall monitor. Moheiji stands by the board with his mask dead-level, the tally beneath his name sitting in third. \"Well, how about that,\" he says, voice dry as chalk. \"I drew up checkdowns, kid, and you went slinging hero balls, right past my own sideline.\"",
-                    "General Affairs HQ erupts as Moheiji's crimson banner locks onto the wall monitor, Satsuki's tally sitting stunned in third. Moheiji lingers by the precinct board, tapping the second-place line beside your name with a dry chuckle. \"Well, how about that,\" he says, voice easy as ever. \"I drew up checkdowns, kid, and you went slinging hero balls, almost ran right past my own sideline. Good thing I still own the stadium.\""
+                    "In the General Affairs HQ, aides scramble over precinct sheets as Satsuki's victory banner flashes on the wall monitor. Moheiji stands by the board with his mask dead-level, the tally beneath his name sitting in third. \"Well, how about that,\" he says, completely flat. \"I drew up checkdowns, kid, and you went slinging hero balls, right past my own sideline.\"",
+                    "General Affairs HQ erupts as Moheiji's crimson banner hits the wall monitor, Satsuki sitting stunned in third. Moheiji taps the second-place line beside your name with a dry chuckle. \"Well, how about that,\" he says. \"I drew up checkdowns, kid, and you went slinging hero balls, almost ran right past my own sideline. Good thing I still own the stadium.\""
                 );
 
                 html = html.replace(
                     "Finishing second behind Satsuki still buys enough leverage to keep the CRC safe next term.",
-                    "Finishing second behind Moheiji keeps the CRC off the chopping block, mostly because he can't afford to make a martyr out of his runner-up."
+                    "Finishing second behind Moheiji keeps the CRC safe next term, mostly because he doesn't want to pick a fight with his runner-up on day one."
                 );
             } else {
                 html = html.replace("as Satsuki's victory banner flashes on the wall monitor.",                                     "as "                       + wName + "'s victory banner flashes on the wall monitor.");
@@ -424,8 +424,8 @@ function formatYuukiEndingHtml(code, overall_results) {
     }
 
     if (code === "D1" && !sawDReveal) html = html.replace(
-        "You got more mileage out of those files than I expected.<br> Just don't confuse a ballot count with a pardon.",
-        "You noticed the shadow behind your campaign and chose not to pull the thread.<br> Smart. Most people don't want to see what runs this school until they're sitting in that chair."
+        "You got more mileage out of those files than I expected.<br> Just don't think winning the vote makes us even.",
+        "You knew Security was hovering around your campaign and decided not to poke at it.<br> Smart. Most people don't want to know how this school actually runs until they're sitting in that chair."
     );
 
     if (code === "D2" && !sawDReveal) html = html.replace(
@@ -456,7 +456,7 @@ function formatYuukiEndingHtml(code, overall_results) {
             );
         } else html = html.replace(
             "Mouri never had to touch you in public. His office just choked your permits until your ground game died out.",
-            "Playing along with Mouri's bargain got you intel on General Affairs, though keeping secrets from your own club drained the room dry."
+            "Going along with Mouri got you dirt on General Affairs, though keeping secrets from your own club wrecked the mood in HQ."
         );
     }
 
@@ -465,8 +465,8 @@ function formatYuukiEndingHtml(code, overall_results) {
 
     if (code === "E1" && F["Q37E-3"]) {
         html = html.replace(
-            "\"A man throws a drowning kid a rope, next thing he knows the kid's driving the boat. Good for you, Oojima. Really.\"",
-            "\"A man strips your clubroom, pulls your permits, and locks the doors, next thing he knows the kid's driving the boat. Good for you, Oojima. Really.\""
+            "\"I throw you a lifeline, and next thing I know you're taking MY chair. Good for you, Oojima. Really.\"",
+            "\"I gut your clubroom, pull your permits, and lock the doors, and next thing I know you're taking MY chair. Good for you, Oojima. Really.\""
         );
 
         if (!chisatoLeft) html = html.replace(
@@ -550,7 +550,7 @@ function formatYuukiEndingHtml(code, overall_results) {
                 ["\"Was it worth it?\" she asks, without looking up. You open your mouth, then hear the janitor's cart rattling down the hall.", "Out in the corridor, the janitor's cart rattles past the door."]
             ],
             Z1: [
-                ["You and Chisato stumble your way in, chests heaving from a dead sprint across campus.", "You stumble your way in, chest heaving from a dead sprint across campus after getting Chisato to safety."],
+                ["You push open the back doors of the Main Hall, both of you wheezing from sprinting across campus.", "You push open the back doors of the Main Hall, wheezing from sprinting across campus after getting Chisato to safety."],
                 ["He doesn't ask where you were or why Chisato is still catching her breath beside you.", "He doesn't ask where you were or why you're still catching your breath."],
                 ["Chisato sinks onto an empty chair and buries her face in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two need the lights left on.", "You sink onto an empty chair. Up on stage, a stagehand unplugs the last mic and asks if you need the lights left on."]
             ],
@@ -945,8 +945,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) promptText = promptText.replace(
-        "Your team wheels out Non-chan's soapbox—now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
-        "Your team wheels out Non-chan's soapbox—now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
+        "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
+        "Your team wheels out Non-chan's soapbox (now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
     );
 
     if (qid === "Q32" && takafujiState.Route === "E") promptText = promptText.replace(
@@ -1001,7 +1001,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"]) promptText = promptText.replace(
         "Thanks to the Election Committee delaying your slot for ten agonizing minutes, you made it back in time with seconds to spare, drawing shocked gasps from the Main Hall audience. You're still catching your breath and your clothes have seen better days,",
-        "After slipping past General Affairs' lobby stall with seconds to spare, you walk out onto the stage just before the moderator can close the program. You're still catching your breath as the whole auditorium turns to you,"
+        "After getting past General Affairs' lobby stall with seconds left, you make it onto the stage right before the moderator calls forfeiture. You're still catching your breath as the whole hall turns to look,"
     );
 
     if (qid === "Q40E" && F["Q37E-3"]) promptText = promptText.replace(
@@ -1073,10 +1073,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) previewOut.feedback = "You take Michiru out for lunch in town. Away from campus, she relaxes a little and actually mutters \"Thanks\" over apple pie.";
+        if (qid === "Q33A" && !(takafujiState.seenQids && takafujiState.seenQids["Q10A"]) && ch.index === 2) previewOut.feedback = "You drag Michiru to a family restaurant in town. She stares at the menu for five minutes, orders apple pie, and mumbles \"Thanks.\"";
 
         if (qid === "Q32" && takafujiState.Route === "E") {
-            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Your clubmates are glad to get the spot,", "You get the prime spot,");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Oboro gets the corner,", "You get the corner,");
             if (ch.index === 4) previewOut.feedback = "You pack up and haul the table down the walkway yourself. [Sometime later] \"Ami, is this our speaker?\"";
         }
 
@@ -1119,7 +1119,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q37BCD-Alt" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
             "Chisato squeezes your arm when you hand out the fact sheets.",
-            "Even from across the quad, Chisato gives you a quiet nod when she sees the fact sheets."
+            "From across the quad, Chisato spots the fact sheets and gives you one small nod."
         );
 
         if (qid === "Q38ABCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
@@ -1343,7 +1343,7 @@ cyoAdventure = function (a) {
     const mouriDropped = applyEffects(outcome.effects);
 
     if (mouriDropped) {
-        const dropNote      = "That's the last straw for Mouri. Security pulls its backing and freezes your extra funding, leaving you on your own.";
+        const dropNote      = "Mouri's had enough. Security pulls its people and cuts off your extra funds, leaving you on your own.";
         outcome.feedback    = (outcome.feedback || "").trim() ? (outcome.feedback.trim() + " " + dropNote) : dropNote;
     }
 
