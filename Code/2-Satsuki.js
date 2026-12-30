@@ -4777,7 +4777,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10016,
             "candidate": 1002,
-            "answer_feedback": "An emergency order of Frenzy MAX and a sleepless night later, your manifesto is out and running. The next morning, the CRC wakes up to a disbandment threat on line one. Nobody in HQ is smiling, including the printer."
+            "answer_feedback": "An emergency order of Frenzy MAX and an all-nighter later, the manifesto is out before first period. The CRC wakes up to a disbandment notice on line one, and the HQ printer jams for the rest of the week."
         }
     },
     {
@@ -4822,7 +4822,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10021,
             "candidate": 1002,
-            "answer_feedback": "Ninety seconds on the dot. Even the milliseconds say \"000.\" Half the class looks genuinely relieved not to sit through a stump speech before first period."
+            "answer_feedback": "Ninety seconds on the dot. Even the milliseconds say \"000.\" Half the room had already braced for a twenty-minute lecture, so they'll take it."
         }
     },
     {
@@ -4921,7 +4921,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10032,
             "candidate": 1002,
-            "answer_feedback": "You don't even raise your voice. You just open the door wider and step aside. By morning, Yuuki's P45 is on the Election Committee desk, and Hazuki walks past you like you're furniture."
+            "answer_feedback": "You just swing the door open and step out of the way. Yuuki's P45 lands on the Election Committee desk first thing in the morning, and Hazuki stops looking at you in the hallway altogether."
         }
     },
     {
@@ -8235,7 +8235,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "An emergency order of Frenzy MAX and a sleepless night later, your manifesto is out and running. The next morning, the CRC wakes up to a disbandment threat on line one. Nobody in HQ is smiling, including the printer."
+                        "feedback": "An emergency order of Frenzy MAX and an all-nighter later, the manifesto is out before first period. The CRC wakes up to a disbandment notice on line one, and the HQ printer jams for the rest of the week."
                     }
                 ]
             },
@@ -8382,7 +8382,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Ninety seconds on the dot. Even the milliseconds say \"000.\" Half the class looks genuinely relieved not to sit through a stump speech before first period."
+                        "feedback": "Ninety seconds on the dot. Even the milliseconds say \"000.\" Half the room had already braced for a twenty-minute lecture, so they'll take it."
                     }
                 ]
             },
@@ -8811,7 +8811,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You don't even raise your voice. You just open the door wider and step aside. By morning, Yuuki's P45 is on the Election Committee desk, and Hazuki walks past you like you're furniture."
+                        "feedback": "You just swing the door open and step out of the way. Yuuki's P45 lands on the Election Committee desk first thing in the morning, and Hazuki stops looking at you in the hallway altogether."
                     }
                 ]
             },
@@ -10290,7 +10290,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"If I can share coffee with Oojima-kun, I can govern across factions.\" Corny, but it works on moderates."
+                        "feedback": "\"If I can sit down with Oojima-kun, I can work with anyone on this campus.\" It sounds a little cheesy coming from you, which is probably why the undecideds buy it."
                     }
                 ]
             },
@@ -10363,7 +10363,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Seven desks are empty by lunch. The leaks stop, but HQ feels like Pompeii."
+                        "feedback": "You clear out seven desks before fourth period. Nobody leaks to Asougi after that, mostly because nobody in HQ wants to talk at all."
                     }
                 ]
             },

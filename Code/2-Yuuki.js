@@ -3901,7 +3901,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10022,
         "fields": {
             "question": 1007,
-            "description": "Make FinAid anti-discrimination reform our cornerstone",
+            "description": "Put FinAid students and anti-bullying front and center",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -4851,7 +4851,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10080,
         "fields": {
             "question": 1027,
-            "description": "Make sure people know that an authentic outsider is on the ballot",
+            "description": "Remind them there's actually a regular student on the ballot this year",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4870,7 +4870,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10081,
         "fields": {
             "question": 1027,
-            "description": "Focus on practical compromise and offer a balanced vision",
+            "description": "Meet in the middle, keeping the budget sane without killing clubs",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -5080,7 +5080,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10094,
         "fields": {
             "question": 1031,
-            "description": "Commission a full investigation into FinAid discrimination and expand the HR Department by cutting election subsidies for the Big Three",
+            "description": "Cut the Big Three's election subsidies, expand the HR Department, and launch a full FinAid investigation",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -5521,7 +5521,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10122,
         "fields": {
             "question": 1038,
-            "description": "Reach out to neutral, mid-sized groups like the Debate Club to earn their endorsements",
+            "description": "Go talk to mid-sized groups like the Debate Club and see if we can win them over",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": []
         }
@@ -6563,7 +6563,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10099,
             "candidate": 1001,
-            "answer_feedback": "You buy a round of canned coffee and talk it out face-to-face. At least you know they're still in your corner."
+            "answer_feedback": "You buy a round of Kopiko and talk it out face-to-face. At least you know they're still in your corner."
         }
     },
     {
@@ -6743,7 +6743,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10120,
             "candidate": 1001,
-            "answer_feedback": "Asougi reporters look stunned when you actually step up to the mics yourself, and you handle every follow-up without breaking a sweat."
+            "answer_feedback": "Hidaka nearly drops their mic when you walk in without a handler. Somehow you actually field every follow-up without putting your foot in your mouth."
         }
     },
     {
@@ -6824,7 +6824,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10129,
             "candidate": 1001,
-            "answer_feedback": "The Committee spots the 30,000 yen entry and flags it as teacher financing. Mifuyu scrambles to reclassify the loan and keep you on the ballot as rumors leak before breakfast."
+            "answer_feedback": "The Committee zooms straight in on Hazuki's 30,000 yen and calls it faculty financing. Mifuyu manages to refile it in time to keep you on the ballot, though word still gets out before homeroom."
         }
     },
     {
@@ -6842,7 +6842,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10131,
             "candidate": 1001,
-            "answer_feedback": "Six cans of Frenzy MAX later, the Committee still circles Hazuki's 30,000 yen in red. You barely talk them into letting you refile it before 6AM."
+            "answer_feedback": "Six cans of Frenzy MAX later, the Committee still circles Hazuki's 30,000 yen in red. You spend the last twenty minutes begging them to let you refile it before the cutoff."
         }
     }
 ];
@@ -10232,7 +10232,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Make FinAid anti-discrimination reform our cornerstone",
+                "text": "Put FinAid students and anti-bullying front and center",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10831,7 +10831,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You talk the Veritas girls into printing extra flyers on their club printer. By sunset, the hallway looks like a festival alley."
+                        "feedback": "You convince the Veritas girls to let you burn through their club toner. It takes all afternoon, and now the AHW corridor is covered wall to wall in tape and paper."
                     }
                 ]
             },
@@ -10859,7 +10859,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "The FinAid kids look stunned that a candidate actually walked down their hallway. You try not to notice the death stares from Security patrols you walked past."
+                        "feedback": "Most of the FinAid kids just blink at you when you hand them a flyer, since nobody usually bothers walking down this wing. The Security patrol at the corner doesn't look thrilled about it either."
                     }
                 ]
             }
@@ -11681,7 +11681,7 @@ const takafujiBank = {
                                 "val": -4
                             }
                         ],
-                        "feedback": "Asougi catches wind of the transfer. Mouri kills it on the spot, denies ever knowing you, and pulls Security's people out before lunch."
+                        "feedback": "Asougi gets a tip before the cash even moves. Mouri cancels the whole thing, acts like he's never met you, and tells his guys to clear out of the CRC."
                     }
                 ]
             }
@@ -12065,7 +12065,7 @@ const takafujiBank = {
                                 "val": "C"
                             }
                         ],
-                        "feedback": "Mouri just checks his watch and walks out. By morning, Security's gear and permits are gone, and Chisato is grinning like you just won the whole thing."
+                        "feedback": "Mouri checks his watch, shrugs, and leaves. Security clears out all their gear and permits overnight, and Chisato is in a better mood than she's been all week."
                     }
                 ]
             }
@@ -12315,7 +12315,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"Sad to see volunteers get caught in red tape,\" you tell the mic. Mouri is definitely going to mention that line tomorrow."
+                        "feedback": "\"Shame to see someone get tripped up over paperwork,\" you tell Hidaka. You can already tell Mouri isn't going to let that slide."
                     }
                 ]
             }
@@ -12476,7 +12476,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Stick to hard numbers and show her that our ground game is already working",
+                "text": "Show her the actual numbers, since our ground game is already working",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12806,7 +12806,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You give her three stiff sentences about the misunderstanding. She lets you wait out the monitors, eyeing you like a suspect the entire time."
+                        "feedback": "You give her the short, awkward version and leave it at that. She lets you wait until the footsteps pass, staring at you the whole time like you're about to steal her wallpaper. See also: [Last Week Tonight, S4E9]"
                     }
                 ]
             }
@@ -13091,7 +13091,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Make sure people know that an authentic outsider is on the ballot",
+                "text": "Remind them there's actually a regular student on the ballot this year",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13129,7 +13129,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Focus on practical compromise and offer a balanced vision",
+                "text": "Meet in the middle, keeping the budget sane without killing clubs",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13611,7 +13611,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Commission a full investigation into FinAid discrimination and expand the HR Department by cutting election subsidies for the Big Three",
+                "text": "Cut the Big Three's election subsidies, expand the HR Department, and launch a full FinAid investigation",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13930,7 +13930,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You buy a round of canned coffee and talk it out face-to-face. At least you know they're still in your corner."
+                        "feedback": "You buy a round of Kopiko and talk it out face-to-face. At least you know they're still in your corner."
                     }
                 ]
             },
@@ -14322,7 +14322,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You spend the afternoon hunched over precinct maps at Security HQ. Mouri points out Treasury's weak dorms in red pen like he's grading a midterm."
+                        "feedback": "You spend the whole afternoon at Security HQ going over precinct maps. Mouri circles Treasury's soft spots in red ink while you try to stay awake on lukewarm Kopiko."
                     }
                 ]
             },
@@ -15184,7 +15184,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Asougi reporters look stunned when you actually step up to the mics yourself, and you handle every follow-up without breaking a sweat."
+                        "feedback": "Hidaka nearly drops their mic when you walk in without a handler. Somehow you actually field every follow-up without putting your foot in your mouth."
                     },
                     {
                         "cond": "[Poise < 3]",
@@ -15242,7 +15242,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Reach out to neutral, mid-sized groups like the Debate Club to earn their endorsements",
+                "text": "Go talk to mid-sized groups like the Debate Club and see if we can win them over",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15955,7 +15955,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "The Committee spots the 30,000 yen entry and flags it as teacher financing. Mifuyu scrambles to reclassify the loan and keep you on the ballot as rumors leak before breakfast."
+                        "feedback": "The Committee zooms straight in on Hazuki's 30,000 yen and calls it faculty financing. Mifuyu manages to refile it in time to keep you on the ballot, though word still gets out before homeroom."
                     },
                     {
                         "cond": "Q14A-3",
@@ -15981,7 +15981,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "The Committee immediately flags the diverted Security funds. Mifuyu barely reclassifies them as shared clubroom overhead to keep you on the ballot."
+                        "feedback": "They catch the diverted Security money right away. Mifuyu talks them into logging it as shared clubroom expenses, which keeps you on the ballot by the skin of your teeth."
                     },
                     {
                         "cond": "Else",
@@ -16068,7 +16068,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Six cans of Frenzy MAX later, the Committee still circles Hazuki's 30,000 yen in red. You barely talk them into letting you refile it before 6AM."
+                        "feedback": "Six cans of Frenzy MAX later, the Committee still circles Hazuki's 30,000 yen in red. You spend the last twenty minutes begging them to let you refile it before the cutoff."
                     },
                     {
                         "cond": "Q14A-3",
@@ -16110,7 +16110,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "With a borrowed Veritas macro and a lot of bad coffee, you slide the final sheet under the door at 5:57AM. Everyone looks wrecked, but your name stays on the ballot."
+                        "feedback": "Between a borrowed Veritas macro and way too much Kopiko, you shove the last sheet under the door at 5:57AM. Half the club is dead on their feet, though you stay on the ballot."
                     }
                 ]
             }
@@ -16278,7 +16278,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Call her bluff and cut through her bitter monologue",
+                "text": "Cut her off since she's just stalling",
                 "outcomes": [
                     {
                         "cond": "[Poise >= 5 or CRC >= 6, else 70%]",
@@ -16299,7 +16299,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "\"You're stalling. Where is she?\" She loses her cool, snaps out \"the old storehouse,\" and slams the receiver down. You untie Chisato, pile onto Kii and Ai's bikes, and gun it back to the Main Hall."
+                        "feedback": "You cut her off: \"You're stalling. Where is she?\" That sets her off enough to blurt out \"the old storehouse\" before slamming the phone down. You untie Chisato, pile onto Kii and Ai's bikes, and gun it back to the Main Hall."
                     },
                     {
                         "cond": "[Fail]",
@@ -16310,7 +16310,7 @@ const takafujiBank = {
                                 "val": "Z1"
                             }
                         ],
-                        "feedback": "Click. Dead air. You check three buildings before finding Chisato in the storehouse, well after the Main Hall doors shut."
+                        "feedback": "Click. Nothing. You burn through three wrong buildings before finding Chisato in the storehouse, way too late for your slot."
                     }
                 ]
             },
@@ -16338,7 +16338,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You let her go off about \"that scum\" until she slips and mentions the control room. You kick the door latch open, grab Chisato, and hop onto the Monkeys' bikes with seconds left."
+                        "feedback": "You let her vent about \"that scum\" until she slips and mentions the control room. You kick the latch open, grab Chisato, and jump on the Monkeys' bikes with no time to spare."
                     },
                     {
                         "cond": "[Fail]",
@@ -16349,7 +16349,7 @@ const takafujiBank = {
                                 "val": "Z1"
                             }
                         ],
-                        "feedback": "\"If it isn't Mr. Cheeky on the line...\" She doesn't stop talking for fifteen minutes. By the time you find Chisato, your slot is long gone."
+                        "feedback": "\"If it isn't Mr. Cheeky on the line...\" She doesn't shut up for fifteen minutes straight. By the time you find Chisato, the Main Hall doors are already closed."
                     }
                 ]
             },
@@ -16377,7 +16377,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "\"Go on, tell Hidaka!\" Her voice cracks anyway as she blurts out the room and hangs up. You grab Chisato and jump onto the back pegs of the Monkeys' bikes."
+                        "feedback": "\"Go ahead, tell Hidaka!\" Her voice still cracks as she gives away the room and hangs up. You grab Chisato and hop on the back pegs of the Monkeys' bikes."
                     },
                     {
                         "cond": "[Fail]",
@@ -16388,7 +16388,7 @@ const takafujiBank = {
                                 "val": "Z1"
                             }
                         ],
-                        "feedback": "\"What do I have to lose?\" she laughs, and just leaves the line open until the clock runs out."
+                        "feedback": "\"What do I have to lose?\" she laughs, leaving the line open until the clock kills your turn."
                     }
                 ]
             }
@@ -16434,7 +16434,7 @@ const takafujiBank = {
                                 "val": "Z3"
                             }
                         ],
-                        "feedback": "Four GA guys crowd around you, all talking over you at once about \"lobby etiquette\" until the bell rings."
+                        "feedback": "Four GA guys crowd in around you, talking over you about \"lobby rules\" until your turn gets called off."
                     }
                 ]
             },
@@ -16462,7 +16462,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Chisato chucks an entire box of flyers straight into the lead guy's face. You duck under his arm and sprint backstage right as they call your name."
+                        "feedback": "Chisato bullet-pass a whole box of flyers right into the lead guy's face. You duck past him and sprint backstage right as they call your name."
                     },
                     {
                         "cond": "[Fail]",
@@ -16473,7 +16473,7 @@ const takafujiBank = {
                                 "val": "Z3"
                             }
                         ],
-                        "feedback": "The flyers hit the floor and nobody flinches. Two guys step in front of the side door until the moderator calls time."
+                        "feedback": "The flyers scatter everywhere and nobody budges. Two of them plant themselves in front of the side door until time runs out."
                     }
                 ]
             },
@@ -16501,7 +16501,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You argue with them for three minutes, then just shoulder past them with seconds left."
+                        "feedback": "You waste three minutes arguing bylaws before giving up and just shoving past them."
                     },
                     {
                         "cond": "[Fail]",
@@ -16512,7 +16512,7 @@ const takafujiBank = {
                                 "val": "Z3"
                             }
                         ],
-                        "feedback": "\"Let's check Section 45, subsection B-13...\" They stall you with clipboards until the timer runs out."
+                        "feedback": "\"Let's check Section 45, subsection B-26-S...\" They keep flipping through clipboards until the moderator moves on."
                     }
                 ]
             }
@@ -16552,7 +16552,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You lunge before she can react. The cutter catches your sleeve as you knock her back and kick it into the weeds. Kii and Ai skid up on their bikes right as you untie Chisato."
+                        "feedback": "You rush her before she can move. The blade clips your sleeve, you knock her back, and Kii and Ai skid up on their bikes right as you get Chisato loose."
                     },
                     {
                         "cond": "[Fail]",
@@ -16563,7 +16563,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "She panics and swings wildly, slicing deep into both Chisato's arm and yours before you get her to the ground. When the Monkeys pull up, you're heading to the Medical Annex, not the Main Hall."
+                        "feedback": "She panics and swings wild, cutting deep into both Chisato's arm and yours before you get the blade away. The Monkeys show up just in time to haul you to the Medical Annex instead of the Main Hall."
                     }
                 ]
             },
@@ -16596,7 +16596,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You keep your hands up and let her shout about Takos until her wrist drops an inch. You yank Chisato clear just as Kii and Ai skid up behind you."
+                        "feedback": "You keep your hands up and let her yell about Takos until her wrist dips. You pull Chisato clear right as the Monkeys skid up behind you."
                     },
                     {
                         "cond": "[Fail]",
@@ -16607,7 +16607,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "Your voice cracks mid-sentence. She shoves Chisato down and the blade catches both of you before you wrench it out of her hand. Forget the Main Hall."
+                        "feedback": "Your voice breaks halfway through. She shoves Chisato down and catches both of you with the cutter before you get it off her. You're not making it to Main Hall, sorry."
                     }
                 ]
             },
@@ -16640,7 +16640,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"You used to give us extra curry bread after club!\" She freezes for one second, just long enough for you to knock the cutter away and haul Chisato onto Ai's bike."
+                        "feedback": "\"You used to slip us extra curry bread after club!\" She hesitates for a second, just long enough to knock the cutter loose and get Chisato onto Ai's bike."
                     },
                     {
                         "cond": "[Fail]",
@@ -16651,7 +16651,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "She yells louder, shoves Chisato aside, and slices deep into your forearm. Kii and Ai haul you straight to the Medical Annex."
+                        "feedback": "That only makes her yell louder. She pushes Chisato aside and slashes your forearm, and the Monkeys end up hauling you straight to the Medical Annex."
                     }
                 ]
             }
@@ -16718,7 +16718,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Lay out what just happened live on stage and call for an end to dirty campus politics",
+                "text": "Tell the whole hall what just happened and call out the dirty tricks",
                 "outcomes": [
                     {
                         "cond": "",
@@ -16746,7 +16746,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Set politics aside and speak from the heart about protecting our shared home",
+                "text": "Drop the speech and talk about our friends and our clubroom",
                 "outcomes": [
                     {
                         "cond": "",
@@ -16774,7 +16774,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Deliver a calm, focused policy address to prove intimidation can't rattle me",
+                "text": "Catch my breath and stick to my actual platform",
                 "outcomes": [
                     {
                         "cond": "",
@@ -16812,7 +16812,7 @@ const takafujiBank = {
             {
                 "index": 4,
                 "cond": "",
-                "text": "Dedicate the final minutes to calling out the class divide over FinAid once and for all",
+                "text": "Spend my last few minutes calling out how this school treats FinAid students",
                 "outcomes": [
                     {
                         "cond": "",
@@ -16959,7 +16959,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "Q37E-3",
-                "text": "Deliver an honest, unscripted farewell to student independence before the polls open",
+                "text": "Throw away the script and say my piece before the polls open",
                 "outcomes": [
                     {
                         "cond": "",

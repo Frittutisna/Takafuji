@@ -72,9 +72,8 @@ Two of your juniors look like they'd rather be transferred to Records.)
 Q06. [Manifesto] "Understood. When do we publish this?" Ami asks.
 Going early sets the pace, though it also gives Veritas and the CRC time to organize a counter-push.
 [ ] Immediately. Let them react on our terms
-(An emergency order of Frenzy MAX and a sleepless night later, your manifesto is out and running.
-The next morning, the CRC wakes up to a disbandment threat on line one.
-Nobody in HQ is smiling, including the printer.)
+(An emergency order of Frenzy MAX and an all-nighter later, the manifesto is out before first period.
+The CRC wakes up to a disbandment notice on line one, and the HQ printer jams for the rest of the week.)
 {Poll += 2, Staff -= 3, Clubs += 1, Poise += 1}
 [ ] Hold it until Primary Day to maximize impact
 ("Got it. The PIN is 0921. I'm sure you know why."
@@ -98,7 +97,7 @@ How do you address your classmates?
 {Clubs += 3, Poll += 1}
 [ ] Keep it brief. I just need to get the word out
 (Ninety seconds on the dot. Even the milliseconds say "000."
-Half the class looks genuinely relieved not to sit through a stump speech before first period.)
+Half the room had already braced for a twenty-minute lecture, so they'll take it.)
 {Poll += 2, Optics -= 1, Poise += 1}
 [ ] Open the floor for a quick Q&A so classmates can ask what they actually care about
 ("Will the 2nd-year vending machine get fixed?" "Is it true that you don't blink?"
@@ -176,8 +175,9 @@ Outside, dorm monitors and female students yell about an intruder caught outside
 With the search party closing in, Yuuki begs you not to turn him in.
 What do you do?
 [ ] Expose him immediately
-(You don't even raise your voice. You just open the door wider and step aside.
-By morning, Yuuki's P45 is on the Election Committee desk, and Hazuki walks past you like you're furniture.)
+(You just swing the door open and step out of the way.
+Yuuki's P45 lands on the Election Committee desk first thing in the morning,
+and Hazuki stops looking at you in the hallway altogether.)
 {Yuuki -= 100, Hazuki -= 5, Poll += 2, Gov += 2}
 [ ] Lock the door and hear him out. Demand every detail about his connection to Hazuki in exchange for the help
 ("Sorrysorrysorrysorrysorrysorrysorry. Isawhazukiscramblinglikeazombieandthenandthen-"
@@ -410,8 +410,8 @@ With "Queen of Heart-break" set for the morning papers, how do you respond?
 Expect a lot of traffic on the Treasury website tonight.)
 {Staff -= 2, Poise += 2, Optics -= 2, Poll += 2}
 [ ] Reframe the story and pitch the relationship as proof of reaching across the aisle
-("If I can share coffee with Oojima-kun, I can govern across factions."
-Corny, but it works on moderates.)
+("If I can sit down with Oojima-kun, I can work with anyone on this campus."
+It sounds a little cheesy coming from you, which is probably why the undecideds buy it.)
 {Optics -= 1, Poll += 1}
 [ ] Issue a brief reminder about the distinction between private and public matters
 (I don't know about that, Miss.)
@@ -423,7 +423,8 @@ It's clearly a fabrication from Ami, bitter from her firing.
 Your remaining staff is in turmoil, pointing fingers at each other.
 What do you do about this?
 [ ] Clean house immediately and purge every staffer tied to Ami
-(Seven desks are empty by lunch. The leaks stop, but HQ feels like Pompeii.)
+(You clear out seven desks before fourth period.
+Nobody leaks to Asougi after that, mostly because nobody in HQ wants to talk at all.)
 {Staff -= 4, Gov += 2, Optics += 2, Poll -= 1}
 [ ] Hold a joint press conference to debunk the claim and expose the leak
 (Side by side with Yuuki, you hand reporters the timestamped copy of Ami's P45.
