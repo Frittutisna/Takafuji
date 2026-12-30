@@ -557,7 +557,7 @@ function formatYuukiEndingHtml(code, overall_results) {
             Z2: [["\"I'm sorry...\" Chisato whispers, voice shaking. \"You went through all of that for me... and we lost the whole campaign.\"", "\"I'm sorry...\" Chisato whispers, voice shaking. Even after walking away from the campaign, she can't look away from the cast on your arm. \"You still came for me... and you lost the whole election.\""]],
             Z3: [
                 ["Chisato: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"", "You: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, sir. Please wait while I confirm Candidate Oojima's badge number.\"<br> You: \"My name is literally on the Runoff poster behind your head!\""],
-                ["Chisato drops her weight on an empty chair in the front row.", "You drop your weight on an empty chair in the front row."]
+                ["Chisato drops her weight into an empty chair in the front row.", "You drop your weight into an empty chair in the front row."]
             ]
         };
 
@@ -937,8 +937,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     );
 
     if (qid === "Q19A" && !takafujiState.ayamePassed) promptText = promptText.replace(
-        'Asougi: Ayame disqualified on "procedural violations." They clearly suspect something is wrong with the suspicious disqualification,',
-        "Asougi: Security disciplines Katagiri officers tied to Ayame. They clearly suspect something is wrong with the quiet crackdown,"
+        'Asougi: Ayame disqualified on "procedural violations." They clearly suspect something is off about the disqualification,',
+        "Asougi: Security disciplines Katagiri officers tied to Ayame. They clearly suspect something is off about the quiet crackdown,"
     );
 
     if (qid === "Q19C"  && takafujiState.ayamePassed)   promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
@@ -995,8 +995,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     );
 
     if (qid === "Q39E" && F["Q37E-2"]) promptText = promptText.replace(
-        "General Affairs officers happily escort your way in, waiting for your endorsement of Tatsumi Moheiji",
-        "Still thinking you're playing along with the deal, General Affairs officers happily escort your way in, waiting for your endorsement of Tatsumi Moheiji"
+        "General Affairs officers happily escort you in, waiting for your endorsement of Tatsumi Moheiji",
+        "Still thinking you're playing along with the deal, General Affairs officers happily escort you in, waiting for your endorsement of Tatsumi Moheiji"
     );
 
     if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"]) promptText = promptText.replace(

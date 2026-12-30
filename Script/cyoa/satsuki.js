@@ -337,7 +337,7 @@ function formatSatsukiEndingHtml(code) {
         }
 
         if (code === "SY") html = html.replace(
-            "Back at Treasury HQ, Ami is already drafting an aggressive opposition memo. You take it from her desk and slide it in the bottom drawer. \"Keep the numbers ready,\" you tell her. \"Leave the speeches out of it.\"",
+            "Back at Treasury HQ, Ami is already drafting an aggressive opposition memo. You take it from her desk and slide it into the bottom drawer. \"Keep the numbers ready,\" you tell her. \"Leave the speeches out of it.\"",
             "With Ami's old guard gone from Treasury HQ, nobody is pushing you to sabotage him out of spite. You open a fresh notebook and start marking the first-month budget items Oojima will need to sign."
         );
     }
@@ -580,9 +580,9 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         let chText          = ch.text;
 
         if (qid === "Q19") {
-            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("The morning papers all rake you over the coals for it.",      "By morning, Moheiji is all the papers want to talk about.");
-            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.", "You take six questions from her about your surprise on-stage confession and answer them flawlessly.");
-            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.", "You take six questions from her about the rumors Moheiji raised and answer them flawlessly.");
+            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("The morning papers all rake you over the coals for it.",          "By morning, Moheiji is all the papers want to talk about.");
+            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from them and answer them flawlessly.",    "You take six questions from them about your surprise on-stage confession and answer them flawlessly.");
+            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from them and answer them flawlessly.",    "You take six questions from them about the rumors Moheiji raised and answer them flawlessly.");
         }
 
         if (qid === "Q20" && ch.index === 3) {

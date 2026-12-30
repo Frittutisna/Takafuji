@@ -2165,8 +2165,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
             if (descBox) descBox.innerHTML =
                 "The Takafuji Student Council Presidential Election is contested across two rounds:<br>" +
-                "<strong>Primary:</strong> Over 100 candidates compete during the campus festival. Candidates must clear the <strong>10%</strong> popular vote threshold to advance<br>" +
-                "<strong>Runoff:</strong> The surviving candidates face off in the Runoff, with the Presidency going to the FPTP winner";
+                "<strong>Primary:</strong> Over 100 candidates compete during the campus festival. Candidates must clear the <strong>10%</strong> popular vote threshold to advance.<br>" +
+                "<strong>Runoff:</strong> The surviving candidates face off in the Runoff, with the Presidency going to the FPTP winner.";
 
             const diffH3 = Array.from(win4.querySelectorAll("h3")).find(function (h3) {return /difficulty/i.test((h3.textContent || "").trim())});
 

@@ -3242,7 +3242,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1002,
         "fields": {
             "priority": 1,
-            "description": "Speaking of said Scandal: what do you have to say to President Mouri who refuses to step down despite Oosawa's testimony directly implicating him in the Scandal?",
+            "description": "Speaking of said Scandal: what do you have to say to President Mouri, who refuses to step down despite Oosawa's testimony directly implicating him in the Scandal?",
             "likelihood": 1.0
         }
     },
@@ -3332,7 +3332,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1012,
         "fields": {
             "priority": 11,
-            "description": "The stage is set for the Town Hall. Having drawn the first lot backstage, the moderator hands you the floor for your opening statement. How do you open?",
+            "description": "The stage is set for the Town Hall. You drew the first lot backstage, so the moderator hands you the floor for your opening statement. How do you open?",
             "likelihood": 1.0
         }
     },
@@ -4750,7 +4750,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10013,
             "candidate": 1002,
-            "answer_feedback": "Ami signs it off immediately. Somehow you can hear yells from AHW all the way to your window."
+            "answer_feedback": "Ami signs it off immediately. Somehow you can hear yells from AHW all the way up to your window."
         }
     },
     {
@@ -5065,7 +5065,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10048,
             "candidate": 1002,
-            "answer_feedback": "You file the self-report in 5 minutes. Unfortunately, your field captain docked their pay anyway. FinAid students won't be happy about this."
+            "answer_feedback": "You file the self-report in 5 minutes. Unfortunately, your field captain docks his pay anyway. FinAid students won't be happy about this."
         }
     },
     {
@@ -5200,7 +5200,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1002,
-            "answer_feedback": "\"Wait, isn't that Satsuki?! Mein Gott!\" Kirsche yells from a distance. You ignore her and beeline for Hidaka. You take six questions from her and answer them flawlessly."
+            "answer_feedback": "\"Wait, isn't that Satsuki?! Mein Gott!\" Kirsche yells from a distance. You ignore her and beeline for Hidaka. You take six questions from them and answer them flawlessly."
         }
     },
     {
@@ -5281,7 +5281,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10072,
             "candidate": 1002,
-            "answer_feedback": "You didn't raise a finger as Clause 14-B closes in on him. As you step up, the whispers in the front rows sound pointed."
+            "answer_feedback": "You don't raise a finger as Clause 14-B closes in on him. As you step up, the whispers in the front rows sound pointed."
         }
     },
     {
@@ -7602,7 +7602,7 @@ tooltipList = [
     },
     {
         "searchString": "Veritas",
-        "explanationText": "Takafuji's barely registered, all-girls computer club, tucked inside a dark room in the Arts and Hobbies Wing. Living off cases of Frenzy MAX, its members routinely poke holes in campus firewalls and read Big Three's hidden memos, even though they're the ones who built those firewalls in the first place."
+        "explanationText": "Takafuji's barely registered, all-girls computer club, tucked inside a dark room in the Arts and Hobbies Wing. Living off cases of Frenzy MAX, its members routinely poke holes in campus firewalls and read the Big Three's hidden memos, even though they're the ones who built those firewalls in the first place."
     },
     {
         "searchString": "Ariake",
@@ -7703,7 +7703,7 @@ tooltipList = [
     },
     {
         "searchString": "CRC",
-        "explanationText": "A small hobby club at Takafuji that doubles as campaign HQ for the Oojima ticket. Despite being a snack club, chocolate is strictly banned from the room. It started out as a place to bake and eat gourmet snacks like Oojima Rolls, then got dragged in the mess of campus politics when Satsuki's Club Reform Plan marked it for disbandment."
+        "explanationText": "A small hobby club at Takafuji that doubles as campaign HQ for the Oojima ticket. Despite being a snack club, chocolate is strictly banned from the room. It started out as a place to bake and eat gourmet snacks like Oojima Rolls, then got dragged into the mess of campus politics when Satsuki's Club Reform Plan marked it for disbandment."
     },
     {
         "searchString": "Kii",
@@ -7897,7 +7897,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Speaking of said Scandal: what do you have to say to President Mouri who refuses to step down despite Oosawa's testimony directly implicating him in the Scandal?"
+        "prompt": "Speaking of said Scandal: what do you have to say to President Mouri, who refuses to step down despite Oosawa's testimony directly implicating him in the Scandal?"
     },
     "Q03": {
         "id": "Q03",
@@ -8124,7 +8124,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Ami signs it off immediately. Somehow you can hear yells from AHW all the way to your window."
+                        "feedback": "Ami signs it off immediately. Somehow you can hear yells from AHW all the way up to your window."
                     }
                 ]
             },
@@ -9079,7 +9079,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The stage is set for the Town Hall. Having drawn the first lot backstage, the moderator hands you the floor for your opening statement. How do you open?"
+        "prompt": "The stage is set for the Town Hall. You drew the first lot backstage, so the moderator hands you the floor for your opening statement. How do you open?"
     },
     "Q13": {
         "id": "Q13",
@@ -9445,7 +9445,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You file the self-report in 5 minutes. Unfortunately, your field captain docked their pay anyway. FinAid students won't be happy about this."
+                        "feedback": "You file the self-report in 5 minutes. Unfortunately, your field captain docks his pay anyway. FinAid students won't be happy about this."
                     }
                 ]
             },
@@ -10206,7 +10206,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "\"Wait, isn't that Satsuki?! Mein Gott!\" Kirsche yells from a distance. You ignore her and beeline for Hidaka. You take six questions from her and answer them flawlessly."
+                        "feedback": "\"Wait, isn't that Satsuki?! Mein Gott!\" Kirsche yells from a distance. You ignore her and beeline for Hidaka. You take six questions from them and answer them flawlessly."
                     },
                     {
                         "cond": "[Poise < 4]",
@@ -10328,7 +10328,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Audio of a heated argument between you and Ami has leaked to Asougi. She's clearly not happy with you confessing your relationship with Yuuki, shouting that you're ruining your standing among conservatives and male voters. With \"Queen of Heart-break\" set for the morning papers, how do you respond?"
+        "prompt": "Audio of a heated argument between you and Ami has leaked to Asougi. She's clearly not happy with you confessing your relationship with Yuuki, shouting that you're ruining your standing among conservatives and male voters. With \"Queen of Heartbreak\" set for the morning papers, how do you respond?"
     },
     "Q18-1-A-3-1": {
         "id": "Q18-1-A-3-1",
@@ -10773,7 +10773,7 @@ const takafujiBank = {
                                 "val": -100
                             }
                         ],
-                        "feedback": "You didn't raise a finger as Clause 14-B closes in on him. As you step up, the whispers in the front rows sound pointed."
+                        "feedback": "You don't raise a finger as Clause 14-B closes in on him. As you step up, the whispers in the front rows sound pointed."
                     }
                 ]
             }
@@ -10916,7 +10916,7 @@ const takafujiEndings = {
     },
     "B3": {
         "title": "Split the Difference",
-        "html": "<h3>B3: Split the Difference</h3><p>Mifuyu reaches over and turns the TV off as the Asougi anchors waffle through the third-place totals. Mouri's note arrived five minutes ago, folded in half under the door. Two sentences thanking you for your time and wrapping up the partnership.</p><p>Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table. Chisato sits at her desk, chewing the end of a marker and staring at a stack of unused flyers. \"The budget hearing is Tuesday,\" Mifuyu says, sliding the club receipt spike in her bag. \"We should probably start counting.\"</p>"
+        "html": "<h3>B3: Split the Difference</h3><p>Mifuyu reaches over and turns the TV off as the Asougi anchors waffle through the third-place totals. Mouri's note arrived five minutes ago, folded in half under the door. Two sentences thanking you for your time and wrapping up the partnership.</p><p>Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table. Chisato sits at her desk, chewing the end of a marker and staring at a stack of unused flyers. \"The budget hearing is Tuesday,\" Mifuyu says, sliding the club receipt spike into her bag. \"We should probably start counting.\"</p>"
     },
     "C1": {
         "title": "Twelve Thousand Yen",
@@ -11012,7 +11012,7 @@ const takafujiEndings = {
     },
     "SY": {
         "title": "Margin of Error",
-        "html": "<h3>SY: Margin of Error</h3><p>When the final precinct posts, Treasury HQ goes dead quiet. Your advisors stare at the tables, muttering about turnout swings and undecided voters. You fold your handkerchief neatly and set it beside your pen. There won't be a recount fight nor sour leaks to Asougi.</p><p>Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean handshake in front of the cameras. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, watching his smile stiffen for half a second. \"Try not to bankrupt the school in your first month.\"</p><p>Back at Treasury HQ, Ami is already drafting an aggressive opposition memo. You take it from her desk and slide it in the bottom drawer. \"Keep the numbers ready,\" you tell her. \"Leave the speeches out of it.\"</p>"
+        "html": "<h3>SY: Margin of Error</h3><p>When the final precinct posts, Treasury HQ goes dead quiet. Your advisors stare at the tables, muttering about turnout swings and undecided voters. You fold your handkerchief neatly and set it beside your pen. There won't be a recount fight or sour leaks to Asougi.</p><p>Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean handshake in front of the cameras. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, watching his smile stiffen for half a second. \"Try not to bankrupt the school in your first month.\"</p><p>Back at Treasury HQ, Ami is already drafting an aggressive opposition memo. You take it from her desk and slide it into the bottom drawer. \"Keep the numbers ready,\" you tell her. \"Leave the speeches out of it.\"</p>"
     },
     "XS": {
         "title": "Bongcloud Opening",
@@ -11032,7 +11032,7 @@ const takafujiEndings = {
     },
     "Z3": {
         "title": "Clause 38-C",
-        "html": "<h3>Z3: Clause 38-C</h3><p>Chisato: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"<br> General Affairs Marshal: \"Protocol is protocol. Just one more minute.\"</p><p>PA System (muffled, through the closed doors): \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\"<br> General Affairs Marshal (stepping aside with a breezy wave): \"All cleared up now, Candidate! Feel free to head on in.\"</p><p>Inside, technicians are already packing away the mics as students file for the exits. Chisato drops her weight on an empty chair in the front row. Across the hall, Moheiji steps out from the wings, waves from behind his mask, and strolls off talking to his staff.</p>"
+        "html": "<h3>Z3: Clause 38-C</h3><p>Chisato: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"<br> General Affairs Marshal: \"Protocol is protocol. Just one more minute.\"</p><p>PA System (muffled, through the closed doors): \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\"<br> General Affairs Marshal (stepping aside with a breezy wave): \"All cleared up now, Candidate! Feel free to head on in.\"</p><p>Inside, technicians are already packing away the mics as students file for the exits. Chisato drops her weight into an empty chair in the front row. Across the hall, Moheiji steps out from the wings, waves from behind his mask, and strolls off talking to his staff.</p>"
     }
 };
 
@@ -11680,7 +11680,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Oboro",
                 "handle": "@oboro_crc",
-                "text": "IT'S NOT A PLEDGE CARD IT'S A PETITION!! Come get a free roll at our booth!!"
+                "text": "IT'S NOT A PLEDGE CARD IT'S JUST A PETITION!! Come get a free roll at our booth!!"
             },
             {
                 "depth": 2,
@@ -21031,7 +21031,7 @@ function formatSatsukiEndingHtml(code) {
         }
 
         if (code === "SY") html = html.replace(
-            "Back at Treasury HQ, Ami is already drafting an aggressive opposition memo. You take it from her desk and slide it in the bottom drawer. \"Keep the numbers ready,\" you tell her. \"Leave the speeches out of it.\"",
+            "Back at Treasury HQ, Ami is already drafting an aggressive opposition memo. You take it from her desk and slide it into the bottom drawer. \"Keep the numbers ready,\" you tell her. \"Leave the speeches out of it.\"",
             "With Ami's old guard gone from Treasury HQ, nobody is pushing you to sabotage him out of spite. You open a fresh notebook and start marking the first-month budget items Oojima will need to sign."
         );
     }
@@ -21274,9 +21274,9 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         let chText          = ch.text;
 
         if (qid === "Q19") {
-            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("The morning papers all rake you over the coals for it.",      "By morning, Moheiji is all the papers want to talk about.");
-            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.", "You take six questions from her about your surprise on-stage confession and answer them flawlessly.");
-            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.", "You take six questions from her about the rumors Moheiji raised and answer them flawlessly.");
+            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("The morning papers all rake you over the coals for it.",          "By morning, Moheiji is all the papers want to talk about.");
+            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from them and answer them flawlessly.",    "You take six questions from them about your surprise on-stage confession and answer them flawlessly.");
+            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from them and answer them flawlessly.",    "You take six questions from them about the rumors Moheiji raised and answer them flawlessly.");
         }
 
         if (qid === "Q20" && ch.index === 3) {
