@@ -861,77 +861,75 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q13A" && F["Q09A-3"]) {
         promptText = promptText.replace(
-            "two uniformed Security members enter the CRC room carrying heavy equipment crates. They inform you that per Mouri's directive,",
-            "two uniformed Security members knock outside the CRC door, leaving the heavy equipment crates in the hallway just like you asked. They inform you that per Mouri's directive,"
+            "Two Security officers enter the CRC room carrying heavy equipment crates. They inform you that per Mouri's directive,",
+            "Two Security officers knock outside the CRC door, leaving the heavy equipment crates in the hallway just like you asked. They inform you that per Mouri's directive,"
         );
     }
 
     if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"]) promptText = promptText.replace(
-        "Mouri texts Chisato asking for a quick, late-night strategy check-in.",
-        "Mouri texts Chisato out of the blue asking for a quick, late-night word."
+        "Mouri texts Chisato asking for a late-night strategy check-in.",
+        "Mouri texts Chisato out of the blue asking for a late-night word."
     );
 
     if (qid === "Q19A" && !takafujiState.ayamePassed) promptText = promptText.replace(
-        'news breaks that Ayame has been disqualified for "procedural violations."',
-        "news breaks that Security has discreetly disciplined several Katagiri officers tied to Ayame's failed spoiler run."
+        'Asougi: Ayame disqualified on "procedural violations." They clearly suspect something is wrong with the suspicious disqualification,',
+        "Asougi: Security disciplines Katagiri officers tied to Ayame. They clearly suspect something is wrong with the quiet crackdown,"
     );
 
     if (qid === "Q19C"  && takafujiState.ayamePassed)   promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
     if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) promptText = promptText.replace(
-        "your team sets up a makeshift stage at the park near the Metro Station, a strategic bottleneck to catch spillover from the Big Three's bigger, well-funded rallies.",
-        "your team sets up a proper stage at the park near the Metro Station, a strategic bottleneck to go toe-to-toe with the Big Three's rallies."
+        "Your team wheels out Non-chan's soapbox—now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
+        "Your team wheels out Non-chan's soapbox—now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
     );
 
     if (qid === "Q32" && takafujiState.Route === "E") promptText = promptText.replace(
-        "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the Metro Station to hand out Yaoi Sticks. However, someone beat him to the punch: a FinAid worker handing out flyers for Satsuki's campaign.",
-        "With most of your volunteers gone after your deal with Moheiji, you head out during your free period to claim the prime campaign spot outside the Metro Station yourself. However, someone beat you to the punch: a FinAid worker handing out flyers for Satsuki's campaign."
+        "Oboro had the period before lunch off, so you asked him to camp the Metro Station exit and catch the biggest traffic flow. Unfortunately, Satsuki's camp also had the same idea and sent a FinAid worker to claim the spot before Oboro could.",
+        "With most of your volunteers gone after your deal with Moheiji, you head out during your free period to camp the Metro Station exit and catch the biggest traffic flow yourself. Unfortunately, Satsuki's camp also had the same idea and sent a FinAid worker to claim the spot before you could."
     );
 
-    if (qid === "Q35" && takafujiState.Route === "E") promptText = promptText.replace("so how do you coordinate your own surrogates?", "leaving you on your own to make sure your performance gets fair play. How do you handle the spin room?");
+    if (qid === "Q35" && takafujiState.Route === "E") promptText = promptText.replace("What about you?", "With your team gone, you're on your own to make sure your performance gets fair play. What do you do?");
 
     if (qid === "Q36ABCD") {
         const yShare    = getCandidatePopularShare(1001);
         const topOther  = Math.max(getCandidatePopularShare(1002), getCandidatePopularShare(1003));
 
-        if      (yShare >= topOther + 3) promptText = promptText.replace("Your campaign is hovering right on the edge of a breakthrough,", "Your campaign is holding a surprising lead heading into the final stretch,");
-        else if (yShare <  topOther - 8) promptText = promptText.replace("Your campaign is hovering right on the edge of a breakthrough,", "Your campaign still faces an uphill climb in the numbers,");
+        if      (yShare >= topOther + 3) promptText = promptText.replace("putting you within shouting distance of the lead.", "putting you in a surprising lead heading into the final stretch.");
+        else if (yShare <  topOther - 8) promptText = promptText.replace("putting you within shouting distance of the lead.", "showing you still face an uphill climb heading into the final stretch.");
     }
 
     if (qid === "Q38ABCD" && takafujiState.Route === "D" && takafujiState.Eighty > 0 && !F["Q36BCD-Alt-4"] && !F["Q37BCD-Alt-4"]) {
         promptText = "Earlier that afternoon, Security brings the Takos shopkeeper in for questioning over the firework incident, putting the vendor threat to rest. " + promptText;
     }
 
-    if (qid === "Q38E") {
-        if (!F["reijiJoined"]) promptText = promptText.replace(
-            "Non-chan quit, Reiji and Ariake disbanded your Supporters' Association, and the energy from the Primary is gone.",
-            "Non-chan quit, the club's momentum collapsed, and the energy from the Primary is gone."
-        );
-
-        if (takafujiState.Chisato <= -50) promptText = promptText.replace(
-            "You find Chisato sitting alone at her desk in the dim light.",
-            "Even after quitting as your campaign manager, Chisato still stopped by the empty clubroom, sitting alone at her desk in the dim light."
+    if (qid === "Q38E" && takafujiState.Chisato <= -50) {
+        promptText = promptText.replace(
+            "That is, except for Chisato's, as you find her sitting there, her head on the table.",
+            "That is, except for Chisato's. Even after quitting as your campaign manager, she still stopped by the empty clubroom, sitting there with her head on the table."
         );
     }
 
     if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
         promptText = promptText.replace(
-            "Chisato sits near the door, holding a single cardboard box of club items, her eyes red from fighting back tears.",
-            "Even after quitting as your campaign manager, Chisato still came by to salvage the club's things, sitting near the door with a single cardboard box and her eyes red from fighting back tears."
+            "as you find Chisato sitting in the corner, folding herself as small as she can just so that the world hurts her less.",
+            "as you find Chisato coming back to salvage whatever's left, sitting in the corner, folding herself as small as she can just so that the world hurts her less."
         );
     }
 
-    if (qid === "Q39E" && F["Q37E-2"]) promptText = promptText.replace("Because you're under Moheiji's wing,", "Because Moheiji still thinks you're playing along with his endorsement deal,");
+    if (qid === "Q39E" && F["Q37E-2"]) promptText = promptText.replace(
+        "General Affairs officers happily escort your way in, waiting for your endorsement of Tatsumi Moheiji",
+        "Still thinking you're playing along with the deal, General Affairs officers happily escort your way in, waiting for your endorsement of Tatsumi Moheiji"
+    );
 
     if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"]) promptText = promptText.replace(
-        "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. The whole auditorium turns around in shock. Your uniform is rumpled and you're barely catching your breath as you make your way up the podium.",
-        "After slipping past General Affairs' lobby stall with seconds to spare, you walk out onto the stage just before the moderator can close the program. The whole auditorium turns to you as you catch your breath and step up to the mic."
+        "Thanks to the Election Committee delaying your slot for ten agonizing minutes, you made it back in time with seconds to spare, drawing shocked gasps from the Main Hall audience. You're still catching your breath and your clothes have seen better days,",
+        "After slipping past General Affairs' lobby stall with seconds to spare, you walk out onto the stage just before the moderator can close the program. You're still catching your breath as the whole auditorium turns to you,"
     );
 
     if (qid === "Q40E" && F["Q37E-3"]) promptText = promptText.replace(
-        "Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod.",
-        "Moheiji watches from the wings, his usual grin nowhere in sight after his marshals failed to keep you off the stage."
+        "Moheiji's script is in your hands: Do you read it?",
+        "Moheiji watches from the wings as his mask crooks itself after his marshals failed to keep you off the stage. You step up to the mic with nothing but your own voice."
     );
 
     if (!campaignTrail_temp.questions_json[slotIdx]) {
@@ -976,7 +974,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(", and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder",  "");
+        if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
 
         if (qid === "Q31BCD") {
             if (!F["reijiJoined"] && ch.index === 2) chText = chText.replace("Meet with Reiji, Ariake, and the other volunteer leaders privately", "Meet with your remaining allies privately");
@@ -1021,16 +1019,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             previewOut.effects = [{var: "CRC", op: "add", val: 1}, {var: "Poise", op: "add", val: 1}];
         }
 
-        if (qid === "Q33-3BCD") {
-            if (F["mouriRejected"] && ch.index === 1) {
-                previewOut.feedback = previewOut.feedback.replace(
-                    "Next morning, Security immediately pulls the plug, leaving you stranded.",
-                    "Next morning, Security starts hassling your volunteers and leaves you scrambling on your own."
-                );
-
-                previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
-            }
-        }
+        if (qid === "Q33-3BCD" && F["mouriRejected"] && ch.index === 1) previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
 
         if (qid === "Q34-2ABCD" && !(takafujiState.seenQids && (takafujiState.seenQids["Q31A"] || takafujiState.seenQids["Q31BCD"])) && ch.index === 1) chText = chText.replace(
             "dangles inflated budgets to poach club volunteers behind closed doors?",
@@ -1056,8 +1045,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
-            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",   "before Chisato tells you to save your voice for tomorrow");
-            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, staring at the floor tiles.",                   "Chisato just stands by the doorway watching.");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("\"No, just... don't. Let's just... save it for tomorrow, okay?\"",   "\"Save it for tomorrow,\" Chisato says flatly from the doorway.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway watching.");
         }
 
         campaignTrail_temp.answers_json.push({

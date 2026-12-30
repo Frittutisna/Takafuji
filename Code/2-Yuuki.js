@@ -3231,7 +3231,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1001,
         "fields": {
             "priority": 0,
-            "description": "You're walking through the halls when you're cornered by a persistent Asougi reporter. She thrusts a clipboard in your face, eager to get your thoughts for her latest campus-wide opinion poll. Do you want to take it?",
+            "description": "It's another boring day of classes when you walk through the campus hallways. You see an ash-haired, glasses-wearing reporter in the distance. You try to avoid eye contact, but she notices you anyway and rushes towards you. \"Hi, there! I'm from Asougi. Can I ask you a few things for our opinion polls?\"",
             "likelihood": 1.0
         }
     },
@@ -3240,7 +3240,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1002,
         "fields": {
             "priority": 1,
-            "description": "The Oosawa Scandal has been hanging over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists on riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?",
+            "description": "I'm sure you've heard a lot of things about the Oosawa Scandal. (\"Oh, did you come back from watching the hearing, by any chance?\" \"No, just walking back from my clubroom.\") Anyway, despite Oosawa's testimony directly implicating President Mouri in the scandal, he said that stepping down from his office is \"off the table.\" Do you agree that his handling has been a mistake?",
             "likelihood": 1.0
         }
     },
@@ -3249,7 +3249,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1003,
         "fields": {
             "priority": 2,
-            "description": "With President Mouri on his way out regardless of how his term concludes, who do you plan on voting for in the upcoming Student Council Presidential Election? Choose from the following options she gave you:",
+            "description": "\"Lastly, who do you plan on voting for in the upcoming election?\" Choose from the following options she gave you:",
             "likelihood": 1.0
         }
     },
@@ -3258,7 +3258,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1004,
         "fields": {
             "priority": 3,
-            "description": "After surviving that interrogation, you resume your walk down the hall, only to be stopped by raised voices around the corner. A group of Track Team students has backed a quiet, timid girl into a locker, mocking her distinct FinAid badge and kicking her bag like a football. What do you do?",
+            "description": "After surviving that interrogation, you continue your walk down the hallways when you hear raised voices by the lockers. The notorious Track Team bullies have apparently backed a quiet, timid girl into a corner. They're mocking her FinAid badge and kicking her bag around like a football. What do you do?",
             "likelihood": 1.0
         }
     },
@@ -3267,7 +3267,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1005,
         "fields": {
             "priority": 4,
-            "description": "Satsuki has just dropped a bombshell by releasing her manifesto early. Her flagship proposal is the Club Reform Plan: a strict, numbers-driven audit designed to defund or dissolve unproductive groups. With the CRC listed top of the chopping block, panic erupts in the club room. Even Hazuki, usually too busy chugging her beer jug or teasing you about that old drunken kiss, visibly stiffens at the mention of Satsuki. How do you respond to this crisis?",
+            "description": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency, which isn't surprising, but her core plank is: through her Club Reform Plan, she pledges to disband unproductive clubs and student organizations. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?",
             "likelihood": 1.0
         }
     },
@@ -3285,7 +3285,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1007,
         "fields": {
             "priority": 6,
-            "description": "Now that it's official, the CRC room has geared up for Election HQ mode. You need at least 10% of the popular vote to make the Runoff, but your campaign won't even get off the ground without a clear manifesto. What will be the main priority of your campaign?",
+            "description": "\"Congrats on the win!\" Hazuki cheers, lifting her jug. It's going to be a tough challenge to meet the 10% Primary cutoff, but your clubmates believe in you 100%. Now that you're actually in this, though, Non-chan asks: \"So, what's the plan?\"",
             "likelihood": 1.0
         }
     },
@@ -3303,7 +3303,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1009,
         "fields": {
             "priority": 8,
-            "description": "Mouri called a private strategy meeting to discuss your ground game. Despite your early buzz, he warns that casual supporters rarely follow through on Primary Day. His solution? Handing out supporter commitment cards to voters and volunteers to lock in hard votes. He argues that against Treasury's organized machine, verified commitments are the only numbers you can count on. Do you go ahead with this strategy?",
+            "description": "Mouri called you and Chisato for a strategy meeting. He talks through his experience getting Oosawa elected in the first place, then walks you through the harsh reality of Independent tickets: your voters rarely follow through on Election Day. To remedy this, he suggests handing out voter commitment cards to make sure you have a floor of votes to work from. Do you agree?",
             "likelihood": 1.0
         }
     },
@@ -3321,7 +3321,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1011,
         "fields": {
             "priority": 10,
-            "description": "Ever since you announced your candidacy, you've had a nagging feeling that someone's trailing you whenever you're out in public. While heading to Takos for curry ingredients, the shopkeeper rings you up with a worn sigh, murmuring that off-campus discounters are squeezing her margins and the 80% Rule is the only thing keeping the store afloat, before tensing slightly when you talk about Chisato. On the walk back, that feeling of being watched returns, and you catch a shadow out of the corner of your eye. What do you do?",
+            "description": "Ever since you became a candidate, you've got this nagging feeling that somebody is following you. The Monkeys keep hassling you for curry, so you relent and go to Takos to buy the ingredients. There, the shopkeeper talks to you about the store falling on tough times due to increased competition from the big-box discounters over in Ginji-cho. She says that the 80% Rule is the only reason she can even continue running her store these days. You try to humor her with a story about Chisato, but she noticeably tenses up when you talk about her. On the way back, that feeling of being watched returns, and you catch a shadow out of the corner of your eye. What do you do?",
             "likelihood": 1.0
         }
     },
@@ -3348,7 +3348,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1014,
         "fields": {
             "priority": 13,
-            "description": "To get this campaign off the ground, you need a dedicated Supporters' Association to handle the grueling labor. You've reached out to your friends Reiji and Ariake over at the Garage Kit and Doujin Clubs to lead the charge. They're willing to mobilize their members with one catch: they want permission to sell their club goods directly from your booth. How do you respond?",
+            "description": "You need to have a Supporters' Association to help you get your word out. Reiji and Ariake are happy to help you on one condition: let them sell their merch from your Primary festival booth.",
             "likelihood": 1.0
         }
     },
@@ -3357,7 +3357,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1015,
         "fields": {
             "priority": 14,
-            "description": "Mifuyu sits you down to go over the state of the campaign coffers, and the math is sobering. To print flyers, hire basic sound equipment, and maintain a presence across campus, you need a bare minimum of 30,000 yen, and 50,000 yen if you want to play it safe. How do you raise the required funds?",
+            "description": "Mifuyu pulls you in for a chat about your campaign budget, which has been bothering her all day. She calculates that you'd need a bare minimum of 30,000 yen to get anything done, and ideally 50,000 yen to play it safe. How do you raise the funds?",
             "likelihood": 1.0
         }
     },
@@ -3366,7 +3366,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1016,
         "fields": {
             "priority": 15,
-            "description": "It's finally Primary Day, and the Main Hall is overflowing with thousands of Takafuji students. You line up in the speech queue, but in the frantic rush to the podium, you accidentally grabbed the wrong envelope from Mifuyu's desk. How do you handle your time at the mic?",
+            "description": "It's finally Primary Day. Festival booths line the campus from end to end, and you spend too much time milling around. Noticing that you're almost late, you rush back to your booth and grab the wrong envelope from Mifuyu's desk before joining the speech queue. She tries to catch up with you, but runs out of breath quickly. Without enough time to swap the envelopes, what do you do with your speech?",
             "likelihood": 1.0
         }
     },
@@ -3375,7 +3375,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1017,
         "fields": {
             "priority": 16,
-            "description": "Right at 8PM, a loud knock hits the club room door. It's Hidaka again, now hauling a camera, tripod, and full broadcast rig. Asougi only sends live crews to candidates with a real shot to make the Runoff, and they want to film your live reactions. Do you let them in?",
+            "description": "Right at 6PM, a loud knock hits the club room door. \"Hi there! Can you open the door for us? These cameras are REALLY heavy...\" That's clearly Hidaka behind the door. Asougi only sends their crew to candidates who are likely to make the Runoff, so do you let them in?",
             "likelihood": 1.0
         }
     },
@@ -3384,7 +3384,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1018,
         "fields": {
             "priority": 17,
-            "description": "Asougi's live broadcast opens with the Big Three all but assured Runoff slots. Attention turns to the real question: will an Independent break the cold streak for the first time since 2003? Whatever happens next is in the student body's hands now.",
+            "description": "Asougi's live broadcast opens with the Big Three all but assured Runoff slots. That's about as expected as a Meijo Line train delayed from a \"personal injury accident,\" so attention quickly turns to the much more interesting question: Can an Independent finally make the Runoff for the first time since 2003?",
             "likelihood": 1.0
         }
     },
@@ -3393,7 +3393,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1019,
         "fields": {
             "priority": 18,
-            "description": "Against all odds, you made the Runoff alongside the Big Three! Better yet, you're the only Independent left standing, since Shirakawa Ayame narrowly missed the 10% cut. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. Before the celebration can truly begin, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?",
+            "description": "Congratulations on surviving the Primary! The good news doesn't end there either. Since you're the only Independent to make the cut, most anti-establishment voters should break your way, setting up a clean three-way Runoff. Before the celebration can start, however, Mouri texts Chisato asking for a late-night strategy check-in. How do you handle his summon?",
             "likelihood": 1.0
         }
     },
@@ -3402,7 +3402,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1020,
         "fields": {
             "priority": 19,
-            "description": "Mouri offers a rare apology, reminding you of Non-chan's offhand remark that \"Yakkun\" is too willing to shoulder dirty work alone: Ayame was actually backed by the rogue Katagiri Faction inside Security to undercut you. How do you respond to his confession?",
+            "description": "Mouri offers a rare apology, reminding you of Non-chan's offhand remark: \"Yakkun is... a lot. I just wish he wasn't so hard on himself...\" Back in the present, he confesses that Ayame was actually a spoiler attempt from the Katagiri Faction to undercut you. How do you respond to his confession?",
             "likelihood": 1.0
         }
     },
@@ -3411,7 +3411,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1021,
         "fields": {
             "priority": 20,
-            "description": "With the Runoff underway, the CRC officially kicks off its election training camp. To help with administrative work, the school assigns Aomi Isara, the quiet FinAid student from earlier, to your team. Halfway through the first day, she has to rush home for a family emergency: Nii came down with a fever as her mother is stuck on a double shift. The Monkeys immediately sneer about \"lack of discipline\" and \"slacking off on FinAid duty.\" They probably won't listen to you, but what about Chisato?",
+            "description": "Now that it's Runoff campaign season, your club members decide to hold a training camp (read: sleepover) for 3 days and 2 nights on campus. To help with the mounting paperwork, the Election Committee has also assigned you a FinAid helper: Aomi Isara, the girl from the lockers. While she cheerfully helps your team haul boxes and staple campaign flyers, she unfortunately has to leave early on the 1st day when her little brother, Nii, suddenly falls ill while her mother is stuck on a double shift. The Monkeys immediately grumble about \"lack of discipline\" and \"slacking off on FinAid duty.\" They probably won't listen to you, but what about Chisato?",
             "likelihood": 1.0
         }
     },
@@ -3420,7 +3420,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, and also to hear directly from a FinAid student. Before you can even say sorry, she shyly hands you a small paper bag of surprisingly good homemade cookies, improvised from pancake batter and salted margarine from the 100-yen store, to thank the club for letting her leave early. Still, her gentle smile fades when you bring up the election: she fears Satsuki will turn FinAid grants into heavy loans, and begs you not to put her personal plight at the center of your campaign. If Asougi or Security starts digging up her life, they'll uncover the off-campus fast food job she works in secret to feed her family, violating FinAid rules and costing her scholarship. How do you handle it?",
+            "description": "Later that night, you and Chisato invite Isara for a walk around campus. Half of it is to apologize on behalf of the Monkeys, and half of it is to hear directly from a FinAid student. Before you can even say sorry, however, she hands you two a small paper bag of surprisingly good homemade cookies she made at home using pancake mix and cheap margarine from the 100-yen store as thanks for letting her leave early. When you ask her about her FinAid situation, however, her tone noticeably softens. While she's deeply worried that Satsuki's Grant Conversion plan will burden her family far beyond her means, she also begs you not to put her woes in the spotlight. Given that she works off-campus, any increased scrutiny on FinAid students could put her scholarship in danger. What do you do?",
             "likelihood": 1.0
         }
     },
@@ -3438,7 +3438,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1024,
         "fields": {
             "priority": 23,
-            "description": "Through gritted teeth and three cans of Frenzy MAX apiece, Kii and Ai have surprisingly put real effort into the campaign poster, and the visual design is practically done. All that's left is picking the final slogan to print across the top banner. Which one do you go with?",
+            "description": "Through way too many grumbles and three cans of Frenzy MAX apiece, Kii and Ai have surprisingly put real effort into the campaign poster. The only thing left is picking the final slogan to print on top. Which one do you go with?",
             "likelihood": 1.0
         }
     },
@@ -3447,7 +3447,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1025,
         "fields": {
             "priority": 24,
-            "description": "Walking home with Chisato after training camp, you're carrying a thick stack of Town Hall primers. At an intersection, a sharp gust rips the papers right out of her hands. As she gasps, you leap to catch the scattering sheets, just as blinding headlights sweep around the corner and tires shriek against asphalt. The driver slams on the brakes inches short; you walk out of the ER with scraped elbows, a mild concussion, and a pale, trembling Chisato who hasn't let go of your sleeve since the ambulance arrived. How do you handle the ride home?",
+            "description": "After the last day of training camp is over, you walk back home with Chisato. As you approach an intersection, a sudden gust of wind blows her Town Hall primers away. You leap to catch those papers just as blinding headlights close in with the shrieking of tires. The driver slams on the brakes inches short, and you walk out of the ER with scraped elbows, a mild concussion, and a bawling mess that is Chisato, not letting go of your sleeve the entire time. How do you comfort her?",
             "likelihood": 1.0
         }
     },
@@ -3456,7 +3456,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1026,
         "fields": {
             "priority": 25,
-            "description": "Every time you close your eyes, those blinding headlights flash back, leaving a cold dread that you might not wake up if you fall asleep. Exhaustion finally wins, and you wake up with your bed feeling cramped. You hear someone beside you: Chisato is curled under your blankets, pale, red-eyed, clutching your shirt tightly, whispering, \"Don't leave me...\" How do you react?",
+            "description": "You try to close your eyes, but those blinding headlights keep flashing back. Hours go by until your body finally gives in to the exhaustion from a very, very long day. You wake up only an hour in, noticing that your bed is feeling unusually cramped. You look under the blanket and find Chisato: pale, red-eyed, clutching your shirt, whispering, \"Don't leave me...\" How do you react?",
             "likelihood": 1.0
         }
     },
@@ -3465,7 +3465,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1027,
         "fields": {
             "priority": 26,
-            "description": "Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the Metro Station, a strategic bottleneck to catch spillover from the Big Three's bigger, well-funded rallies. Standing behind the mic, you look out at a crowd that expects a real candidate now. At the far edge of the park, you briefly catch sight of Oosawa watching your stage with a cold stare before slipping into the crowd. How do you address the crowd?",
+            "description": "Your team wheels out Non-chan's soapbox—now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies. You look out into the crowd and find two things: people who expect a real candidate now, as well as Oosawa, watching your stage with a cold stare before disappearing into the masses. How do you address the crowd?",
             "likelihood": 1.0
         }
     },
@@ -3474,7 +3474,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1028,
         "fields": {
             "priority": 27,
-            "description": "The debate stage is set for the Town Hall. Having drawn lots backstage, the speaking order goes Satsuki, Moheiji, then you. Satsuki opens with fiscal reform and cutting non-essential line items, a thinly veiled jab at FinAid grants. Moheiji follows with an upbeat, joking riff that charms the crowd, even though he's essentially pitching the same logic with a populist spin. What is your opening statement?",
+            "description": "Having drawn lots backstage for the Town Hall, the speaking order goes Satsuki, Moheiji, then you. Satsuki opens with fiscal reform and cutting non-essential line items. Moheiji follows with an upbeat, joking riff that charms the crowd. How do you follow with your opening statement?",
             "likelihood": 1.0
         }
     },
@@ -3492,7 +3492,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1030,
         "fields": {
             "priority": 29,
-            "description": "The Town Hall takes a turn for the absurd as Kirsche from KitsuNews steps to the mic, grinning smugly: \"Ach, enough with the Big Three's bureaucratic whitewashing! Real Takafuji students are rightfully demanding Mouri's long-form birth certificate; care to comment?\" Satsuki coolly declines, and Moheiji cracks a joke about checking his own ID first. How do you respond?",
+            "description": "Kirsche now has the mic, grinning smugly: \"ACH, enough with the Big Three's bureaucratic whitewashing! Real Takafuji students are rightfully demanding Mouri's long-form birth certificate. Care to comment?\" Satsuki flatly declines, then Moheiji cracks a joke about checking his own ID first. How do you respond?",
             "likelihood": 1.0
         }
     },
@@ -3501,7 +3501,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1031,
         "fields": {
             "priority": 30,
-            "description": "Hidaka now has the mic, and they ask: \"Tell us how, in terms of concrete structural reform, you plan to solve the acute FinAid issue.\" Satsuki calmly restates her Grant Conversion program. Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?",
+            "description": "Hidaka now has the mic, and they ask: \"Tell us how, in terms of concrete structural reform, you plan to solve the acute FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?",
             "likelihood": 1.0
         }
     },
@@ -3510,7 +3510,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1032,
         "fields": {
             "priority": 31,
-            "description": "Rumors are swirling that Moheiji has been making friendly visits to your volunteers, cracking jokes and promising bigger budgets if they flip their support to his campaign. What will you do about this?",
+            "description": "Rumors are swirling that Moheiji has been poking around clubs supporting you, charming their socks off and promising them bigger budgets if they flip their support. What do you do about this?",
             "likelihood": 1.0
         }
     },
@@ -3519,7 +3519,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1033,
         "fields": {
             "priority": 32,
-            "description": "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the Metro Station to hand out Yaoi Sticks. However, someone beat him to the punch: a FinAid worker handing out flyers for Satsuki's campaign. A quick check of the class schedule reveals the student skipped class to reserve the spot, a clear violation of Clause 9-A. How do you handle this dispute?",
+            "description": "Oboro had the period before lunch off, so you asked him to camp the Metro Station exit and catch the biggest traffic flow. Unfortunately, Satsuki's camp also had the same idea and sent a FinAid worker to claim the spot before Oboro could. You also find out that the FinAid worker violated Clause 9-A to reserve the spot. How do you handle the standoff?",
             "likelihood": 1.0
         }
     },
@@ -3528,7 +3528,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1034,
         "fields": {
             "priority": 33,
-            "description": "You have a rare day off in the middle of the hectic campaign season. Who do you choose to spend the day off with?",
+            "description": "You have a rare day off in the middle of the hectic Runoff. Who do you choose to spend the day off with?",
             "likelihood": 1.0
         }
     },
@@ -3537,7 +3537,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1035,
         "fields": {
             "priority": 34,
-            "description": "This is your final opportunity to share a stage with the Big Three, and your last real chance to peel off wavering voters. The moderator turns to you for your opening cross-examination. Who do you target?",
+            "description": "The Main Hall buzzes for the Runoff Debate, your last real chance to peel off wavering voters. The moderator turns to you for your opening cross-examination. Who do you target?",
             "likelihood": 1.0
         }
     },
@@ -3555,7 +3555,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1037,
         "fields": {
             "priority": 36,
-            "description": "The Debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy aides and Moheiji's PR people are already working the reporters, so how do you coordinate your own surrogates?",
+            "description": "Asougi is hosting the Post-Debate Spin Room over at the Annex Hall. Satsuki and Moheiji's surrogates are already busy working the headlines for tomorrow. What about you?",
             "likelihood": 1.0
         }
     },
@@ -3564,7 +3564,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1038,
         "fields": {
             "priority": 37,
-            "description": "The morning after the Debate, Asougi broadcasts its final pre-election polling snapshot. Your campaign is hovering right on the edge of a breakthrough, with plenty of casual, non-aligned students still undecided. With less than 48 hours before the polls open, where do you direct your volunteers for one last push?",
+            "description": "The morning after the Debate, Dokkei256 publishes their final pre-polling numbers, putting you within shouting distance of the lead. Where do you reach out for one last push before Election Day?",
             "likelihood": 1.0
         }
     },
@@ -3573,7 +3573,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1039,
         "fields": {
             "priority": 38,
-            "description": "Inside the CRC room, you gather around the desk for a potluck dinner on Election Eve. Everyone chips in with their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team on the eve of Election Day?",
+            "description": "Inside the CRC room, you gather around the desk for a potluck dinner on Election Eve. Everyone chips in their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team ahead of Election Day?",
             "likelihood": 1.0
         }
     },
@@ -3582,7 +3582,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1040,
         "fields": {
             "priority": 39,
-            "description": "Right at midnight, an emergency notice arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. Citing Clause 12-C, they allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. Clear your books by 6AM, or your campaign will be over. How do you survive this?",
+            "description": "As the clock hits midnight, General Affairs launches a formal challenge against your candidacy, alleging off-book funding and accounting irregularities. Clear your books by 6AM, or you'll be disqualified under Clause 12-C. How do you survive this?",
             "likelihood": 1.0
         }
     }
@@ -3614,7 +3614,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10003,
         "fields": {
             "question": 1002,
-            "description": "Absolutely. He's had plenty of time with little to show for it. He should step down now",
+            "description": "Absolutely. He should step down now",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": []
         }
@@ -3624,7 +3624,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10004,
         "fields": {
             "question": 1002,
-            "description": "He's clearly flawed, but demanding a resignation weeks before an election is just political theater",
+            "description": "It's concerning, but we're too close to an election anyway",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": []
         }
@@ -3634,7 +3634,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10005,
         "fields": {
             "question": 1002,
-            "description": "No. I want a proper investigation, but one incident shouldn't erase everything he's done",
+            "description": "Not really. He's the Acting President, so he has a lot to deal with",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": []
         }
@@ -3738,7 +3738,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10013,
         "fields": {
             "question": 1005,
-            "description": "I don't trust a slick operator like Moheiji, and we can't let Satsuki shut us down. We need another option",
+            "description": "Moheiji's slimy like a catfish, and we can't let Satsuki shut us down either. We need another option",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -3768,7 +3768,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10015,
         "fields": {
             "question": 1005,
-            "description": "Let's stay calm. Maybe we can present our club's achievements and reason with the Treasury before she wins?",
+            "description": "Maybe we can present our club's achievements and reason with her before she wins?",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -3783,7 +3783,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10016,
         "fields": {
             "question": 1006,
-            "description": "I'll vote for myself. Challenging the Treasury takes nerve, and I'm ready to step up",
+            "description": "Me. I might as well commit to it if we're actually doing this",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -3802,7 +3802,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10017,
         "fields": {
             "question": 1006,
-            "description": "I'll vote for Chisato. Her passion is stronger than anyone else's, and I think she's the heart of this fight",
+            "description": "Chisato. Her passion is stronger than anyone else's",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -3821,7 +3821,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10018,
         "fields": {
             "question": 1006,
-            "description": "I'll vote for Mifuyu. She's level-headed and organized; exactly the steadying presence we need against Satsuki",
+            "description": "Mifuyu. She's level-headed and organized, after all",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -3859,7 +3859,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10020,
         "fields": {
             "question": 1007,
-            "description": "Out-promise the opposition: pledge to double funding for every student organization on campus",
+            "description": "Make sure all the clubs have double the funding for their activities",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -3893,7 +3893,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10022,
         "fields": {
             "question": 1008,
-            "description": "Yes, without hesitation. We need every advantage we can get",
+            "description": "Yes, without hesitation",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -3969,7 +3969,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10026,
         "fields": {
             "question": 1009,
-            "description": "Rebrand it like '92 Perot: collect grassroots petition signatures showing students want us in this fight",
+            "description": "Rebrand it like '92 Perot. Instead, collect petition signatures to show how many want us in this fight",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -4077,7 +4077,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10034,
         "fields": {
             "question": 1012,
-            "description": "Be blunt: Satsuki's reform will disband the CRC. It might sound small, but it matters to us. Please back us",
+            "description": "Satsuki will disband our club. It sounds silly, but it matters to us",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4111,7 +4111,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10036,
         "fields": {
             "question": 1012,
-            "description": "Make a grand plea for school tradition and promise huge budget hikes for every club",
+            "description": "Make a grand plea for school tradition and promise budget hikes for every club",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -4220,7 +4220,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10043,
         "fields": {
             "question": 1015,
-            "description": "Pass the hat to the CRC members and cover the 30,000 yen out of our own pockets",
+            "description": "Pass the hat around the CRC members",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4296,7 +4296,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10047,
         "fields": {
             "question": 1016,
-            "description": "Try to recite Mifuyu's original draft off the top of my head",
+            "description": "Try to recite her original draft off the top of my head",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4326,7 +4326,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10049,
         "fields": {
             "question": 1016,
-            "description": "Set the folder aside and wing the whole speech on the fly",
+            "description": "Set it aside and wing the whole speech on the fly",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -4341,7 +4341,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10050,
         "fields": {
             "question": 1017,
-            "description": "Open the doors wide. As much as I dislike Asougi, tonight deserves the spotlight",
+            "description": "Of course! As much as I dislike Asougi, tonight deserves the spotlight",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4356,7 +4356,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10051,
         "fields": {
             "question": 1017,
-            "description": "Bar the door. They'll ruin the atmosphere and make it a circus",
+            "description": "No. They'll ruin the atmosphere and make it a circus",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -4529,7 +4529,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10061,
         "fields": {
             "question": 1022,
-            "description": "Stand openly behind FinAid students and make their treatment a core plank of our campaign",
+            "description": "Drag the Grant Conversion plan into the open and stake the whole campaign on defending them",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4559,7 +4559,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10063,
         "fields": {
             "question": 1022,
-            "description": "Keep FinAid off the flyers for now and address it from the office once we win",
+            "description": "Respect her plea and keep FinAid off the campaign trail for now",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -4574,7 +4574,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10064,
         "fields": {
             "question": 1023,
-            "description": "Ignore it and head back to my room. She's an adult, and getting involved will only invite trouble",
+            "description": "No. She's an adult. Getting involved will only invite trouble",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4589,7 +4589,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10065,
         "fields": {
             "question": 1023,
-            "description": "Walk her to the entrance and make sure she gets inside safely",
+            "description": "Yes, but only to the dorm entrance",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -4604,7 +4604,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10066,
         "fields": {
             "question": 1023,
-            "description": "Escort her all the way up the stairs to make sure she doesn't pass out on the way",
+            "description": "Yes, all the way to her room. I know her door's PIN code anyway",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -4669,7 +4669,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10071,
         "fields": {
             "question": 1025,
-            "description": "Try to laugh it off so she doesn't blame herself for the scattered papers",
+            "description": "Try to laugh it off so she doesn't blame herself",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4684,7 +4684,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10072,
         "fields": {
             "question": 1025,
-            "description": "Apologize softly and promise you won't do anything that reckless again",
+            "description": "Apologize softly and promise I won't do anything that reckless again",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -4699,7 +4699,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10073,
         "fields": {
             "question": 1026,
-            "description": "Comfort her, apologize for scaring her, and let her stay",
+            "description": "Comfort her and apologize for scaring her",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4714,7 +4714,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10074,
         "fields": {
             "question": 1026,
-            "description": "Set a gentle boundary: thank her for caring, but tell her moving in is too extreme and she should head home",
+            "description": "Thank her for caring, but tell her that she should head home for now and clear her head",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -4729,7 +4729,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10075,
         "fields": {
             "question": 1026,
-            "description": "Reprimand her for making my near-death scare all about her",
+            "description": "Tell her that everything is fine and her crying isn't helping anything",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -4752,7 +4752,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10076,
         "fields": {
             "question": 1027,
-            "description": "Pitch ourselves as the authentic outsider, calling out Satsuki's rigid cuts and Moheiji's backroom favors",
+            "description": "Make sure people know that an authentic outsider is on the ballot",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4771,7 +4771,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10077,
         "fields": {
             "question": 1027,
-            "description": "Focus on practical compromise, offering a balanced vision that protects clubs and keeps realistic budget standards",
+            "description": "Focus on practical compromise and offer a balanced vision",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -4790,7 +4790,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10078,
         "fields": {
             "question": 1027,
-            "description": "Make a personal, grassroots appeal and share why the CRC matters to us and to ordinary student life",
+            "description": "Share why small clubs like our CRC matter",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -4805,7 +4805,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10079,
         "fields": {
             "question": 1027,
-            "description": "Put the spotlight directly on the FinAid crisis, pledging to tackle campus classism and block the Grant Conversion plan",
+            "description": "Put the spotlight directly on the FinAid crisis",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
                 {
@@ -4820,7 +4820,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10080,
         "fields": {
             "question": 1028,
-            "description": "Takafuji Academy doesn't have a funding shortage. It has a Council that stopped listening",
+            "description": "Our academy doesn't have a funding shortage. We have a Council that stopped listening",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4835,7 +4835,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10081,
         "fields": {
             "question": 1028,
-            "description": "Both of you just spent five minutes talking about line items and never once mentioned the students who actually live here",
+            "description": "Highlight how neither ever once mentioned the students who actually live here",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -4850,7 +4850,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10082,
         "fields": {
             "question": 1028,
-            "description": "You both just agreed to balance the budget on the backs of FinAid students, and neither of you even had the nerve to say their name",
+            "description": "Highlight the FinAid crisis and how neither actually wants to help them",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -4869,7 +4869,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10083,
         "fields": {
             "question": 1029,
-            "description": "Triple Lock on club funding: annual increases matching inflation, headcount growth, or 2.5%, whichever is highest",
+            "description": "Triple Lock on club funding with annual increases matching inflation, headcount growth, or 2.5%, whichever is highest",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4888,7 +4888,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10084,
         "fields": {
             "question": 1029,
-            "description": "End Treasury freezes with a participatory budgeting council where club representatives vote directly on surplus funds",
+            "description": "End Treasury freezes with a Participatory Budgeting Council",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": []
         }
@@ -4917,7 +4917,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10086,
         "fields": {
             "question": 1030,
-            "description": "Reject the premise: Mouri's stalled reforms are right in front of us, no birth certificate needed",
+            "description": "Mouri's stalled reforms are right in front of us, no birth certificate needed",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -4936,7 +4936,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10087,
         "fields": {
             "question": 1030,
-            "description": "Lean in on the joke: audit Security's budget receipts before we start auditing birth registries",
+            "description": "Lean in on the joke and audit Security's budget receipts first",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -4951,7 +4951,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10088,
         "fields": {
             "question": 1030,
-            "description": "Tell KitsuNews to check their own sources before wasting everyone's time with tabloid rumors",
+            "description": "Tell her to check her own sources first",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -5000,7 +5000,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10091,
         "fields": {
             "question": 1031,
-            "description": "The answer isn't loan traps or unpaid shifts: repeal the mandatory labor requirement and issue standard grants instead",
+            "description": "Repeal the mandatory labor requirement and issue standard grants instead",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": []
         }
@@ -5010,7 +5010,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10092,
         "fields": {
             "question": 1031,
-            "description": "Reform the Oversight Committee first: without fixing how funds are managed, big promises are empty talk",
+            "description": "Reform the Oversight Committee first",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -5116,7 +5116,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10098,
         "fields": {
             "question": 1033,
-            "description": "Have Security step in to cite the violation and clear the spot",
+            "description": "Have Security step in to clear the spot",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -5135,7 +5135,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10099,
         "fields": {
             "question": 1033,
-            "description": "File a formal complaint with the Election Committee and demand Satsuki's campaign forfeit the spot",
+            "description": "File a complaint with the Election Committee and demand they forfeit the spot",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -5154,7 +5154,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10100,
         "fields": {
             "question": 1033,
-            "description": "Offer a peaceful compromise, realizing he's a FinAid student under pressure",
+            "description": "Offer a peaceful compromise",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -5272,7 +5272,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10109,
         "fields": {
             "question": 1036,
-            "description": "Doesn't your Club Reform Plan strip away campus culture and reduce student life to a cold spreadsheet?",
+            "description": "What do you see when you look at the clubs that bring life to our school: humans or numbers?",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -5321,7 +5321,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10112,
         "fields": {
             "question": 1037,
-            "description": "Send Chisato to highlight our outsider energy and contrast it with Satsuki's stiff delivery",
+            "description": "Send Chisato to highlight our outsider energy and contrast it against Satsuki's stiff delivery",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -5340,7 +5340,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10113,
         "fields": {
             "question": 1037,
-            "description": "Have Mifuyu talk with broadsheet reporters to walk through our club audit compromise and show we're serious on policy",
+            "description": "Have Mifuyu talk with broadsheet reporters and show that we're serious on policy",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
@@ -5359,7 +5359,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10114,
         "fields": {
             "question": 1037,
-            "description": "I'm not playing spin-room games. My debate answers speak for themselves, so let's pack up and head home",
+            "description": "I'm not playing these games. My debate answers speak for themselves, so let's pack up and head home",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -5374,7 +5374,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10115,
         "fields": {
             "question": 1037,
-            "description": "Why send surrogates? I'm the candidate. I'll answer the questions myself",
+            "description": "Why send surrogates? I'm the candidate",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
                 {
@@ -5521,7 +5521,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10125,
         "fields": {
             "question": 1040,
-            "description": "Stay up all night auditing every receipt with the team so our books are airtight by morning",
+            "description": "Stay up all night auditing every receipt with the team",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
                 {
@@ -5562,7 +5562,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10003,
             "candidate": 1001,
-            "answer_feedback": "Her eyes light up like you just handed her free candy. She circles the quote twice before you even finish the sentence."
+            "answer_feedback": "Her eyes light up like you just handed her free candy."
         }
     },
     {
@@ -5580,7 +5580,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10005,
             "candidate": 1001,
-            "answer_feedback": "She rolls her eyes hard enough to see the ceiling, then scribbles down \"bootlicker\" in the margin."
+            "answer_feedback": "\"Uuuuugggh...\" \"...Uh, did I say something wrong?\" \"......bootlicker\" \"What was that?\""
         }
     },
     {
@@ -5589,7 +5589,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10006,
             "candidate": 1001,
-            "answer_feedback": "She beams and circles Satsuki's name with flourish. Good thing they're too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud."
+            "answer_feedback": "\"AAAAAAAAAAH THANK YOU! anywaysgottagobye-e\" Glad your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud"
         }
     },
     {
@@ -5625,7 +5625,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10010,
             "candidate": 1001,
-            "answer_feedback": "You step in and pull her behind you. They mutter half-hearted threats and scoff off. Helping her pick up her books, you learn that her name is Aomi Isara. She bows so low, you think she's going to hit her forehead on her knees."
+            "answer_feedback": "You step in and pull her behind you. They mutter half-hearted threats, then scoff and walk off. Helping her pick up her scattered books, you learn that her name is Aomi Isara. She bows so low, you wonder how she didn't hit her forehead on her knees."
         }
     },
     {
@@ -5634,7 +5634,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10011,
             "candidate": 1001,
-            "answer_feedback": "Nobody wants a Security mark during election season. They huff off, then Isara bows once before hurrying down the hall."
+            "answer_feedback": "Kimura and his gang quickly break up in fear of Security enforcement during election season. She introduces herself as Aomi Isara, bows once, then rushes off in the opposite direction. \"Do jocks read Dippel and Poyker too?\" you mutter to yourself."
         }
     },
     {
@@ -5652,7 +5652,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10013,
             "candidate": 1001,
-            "answer_feedback": "\"Exactly,\" Chisato says, slapping the table. \"They're gonna chew us up!\""
+            "answer_feedback": "\"Exactly,\" Chisato says, swallowing her chicken wing. \"They're gonna chew us up!\""
         }
     },
     {
@@ -5670,7 +5670,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10015,
             "candidate": 1001,
-            "answer_feedback": "Dead silence around the table. \"Yuuki,\" Mifuyu says gently, \"we're line one on her cut list.\""
+            "answer_feedback": "Everyone freezes for a while, chopsticks in hand. \"Yuuki...\" Mifuyu says gently, \"we're line one on her cut list.\""
         }
     },
     {
@@ -5688,7 +5688,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10017,
             "candidate": 1001,
-            "answer_feedback": "Your slip is the only one without your name. She turns bright red and pushes the ballot box aside. \"Nice try, buddy. You're running.\""
+            "answer_feedback": "Your slip is the only one without your name. She turns red then bumps your shoulder. \"Nice try, buddy. You're running.\""
         }
     },
     {
@@ -5706,7 +5706,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10019,
             "candidate": 1001,
-            "answer_feedback": "Chisato nods, happy to keep it simple. \"Okay, but why would a kid with no clubs care, though?\" Mifuyu asks. The door knocks before you can reply."
+            "answer_feedback": "Chisato nods, happy to keep it simple. \"Okay, but why would a kid with no clubs care, though?\" Mifuyu asks. Someone knocks on the door before you can reply."
         }
     },
     {
@@ -5715,7 +5715,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10020,
             "candidate": 1001,
-            "answer_feedback": "Hazuki swallows her beer jug wrong. \"Do you think money grows on trees?\" Chisato says. Before you can answer, a sharp knock hits the door."
+            "answer_feedback": "Hazuki's beer goes down the wrong pipe. \"Do you think money grows on trees?\" Chisato says. Before you can answer, a sharp knock hits the door."
         }
     },
     {
@@ -5742,7 +5742,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10023,
             "candidate": 1001,
-            "answer_feedback": "\"Trial basis. Our rules.\" \"Fair enough. Let's see what you've got.\""
+            "answer_feedback": "\"Trial basis. Our rules.\" \"Fair enough. Let's see how far you get.\""
         }
     },
     {
@@ -5778,7 +5778,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10027,
             "candidate": 1001,
-            "answer_feedback": "Mouri doesn't argue. He just closes his notebook and checks his watch. Chisato is relieved, but you get the feeling that Mouri is already calculating his exit."
+            "answer_feedback": "\"Alright, just putting it out there,\" he says as he closes his notebook. Chisato is relieved, but you get the feeling that he's already calculating his exit."
         }
     },
     {
@@ -5814,7 +5814,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10031,
             "candidate": 1001,
-            "answer_feedback": "Kii and Ai insist on coming as a pair anyway. It goes as well as you'd expect."
+            "answer_feedback": "\"Gimme that pen.\" \"Hey, that's my pen!\" \"You've got two!\" \"Don't steal MINE!\""
         }
     },
     {
@@ -5841,7 +5841,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10034,
             "candidate": 1001,
-            "answer_feedback": "\"AT LEAST HE'S HONEST!\""
+            "answer_feedback": "\"AT LEAST HE'S HONEST!\" someone yells from the back. \"GOOD LUCK!\" someone else yells."
         }
     },
     {
@@ -5850,7 +5850,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10035,
             "candidate": 1001,
-            "answer_feedback": "You're just not that cool, sorry."
+            "answer_feedback": "They've watched you sleep through third-period math for a year. Suddenly talking like a TV pundit just gets you weird looks."
         }
     },
     {
@@ -5877,7 +5877,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10038,
             "candidate": 1001,
-            "answer_feedback": "They still print your name as \"Ooshima,\" but at least your actual quote makes it in."
+            "answer_feedback": "They still print your name as \"Ooshima,\" which drives Oboro crazy, but at least your actual quote makes it in."
         }
     },
     {
@@ -5886,7 +5886,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10039,
             "candidate": 1001,
-            "answer_feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you \"Oshima\" anyway."
+            "answer_feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you thin-skinned and prints your name as \"Oshima\" anyway."
         }
     },
     {
@@ -5904,7 +5904,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10041,
             "candidate": 1001,
-            "answer_feedback": "\"Alright,\" they say, voice as flat as Kansas."
+            "answer_feedback": "\"Alright,\" they say. You get the help, not the Comiket hustle though."
         }
     },
     {
@@ -5976,7 +5976,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10049,
             "candidate": 1001,
-            "answer_feedback": "Adrenaline kicks in and you actually land two jokes about Treasury's budget tables. Asougi: \"Flash Poll: Yuuki 31%, Satsuki 28%, Moheiji 25%.\""
+            "answer_feedback": "Adrenaline kicks in and you actually land a joke about Treasury's budget tables. Asougi: \"Flash Poll: Yuuki 31%, Satsuki 28%, Moheiji 25%.\""
         }
     },
     {
@@ -5985,7 +5985,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10050,
             "candidate": 1001,
-            "answer_feedback": "\"Come on in!\" \"Cheeeeeeeeeese! Yoooo! Hallo every-\" \"SIT DOWN OBORO\" \"Owww, do you really need the spatula?\""
+            "answer_feedback": "\"Come on in!\" \"Cheeeeeeeeeese! Yoooo! Hallo every-\" \"Sit down Oboro!!!\" \"Owwwww, do you REALLY need the spatula?!\""
         }
     },
     {
@@ -6084,7 +6084,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10061,
             "candidate": 1001,
-            "answer_feedback": "Chisato stares at the pavement, clearly worried you just made a crusade out of this."
+            "answer_feedback": "Chisato stares at the pavement, unable to tell you that you just painted a target on Isara's back."
         }
     },
     {
@@ -6102,7 +6102,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1001,
-            "answer_feedback": "Isara's shoulders drop in relief at not being put on a poster. \"Yeah, let's save that for later,\" Chisato says."
+            "answer_feedback": "Isara's shoulders drop in relief at not being put on a poster. \"Yeah, let's save that for later,\" Chisato says, a bit hesitant."
         }
     },
     {
@@ -6129,7 +6129,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10066,
             "candidate": 1001,
-            "answer_feedback": "You get her safely inside her room, but you come out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down, beeline the first unlocked door you find, and realize too late you just barged into Satsuki's room."
+            "answer_feedback": "You get her safely inside her room, but you come out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down the hall, beeline for the first unlocked door you find, and realize too late that you just barged into Satsuki's room."
         }
     },
     {
@@ -6174,7 +6174,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10071,
             "candidate": 1001,
-            "answer_feedback": "\"Hey, at least the primers made it.\" \"You idiot...\""
+            "answer_feedback": "\"Hey, at least I caught the primers...\" \"You idiot...\""
         }
     },
     {
@@ -6192,7 +6192,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10073,
             "candidate": 1001,
-            "answer_feedback": "You pull her close until the shaking stops. Between sobs, it all finally comes out: her younger brother's accident, the chocolate bar he never got to eat, and the screech of brakes. When her breathing evens out, she wipes her eyes on your sleeve. \"I called our parents. I'll be here for a while. Don't argue.\""
+            "answer_feedback": "\"Sorry...\" You pull her into a hug until the shaking stops. Between sobs, it all finally comes out: her younger brother's accident, the chocolate bar she didn't let him eat, and the screech of brakes. When her breathing evens out, she wipes her eyes on your sleeve. \"I called our parents. I'll be here for a while. Don't argue.\""
         }
     },
     {
@@ -6201,7 +6201,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10074,
             "candidate": 1001,
-            "answer_feedback": "She lifts up, folds her knees, then sinks her head into them for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
+            "answer_feedback": "She sits up, folds her knees, then sinks her head into them for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
         }
     },
     {
@@ -6255,7 +6255,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10080,
             "candidate": 1001,
-            "answer_feedback": "You ignore the line items and go straight for the jugular. Both of them look slightly annoyed when the balcony erupts."
+            "answer_feedback": "You ignore what they said and go straight for the jugular. Both of them look slightly annoyed when the balcony erupts."
         }
     },
     {
@@ -6273,7 +6273,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10082,
             "candidate": 1001,
-            "answer_feedback": "The FinAid section explodes into cheers while the middle rows look like you just threw a plate at Gordon Ramsay."
+            "answer_feedback": "The FinAid section explodes into cheers, while the middle rows look like you just threw a plate at Gordon Ramsay."
         }
     },
     {
@@ -6300,7 +6300,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10085,
             "candidate": 1001,
-            "answer_feedback": "Letting clubs shop off-campus costs the school zero yen, you say. Mouri's face goes stone-cold, and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder."
+            "answer_feedback": "Letting clubs shop off-campus costs the school zero yen, you say. Mouri's face goes stone-cold and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder."
         }
     },
     {
@@ -6318,7 +6318,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10087,
             "candidate": 1001,
-            "answer_feedback": "\"Why bother about his birth certificate if he already lives by the first rule of spending: why buy one padlock when you can have two at twice the price?\""
+            "answer_feedback": "\"He already lives by the first rule of spending: why buy one padlock when you can have two at twice the price?\""
         }
     },
     {
@@ -6327,7 +6327,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10088,
             "candidate": 1001,
-            "answer_feedback": "Kirsche huffs and sits down. Tomorrow's KitsuNews calls you \"Mouri's favorite hall monitor.\""
+            "answer_feedback": "Kirsche huffs and sits down. Tomorrow's KitsuNews calls you \"Mouris Schoßhund mit Klemmbrett.\""
         }
     },
     {
@@ -6363,7 +6363,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10092,
             "candidate": 1001,
-            "answer_feedback": "\"Did you steal Satsuki's notes, Non-chan?\" asks Mifuyu."
+            "answer_feedback": "Mifuyu asks: \"Did you steal Satsuki's notes, Non-chan?\""
         }
     },
     {
@@ -6390,7 +6390,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10095,
             "candidate": 1001,
-            "answer_feedback": "You buy a round of canned coffee and talk it out face-to-face. Nobody flips."
+            "answer_feedback": "You buy a round of canned coffee and talk it out face-to-face. At least you know they're resolute in their support."
         }
     },
     {
@@ -6417,7 +6417,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10098,
             "candidate": 1001,
-            "answer_feedback": "Two uniformed Security officers show up within minutes and march Satsuki's kid off the plaza. Passersby stare at you like you're Alison Ettel."
+            "answer_feedback": "Security officers show up within minutes and march Satsuki's kid off the plaza. Passersby stare at you like you're Alison Ettel."
         }
     },
     {
@@ -6516,7 +6516,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10110,
             "candidate": 1001,
-            "answer_feedback": "Satsuki repeats her solvency line verbatim. \"Does she work for Navient?\" you think to yourself."
+            "answer_feedback": "Satsuki repeats her solvency line verbatim. \"Does she work for Sallie Mae?\" you think to yourself."
         }
     },
     {
@@ -6525,7 +6525,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10111,
             "candidate": 1001,
-            "answer_feedback": "Bad call picking a fight on procurement law. She cites three bylaws off memory and buries you alive."
+            "answer_feedback": "Bad call picking a fight on procurement law. She cites three bylaws off memory and buries you."
         }
     },
     {
@@ -6588,7 +6588,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10118,
             "candidate": 1001,
-            "answer_feedback": "Non-chan rolls out a custom-wired podium with a salvaged PA array and a mic stand that hums like a microwave. A line of students vents about the Council through it until the bell rings."
+            "answer_feedback": "Non-chan rolls out her latest soapbox upgrade—now sporting a full concert PA stack and blinking hazard lights, loud enough to rattle windows across the quad. A line of students vent-yell about the Council through it until either the bell rings or your own ears do."
         }
     },
     {
@@ -6624,7 +6624,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10122,
             "candidate": 1001,
-            "answer_feedback": "Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit. Two Election Committee members glare at you on their way out."
+            "answer_feedback": "Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit."
         }
     },
     {
@@ -9084,6 +9084,10 @@ tooltipList = [
         "explanationText": "Yuuki's signature homemade dessert: a rolled sponge cake filled with whipped cream and tropical fruit. He sometimes swaps in palm sugar, agar, or condensed milk picked up cheap from Indonesian grocers in Ginji-cho, though never chocolate. They're a staple of CRC meetings and occasionally double as campaign bribery."
     },
     {
+        "searchString": "Aunt Nonomi",
+        "explanationText": "Old chapel staff member and friend of Yuuki's mother."
+    },
+    {
         "searchString": "Clause 12-C",
         "explanationText": "The Election Bylaw letting the Election Committee summon any campaign for a snap audit after an allegation of off-book funding. Miss the deadline at 6AM on Election Day, and your ticket is automatically pulled from the ballot."
     },
@@ -9183,7 +9187,7 @@ tooltipList = [
     },
     {
         "searchString": "Kirsche",
-        "explanationText": "Kirsche Verstahl is an eccentric, sharp-tongued student reporter for KitsuNews. Born in Dusseldorf, Germany, she spent most of her early years there before moving to Japan, slipping into German whenever she gets worked up. Known for her theatrical delivery, smug grin, and loud anti-establishment tirades against \"campus bureaucrats\" and \"Big Three elitists,\" she ambushes candidates with bizarre, loaded questions at public forums while hawking exam tonics."
+        "explanationText": "Kirsche Verstahl is an eccentric, sharp-tongued student reporter for KitsuNews. Born in Düsseldorf, Germany, she spent most of her early years there before moving to Japan, slipping into German whenever she gets worked up. Known for her theatrical delivery, smug grin, and loud anti-establishment tirades against \"campus bureaucrats\" and \"Big Three elitists,\" she ambushes candidates with bizarre, loaded questions at public forums while hawking exam tonics."
     },
     {
         "searchString": "Michiru",
@@ -9307,7 +9311,7 @@ tooltipList = [
     },
     {
         "searchString": "2003",
-        "explanationText": "The last election in which someone from outside the Big Three cleared the 10% Primary threshold. Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest wave against the tripartisan poll tax proposal before getting crushed in the Runoff."
+        "explanationText": "The last election in which someone from outside the Big Three cleared the 10% Primary threshold. Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest wave against the tripartisan Community Charge proposal before getting crushed in the Runoff."
     },
     {
         "searchString": "Ami",
@@ -9385,7 +9389,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You're walking through the halls when you're cornered by a persistent Asougi reporter. She thrusts a clipboard in your face, eager to get your thoughts for her latest campus-wide opinion poll. Do you want to take it?"
+        "prompt": "It's another boring day of classes when you walk through the campus hallways. You see an ash-haired, glasses-wearing reporter in the distance. You try to avoid eye contact, but she notices you anyway and rushes towards you. \"Hi, there! I'm from Asougi. Can I ask you a few things for our opinion polls?\""
     },
     "Q02": {
         "id": "Q02",
@@ -9394,7 +9398,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Absolutely. He's had plenty of time with little to show for it. He should step down now",
+                "text": "Absolutely. He should step down now",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9410,14 +9414,14 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Her eyes light up like you just handed her free candy. She circles the quote twice before you even finish the sentence."
+                        "feedback": "Her eyes light up like you just handed her free candy."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "He's clearly flawed, but demanding a resignation weeks before an election is just political theater",
+                "text": "It's concerning, but we're too close to an election anyway",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9429,7 +9433,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "No. I want a proper investigation, but one incident shouldn't erase everything he's done",
+                "text": "Not really. He's the Acting President, so he has a lot to deal with",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9450,12 +9454,12 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "She rolls her eyes hard enough to see the ceiling, then scribbles down \"bootlicker\" in the margin."
+                        "feedback": "\"Uuuuugggh...\" \"...Uh, did I say something wrong?\" \"......bootlicker\" \"What was that?\""
                     }
                 ]
             }
         ],
-        "prompt": "The Oosawa Scandal has been hanging over President Mouri, especially with Oosawa testifying that she was acting under his orders. Despite failing to pass the structural reforms he promised, he insists on riding out the rest of his term. Given that record, do you think his legacy is ruined and he should resign immediately?"
+        "prompt": "I'm sure you've heard a lot of things about the Oosawa Scandal. (\"Oh, did you come back from watching the hearing, by any chance?\" \"No, just walking back from my clubroom.\") Anyway, despite Oosawa's testimony directly implicating President Mouri in the scandal, he said that stepping down from his office is \"off the table.\" Do you agree that his handling has been a mistake?"
     },
     "Q03": {
         "id": "Q03",
@@ -9495,7 +9499,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "She beams and circles Satsuki's name with flourish. Good thing they're too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud."
+                        "feedback": "\"AAAAAAAAAAH THANK YOU! anywaysgottagobye-e\" Glad your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud"
                     }
                 ]
             },
@@ -9579,7 +9583,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "With President Mouri on his way out regardless of how his term concludes, who do you plan on voting for in the upcoming Student Council Presidential Election? Choose from the following options she gave you:"
+        "prompt": "\"Lastly, who do you plan on voting for in the upcoming election?\" Choose from the following options she gave you:"
     },
     "Q04": {
         "id": "Q04",
@@ -9609,7 +9613,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You step in and pull her behind you. They mutter half-hearted threats and scoff off. Helping her pick up her books, you learn that her name is Aomi Isara. She bows so low, you think she's going to hit her forehead on her knees."
+                        "feedback": "You step in and pull her behind you. They mutter half-hearted threats, then scoff and walk off. Helping her pick up her scattered books, you learn that her name is Aomi Isara. She bows so low, you wonder how she didn't hit her forehead on her knees."
                     }
                 ]
             },
@@ -9632,7 +9636,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Nobody wants a Security mark during election season. They huff off, then Isara bows once before hurrying down the hall."
+                        "feedback": "Kimura and his gang quickly break up in fear of Security enforcement during election season. She introduces herself as Aomi Isara, bows once, then rushes off in the opposite direction. \"Do jocks read Dippel and Poyker too?\" you mutter to yourself."
                     }
                 ]
             },
@@ -9660,7 +9664,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "After surviving that interrogation, you resume your walk down the hall, only to be stopped by raised voices around the corner. A group of Track Team students has backed a quiet, timid girl into a locker, mocking her distinct FinAid badge and kicking her bag like a football. What do you do?"
+        "prompt": "After surviving that interrogation, you continue your walk down the hallways when you hear raised voices by the lockers. The notorious Track Team bullies have apparently backed a quiet, timid girl into a corner. They're mocking her FinAid badge and kicking her bag around like a football. What do you do?"
     },
     "Q05": {
         "id": "Q05",
@@ -9669,7 +9673,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "I don't trust a slick operator like Moheiji, and we can't let Satsuki shut us down. We need another option",
+                "text": "Moheiji's slimy like a catfish, and we can't let Satsuki shut us down either. We need another option",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9690,7 +9694,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"Exactly,\" Chisato says, slapping the table. \"They're gonna chew us up!\""
+                        "feedback": "\"Exactly,\" Chisato says, swallowing her chicken wing. \"They're gonna chew us up!\""
                     }
                 ]
             },
@@ -9720,7 +9724,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Let's stay calm. Maybe we can present our club's achievements and reason with the Treasury before she wins?",
+                "text": "Maybe we can present our club's achievements and reason with her before she wins?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9741,12 +9745,12 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Dead silence around the table. \"Yuuki,\" Mifuyu says gently, \"we're line one on her cut list.\""
+                        "feedback": "Everyone freezes for a while, chopsticks in hand. \"Yuuki...\" Mifuyu says gently, \"we're line one on her cut list.\""
                     }
                 ]
             }
         ],
-        "prompt": "Satsuki has just dropped a bombshell by releasing her manifesto early. Her flagship proposal is the Club Reform Plan: a strict, numbers-driven audit designed to defund or dissolve unproductive groups. With the CRC listed top of the chopping block, panic erupts in the club room. Even Hazuki, usually too busy chugging her beer jug or teasing you about that old drunken kiss, visibly stiffens at the mention of Satsuki. How do you respond to this crisis?"
+        "prompt": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency, which isn't surprising, but her core plank is: through her Club Reform Plan, she pledges to disband unproductive clubs and student organizations. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?"
     },
     "Q06": {
         "id": "Q06",
@@ -9755,7 +9759,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "I'll vote for myself. Challenging the Treasury takes nerve, and I'm ready to step up",
+                "text": "Me. I might as well commit to it if we're actually doing this",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9783,7 +9787,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "I'll vote for Chisato. Her passion is stronger than anyone else's, and I think she's the heart of this fight",
+                "text": "Chisato. Her passion is stronger than anyone else's",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9804,14 +9808,14 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Your slip is the only one without your name. She turns bright red and pushes the ballot box aside. \"Nice try, buddy. You're running.\""
+                        "feedback": "Your slip is the only one without your name. She turns red then bumps your shoulder. \"Nice try, buddy. You're running.\""
                     }
                 ]
             },
             {
                 "index": 3,
                 "cond": "",
-                "text": "I'll vote for Mifuyu. She's level-headed and organized; exactly the steadying presence we need against Satsuki",
+                "text": "Mifuyu. She's level-headed and organized, after all",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9872,14 +9876,14 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Chisato nods, happy to keep it simple. \"Okay, but why would a kid with no clubs care, though?\" Mifuyu asks. The door knocks before you can reply."
+                        "feedback": "Chisato nods, happy to keep it simple. \"Okay, but why would a kid with no clubs care, though?\" Mifuyu asks. Someone knocks on the door before you can reply."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Out-promise the opposition: pledge to double funding for every student organization on campus",
+                "text": "Make sure all the clubs have double the funding for their activities",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9905,7 +9909,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Hazuki swallows her beer jug wrong. \"Do you think money grows on trees?\" Chisato says. Before you can answer, a sharp knock hits the door."
+                        "feedback": "Hazuki's beer goes down the wrong pipe. \"Do you think money grows on trees?\" Chisato says. Before you can answer, a sharp knock hits the door."
                     }
                 ]
             },
@@ -9943,7 +9947,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Now that it's official, the CRC room has geared up for Election HQ mode. You need at least 10% of the popular vote to make the Runoff, but your campaign won't even get off the ground without a clear manifesto. What will be the main priority of your campaign?"
+        "prompt": "\"Congrats on the win!\" Hazuki cheers, lifting her jug. It's going to be a tough challenge to meet the 10% Primary cutoff, but your clubmates believe in you 100%. Now that you're actually in this, though, Non-chan asks: \"So, what's the plan?\""
     },
     "Q08": {
         "id": "Q08",
@@ -9952,7 +9956,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Yes, without hesitation. We need every advantage we can get",
+                "text": "Yes, without hesitation",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10011,7 +10015,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"Trial basis. Our rules.\" \"Fair enough. Let's see what you've got.\""
+                        "feedback": "\"Trial basis. Our rules.\" \"Fair enough. Let's see how far you get.\""
                     }
                 ]
             },
@@ -10099,14 +10103,14 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "Your clubmates hate the stuffiness, and two sophomores ask if you're angling for a Security gig."
+                        "feedback": "Your clubmates hate the stuffiness, and a few sophomores ask if you're angling for Mouri's VP too."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Soften the ground game: let Security handle logistics, but keep ours in charge of student outreach",
+                "text": "Security can handle the logistics, but we'll be in charge of outreach",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10147,7 +10151,7 @@ const takafujiBank = {
                                 "val": 3
                             }
                         ],
-                        "feedback": "You tell him to let your clubmates hand out the papers. Mouri notices your point and doesn't complain."
+                        "feedback": "You tell him to let your clubmates hand out the books. Mouri notices your point and doesn't complain."
                     }
                 ]
             },
@@ -10190,7 +10194,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Mouri hands you a drafted manifesto, Contract with Takafuji, and offers plainclothes Security aides to run structured canvassing and voter commitment cards. How do you execute it?"
+        "prompt": "\"Whoa, so thick. What is this?\" you ask Mouri as he hands you a thick book. \"Your manifesto. Give it a skim tonight.\" The title says \"Contract with Takafuji: The Bold Plan to Change Takafuji,\" and it's 196 pages long. \"I can also lend you our people to get these around. Just say the word.\""
     },
     "Q09B": {
         "id": "Q09B",
@@ -10237,7 +10241,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Rebrand it like '92 Perot: collect grassroots petition signatures showing students want us in this fight",
+                "text": "Rebrand it like '92 Perot. Instead, collect petition signatures to show how many want us in this fight",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10291,12 +10295,12 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Mouri doesn't argue. He just closes his notebook and checks his watch. Chisato is relieved, but you get the feeling that Mouri is already calculating his exit."
+                        "feedback": "\"Alright, just putting it out there,\" he says as he closes his notebook. Chisato is relieved, but you get the feeling that he's already calculating his exit."
                     }
                 ]
             }
         ],
-        "prompt": "Mouri called a private strategy meeting to discuss your ground game. Despite your early buzz, he warns that casual supporters rarely follow through on Primary Day. His solution? Handing out supporter commitment cards to voters and volunteers to lock in hard votes. He argues that against Treasury's organized machine, verified commitments are the only numbers you can count on. Do you go ahead with this strategy?"
+        "prompt": "Mouri called you and Chisato for a strategy meeting. He talks through his experience getting Oosawa elected in the first place, then walks you through the harsh reality of Independent tickets: your voters rarely follow through on Election Day. To remedy this, he suggests handing out voter commitment cards to make sure you have a floor of votes to work from. Do you agree?"
     },
     "Q09-2B": {
         "id": "Q09-2B",
@@ -10395,7 +10399,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "Kii and Ai insist on coming as a pair anyway. It goes as well as you'd expect."
+                        "feedback": "\"Gimme that pen.\" \"Hey, that's my pen!\" \"You've got two!\" \"Don't steal MINE!\""
                     }
                 ]
             }
@@ -10480,7 +10484,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Hand out flyers directly outside the FinAid Office to reach students the mainstream posters ignore",
+                "text": "Hand out flyers directly outside the FinAid Office to reach students that the Big Three ignore",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10501,12 +10505,12 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "The FinAid kids look stunned that a candidate actually walked down their hallway."
+                        "feedback": "The FinAid kids look stunned that a candidate actually walked down their hallway. You try not to notice the death stares from Security patrols you walked past."
                     }
                 ]
             }
         ],
-        "prompt": "With Mouri shown the door, the reality of running a true Independent campaign hits immediately. Entering the Primary ballot is easy enough, alongside at least a hundred other optimistic nobodies whose posters crowd the courtyard walls. The real problem is visibility: without Security's backing, your face is buried in a sea of jokesters. How do you carve out an actual presence?"
+        "prompt": "Now that Security affiliation is a no-go, you'll have to run everything by yourselves. You know full well just how hard an Independent run would be: it took a disastrous Community Charge proposal for the last guy to even make the Runoff. How do you even make a name for yourself above the sea of joke candidates?"
     },
     "Q10A": {
         "id": "Q10A",
@@ -10515,7 +10519,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Treat her like a friend: buy her warm milk from a vending machine and chat casually on the walk",
+                "text": "Treat her like a friend",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10536,14 +10540,14 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Michiru blinks at the warm milk can like you handed her an alien artifact, then takes it anyway. \"I like that one, especially with grated apples,\" she says, pointing at a curry roux."
+                        "feedback": "You treat her to a box of strawberry milk and talk about the Monkeys with her. Michiru blinks at the milk box like you handed her an alien artifact, then takes it anyway. \"I like that one, especially with grated apples,\" she says, pointing at a curry roux."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Keep it strictly business: ignore her, buy the groceries, and head straight back to HQ",
+                "text": "Keep it strictly business and pretend she isn't there",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10582,7 +10586,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Heading to Takos for curry ingredients, you're suddenly shadowed by Michiru. When you ask why she's following you to the grocery store, she deadpans and produces an order slip bearing Mouri's seal: Close Protection and Operations Monitoring Detail. On top of funding you, Mouri assigned a minder to keep you safe and keep tabs on you. How do you handle your new shadow?"
+        "prompt": "The Monkeys say they're hungry for chicken katsu curry, then somehow convince you into going to Takos to buy the ingredients. The walk feels creepy, though, as if someone is following you. You end up being right when you notice Michiru three steps behind you. When you ask why, she hands you a passport-sized book from Mouri: Close Protection and Operations Monitoring Detail. How do you handle your new bodyguard(?)"
     },
     "Q10BC": {
         "id": "Q10BC",
@@ -10625,7 +10629,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Ever since you announced your candidacy, you've had a nagging feeling that someone's trailing you whenever you're out in public. While heading to Takos for curry ingredients, the shopkeeper rings you up with a worn sigh, murmuring that off-campus discounters are squeezing her margins and the 80% Rule is the only thing keeping the store afloat, before tensing slightly when you talk about Chisato. On the walk back, that feeling of being watched returns, and you catch a shadow out of the corner of your eye. What do you do?"
+        "prompt": "Ever since you became a candidate, you've got this nagging feeling that somebody is following you. The Monkeys keep hassling you for curry, so you relent and go to Takos to buy the ingredients. There, the shopkeeper talks to you about the store falling on tough times due to increased competition from the big-box discounters over in Ginji-cho. She says that the 80% Rule is the only reason she can even continue running her store these days. You try to humor her with a story about Chisato, but she noticeably tenses up when you talk about her. On the way back, that feeling of being watched returns, and you catch a shadow out of the corner of your eye. What do you do?"
     },
     "Q11": {
         "id": "Q11",
@@ -10634,7 +10638,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Be blunt: Satsuki's reform will disband the CRC. It might sound small, but it matters to us. Please back us",
+                "text": "Satsuki will disband our club. It sounds silly, but it matters to us",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10660,7 +10664,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "\"AT LEAST HE'S HONEST!\""
+                        "feedback": "\"AT LEAST HE'S HONEST!\" someone yells from the back. \"GOOD LUCK!\" someone else yells."
                     }
                 ]
             },
@@ -10698,14 +10702,14 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You're just not that cool, sorry."
+                        "feedback": "They've watched you sleep through third-period math for a year. Suddenly talking like a TV pundit just gets you weird looks."
                     }
                 ]
             },
             {
                 "index": 3,
                 "cond": "",
-                "text": "Make a grand plea for school tradition and promise huge budget hikes for every club",
+                "text": "Make a grand plea for school tradition and promise budget hikes for every club",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10789,7 +10793,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "They still print your name as \"Ooshima,\" but at least your actual quote makes it in."
+                        "feedback": "They still print your name as \"Ooshima,\" which drives Oboro crazy, but at least your actual quote makes it in."
                     }
                 ]
             },
@@ -10817,7 +10821,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you \"Oshima\" anyway."
+                        "feedback": "You spend ninety seconds on phonetics. Tomorrow's blurb calls you thin-skinned and prints your name as \"Oshima\" anyway."
                     }
                 ]
             }
@@ -10831,7 +10835,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Let Security run the booth and ground operations entirely",
+                "text": "Let them run the booth and ground operations entirely",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10874,7 +10878,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Put Security staff strictly on backend logistics. The CRC members can man the front booth",
+                "text": "Put them strictly on backend logistics",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10938,7 +10942,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "While discussing how to staff your booth and distribute flyers, two uniformed Security members enter the CRC room carrying heavy equipment crates. They inform you that per Mouri's directive, Security has assigned a six-person detail to handle your campaign logistics, printing, and booth operations. How do you deploy them?"
+        "prompt": "Two Security officers enter the CRC room carrying heavy equipment crates. They inform you that per Mouri's directive, Security has assigned a six-person detail to handle your campaign logistics and booth operations. How do you deploy them?"
     },
     "Q13BCD": {
         "id": "Q13BCD",
@@ -11001,7 +11005,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"Alright,\" they say, voice as flat as Kansas."
+                        "feedback": "\"Alright,\" they say. You get the help, not the Comiket hustle though."
                     }
                 ]
             },
@@ -11034,7 +11038,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "To get this campaign off the ground, you need a dedicated Supporters' Association to handle the grueling labor. You've reached out to your friends Reiji and Ariake over at the Garage Kit and Doujin Clubs to lead the charge. They're willing to mobilize their members with one catch: they want permission to sell their club goods directly from your booth. How do you respond?"
+        "prompt": "You need to have a Supporters' Association to help you get your word out. Reiji and Ariake are happy to help you on one condition: let them sell their merch from your Primary festival booth."
     },
     "Q14A": {
         "id": "Q14A",
@@ -11145,12 +11149,12 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "\"This is gonna come back to us, Yuuki,\" Mifuyu warns."
+                        "feedback": "Oboro nearly cries when he sees the snack crate coming in. \"We're gonna get audited for this...\""
                     }
                 ]
             }
         ],
-        "prompt": "Mouri's office wires 70,000 yen for your campaign ledger: no questions asked, no repayment required. While other Independents scrape by on bake sales and pocket money, you're suddenly flush. Still, Mifuyu warns that untraceable Security cash is risky: spend too flashily, and Asougi will come sniffing. How do you allocate this?"
+        "prompt": "Mifuyu is busy writing your speech when her bank sends her an email. 70,000 yen has just appeared in your campaign account, wired straight from Mouri's office. \"No need to pay it back. Just spend it well,\" the note says. She's both happy and worried about the cash: if you spend it wrong, Asougi would surely know about it. What do you do?"
     },
     "Q14BCD": {
         "id": "Q14BCD",
@@ -11159,7 +11163,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Pass the hat to the CRC members and cover the 30,000 yen out of our own pockets",
+                "text": "Pass the hat around the CRC members",
                 "outcomes": [
                     {
                         "cond": "",
@@ -11295,7 +11299,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Mifuyu sits you down to go over the state of the campaign coffers, and the math is sobering. To print flyers, hire basic sound equipment, and maintain a presence across campus, you need a bare minimum of 30,000 yen, and 50,000 yen if you want to play it safe. How do you raise the required funds?"
+        "prompt": "Mifuyu pulls you in for a chat about your campaign budget, which has been bothering her all day. She calculates that you'd need a bare minimum of 30,000 yen to get anything done, and ideally 50,000 yen to play it safe. How do you raise the funds?"
     },
     "Q15": {
         "id": "Q15",
@@ -11304,7 +11308,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Try to recite Mifuyu's original draft off the top of my head",
+                "text": "Try to recite her original draft off the top of my head",
                 "outcomes": [
                     {
                         "cond": "",
@@ -11360,7 +11364,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Set the folder aside and wing the whole speech on the fly",
+                "text": "Set it aside and wing the whole speech on the fly",
                 "outcomes": [
                     {
                         "cond": "[Poise >= 3]",
@@ -11386,7 +11390,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Adrenaline kicks in and you actually land two jokes about Treasury's budget tables. Asougi: \"Flash Poll: Yuuki 31%, Satsuki 28%, Moheiji 25%.\""
+                        "feedback": "Adrenaline kicks in and you actually land a joke about Treasury's budget tables. Asougi: \"Flash Poll: Yuuki 31%, Satsuki 28%, Moheiji 25%.\""
                     },
                     {
                         "cond": "[Poise 0..2]",
@@ -11433,7 +11437,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "It's finally Primary Day, and the Main Hall is overflowing with thousands of Takafuji students. You line up in the speech queue, but in the frantic rush to the podium, you accidentally grabbed the wrong envelope from Mifuyu's desk. How do you handle your time at the mic?"
+        "prompt": "It's finally Primary Day. Festival booths line the campus from end to end, and you spend too much time milling around. Noticing that you're almost late, you rush back to your booth and grab the wrong envelope from Mifuyu's desk before joining the speech queue. She tries to catch up with you, but runs out of breath quickly. Without enough time to swap the envelopes, what do you do with your speech?"
     },
     "Q16": {
         "id": "Q16",
@@ -11442,7 +11446,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Open the doors wide. As much as I dislike Asougi, tonight deserves the spotlight",
+                "text": "Of course! As much as I dislike Asougi, tonight deserves the spotlight",
                 "outcomes": [
                     {
                         "cond": "",
@@ -11458,14 +11462,14 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"Come on in!\" \"Cheeeeeeeeeese! Yoooo! Hallo every-\" \"SIT DOWN OBORO\" \"Owww, do you really need the spatula?\""
+                        "feedback": "\"Come on in!\" \"Cheeeeeeeeeese! Yoooo! Hallo every-\" \"Sit down Oboro!!!\" \"Owwwww, do you REALLY need the spatula?!\""
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Bar the door. They'll ruin the atmosphere and make it a circus",
+                "text": "No. They'll ruin the atmosphere and make it a circus",
                 "outcomes": [
                     {
                         "cond": "",
@@ -11486,7 +11490,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Right at 8PM, a loud knock hits the club room door. It's Hidaka again, now hauling a camera, tripod, and full broadcast rig. Asougi only sends live crews to candidates with a real shot to make the Runoff, and they want to film your live reactions. Do you let them in?"
+        "prompt": "Right at 6PM, a loud knock hits the club room door. \"Hi there! Can you open the door for us? These cameras are REALLY heavy...\" That's clearly Hidaka behind the door. Asougi only sends their crew to candidates who are likely to make the Runoff, so do you let them in?"
     },
     "Q16-Alt": {
         "id": "Q16-Alt",
@@ -11539,7 +11543,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "8PM passes in heavy silence. Unlike the major campaign HQs where news crews are crammed wall-to-wall, no broadcast teams come knocking on the CRC's door. How do you spend the final hours?"
+        "prompt": "You were hoping for that knock on the door at 6PM. It never comes, so a Primary defeat is all but certain. How do you spend the evening?"
     },
     "Q17": {
         "id": "Q17",
@@ -11558,7 +11562,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Asougi's live broadcast opens with the Big Three all but assured Runoff slots. Attention turns to the real question: will an Independent break the cold streak for the first time since 2003? Whatever happens next is in the student body's hands now."
+        "prompt": "Asougi's live broadcast opens with the Big Three all but assured Runoff slots. That's about as expected as a Meijo Line train delayed from a \"personal injury accident,\" so attention quickly turns to the much more interesting question: Can an Independent finally make the Runoff for the first time since 2003?"
     },
     "Q18A": {
         "id": "Q18A",
@@ -11646,8 +11650,8 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Against all odds, you made the Runoff alongside the Big Three! Better yet, you're the sole Independent left, since Shirakawa Ayame narrowly missed the 10% cut, setting up a clean three-way race. Before the celebration even starts, Mouri arrives with an admission: rogue Katagiri officers in Security tried to run Ayame as a spoiler against you. He promises he's cleaning house inside Security imminently. How do you respond?",
-        "prompt_two_ind": "Against all odds, you made the Runoff alongside the Big Three! Yet dread quickly clouds the room: a second Independent, Shirakawa Ayame, also cleared 10%, splitting the anti-establishment vote. Before anyone can process the headache, Mouri arrives with an admission: rogue Katagiri officers in Security ran Ayame as a spoiler. He promises he's handling her disqualification imminently. How do you respond?"
+        "prompt": "Congratulations on surviving the Primary! The good news doesn't end there either. Since Shirakawa Ayame narrowly missed the 10% cut, most anti-establishment voters should break your way, setting up a clean three-way Runoff. Before the celebration can start, however, Mouri arrives with an admission: Katagiri officers were the ones behind Ayame's attempted spoiler campaign against you. He promises he's cleaning house imminently. How do you respond?",
+        "prompt_two_ind": "Congratulations on surviving the Primary! Unfortunately, Shirakawa Ayame has also cleared 10%, making the Runoff infinitely messier since she splits your anti-establishment voters. Before anyone can even process the headache, Mouri arrives with an admission: Katagiri officers were the ones behind Ayame's attempted spoiler campaign against you. He promises he's handling her disqualification imminently. How do you respond?"
     },
     "Q18BD": {
         "id": "Q18BD",
@@ -11710,8 +11714,8 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Against all odds, you made the Runoff alongside the Big Three! Better yet, you're the only Independent left standing, since Shirakawa Ayame narrowly missed the 10% cut. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. Before the celebration can truly begin, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?",
-        "prompt_two_ind": "Against all odds, you made the Runoff alongside the Big Three! The celebration doesn't last long, though. A second Independent, Shirakawa Ayame, also cleared the 10% cut, splitting the anti-establishment vote. Before anyone can even process the headache, Mouri texts Chisato asking for a quick, late-night strategy check-in. How do you handle his summon?"
+        "prompt": "Congratulations on surviving the Primary! The good news doesn't end there either. Since you're the only Independent to make the cut, most anti-establishment voters should break your way, setting up a clean three-way Runoff. Before the celebration can start, however, Mouri texts Chisato asking for a late-night strategy check-in. How do you handle his summon?",
+        "prompt_two_ind": "Congratulations on surviving the Primary! Unfortunately, Shirakawa Ayame has also cleared 10%, making the Runoff infinitely messier since she splits your anti-establishment voters. Before anyone can even process the headache, Mouri texts Chisato asking for a late-night strategy check-in. How do you handle his summon?"
     },
     "Q18C": {
         "id": "Q18C",
@@ -11769,13 +11773,13 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"Go home.\" \"Yeah, good idea.\""
+                        "feedback": "You take the marker out of her hand and cap it. \"Let's just go home.\" \"Yeah, you're right.\""
                     }
                 ]
             }
         ],
-        "prompt": "Against all odds, you made the Runoff alongside the Big Three! Better yet, you're the only Independent left standing. Most anti-establishment voters should break your way, setting up a clean three-way clash for the Presidency. As the others try to take in the momentous night, Chisato drops a Runoff task list on the exhausted team. How do you run the night?",
-        "prompt_two_ind": "Against all odds, you made the Runoff alongside the Big Three! The celebration doesn't last long, though. A second Independent, Shirakawa Ayame, also cleared the 10% cut, splitting the anti-establishment vote. Before anyone can even process the headache, Chisato drops a Runoff task list on the exhausted team. How do you run the night?"
+        "prompt": "Congratulations on surviving the Primary! The good news doesn't end there either. Since you're the only Independent to make the cut, most anti-establishment voters should break your way, setting up a clean three-way Runoff. Before the celebration can start, however, Chisato drops a Runoff task list on the exhausted team. How do you run the night?",
+        "prompt_two_ind": "Congratulations on surviving the Primary! Unfortunately, Shirakawa Ayame has also cleared 10%, making the Runoff infinitely messier since she splits your anti-establishment voters. Before anyone can even process the headache, Chisato drops a Runoff task list on the exhausted team. How do you run the night?"
     },
     "Q19A": {
         "id": "Q19A",
@@ -11850,7 +11854,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Express sympathy for Ayame, but stress that the campaign has to move forward",
+                "text": "Express sympathy but stress that the campaign has to move forward",
                 "outcomes": [
                     {
                         "cond": "",
@@ -11881,7 +11885,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "By morning, news breaks that Ayame has been disqualified for \"procedural violations.\" Asougi reporters are already drafting a front-page story questioning the convenient timing. How do you frame the development?"
+        "prompt": "Asougi: Ayame disqualified on \"procedural violations.\" They clearly suspect something is wrong with the suspicious disqualification, and they want your word as the main beneficiary of this."
     },
     "Q19BD": {
         "id": "Q19BD",
@@ -11977,7 +11981,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Mouri offers a rare apology, reminding you of Non-chan's offhand remark that \"Yakkun\" is too willing to shoulder dirty work alone: Ayame was actually backed by the rogue Katagiri Faction inside Security to undercut you. How do you respond to his confession?"
+        "prompt": "Mouri offers a rare apology, reminding you of Non-chan's offhand remark: \"Yakkun is... a lot. I just wish he wasn't so hard on himself...\" Back in the present, he confesses that Ayame was actually a spoiler attempt from the Katagiri Faction to undercut you. How do you respond to his confession?"
     },
     "Q19C": {
         "id": "Q19C",
@@ -11986,7 +11990,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Remind her that our independence is our biggest strength. We don't owe favors to anyone, and regular students respect that",
+                "text": "Our independence is our biggest strength. We don't owe favors to anyone, and people respect that",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12037,7 +12041,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Stick to the hard numbers and show her that clearing the hurdle proves our ground game is already working",
+                "text": "Stick to hard numbers and show her that our ground game is already working",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12058,7 +12062,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Arriving early to clean up the Primary mess, you find Chisato alone at her desk, staring at an empty sheet. Without Mouri's apparatus, fighting two political machines falls on her as campaign manager. Looking up anxiously, she asks if a true Independent can survive the Runoff. How do you reassure her?"
+        "prompt": "You meet Chisato first thing in the morning, alone at her desk as she stares at an empty sheet. Without Mouri's apparatus, fighting two towering political machines falls on her as your campaign manager. \"Can we really do this?\" she asks, her voice trembling slightly."
     },
     "Q20": {
         "id": "Q20",
@@ -12139,7 +12143,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "With the Runoff underway, the CRC officially kicks off its election training camp. To help with administrative work, the school assigns Aomi Isara, the quiet FinAid student from earlier, to your team. Halfway through the first day, she has to rush home for a family emergency: Nii came down with a fever as her mother is stuck on a double shift. The Monkeys immediately sneer about \"lack of discipline\" and \"slacking off on FinAid duty.\" They probably won't listen to you, but what about Chisato?"
+        "prompt": "Now that it's Runoff campaign season, your club members decide to hold a training camp (read: sleepover) for 3 days and 2 nights on campus. To help with the mounting paperwork, the Election Committee has also assigned you a FinAid helper: Aomi Isara, the girl from the lockers. While she cheerfully helps your team haul boxes and staple campaign flyers, she unfortunately has to leave early on the 1st day when her little brother, Nii, suddenly falls ill while her mother is stuck on a double shift. The Monkeys immediately grumble about \"lack of discipline\" and \"slacking off on FinAid duty.\" They probably won't listen to you, but what about Chisato?"
     },
     "Q21": {
         "id": "Q21",
@@ -12148,7 +12152,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Stand openly behind FinAid students and make their treatment a core plank of our campaign",
+                "text": "Drag the Grant Conversion plan into the open and stake the whole campaign on defending them",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12169,7 +12173,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "Chisato stares at the pavement, clearly worried you just made a crusade out of this."
+                        "feedback": "Chisato stares at the pavement, unable to tell you that you just painted a target on Isara's back."
                     }
                 ]
             },
@@ -12204,7 +12208,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Keep FinAid off the flyers for now and address it from the office once we win",
+                "text": "Respect her plea and keep FinAid off the campaign trail for now",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12230,12 +12234,12 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Isara's shoulders drop in relief at not being put on a poster. \"Yeah, let's save that for later,\" Chisato says."
+                        "feedback": "Isara's shoulders drop in relief at not being put on a poster. \"Yeah, let's save that for later,\" Chisato says, a bit hesitant."
                     }
                 ]
             }
         ],
-        "prompt": "Later that night, you and Chisato invite Isara for a walk around the campus grounds. It's partly to apologize for the Monkeys' behavior earlier, and also to hear directly from a FinAid student. Before you can even say sorry, she shyly hands you a small paper bag of surprisingly good homemade cookies, improvised from pancake batter and salted margarine from the 100-yen store, to thank the club for letting her leave early. Still, her gentle smile fades when you bring up the election: she fears Satsuki will turn FinAid grants into heavy loans, and begs you not to put her personal plight at the center of your campaign. If Asougi or Security starts digging up her life, they'll uncover the off-campus fast food job she works in secret to feed her family, violating FinAid rules and costing her scholarship. How do you handle it?"
+        "prompt": "Later that night, you and Chisato invite Isara for a walk around campus. Half of it is to apologize on behalf of the Monkeys, and half of it is to hear directly from a FinAid student. Before you can even say sorry, however, she hands you two a small paper bag of surprisingly good homemade cookies she made at home using pancake mix and cheap margarine from the 100-yen store as thanks for letting her leave early. When you ask her about her FinAid situation, however, her tone noticeably softens. While she's deeply worried that Satsuki's Grant Conversion plan will burden her family far beyond her means, she also begs you not to put her woes in the spotlight. Given that she works off-campus, any increased scrutiny on FinAid students could put her scholarship in danger. What do you do?"
     },
     "Q22": {
         "id": "Q22",
@@ -12244,7 +12248,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Ignore it and head back to my room. She's an adult, and getting involved will only invite trouble",
+                "text": "No. She's an adult. Getting involved will only invite trouble",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12262,7 +12266,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Walk her to the entrance and make sure she gets inside safely",
+                "text": "Yes, but only to the dorm entrance",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12280,7 +12284,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Escort her all the way up the stairs to make sure she doesn't pass out on the way",
+                "text": "Yes, all the way to her room. I know her door's PIN code anyway",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12291,7 +12295,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You get her safely inside her room, but you come out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down, beeline the first unlocked door you find, and realize too late you just barged into Satsuki's room."
+                        "feedback": "You get her safely inside her room, but you come out at the worst possible time. \"INTRUDER!\" echoes down the hallways at 2AM. You bolt down the hall, beeline for the first unlocked door you find, and realize too late that you just barged into Satsuki's room."
                     }
                 ]
             }
@@ -12352,12 +12356,12 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You give her three stiff sentences about a drunk teacher and a misunderstanding. She lets you wait out the monitors, eyeing you like a suspect the entire time."
+                        "feedback": "You give her three stiff sentences about the misunderstanding. She lets you wait out the monitors, eyeing you like a suspect the entire time."
                     }
                 ]
             }
         ],
-        "prompt": "Satsuki freezes for a split second. Outside, searching footsteps and hushed voices sweep past her door. Instead of turning you in, she locks it and offers you shelter on one strict condition: tell her the whole truth about your relationship with her half-sister, Hazuki. What do you do?"
+        "prompt": "\"Where did that guy go?\" \"I don't know, he was here a second ago.\" \"Check the upper floors.\" Satsuki freezes for a while, then locks the door. She offers you protection on one condition: \"Tell me everything between you and Hazuki.\""
     },
     "Q23": {
         "id": "Q23",
@@ -12481,7 +12485,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Through gritted teeth and three cans of Frenzy MAX apiece, Kii and Ai have surprisingly put real effort into the campaign poster, and the visual design is practically done. All that's left is picking the final slogan to print across the top banner. Which one do you go with?"
+        "prompt": "Through way too many grumbles and three cans of Frenzy MAX apiece, Kii and Ai have surprisingly put real effort into the campaign poster. The only thing left is picking the final slogan to print on top. Which one do you go with?"
     },
     "Q24": {
         "id": "Q24",
@@ -12490,7 +12494,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Try to laugh it off so she doesn't blame herself for the scattered papers",
+                "text": "Try to laugh it off so she doesn't blame herself",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12501,14 +12505,14 @@ const takafujiBank = {
                                 "val": -5
                             }
                         ],
-                        "feedback": "\"Hey, at least the primers made it.\" \"You idiot...\""
+                        "feedback": "\"Hey, at least I caught the primers...\" \"You idiot...\""
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Apologize softly and promise you won't do anything that reckless again",
+                "text": "Apologize softly and promise I won't do anything that reckless again",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12524,7 +12528,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Walking home with Chisato after training camp, you're carrying a thick stack of Town Hall primers. At an intersection, a sharp gust rips the papers right out of her hands. As she gasps, you leap to catch the scattering sheets, just as blinding headlights sweep around the corner and tires shriek against asphalt. The driver slams on the brakes inches short; you walk out of the ER with scraped elbows, a mild concussion, and a pale, trembling Chisato who hasn't let go of your sleeve since the ambulance arrived. How do you handle the ride home?"
+        "prompt": "After the last day of training camp is over, you walk back home with Chisato. As you approach an intersection, a sudden gust of wind blows her Town Hall primers away. You leap to catch those papers just as blinding headlights close in with the shrieking of tires. The driver slams on the brakes inches short, and you walk out of the ER with scraped elbows, a mild concussion, and a bawling mess that is Chisato, not letting go of your sleeve the entire time. How do you comfort her?"
     },
     "Q25": {
         "id": "Q25",
@@ -12533,7 +12537,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Comfort her, apologize for scaring her, and let her stay",
+                "text": "Comfort her and apologize for scaring her",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12544,14 +12548,14 @@ const takafujiBank = {
                                 "val": 6
                             }
                         ],
-                        "feedback": "You pull her close until the shaking stops. Between sobs, it all finally comes out: her younger brother's accident, the chocolate bar he never got to eat, and the screech of brakes. When her breathing evens out, she wipes her eyes on your sleeve. \"I called our parents. I'll be here for a while. Don't argue.\""
+                        "feedback": "\"Sorry...\" You pull her into a hug until the shaking stops. Between sobs, it all finally comes out: her younger brother's accident, the chocolate bar she didn't let him eat, and the screech of brakes. When her breathing evens out, she wipes her eyes on your sleeve. \"I called our parents. I'll be here for a while. Don't argue.\""
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Set a gentle boundary: thank her for caring, but tell her moving in is too extreme and she should head home",
+                "text": "Thank her for caring, but tell her that she should head home for now and clear her head",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12567,14 +12571,14 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "She lifts up, folds her knees, then sinks her head into them for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
+                        "feedback": "She sits up, folds her knees, then sinks her head into them for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
                     }
                 ]
             },
             {
                 "index": 3,
                 "cond": "",
-                "text": "Reprimand her for making my near-death scare all about her",
+                "text": "Tell her that everything is fine and her crying isn't helping anything",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12605,7 +12609,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Every time you close your eyes, those blinding headlights flash back, leaving a cold dread that you might not wake up if you fall asleep. Exhaustion finally wins, and you wake up with your bed feeling cramped. You hear someone beside you: Chisato is curled under your blankets, pale, red-eyed, clutching your shirt tightly, whispering, \"Don't leave me...\" How do you react?"
+        "prompt": "You try to close your eyes, but those blinding headlights keep flashing back. Hours go by until your body finally gives in to the exhaustion from a very, very long day. You wake up only an hour in, noticing that your bed is feeling unusually cramped. You look under the blanket and find Chisato: pale, red-eyed, clutching your shirt, whispering, \"Don't leave me...\" How do you react?"
     },
     "Q26": {
         "id": "Q26",
@@ -12614,7 +12618,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Pitch ourselves as the authentic outsider, calling out Satsuki's rigid cuts and Moheiji's backroom favors",
+                "text": "Make sure people know that an authentic outsider is on the ballot",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12652,7 +12656,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Focus on practical compromise, offering a balanced vision that protects clubs and keeps realistic budget standards",
+                "text": "Focus on practical compromise and offer a balanced vision",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12695,7 +12699,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Make a personal, grassroots appeal and share why the CRC matters to us and to ordinary student life",
+                "text": "Share why small clubs like our CRC matter",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12733,7 +12737,7 @@ const takafujiBank = {
             {
                 "index": 4,
                 "cond": "",
-                "text": "Put the spotlight directly on the FinAid crisis, pledging to tackle campus classism and block the Grant Conversion plan",
+                "text": "Put the spotlight directly on the FinAid crisis",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12774,7 +12778,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Now that campaign season has officially reopened for the Runoff, your team sets up a makeshift stage at the park near the Metro Station, a strategic bottleneck to catch spillover from the Big Three's bigger, well-funded rallies. Standing behind the mic, you look out at a crowd that expects a real candidate now. At the far edge of the park, you briefly catch sight of Oosawa watching your stage with a cold stare before slipping into the crowd. How do you address the crowd?"
+        "prompt": "Your team wheels out Non-chan's soapbox—now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies. You look out into the crowd and find two things: people who expect a real candidate now, as well as Oosawa, watching your stage with a cold stare before disappearing into the masses. How do you address the crowd?"
     },
     "Q27": {
         "id": "Q27",
@@ -12783,7 +12787,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Takafuji Academy doesn't have a funding shortage. It has a Council that stopped listening",
+                "text": "Our academy doesn't have a funding shortage. We have a Council that stopped listening",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12804,14 +12808,14 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You ignore the line items and go straight for the jugular. Both of them look slightly annoyed when the balcony erupts."
+                        "feedback": "You ignore what they said and go straight for the jugular. Both of them look slightly annoyed when the balcony erupts."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Both of you just spent five minutes talking about line items and never once mentioned the students who actually live here",
+                "text": "Highlight how neither ever once mentioned the students who actually live here",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12844,7 +12848,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "You both just agreed to balance the budget on the backs of FinAid students, and neither of you even had the nerve to say their name",
+                "text": "Highlight the FinAid crisis and how neither actually wants to help them",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12875,12 +12879,12 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "The FinAid section explodes into cheers while the middle rows look like you just threw a plate at Gordon Ramsay."
+                        "feedback": "The FinAid section explodes into cheers, while the middle rows look like you just threw a plate at Gordon Ramsay."
                     }
                 ]
             }
         ],
-        "prompt": "The debate stage is set for the Town Hall. Having drawn lots backstage, the speaking order goes Satsuki, Moheiji, then you. Satsuki opens with fiscal reform and cutting non-essential line items, a thinly veiled jab at FinAid grants. Moheiji follows with an upbeat, joking riff that charms the crowd, even though he's essentially pitching the same logic with a populist spin. What is your opening statement?"
+        "prompt": "Having drawn lots backstage for the Town Hall, the speaking order goes Satsuki, Moheiji, then you. Satsuki opens with fiscal reform and cutting non-essential line items. Moheiji follows with an upbeat, joking riff that charms the crowd. How do you follow with your opening statement?"
     },
     "Q28": {
         "id": "Q28",
@@ -12889,7 +12893,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Triple Lock on club funding: annual increases matching inflation, headcount growth, or 2.5%, whichever is highest",
+                "text": "Triple Lock on club funding with annual increases matching inflation, headcount growth, or 2.5%, whichever is highest",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12927,7 +12931,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "End Treasury freezes with a participatory budgeting council where club representatives vote directly on surplus funds",
+                "text": "End Treasury freezes with a Participatory Budgeting Council",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12996,7 +13000,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Letting clubs shop off-campus costs the school zero yen, you say. Mouri's face goes stone-cold, and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder."
+                        "feedback": "Letting clubs shop off-campus costs the school zero yen, you say. Mouri's face goes stone-cold and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder."
                     }
                 ]
             }
@@ -13010,7 +13014,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Reject the premise: Mouri's stalled reforms are right in front of us, no birth certificate needed",
+                "text": "Mouri's stalled reforms are right in front of us, no birth certificate needed",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13043,7 +13047,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Lean in on the joke: audit Security's budget receipts before we start auditing birth registries",
+                "text": "Lean in on the joke and audit Security's budget receipts first",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13064,14 +13068,14 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"Why bother about his birth certificate if he already lives by the first rule of spending: why buy one padlock when you can have two at twice the price?\""
+                        "feedback": "\"He already lives by the first rule of spending: why buy one padlock when you can have two at twice the price?\""
                     }
                 ]
             },
             {
                 "index": 3,
                 "cond": "",
-                "text": "Tell KitsuNews to check their own sources before wasting everyone's time with tabloid rumors",
+                "text": "Tell her to check her own sources first",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13092,7 +13096,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Kirsche huffs and sits down. Tomorrow's KitsuNews calls you \"Mouri's favorite hall monitor.\""
+                        "feedback": "Kirsche huffs and sits down. Tomorrow's KitsuNews calls you \"Mouris Schoßhund mit Klemmbrett.\""
                     }
                 ]
             },
@@ -13125,7 +13129,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The Town Hall takes a turn for the absurd as Kirsche from KitsuNews steps to the mic, grinning smugly: \"Ach, enough with the Big Three's bureaucratic whitewashing! Real Takafuji students are rightfully demanding Mouri's long-form birth certificate; care to comment?\" Satsuki coolly declines, and Moheiji cracks a joke about checking his own ID first. How do you respond?"
+        "prompt": "Kirsche now has the mic, grinning smugly: \"ACH, enough with the Big Three's bureaucratic whitewashing! Real Takafuji students are rightfully demanding Mouri's long-form birth certificate. Care to comment?\" Satsuki flatly declines, then Moheiji cracks a joke about checking his own ID first. How do you respond?"
     },
     "Q30": {
         "id": "Q30",
@@ -13172,7 +13176,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "The answer isn't loan traps or unpaid shifts: repeal the mandatory labor requirement and issue standard grants instead",
+                "text": "Repeal the mandatory labor requirement and issue standard grants instead",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13200,7 +13204,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Reform the Oversight Committee first: without fixing how funds are managed, big promises are empty talk",
+                "text": "Reform the Oversight Committee first",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13236,7 +13240,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"Did you steal Satsuki's notes, Non-chan?\" asks Mifuyu."
+                        "feedback": "Mifuyu asks: \"Did you steal Satsuki's notes, Non-chan?\""
                     }
                 ]
             },
@@ -13284,7 +13288,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Hidaka now has the mic, and they ask: \"Tell us how, in terms of concrete structural reform, you plan to solve the acute FinAid issue.\" Satsuki calmly restates her Grant Conversion program. Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?"
+        "prompt": "Hidaka now has the mic, and they ask: \"Tell us how, in terms of concrete structural reform, you plan to solve the acute FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?"
     },
     "Q31A": {
         "id": "Q31A",
@@ -13293,7 +13297,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Tell Security to leak the records directly to Asougi",
+                "text": "Tell him to \"leak\" the records to Asougi",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13324,14 +13328,14 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Asougi: \"GA astroturfers paid ¥10,000 a pop.\" Other outlets wonder how they got the photos so fast, but nobody cares enough to crosscheck."
+                        "feedback": "Asougi: \"GA astroturfers paid ¥10,000 a pop.\" Other outlets wonder how they got the photos so fast, but the heat is squarely on Moheiji's camp now."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Read Moheiji's offers out loud and mock his \"man of the people\" act",
+                "text": "Read the report out loud at our next rally",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13362,14 +13366,14 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You read the exact yen figures off Mouri's notes like a bad infomercial: \"Flip your club and get a shiny new stipend, backrubs included!\" The quad howls and Mouri gives you a quick thumbs up from the walkway."
+                        "feedback": "You read the exact yen figures off Mouri's notes like a bad infomercial: \"Flip your club and get a shiny new stipend, backrubs included!\" The quad howls and Mouri gives you a quick thumbs up as he passes by."
                     }
                 ]
             },
             {
                 "index": 3,
                 "cond": "",
-                "text": "Ask Security to warn off Moheiji's recruiters behind the scenes",
+                "text": "Ask him to warn Moheiji's recruiters behind the scenes",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13395,12 +13399,12 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Two Security officers pay a \"polite visit\" to General Affairs' recruiters, and the poaching stops by dinner."
+                        "feedback": "Security officers pay a \"polite visit\" to Moheiji's recruiters. The poaching stops by dinner."
                     }
                 ]
             }
         ],
-        "prompt": "Mouri summons you and slides a folder of notes and photos across his desk. Security caught Moheiji's lieutenants offering your fringe club volunteers inflated budgets to switch sides. Unfazed, Mouri smiles dryly: \"Tatsumi's testing the seams. He thinks you're the weak link. My desk is already full with the Katagiri, so I'll leave this to you. Just make sure it dents his numbers, not ours.\" How do you handle the poaching?"
+        "prompt": "Mouri summons you to his office to talk about Moheiji. \"He's testing our seams... He thinks he found the weak link,\" he says as he slides a thick report on Moheiji's attempted poaching of your volunteers. How do you deal with this?"
     },
     "Q31BCD": {
         "id": "Q31BCD",
@@ -13453,7 +13457,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You buy a round of canned coffee and talk it out face-to-face. Nobody flips."
+                        "feedback": "You buy a round of canned coffee and talk it out face-to-face. At least you know they're resolute in their support."
                     }
                 ]
             },
@@ -13529,7 +13533,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Rumors are swirling that Moheiji has been making friendly visits to your volunteers, cracking jokes and promising bigger budgets if they flip their support to his campaign. What will you do about this?"
+        "prompt": "Rumors are swirling that Moheiji has been poking around clubs supporting you, charming their socks off and promising them bigger budgets if they flip their support. What do you do about this?"
     },
     "Q30-1": {
         "id": "Q30-1",
@@ -13566,7 +13570,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Hear him out just to see what he's pitching, but don't promise anything",
+                "text": "Hear him out just to see what he's pitching",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13582,7 +13586,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"... I know where I am... but I just can't. Sorry.\" Entertaining him at all is enough for Non-chan. She picks up her bag and leaves anyway."
+                        "feedback": "\"yadayadayada... What do you think, buddy?\" \"......\" \"...Hmm~? Do you need a moment to think about it?\" \"No... It's just... I know where I am... but I just can't. Sorry.\" Entertaining him at all is enough for Non-chan. She picks up her bag and leaves anyway."
                     }
                 ]
             },
@@ -13615,7 +13619,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your HR proposal has blown up catastrophically, leaving the clubroom barren. Sensing an opening, Moheiji strolls in with a friendly wave and a can of Kopiko. Grinning behind his mask, he cracks a joke about tough news cycles and offers to sit down for a private chat. How do you respond to his overture?"
+        "prompt": "Your HR proposal has blown up catastrophically, leaving the clubroom barren. Sensing an opening, Moheiji strolls in with a friendly wave and a can of Kopiko. \"Sometimes it just doesn't work out, huh? I've been there before, fella. Say, care for a little chat inside?\""
     },
     "Q32": {
         "id": "Q32",
@@ -13624,7 +13628,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "Route = A",
-                "text": "Have Security step in to cite the violation and clear the spot",
+                "text": "Have Security step in to clear the spot",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13655,14 +13659,14 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "Two uniformed Security officers show up within minutes and march Satsuki's kid off the plaza. Passersby stare at you like you're Alison Ettel."
+                        "feedback": "Security officers show up within minutes and march Satsuki's kid off the plaza. Passersby stare at you like you're Alison Ettel."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "File a formal complaint with the Election Committee and demand Satsuki's campaign forfeit the spot",
+                "text": "File a complaint with the Election Committee and demand they forfeit the spot",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13695,7 +13699,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Offer a peaceful compromise, realizing he's a FinAid student under pressure",
+                "text": "Offer a peaceful compromise",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13754,7 +13758,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the Metro Station to hand out Yaoi Sticks. However, someone beat him to the punch: a FinAid worker handing out flyers for Satsuki's campaign. A quick check of the class schedule reveals the student skipped class to reserve the spot, a clear violation of Clause 9-A. How do you handle this dispute?"
+        "prompt": "Oboro had the period before lunch off, so you asked him to camp the Metro Station exit and catch the biggest traffic flow. Unfortunately, Satsuki's camp also had the same idea and sent a FinAid worker to claim the spot before Oboro could. You also find out that the FinAid worker violated Clause 9-A to reserve the spot. How do you handle the standoff?"
     },
     "Q33A": {
         "id": "Q33A",
@@ -13845,12 +13849,12 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You spend the afternoon going over precinct maps at Security HQ. Mouri hands you Treasury's weak points like you've been doing this for years."
+                        "feedback": "You spend the afternoon going over precinct maps at Security HQ. Mouri hands you papers about Treasury's weak points like you've been doing this for years."
                     }
                 ]
             }
         ],
-        "prompt": "You have a rare day off in the middle of the hectic campaign season. You don't have to worry about campaign logistics thanks to Mouri's team running smoothly in the background, so who do you choose to spend your day off with?"
+        "prompt": "You have a rare day off in the middle of the hectic Runoff. Who do you choose to spend your day off with?"
     },
     "Q33BCD": {
         "id": "Q33BCD",
@@ -13932,7 +13936,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You have a rare day off in the middle of the hectic campaign season. Who do you choose to spend the day off with?"
+        "prompt": "You have a rare day off in the middle of the hectic Runoff. Who do you choose to spend the day off with?"
     },
     "Q33-1BCD": {
         "id": "Q33-1BCD",
@@ -13941,7 +13945,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Agree to help with the mock ceremony to make Chisato happy and help out an old family contact",
+                "text": "Of course! I'm sure Chisato would be happy to help too",
                 "outcomes": [
                     {
                         "cond": "50%",
@@ -13957,7 +13961,7 @@ const takafujiBank = {
                                 "val": 5
                             }
                         ],
-                        "feedback": "Chisato beams with a thousand-watt smile under her veil. You try not to trip on the hem of a rental tuxedo. Sorry, you *tried.*"
+                        "feedback": "\"YAAAAY! Of course, Aunt. Let's go!\" You try not to trip on the hem of the rental tuxedo. Sorry, you \"tried.\""
                     },
                     {
                         "cond": "25%",
@@ -13978,7 +13982,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Somebody snaps a photo at the altar and posts it before dinner. Luckily, Asougi runs it as \"wholesome community volunteering,\" and half the Women's Dormitory melts over it."
+                        "feedback": "Somebody snaps a photo of the altar and posts it before dinner. Luckily, Asougi runs it as \"wholesome community volunteering,\" and half the Women's Dormitory melts over it."
                     },
                     {
                         "cond": "25%",
@@ -14027,12 +14031,12 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"Yeah, fair enough... Sorry, Uncle.\" Neither of you says much on the walk back."
+                        "feedback": "\"Yeah, fair enough... Sorry, Aunt!\" Neither of you says much on the walk back."
                     }
                 ]
             }
         ],
-        "prompt": "You and Chisato take a walk through town to catch your breath. Along the way, you run into the old chapel staff member your mother used to work for. Desperate, he begs the two of you to step in as last-minute replacement models for a mock wedding ceremony. Chisato's eyes light up with excitement, but getting spotted with your campaign manager in wedding attire could raise eyebrows. Do you agree to help?"
+        "prompt": "\"FIVE MINUTES!\" she says, rushing to change her clothes. As you two have a fun day out in Ginji-cho, you pass by the old chapel and find Aunt Nonomi outside. \"Hey, you two! It's been a while!\" \"Hi, Aunt!\" \"How's the chapel going?\" \"It's going great, sweetie, I'm just a bit stressed right now.\" \"Why?\" \"We're supposed to have a mock wedding ceremony today, but the Meijo Line got stuck again, so the models I hired won't make it in time. Can you two help this poor old lady, perhaps?\""
     },
     "Q33-3BCD": {
         "id": "Q33-3BCD",
@@ -14041,7 +14045,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Tell the CRC everything right away. I won't cover for Mouri even if he claims he's protecting Kana and Michiru",
+                "text": "Tell the CRC everything right away. I won't cover for Mouri even if he claims he's protecting Michiru and Kana",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14067,7 +14071,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You lay everything out on the clubroom table. Next morning, Security immediately pulls the plug, leaving you stranded."
+                        "feedback": "You press Call on your phone as he lays everything out. His staff notices it and wrestles your phone away, but they're too late and your clubmates get the message anyway. You somehow make it out alive."
                     }
                 ]
             },
@@ -14100,7 +14104,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "\"Sorry for being late! I got stuck in uh... traffic. Yeah.\" You're really bad at lying."
+                        "feedback": "\"Sorry for being late! I got stuck in uh... traffic. Yeah.\" You're really, really bad at lying."
                     }
                 ]
             },
@@ -14123,12 +14127,12 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "You slip past Security's watch and find Michiru by the River Lock Gate, clutching Kana's harmonica to her chest. \"Michiru! Michiru! I've got... I've got... [hyperventilating] She's here! Kana!\" She rushes you, bawling her eyes out."
+                        "feedback": "You barely escape the guards as you rush your way out and find Michiru by the River Lock Gate, clutching Kana's harmonica to her chest. \"Michiru! Michiru! I've got... I've got... [hyperventilating] She's here! Kana!\" She rushes you, bawling her eyes out."
                     }
                 ]
             }
         ],
-        "prompt": "Recalling the shadow trailing you outside Takos, everything clicks the moment Michiru confesses she was a Security plant and bolts from the room in tears. Minutes later, Security officers intercept you outside and escort you to a private room to see Mouri. There, Mouri drops his usual facade: Kana was his close friend too. After a hit-and-run during her investigation of the Katagiri-General Affairs deal left her comatose, he diverted Security funds to keep her hidden on life support and brought Michiru to Takafuji to watch over both the election and the only person Kana left behind. His offer is blunt: work with Security to keep the lid on this, or he'll use every tool he has to sink your campaign before Election Day. How do you respond?"
+        "prompt": "You remember the shadow trailing you from Takos, then everything makes sense. Michiru confesses that she's actually Mouri's plant before running away in tears. You try to catch up to her, but she disappears out of sight, and before long, plainclothes Security aides \"escort\" you to Mouri's office. There, he lays out everything: Kana was his close friend too, and he's been secretly diverting Security funds to keep her alive after her investigation into the Katagiri-General Affairs deal ended in a hit-and-run. He outlines your \"options\" clearly: keep your mouth shut, or they'll shut you down."
     },
     "Q33E": {
         "id": "Q33E",
@@ -14191,7 +14195,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You have a rare day off in the middle of the hectic campaign season. Normally, you'd spend it catching your breath with Chisato or the rest of the CRC. Instead, the clubroom is dead empty. Ever since you made your deal with Moheiji, the team has fallen apart. Before you can dwell on it, your phone buzzes: it's Moheiji, cheerfully inviting you over to sync up debate notes. How do you handle your new partner?"
+        "prompt": "You have a rare day off in the middle of the hectic Runoff. Normally, you'd spend it catching your breath with Chisato or the rest of the CRC. But, ever since you made your deal with Moheiji, the team has fallen apart. Before long, your phone buzzes: \"Moheiji: Hey man! I'm sure you have nothing to do today anyway. Come over here!\" How do you handle your new \"partner\"?"
     },
     "Q34ABCD": {
         "id": "Q34ABCD",
@@ -14234,7 +14238,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "This is your final opportunity to share a stage with the Big Three, and your last real chance to peel off wavering voters. The moderator turns to you for your opening cross-examination. Who do you target?"
+        "prompt": "The Main Hall buzzes for the Runoff Debate, your last real chance to peel off wavering voters. The moderator turns to you for your opening cross-examination. Who do you target?"
     },
     "Q34(-1ABCD/E)": {
         "id": "Q34(-1ABCD/E)",
@@ -14243,7 +14247,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Doesn't your Club Reform Plan strip away campus culture and reduce student life to a cold spreadsheet?",
+                "text": "What do you see when you look at the clubs that bring life to our school: humans or numbers?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14302,7 +14306,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Satsuki repeats her solvency line verbatim. \"Does she work for Navient?\" you think to yourself."
+                        "feedback": "Satsuki repeats her solvency line verbatim. \"Does she work for Sallie Mae?\" you think to yourself."
                     }
                 ]
             },
@@ -14335,7 +14339,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Bad call picking a fight on procurement law. She cites three bylaws off memory and buries you alive."
+                        "feedback": "Bad call picking a fight on procurement law. She cites three bylaws off memory and buries you."
                     }
                 ]
             }
@@ -14365,14 +14369,14 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "\"Friendly networking, of course...\" \"...\" \"Please clap.\""
+                        "feedback": "\"Friendly networking, of course...\" \"...\" \"...Please clap.\""
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "You fund club hikes by leaning on unpaid FinAid shifts. Isn't that exploitation? Do your own supporters approve of this?",
+                "text": "Have you ever said \"sorry\" once to the FinAid students \"working\" for you?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14430,7 +14434,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Between your rigid cuts and backroom favors, isn't it obvious neither of you is listening to regular students?",
+                "text": "Isn't it obvious that neither of you is listening to regular students?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14463,7 +14467,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Between Grant Conversion and unpaid work shifts, why do both platforms treat FinAid students like bargaining chips?",
+                "text": "Why do both platforms treat FinAid students like bargaining chips?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14496,7 +14500,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Neither of you has a real plan for reform. Why should students choose between a budget tyrant and a backroom fixer?",
+                "text": "Why should students choose between a budget tyrant and a backroom fixer?",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14532,7 +14536,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You walk to the center of the stage for your Debate cross-examination. What do you hit the Big Three with?"
+        "prompt": "You walk to the center of the stage for your Debate cross-examination. What do you hit them with?"
     },
     "Q35": {
         "id": "Q35",
@@ -14541,7 +14545,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "Still a member",
-                "text": "Send Chisato to highlight our outsider energy and contrast it with Satsuki's stiff delivery",
+                "text": "Send Chisato to highlight our outsider energy and contrast it against Satsuki's stiff delivery",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14574,7 +14578,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "Still a member",
-                "text": "Have Mifuyu talk with broadsheet reporters to walk through our club audit compromise and show we're serious on policy",
+                "text": "Have Mifuyu talk with broadsheet reporters and show that we're serious on policy",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14607,7 +14611,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "I'm not playing spin-room games. My debate answers speak for themselves, so let's pack up and head home",
+                "text": "I'm not playing these games. My debate answers speak for themselves, so let's pack up and head home",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14630,7 +14634,7 @@ const takafujiBank = {
             {
                 "index": 4,
                 "cond": "",
-                "text": "Why send surrogates? I'm the candidate. I'll answer the questions myself",
+                "text": "Why send surrogates? I'm the candidate",
                 "outcomes": [
                     {
                         "cond": "[Poise >= 3]",
@@ -14682,7 +14686,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The Debate has just wrapped up, and Asougi is setting up cameras in the Annex Hall to host the spin room. Satsuki's policy aides and Moheiji's PR people are already working the reporters, so how do you coordinate your own surrogates?"
+        "prompt": "Asougi is hosting the Post-Debate Spin Room over at the Annex Hall. Satsuki and Moheiji's surrogates are already busy working the headlines for tomorrow. What about you?"
     },
     "Q36ABCD": {
         "id": "Q36ABCD",
@@ -14763,12 +14767,12 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Non-chan rolls out a custom-wired podium with a salvaged PA array and a mic stand that hums like a microwave. A line of students vents about the Council through it until the bell rings."
+                        "feedback": "Non-chan rolls out her latest soapbox upgrade—now sporting a full concert PA stack and blinking hazard lights, loud enough to rattle windows across the quad. A line of students vent-yell about the Council through it until either the bell rings or your own ears do."
                     }
                 ]
             }
         ],
-        "prompt": "The morning after the Debate, Asougi broadcasts its final pre-election polling snapshot. Your campaign is hovering right on the edge of a breakthrough, with plenty of casual, non-aligned students still undecided. With less than 48 hours before the polls open, where do you direct your volunteers for one last push?"
+        "prompt": "The morning after the Debate, Dokkei256 publishes their final pre-polling numbers, putting you within shouting distance of the lead. Where do you reach out for one last push before Election Day?"
     },
     "Q36BCD-Alt": {
         "id": "Q36BCD-Alt",
@@ -14777,7 +14781,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Go public right away and hold an emergency press briefing outside the damaged clubroom to expose the intimidation",
+                "text": "Hold an emergency press conference outside the damaged clubroom to expose the intimidation",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14793,14 +14797,14 @@ const takafujiBank = {
                                 "val": -4
                             }
                         ],
-                        "feedback": "You hold the singed note straight up to Asougi's cameras. By lunch, half the school is furious on your behalf."
+                        "feedback": "You hold the singed note up for Asougi's cameras to zoom into. Next morning, half the school is furious on your behalf."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Take the evidence straight to Mouri and demand a full investigation",
+                "text": "Take the note straight to Mouri and demand a full investigation",
                 "outcomes": [
                     {
                         "cond": "(Route = B)",
@@ -14816,7 +14820,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Within an hour, two uniformed Security officers are posted outside your door around the clock. Your clubroom is safe now, but nobody from the other clubs wants to hang out anymore."
+                        "feedback": "Within an hour, Security officers are posted outside your door. Your clubroom is safe now, but nobody from the other clubs wants to hang out anymore."
                     },
                     {
                         "cond": "(Route = C)",
@@ -14855,7 +14859,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Comfort the team and stop by Takos to check if the shopkeeper was hurt or pressured into handing over the spare key",
+                "text": "Comfort the team and stop by Takos to visit the shopkeeper",
                 "outcomes": [
                     {
                         "cond": "",
@@ -14866,7 +14870,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "The shopkeeper tears up behind the counter, insisting somebody must have lifted her key ring while she was stocking the shelves."
+                        "feedback": "The shopkeeper tears up behind the counter, deeply apologizing for the attack and insisting that somebody must have lifted her copy of the clubroom door key while she was stocking the shelves."
                     }
                 ]
             },
@@ -14909,7 +14913,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "A firework explosive goes off inside your HQ along with a note warning your team to drop the 80% Rule repeal, or else. How do you handle this threat?"
+        "prompt": "As your team is still busy campaigning around campus, a firework explosive goes off inside your HQ, leaving a note warning your team to drop the 80% Rule repeal, or else. How do you handle this threat?"
     },
     "Q36E": {
         "id": "Q36E",
@@ -14961,7 +14965,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Soften the tone and blend his anti-Treasury points with our own message",
+                "text": "Soften the tone and blend his points with my own message",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15025,12 +15029,12 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "\"As I was saying... this is why... uh... we need to make sure... Satsuki doesn't win. Yeah.\" Before seventh period ends, Moheiji texts: \"Wake up, kid. We had a deal.\""
+                        "feedback": "You deliver Moheiji's knife with a plastic fork. His reply hits before the final bell: \"Wake up, kid. We had a deal~\""
                     }
                 ]
             }
         ],
-        "prompt": "The morning after the Debate, you're invited over to General Affairs HQ. Moheiji greets you with his usual easy grin and slides a printed sheet of anti-Treasury talking points across the desk. He makes the arrangement clear with a pat on the back: for the next 48 hours, you hammer Satsuki's budget record so General Affairs can scoop up her wavering voters. How do you carry out his plan?"
+        "prompt": "\"Breakfast is on me, kid. Let me know if you want anything for the drink. No Kopiko, though. That's for Big M!\" There, he hands you a script he calls \"Tenderizer,\" telling you to \"make Satsuki soft.\" What do you do?"
     },
     "Q37ABCD": {
         "id": "Q37ABCD",
@@ -15116,7 +15120,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Inside the CRC room, you gather around the desk for a potluck dinner on Election Eve. Everyone chips in with their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team on the eve of Election Day?"
+        "prompt": "Inside the CRC room, you gather around the desk for a potluck dinner on Election Eve. Everyone chips in their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team ahead of Election Day?"
     },
     "Q37BCD-Alt": {
         "id": "Q37BCD-Alt",
@@ -15125,7 +15129,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Pivot to policy and adopt Chisato's dad's idea to replace closed-door vendor exclusives with open, competitive bidding",
+                "text": "Adopt Chisato's dad's original idea of open, competitive bidding",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15158,7 +15162,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Launch a media push to fact-check the flyers and clear his name directly",
+                "text": "Launch a media blitz to fact-check the flyers and clear the Sumiyoshi name",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15174,7 +15178,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Chisato squeezes your arm when you hand out the fact sheets. Doing damage control on your last day is rough, though."
+                        "feedback": "Chisato squeezes your arm when you hand out the fact sheets. Doing damage control on your last day takes a chunk out of your polling, though."
                     }
                 ]
             },
@@ -15204,7 +15208,7 @@ const takafujiBank = {
             {
                 "index": 4,
                 "cond": "",
-                "text": "Back down and release a public statement promising Takos will never be touched",
+                "text": "Back down and release a statement promising Takos will never be touched",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15235,7 +15239,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "High-gloss smear flyers suddenly flood campus. Piling onto the fight over your 80% Rule stance, headlines claim that Chisato's father, who was friends with the founder of Takos before a bitter falling out, is using his daughter to settle an old grudge and shut the store down. How do you counter this smear?"
+        "prompt": "Piling onto the fight over your 80% Rule stance, high-gloss smear flyers allege that Chisato's father, who was friends with the founder of Takos before a bitter falling out, is using his daughter to settle an old grudge and shut the store down. How do you counter this smear?"
     },
     "Q37E": {
         "id": "Q37E",
@@ -15244,7 +15248,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Give in: agree to drop out and endorse him on stage tomorrow",
+                "text": "Agree to drop out and endorse him on stage tomorrow",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15265,14 +15269,14 @@ const takafujiBank = {
                                 "val": 5
                             }
                         ],
-                        "feedback": "\"Good head you got there,\" Moheiji beams, patting your shoulder on his way out."
+                        "feedback": "\"Good head you got there,\" Moheiji beams, patting your shoulder too hard on his way out."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Nod and agree to his face, but double-cross him live on stage tomorrow",
+                "text": "Agree to his face, but double-cross him on stage tomorrow",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15366,7 +15370,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit. Two Election Committee members glare at you on their way out."
+                        "feedback": "Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit."
                     }
                 ]
             },
@@ -15491,7 +15495,7 @@ const takafujiBank = {
             {
                 "index": 4,
                 "cond": "",
-                "text": "Stay up all night auditing every receipt with the team so our books are airtight by morning",
+                "text": "Stay up all night auditing every receipt with the team",
                 "outcomes": [
                     {
                         "cond": "Q14BCD-3",
@@ -15559,7 +15563,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Right at midnight, an emergency notice arrives from the Election Committee. General Affairs, acting on an anonymous tip, has formally challenged your campaign's eligibility. Citing Clause 12-C, they allege off-book funding and accounting irregularities, demanding an immediate snap audit of your ledger. Clear your books by 6AM, or your campaign will be over. How do you survive this?"
+        "prompt": "As the clock hits midnight, General Affairs launches a formal challenge against your candidacy, alleging off-book funding and accounting irregularities. Clear your books by 6AM, or you'll be disqualified under Clause 12-C. How do you survive this?"
     },
     "Q38E": {
         "id": "Q38E",
@@ -15568,7 +15572,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Tell her the blunt truth: we needed leverage to save the club, not speeches. This was the only way to protect our home",
+                "text": "We needed leverage to save the club. This was the only way to protect our home",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15589,7 +15593,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "\"Who are you...\" \"Don't... just... don't say anything,\" she follows, her face buried."
+                        "feedback": "\"Who are you...\" \"Don't... just... don't... say anything,\" she follows, burying her face again."
                     }
                 ]
             },
@@ -15617,12 +15621,12 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You lean in and whisper the plan. Chisato blinks, wipes her eyes on her sleeve, and puts her hands on your shoulder. \"God, you're such a dummy... Just... don't mess this up, okay?\""
+                        "feedback": "You lean in and whisper the plan. Chisato half-lifts her head, wipes her eyes on her hand, then grabs your shoulder. \"God, you're such an IDIOT... Gah... Just... don't mess this up, okay?\""
                     }
                 ]
             }
         ],
-        "prompt": "You return late at night to the CRC HQ. Since you aligned with Moheiji, the room has been practically deserted. Non-chan quit, Reiji and Ariake disbanded your Supporters' Association, and the energy from the Primary is gone. You find Chisato sitting alone at her desk in the dim light. She spotted the withdrawal speech draft that Moheiji wrote for you. With tears welling in her eyes, she asks if you really sold out everything you stood for just to play politics."
+        "prompt": "You find yourself ambling back to the barren CRC clubroom. The seats where Non-chan and the others would have sat remain unmoved ever since you made a deal with Moheiji. That is, except for Chisato's, as you find her sitting there, her head on the table. She doesn't even notice you coming in for a while. When she does, she looks at you with lost eyes for a few seconds, then asks, barely holding back tears: \"Did you really do all this just for...\""
     },
     "Q38E-Alt": {
         "id": "Q38E-Alt",
@@ -15631,7 +15635,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Sit with Chisato, gather what few flyers we have left, and promise to fight on foot tomorrow",
+                "text": "Gather what few flyers we have left and promise her we'll fight on foot tomorrow",
                 "outcomes": [
                     {
                         "cond": "",
@@ -15657,7 +15661,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You sit down under the fluorescent lights and start lettering signs on scrap cardboard with a dying marker. Chisato grabs a second marker and sits next to you. \"Gimme that.\""
+                        "feedback": "You sit down under the fluorescent lights and start lettering signs on scrap cardboard with a dying marker. Chisato grabs a second marker and sits next to you. \"Gimme that...\""
                     }
                 ]
             },
@@ -15680,7 +15684,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "They shrug and finish their checklist without looking up before Chisato gently pulls you away to save your voice for tomorrow."
+                        "feedback": "\"Orders from the top.\" \"HU-\" \"No, just... don't. Let's just... save it for tomorrow, okay?\""
                     }
                 ]
             },
@@ -15708,12 +15712,12 @@ const takafujiBank = {
                                 "val": -4
                             }
                         ],
-                        "feedback": "You slide down the hallway wall with nothing left for tomorrow's stage. Chisato sits beside you, staring at the floor tiles."
+                        "feedback": "You slide down the hallway wall with nothing left for tomorrow's stage. Chisato sits beside you, sharing warmth on a cold, cold day."
                     }
                 ]
             }
         ],
-        "prompt": "After turning Moheiji down, you return to the CRC room to find General Affairs staff clearing out your HQ. Citing an \"unauthorized campaign office review,\" they haul out borrowed desks, pack up your flyer stacks, and lock the door. Chisato sits near the door, holding a single cardboard box of club items, her eyes red from fighting back tears. Without General Affairs or Security, your campaign setup has been stripped bare overnight."
+        "prompt": "Now that you've left Moheiji behind too, you walk back to find your clubroom emptied of not just its members, but also its memories. General Affairs officers cited \"unauthorized campaign office review\" as an excuse as you find Chisato sitting in the corner, folding herself as small as she can just so that the world hurts her less."
     },
     "Q39AD": {
         "id": "Q39AD",
@@ -15722,7 +15726,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Call her bluff, cut through her bitter monologue, and demand Chisato's location right now",
+                "text": "Call her bluff and cut through her bitter monologue",
                 "outcomes": [
                     {
                         "cond": "[Poise >= 3 or CRC >= 4, else 70%]",
@@ -15754,14 +15758,14 @@ const takafujiBank = {
                                 "val": "Z1"
                             }
                         ],
-                        "feedback": "She hangs up cold. By the time you find Chisato in the storehouse, the Main Hall doors have already shut."
+                        "feedback": "She hangs up. By the time you find Chisato in the storehouse, the Main Hall doors have already shut."
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "",
-                "text": "Play along with her rant about Mouri and the Katagiri",
+                "text": "Play along with her rant",
                 "outcomes": [
                     {
                         "cond": "[Poise >= 1 or CRC >= 2, else 90%]",
@@ -15782,7 +15786,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You let her vent until she slips and mentions the control room. You kick the latch open, grab Chisato, and jump onto the Monkeys' bikes with seconds left."
+                        "feedback": "You let her vent about \"that scum\" until she slips and mentions the control room. You kick the latch open, grab Chisato, and jump onto the Monkeys' bikes with seconds left."
                     },
                     {
                         "cond": "[Fail]",
@@ -15800,7 +15804,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Remind her of the legal fallout and threaten to hand this call straight to the Election Committee and Asougi",
+                "text": "Threaten to hand this call straight to the Election Committee and Asougi",
                 "outcomes": [
                     {
                         "cond": "[Poise >= 4 or CRC >= 5, else 60%]",
@@ -15821,7 +15825,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "One mention of police involvement breaks her nerve, then she blurts out the room and runs. You grab Chisato and jump onto the back pegs of the Monkeys' bikes."
+                        "feedback": "One mention of their involvement breaks her nerve, then she blurts out the room and runs. You grab Chisato and jump onto the back pegs of the Monkeys' bikes."
                     },
                     {
                         "cond": "[Fail]",
@@ -15832,12 +15836,12 @@ const takafujiBank = {
                                 "val": "Z1"
                             }
                         ],
-                        "feedback": "\"What's left to lose?\" she laughs, burning the clock before hanging up."
+                        "feedback": "\"What do I have to lose?\" she laughs, burning the clock before hanging up."
                     }
                 ]
             }
         ],
-        "prompt": "Election Day starts with the worst call imaginable: someone on the line tells you Chisato has been kidnapped. You race from one end of campus to the other, led on a wild goose chase meant to burn the clock and make you miss your speech. Finally reaching the River Lock Gate, you find a ringing phone with Oosawa on the other end. How do you deal with her over the phone to rescue Chisato and make it to your speech?"
+        "prompt": "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news: Oosawa called to let you know that she has been kidnapped. You race from one end of the campus to the other, breath ragged, tripping several times as she keeps egging and stalling. Finally reaching the River Lock Gate, you find a public phone already ringing with her on the other end of the line. How do you rescue Chisato and make the address on time?"
     },
     "Q39(BC/E-Alt)": {
         "id": "Q39(BC/E-Alt)",
@@ -15906,7 +15910,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Chisato dumps an entire box of flyers onto the marshals' shoes. You duck past the turnstile and sprint backstage right as your name is called."
+                        "feedback": "Chisato throws an entire box of flyers onto an officer's face. You duck past the mess and sprint backstage right as your name is called."
                     },
                     {
                         "cond": "[Fail]",
@@ -15961,7 +15965,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "On the morning of the Final Presidential Address, General Affairs tries one last procedural stall to keep you off the stage. Their marshals block you at the entrance, politely citing Clause 38-C. There isn't much time before the moderator calls your forfeiture; what do you do?"
+        "prompt": "On the morning of the Final Presidential Address, General Affairs tries one trick to keep you off the stage. Their marshals block you at the entrance, politely citing Clause 38-C. There isn't much time before the moderator calls your forfeiture. How do you make your way through?"
     },
     "Q39BC-Alt": {
         "id": "Q39BC-Alt",
@@ -15970,7 +15974,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Charge straight in to disarm her myself",
+                "text": "Charge straight in to disarm her",
                 "outcomes": [
                     {
                         "cond": "[CRC >= 3, else 80%]",
@@ -16007,7 +16011,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "She panics and slashes wildly, catching Chisato's arm and yours before you tackle her. When the Monkeys skid up, the bikes head straight for the Medical Annex."
+                        "feedback": "She panics and slashes wildly, running her blade deep into Chisato's arm and yours before you tackle her. When the Monkeys skid up, the bikes head straight for the Medical Annex."
                     }
                 ]
             },
@@ -16100,7 +16104,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Election Day starts with a nerve-racking call: an unknown voice tells you Chisato has been kidnapped. You race from one end of campus to the other, led on a wild goose chase meant to burn the clock and make you miss your speech. Reaching the River Lock Gate, you find Chisato blindfolded with a box-cutter held near her throat by none other than the Takos shopkeeper. How do you break the standoff?"
+        "prompt": "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news: an anonymous number calls to let you know that Chisato has been kidnapped. You race from one end of the campus to the other, breath ragged, tripping several times, until you finally reach the River Lock Gate. There, you find Chisato blindfolded, mouth shut, with a box-cutter held near her throat by none other than the Takos shopkeeper. How do you break the standoff?"
     },
     "Q39E": {
         "id": "Q39E",
@@ -16153,7 +16157,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Election Day arrives. Because you're under Moheiji's wing, General Affairs escorts greet you at your door and guide you smoothly to the Main Hall. Students in the hallway trade sideways looks, assuming you've become Moheiji's sidekick. What do you do?"
+        "prompt": "It's now Election Day. General Affairs officers happily escort your way in, waiting for your endorsement of Tatsumi Moheiji as students boo your name being announced on the PA. What do you do?"
     },
     "Q40ABCD": {
         "id": "Q40ABCD",
@@ -16249,7 +16253,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You straighten your collar and lay out your reforms without letting your voice shake once. Satsuki actually nods from the front row."
+                        "feedback": "You straighten your crooked collar as best you can and lay out your reforms without letting your voice shake once. Satsuki actually nods from the front row."
                     }
                 ]
             },
@@ -16282,7 +16286,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. The whole auditorium turns around in shock. Your uniform is rumpled and you're barely catching your breath as you make your way up the podium. How do you deliver your Final Presidential Address?"
+        "prompt": "Thanks to the Election Committee delaying your slot for ten agonizing minutes, you made it back in time with seconds to spare, drawing shocked gasps from the Main Hall audience. You're still catching your breath and your clothes have seen better days, but there's no time to waste: what do you have to say to Takafuji students?"
     },
     "Q40E": {
         "id": "Q40E",
@@ -16291,7 +16295,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "Q37E-1",
-                "text": "Deliver the endorsement: drop out and urge them to vote for Tatsumi Moheiji",
+                "text": "Drop out and urge them to vote for Tatsumi Moheiji",
                 "outcomes": [
                     {
                         "cond": "",
@@ -16322,14 +16326,14 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "You read his script word for word. \"BOOOOOOOOOOO!!! SELLOUT!! GET OUT OF HERE!!!!\""
+                        "feedback": "You read his script word for word. \"BOOOOOOOOOOO!!! TURNCOAT!!! SELLOUT!! GET OUT OF HERE!!!!\""
                     }
                 ]
             },
             {
                 "index": 2,
                 "cond": "Q37E-2",
-                "text": "Tear up Moheiji's script live on stage, expose his deal, and tell the hall neither machine deserves their vote",
+                "text": "Tear up Moheiji's script live on stage, expose his deal, and call an end to dirty politics",
                 "outcomes": [
                     {
                         "cond": "Q38E-1",
@@ -16444,7 +16448,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "The moderator calls your name, and the packed auditorium goes quiet. Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod. Satsuki waits in silence across the aisle. How do you close out your campaign?"
+        "prompt": "The booing only intensifies as you're being called to the podium. Moheiji's script is in your hands: Do you read it?"
     }
 };
 
@@ -16575,7 +16579,7 @@ const takafujiEndings = {
     },
     "XY": {
         "title": "System Failure",
-        "html": "<h3>XY: System Failure</h3><p>This article is a stub. You can help the modder by [reporting the choice sequence that broke the script].</p><p>The 2018 Makassar Mayoral Election took place on 27 June 2018 as part of the simultaneous local elections in Makassar, South Sulawesi, Indonesia. It was held to elect the mayor of Makassar and the deputy mayor. Munafri Arifuddin, who was supported by 10 from 11 political parties in the city's Regional People's Representative Council, was the only candidate in an uncontested election. Incumbent mayor Mohammad Ramdhan Pomanto initially registered to run for a second term as an independent candidate, but his candidacy was later revoked by a Supreme Court ruling.</p><p>Despite running as a single candidate, Arifuddin, who was the CEO of local football club PSM Makassar and nephew of then-Indonesian vice president Jusuf Kalla, lost the vote to an empty ballot, forcing the election to be repeated in 2020 and for an acting mayor to be appointed by the Ministry of Home Affairs. Although a lawsuit was brought to the Constitutional Court, the appeal was rejected, making the election the first in Indonesian electoral history in which an empty ballot won.</p><p>See also: [Irregular Election Outcome]</p>"
+        "html": "<h3>XY: System Failure</h3><p>This article is a stub. You can help the modder by [reporting the choice sequence that broke the script].</p><p>The 2018 Makassar Mayoral Election took place on 27 June 2018 as part of the simultaneous local elections in Makassar, South Sulawesi, Indonesia. It was held to elect the mayor of Makassar and the deputy mayor. Munafri Arifuddin, who was supported by 10 from 11 political parties in the city's Regional People's Representative Council, was the only candidate in an uncontested election. Incumbent mayor Mohammad Ramdhan Pomanto initially registered to run for a second term as an Independent candidate, but his candidacy was later revoked by a Supreme Court ruling.</p><p>Despite running as a single candidate, Arifuddin, who was the CEO of local football club PSM Makassar and nephew of then-Indonesian vice president Jusuf Kalla, lost the vote to an empty ballot, forcing the election to be repeated in 2020 and for an acting mayor to be appointed by the Ministry of Home Affairs. Although a lawsuit was brought to the Constitutional Court, the appeal was rejected, making the election the first in Indonesian electoral history in which an empty ballot won.</p><p>See also: [Irregular Election Outcome]</p>"
     },
     "Z1": {
         "title": "11:15",
@@ -17230,7 +17234,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "dont care who printed the binder as long as my clubroom stays open"
+                "text": "dont care who made it as long as my clubroom stays open"
             },
             {
                 "depth": 2,
@@ -17281,7 +17285,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ09C-1",
         "author": "shota",
         "handle": "@shota_2a",
-        "text": "Someone dragged a thingamajig with car batteries around the field. Smells like acid",
+        "text": "Someone dragged a thingamajig with a sketchy battery to the field. Smells like ozone",
         "avatar": "",
         "replies": [
             {
@@ -17289,7 +17293,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "renji",
                 "handle": "@renji_chem",
-                "text": "dont stand downwind of that unless you want sulfuric acid on your loafers"
+                "text": "if you smell ozone from a battery pack, step back before it catches fire"
             },
             {
                 "depth": 1,
@@ -18106,7 +18110,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "Route = E",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Following a split with his club, Oojima Yuuki spotted entering General Affairs HQ for closed-door talks with Tatsumi Moheiji #Takafuji2010",
+        "text": "Following Oojima Yuuki's split with his club, Tatsumi Moheiji has been spotted leaving the CRC room after closed-door talks #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -27124,77 +27128,75 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q13A" && F["Q09A-3"]) {
         promptText = promptText.replace(
-            "two uniformed Security members enter the CRC room carrying heavy equipment crates. They inform you that per Mouri's directive,",
-            "two uniformed Security members knock outside the CRC door, leaving the heavy equipment crates in the hallway just like you asked. They inform you that per Mouri's directive,"
+            "Two Security officers enter the CRC room carrying heavy equipment crates. They inform you that per Mouri's directive,",
+            "Two Security officers knock outside the CRC door, leaving the heavy equipment crates in the hallway just like you asked. They inform you that per Mouri's directive,"
         );
     }
 
     if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"]) promptText = promptText.replace(
-        "Mouri texts Chisato asking for a quick, late-night strategy check-in.",
-        "Mouri texts Chisato out of the blue asking for a quick, late-night word."
+        "Mouri texts Chisato asking for a late-night strategy check-in.",
+        "Mouri texts Chisato out of the blue asking for a late-night word."
     );
 
     if (qid === "Q19A" && !takafujiState.ayamePassed) promptText = promptText.replace(
-        'news breaks that Ayame has been disqualified for "procedural violations."',
-        "news breaks that Security has discreetly disciplined several Katagiri officers tied to Ayame's failed spoiler run."
+        'Asougi: Ayame disqualified on "procedural violations." They clearly suspect something is wrong with the suspicious disqualification,',
+        "Asougi: Security disciplines Katagiri officers tied to Ayame. They clearly suspect something is wrong with the quiet crackdown,"
     );
 
     if (qid === "Q19C"  && takafujiState.ayamePassed)   promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
     if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) promptText = promptText.replace(
-        "your team sets up a makeshift stage at the park near the Metro Station, a strategic bottleneck to catch spillover from the Big Three's bigger, well-funded rallies.",
-        "your team sets up a proper stage at the park near the Metro Station, a strategic bottleneck to go toe-to-toe with the Big Three's rallies."
+        "Your team wheels out Non-chan's soapbox—now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
+        "Your team wheels out Non-chan's soapbox—now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs—to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
     );
 
     if (qid === "Q32" && takafujiState.Route === "E") promptText = promptText.replace(
-        "Oboro had the period right before lunch off, so you tasked him with claiming the prime campaign spot right outside the Metro Station to hand out Yaoi Sticks. However, someone beat him to the punch: a FinAid worker handing out flyers for Satsuki's campaign.",
-        "With most of your volunteers gone after your deal with Moheiji, you head out during your free period to claim the prime campaign spot outside the Metro Station yourself. However, someone beat you to the punch: a FinAid worker handing out flyers for Satsuki's campaign."
+        "Oboro had the period before lunch off, so you asked him to camp the Metro Station exit and catch the biggest traffic flow. Unfortunately, Satsuki's camp also had the same idea and sent a FinAid worker to claim the spot before Oboro could.",
+        "With most of your volunteers gone after your deal with Moheiji, you head out during your free period to camp the Metro Station exit and catch the biggest traffic flow yourself. Unfortunately, Satsuki's camp also had the same idea and sent a FinAid worker to claim the spot before you could."
     );
 
-    if (qid === "Q35" && takafujiState.Route === "E") promptText = promptText.replace("so how do you coordinate your own surrogates?", "leaving you on your own to make sure your performance gets fair play. How do you handle the spin room?");
+    if (qid === "Q35" && takafujiState.Route === "E") promptText = promptText.replace("What about you?", "With your team gone, you're on your own to make sure your performance gets fair play. What do you do?");
 
     if (qid === "Q36ABCD") {
         const yShare    = getCandidatePopularShare(1001);
         const topOther  = Math.max(getCandidatePopularShare(1002), getCandidatePopularShare(1003));
 
-        if      (yShare >= topOther + 3) promptText = promptText.replace("Your campaign is hovering right on the edge of a breakthrough,", "Your campaign is holding a surprising lead heading into the final stretch,");
-        else if (yShare <  topOther - 8) promptText = promptText.replace("Your campaign is hovering right on the edge of a breakthrough,", "Your campaign still faces an uphill climb in the numbers,");
+        if      (yShare >= topOther + 3) promptText = promptText.replace("putting you within shouting distance of the lead.", "putting you in a surprising lead heading into the final stretch.");
+        else if (yShare <  topOther - 8) promptText = promptText.replace("putting you within shouting distance of the lead.", "showing you still face an uphill climb heading into the final stretch.");
     }
 
     if (qid === "Q38ABCD" && takafujiState.Route === "D" && takafujiState.Eighty > 0 && !F["Q36BCD-Alt-4"] && !F["Q37BCD-Alt-4"]) {
         promptText = "Earlier that afternoon, Security brings the Takos shopkeeper in for questioning over the firework incident, putting the vendor threat to rest. " + promptText;
     }
 
-    if (qid === "Q38E") {
-        if (!F["reijiJoined"]) promptText = promptText.replace(
-            "Non-chan quit, Reiji and Ariake disbanded your Supporters' Association, and the energy from the Primary is gone.",
-            "Non-chan quit, the club's momentum collapsed, and the energy from the Primary is gone."
-        );
-
-        if (takafujiState.Chisato <= -50) promptText = promptText.replace(
-            "You find Chisato sitting alone at her desk in the dim light.",
-            "Even after quitting as your campaign manager, Chisato still stopped by the empty clubroom, sitting alone at her desk in the dim light."
+    if (qid === "Q38E" && takafujiState.Chisato <= -50) {
+        promptText = promptText.replace(
+            "That is, except for Chisato's, as you find her sitting there, her head on the table.",
+            "That is, except for Chisato's. Even after quitting as your campaign manager, she still stopped by the empty clubroom, sitting there with her head on the table."
         );
     }
 
     if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
         promptText = promptText.replace(
-            "Chisato sits near the door, holding a single cardboard box of club items, her eyes red from fighting back tears.",
-            "Even after quitting as your campaign manager, Chisato still came by to salvage the club's things, sitting near the door with a single cardboard box and her eyes red from fighting back tears."
+            "as you find Chisato sitting in the corner, folding herself as small as she can just so that the world hurts her less.",
+            "as you find Chisato coming back to salvage whatever's left, sitting in the corner, folding herself as small as she can just so that the world hurts her less."
         );
     }
 
-    if (qid === "Q39E" && F["Q37E-2"]) promptText = promptText.replace("Because you're under Moheiji's wing,", "Because Moheiji still thinks you're playing along with his endorsement deal,");
+    if (qid === "Q39E" && F["Q37E-2"]) promptText = promptText.replace(
+        "General Affairs officers happily escort your way in, waiting for your endorsement of Tatsumi Moheiji",
+        "Still thinking you're playing along with the deal, General Affairs officers happily escort your way in, waiting for your endorsement of Tatsumi Moheiji"
+    );
 
     if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"]) promptText = promptText.replace(
-        "Thanks to the Election Committee delaying your speech for ten agonizing minutes, the stage is still live. Just as the moderator raises a hand to close the program, the doors at the back of the Main Hall burst open. The whole auditorium turns around in shock. Your uniform is rumpled and you're barely catching your breath as you make your way up the podium.",
-        "After slipping past General Affairs' lobby stall with seconds to spare, you walk out onto the stage just before the moderator can close the program. The whole auditorium turns to you as you catch your breath and step up to the mic."
+        "Thanks to the Election Committee delaying your slot for ten agonizing minutes, you made it back in time with seconds to spare, drawing shocked gasps from the Main Hall audience. You're still catching your breath and your clothes have seen better days,",
+        "After slipping past General Affairs' lobby stall with seconds to spare, you walk out onto the stage just before the moderator can close the program. You're still catching your breath as the whole auditorium turns to you,"
     );
 
     if (qid === "Q40E" && F["Q37E-3"]) promptText = promptText.replace(
-        "Moheiji watches expectantly from the wings, tilting his mask with a warm, confident nod.",
-        "Moheiji watches from the wings, his usual grin nowhere in sight after his marshals failed to keep you off the stage."
+        "Moheiji's script is in your hands: Do you read it?",
+        "Moheiji watches from the wings as his mask crooks itself after his marshals failed to keep you off the stage. You step up to the mic with nothing but your own voice."
     );
 
     if (!campaignTrail_temp.questions_json[slotIdx]) {
@@ -27239,7 +27241,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(", and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder",  "");
+        if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
 
         if (qid === "Q31BCD") {
             if (!F["reijiJoined"] && ch.index === 2) chText = chText.replace("Meet with Reiji, Ariake, and the other volunteer leaders privately", "Meet with your remaining allies privately");
@@ -27284,16 +27286,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             previewOut.effects = [{var: "CRC", op: "add", val: 1}, {var: "Poise", op: "add", val: 1}];
         }
 
-        if (qid === "Q33-3BCD") {
-            if (F["mouriRejected"] && ch.index === 1) {
-                previewOut.feedback = previewOut.feedback.replace(
-                    "Next morning, Security immediately pulls the plug, leaving you stranded.",
-                    "Next morning, Security starts hassling your volunteers and leaves you scrambling on your own."
-                );
-
-                previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
-            }
-        }
+        if (qid === "Q33-3BCD" && F["mouriRejected"] && ch.index === 1) previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
 
         if (qid === "Q34-2ABCD" && !(takafujiState.seenQids && (takafujiState.seenQids["Q31A"] || takafujiState.seenQids["Q31BCD"])) && ch.index === 1) chText = chText.replace(
             "dangles inflated budgets to poach club volunteers behind closed doors?",
@@ -27319,8 +27312,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
-            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("before Chisato gently pulls you away to save your voice for tomorrow",   "before Chisato tells you to save your voice for tomorrow");
-            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, staring at the floor tiles.",                   "Chisato just stands by the doorway watching.");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("\"No, just... don't. Let's just... save it for tomorrow, okay?\"",   "\"Save it for tomorrow,\" Chisato says flatly from the doorway.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway watching.");
         }
 
         campaignTrail_temp.answers_json.push({

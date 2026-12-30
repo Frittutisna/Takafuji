@@ -7347,6 +7347,10 @@ tooltipList = [
         "explanationText": "Yuuki's signature homemade dessert: a rolled sponge cake filled with whipped cream and tropical fruit. He sometimes swaps in palm sugar, agar, or condensed milk picked up cheap from Indonesian grocers in Ginji-cho, though never chocolate. They're a staple of CRC meetings and occasionally double as campaign bribery."
     },
     {
+        "searchString": "Aunt Nonomi",
+        "explanationText": "Old chapel staff member and friend of Yuuki's mother."
+    },
+    {
         "searchString": "Clause 12-C",
         "explanationText": "The Election Bylaw letting the Election Committee summon any campaign for a snap audit after an allegation of off-book funding. Miss the deadline at 6AM on Election Day, and your ticket is automatically pulled from the ballot."
     },
@@ -7446,7 +7450,7 @@ tooltipList = [
     },
     {
         "searchString": "Kirsche",
-        "explanationText": "Kirsche Verstahl is an eccentric, sharp-tongued student reporter for KitsuNews. Born in Dusseldorf, Germany, she spent most of her early years there before moving to Japan, slipping into German whenever she gets worked up. Known for her theatrical delivery, smug grin, and loud anti-establishment tirades against \"campus bureaucrats\" and \"Big Three elitists,\" she ambushes candidates with bizarre, loaded questions at public forums while hawking exam tonics."
+        "explanationText": "Kirsche Verstahl is an eccentric, sharp-tongued student reporter for KitsuNews. Born in Düsseldorf, Germany, she spent most of her early years there before moving to Japan, slipping into German whenever she gets worked up. Known for her theatrical delivery, smug grin, and loud anti-establishment tirades against \"campus bureaucrats\" and \"Big Three elitists,\" she ambushes candidates with bizarre, loaded questions at public forums while hawking exam tonics."
     },
     {
         "searchString": "Michiru",
@@ -7570,7 +7574,7 @@ tooltipList = [
     },
     {
         "searchString": "2003",
-        "explanationText": "The last election in which someone from outside the Big Three cleared the 10% Primary threshold. Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest wave against the tripartisan poll tax proposal before getting crushed in the Runoff."
+        "explanationText": "The last election in which someone from outside the Big Three cleared the 10% Primary threshold. Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest wave against the tripartisan Community Charge proposal before getting crushed in the Runoff."
     },
     {
         "searchString": "Ami",
@@ -10819,7 +10823,7 @@ const takafujiEndings = {
     },
     "XY": {
         "title": "System Failure",
-        "html": "<h3>XY: System Failure</h3><p>This article is a stub. You can help the modder by [reporting the choice sequence that broke the script].</p><p>The 2018 Makassar Mayoral Election took place on 27 June 2018 as part of the simultaneous local elections in Makassar, South Sulawesi, Indonesia. It was held to elect the mayor of Makassar and the deputy mayor. Munafri Arifuddin, who was supported by 10 from 11 political parties in the city's Regional People's Representative Council, was the only candidate in an uncontested election. Incumbent mayor Mohammad Ramdhan Pomanto initially registered to run for a second term as an independent candidate, but his candidacy was later revoked by a Supreme Court ruling.</p><p>Despite running as a single candidate, Arifuddin, who was the CEO of local football club PSM Makassar and nephew of then-Indonesian vice president Jusuf Kalla, lost the vote to an empty ballot, forcing the election to be repeated in 2020 and for an acting mayor to be appointed by the Ministry of Home Affairs. Although a lawsuit was brought to the Constitutional Court, the appeal was rejected, making the election the first in Indonesian electoral history in which an empty ballot won.</p><p>See also: [Irregular Election Outcome]</p>"
+        "html": "<h3>XY: System Failure</h3><p>This article is a stub. You can help the modder by [reporting the choice sequence that broke the script].</p><p>The 2018 Makassar Mayoral Election took place on 27 June 2018 as part of the simultaneous local elections in Makassar, South Sulawesi, Indonesia. It was held to elect the mayor of Makassar and the deputy mayor. Munafri Arifuddin, who was supported by 10 from 11 political parties in the city's Regional People's Representative Council, was the only candidate in an uncontested election. Incumbent mayor Mohammad Ramdhan Pomanto initially registered to run for a second term as an Independent candidate, but his candidacy was later revoked by a Supreme Court ruling.</p><p>Despite running as a single candidate, Arifuddin, who was the CEO of local football club PSM Makassar and nephew of then-Indonesian vice president Jusuf Kalla, lost the vote to an empty ballot, forcing the election to be repeated in 2020 and for an acting mayor to be appointed by the Ministry of Home Affairs. Although a lawsuit was brought to the Constitutional Court, the appeal was rejected, making the election the first in Indonesian electoral history in which an empty ballot won.</p><p>See also: [Irregular Election Outcome]</p>"
     },
     "Z1": {
         "title": "11:15",
@@ -11474,7 +11478,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "dont care who printed the binder as long as my clubroom stays open"
+                "text": "dont care who made it as long as my clubroom stays open"
             },
             {
                 "depth": 2,
@@ -11525,7 +11529,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ09C-1",
         "author": "shota",
         "handle": "@shota_2a",
-        "text": "Someone dragged a thingamajig with car batteries around the field. Smells like acid",
+        "text": "Someone dragged a thingamajig with a sketchy battery to the field. Smells like ozone",
         "avatar": "",
         "replies": [
             {
@@ -11533,7 +11537,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "renji",
                 "handle": "@renji_chem",
-                "text": "dont stand downwind of that unless you want sulfuric acid on your loafers"
+                "text": "if you smell ozone from a battery pack, step back before it catches fire"
             },
             {
                 "depth": 1,
@@ -12350,7 +12354,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "Route = E",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Following a split with his club, Oojima Yuuki spotted entering General Affairs HQ for closed-door talks with Tatsumi Moheiji #Takafuji2010",
+        "text": "Following Oojima Yuuki's split with his club, Tatsumi Moheiji has been spotted leaving the CRC room after closed-door talks #Takafuji2010",
         "avatar": "",
         "replies": [
             {

@@ -108,7 +108,7 @@ Is the Ice Queen paving paradise to put up a parking lot? Read our 12-page expos
 [Yuuki | AYQ09A | Route = A] Asougi Campus Desk (@asougi_news)
 Oojima campaign unveils "Contract with Takafuji," unusually slick for a snack club. Rumors of Security backing grow #Takafuji2010
 > [0] Satsuki Defense Force (@satsuki_defense): Didn't even take two weeks
-> [1] Saga Reiji (@reiji_gk): dont care who printed the binder as long as my clubroom stays open
+> [1] Saga Reiji (@reiji_gk): dont care who made it as long as my clubroom stays open
 >> [2] kazu (@kazu_3b): yeah well some of us remember what Security's "help" costs
 
 [Yuuki | AYQ09B | YQ09B-1] riku (@riku_304)
@@ -118,8 +118,8 @@ why is the snack guy making me sign blood oaths? creepy
 >> [2] shota (@shota_2a): bribery with cake works on me tbh
 
 [Yuuki | AYQ09C | YQ09C-1] shota (@shota_2a)
-Someone dragged a thingamajig with car batteries around the field. Smells like acid
-> [1] renji (@renji_chem): dont stand downwind of that unless you want sulfuric acid on your loafers
+Someone dragged a thingamajig with a sketchy battery to the field. Smells like ozone
+> [1] renji (@renji_chem): if you smell ozone from a battery pack, step back before it catches fire
 > [2] Saga Reiji (@reiji_gk): gotta be Non-chan-senpai's wiring. nobody else solders like that
 
 [Yuuki | AYQ09-2B | YQ09-2B-1] Ariake Mieru (@ariake_doujin)
@@ -272,7 +272,7 @@ Town Hall pivot: Shinonome Satsuki signals openness to merit waivers and income-
 > [0] riku (@riku_304): think I heard something snapping backstage when she said that
 
 [Yuuki | AYQ30-1 | Route = E] Asougi Campus Desk (@asougi_news)
-Following a split with his club, Oojima Yuuki spotted entering General Affairs HQ for closed-door talks with Tatsumi Moheiji #Takafuji2010
+Following Oojima Yuuki's split with his club, Tatsumi Moheiji has been spotted leaving the CRC room after closed-door talks #Takafuji2010
 > [0] taka (@taka_208): WHAT?!
 > [0] Saga Reiji (@reiji_gk): You've gotta be kidding me
 >> [1] hana (@hana_ahw): stayed up till 2am stapling flyers for this guy. sick to my stomach
