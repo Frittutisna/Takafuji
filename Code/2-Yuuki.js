@@ -3366,7 +3366,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1016,
         "fields": {
             "priority": 15,
-            "description": "It's finally Primary Day. Festival booths line the campus from end to end, and you spend too much time milling around. Noticing that you're almost late, you rush back to your booth and grab the wrong envelope from Mifuyu's desk before joining the speech queue. She tries to catch up with you, but runs out of breath quickly. Without enough time to swap the envelopes, what do you do with your speech?",
+            "description": "It's finally Primary Day. Festival booths line the campus from end to end, and you spend too much time milling around. Noticing that you're almost late, you rush back to your booth and grab the wrong envelope from Mifuyu's desk before joining the speech queue. She tries to catch up with you, but she runs out of breath quickly. Without enough time to swap the envelopes, what do you do with your speech?",
             "likelihood": 1.0
         }
     },
@@ -4482,7 +4482,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10059,
         "fields": {
             "question": 1020,
-            "description": "Accept his apology, but demand he clean house",
+            "description": "Accept his apology and demand he clean house",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -6074,7 +6074,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10047,
             "candidate": 1001,
-            "answer_feedback": "You barely hit 30,000 yen, but nobody is eating anything fancier than Indomie this month."
+            "answer_feedback": "You barely hit 30,000 yen. Nobody is eating anything fancier than Indomie this month."
         }
     },
     {
@@ -6506,7 +6506,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10095,
             "candidate": 1001,
-            "answer_feedback": "The hall cheers in the moment, but your proposal detonated like a bomb. Asougi even prints \"Yuuki proposes draconian speech police\" in the evening runs. At least only half your clubmates are hiding under their desks."
+            "answer_feedback": "The hall cheers in the moment, though your proposal detonated like a bomb. Asougi even prints \"Yuuki proposes draconian speech police\" in the evening runs. At least only half your clubmates are hiding under their desks."
         }
     },
     {
@@ -11269,7 +11269,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Your booth looks like a KPMG outpost. Your clubmates get to sit down for once, but passing students keep asking if Mouri is running through a puppet."
+                        "feedback": "Your booth looks like a KPMG outpost. Your clubmates get to sit down for once, though passing students keep asking if Mouri is running through a puppet."
                     }
                 ]
             },
@@ -11577,7 +11577,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You barely hit 30,000 yen, but nobody is eating anything fancier than Indomie this month."
+                        "feedback": "You barely hit 30,000 yen. Nobody is eating anything fancier than Indomie this month."
                     }
                 ]
             },
@@ -11835,7 +11835,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "It's finally Primary Day. Festival booths line the campus from end to end, and you spend too much time milling around. Noticing that you're almost late, you rush back to your booth and grab the wrong envelope from Mifuyu's desk before joining the speech queue. She tries to catch up with you, but runs out of breath quickly. Without enough time to swap the envelopes, what do you do with your speech?"
+        "prompt": "It's finally Primary Day. Festival booths line the campus from end to end, and you spend too much time milling around. Noticing that you're almost late, you rush back to your booth and grab the wrong envelope from Mifuyu's desk before joining the speech queue. She tries to catch up with you, but she runs out of breath quickly. Without enough time to swap the envelopes, what do you do with your speech?"
     },
     "Q16": {
         "id": "Q16",
@@ -12315,7 +12315,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Accept his apology, but demand he clean house",
+                "text": "Accept his apology and demand he clean house",
                 "outcomes": [
                     {
                         "cond": "",
@@ -12748,7 +12748,7 @@ const takafujiBank = {
             {
                 "index": 2,
                 "cond": "",
-                "text": "Explain the situation honestly, but leave out the most intimate moments",
+                "text": "Explain the situation honestly, leaving out the most intimate moments",
                 "outcomes": [
                     {
                         "cond": "",
@@ -13613,7 +13613,7 @@ const takafujiBank = {
                                 "val": -10
                             }
                         ],
-                        "feedback": "The hall cheers in the moment, but your proposal detonated like a bomb. Asougi even prints \"Yuuki proposes draconian speech police\" in the evening runs. At least only half your clubmates are hiding under their desks."
+                        "feedback": "The hall cheers in the moment, though your proposal detonated like a bomb. Asougi even prints \"Yuuki proposes draconian speech police\" in the evening runs. At least only half your clubmates are hiding under their desks."
                     }
                 ]
             },
@@ -15310,7 +15310,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Within an hour, Security officers are posted outside your door. Your clubroom is safe now, but nobody from the other clubs wants to hang out anymore."
+                        "feedback": "Within an hour, Security officers are posted outside your door. Your clubroom is safe now, though nobody from the other clubs wants to hang out anymore."
                     },
                     {
                         "cond": "(Route = C)",

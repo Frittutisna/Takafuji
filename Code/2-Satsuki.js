@@ -3593,7 +3593,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10012,
         "fields": {
             "question": 1004,
-            "description": "Note their identities for a future budget review, but stay out of sight",
+            "description": "Note their identities for a future budget review and stay out of sight",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
@@ -5216,7 +5216,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10066,
             "candidate": 1002,
-            "answer_feedback": "You cancel an afternoon briefing to check on them. You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs."
+            "answer_feedback": "You cancel an afternoon briefing to check on them. You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs."
         }
     },
     {
@@ -8052,7 +8052,7 @@ const takafujiBank = {
             {
                 "index": 3,
                 "cond": "",
-                "text": "Note their identities for a future budget review, but stay out of sight",
+                "text": "Note their identities for a future budget review and stay out of sight",
                 "outcomes": [
                     {
                         "cond": "",
@@ -10509,7 +10509,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "You cancel an afternoon briefing to check on them. You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs."
+                        "feedback": "You cancel an afternoon briefing to check on them. You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs."
                     }
                 ]
             }
@@ -21227,15 +21227,15 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         let chText          = ch.text;
 
         if (qid === "Q19") {
-            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("The morning papers all rake you over the coals for it.",                                          "By morning, Moheiji is all the papers want to talk about.");
-            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.",                                       "You take six questions from her about your surprise on-stage confession and answer them flawlessly.");
-            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.",                                       "You take six questions from her about the rumors Moheiji raised and answer them flawlessly.");
+            if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("The morning papers all rake you over the coals for it.",      "By morning, Moheiji is all the papers want to talk about.");
+            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.", "You take six questions from her about your surprise on-stage confession and answer them flawlessly.");
+            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.", "You take six questions from her about the rumors Moheiji raised and answer them flawlessly.");
         }
 
         if (qid === "Q20" && ch.index === 3) {
             if (yuukiOut) {previewOut.feedback = previewOut.feedback.replace(
-                "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs.",
-                "You keep the visit brief, check that nobody's hurt, and tell Mifuyu that Treasury will fast-track their damage claim. Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs."
+                "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs.",
+                "You keep the visit brief, check that nobody's hurt, and tell Mifuyu that Treasury will fast-track their damage claim. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs."
             )} else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "and Yuuki gives you a sheepish grin as he quickly tucks the box behind his back before Chisato sees what's inside.");
         }
 

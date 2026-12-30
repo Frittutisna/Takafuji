@@ -285,7 +285,7 @@ Security has assigned a six-person detail to handle your campaign logistics and 
 How do you deploy them?
 [ ] Let them run the booth and ground operations entirely
 (Your booth looks like a KPMG outpost.
-Your clubmates get to sit down for once, but passing students keep asking if Mouri is running through a puppet.)
+Your clubmates get to sit down for once, though passing students keep asking if Mouri is running through a puppet.)
 {CRC += 1, Poise += 1, Poll += 1, Clubs += 2, Gov += 2, Optics += 1}
 [ ] Put them strictly on backend logistics
 (Security hauls crates and runs the printer in the back while Chisato and Oboro hand out snacks out front.
@@ -331,7 +331,7 @@ Q14BCD. [Primary] Mifuyu pulls you in for a chat about your campaign budget, whi
 She calculates that you'd need a bare minimum of 30,000 yen to get anything done, and ideally 50,000 yen to play it safe.
 How do you raise the funds?
 [ ] Pass the hat around the CRC members
-(You barely hit 30,000 yen, but nobody is eating anything fancier than Indomie this month.)
+(You barely hit 30,000 yen. Nobody is eating anything fancier than Indomie this month.)
 {CRC -= 4, Budget = 1}
 [ ] Skip classes to bake and sell Non-chan's favorite Oojima Rolls at the Primary Day booth
 (Your arms feel like lead from whipping cream until midnight.
@@ -352,7 +352,7 @@ Mouri kills it on the spot, denies ever knowing you, and pulls Security's people
 Q15. [Primary] It's finally Primary Day. Festival booths line the campus from end to end,
 and you spend too much time milling around. Noticing that you're almost late, you rush back to your booth
 and grab the wrong envelope from Mifuyu's desk before joining the speech queue.
-She tries to catch up with you, but runs out of breath quickly.
+She tries to catch up with you, but she runs out of breath quickly.
 Without enough time to swap the envelopes, what do you do with your speech?
 [ ] Try to recite her original draft off the top of my head
 (You stall by opening with "Who am I? Why am I here?" which only makes the crowd wonder if you're genuinely lost.
@@ -486,7 +486,7 @@ Q19BD. [Primary] Mouri offers a rare apology, reminding you of Non-chan's offhan
 "Yakkun is... a lot. I just wish he wasn't so hard on himself..."
 Back in the present, he confesses that Ayame was actually a spoiler attempt
 from the Katagiri Faction to undercut you. How do you respond to his confession?
-[ ] Accept his apology, but demand he clean house
+[ ] Accept his apology and demand he clean house
 ("I'm glad you understand."
 Within hours, Security moves to sideline Ayame.
 Asougi has a field day with the sloppy cover-up, though.)
@@ -582,7 +582,7 @@ Satsuki freezes for a while, then locks the door. She offers you protection on o
 (You tell her everything, including that drunken kiss from way before the election.
 "..." "I think they're done?" "Good. Get out.")
 {Satsuki -= 100}
-[ ] Explain the situation honestly, but leave out the most intimate moments
+[ ] Explain the situation honestly, leaving out the most intimate moments
 (You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss.
 She stares at you, unblinking, then lets you stay until the coast clears.)
 {Satsuki += 3}
@@ -732,7 +732,7 @@ Q30. [Town Hall] Hidaka now has the mic, and they ask:
 Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin:
 more FinAid students means more helping hands around campus. What is your structural fix?
 [ ] Commission a full investigation into FinAid discrimination and expand the HR Department by cutting election subsidies for the Big Three
-(The hall cheers in the moment, but your proposal detonated like a bomb.
+(The hall cheers in the moment, though your proposal detonated like a bomb.
 Asougi even prints "Yuuki proposes draconian speech police" in the evening runs.
 At least only half your clubmates are hiding under their desks.)
 {CRC -= 25, Mouri -= 25, Gov -= 5, FinAid -= 4, Poll -= 10}
@@ -1026,7 +1026,7 @@ Next morning, half the school is furious on your behalf.)
 {Poll += 2, Gov -= 4}
 [ ] Take the note straight to Mouri and demand a full investigation
 (Route = B): (Within an hour, Security officers are posted outside your door.
-Your clubroom is safe now, but nobody from the other clubs wants to hang out anymore.)
+Your clubroom is safe now, though nobody from the other clubs wants to hang out anymore.)
 {Gov += 2, Mouri += 1}
 (Route = C): (Security logs the damage by the book.
 "Do you think they understand we just got bombed?" Chisato whispers.)

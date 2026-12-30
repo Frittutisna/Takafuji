@@ -49,7 +49,7 @@ Isara bows thrice before rushing off in the opposite direction.)
 (They hear you reading off the hallway number and scatter before Security can respond.
 Isara gathers her books and rushes off after bowing once.)
 {Gov += 1, Optics += 1}
-[ ] Note their identities for a future budget review, but stay out of sight 
+[ ] Note their identities for a future budget review and stay out of sight 
 (You memorize their faces as Isara picks up her notebooks.
 "When's the last time they've won anything again?" you think at the back of your mind.)
 {FinAid += 3, Staff += 1, Poll -= 1}
@@ -445,7 +445,7 @@ Mifuyu bows twice and slips it into her pocket before anyone from Asougi sees.)
 [ ] Pause the campaign and visit the CRC clubroom
 (You cancel an afternoon briefing to check on them.
 You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it.
-Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs.)
+Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs.)
 {Yuuki += 5, Optics -= 3, Poll += 3, Staff -= 2}
 
 Q21. [Crisis] Asougi smells blood over vendor contracts and pivots into a new scandal
