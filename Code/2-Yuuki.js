@@ -6622,6 +6622,15 @@ campaignTrail_temp.answer_feedback_json = [
     },
     {
         "model": "campaign_trail.answer_feedback",
+        "pk": 20106,
+        "fields": {
+            "answer": 10106,
+            "candidate": 1001,
+            "answer_feedback": "You knock on her door. It's not a far walk, since her room is next door."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
         "pk": 20107,
         "fields": {
             "answer": 10107,
@@ -14360,7 +14369,13 @@ const takafujiBank = {
                 "index": 1,
                 "cond": "Still a member",
                 "text": "Chisato",
-                "outcomes": []
+                "outcomes": [
+                    {
+                        "cond": "",
+                        "effects": [],
+                        "feedback": "You knock on her door. It's not a far walk, since her room is next door."
+                    }
+                ]
             },
             {
                 "index": 2,

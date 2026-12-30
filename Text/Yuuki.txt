@@ -855,6 +855,7 @@ Neither of you mentions the election once, which feels illegal at this point.)
 Q33BCD. [Runoff] You have a rare day off in the middle of the hectic Runoff.
 Who do you choose to spend the day off with?
 [Still a member] Chisato
+(You knock on her door. It's not a far walk, since her room is next door.)
 [Still a member] Mifuyu
 (You bring Mifuyu to a corner cafe nearby.
 Mentioning the mistaken envelope turns her face bright red,
