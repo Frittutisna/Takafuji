@@ -1191,7 +1191,7 @@ You grab Chisato and jump onto the back pegs of the Monkeys' bikes.)
 {Ending: Z1}
 
 Q39(BC/E-Alt). [Crisis/GA-Puppet, (Route = B, C and (Q37ABCD or Q36BCD-Alt-4 or Q37BCD-Alt-4)) or Q37E-3] On the morning
-of the Final Presidential Address, General Affairs tries one trick to keep you off the stage.
+of the Final Presidential Address, General Affairs tries one last trick to keep you off the stage.
 Their marshals block you at the entrance, politely citing Clause 38-C.
 There isn't much time before the moderator calls your forfeiture.
 How do you make your way through?

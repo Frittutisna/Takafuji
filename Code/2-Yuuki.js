@@ -16517,7 +16517,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "On the morning of the Final Presidential Address, General Affairs tries one trick to keep you off the stage. Their marshals block you at the entrance, politely citing Clause 38-C. There isn't much time before the moderator calls your forfeiture. How do you make your way through?"
+        "prompt": "On the morning of the Final Presidential Address, General Affairs tries one last trick to keep you off the stage. Their marshals block you at the entrance, politely citing Clause 38-C. There isn't much time before the moderator calls your forfeiture. How do you make your way through?"
     },
     "Q39BC-Alt": {
         "id": "Q39BC-Alt",
