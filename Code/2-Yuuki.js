@@ -26883,7 +26883,7 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
                 }
             } else {
                 if (val > 0) {
-                    const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.90 : 1.00)));
+                    const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.90 : 2.00)));
                     step            = val * 0.015 * routeGain;
                 } else step         = val * 0.038;
             }
