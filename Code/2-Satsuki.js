@@ -10719,7 +10719,7 @@ const takafujiEndings = {
     },
     "C1": {
         "title": "Twelve Thousand Yen",
-        "html": "<h3>C1: Twelve Thousand Yen</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>The yell from the CRC room rattles the windowpanes. Chisato bursts into tears and grabs you by the collar. Mifuyu, Non-chan, Oboro (nearly tackling you), and the rest of the club cheer themselves hoarse. \"We did that on twelve thousand yen!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks.</p><p>Later that evening, Mouri walks past your open office, pauses half a second to give you a single nod, and keeps going. Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front. Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"</p>"
+        "html": "<h3>C1: Twelve Thousand Yen</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>The yell from the CRC room rattles the windowpanes. Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse. \"We did that on twelve thousand yen!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks.</p><p>Later that evening, Mouri walks past your open office, pauses half a second to give you a single nod, and keeps going. Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front. Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"</p>"
     },
     "C2": {
         "title": "Ninety-Eight Votes",

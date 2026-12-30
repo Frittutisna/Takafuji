@@ -16475,7 +16475,7 @@ const takafujiEndings = {
     },
     "C1": {
         "title": "Twelve Thousand Yen",
-        "html": "<h3>C1: Twelve Thousand Yen</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>The yell from the CRC room rattles the windowpanes. Chisato bursts into tears and grabs you by the collar. Mifuyu, Non-chan, Oboro (nearly tackling you), and the rest of the club cheer themselves hoarse. \"We did that on twelve thousand yen!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks.</p><p>Later that evening, Mouri walks past your open office, pauses half a second to give you a single nod, and keeps going. Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front. Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"</p>"
+        "html": "<h3>C1: Twelve Thousand Yen</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN STUNNING UPSET</p><p>The yell from the CRC room rattles the windowpanes. Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse. \"We did that on twelve thousand yen!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks.</p><p>Later that evening, Mouri walks past your open office, pauses half a second to give you a single nod, and keeps going. Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front. Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"</p>"
     },
     "C2": {
         "title": "Ninety-Eight Votes",
@@ -26744,7 +26744,7 @@ function formatYuukiEndingHtml(code, overall_results) {
             B2: [["Chisato starts tossing leftover flyers in the recycling bin. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\"", "Mifuyu starts tossing leftover flyers in the recycling bin, glancing once at Chisato's empty desk. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\""]],
             B3: [["Chisato sits at her desk, chewing the end of a marker and staring at a stack of unused flyers.", "You sit beside Chisato's empty desk, staring at a stack of unused flyers."]],
             C1: [
-                ["Chisato bursts into tears and grabs you by the collar. Mifuyu, Non-chan, Oboro (nearly tackling you), and the rest of the club cheer themselves hoarse.", "Mifuyu, Non-chan, Oboro (nearly tackling you), and the rest of the club cheer themselves hoarse, though Chisato's empty chair sits right by the door."],
+                ["Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse.", "The rest of the club cheer themselves hoarse, though Chisato's empty chair sits right by the door."],
                 ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Mifuyu hands you the presidential seal and checks her watch. \"Okay,\" she says. \"Now what?\""]
             ],
             C2: [
@@ -26784,11 +26784,14 @@ function formatYuukiEndingHtml(code, overall_results) {
             html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the desk,", "Mifuyu and Hazuki pile around the desk,");
         } else if (code === "C1") {
             html = html.replace(
-                "Mifuyu, Non-chan, Oboro (nearly tackling you), and the rest of the club cheer themselves hoarse.",
-                "Mifuyu, Oboro (nearly tackling you), and the rest of the club cheer themselves hoarse. Non-chan never came back after your talk with Moheiji."
+                "as the rest of the club cheer themselves hoarse.",
+                "as the rest of the club cheer themselves hoarse. Non-chan never came back after your talk with Moheiji."
             );
 
-            html = html.replace("Mifuyu, Non-chan, Oboro (nearly tackling you), and the rest of the club", "Mifuyu, Oboro (nearly tackling you), and the rest of the club");
+            html = html.replace(
+                "though Chisato's empty chair sits right by the door.",
+                "though Chisato's empty chair sits right by the door, and Non-chan never came back after your talk with Moheiji."
+            );
         }
     }
 
