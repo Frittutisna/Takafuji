@@ -21363,7 +21363,6 @@ cyoAdventure = function (a) {
     if (unlockAch) {
         if (takafujiState.currentQid === "Q09" && choiceIdx === 1) unlockAch("Degree in Marketing");
         if (takafujiState.currentQid === "Q11" && choiceIdx === 1) unlockAch("2AM Intruder");
-        if (takafujiState.currentQid === "Q14" && choiceIdx === 4) unlockAch("Long-Form Audit");
         if (takafujiState.currentQid === "Q17" && choiceIdx === 3) unlockAch("Sponsored by BetterHelp");
     }
 

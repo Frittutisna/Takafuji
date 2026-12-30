@@ -343,7 +343,7 @@ campaignTrail_temp.achievements = {
         "description": "Get slashed"
     },
     "Long-Form Audit": {
-        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp",
         "description": "Roast the birther conspiracy with an audit joke"
     },
     "Margin of Error": {
