@@ -5705,7 +5705,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10006,
             "candidate": 1001,
-            "answer_feedback": "\"AAAAAAAAAAH THANK YOU! anywaysgottagobye-e\" Glad your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud"
+            "answer_feedback": "\"AAAAAAAAAAH THANK YOU! anywaysgottagobye-e~\" Glad your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud"
         }
     },
     {
@@ -9780,7 +9780,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "\"AAAAAAAAAAH THANK YOU! anywaysgottagobye-e\" Glad your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud"
+                        "feedback": "\"AAAAAAAAAAH THANK YOU! anywaysgottagobye-e~\" Glad your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud"
                     }
                 ]
             },

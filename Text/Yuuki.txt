@@ -27,7 +27,7 @@ Do you agree that his handling has been a mistake?
 Q03. [Survey] "Lastly, who do you plan on voting for in the upcoming election?"
 Choose from the following options she gave you:
 [ ] The brilliant, beautiful, and diplomatic Head Treasurer, Shinonome Satsuki, said to be the best candidate we've seen in a decade
-("AAAAAAAAAAH THANK YOU! anywaysgottagobye-e"
+("AAAAAAAAAAH THANK YOU! anywaysgottagobye-e~"
 Glad your clubmates are too busy eating Oojima Rolls and Yaoi Sticks to hear you say that out loud)
 {Poll += 1, Gov += 2, Optics += 1, CRC -= 1, Satsuki += 1}
 [ ] Tatsumi Moheiji, General Affairs
