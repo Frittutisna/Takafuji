@@ -11445,7 +11445,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Blitz the campus: professional banners, glossy pamphlets, and display rentals",
+                "text": "Blitz the campus with professional banners and glossy pamphlets",
                 "outcomes": [
                     {
                         "cond": "",

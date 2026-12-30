@@ -314,7 +314,7 @@ Q14A. [Primary] Mifuyu is busy writing your speech when her bank sends her an em
 "No need to pay it back. Just spend it well," the note says.
 She's both happy and worried about the cash: if you spend it wrong, Asougi would surely know about it.
 What do you do?
-[ ] Blitz the campus: professional banners, glossy pamphlets, and display rentals
+[ ] Blitz the campus with professional banners and glossy pamphlets
 (Your posters look like they came from a real ad agency.
 Dokkei256: "What political ads are Takafujians seeing online? Astroturfing, fake grassroots groups, and outright falsehoods")
 {Poise += 1, Poll += 2, Clubs -= 2, Optics += 2, Budget = 4}
