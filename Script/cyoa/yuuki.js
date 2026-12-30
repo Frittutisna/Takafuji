@@ -38,6 +38,7 @@ const takafujiState = {
 const ISSUE_KEY_TO_PK   = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 const YUUKI_BASE_MULT   = {1001: 0.155, 1002: 2.05, 1003: 0.84};
 const YUUKI_STATE_VARS  = new Set(["Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"]);
+const YUUKI_STAT_CAPS   = {Poise: 6, CRC: 8, Mouri: 6, Chisato: 8, Satsuki: 6};
 
 function formatVarChanges(effects) {
     const out = [];
@@ -71,9 +72,10 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
         const {var: v, op, val} = eff;
 
         if      (v === "Route")     simRoute    = val;
-        else if (v === "Mouri")     simMouri    = op === "set" ? val : (simMouri  || 0) + val;
+        else if (v === "Mouri")     simMouri    = Math.min(YUUKI_STAT_CAPS.Mouri, op === "set" ? val : (simMouri  || 0) + val);
         else if (v === "Budget")    simBudget   = op === "set" ? val : (simBudget || 0) + val;
         else if (v === "Eighty")    simEighty   = op === "set" ? val : (simEighty || 0) + val;
+
         else if (v === "Poll" && val > -50 && !takafujiState.nuked[1001]) {
             const R = simRoute;
             let step;
@@ -692,11 +694,17 @@ function applyEffects(effects) {
             continue;
         }
 
-        if      (v === "Route")                                                                     takafujiState.Route = val;
-        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v))   takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
-        else if (v === "Poll"           && val <= -50)                                              zeroCandidate(1001);
-        else if (v === "MoheijiPoll"    && val <= -50)                                              zeroCandidate(1003);
-        else if (v === "SatsukiPoll"    && val <= -50)                                              zeroCandidate(1002);
+        if (v === "Route") takafujiState.Route = val;
+
+        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v)) {
+            let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
+            if (Object.prototype.hasOwnProperty.call(YUUKI_STAT_CAPS, v)) nextVal = Math.min(YUUKI_STAT_CAPS[v], nextVal);
+            takafujiState[v] = nextVal;
+        }
+
+        else if (v === "Poll"           && val <= -50) zeroCandidate(1001);
+        else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate(1003);
+        else if (v === "SatsukiPoll"    && val <= -50) zeroCandidate(1002);
     }
 
     let mouriDropped = false;

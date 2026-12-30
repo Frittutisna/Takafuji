@@ -94,6 +94,11 @@
     font-weight : 700;
 }
 
+.tk-tw-stat-card.is-maxed {
+    background      : #006464;
+    border-color    : #339999;
+}
+
 .tk-tw-unread-dot {
     display         : inline-block;
     width           : 6px;

@@ -33,6 +33,7 @@ const takafujiState = {
 const ISSUE_KEY_TO_PK       = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 const SATSUKI_BASE_MULT     = {1002: 1.52, 1003: 1.06, 1001: 0.68};
 const SATSUKI_STATE_VARS    = new Set(["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
+const SATSUKI_STAT_CAPS     = {Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
 
 function formatVarChanges(effects) {
     const out = [];
@@ -378,7 +379,12 @@ function applyEffects(effects) {
             continue;
         }
 
-        if (["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
+        if (["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
+            let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
+            if (Object.prototype.hasOwnProperty.call(SATSUKI_STAT_CAPS, v)) nextVal = Math.min(SATSUKI_STAT_CAPS[v], nextVal);
+            takafujiState[v] = nextVal;
+        }
+
         else if (v === "Poll"           && val <= -50) zeroCandidate(1002);
         else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate(1003);
         else if (v === "YuukiPoll"      && val <= -50) zeroCandidate(1001);

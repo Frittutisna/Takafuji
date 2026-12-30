@@ -13996,6 +13996,11 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://raw.githubusercontent.com/Frittutisna
     font-weight : 700;
 }
 
+.tk-tw-stat-card.is-maxed {
+    background      : #006464;
+    border-color    : #339999;
+}
+
 .tk-tw-unread-dot {
     display         : inline-block;
     width           : 6px;
@@ -17263,12 +17268,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const satsukiWord   = satsuki   >=   4 ? "Close"    : (satsuki  >= 2        ? "Warming"     : (satsuki  >=  1 ? "Cautious"  : "Rival"));
 
             return [
-                {label: "Poise",    text: poiseWord     + " (" + poise      + ")"},
-                {label: "Budget",   text: budgetWord    + " (" + budget     + ")"},
-                {label: "CRC",      text: crcText},
-                {label: "Chisato",  text: chisatoText},
-                {label: "Mouri",    text: mouriWord     + " (" + mouri      + ")"},
-                {label: "Satsuki",  text: satsukiWord   + " (" + satsuki    + ")"},
+                {label: "Poise",    text: poiseWord     + " (" + poise      + ")", maxed: poise                                         >= 6},
+                {label: "Budget",   text: budgetWord    + " (" + budget     + ")", maxed: budget                                        >= 4},
+                {label: "CRC",      text: crcText,                                 maxed: crc                                           >= 8},
+                {label: "Chisato",  text: chisatoText,                             maxed: !chisatoLeft && !chisatoReconciled && chisato >= 8},
+                {label: "Mouri",    text: mouriWord     + " (" + mouri      + ")", maxed: mouri                                         >= 6},
+                {label: "Satsuki",  text: satsukiWord   + " (" + satsuki    + ")", maxed: satsuki                                       >= 6},
             ];
         }
 
@@ -17286,10 +17291,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const yuukiText     = yuukiWithdrawn ? "Withdrawn"  : (yuukiForfeited   ? "Forfeited"   : ((yuuki   >=  3 ? "Close"         : (yuuki >= 1 ? "Respectful" : "Adversarial")) + " (" + yuuki + ")"));
 
         return [
-            {label: "Poise",    text: poiseWord     + " (" + poise  + ")"},
-            {label: "Staff",    text: staffWord     + " (" + staff  + ")"},
-            {label: "Hazuki",   text: hazukiWord    + " (" + hazuki + ")"},
-            {label: "Yuuki",    text: yuukiText},
+            {label: "Poise",    text: poiseWord     + " (" + poise  + ")", maxed: poise                                         >= 6},
+            {label: "Staff",    text: staffWord     + " (" + staff  + ")", maxed: staff                                         >= 8},
+            {label: "Hazuki",   text: hazukiWord    + " (" + hazuki + ")", maxed: hazuki                                        >= 6},
+            {label: "Yuuki",    text: yuukiText,                           maxed: !yuukiWithdrawn && !yuukiForfeited && yuuki   >= 8},
         ];
     }
 
@@ -17385,7 +17390,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             statLines.forEach(function (item) {
                 const card      = document.createElement("div");
-                card.className  = "tk-tw-stat-card";
+                card.className  = "tk-tw-stat-card" + (item.maxed ? " is-maxed" : "");
                 card.innerHTML  = '<b>' + escapeTweetHtml(item.label) + ':</b> ' + escapeTweetHtml(item.text);
 
                 statsGrid.appendChild(card);
@@ -20715,6 +20720,7 @@ const takafujiState = {
 const ISSUE_KEY_TO_PK       = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 const SATSUKI_BASE_MULT     = {1002: 1.52, 1003: 1.06, 1001: 0.68};
 const SATSUKI_STATE_VARS    = new Set(["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
+const SATSUKI_STAT_CAPS     = {Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
 
 function formatVarChanges(effects) {
     const out = [];
@@ -21060,7 +21066,12 @@ function applyEffects(effects) {
             continue;
         }
 
-        if (["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) takafujiState[v] = op === "set" ? val : (takafujiState[v] || 0) + val;
+        if (["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
+            let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
+            if (Object.prototype.hasOwnProperty.call(SATSUKI_STAT_CAPS, v)) nextVal = Math.min(SATSUKI_STAT_CAPS[v], nextVal);
+            takafujiState[v] = nextVal;
+        }
+
         else if (v === "Poll"           && val <= -50) zeroCandidate(1002);
         else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate(1003);
         else if (v === "YuukiPoll"      && val <= -50) zeroCandidate(1001);

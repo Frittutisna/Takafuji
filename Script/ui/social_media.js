@@ -454,12 +454,12 @@ function buildStatLines() {
         const satsukiWord   = satsuki   >=   4 ? "Close"    : (satsuki  >= 2        ? "Warming"     : (satsuki  >=  1 ? "Cautious"  : "Rival"));
 
         return [
-            {label: "Poise",    text: poiseWord     + " (" + poise      + ")"},
-            {label: "Budget",   text: budgetWord    + " (" + budget     + ")"},
-            {label: "CRC",      text: crcText},
-            {label: "Chisato",  text: chisatoText},
-            {label: "Mouri",    text: mouriWord     + " (" + mouri      + ")"},
-            {label: "Satsuki",  text: satsukiWord   + " (" + satsuki    + ")"},
+            {label: "Poise",    text: poiseWord     + " (" + poise      + ")", maxed: poise                                         >= 6},
+            {label: "Budget",   text: budgetWord    + " (" + budget     + ")", maxed: budget                                        >= 4},
+            {label: "CRC",      text: crcText,                                 maxed: crc                                           >= 8},
+            {label: "Chisato",  text: chisatoText,                             maxed: !chisatoLeft && !chisatoReconciled && chisato >= 8},
+            {label: "Mouri",    text: mouriWord     + " (" + mouri      + ")", maxed: mouri                                         >= 6},
+            {label: "Satsuki",  text: satsukiWord   + " (" + satsuki    + ")", maxed: satsuki                                       >= 6},
         ];
     }
 
@@ -477,10 +477,10 @@ function buildStatLines() {
     const yuukiText     = yuukiWithdrawn ? "Withdrawn"  : (yuukiForfeited   ? "Forfeited"   : ((yuuki   >=  3 ? "Close"         : (yuuki >= 1 ? "Respectful" : "Adversarial")) + " (" + yuuki + ")"));
 
     return [
-        {label: "Poise",    text: poiseWord     + " (" + poise  + ")"},
-        {label: "Staff",    text: staffWord     + " (" + staff  + ")"},
-        {label: "Hazuki",   text: hazukiWord    + " (" + hazuki + ")"},
-        {label: "Yuuki",    text: yuukiText},
+        {label: "Poise",    text: poiseWord     + " (" + poise  + ")", maxed: poise                                         >= 6},
+        {label: "Staff",    text: staffWord     + " (" + staff  + ")", maxed: staff                                         >= 8},
+        {label: "Hazuki",   text: hazukiWord    + " (" + hazuki + ")", maxed: hazuki                                        >= 6},
+        {label: "Yuuki",    text: yuukiText,                           maxed: !yuukiWithdrawn && !yuukiForfeited && yuuki   >= 8},
     ];
 }
 
@@ -576,7 +576,7 @@ function renderTweetWindowContent() {
 
         statLines.forEach(function (item) {
             const card      = document.createElement("div");
-            card.className  = "tk-tw-stat-card";
+            card.className  = "tk-tw-stat-card" + (item.maxed ? " is-maxed" : "");
             card.innerHTML  = '<b>' + escapeTweetHtml(item.label) + ':</b> ' + escapeTweetHtml(item.text);
 
             statsGrid.appendChild(card);
