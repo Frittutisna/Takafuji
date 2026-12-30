@@ -11981,7 +11981,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima Yuuki clears the 10% Primary threshold, first Independent since 2003. It's a three-way Runoff #Takafuji2010",
+        "text": "Oojima Yuuki clears the 10% Primary threshold, first Independent since 2003. The Big Three won't have the Runoff to themselves #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -12028,7 +12028,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ19A-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima Yuuki defended the disqualification of rival Independent Shirakawa Ayame #Takafuji2010",
+        "text": "Oojima Yuuki publicly backs Security's handling of the Shirakawa Ayame affair, reading Mouri's talking points verbatim #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -12043,7 +12043,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "Ayame was splitting our vote anyway, not gonna lose sleep over it"
+                "text": "Ayame was trying to split our vote anyway, not gonna lose sleep over it"
             }
         ]
     },
@@ -20998,9 +20998,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (yuukiOut)   promptText = promptText.replace("Moheiji's PR people and Yuuki's clubmates are already working the reporters",  "Moheiji's PR people are already working the reporters");
     }
 
-    if (qid === "Q20" && yuukiOut) promptText = promptText.replace("since the team was still busy campaigning around campus,", "since the club had already packed up for the night,");
-
-    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots into a new scandal implicating Chisato's father,", "pivots into Yuuki's push to repeal the 80% Rule and a new scandal implicating Chisato's father,");
+    if      (qid === "Q20" && yuukiOut)     promptText = promptText.replace("since the team was still busy campaigning around campus,", "since the club had already packed up for the night,");
+    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots into a new scandal implicating Chisato's father,",  "pivots into Yuuki's push to repeal the 80% Rule and a new scandal implicating Chisato's father,");
     else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi pivots to a new rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, they're looking to you for a clear stance on campus vendors.";
 
     if (qid === "Q23") {

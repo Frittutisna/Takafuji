@@ -17737,7 +17737,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima Yuuki clears the 10% Primary threshold, first Independent since 2003. It's a three-way Runoff #Takafuji2010",
+        "text": "Oojima Yuuki clears the 10% Primary threshold, first Independent since 2003. The Big Three won't have the Runoff to themselves #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -17784,7 +17784,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "YQ19A-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
-        "text": "Oojima Yuuki defended the disqualification of rival Independent Shirakawa Ayame #Takafuji2010",
+        "text": "Oojima Yuuki publicly backs Security's handling of the Shirakawa Ayame affair, reading Mouri's talking points verbatim #Takafuji2010",
         "avatar": "",
         "replies": [
             {
@@ -17799,7 +17799,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "delay": 1,
                 "author": "Saga Reiji",
                 "handle": "@reiji_gk",
-                "text": "Ayame was splitting our vote anyway, not gonna lose sleep over it"
+                "text": "Ayame was trying to split our vote anyway, not gonna lose sleep over it"
             }
         ]
     },
@@ -27251,8 +27251,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (qid === "Q26" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.", "Mifuyu says.");
-
+        if (qid === "Q26" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.",                                                                                 "Mifuyu says.");
         if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
 
         if (qid === "Q31BCD") {
@@ -27314,9 +27313,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (ch.index === 4) chText = chText.replace("Why send surrogates?", "No surrogates left? Fine.");
         }
 
-        if (qid === "Q36ABCD" && F["nonchanLeft"] && ch.index === 3) previewOut.feedback = "A line of students vent about the Council through your borrowed megaphone until the bell rings.";
-
-        if (qid === "Q36BCD-Alt" && takafujiState.Chisato <= -50 && takafujiState.Route === "C" && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato whispers.", "Mifuyu whispers.");
+        if (qid === "Q36ABCD"       && F["nonchanLeft"]             && ch.index === 3)                                  previewOut.feedback = "A line of students vent about the Council through your borrowed megaphone until the bell rings.";
+        if (qid === "Q36BCD-Alt"    && takafujiState.Chisato <= -50 && takafujiState.Route === "C" && ch.index === 2)   previewOut.feedback = previewOut.feedback.replace("Chisato whispers.", "Mifuyu whispers.");
 
         if (qid === "Q37BCD-Alt" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
             "Chisato squeezes your arm when you hand out the fact sheets.",
@@ -27542,7 +27540,7 @@ cyoAdventure = function (a) {
 
     if (takafujiState.currentQid === "Q08"      && choiceIdx === 3)                         takafujiState.flags["mouriRejected"]    = true;
     if (takafujiState.currentQid === "Q09A"     && choiceIdx === 3)                         takafujiState.flags["Q09A-3"]           = true;
-    if (takafujiState.currentQid === "Q13BCD"   && (choiceIdx === 1 || choiceIdx === 2))    takafujiState.flags["reijiJoined"]      = true;
+    if ((takafujiState.currentQid === "Q13BCD" && (choiceIdx === 1 || choiceIdx === 2)) || (takafujiState.currentQid === "Q13A" && choiceIdx === 3)) takafujiState.flags["reijiJoined"] = true;
     if (takafujiState.currentQid === "Q14A"     && choiceIdx === 3)                         takafujiState.flags["Q14A-3"]           = true;
     if (takafujiState.currentQid === "Q14BCD"   && choiceIdx === 3)                         takafujiState.flags["Q14BCD-3"]         = true;
 

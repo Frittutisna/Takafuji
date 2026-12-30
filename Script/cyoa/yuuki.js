@@ -1271,11 +1271,11 @@ cyoAdventure = function (a) {
     if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
     if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
 
-    if (takafujiState.currentQid === "Q08"      && choiceIdx === 3)                         takafujiState.flags["mouriRejected"]    = true;
-    if (takafujiState.currentQid === "Q09A"     && choiceIdx === 3)                         takafujiState.flags["Q09A-3"]           = true;
-    if (takafujiState.currentQid === "Q13BCD"   && (choiceIdx === 1 || choiceIdx === 2))    takafujiState.flags["reijiJoined"]      = true;
-    if (takafujiState.currentQid === "Q14A"     && choiceIdx === 3)                         takafujiState.flags["Q14A-3"]           = true;
-    if (takafujiState.currentQid === "Q14BCD"   && choiceIdx === 3)                         takafujiState.flags["Q14BCD-3"]         = true;
+    if (takafujiState.currentQid    === "Q08"       && choiceIdx    === 3)                                                                                  takafujiState.flags["mouriRejected"]    = true;
+    if (takafujiState.currentQid    === "Q09A"      && choiceIdx    === 3)                                                                                  takafujiState.flags["Q09A-3"]           = true;
+    if ((takafujiState.currentQid   === "Q13BCD"    && (choiceIdx   === 1 || choiceIdx === 2)) || (takafujiState.currentQid === "Q13A" && choiceIdx === 3)) takafujiState.flags["reijiJoined"]      = true;
+    if (takafujiState.currentQid    === "Q14A"      && choiceIdx    === 3)                                                                                  takafujiState.flags["Q14A-3"]           = true;
+    if (takafujiState.currentQid    === "Q14BCD"    && choiceIdx    === 3)                                                                                  takafujiState.flags["Q14BCD-3"]         = true;
 
     const hadMouriBefore = takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !takafujiState.flags["mouriRejected"]);
 
