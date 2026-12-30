@@ -3267,7 +3267,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1005,
         "fields": {
             "priority": 4,
-            "description": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency, which isn't surprising, but her core plank is: through her Club Reform Plan, she pledges to disband unproductive clubs and student organizations. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?",
+            "description": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency—no surprise there—with her Club Reform Plan front and center, pledging to disband unproductive clubs. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?",
             "likelihood": 1.0
         }
     },
@@ -3321,7 +3321,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1011,
         "fields": {
             "priority": 10,
-            "description": "Ever since you became a candidate, you've got this nagging feeling that somebody is following you. The Monkeys keep hassling you for curry, so you relent and go to Takos to buy the ingredients. There, the shopkeeper talks to you about the store falling on tough times due to increased competition from the big-box discounters over in Ginji-cho. She says that the 80% Rule is the only reason she can even continue running her store these days. You try to humor her with a story about Chisato, but she noticeably tenses up when you talk about her. On the way back, that feeling of being watched returns, and you catch a shadow out of the corner of your eye. What do you do?",
+            "description": "Ever since you became a candidate, you've got this nagging feeling that somebody is following you. The Monkeys keep hassling you for curry, so you relent and go to Takos to buy the ingredients. There, the shopkeeper vents about Ginji-cho's big-box stores squeezing her margins, saying the 80% Rule is the only thing keeping Takos afloat. You try to humor her with a story about Chisato, but she noticeably tenses up when you talk about her. On the way back, that feeling of being watched returns, and you catch a shadow out of the corner of your eye. What do you do?",
             "likelihood": 1.0
         }
     },
@@ -9124,6 +9124,10 @@ tooltipList = [
         "explanationText": "A suspiciously bright energy drink stocked in Takafuji's back-corridor vending machines and unofficially banned by athletic coaches. Exam crammers and the hackers in Veritas drink it by the case, and even Treasury refuses to audit the ingredient list. Takafuji is split down the middle on which is the \"better\" drink: Frenzy MAX or Kopiko."
     },
     {
+        "searchString": "Meijo Line",
+        "explanationText": "The commuter rail line connecting Takafuji's Metro Station to Ginji-cho and the rest of the city. Infamous among students for rush-hour crowding and suspiciously frequent \"personal injury accident\" delays."
+    },
+    {
         "searchString": "Track Team",
         "explanationText": "Takafuji's track-and-field club. Their trophies line the walls of the Main Hall, though the newest dates all the way back to 1998. Their members have a reputation for short tempers and frequently bully FinAid students for kicks."
     },
@@ -9153,7 +9157,7 @@ tooltipList = [
     },
     {
         "searchString": "Katagiri",
-        "explanationText": "The Katagiri Faction is a hardline rogue clique inside Security. Rumored to run outside President Mouri's direct control, their unauthorized meddling makes them a messy wildcard during election season."
+        "explanationText": "The Katagiri Faction is a hardline rogue clique inside Security. Rumored to run outside President Mouri's direct control, their unauthorized meddling makes them a messy wildcard."
     },
     {
         "searchString": "Non-chan",
@@ -9312,6 +9316,10 @@ tooltipList = [
     {
         "searchString": "2003",
         "explanationText": "The last election in which someone from outside the Big Three cleared the 10% Primary threshold. Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest wave against the tripartisan Community Charge proposal before getting crushed in the Runoff."
+    },
+    {
+        "searchString": "AHW",
+        "explanationText": "Short for the Arts and Hobbies Wing, the aging side building housing Takafuji's smaller cultural and hobby clubs—including the CRC, Garage Kit Club, Doujin Club, and Veritas. It makes up barely 6% of the student body, yet it's the loudest front against Satsuki's Club Reform Plan."
     },
     {
         "searchString": "Ami",
@@ -9750,7 +9758,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency, which isn't surprising, but her core plank is: through her Club Reform Plan, she pledges to disband unproductive clubs and student organizations. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?"
+        "prompt": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency—no surprise there—with her Club Reform Plan front and center, pledging to disband unproductive clubs. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?"
     },
     "Q06": {
         "id": "Q06",
@@ -10629,7 +10637,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Ever since you became a candidate, you've got this nagging feeling that somebody is following you. The Monkeys keep hassling you for curry, so you relent and go to Takos to buy the ingredients. There, the shopkeeper talks to you about the store falling on tough times due to increased competition from the big-box discounters over in Ginji-cho. She says that the 80% Rule is the only reason she can even continue running her store these days. You try to humor her with a story about Chisato, but she noticeably tenses up when you talk about her. On the way back, that feeling of being watched returns, and you catch a shadow out of the corner of your eye. What do you do?"
+        "prompt": "Ever since you became a candidate, you've got this nagging feeling that somebody is following you. The Monkeys keep hassling you for curry, so you relent and go to Takos to buy the ingredients. There, the shopkeeper vents about Ginji-cho's big-box stores squeezing her margins, saying the 80% Rule is the only thing keeping Takos afloat. You try to humor her with a story about Chisato, but she noticeably tenses up when you talk about her. On the way back, that feeling of being watched returns, and you catch a shadow out of the corner of your eye. What do you do?"
     },
     "Q11": {
         "id": "Q11",
@@ -15239,7 +15247,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Piling onto the fight over your 80% Rule stance, high-gloss smear flyers allege that Chisato's father, who was friends with the founder of Takos before a bitter falling out, is using his daughter to settle an old grudge and shut the store down. How do you counter this smear?"
+        "prompt": "Piling onto the fight over your 80% Rule stance, high-gloss smear flyers allege that Chisato's father is using his daughter to settle an old grudge with Takos' founder and shut the store down. How do you counter this smear?"
     },
     "Q37E": {
         "id": "Q37E",

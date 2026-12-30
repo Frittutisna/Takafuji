@@ -12,6 +12,11 @@ A Student Council purchasing rule requiring registered clubs to spend at least 8
 It started decades ago to standardize receipts for Treasury audits, then became a protectionist wall once Ginji-cho's big-box stores started undercutting on-campus prices.
 Critics say it inflates club costs and traps hobby groups in a captive monopoly.
 
+AHW:
+Short for the Arts and Hobbies Wing, the aging side building housing Takafuji's smaller cultural and hobby clubs,
+including the CRC, Garage Kit Club, Doujin Club, and Veritas.
+It makes up barely 6% of the student body, yet it's the loudest front against Satsuki's Club Reform Plan.
+
 Ai:
 Sarue Ai is a loud, hyperactive CRC member and one half of the Monkeys alongside Monzennaka Kii.
 She complains constantly, though she'll still haul boxes and run errands if somebody pushes her in the right direction.
@@ -193,6 +198,10 @@ Takafuji is split down the middle on which is the "better" drink: Kopiko or Fren
 Medical Annex:
 Takafuji's campus infirmary in the southeast corner of the Dormitories.
 Licensed nurses handle sports injuries, heatstroke, and the occasional election-season mishap.
+
+Meijo Line:
+The commuter rail line connecting Takafuji's Metro Station to Ginji-cho and the rest of the city.
+Infamous among students for rush-hour crowding and suspiciously frequent "personal injury accident" delays.
 
 Metro Station:
 The transit hub directly outside Takafuji's main gates, funneling thousands of commuters through a single turnstile twice a day.

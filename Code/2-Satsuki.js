@@ -3420,7 +3420,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "Asougi smells blood with the recent saga involving vendor contracts and pivots into a new scandal implicating Chisato's father, claiming that he's using his daughter to push Takos out of business. Students who rely on Takos worry that their convenience store is under attack. As the Head Treasurer, students are waiting for your take on the vendor ecosystem.",
+            "description": "Asougi smells blood over vendor contracts and pivots into a new scandal implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With campus worried about losing its go-to store, everyone is waiting on the Head Treasurer's take.",
             "likelihood": 1.0
         }
     },
@@ -7387,6 +7387,10 @@ tooltipList = [
         "explanationText": "A suspiciously bright energy drink stocked in Takafuji's back-corridor vending machines and unofficially banned by athletic coaches. Exam crammers and the hackers in Veritas drink it by the case, and even Treasury refuses to audit the ingredient list. Takafuji is split down the middle on which is the \"better\" drink: Frenzy MAX or Kopiko."
     },
     {
+        "searchString": "Meijo Line",
+        "explanationText": "The commuter rail line connecting Takafuji's Metro Station to Ginji-cho and the rest of the city. Infamous among students for rush-hour crowding and suspiciously frequent \"personal injury accident\" delays."
+    },
+    {
         "searchString": "Track Team",
         "explanationText": "Takafuji's track-and-field club. Their trophies line the walls of the Main Hall, though the newest dates all the way back to 1998. Their members have a reputation for short tempers and frequently bully FinAid students for kicks."
     },
@@ -7416,7 +7420,7 @@ tooltipList = [
     },
     {
         "searchString": "Katagiri",
-        "explanationText": "The Katagiri Faction is a hardline rogue clique inside Security. Rumored to run outside President Mouri's direct control, their unauthorized meddling makes them a messy wildcard during election season."
+        "explanationText": "The Katagiri Faction is a hardline rogue clique inside Security. Rumored to run outside President Mouri's direct control, their unauthorized meddling makes them a messy wildcard."
     },
     {
         "searchString": "Non-chan",
@@ -7575,6 +7579,10 @@ tooltipList = [
     {
         "searchString": "2003",
         "explanationText": "The last election in which someone from outside the Big Three cleared the 10% Primary threshold. Backed by a loose coalition of hobby clubs, Daiki Santoso rode a brief protest wave against the tripartisan Community Charge proposal before getting crushed in the Runoff."
+    },
+    {
+        "searchString": "AHW",
+        "explanationText": "Short for the Arts and Hobbies Wing, the aging side building housing Takafuji's smaller cultural and hobby clubs—including the CRC, Garage Kit Club, Doujin Club, and Veritas. It makes up barely 6% of the student body, yet it's the loudest front against Satsuki's Club Reform Plan."
     },
     {
         "searchString": "Ami",
@@ -10439,7 +10447,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Asougi smells blood with the recent saga involving vendor contracts and pivots into a new scandal implicating Chisato's father, claiming that he's using his daughter to push Takos out of business. Students who rely on Takos worry that their convenience store is under attack. As the Head Treasurer, students are waiting for your take on the vendor ecosystem."
+        "prompt": "Asougi smells blood over vendor contracts and pivots into a new scandal implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With campus worried about losing its go-to store, everyone is waiting on the Head Treasurer's take."
     },
     "Q22": {
         "id": "Q22",

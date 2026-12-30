@@ -441,11 +441,10 @@ You bring them a small box of chocolates as a polite gesture, only for Yuuki to 
 Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs.)
 {Yuuki += 5, Optics -= 3, Poll += 3, Staff -= 2}
 
-Q21. [Crisis] Asougi smells blood with the recent saga involving vendor contracts
-and pivots into a new scandal implicating Chisato's father, claiming that he's using
-his daughter to push Takos out of business. Students who rely on Takos worry that
-their convenience store is under attack. As the Head Treasurer,
-students are waiting for your take on the vendor ecosystem.
+Q21. [Crisis] Asougi smells blood over vendor contracts and pivots into a new scandal
+implicating Chisato's father, alleging he's using his daughter to push Takos out of business.
+With campus worried about losing its go-to store, everyone is waiting on the
+Head Treasurer's take on the vendor ecosystem.
 [ ] Propose a transparent open-bidding model for all future campus supply contracts
 (Asougi: "Playing with political fire: Satsuki, Yuuki, and Takos")
 {Econ -= 2, Poll -= 1, YuukiPoll += 1}
