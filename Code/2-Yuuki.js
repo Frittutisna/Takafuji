@@ -9260,6 +9260,10 @@ tooltipList = [
         "imageUrl": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hidaka.webp"
     },
     {
+        "searchString": "Kimura",
+        "explanationText": "Member of the Track Team and leader of a gang that frequently bullies FinAid students for fun."
+    },
+    {
         "searchString": "Kopiko",
         "explanationText": "A sweet drink made from coffee, pandan, condensed milk, and palm sugar. Students on a diet usually avoid its high sugar content, yet it remains popular at Takafuji. Reportedly, Moheiji keeps staff on payroll whose sole job is keeping his HQ stocked. Takafuji is split down the middle on which is the \"better\" drink: Kopiko or Frenzy MAX."
     },
@@ -18201,7 +18205,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "scope": "yuuki",
         "trigger": "AYQ32",
         "gate": "YQ32-[12",
-        "author": "] kazu",
+        "author": "and Route != E] kazu",
         "handle": "@kazu_3b",
         "text": "Oojima's camp got our buddy kicked off the Metro plaza today. Thought he was supposed to be different",
         "avatar": "",
@@ -27183,6 +27187,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if      (yShare >= topOther + 3) promptText = promptText.replace("putting you within shouting distance of the lead.", "putting you in a surprising lead heading into the final stretch.");
         else if (yShare <  topOther - 8) promptText = promptText.replace("putting you within shouting distance of the lead.", "showing you still face an uphill climb heading into the final stretch.");
     }
+
+    if (qid === "Q37ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q36BCD-Alt"]) promptText = promptText.replace("Inside the CRC room,", "Inside the smoke-scented, patched-up CRC room,");
 
     if (qid === "Q38ABCD" && takafujiState.Route === "D" && takafujiState.Eighty > 0 && !F["Q36BCD-Alt-4"] && !F["Q37BCD-Alt-4"]) {
         promptText = "Earlier that afternoon, Security brings the Takos shopkeeper in for questioning over the firework incident, putting the vendor threat to rest. " + promptText;

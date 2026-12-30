@@ -7523,6 +7523,10 @@ tooltipList = [
         "imageUrl": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hidaka.webp"
     },
     {
+        "searchString": "Kimura",
+        "explanationText": "Member of the Track Team and leader of a gang that frequently bullies FinAid students for fun."
+    },
+    {
         "searchString": "Kopiko",
         "explanationText": "A sweet drink made from coffee, pandan, condensed milk, and palm sugar. Students on a diet usually avoid its high sugar content, yet it remains popular at Takafuji. Reportedly, Moheiji keeps staff on payroll whose sole job is keeping his HQ stocked. Takafuji is split down the middle on which is the \"better\" drink: Kopiko or Frenzy MAX."
     },
@@ -12445,7 +12449,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "scope": "yuuki",
         "trigger": "AYQ32",
         "gate": "YQ32-[12",
-        "author": "] kazu",
+        "author": "and Route != E] kazu",
         "handle": "@kazu_3b",
         "text": "Oojima's camp got our buddy kicked off the Metro plaza today. Thought he was supposed to be different",
         "avatar": "",

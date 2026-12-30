@@ -909,6 +909,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         else if (yShare <  topOther - 8) promptText = promptText.replace("putting you within shouting distance of the lead.", "showing you still face an uphill climb heading into the final stretch.");
     }
 
+    if (qid === "Q37ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q36BCD-Alt"]) promptText = promptText.replace("Inside the CRC room,", "Inside the smoke-scented, patched-up CRC room,");
+
     if (qid === "Q38ABCD" && takafujiState.Route === "D" && takafujiState.Eighty > 0 && !F["Q36BCD-Alt-4"] && !F["Q37BCD-Alt-4"]) {
         promptText = "Earlier that afternoon, Security brings the Takos shopkeeper in for questioning over the firework incident, putting the vendor threat to rest. " + promptText;
     }
