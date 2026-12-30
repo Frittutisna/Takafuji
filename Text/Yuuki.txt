@@ -1056,7 +1056,7 @@ Mifuyu barely reclassifies them as shared clubroom overhead to keep you on the b
 {Poise -= 1, CRC -= 1, Poll -= 2, Optics -= 1}
 Else: (Mifuyu walks in with her binders full of colors.
 Chisato hovers anxiously by the doorway in case the midnight stress gets to her fragile health.
-In just 33 minutes, every single yen checks out and the Election Committee members leave looking shellshocked.)
+In just 47 minutes, every single yen checks out and the Election Committee members leave looking shellshocked.)
 {Poise += 2, CRC += 2, Optics += 2, Poll += 2}
 [ ] Make a public scene and call the audit Moheiji's attempt to rig the race
 (You drag Asougi's night crew straight to the Election Committee doors.

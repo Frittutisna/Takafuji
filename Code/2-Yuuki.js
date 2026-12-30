@@ -15451,7 +15451,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "Mifuyu walks in with her binders full of colors. Chisato hovers anxiously by the doorway in case the midnight stress gets to her fragile health. In just 33 minutes, every single yen checks out and the Election Committee members leave looking shellshocked."
+                        "feedback": "Mifuyu walks in with her binders full of colors. Chisato hovers anxiously by the doorway in case the midnight stress gets to her fragile health. In just 47 minutes, every single yen checks out and the Election Committee members leave looking shellshocked."
                     }
                 ]
             },
