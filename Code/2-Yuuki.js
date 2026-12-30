@@ -26869,8 +26869,8 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
             } else {
                 if (val > 0) {
                     const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.90 : 1.00)));
-                    step            = val * 0.028 * routeGain;
-                } else step         = val * 0.048;
+                    step            = val * 0.015 * routeGain;
+                } else step         = val * 0.038;
             }
 
             const b             = Math.max(0, Math.min(4, Number(simBudget) || 0));
@@ -28011,7 +28011,7 @@ function finalizeTakafujiPrimary() {
     zeroCandidate(1005);
     if (!takafujiState.ayamePassed) zeroCandidate(1004);
 
-    adjustGlobal(1001, takafujiState.ayamePassed ? 0.05 : 0.14);
+    adjustGlobal(1001, takafujiState.ayamePassed ? 0.03 : 0.08);
 
     const nextQid = R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;

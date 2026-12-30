@@ -31,7 +31,7 @@ const takafujiState = {
 };
 
 const ISSUE_KEY_TO_PK       = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
-const SATSUKI_BASE_MULT     = {1002: 1.80, 1003: 1.086, 1001: 0.504};
+const SATSUKI_BASE_MULT     = {1002: 1.52, 1003: 1.06, 1001: 0.68};
 const SATSUKI_STATE_VARS    = new Set(["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
 
 function formatVarChanges(effects) {
@@ -60,19 +60,21 @@ function computeSatsukiAnswerScores(qid, choiceIdx, effects) {
 
         if (v === "Clubs") {
             states.push({cand: 1002, state: 105, delta: +(val > 0 ? (-0.18 * val) : (-0.14 * val)).toFixed(4)});
+            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.022) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "FinAid") {
             states.push({cand: 1002, state: 115, delta: +(val > 0 ? (-0.22 * val) : (-0.16 * val)).toFixed(4)});
+            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "Poll" && val > -50 && !takafujiState.nuked[1002]) {
             const staffClamped  = Math.max(-10, Math.min(10, Number(takafujiState.Staff) || 0));
             const staffMult     = val > 0 ? (1 + staffClamped * 0.03) : (1 - staffClamped * 0.02);
-            const delta         = val * (val > 0 ? 0.010 : 0.045) * staffMult;
+            const delta         = val * (val > 0 ? 0.008 : 0.050) * staffMult;
 
             globals.push({cand: 1002, mult: +(delta / SATSUKI_BASE_MULT[1002]).toFixed(4)});
         } else if (v === "MoheijiPoll" && val > -50 && !takafujiState.nuked[1003]) {
-            const delta = val * (val > 0 ? 0.032 : 0.015);
+            const delta = val * (val > 0 ? 0.035 : 0.026);
             globals.push({cand: 1003, mult: +(delta / SATSUKI_BASE_MULT[1003]).toFixed(4)});
         } else if (v === "YuukiPoll" && val > -50 && !takafujiState.nuked[1001]) {
-            const delta = val * (val > 0 ? 0.020 : 0.014);
+            const delta = val * (val > 0 ? 0.055 : 0.015);
             globals.push({cand: 1001, mult: +(delta / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         }
     }

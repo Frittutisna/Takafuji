@@ -135,9 +135,9 @@ def build_candidate_state_multiplier_json(mode):
             if abbr == "SC"                 : base[1004] =  4.10
         else:
             base = {
-                1001: 0.504, # Yuuki                (~14%)
-                1002: 1.800, # Satsuki              (~43%)
-                1003: 1.086, # Moheiji              (~36%)
+                1001: 0.680, # Yuuki                (~21%)
+                1002: 1.520, # Satsuki              (~38%)
+                1003: 1.060, # Moheiji              (~34%)
                 1004: 0.067, # Ayame                (~3%)
                 1005: 0.134, # Other Independents   (~4%)
             }
