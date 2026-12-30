@@ -75,7 +75,7 @@ Two sentences thanking you for your time and wrapping up the partnership.
 
 Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table.
 Chisato sits at her desk, chewing the end of a marker and staring at a stack of unused flyers.
-"The budget hearing is Tuesday," Mifuyu says, sliding the club receipt spike in her bag.
+"The budget hearing is Tuesday," Mifuyu says, sliding the club receipt spike into her bag.
 "We should probably start counting."
 
 C1: Twelve Thousand Yen
@@ -405,14 +405,14 @@ SY: Margin of Error
 When the final precinct posts, Treasury HQ goes dead quiet.
 Your advisors stare at the tables, muttering about turnout swings and undecided voters.
 You fold your handkerchief neatly and set it beside your pen.
-There won't be a recount fight nor sour leaks to Asougi.
+There won't be a recount fight or sour leaks to Asougi.
 
 Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean handshake in front of the cameras.
 "The ledgers will be on your desk by eight tomorrow morning," you tell him, watching his smile stiffen for half a second.
 "Try not to bankrupt the school in your first month."
 
 Back at Treasury HQ, Ami is already drafting an aggressive opposition memo.
-You take it from her desk and slide it in the bottom drawer.
+You take it from her desk and slide it into the bottom drawer.
 "Keep the numbers ready," you tell her.
 "Leave the speeches out of it."
 
@@ -504,5 +504,5 @@ PA System (muffled, through the closed doors): "Having failed to present themsel
 General Affairs Marshal (stepping aside with a breezy wave): "All cleared up now, Candidate! Feel free to head on in."
 
 Inside, technicians are already packing away the mics as students file for the exits.
-Chisato drops her weight on an empty chair in the front row.
+Chisato drops her weight into an empty chair in the front row.
 Across the hall, Moheiji steps out from the wings, waves from behind his mask, and strolls off talking to his staff.

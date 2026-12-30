@@ -11,7 +11,7 @@ Ami buys two copies before lunch: one for the filing cabinet, and one for the bu
 (She blocks you anyway as she writes "COY" in her notes.)
 {Poll -= 1, Optics += 2, Gov += 1}
 
-Q02. [Survey] Speaking of said Scandal: what do you have to say to President Mouri who refuses to step down
+Q02. [Survey] Speaking of said Scandal: what do you have to say to President Mouri, who refuses to step down
 despite Oosawa's testimony directly implicating him in the Scandal?
 [ ] The Scandal damaged trust in this academy. I believe he should step down immediately
 (Your quote spreads like wildfire, especially with Kirsche laundering
@@ -59,7 +59,7 @@ your advisory team reports that the Treasury manifesto is almost done, just wait
 Which core plank goes there?
 [ ] Club Reform Plan
 (Ami signs it off immediately.
-Somehow you can hear yells from AHW all the way to your window.)
+Somehow you can hear yells from AHW all the way up to your window.)
 {Clubs += 4, Econ += 2, Staff += 3, Poll -= 1}
 [ ] Fiscal Modernization
 (This offends no one. It's also as exciting as watching paint dry, though.)
@@ -203,7 +203,8 @@ People with a brain listen to what you're saying, though.)
 {Clubs += 2, Econ += 2, Gov += 2, Poll -= 1, MoheijiPoll += 2}
 
 Q12. [Town Hall] The stage is set for the Town Hall.
-Having drawn the first lot backstage, the moderator hands you the floor for your opening statement.
+You drew the first lot backstage,
+so the moderator hands you the floor for your opening statement.
 How do you open?
 [ ] Fiscal discipline is critical to keep a school of 6,000 running. My record proves that structure and accountability work
 ("I want the students watching at home to think about this.
@@ -270,7 +271,7 @@ He skipped class to get there first, a clear violation of Clause 9-A.
 When Oboro, on a legitimately free period, showed up to find the spot taken, an argument broke out.
 How do you handle this mess?
 [ ] Enforce strict compliance and self-report to the Election Committee
-(You file the self-report in 5 minutes. Unfortunately, your field captain docked their pay anyway.
+(You file the self-report in 5 minutes. Unfortunately, your field captain docks his pay anyway.
 FinAid students won't be happy about this.)
 {Gov += 2, Optics += 2, FinAid += 3, Poise += 1}
 [ ] Step in to mediate and offer to share the space
@@ -394,7 +395,7 @@ The morning papers all rake you over the coals for it.)
 {Poise -= 2, Poll -= 4, Staff -= 2}
 [ ] Face the press pool myself
 [Poise >= 4]: ("Wait, isn't that Satsuki?! Mein Gott!" Kirsche yells from a distance.
-You ignore her and beeline for Hidaka. You take six questions from her and answer them flawlessly.)
+You ignore her and beeline for Hidaka. You take six questions from them and answer them flawlessly.)
 {Poise += 2, Optics -= 1, Poll += 3}
 [Poise < 4]: ("Wait, isn't that Satsuki?! Mein Gott!" Kirsche yells from a distance.
 She corners you before you can reach Hidaka,
@@ -404,7 +405,7 @@ lobbing things like "hollow moon" and "Mel's hole" until it's too late.)
 Q18-1-A-3. [Debate] Audio of a heated argument between you and Ami has leaked to Asougi.
 She's clearly not happy with you confessing your relationship with Yuuki,
 shouting that you're ruining your standing among conservatives and male voters.
-With "Queen of Heart-break" set for the morning papers, how do you respond?
+With "Queen of Heartbreak" set for the morning papers, how do you respond?
 [ ] Dismiss her immediately and release a statement on personal integrity
 (You slide a P45 onto Ami's desk before midnight, pull her office key, then issue two sentences to the press.
 Expect a lot of traffic on the Treasury website tonight.)
@@ -484,7 +485,7 @@ Half the hall boos Moheiji before he even steps up.)
 You just hope that they both make it out safely.)
 {Gov += 1, Optics -= 1, Poise += 2, Poll += 3, YuukiPoll -= 100}
 [Yuuki < 3] Follow the lot order to the letter
-(You didn't raise a finger as Clause 14-B closes in on him.
+(You don't raise a finger as Clause 14-B closes in on him.
 As you step up, the whispers in the front rows sound pointed.)
 {Gov += 2, Optics += 3, Poll -= 3, YuukiPoll -= 100}
 

@@ -49,5 +49,5 @@ He trails Satsuki by some margin in early polling, so he'll have to work hard fo
 Difficulty:
 
 The Takafuji Student Council Presidential Election is contested across two rounds:
-Primary: Over 100 candidates compete during the campus festival. Candidates must clear the 10% popular vote threshold to advance
-Runoff: The surviving candidates face off in the Runoff, with the Presidency going to the FPTP winner
+Primary: Over 100 candidates compete during the campus festival. Candidates must clear the 10% popular vote threshold to advance.
+Runoff: The surviving candidates face off in the Runoff, with the Presidency going to the FPTP winner.
