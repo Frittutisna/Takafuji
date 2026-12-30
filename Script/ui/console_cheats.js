@@ -232,6 +232,14 @@
         return (ans && ans.fields && Array.isArray(ans.fields._takafujiVarChanges)) ? ans.fields._takafujiVarChanges : [];
     }
 
+    function isHiddenOutcomeAnswer(answerPk) {
+        const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        if (!ct || !Array.isArray(ct.answers_json)) return false;
+
+        const ans = ct.answers_json.find(function (a) {return a && Number(a.pk) === Number(answerPk)});
+        return Boolean(ans && ans.fields && ans.fields._takafujiHiddenOutcome);
+    }
+
     function formatVarChangeList    (list) {return list.map(function (c) {return c.var + " " + c.change}).join(", ")}
     function shortCandName          (name) {return String(name || "").trim().replace(/^(?:Oojima|Shinonome|Tatsumi|Shirakawa)\s+/i, "")}
 
@@ -263,6 +271,14 @@
         for (let i = 0; i < n; i++) {
             const p = blocks[i];
             if (p.dataset.tkVarsAdded === "1") continue;
+
+            if (isHiddenOutcomeAnswer(inputs[i].value)) {
+                const head              = p.innerHTML.split(/<br\s*\/?>/i)[0];
+                p.innerHTML             = head + "<br><em>Hidden outcome</em>";
+                p.dataset.tkVarsAdded   = "1";
+
+                continue;
+            }
 
             p.innerHTML = p.innerHTML.replace(/(<br\s*\/?>\s*)?<em>\s*Global:\s*<\/em>\s*Affects\s+(.+?)\s+for\s+(.+?)\s+by\s+(-?\d+(?:\.\d+)?)/gi, function (_m, br, aff, _cand, num) {
                 const s = formatSigned2(num);
@@ -297,6 +313,7 @@
         const inputs = Array.from(document.querySelectorAll("#question_form input[name='game_answers']"));
 
         for (const input of inputs) {
+            if (isHiddenOutcomeAnswer(input.value)) continue;
             const label = document.querySelector('#question_form label[for="' + CSS.escape(input.id) + '"]');
             if (!label) continue;
 

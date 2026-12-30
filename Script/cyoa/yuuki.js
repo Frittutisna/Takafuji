@@ -35,10 +35,57 @@ const takafujiState = {
     nextSsPk            : 90000
 };
 
-const ISSUE_KEY_TO_PK   = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
-const YUUKI_BASE_MULT   = {1001: 0.155, 1002: 2.05, 1003: 0.84};
-const YUUKI_STATE_VARS  = new Set(["Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"]);
-const YUUKI_STAT_CAPS   = {Poise: 6, CRC: 8, Mouri: 6, Chisato: 8, Satsuki: 6};
+const ISSUE_KEY_TO_PK           = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
+const YUUKI_BASE_MULT           = {1001: 0.155, 1002: 2.05, 1003: 0.84};
+const YUUKI_STATE_VARS          = new Set(["Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"]);
+const YUUKI_STAT_CAPS           = {Poise: 6, CRC: 8, Mouri: 6, Chisato: 8, Satsuki: 6};
+const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);
+
+function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
+    const scores = computeYuukiAnswerScores(qid, choiceIdx, effects);
+
+    for (const g of scores.globals) {
+        campaignTrail_temp.answer_score_global_json.push({
+            model   : "campaign_trail.answer_score_global",
+            pk      : takafujiState.nextSgPk++,
+            fields  : {
+                answer              : aPk,
+                candidate           : 1001,
+                affected_candidate  : g.cand,
+                global_multiplier   : g.mult
+            }
+        });
+    }
+
+    for (const s of scores.states) {
+        campaignTrail_temp.answer_score_state_json.push({
+            model   : "campaign_trail.answer_score_state",
+            pk      : takafujiState.nextSsPk++,
+            fields  : {
+                answer              : aPk,
+                state               : s.state,
+                candidate           : 1001,
+                affected_candidate  : s.cand,
+                state_multiplier    : s.delta
+            }
+        });
+    }
+
+    for (const eff of effects || []) {
+        if (eff.op === "add" && ISSUE_KEY_TO_PK[eff.var]) {
+            campaignTrail_temp.answer_score_issue_json.push({
+                model   : "campaign_trail.answer_score_issue",
+                pk      : takafujiState.nextSiPk++,
+                fields  : {
+                    answer              : aPk,
+                    issue               : ISSUE_KEY_TO_PK[eff.var],
+                    issue_score         : Math.max(-1,  Math.min(1, +(eff.val * 0.25)   .toFixed(3))),
+                    issue_importance    : Math.min( 3,  +(Math.abs(eff.val) * 0.6)      .toFixed(2))
+                }
+            });
+        }
+    }
+}
 
 function formatVarChanges(effects) {
     const out = [];
@@ -978,10 +1025,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     qObj.fields.description         = promptText;
     campaignTrail_temp.answers_json = campaignTrail_temp.answers_json.filter(a => a.fields.question !== qPk);
     const validChoices              = q.choices.filter(ch => choiceAllowed(ch.cond, ch.text));
+    const isHidden                  = YUUKI_HIDDEN_OUTCOME_QIDS.has(qid);
 
     for (const ch of validChoices) {
         const aPk           = takafujiState.nextAnswerPk++;
-        const rawOut        = resolveOutcome(ch);
+        const rawOut        = isHidden ? {cond: "", feedback: "", effects: []} : resolveOutcome(ch);
         const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
         let chText          = ch.text;
 
@@ -1093,59 +1141,20 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 question                    : qPk,
                 description                 : chText,
                 _takafujiChoiceIndex        : ch.index,
-                _takafujiResolvedOutcome    : previewOut,
-                _takafujiVarChanges         : formatVarChanges(previewOut.effects)
+                _takafujiHiddenOutcome      : isHidden,
+                _takafujiResolvedOutcome    : isHidden ? null   : previewOut,
+                _takafujiVarChanges         : isHidden ? []     : formatVarChanges(previewOut.effects)
             }
         });
 
-        if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
-            model   : "campaign_trail.answer_feedback",
-            pk      : takafujiState.nextFbPk++,
-            fields  : {answer: aPk, candidate: 1001, answer_feedback: previewOut.feedback}
-        });
-
-        const scores = computeYuukiAnswerScores(qid, ch.index, previewOut.effects);
-
-        for (const g of scores.globals) {
-            campaignTrail_temp.answer_score_global_json.push({
-                model   : "campaign_trail.answer_score_global",
-                pk      : takafujiState.nextSgPk++,
-                fields  : {
-                    answer              : aPk,
-                    candidate           : 1001,
-                    affected_candidate  : g.cand,
-                    global_multiplier   : g.mult
-                }
+        if (!isHidden) {
+            if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
+                model   : "campaign_trail.answer_feedback",
+                pk      : takafujiState.nextFbPk++,
+                fields  : {answer: aPk, candidate: 1001, answer_feedback: previewOut.feedback}
             });
-        }
 
-        for (const s of scores.states) {
-            campaignTrail_temp.answer_score_state_json.push({
-                model   : "campaign_trail.answer_score_state",
-                pk      : takafujiState.nextSsPk++,
-                fields  : {
-                    answer              : aPk,
-                    state               : s.state,
-                    candidate           : 1001,
-                    affected_candidate  : s.cand,
-                    state_multiplier    : s.delta
-                }
-            });
-        }
-
-        for (const eff of previewOut.effects || []) {
-            if (eff.op === "add" && ISSUE_KEY_TO_PK[eff.var]) {
-                campaignTrail_temp.answer_score_issue_json.push({
-                    model   : "campaign_trail.answer_score_issue",
-                    pk      : takafujiState.nextSiPk++,
-                    fields  : {
-                        answer              : aPk,
-                        issue               : ISSUE_KEY_TO_PK[eff.var],
-                        issue_score         : Math.max(-1,  Math.min(1, +(eff.val * 0.25)   .toFixed(3))),
-                        issue_importance    : Math.min( 3,  +(Math.abs(eff.val) * 0.6)      .toFixed(2))
-                    }
-                });
-            }
+            pushYuukiAnswerScores(aPk, qid, ch.index, previewOut.effects);
         }
     }
 }
@@ -1325,6 +1334,12 @@ cyoAdventure = function (a) {
     }
 
     const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
+
+    if (ansObj.fields._takafujiHiddenOutcome) {
+        pushYuukiAnswerScores(ansPk, takafujiState.currentQid, choiceIdx, outcome.effects);
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+    }
+
     if (unlockAch && takafujiState.currentQid === "Q15" && choiceIdx === 3 && outcome && outcome.cond === "[Poise < 0]") unlockAch("The Weave");
 
     const mouriDropped = applyEffects(outcome.effects);
