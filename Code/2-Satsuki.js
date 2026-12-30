@@ -3420,7 +3420,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "Asougi smells blood over vendor contracts and pivots into a new scandal implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With campus worried about losing its go-to store, everyone is waiting on the Head Treasurer's take.",
+            "description": "Asougi smells blood over vendor contracts and pivots into a new scandal implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With campus worried about losing its go-to store, everyone is waiting on the Head Treasurer's take on the vendor ecosystem.",
             "likelihood": 1.0
         }
     },
@@ -7582,7 +7582,7 @@ tooltipList = [
     },
     {
         "searchString": "AHW",
-        "explanationText": "Short for the Arts and Hobbies Wing, the aging side building housing Takafuji's smaller cultural and hobby clubs—including the CRC, Garage Kit Club, Doujin Club, and Veritas. It makes up barely 6% of the student body, yet it's the loudest front against Satsuki's Club Reform Plan."
+        "explanationText": "Short for the Arts and Hobbies Wing, the aging side building housing Takafuji's smaller cultural and hobby clubs, including the CRC, Garage Kit Club, Doujin Club, and Veritas. It makes up barely 6% of the student body, yet it's the loudest front against Satsuki's Club Reform Plan."
     },
     {
         "searchString": "Ami",
@@ -10447,7 +10447,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Asougi smells blood over vendor contracts and pivots into a new scandal implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With campus worried about losing its go-to store, everyone is waiting on the Head Treasurer's take."
+        "prompt": "Asougi smells blood over vendor contracts and pivots into a new scandal implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With campus worried about losing its go-to store, everyone is waiting on the Head Treasurer's take on the vendor ecosystem."
     },
     "Q22": {
         "id": "Q22",

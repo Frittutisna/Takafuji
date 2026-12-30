@@ -3267,7 +3267,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1005,
         "fields": {
             "priority": 4,
-            "description": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency—no surprise there—with her Club Reform Plan front and center, pledging to disband unproductive clubs. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?",
+            "description": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency (no surprise there) with her Club Reform Plan front and center, pledging to disband unproductive clubs. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?",
             "likelihood": 1.0
         }
     },
@@ -9319,7 +9319,7 @@ tooltipList = [
     },
     {
         "searchString": "AHW",
-        "explanationText": "Short for the Arts and Hobbies Wing, the aging side building housing Takafuji's smaller cultural and hobby clubs—including the CRC, Garage Kit Club, Doujin Club, and Veritas. It makes up barely 6% of the student body, yet it's the loudest front against Satsuki's Club Reform Plan."
+        "explanationText": "Short for the Arts and Hobbies Wing, the aging side building housing Takafuji's smaller cultural and hobby clubs, including the CRC, Garage Kit Club, Doujin Club, and Veritas. It makes up barely 6% of the student body, yet it's the loudest front against Satsuki's Club Reform Plan."
     },
     {
         "searchString": "Ami",
@@ -9758,7 +9758,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency—no surprise there—with her Club Reform Plan front and center, pledging to disband unproductive clubs. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?"
+        "prompt": "Uh oh. You were having a peaceful dinnertime with your clubmates, when the TV that Oboro put on for background noise suddenly switches its feed to the Treasury HQ. Satsuki has just announced her run for the Presidency (no surprise there) with her Club Reform Plan front and center, pledging to disband unproductive clubs. Hazuki, who's usually too busy with her beer jug or teasing you about that old kiss, chokes on her beer a bit. Since your club is listed at the top of the disbandment list, how do you respond to this crisis?"
     },
     "Q06": {
         "id": "Q06",
