@@ -73,7 +73,7 @@ Q06. [Manifesto] "Understood. When do we publish this?" Ami asks.
 Going early sets the pace, though it also gives Veritas and the CRC time to organize a counter-push.
 [ ] Immediately. Let them react on our terms
 (An emergency order of Frenzy MAX and a sleepless night later, your manifesto is out and running.
-The next morning, the CRC wakes up to a disbandment threat on line three.
+The next morning, the CRC wakes up to a disbandment threat on line one.
 Nobody in HQ is smiling, including the printer.)
 {Poll += 2, Staff -= 3, Clubs += 1, Poise += 1}
 [ ] Hold it until Primary Day to maximize impact

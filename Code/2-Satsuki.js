@@ -4736,7 +4736,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10016,
             "candidate": 1002,
-            "answer_feedback": "An emergency order of Frenzy MAX and a sleepless night later, your manifesto is out and running. The next morning, the CRC wakes up to a disbandment threat on line three. Nobody in HQ is smiling, including the printer."
+            "answer_feedback": "An emergency order of Frenzy MAX and a sleepless night later, your manifesto is out and running. The next morning, the CRC wakes up to a disbandment threat on line one. Nobody in HQ is smiling, including the printer."
         }
     },
     {
@@ -8114,7 +8114,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "An emergency order of Frenzy MAX and a sleepless night later, your manifesto is out and running. The next morning, the CRC wakes up to a disbandment threat on line three. Nobody in HQ is smiling, including the printer."
+                        "feedback": "An emergency order of Frenzy MAX and a sleepless night later, your manifesto is out and running. The next morning, the CRC wakes up to a disbandment threat on line one. Nobody in HQ is smiling, including the printer."
                     }
                 ]
             },
@@ -11205,8 +11205,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     {
         "id": 9,
         "scope": "satsuki",
-        "trigger": "ASQ05",
-        "gate": "SQ05-3",
+        "trigger": "ASQ06",
+        "gate": "SQ05-3 and !SQ06-2",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Shinonome Satsuki puts FinAid Grant Conversion on her manifesto cover, drawing immediate backlash #Takafuji2010",
@@ -20998,6 +20998,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (yuukiOut)   promptText = promptText.replace("Moheiji's PR people and Yuuki's clubmates are already working the reporters",  "Moheiji's PR people are already working the reporters");
     }
 
+    if (qid === "Q20" && yuukiOut) promptText = promptText.replace("since the team was still busy campaigning around campus,", "since the club had already packed up for the night,");
+
     if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots into a new scandal implicating Chisato's father,", "pivots into Yuuki's push to repeal the 80% Rule and a new scandal implicating Chisato's father,");
     else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi pivots to a new rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, they're looking to you for a clear stance on campus vendors.";
 
@@ -21043,7 +21045,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (yuukiOut) {previewOut.feedback = previewOut.feedback.replace(
                 "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs.",
                 "You keep the visit brief, check that nobody's hurt, and tell Mifuyu that Treasury will fast-track their damage claim. Your staff grumble about lost hours, but at least Asougi prints you favorably in the evening runs."
-            )} else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "and Yuuki grins right back while Chisato rolls her eyes.");
+            )} else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "and Yuuki gives you a sheepish grin as he quickly tucks the box behind his back before Chisato sees what's inside.");
         }
 
         if (qid === "Q21" && ch.index === 1 && yuukiOut)        previewOut.feedback = previewOut.feedback.replace("Satsuki, Yuuki, and Takos",                  "Satsuki and Takos");

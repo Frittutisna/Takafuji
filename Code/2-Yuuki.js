@@ -16961,8 +16961,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     {
         "id": 9,
         "scope": "satsuki",
-        "trigger": "ASQ05",
-        "gate": "SQ05-3",
+        "trigger": "ASQ06",
+        "gate": "SQ05-3 and !SQ06-2",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Shinonome Satsuki puts FinAid Grant Conversion on her manifesto cover, drawing immediate backlash #Takafuji2010",
@@ -27184,6 +27184,16 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
+    if (qid === "Q39AD" && takafujiState.Chisato <= -50) promptText = promptText.replace(
+        "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
+        "Right before your Final Presidential Address, your phone rings with the worst possible news:"
+    );
+
+    if (qid === "Q39BC-Alt" && takafujiState.Chisato <= -50) promptText = promptText.replace(
+        "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
+        "Right before your Final Presidential Address, your phone rings with the worst possible news:"
+    );
+
     if (qid === "Q39E" && F["Q37E-2"]) promptText = promptText.replace(
         "General Affairs officers happily escort your way in, waiting for your endorsement of Tatsumi Moheiji",
         "Still thinking you're playing along with the deal, General Affairs officers happily escort your way in, waiting for your endorsement of Tatsumi Moheiji"
@@ -27240,6 +27250,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Losing Security's backing leaves your team", "Cutting off Security leaves your team");
             }
         }
+
+        if (qid === "Q26" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.", "Mifuyu says.");
 
         if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
 
@@ -27303,6 +27315,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q36ABCD" && F["nonchanLeft"] && ch.index === 3) previewOut.feedback = "A line of students vent about the Council through your borrowed megaphone until the bell rings.";
+
+        if (qid === "Q36BCD-Alt" && takafujiState.Chisato <= -50 && takafujiState.Route === "C" && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato whispers.", "Mifuyu whispers.");
+
+        if (qid === "Q37BCD-Alt" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
+            "Chisato squeezes your arm when you hand out the fact sheets.",
+            "Even from across the quad, Chisato gives you a quiet nod when she sees the fact sheets."
+        );
 
         if (qid === "Q38ABCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
             "Chisato hovers anxiously by the doorway in case the midnight stress gets to her fragile health.",
