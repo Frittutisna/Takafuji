@@ -1213,7 +1213,7 @@ The marshals step aside fast.)
 [Fail]: (Four GA guys crowd in around you, talking over you about "lobby rules" until your turn gets called off.)
 {Ending: Z3}
 [Still a member] Have Chisato create a distraction so I can slip past
-[Chisato >= 6, else 90%]: (Chisato bullet-pass a whole box of flyers right into the lead guy's face.
+[Chisato >= 6, else 90%]: (Chisato bullet-passes a whole box of flyers right into the lead guy's face.
 You duck past him and sprint backstage right as they call your name.)
 {Chisato += 2, Poise += 2, Poll += 1}
 [Fail]: (The flyers scatter everywhere and nobody budges.

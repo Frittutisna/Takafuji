@@ -9518,7 +9518,7 @@ tooltipList = [
     },
     {
         "searchString": "FinAid",
-        "explanationText": "Short for Financial Aid, referring to Takafuji students on subsidized tuition and welfare support. Their ID badge started as a way to track subsidized meals and General Affairs' unpaid maintenance shifts, though bullie treat it like a target. Worse, school bylaws ban FinAid students from holding off-campus part-time jobs, forcing struggling families to choose between paying bills and losing their aid. Hallway harassment and classist rumors follow the badge every election cycle."
+        "explanationText": "Short for Financial Aid, referring to Takafuji students on subsidized tuition and welfare support. Their ID badge started as a way to track subsidized meals and General Affairs' unpaid maintenance shifts, though bullies treat it like a target. Worse, school bylaws ban FinAid students from holding off-campus part-time jobs, forcing struggling families to choose between paying bills and losing their aid. Hallway harassment and classist rumors follow the badge every election cycle."
     },
     {
         "searchString": "Hazuki",
@@ -16462,7 +16462,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Chisato bullet-pass a whole box of flyers right into the lead guy's face. You duck past him and sprint backstage right as they call your name."
+                        "feedback": "Chisato bullet-passes a whole box of flyers right into the lead guy's face. You duck past him and sprint backstage right as they call your name."
                     },
                     {
                         "cond": "[Fail]",
