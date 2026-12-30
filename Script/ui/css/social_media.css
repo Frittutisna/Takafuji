@@ -99,6 +99,14 @@
     border-color    : #339999;
 }
 
+.tk-tw-stat-card.is-sentinel {
+    background      : #111315;
+    border-color    : rgba(255, 255, 255, 0.12);
+    color           : #9ca3af;
+}
+
+.tk-tw-stat-card.is-sentinel b {color: #d1d5db}
+
 .tk-tw-unread-dot {
     display         : inline-block;
     width           : 6px;
