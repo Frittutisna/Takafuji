@@ -21311,7 +21311,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     for (const ch of validChoices) {
         const aPk           = takafujiState.nextAnswerPk++;
-        const rawOut        = isHidden ? {cond: "", feedback: "", effects: []} : resolveOutcome(ch);
+        const rawOut        = resolveOutcome(ch);
         const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
         let chText          = ch.text;
 
@@ -21339,20 +21339,18 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 description                 : chText,
                 _takafujiChoiceIndex        : ch.index,
                 _takafujiHiddenOutcome      : isHidden,
-                _takafujiResolvedOutcome    : isHidden ? null   : previewOut,
-                _takafujiVarChanges         : isHidden ? []     : formatVarChanges(previewOut.effects)
+                _takafujiResolvedOutcome    : previewOut,
+                _takafujiVarChanges         : isHidden ? [] : formatVarChanges(previewOut.effects)
             }
         });
 
-        if (!isHidden) {
-            if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
-                model   : "campaign_trail.answer_feedback",
-                pk      : takafujiState.nextFbPk++,
-                fields  : {answer: aPk, candidate: 1002, answer_feedback: previewOut.feedback}
-            });
+        if ((previewOut.feedback || "").trim()) campaignTrail_temp.answer_feedback_json.push({
+            model   : "campaign_trail.answer_feedback",
+            pk      : takafujiState.nextFbPk++,
+            fields  : {answer: aPk, candidate: 1002, answer_feedback: previewOut.feedback}
+        });
 
-            pushSatsukiAnswerScores(aPk, qid, ch.index, previewOut.effects);
-        }
+        if (!isHidden) pushSatsukiAnswerScores(aPk, qid, ch.index, previewOut.effects);
     }
 }
 
