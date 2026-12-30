@@ -92,10 +92,6 @@ Who gets your vote?
 (Every other slip says Oojima. Mifuyu smiles and taps her pen against her notebook.
 "Someone has to stay behind and count the money, Yuuki.")
 {Poise -= 1, CRC += 4, Optics += 1}
-[ ] Oboro. He's already Vice President, plus we'd never run out of Yaoi Sticks
-(Oboro gasps like he just won an Oscar. "YUUKI!! I WON'T LET YOU DOWN~"
-"Every other slip says Oojima, Oboro. Sit down.")
-{Poise -= 1, CRC += 3, Optics -= 1}
 [ ] Non-chan. She used to run the club anyway, and she's the smartest between us
 ("Aww~ I'd love to, but I'm busy! You'll see why later. Anyways, gluck Mr. President!")
 {Poise -= 1, CRC += 3, Optics += 1}
