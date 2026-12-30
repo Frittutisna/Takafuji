@@ -92,6 +92,13 @@ Who gets your vote?
 (Every other slip says Oojima. Mifuyu smiles and taps her pen against her notebook.
 "Someone has to stay behind and count the money, Yuuki.")
 {Poise -= 1, CRC += 4, Optics += 1}
+[ ] Oboro. He's already Vice President, plus we'd never run out of Yaoi Sticks
+(Oboro gasps like he just won an Oscar. "YUUKI!! I WON'T LET YOU DOWN~"
+"Every other slip says Oojima, Oboro. Sit down.")
+{Poise -= 1, CRC += 3, Optics -= 1}
+[ ] Non-chan. She used to run the club anyway, and she's the smartest between us
+("Aww~ I'd love to, but I'm busy! You'll see why later. Anyways, gluck Mr. President!")
+{Poise -= 1, CRC += 3, Optics += 1}
 
 Q07. [Primary] "Congrats on the win!" Hazuki cheers, lifting her jug.
 It's going to be a tough challenge to meet the 10% Primary cutoff,
@@ -183,6 +190,10 @@ and somehow she comes back with a pile of signatures and three marriage proposal
 [ ] One of the Monkeys
 ("Gimme that pen." "Hey, that's my pen!" "You've got two!" "Don't steal MINE!")
 {Clubs += 2, Poll -= 3}
+[ ] Mifuyu
+(Mifuyu sets up a neat clipboard station with color-coded pens.
+Nobody is quite sure what they signed, only that her handwriting was too pretty to say no to.)
+{Clubs -= 1, Poll += 1, Optics += 1}
 
 Q09C. [Primary] Now that Security affiliation is a no-go, you'll have to run everything by yourselves.
 You know full well just how hard an Independent run would be:
@@ -249,6 +260,9 @@ Suddenly talking like a TV pundit just gets you weird looks.)
 [ ] Make a grand plea for school tradition and promise budget hikes for every club
 (Satsuki's fans in the back don't even bother to hide their snickering.)
 {Poise -= 2, Poll -= 2, Clubs -= 1, Econ -= 2}
+[ ] Keep it short and promise free Oojima Rolls if I make the Runoff
+("WAIT, THE PANDAN ONES?!" "YES! THAT ONE!" "That's enougb, thank you.")
+{Poise += 1, Poll += 1, Clubs -= 1, Optics -= 2}
 
 Q12. [Primary] You're walking across the courtyard when you're ambushed by Hidaka, the same Asougi reporter who interrogated you earlier.
 Except... she's wearing a male uniform now, something about Asougi's headcount rules?
@@ -380,6 +394,9 @@ It never comes, so a Primary defeat is all but certain. How do you spend the eve
 [ ] Send everyone home for the night. There's no point making them sit through a slow, painful loss
 ("Nuh uh," Chisato says, crossing her arms. Nobody moves an inch.)
 {CRC += 1, Poise -= 1}
+[ ] Screw the TV. Fire up the oven and bake a massive batch of Oojima Rolls instead
+(By 7PM the clubroom smells like vanilla and pandan instead of defeat.)
+{CRC += 3, Poise += 1}
 
 Q17. [Primary] Asougi's live broadcast opens with the Big Three all but assured Runoff slots.
 That's about as expected as a Meijo Line train delayed from a "personal injury accident,"
@@ -607,6 +624,10 @@ How do you comfort her?
 [ ] Apologize softly and promise I won't do anything that reckless again
 ("Sorry... I should've..." You try to say something else, but Chisato just sinks her head down.)
 {Chisato -= 4}
+[ ] Just let her hold onto my sleeve until she catches her breath
+(Neither of you talks all the way back home.
+She rips your clothes a bit, and you don't pull away.)
+{Chisato -= 3, Poise += 1}
 
 Q25. [Chisato] You try to close your eyes, but those blinding headlights keep flashing back.
 Hours go by until your body finally gives in to the exhaustion from a very, very long day.
@@ -821,6 +842,10 @@ Away from campus, her shoulders drop an inch, then she mutters "Thanks" over app
 (You spend the afternoon going over precinct maps at Security HQ.
 Mouri hands you papers about Treasury's weak points like you've been doing this for years.)
 {Mouri += 3, Poise += 2, Gov += 2, Poll += 1}
+[ ] Oboro
+(You spend the afternoon raiding a Ginji-cho arcade with Oboro and stuffing your faces with cheap ramen.
+For three hours, nobody says the word "precinct" once.)
+{CRC += 2, Poise += 1}
 
 Q33BCD. [Runoff] You have a rare day off in the middle of the hectic Runoff.
 Who do you choose to spend the day off with?
@@ -846,6 +871,10 @@ Half your crew is still grumpy about the HR mess, but by sunset most of them sho
 Else: (You two have fun perusing Melonbooks, far away from any campaign poster.
 Isara lights up swapping 100-yen cooking tricks and stories about her little brothers, Nii and Chii.)
 {CRC += 1, FinAid -= 1}
+[ ] Oboro
+(You and Oboro blow off the entire afternoon at the Ginji-cho arcade, burning through 100-yen coins until your thumbs cramp.
+"Bwest chamampaign smtrawtegy yett," he declares, munching down kwetiaw.)
+{CRC += 2, Poise += 1}
 
 Q33-1BCD. [Runoff] "FIVE MINUTES!" she says, rushing to change her clothes.
 As you two have a fun day out in Ginji-cho, you pass by the old chapel and find Aunt Nonomi outside.
@@ -1039,6 +1068,10 @@ How do you address your team ahead of Election Day?
 [ ] Power through the night, going over turnout targets, precinct notes, and poll-watching assignments
 (Not sentimental, but now everyone knows their morning post by heart.)
 {Poise += 1, Optics += 2, Poll += 1}
+[ ] Just enjoy the Oojima Rolls and let us be a normal club for one night
+(Nobody mentions polls, budgets, or Satsuki for two hours straight.
+Kii and Ai immediately start fighting over the last slice anyway.)
+{CRC += 3, Optics -= 1}
 
 Q37BCD-Alt. [Crisis, Q36BCD-Alt-[123]] Piling onto the fight over your 80% Rule stance,
 high-gloss smear flyers allege that Chisato's father is using his daughter to settle an old grudge

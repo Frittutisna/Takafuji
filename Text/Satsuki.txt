@@ -100,6 +100,10 @@ How do you address your classmates?
 (Ninety seconds on the dot. Even the milliseconds say "000."
 Half the class looks genuinely relieved not to sit through a stump speech before first period.)
 {Poll += 2, Optics -= 1, Poise += 1}
+[ ] Open the floor for a quick Q&A so classmates can ask what they actually care about
+("Will the 2nd-year vending machine get fixed?" "Is it true that you don't blink?"
+You answer both with a straight face.)
+{Poll += 1, Optics -= 2, Poise += 1}
 
 Q08. [Primary] Walking through the hallway, you're cornered again by Hidaka, the same Asougi reporter from earlier,
 except she's wearing a male uniform today, apparently to satisfy Asougi's headcount rules?
@@ -239,6 +243,9 @@ What do you have to say on the matter?"
 (Guess how many times KitsuNews printed "LAMESTREAM" in their evening run?
 Trick question: the answer was "too many.")
 {Optics -= 2, Poise += 1, Poll += 1}
+[ ] Politely remind her that Security's personnel records are filed under General Affairs, not Treasury
+(Moheiji nearly chokes on his mask as Kirsche pivots her laser-focus straight onto him.)
+{Poise += 1, Poll += 1, MoheijiPoll -= 1, Optics += 1}
 
 Q15. [Town Hall] Hidaka steps up to the mic.
 "How do you answer critics who say that your Grant Conversion
