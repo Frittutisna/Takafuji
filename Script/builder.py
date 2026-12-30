@@ -83,7 +83,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
         'campaignTrail_temp.WinPopup                = "Asougi has called the race: you\'re the next Student Council President. Inside Treasury HQ, your aides exhale in relief as the numbers hold.";',
         'campaignTrail_temp.LosePopup               = "Asougi has called the race against you. Treasury HQ goes dead silent as your staff sets down their clipboards.";',
         'corrr = \'\\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white">"I don\\\'t hate fun. I hate unitemized receipts." - Shinonome Satsuki, holding a red pen</font>\\n            \';',
-        'if (typeof document !== "undefined") { const wq = document.getElementById("wittyquote"); if (wq) wq.textContent = \'"I don\\\'t hate fun. I hate unitemized receipts." - Shinonome Satsuki, holding a red pen\'; }',
+        'if (typeof document !== "undefined") { const wq = document.querySelector(".game_header #wittyquote"); if (wq) wq.textContent = \'"I don\\\'t hate fun. I hate unitemized receipts." - Shinonome Satsuki, holding a red pen\'; }',
     ]
 
     chunks = [
