@@ -90,7 +90,7 @@ Q07. [Primary] Takafuji students are less politically attuned than you'd hope fo
 so not that many people actually know that you're running yet. Before the first period Mathematics class,
 your teacher summons you to the podium to introduce your campaign.
 How do you address your classmates?
-[ ] Stay laser-focused on the numbers and budget stability
+[ ] Stick to the numbers and budget stability
 (Slide 17/33 is what kills your last classmate, except for Asahara, that is.)
 {Gov += 1, Econ += 1, Optics += 2, Poise += 1}
 [ ] Introduce the Club Reform Plan as a measure to protect hard-working clubs
@@ -248,7 +248,7 @@ What do you have to say on the matter?"
 Trick question: the answer was "too many.")
 {Optics -= 2, Poise += 1, Poll += 1}
 [ ] Politely remind her that Security's personnel records are filed under General Affairs, not Treasury
-(Moheiji nearly chokes on his mask as Kirsche pivots her laser-focus straight onto him.)
+(Moheiji nearly chokes on his mask as Kirsche swings her mic straight onto him.)
 {Poise += 1, Poll += 1, MoheijiPoll -= 1, Optics += 1}
 
 Q15. [Town Hall] Hidaka steps up to the mic.
@@ -262,7 +262,7 @@ plan would turn a vital safety net into a debt trap?"
 (Hidaka flips two pages back in their notepad, then awkwardly moves on to the next question.)
 {FinAid += 1, Econ += 2, Poise += 2, Poll += 2}
 [ ] I'm open to high-achievement waivers and income-contingent repayment caps
-(The middle rows visibly relax. Somehow, you can hear Ami's pen snap in half.)
+(The middle rows let out a collective breath. Somehow, you can hear Ami's pen snap in half.)
 {FinAid -= 2, Optics -= 2, Staff -= 1, Poll += 2}
 
 Q16. [Runoff] Ami sent a FinAid worker to claim the prime campaign spot outside the Metro Station before lunch.
@@ -452,10 +452,10 @@ You bring them a small box of chocolates as a polite gesture, only for Yuuki to 
 Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs.)
 {Yuuki += 5, Optics -= 3, Poll += 3, Staff -= 2}
 
-Q21. [Crisis] Asougi smells blood over vendor contracts and pivots into a new scandal
+Q21. [Crisis] Asougi catches wind of the vendor fight and runs a new piece
 implicating Chisato's father, alleging he's using his daughter to push Takos out of business.
-With campus worried about losing its go-to store, everyone is waiting on the
-Head Treasurer's take on the vendor ecosystem.
+With students worried about losing their go-to store, everyone is waiting on the
+Head Treasurer's take on the school's supply contracts.
 [ ] Propose a transparent open-bidding model for all future campus supply contracts
 (Asougi: "Playing with political fire: Satsuki, Yuuki, and Takos")
 {Econ -= 2, Poll -= 1, Yuuki += 1, YuukiPoll += 1}

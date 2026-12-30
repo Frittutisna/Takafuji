@@ -3422,7 +3422,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "Asougi smells blood over vendor contracts and pivots into a new scandal implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With campus worried about losing its go-to store, everyone is waiting on the Head Treasurer's take on the vendor ecosystem.",
+            "description": "Asougi catches wind of the vendor fight and runs a new piece implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With students worried about losing their go-to store, everyone is waiting on the Head Treasurer's take on the school's supply contracts.",
             "likelihood": 1.0
         }
     },
@@ -3715,7 +3715,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10019,
         "fields": {
             "question": 1007,
-            "description": "Stay laser-focused on the numbers and budget stability",
+            "description": "Stick to the numbers and budget stability",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
@@ -5029,7 +5029,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10044,
             "candidate": 1002,
-            "answer_feedback": "Moheiji nearly chokes on his mask as Kirsche pivots her laser-focus straight onto him."
+            "answer_feedback": "Moheiji nearly chokes on his mask as Kirsche swings her mic straight onto him."
         }
     },
     {
@@ -5056,7 +5056,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10047,
             "candidate": 1002,
-            "answer_feedback": "The middle rows visibly relax. Somehow, you can hear Ami's pen snap in half."
+            "answer_feedback": "The middle rows let out a collective breath. Somehow, you can hear Ami's pen snap in half."
         }
     },
     {
@@ -8305,7 +8305,7 @@ const takafujiBank = {
             {
                 "index": 1,
                 "cond": "",
-                "text": "Stay laser-focused on the numbers and budget stability",
+                "text": "Stick to the numbers and budget stability",
                 "outcomes": [
                     {
                         "cond": "",
@@ -9299,7 +9299,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "Moheiji nearly chokes on his mask as Kirsche pivots her laser-focus straight onto him."
+                        "feedback": "Moheiji nearly chokes on his mask as Kirsche swings her mic straight onto him."
                     }
                 ]
             }
@@ -9405,7 +9405,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "The middle rows visibly relax. Somehow, you can hear Ami's pen snap in half."
+                        "feedback": "The middle rows let out a collective breath. Somehow, you can hear Ami's pen snap in half."
                     }
                 ]
             }
@@ -10636,7 +10636,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Asougi smells blood over vendor contracts and pivots into a new scandal implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With campus worried about losing its go-to store, everyone is waiting on the Head Treasurer's take on the vendor ecosystem."
+        "prompt": "Asougi catches wind of the vendor fight and runs a new piece implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With students worried about losing their go-to store, everyone is waiting on the Head Treasurer's take on the school's supply contracts."
     },
     "Q22": {
         "id": "Q22",
@@ -11934,7 +11934,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ09-1",
         "author": "Kenji 2-B",
         "handle": "@class2b_kenji",
-        "text": "WHO DESIGNED SATSUKI'S PANPHLET COVER LMAO",
+        "text": "WHO DESIGNED SATSUKI'S PAMPHLET COVER LMAO",
         "avatar": "",
         "replies": [
             {
@@ -21237,8 +21237,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     }
 
     if      (qid === "Q20" && yuukiOut)     promptText = promptText.replace("since the team was still busy campaigning around campus,", "since the club had already packed up for the night,");
-    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots into a new scandal implicating Chisato's father,",  "pivots into Yuuki's push to repeal the 80% Rule and a new scandal implicating Chisato's father,");
-    else if (qid === "Q21" && yuukiOut)     promptText = "Asougi smells blood over the 80% Rule and pivots to anonymous flyers accusing Treasury of protecting Takos' campus monopoly at students' expense. With campus split on whether the store is ripping them off or keeping lunch affordable, everyone is waiting on the Head Treasurer's take.";
+    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("runs a new piece implicating Chisato's father,",           "runs a new piece on Yuuki's push to repeal the 80% Rule, implicating Chisato's father,");
+    else if (qid === "Q21" && yuukiOut)     promptText = "Asougi catches wind of the 80% Rule fight and runs a piece on anonymous flyers accusing Treasury of protecting Takos' campus monopoly at students' expense. With students split on whether the store is ripping them off or keeping lunch affordable, everyone is waiting on the Head Treasurer's take.";
 
     if (qid === "Q23") {
         const yuukiWithdrawn = takafujiState.Yuuki <= -50;

@@ -543,8 +543,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     }
 
     if      (qid === "Q20" && yuukiOut)     promptText = promptText.replace("since the team was still busy campaigning around campus,", "since the club had already packed up for the night,");
-    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots into a new scandal implicating Chisato's father,",  "pivots into Yuuki's push to repeal the 80% Rule and a new scandal implicating Chisato's father,");
-    else if (qid === "Q21" && yuukiOut)     promptText = "Asougi smells blood over the 80% Rule and pivots to anonymous flyers accusing Treasury of protecting Takos' campus monopoly at students' expense. With campus split on whether the store is ripping them off or keeping lunch affordable, everyone is waiting on the Head Treasurer's take.";
+    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("runs a new piece implicating Chisato's father,",           "runs a new piece on Yuuki's push to repeal the 80% Rule, implicating Chisato's father,");
+    else if (qid === "Q21" && yuukiOut)     promptText = "Asougi catches wind of the 80% Rule fight and runs a piece on anonymous flyers accusing Treasury of protecting Takos' campus monopoly at students' expense. With students split on whether the store is ripping them off or keeping lunch affordable, everyone is waiting on the Head Treasurer's take.";
 
     if (qid === "Q23") {
         const yuukiWithdrawn = takafujiState.Yuuki <= -50;

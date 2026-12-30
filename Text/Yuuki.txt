@@ -119,9 +119,9 @@ Chisato tries to open her mouth and ask if this is getting off-topic, but a shar
 Q08. [Primary] President Mouri steps in with a business-like proposition.
 Non-chan gives him a brief, guarded nod. "Yakkun." For a split second Mouri's usual composure softens.
 "Good to see you too, Nozomi," he says, before Non-chan steps back to watch.
-Hamstrung by the Oosawa Scandal, Security can't field its own candidate.
-Rather than handing power to Treasury or General Affairs, Mouri wants to back your campaign from behind the scenes.
-His department can supply logistics, permits, and strategy; a huge leg up for a rookie ticket.
+With the Oosawa Scandal still hanging over them, Security can't field its own candidate this year.
+Rather than hand the election to Treasury or General Affairs, Mouri wants to back your run from behind the scenes.
+His people can cover the paperwork, permits, and legwork; a huge leg up for a first-time ticket.
 Do you accept?
 [ ] Yes, without hesitation
 (Mouri is already dialing someone before he's even out the door.
@@ -499,7 +499,7 @@ Losing Security's backing leaves your team grinding out the Runoff on chump chan
 {Route = C, Budget = 1, Mouri -= 100, Gov -= 3}
 
 Q19C. [Primary] You meet Chisato first thing in the morning, alone at her desk as she stares at an empty sheet.
-Without Mouri's apparatus, fighting two towering political machines falls on her as your campaign manager.
+Without Mouri's backing, going up against two huge political machines falls on her as your campaign manager.
 "Can we really do this?" she asks, her voice trembling slightly.
 [ ] Our independence is our biggest strength. We don't owe favors to anyone, and people respect that
 ("When did you get so smart all of a sudden?" she teases, grabbing a pen.)
@@ -729,7 +729,7 @@ It's not nearly as cool when you do it.)
 {Poll -= 1, Mouri += 1, Optics += 2}
 
 Q30. [Town Hall] Hidaka now has the mic, and they ask:
-"Tell us how, in terms of concrete structural reform, you plan to solve the acute FinAid issue."
+"Tell us what concrete plan you actually have to fix the FinAid issue."
 Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin:
 more FinAid students means more helping hands around campus. What is your structural fix?
 [ ] Commission a full investigation into FinAid discrimination and expand the HR Department by cutting election subsidies for the Big Three
@@ -773,7 +773,7 @@ What do you do about this?
 (Going negative without receipts only lands a scratch on Moheiji and leaves you looking grumpy.)
 {Poise -= 1, Gov -= 2, MoheijiPoll -= 1}
 [ ] Meet with Reiji, Ariake, and the other volunteer leaders privately to make sure everyone's still on the same page
-(You buy a round of canned coffee and talk it out face-to-face. At least you know they're resolute in their support.)
+(You buy a round of canned coffee and talk it out face-to-face. At least you know they're still in your corner.)
 {CRC += 1, Optics += 1}
 [ ] Counter his pitch by promising to abolish the 80% Rule so clubs can spend their budgets off-campus freely
 (Creative clubs love the idea of open-market shopping.
@@ -784,7 +784,7 @@ By evening, he pulls his people out and leaves you running solo.)
 (The Origami Club, Radio Archive, and Model Railroading take Moheiji's money and stop showing up to flyer shifts.)
 {CRC -= 1, Poll -= 3, Clubs += 2}
 
-Q30-1. [Town Hall] Your HR proposal has blown up catastrophically, leaving the clubroom barren.
+Q30-1. [Town Hall] Your HR proposal blew up in your face, and now the clubroom is dead empty.
 Sensing an opening, Moheiji strolls in with a friendly wave and a can of Kopiko.
 "Sometimes it just doesn't work out, huh? I've been there before, fella.
 Say, care for a little chat inside?"
@@ -1016,7 +1016,7 @@ Somehow you walk out with their endorsement anyway.)
 {Poll += 2, Clubs -= 1, Optics += 1}
 [ ] Hold an open-mic rally in the Athletic Field to keep the pressure on the Big Three
 (Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights.
-Half the quad lines up to vent-yell about cafeteria prices and the Council until the either the bell or your ear rings.)
+Half the quad lines up to vent-yell about cafeteria prices and the Council until either the bell or your ear rings.)
 {Poll += 2, Gov -= 3, Optics -= 1}
 
 Q36BCD-Alt. [Crisis, Eighty > 0] As your team is still busy campaigning around campus,
@@ -1157,7 +1157,7 @@ then asks, barely holding back tears: "Did you really do all this just for..."
 {Chisato += 5, CRC += 3, Poise += 2}
 
 Q38E-Alt. [GA-Puppet, Q37E-3] Now that you've left Moheiji behind too,
-you walk back to find your clubroom emptied of not just its members, but also its memories.
+you walk back to find your clubroom cleared out down to the bare shelves.
 General Affairs officers cited "unauthorized campaign office review" as an excuse as you find Chisato sitting in the corner,
 folding herself as small as she can just so that the world hurts her less.
 [ ] Gather what few flyers we have left and promise her we'll fight on foot tomorrow
@@ -1231,7 +1231,7 @@ How do you break the standoff?
 The cutter catches your sleeve as you knock her back and kick it into the weeds.
 Kii and Ai skid up on their bikes right as you untie Chisato.)
 {Poise += 2, Poll += 3, Gov -= 3, CRC += 2}
-[Fail]: (She panics and swings wildly, deeply running through both Chisato's arm and yours before you get her to the ground.
+[Fail]: (She panics and swings wildly, slicing deep into both Chisato's arm and yours before you get her to the ground.
 When the Monkeys pull up, you're heading to the Medical Annex, not the Main Hall.)
 {Ending: Z2}
 [ ] Play along with her lecture to buy time and watch for an opening

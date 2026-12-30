@@ -3294,7 +3294,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1008,
         "fields": {
             "priority": 7,
-            "description": "President Mouri steps in with a business-like proposition. Non-chan gives him a brief, guarded nod. \"Yakkun.\" For a split second Mouri's usual composure softens. \"Good to see you too, Nozomi,\" he says, before Non-chan steps back to watch. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing power to Treasury or General Affairs, Mouri wants to back your campaign from behind the scenes. His department can supply logistics, permits, and strategy; a huge leg up for a rookie ticket. Do you accept?",
+            "description": "President Mouri steps in with a business-like proposition. Non-chan gives him a brief, guarded nod. \"Yakkun.\" For a split second Mouri's usual composure softens. \"Good to see you too, Nozomi,\" he says, before Non-chan steps back to watch. With the Oosawa Scandal still hanging over them, Security can't field its own candidate this year. Rather than hand the election to Treasury or General Affairs, Mouri wants to back your run from behind the scenes. His people can cover the paperwork, permits, and legwork; a huge leg up for a first-time ticket. Do you accept?",
             "likelihood": 1.0
         }
     },
@@ -3501,7 +3501,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1031,
         "fields": {
             "priority": 30,
-            "description": "Hidaka now has the mic, and they ask: \"Tell us how, in terms of concrete structural reform, you plan to solve the acute FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?",
+            "description": "Hidaka now has the mic, and they ask: \"Tell us what concrete plan you actually have to fix the FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?",
             "likelihood": 1.0
         }
     },
@@ -6563,7 +6563,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10099,
             "candidate": 1001,
-            "answer_feedback": "You buy a round of canned coffee and talk it out face-to-face. At least you know they're resolute in their support."
+            "answer_feedback": "You buy a round of canned coffee and talk it out face-to-face. At least you know they're still in your corner."
         }
     },
     {
@@ -6770,7 +6770,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10123,
             "candidate": 1001,
-            "answer_feedback": "Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights. Half the quad lines up to vent-yell about cafeteria prices and the Council until the either the bell or your ear rings."
+            "answer_feedback": "Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights. Half the quad lines up to vent-yell about cafeteria prices and the Council until either the bell or your ear rings."
         }
     },
     {
@@ -10379,7 +10379,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "President Mouri steps in with a business-like proposition. Non-chan gives him a brief, guarded nod. \"Yakkun.\" For a split second Mouri's usual composure softens. \"Good to see you too, Nozomi,\" he says, before Non-chan steps back to watch. Hamstrung by the Oosawa Scandal, Security can't field its own candidate. Rather than handing power to Treasury or General Affairs, Mouri wants to back your campaign from behind the scenes. His department can supply logistics, permits, and strategy; a huge leg up for a rookie ticket. Do you accept?"
+        "prompt": "President Mouri steps in with a business-like proposition. Non-chan gives him a brief, guarded nod. \"Yakkun.\" For a split second Mouri's usual composure softens. \"Good to see you too, Nozomi,\" he says, before Non-chan steps back to watch. With the Oosawa Scandal still hanging over them, Security can't field its own candidate this year. Rather than hand the election to Treasury or General Affairs, Mouri wants to back your run from behind the scenes. His people can cover the paperwork, permits, and legwork; a huge leg up for a first-time ticket. Do you accept?"
     },
     "Q09A": {
         "id": "Q09A",
@@ -12497,7 +12497,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You meet Chisato first thing in the morning, alone at her desk as she stares at an empty sheet. Without Mouri's apparatus, fighting two towering political machines falls on her as your campaign manager. \"Can we really do this?\" she asks, her voice trembling slightly."
+        "prompt": "You meet Chisato first thing in the morning, alone at her desk as she stares at an empty sheet. Without Mouri's backing, going up against two huge political machines falls on her as your campaign manager. \"Can we really do this?\" she asks, her voice trembling slightly."
     },
     "Q20": {
         "id": "Q20",
@@ -13761,7 +13761,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Hidaka now has the mic, and they ask: \"Tell us how, in terms of concrete structural reform, you plan to solve the acute FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?"
+        "prompt": "Hidaka now has the mic, and they ask: \"Tell us what concrete plan you actually have to fix the FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?"
     },
     "Q31A": {
         "id": "Q31A",
@@ -13930,7 +13930,7 @@ const takafujiBank = {
                                 "val": 1
                             }
                         ],
-                        "feedback": "You buy a round of canned coffee and talk it out face-to-face. At least you know they're resolute in their support."
+                        "feedback": "You buy a round of canned coffee and talk it out face-to-face. At least you know they're still in your corner."
                     }
                 ]
             },
@@ -14092,7 +14092,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Your HR proposal has blown up catastrophically, leaving the clubroom barren. Sensing an opening, Moheiji strolls in with a friendly wave and a can of Kopiko. \"Sometimes it just doesn't work out, huh? I've been there before, fella. Say, care for a little chat inside?\""
+        "prompt": "Your HR proposal blew up in your face, and now the clubroom is dead empty. Sensing an opening, Moheiji strolls in with a friendly wave and a can of Kopiko. \"Sometimes it just doesn't work out, huh? I've been there before, fella. Say, care for a little chat inside?\""
     },
     "Q32": {
         "id": "Q32",
@@ -15291,7 +15291,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights. Half the quad lines up to vent-yell about cafeteria prices and the Council until the either the bell or your ear rings."
+                        "feedback": "Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights. Half the quad lines up to vent-yell about cafeteria prices and the Council until either the bell or your ear rings."
                     }
                 ]
             }
@@ -16269,7 +16269,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Now that you've left Moheiji behind too, you walk back to find your clubroom emptied of not just its members, but also its memories. General Affairs officers cited \"unauthorized campaign office review\" as an excuse as you find Chisato sitting in the corner, folding herself as small as she can just so that the world hurts her less."
+        "prompt": "Now that you've left Moheiji behind too, you walk back to find your clubroom cleared out down to the bare shelves. General Affairs officers cited \"unauthorized campaign office review\" as an excuse as you find Chisato sitting in the corner, folding herself as small as she can just so that the world hurts her less."
     },
     "Q39AD": {
         "id": "Q39AD",
@@ -16563,7 +16563,7 @@ const takafujiBank = {
                                 "val": "Z2"
                             }
                         ],
-                        "feedback": "She panics and swings wildly, deeply running through both Chisato's arm and yours before you get her to the ground. When the Monkeys pull up, you're heading to the Medical Annex, not the Main Hall."
+                        "feedback": "She panics and swings wildly, slicing deep into both Chisato's arm and yours before you get her to the ground. When the Monkeys pull up, you're heading to the Medical Annex, not the Main Hall."
                     }
                 ]
             },
@@ -18045,7 +18045,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ09-1",
         "author": "Kenji 2-B",
         "handle": "@class2b_kenji",
-        "text": "WHO DESIGNED SATSUKI'S PANPHLET COVER LMAO",
+        "text": "WHO DESIGNED SATSUKI'S PAMPHLET COVER LMAO",
         "avatar": "",
         "replies": [
             {
