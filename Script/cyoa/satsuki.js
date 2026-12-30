@@ -363,7 +363,7 @@ function resolveOutcome(choice) {
         if (c === "[Poise < 2]"             && takafujiState.Poise  <  2)                           return o;
         if (c === "[Poise >= 4]"            && takafujiState.Poise  >= 4)                           return o;
         if (c === "[Poise < 4]"             && takafujiState.Poise  <  4)                           return o;
-        if (c === "[Poise >= 3, else 50%]"  && (takafujiState.Poise >= 3 || Math.random() < 0.5))   return o;
+        if (c === "[Poise >= 6, else 50%]"  && (takafujiState.Poise >= 6 || Math.random() < 0.5))   return o;
         if (c === "[Fail]")                                                                         return o;
     }
 

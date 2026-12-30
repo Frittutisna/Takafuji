@@ -4217,6 +4217,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "FinAid",
                     "change": "-3"
+                },
+                {
+                    "var": "Yuuki",
+                    "change": "+1"
                 }
             ]
         }
@@ -4502,7 +4506,12 @@ campaignTrail_temp.answers_json = [
             "question": 1022,
             "description": "Propose a transparent open-bidding model for all future campus supply contracts",
             "_takafujiChoiceIndex": 1,
-            "_takafujiVarChanges": []
+            "_takafujiVarChanges": [
+                {
+                    "var": "Yuuki",
+                    "change": "+1"
+                }
+            ]
         }
     },
     {
@@ -9460,6 +9469,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Yuuki",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You split the plaza down the middle and keep the kid's name off the sheets. Back at HQ, Ami fixes her slipping glasses back up and mutters about you \"getting doughy.\""
@@ -9836,6 +9850,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Yuuki",
+                                "op": "add",
+                                "val": -1
                             },
                             {
                                 "var": "YuukiPoll",
@@ -10539,6 +10558,11 @@ const takafujiBank = {
                                 "val": -1
                             },
                             {
+                                "var": "Yuuki",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
                                 "var": "YuukiPoll",
                                 "op": "add",
                                 "val": 1
@@ -10622,7 +10646,7 @@ const takafujiBank = {
                 "text": "Ask the Election Committee to swap turns with Yuuki",
                 "outcomes": [
                     {
-                        "cond": "[Poise >= 3, else 50%]",
+                        "cond": "[Poise >= 6, else 50%]",
                         "effects": [
                             {
                                 "var": "Yuuki",
@@ -21058,7 +21082,7 @@ function resolveOutcome(choice) {
         if (c === "[Poise < 2]"             && takafujiState.Poise  <  2)                           return o;
         if (c === "[Poise >= 4]"            && takafujiState.Poise  >= 4)                           return o;
         if (c === "[Poise < 4]"             && takafujiState.Poise  <  4)                           return o;
-        if (c === "[Poise >= 3, else 50%]"  && (takafujiState.Poise >= 3 || Math.random() < 0.5))   return o;
+        if (c === "[Poise >= 6, else 50%]"  && (takafujiState.Poise >= 6 || Math.random() < 0.5))   return o;
         if (c === "[Fail]")                                                                         return o;
     }
 

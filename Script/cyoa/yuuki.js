@@ -663,15 +663,15 @@ function resolveOutcome(choice) {
             const pct   = parseInt(mGate[2], 10);
             let pass    = false;
 
-            if      (expr.includes("Poise >= 3 or CRC >= 4"))   pass = takafujiState.Poise      >= 3 || takafujiState.CRC >= 4;
-            else if (expr.includes("Poise >= 1 or CRC >= 2"))   pass = takafujiState.Poise      >= 1 || takafujiState.CRC >= 2;
+            if      (expr.includes("Poise >= 5 or CRC >= 6"))   pass = takafujiState.Poise      >= 5 || takafujiState.CRC >= 6;
+            else if (expr.includes("Poise >= 3 or CRC >= 4"))   pass = takafujiState.Poise      >= 3 || takafujiState.CRC >= 4;
+            else if (expr.includes("Poise >= 6 or CRC >= 8"))   pass = takafujiState.Poise      >= 6 || takafujiState.CRC >= 8;
             else if (expr.includes("Poise >= 4 or CRC >= 5"))   pass = takafujiState.Poise      >= 4 || takafujiState.CRC >= 5;
-            else if (expr.includes("Poise >= 2 or CRC >= 2"))   pass = takafujiState.Poise      >= 2 || takafujiState.CRC >= 2;
-            else if (expr === "Poise >= 2")                     pass = takafujiState.Poise      >= 2;
-            else if (expr === "Poise >= 4")                     pass = takafujiState.Poise      >= 4;
-            else if (expr === "Chisato >= 3")                   pass = takafujiState.Chisato    >= 3;
-            else if (expr === "CRC >= 3")                       pass = takafujiState.CRC        >= 3;
-            else if (expr === "CRC >= 5")                       pass = takafujiState.CRC        >= 5;
+            else if (expr === "Poise >= 5")                     pass = takafujiState.Poise      >= 5;
+            else if (expr === "Poise >= 6")                     pass = takafujiState.Poise      >= 6;
+            else if (expr === "Chisato >= 6")                   pass = takafujiState.Chisato    >= 6;
+            else if (expr === "CRC >= 6")                       pass = takafujiState.CRC        >= 6;
+            else if (expr === "CRC >= 8")                       pass = takafujiState.CRC        >= 8;
 
             if (pass || Math.random() * 100 < pct) return o;
         }

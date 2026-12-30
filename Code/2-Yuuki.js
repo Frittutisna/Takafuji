@@ -3812,6 +3812,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "CRC",
                     "change": "+3"
+                },
+                {
+                    "var": "Chisato",
+                    "change": "+2"
                 }
             ]
         }
@@ -3941,6 +3945,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "CRC",
                     "change": "-2"
+                },
+                {
+                    "var": "Chisato",
+                    "change": "-1"
                 }
             ]
         }
@@ -3979,6 +3987,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "CRC",
                     "change": "+3"
+                },
+                {
+                    "var": "Chisato",
+                    "change": "+1"
                 }
             ]
         }
@@ -4425,6 +4437,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "CRC",
                     "change": "+1"
+                },
+                {
+                    "var": "Chisato",
+                    "change": "+1"
                 }
             ]
         }
@@ -4452,6 +4468,10 @@ campaignTrail_temp.answers_json = [
                     "change": "-1"
                 },
                 {
+                    "var": "Chisato",
+                    "change": "-1"
+                },
+                {
                     "var": "Mouri",
                     "change": "+2"
                 }
@@ -4468,6 +4488,10 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "CRC",
+                    "change": "+1"
+                },
+                {
+                    "var": "Chisato",
                     "change": "+1"
                 },
                 {
@@ -4568,6 +4592,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "CRC",
                     "change": "-1"
+                },
+                {
+                    "var": "Chisato",
+                    "change": "+1"
                 }
             ]
         }
@@ -4598,6 +4626,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "CRC",
                     "change": "-4"
+                },
+                {
+                    "var": "Chisato",
+                    "change": "-1"
                 }
             ]
         }
@@ -4628,6 +4660,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "CRC",
                     "change": "+2"
+                },
+                {
+                    "var": "Chisato",
+                    "change": "+1"
                 }
             ]
         }
@@ -5428,6 +5464,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "CRC",
                     "change": "+2"
+                },
+                {
+                    "var": "Chisato",
+                    "change": "+1"
                 },
                 {
                     "var": "Satsuki",
@@ -10084,6 +10124,11 @@ const takafujiBank = {
                                 "val": 3
                             },
                             {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": -1
@@ -10309,6 +10354,11 @@ const takafujiBank = {
                                 "val": -2
                             },
                             {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 5
@@ -10373,6 +10423,11 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": 3
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 1
                             },
                             {
                                 "var": "Gov",
@@ -11881,6 +11936,11 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"No, thanks.\" [inaudible] \"Nope, not doing this.\" Chisato collapses back onto the couch. \"Thank god.\""
@@ -12051,6 +12111,11 @@ const takafujiBank = {
                                 "val": 4
                             },
                             {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 2
@@ -12092,6 +12157,11 @@ const takafujiBank = {
                                 "val": -1
                             },
                             {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
                                 "var": "Mouri",
                                 "op": "add",
                                 "val": 2
@@ -12116,6 +12186,11 @@ const takafujiBank = {
                         "effects": [
                             {
                                 "var": "CRC",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Chisato",
                                 "op": "add",
                                 "val": 1
                             },
@@ -12187,6 +12262,11 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 1
                             },
                             {
                                 "var": "Poise",
@@ -12531,6 +12611,11 @@ const takafujiBank = {
                                 "val": -1
                             },
                             {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
                                 "var": "FinAid",
                                 "op": "add",
                                 "val": -1
@@ -12582,6 +12667,11 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": -4
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -1
                             },
                             {
                                 "var": "FinAid",
@@ -12638,6 +12728,11 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 1
                             },
                             {
                                 "var": "FinAid",
@@ -15046,6 +15141,11 @@ const takafujiBank = {
                                 "val": 2
                             },
                             {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 2
@@ -15704,6 +15804,11 @@ const takafujiBank = {
                         "cond": "",
                         "effects": [
                             {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -2
@@ -16242,7 +16347,7 @@ const takafujiBank = {
                 "text": "Call her bluff and cut through her bitter monologue",
                 "outcomes": [
                     {
-                        "cond": "[Poise >= 3 or CRC >= 4, else 70%]",
+                        "cond": "[Poise >= 5 or CRC >= 6, else 70%]",
                         "effects": [
                             {
                                 "var": "Poise",
@@ -16281,7 +16386,7 @@ const takafujiBank = {
                 "text": "Play along with her rant",
                 "outcomes": [
                     {
-                        "cond": "[Poise >= 1 or CRC >= 2, else 90%]",
+                        "cond": "[Poise >= 3 or CRC >= 4, else 90%]",
                         "effects": [
                             {
                                 "var": "Poise",
@@ -16320,7 +16425,7 @@ const takafujiBank = {
                 "text": "Threaten to hand this call straight to the Election Committee and Asougi",
                 "outcomes": [
                     {
-                        "cond": "[Poise >= 4 or CRC >= 5, else 60%]",
+                        "cond": "[Poise >= 6 or CRC >= 8, else 60%]",
                         "effects": [
                             {
                                 "var": "Poise",
@@ -16366,7 +16471,7 @@ const takafujiBank = {
                 "text": "Raise my voice and make a loud scene in the lobby",
                 "outcomes": [
                     {
-                        "cond": "[Poise >= 2, else 80%]",
+                        "cond": "[Poise >= 5, else 80%]",
                         "effects": [
                             {
                                 "var": "Poll",
@@ -16405,7 +16510,7 @@ const takafujiBank = {
                 "text": "Have Chisato create a distraction so I can slip past",
                 "outcomes": [
                     {
-                        "cond": "[Chisato >= 3, else 90%]",
+                        "cond": "[Chisato >= 6, else 90%]",
                         "effects": [
                             {
                                 "var": "Chisato",
@@ -16444,7 +16549,7 @@ const takafujiBank = {
                 "text": "Try to reason with them using the election bylaws",
                 "outcomes": [
                     {
-                        "cond": "[Poise >= 4, else 70%]",
+                        "cond": "[Poise >= 6, else 70%]",
                         "effects": [
                             {
                                 "var": "Poise",
@@ -16490,7 +16595,7 @@ const takafujiBank = {
                 "text": "Charge straight in to disarm her",
                 "outcomes": [
                     {
-                        "cond": "[CRC >= 3, else 80%]",
+                        "cond": "[CRC >= 6, else 80%]",
                         "effects": [
                             {
                                 "var": "Poise",
@@ -16534,7 +16639,7 @@ const takafujiBank = {
                 "text": "Play along with her lecture to buy time and watch for an opening",
                 "outcomes": [
                     {
-                        "cond": "[Poise >= 2 or CRC >= 2, else 90%]",
+                        "cond": "[Poise >= 4 or CRC >= 5, else 90%]",
                         "effects": [
                             {
                                 "var": "Poise",
@@ -16578,7 +16683,7 @@ const takafujiBank = {
                 "text": "Appeal to her better nature and remind her of all the years she's known the CRC and the school",
                 "outcomes": [
                     {
-                        "cond": "[CRC >= 5, else 70%]",
+                        "cond": "[CRC >= 8, else 70%]",
                         "effects": [
                             {
                                 "var": "Poise",
@@ -27456,15 +27561,15 @@ function resolveOutcome(choice) {
             const pct   = parseInt(mGate[2], 10);
             let pass    = false;
 
-            if      (expr.includes("Poise >= 3 or CRC >= 4"))   pass = takafujiState.Poise      >= 3 || takafujiState.CRC >= 4;
-            else if (expr.includes("Poise >= 1 or CRC >= 2"))   pass = takafujiState.Poise      >= 1 || takafujiState.CRC >= 2;
+            if      (expr.includes("Poise >= 5 or CRC >= 6"))   pass = takafujiState.Poise      >= 5 || takafujiState.CRC >= 6;
+            else if (expr.includes("Poise >= 3 or CRC >= 4"))   pass = takafujiState.Poise      >= 3 || takafujiState.CRC >= 4;
+            else if (expr.includes("Poise >= 6 or CRC >= 8"))   pass = takafujiState.Poise      >= 6 || takafujiState.CRC >= 8;
             else if (expr.includes("Poise >= 4 or CRC >= 5"))   pass = takafujiState.Poise      >= 4 || takafujiState.CRC >= 5;
-            else if (expr.includes("Poise >= 2 or CRC >= 2"))   pass = takafujiState.Poise      >= 2 || takafujiState.CRC >= 2;
-            else if (expr === "Poise >= 2")                     pass = takafujiState.Poise      >= 2;
-            else if (expr === "Poise >= 4")                     pass = takafujiState.Poise      >= 4;
-            else if (expr === "Chisato >= 3")                   pass = takafujiState.Chisato    >= 3;
-            else if (expr === "CRC >= 3")                       pass = takafujiState.CRC        >= 3;
-            else if (expr === "CRC >= 5")                       pass = takafujiState.CRC        >= 5;
+            else if (expr === "Poise >= 5")                     pass = takafujiState.Poise      >= 5;
+            else if (expr === "Poise >= 6")                     pass = takafujiState.Poise      >= 6;
+            else if (expr === "Chisato >= 6")                   pass = takafujiState.Chisato    >= 6;
+            else if (expr === "CRC >= 6")                       pass = takafujiState.CRC        >= 6;
+            else if (expr === "CRC >= 8")                       pass = takafujiState.CRC        >= 8;
 
             if (pass || Math.random() * 100 < pct) return o;
         }

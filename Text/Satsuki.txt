@@ -272,7 +272,7 @@ FinAid students won't be happy about this.)
 [ ] Step in to mediate and offer to share the space
 (You split the plaza down the middle and keep the kid's name off the sheets.
 Back at HQ, Ami fixes her slipping glasses back up and mutters about you "getting doughy.")
-{FinAid -= 3, Optics -= 2, Poll += 2}
+{FinAid -= 3, Optics -= 2, Poll += 2, Yuuki += 1}
 [ ] Order the team to stand down and relocate
 (You hustle your team somewhere else.
 They forgot to bring the speaker with them.)
@@ -337,7 +337,7 @@ What do you press him with?
 {Econ += 2, Optics += 2, Poise += 1, Poll += 2, YuukiPoll -= 2}
 [ ] With zero experience in administrative law, isn't your candidacy an insult to this school?
 (Did you sleep wrong today? He talks about representing regular students, then the balcony practically blows the roof off.)
-{Optics += 3, Poise -= 2, Poll -= 3, YuukiPoll += 4}
+{Optics += 3, Poise -= 2, Poll -= 3, Yuuki -= 1, YuukiPoll += 4}
 
 Q18-3. [Debate, Q11-[23]] You gesture toward both of them.
 How do you press them together?
@@ -454,7 +454,7 @@ With campus worried about losing its go-to store, everyone is waiting on the
 Head Treasurer's take on the vendor ecosystem.
 [ ] Propose a transparent open-bidding model for all future campus supply contracts
 (Asougi: "Playing with political fire: Satsuki, Yuuki, and Takos")
-{Econ -= 2, Poll -= 1, YuukiPoll += 1}
+{Econ -= 2, Poll -= 1, Yuuki += 1, YuukiPoll += 1}
 [ ] Maintain the status quo and defend existing supplier contracts
 (Takos fans can eat their lunch in peace for now,
 though Asougi's column accuses you of protecting cozy contracts.)
@@ -468,7 +468,7 @@ Minutes before his opening slot, Yuuki gets a horrifying call: Chisato has been 
 He bolts from the waiting room to save her.
 With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his absence?
 [ ] Ask the Election Committee to swap turns with Yuuki
-[Poise >= 3, else 50%]: (Moheiji shrugs, confident his speech carries the hall either way, and agrees.)
+[Poise >= 6, else 50%]: (Moheiji shrugs, confident his speech carries the hall either way, and agrees.)
 {Yuuki += 3, Optics -= 2, Poise += 2, Poll += 3}
 [Fail]: ("Miss Shinonome, forgive me for the bad impression, but 'rules are rules,' no~?"
 Without unanimous consent, the moderator begrudgingly denies the swap and disqualifies Yuuki under Clause 14-B.
