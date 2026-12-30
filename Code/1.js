@@ -48,11 +48,11 @@ campaignTrail_temp.temp_election_list = [{
 campaignTrail_temp.credits = "@Frittutisna with coding/English assistance by Gemini"
 
 campaignTrail_temp.difficulty_level_json = [
-    {"model": "campaign_trail.difficulty_level", "pk": 1, "fields": {"name": "Very Easy",   "multiplier": 1.2}},
-    {"model": "campaign_trail.difficulty_level", "pk": 2, "fields": {"name": "Easy",        "multiplier": 1.1}},
-    {"model": "campaign_trail.difficulty_level", "pk": 3, "fields": {"name": "Medium",      "multiplier": 1}},
-    {"model": "campaign_trail.difficulty_level", "pk": 4, "fields": {"name": "Hard",        "multiplier": 0.9}},
-    {"model": "campaign_trail.difficulty_level", "pk": 5, "fields": {"name": "Very Hard",   "multiplier": 0.8}}
+    {"model": "campaign_trail.difficulty_level", "pk": 1, "fields": {"name": "Very Easy",   "multiplier": 1.24}},
+    {"model": "campaign_trail.difficulty_level", "pk": 2, "fields": {"name": "Easy",        "multiplier": 1.12}},
+    {"model": "campaign_trail.difficulty_level", "pk": 3, "fields": {"name": "Medium",      "multiplier": 1.00}},
+    {"model": "campaign_trail.difficulty_level", "pk": 4, "fields": {"name": "Hard",        "multiplier": 0.88}},
+    {"model": "campaign_trail.difficulty_level", "pk": 5, "fields": {"name": "Very Hard",   "multiplier": 0.76}}
 ];
 
 campaignTrail_temp.candidate_json = [{
