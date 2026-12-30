@@ -12180,7 +12180,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 33,
         "scope": "yuuki",
         "trigger": "AYQ19A",
-        "gate": "YQ19A-1",
+        "gate": "YQ19A-1 and AyamePassed",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Oojima Yuuki backs Security's handling of the Shirakawa Ayame disqualification, echoing Mouri's statement #Takafuji2010",
@@ -12204,6 +12204,32 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 34,
+        "scope": "yuuki",
+        "trigger": "AYQ19A",
+        "gate": "YQ19A-1 and !AyamePassed",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "Oojima Yuuki backs Security's disciplinary action against Katagiri officers, echoing Mouri's statement #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "hana",
+                "handle": "@hana_ahw",
+                "text": "why does he sound like his press secretary now"
+            },
+            {
+                "depth": 2,
+                "delay": 1,
+                "author": "Saga Reiji",
+                "handle": "@reiji_gk",
+                "text": "Katagiri was trying to tank us anyway, whatever"
+            }
+        ]
+    },
+    {
+        "id": 35,
         "scope": "satsuki",
         "trigger": "YuukiOut",
         "gate": "",
@@ -12229,7 +12255,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 35,
+        "id": 36,
         "scope": "all",
         "trigger": "BYQ20/BSQ11",
         "gate": "",
@@ -12262,7 +12288,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 36,
+        "id": 37,
         "scope": "all",
         "trigger": "BYQ21/BSQ11",
         "gate": "",
@@ -12288,7 +12314,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 37,
+        "id": 38,
         "scope": "yuuki",
         "trigger": "AYQ23",
         "gate": "YQ23-4",
@@ -12314,7 +12340,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 38,
+        "id": 39,
         "scope": "all",
         "trigger": "BYQ25/BSQ13",
         "gate": "",
@@ -12333,7 +12359,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 39,
+        "id": 40,
         "scope": "all",
         "trigger": "BYQ26/BSQ13",
         "gate": "",
@@ -12359,7 +12385,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 40,
+        "id": 41,
         "scope": "all",
         "trigger": "BYQ27/BSQ12",
         "gate": "",
@@ -12392,7 +12418,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 41,
+        "id": 42,
         "scope": "yuuki",
         "trigger": "Eighty > 0",
         "gate": "",
@@ -12432,7 +12458,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 42,
+        "id": 43,
         "scope": "all",
         "trigger": "AYQ29/ASQ14",
         "gate": "",
@@ -12451,7 +12477,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 43,
+        "id": 44,
         "scope": "yuuki",
         "trigger": "AYQ30",
         "gate": "YQ30-1",
@@ -12470,7 +12496,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 44,
+        "id": 45,
         "scope": "satsuki",
         "trigger": "ASQ15",
         "gate": "SQ15-3",
@@ -12496,7 +12522,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 45,
+        "id": 46,
         "scope": "yuuki",
         "trigger": "AYQ30-1",
         "gate": "Route = E",
@@ -12536,7 +12562,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 46,
+        "id": 47,
         "scope": "yuuki",
         "trigger": "AYQ31A",
         "gate": "YQ31A-[12",
@@ -12555,7 +12581,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 47,
+        "id": 48,
         "scope": "all",
         "trigger": "AYQ32/ASQ16",
         "gate": "",
@@ -12581,7 +12607,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 48,
+        "id": 49,
         "scope": "yuuki",
         "trigger": "AYQ32",
         "gate": "YQ32-[12",
@@ -12607,7 +12633,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 49,
+        "id": 50,
         "scope": "all",
         "trigger": "BYQ33/BSQ17",
         "gate": "",
@@ -12640,7 +12666,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 50,
+        "id": 51,
         "scope": "all",
         "trigger": "BYQ34/BSQ18",
         "gate": "",
@@ -12659,7 +12685,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 51,
+        "id": 52,
         "scope": "satsuki",
         "trigger": "DateRevealed",
         "gate": "",
@@ -12713,7 +12739,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 52,
+        "id": 53,
         "scope": "all",
         "trigger": "AYQ35/ASQ19",
         "gate": "",
@@ -12739,7 +12765,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 53,
+        "id": 54,
         "scope": "yuuki",
         "trigger": "AYQ35",
         "gate": "YQ35-4",
@@ -12765,7 +12791,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 54,
+        "id": 55,
         "scope": "satsuki",
         "trigger": "ASQ18-1-A-3",
         "gate": "AmiDismissed",
@@ -12791,7 +12817,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 55,
+        "id": 56,
         "scope": "satsuki",
         "trigger": "ASQ18-1-A-3-1",
         "gate": "SQ18-1-A-3-1-2",
@@ -12824,7 +12850,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 56,
+        "id": 57,
         "scope": "all",
         "trigger": "BYQ36BCD-Alt/BSQ20",
         "gate": "",
@@ -12871,7 +12897,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 57,
+        "id": 58,
         "scope": "all",
         "trigger": "AYQ36/ASQ20",
         "gate": "",
@@ -12897,7 +12923,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 58,
+        "id": 59,
         "scope": "yuuki",
         "trigger": "AYQ36ABCD",
         "gate": "YQ36ABCD-2",
@@ -12923,7 +12949,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 59,
+        "id": 60,
         "scope": "satsuki",
         "trigger": "ASQ20",
         "gate": "SQ20-3 and !YuukiOut",
@@ -12949,7 +12975,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 60,
+        "id": 61,
         "scope": "satsuki",
         "trigger": "ASQ20",
         "gate": "SQ20-3 and YuukiOut",
@@ -12975,7 +13001,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 61,
+        "id": 62,
         "scope": "all",
         "trigger": "AYQ37/ASQ21",
         "gate": "",
@@ -13022,7 +13048,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 62,
+        "id": 63,
         "scope": "yuuki",
         "trigger": "AYQ37BCD-Alt",
         "gate": "!YQ37BCD-Alt-4",
@@ -13055,7 +13081,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 63,
+        "id": 64,
         "scope": "satsuki",
         "trigger": "ASQ21",
         "gate": "SQ21-3",
@@ -13088,7 +13114,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 64,
+        "id": 65,
         "scope": "yuuki",
         "trigger": "AYQ38ABCD",
         "gate": "YQ38ABCD-3",
@@ -16918,6 +16944,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         if (atom === "PrimaryPassed")   return Boolean(st.primaryPassed);
+        if (atom === "AyamePassed")     return Boolean(st.ayamePassed);
         if (atom === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
         if (atom === "AmiDismissed")    return Boolean(st.flags && st.flags["AmiDismissed"]);
         if (atom === "MoheijiRumors")   return Boolean(st.flags && st.flags["MoheijiRumors"]);
@@ -21336,7 +21363,7 @@ cyoAdventure = function (a) {
     if (unlockAch) {
         if (takafujiState.currentQid === "Q09" && choiceIdx === 1) unlockAch("Degree in Marketing");
         if (takafujiState.currentQid === "Q11" && choiceIdx === 1) unlockAch("2AM Intruder");
-        if (takafujiState.currentQid === "Q14" && choiceIdx === 3) unlockAch("Long-Form Audit");
+        if (takafujiState.currentQid === "Q14" && choiceIdx === 4) unlockAch("Long-Form Audit");
         if (takafujiState.currentQid === "Q17" && choiceIdx === 3) unlockAch("Sponsored by BetterHelp");
     }
 

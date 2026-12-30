@@ -1006,7 +1006,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q40E" && F["Q37E-3"]) promptText = promptText.replace(
         "Moheiji's script is in your hands: Do you read it?",
-        "Moheiji watches from the wings as his mask crooks itself after his marshals failed to keep you off the stage. You step up to the mic with nothing but your own voice."
+        "Moheiji watches from the wings as his mask tilts after his marshals failed to keep you off the stage. You step up to the mic with nothing but your own voice."
     );
 
     if (!campaignTrail_temp.questions_json[slotIdx]) {
@@ -1114,7 +1114,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (ch.index === 4) chText = chText.replace("Why send surrogates?", "No surrogates left? Fine.");
         }
 
-        if (qid === "Q36ABCD"       && F["nonchanLeft"]             && ch.index === 3)                                  previewOut.feedback = "A line of students vent about the Council through your borrowed megaphone until the bell rings.";
+        if (qid === "Q36ABCD"       && F["nonchanLeft"]             && ch.index === 3)                                  previewOut.feedback = "A line of students vents about the Council through your borrowed megaphone until the bell rings.";
         if (qid === "Q36BCD-Alt"    && takafujiState.Chisato <= -50 && takafujiState.Route === "C" && ch.index === 2)   previewOut.feedback = previewOut.feedback.replace("Chisato whispers.", "Mifuyu whispers.");
 
         if (qid === "Q37BCD-Alt" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
@@ -1475,14 +1475,12 @@ function unlockYuukiEndingAchievements(code, overall_results) {
         return;
     }
 
-    const endingAchMap = {
-        C1: "Twelve Thousand Yen",
-        D1: "Dirty Laundry",
-        E1: "Et Tu, Oojima?",
-        E2: "Offensive Coordinator"
-    };
+    const F = takafujiState.flags || {};
 
-    if (endingAchMap[code]) unlock(endingAchMap[code]);
+    if (code === "C1" && F["mouriRejected"])    unlock("Twelve Thousand Yen");
+    if (code === "D1")                          unlock("Dirty Laundry");
+    if (code === "E1" && !F["Q37E-3"])          unlock("Et Tu, Oojima?");
+    if (code === "E2" && !F["Q37E-3"])          unlock("Offensive Coordinator");
 
     const sorted        = (overall_results || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const totalV        = sorted.reduce((acc, r) => acc + (Number(r.popular_votes) || 0), 0);

@@ -116,6 +116,7 @@ function evalTweetAtom(rawAtom, st, mode) {
     }
 
     if (atom === "PrimaryPassed")   return Boolean(st.primaryPassed);
+    if (atom === "AyamePassed")     return Boolean(st.ayamePassed);
     if (atom === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
     if (atom === "AmiDismissed")    return Boolean(st.flags && st.flags["AmiDismissed"]);
     if (atom === "MoheijiRumors")   return Boolean(st.flags && st.flags["MoheijiRumors"]);
