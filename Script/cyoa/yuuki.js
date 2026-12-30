@@ -340,20 +340,20 @@ function formatYuukiEndingHtml(code, overall_results) {
 
             if (winMoheiji) {
                 html = html.replace(
-                    "Ten minutes later, Mouri is leaning back in his office chair, tapping a pencil against the General Affairs column on his precinct sheet. He looks weirdly content for a guy whose candidate lost.",
-                    "Ten minutes later, Mouri is leaning back in his office chair, tapping a pencil against the Treasury column on his precinct sheet. He looks annoyed that Moheiji still slipped through, though not enough to drop his smile."
+                    "Upstairs, Mouri is kicked back in his office chair, tapping a pen against the General Affairs column on his precinct printout. He looks weirdly pleased for a guy whose horse came in second.",
+                    "Upstairs, Mouri is kicked back in his office chair, tapping a pen against the Treasury column on his precinct printout. He looks annoyed that Moheiji still slipped through, though not enough to drop his smirk."
                 );
             }
         } else if (code === "A3") {
             html = html.replace("Third place means Satsuki takes the office next week,", "Third place means " + wName + " takes the office next week,");
         } else if (code === "B2") {
-            html = html.replace("Close enough to hurt, still second to Satsuki.", "Close enough to hurt, still second to " + wName + ".");
+            html = html.replace("Close enough to sting, still second to Satsuki.", "Close enough to sting, still second to " + wName + ".");
 
             html = html.replace(
-                "It's Ami from Satsuki's camp, already looking to cut a deal before tomorrow morning.",
+                "It's Ami from Satsuki's camp, already here to hash out a deal before homeroom tomorrow.",
                 winMoheiji
-                    ? "It's one of Moheiji's aides, grinning like he's known you for years, already looking to cut a deal before tomorrow morning."
-                    : "It's a Katagiri representative, already looking to cut a deal before tomorrow morning."
+                    ? "It's one of Moheiji's aides, grinning like he's known you for years, already here to hash out a deal before homeroom tomorrow."
+                    : "It's a Katagiri representative, already here to hash out a deal before homeroom tomorrow."
             );
         } else if (code === "B3") {
             html = html.replace("Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table.", wName + " takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at " + wPron + " table.");
@@ -364,10 +364,10 @@ function formatYuukiEndingHtml(code, overall_results) {
             html = html.replace("Tomorrow Satsuki takes the chair,", "Tomorrow " + wName + " takes the chair,");
         } else if (code === "D2") {
             html = html.replace("Close second behind Satsuki.", "Close second behind "  +   wName + ".");
-            html = html.replace("Mouri and Ami step in.",       "Mouri and one of "     +   wName + "'s senior aides step in.");
+            html = html.replace("Mouri and Ami walk in.",       "Mouri and one of "     +   wName + "'s senior aides walk in.");
             html = html.replace("Ami gives a stiff nod.",                                   wName + "'s aide gives a stiff nod.");
         } else if (code === "D3") {
-            html = html.replace("Satsuki takes the office tomorrow, and the CRC is left hoping her new council goes easy on you.", wName + " takes the office tomorrow, and the CRC is left hoping " + wPron + " new council goes easy on you.");
+            html = html.replace("Satsuki takes the office tomorrow, and the CRC is stuck hoping her new council goes easy on you.", wName + " takes the office tomorrow, and the CRC is stuck hoping " + wPron + " new council goes easy on you.");
         } else if (code === "E2") {
             if (winMoheiji) {
                 html = html.replace(
@@ -390,8 +390,8 @@ function formatYuukiEndingHtml(code, overall_results) {
         if (!sawQ13A) {
             if (code === "PA") html = html.replace("4x Folding Tables (Collected from booth by uniformed Security aides)", "4x Folding Tables (Emergency last-minute loan, collected from clubroom)");
             else html = html.replace(
-                "They're the same uniformed aides who stood around your booth all week, packing up the printers fast, like they've been waiting in the hall since eight.",
-                "You've barely spoken two words to them all week, and they pack up Security's borrowed printers fast, like they've been waiting in the hall since eight."
+                "They're the same uniformed aides who stood around your booth all week, boxing up the printers so fast they must've been waiting in the hall since eight.",
+                "You've barely said two words to them all week, and they box up Security's borrowed printers so fast they must've been waiting in the hall since eight."
             );
         } else if (q13aBackend) {
             if (code === "PA")  html = html.replace("4x Folding Tables (Collected from booth by uniformed Security aides)", "4x Folding Tables (Collected from back-room Security crates)");
@@ -429,39 +429,39 @@ function formatYuukiEndingHtml(code, overall_results) {
     );
 
     if (code === "D2" && !sawDReveal) html = html.replace(
-        "\"Don't say a word about Katagiri or Kana, and nobody touches your line item.\"",
-        "\"You stayed out of Security's internal business, and nobody touches your line item.\""
+        "\"Keep quiet about Katagiri and Kana, and nobody touches your club's budget.\"",
+        "\"You stayed out of Security's business, and nobody touches your club's budget.\""
     );
 
     if (code === "D3" && !sawDReveal) {
         html = html.replace(
-            "Mouri never had to touch you in public. His office just choked your permits until your ground game died out.",
-            "Ever since you caught Michiru outside Takos, you knew Security was hovering over the race. Without digging in or finding a way to push back, your ground game ran out of gas."
+            "Mouri didn't even have to go after you in public. His office just sat on your permits until your whole ground game ran out of steam.",
+            "Ever since you caught Michiru outside Takos, you knew Security was hovering over the race. Without digging in or pushing back, your ground game just ran out of gas."
         );
 
         html = html.replace(
-            "Before the broadcast wraps up, two Security aides stop by to clear the open files. Three minutes later, your desk is bare. Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that the matter is closed.",
-            "Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that her monitoring detail is closed."
+            "Before the TV broadcast finishes, two Security guys drop by to grab the open files. Three minutes later, the desk is cleared out. Mouri never shows up himself; Michiru's phone just buzzes once to tell her the whole thing is wrapped up.",
+            "Mouri never shows up himself; Michiru's phone just buzzes once to tell her the monitoring detail is wrapped up."
         );
     } else if (code === "D3" && sawDReveal) {
         if (F["Q33-3BCD-3"]) {
             html = html.replace(
-                "Michiru stands near the corner with her hands jammed in her pockets.",
-                "Michiru stands near the corner, her expression steady."
+                "Michiru stands by the corner with her hands jammed in her pockets",
+                "Michiru stands by the corner, looking steadier than usual"
             );
 
             html = html.replace(
-                "Before the broadcast wraps up, two Security aides stop by to clear the open files. Three minutes later, your desk is bare. Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that the matter is closed.",
-                "Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that her monitoring detail is closed, followed by the hospital room number she's been looking for. She pulls her harmonica out of her pocket and turns it over once."
+                "Before the TV broadcast finishes, two Security guys drop by to grab the open files. Three minutes later, the desk is cleared out. Mouri never shows up himself; Michiru's phone just buzzes once to tell her the whole thing is wrapped up.",
+                "Mouri never shows up himself; Michiru's phone just buzzes once to tell her the monitoring detail is wrapped up, followed by the hospital room number she's been looking for. She pulls her harmonica out of her pocket and turns it over once."
             );
         } else html = html.replace(
-            "Mouri never had to touch you in public. His office just choked your permits until your ground game died out.",
-            "Going along with Mouri got you dirt on General Affairs, though keeping secrets from your own club wrecked the mood in HQ."
+            "Mouri didn't even have to go after you in public. His office just sat on your permits until your whole ground game ran out of steam.",
+            "Playing along with Mouri got you dirt on General Affairs, though keeping secrets from your own club wrecked the mood in HQ."
         );
     }
 
     if (code === "D1" && F["Q33-3BCD-3"]) html = html.replace("\"Are we actually going to open that?\"",                                    "\"Michiru just sent a photo from Kana's hospital room.\"");
-    if (code === "D2" && F["Q33-3BCD-3"]) html = html.replace("\"I'm going to go wash my face,\" she says, and walks straight back out.",   "\"At least Michiru finally got to see Kana,\" she says, and walks straight back out.");
+    if (code === "D2" && F["Q33-3BCD-3"]) html = html.replace("\"I'm going to go wash my face,\" she says, and heads straight back out.",   "\"At least Michiru finally got to see Kana,\" she says, and heads straight back out.");
 
     if (code === "E1" && F["Q37E-3"]) {
         html = html.replace(
@@ -496,39 +496,39 @@ function formatYuukiEndingHtml(code, overall_results) {
     }
 
     if (code === "E3" && F["Q37E-1"]) html = html.replace(
-        "The Asougi anchor gives your third-place finish a passing mention before cutting straight to Moheiji's numbers.",
-        "After your formal withdrawal on stage, the Asougi anchor barely mentions your name before cutting straight to Moheiji collecting your spillover."
+        "The Asougi anchor gives your third-place total about two seconds before cutting straight to Moheiji's numbers.",
+        "After your withdrawal on stage, the Asougi anchor barely mentions your name before cutting straight to Moheiji soaking up your spillover."
     );
 
     if (code === "E3" && (F["Q37E-2"] || F["Q37E-3"])) {
         const moheijiRep = F["Q37E-2"]
             ? "Over at General Affairs HQ, Moheiji isn't smiling anymore. Your live double-cross bruised his pride, though his machine still had enough margin to outlast you."
-            : "Over at General Affairs HQ, Moheiji doesn't spare you a second glance. Stripping your permits and locking your clubroom did its job.";
+            : "Over at General Affairs HQ, Moheiji doesn't spare you a second glance. Pulling your permits and locking your clubroom did its job.";
 
         html = html.replace(
-            "Over at General Affairs HQ, Moheiji barely pauses as the results roll in. He flashes you a breezy wave and a cheerful \"Thanks for the help, kid!\" before turning right back to his inner circle.",
+            "Over at General Affairs HQ, Moheiji barely looks up from his crowd as the call comes in. He throws you a lazy wave and a \"Thanks for the help, kid!\" before going right back to his guys.",
             moheijiRep
         );
 
-        html = html.replace("Chisato sits at her desk staring at the draft withdrawal speech she found in your folder.", "Chisato sits at her desk staring at the empty chairs around her.");
+        html = html.replace("Chisato is sitting at her desk with the draft withdrawal speech she found in your folder.", "Chisato is sitting at her desk staring at the empty chairs around her.");
     }
 
     if (!F["reijiJoined"]) {
         if      (code === "E1") html = html.replace("Non-chan quit when you made the deal, Reiji and Ariake walked away,",              "Non-chan quit when you made the deal, the rest of the club drifted away,");
-        else if (code === "E3") html = html.replace("Non-chan left weeks ago; Reiji and Ariake broke up the Supporters' Association.",  "Non-chan left weeks ago; the rest of your volunteers drifted away.");
+        else if (code === "E3") html = html.replace("Non-chan quit weeks ago; Reiji and Ariake folded the Supporters' Association.",    "Non-chan quit weeks ago; the rest of your volunteers drifted away.");
     }
 
     if (chisatoLeft) {
         const swaps = {
-            A1: [["You glance over at Chisato and the rest of the CRC. Chisato leans over the desk, squinting at the list. \"Wait,\" she says. \"Who's Tanaka?\"", "You glance over at the rest of the CRC, and the empty chair where Chisato used to sit. Mifuyu leans over the desk, squinting at the list. \"Wait,\" she says. \"Who's Tanaka?\""]],
-            A2: [["Chisato slumps back against the radiator, kicking her shoes off. \"Well,\" she mutters,", "Mifuyu slumps back against the radiator, wiping her glasses on her sleeve. \"Well,\" she mutters,"]],
-            A3: [["Chisato sits on a half-taped cardboard box, peeling a campaign sticker off her fingernail. \"Do we even own this extension cord?\" she asks.", "Mifuyu sits on a half-taped cardboard box, checking an inventory sheet. \"Do we even own this extension cord?\" she asks."]],
+            A1: [["You look over at Chisato and the rest of the club. Chisato leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\"", "You look over at the rest of the club, and the empty chair where Chisato used to sit. Mifuyu leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\""]],
+            A2: [["Chisato flops onto the radiator and kicks her shoes off. \"Well,\" she sighs,", "Mifuyu flops onto the radiator, wiping her glasses on her sleeve. \"Well,\" she sighs,"]],
+            A3: [["Chisato sits on a half-taped box, staring at the bare power strip. \"Wait, was that extension cord ours?\" she asks.", "Mifuyu sits on a half-taped box, checking an inventory sheet. \"Wait, was that extension cord ours?\" she asks."]],
             B1: [
-                ["Chisato throws her arms around your neck, laughing hard enough to choke. Mifuyu, Non-chan, and Hazuki pile around the desk.", "Mifuyu, Non-chan, and Hazuki pile around the desk, though Chisato's empty chair sits right next to the whiteboard."],
-                ["Chisato snaps a chocolate bar in half, shoving the bigger piece into your hand before squinting back toward the hallway. \"Heyyyyy,\" she says. \"Did he forget to give us the keys?\"", "Mifuyu squints back toward the hallway. \"Hey,\" she says. \"Did he forget to give us the keys?\""]
+                ["Chisato grabs you in a headlock, laughing so hard she almost chokes, while Mifuyu, Non-chan, and Hazuki pile around the table.", "Mifuyu, Non-chan, and Hazuki pile around the table, though Chisato's empty chair sits right next to the whiteboard."],
+                ["Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"", "Once the door shuts, Mifuyu squints back at the hallway. \"Hey... Did he forget to give us the keys?\""]
             ],
-            B2: [["Chisato starts tossing leftover flyers in the recycling bin. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\"", "Mifuyu starts tossing leftover flyers in the recycling bin, glancing once at Chisato's empty desk. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\""]],
-            B3: [["Chisato sits at her desk, chewing the end of a marker and staring at a stack of unused flyers.", "You sit beside Chisato's empty desk, staring at a stack of unused flyers."]],
+            B2: [["Chisato starts dumping leftover flyers into the recycling bin. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\"", "Mifuyu starts dumping leftover flyers into the recycling bin, glancing once at Chisato's empty desk. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\""]],
+            B3: [["Chisato sits at her desk with a stack of unused flyers we never got to hand out.", "You sit next to Chisato's empty desk with a stack of unused flyers you never got to hand out."]],
             C1: [
                 ["Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse.", "The rest of the club cheer themselves hoarse, though Chisato's empty chair sits right by the door."],
                 ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Mifuyu hands you the presidential seal and checks her watch. \"Okay,\" she says. \"Now what?\""]
@@ -541,20 +541,20 @@ function formatYuukiEndingHtml(code, overall_results) {
                 ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Are we actually going to open that?\""],
                 ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Michiru just sent a photo from Kana's hospital room.\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Michiru just sent a photo from Kana's hospital room.\""]
             ],
-            D2: [["Once the door shuts, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and walks straight back out.", "Once the door shuts, you look across at Chisato's empty desk in the corner."], ["Once the door shuts, Chisato pulls out a chair and sits down hard. \"At least Michiru finally got to see Kana,\" she says, and walks straight back out.", "Once the door shuts, you look across at Chisato's empty desk. At least Michiru finally got to see Kana."]],
-            D3: [["Chisato slowly folds leftover banners.", "Mifuyu slowly folds leftover banners."]],
+            D2: [["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato's empty desk in the corner."], ["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"At least Michiru finally got to see Kana,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato's empty desk. At least Michiru finally got to see Kana."]],
+            D3: [["while Chisato folds up leftover banners.", "while Mifuyu folds up leftover banners."]],
             E1: [["and Chisato sits near the window with her coat already on. \"Congrats,\" she says, without getting up.", "and Chisato's chair sits empty by the window."]],
             E3: [
-                ["Chisato sits at her desk staring at the draft withdrawal speech she found in your folder.", "Chisato's empty desk sits near the window."],
-                ["Chisato sits at her desk staring at the empty chairs around her.", "Chisato's empty desk sits near the window."],
-                ["\"Was it worth it?\" she asks, without looking up. You open your mouth, then hear the janitor's cart rattling down the hall.", "Out in the corridor, the janitor's cart rattles past the door."]
+                ["Chisato is sitting at her desk with the draft withdrawal speech she found in your folder.", "Chisato's empty desk sits near the window."],
+                ["Chisato is sitting at her desk staring at the empty chairs around her.", "Chisato's empty desk sits near the window."],
+                ["\"Was it worth it?\" she asks, not even looking up. You start to answer, then realize you don't have one.", "Out in the corridor, a janitor's cart rattles past the door."]
             ],
             Z1: [
-                ["You push open the back doors of the Main Hall, both of you wheezing from sprinting across campus.", "You push open the back doors of the Main Hall, wheezing from sprinting across campus after getting Chisato to safety."],
-                ["He doesn't ask where you were or why Chisato is still catching her breath beside you.", "He doesn't ask where you were or why you're still catching your breath."],
-                ["Chisato sinks onto an empty chair and buries her face in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two need the lights left on.", "You sink onto an empty chair. Up on stage, a stagehand unplugs the last mic and asks if you need the lights left on."]
+                ["You shove open the back doors of Main Hall, both of you wheezing from sprinting across campus.", "You shove open the back doors of Main Hall, wheezing from sprinting across campus after getting Chisato to safety."],
+                ["He doesn't even ask where you were or why Chisato is still gasping for air.", "He doesn't even ask where you were or why you're still gasping for air."],
+                ["Chisato drops into an empty chair and puts her head in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two want the lights left on.", "You drop into an empty chair. Up on stage, a stagehand unplugs the last mic and asks if you want the lights left on."]
             ],
-            Z2: [["\"I'm sorry...\" Chisato whispers, voice shaking. \"You went through all of that for me... and we lost the whole campaign.\"", "\"I'm sorry...\" Chisato whispers, voice shaking. Even after walking away from the campaign, she can't look away from the cast on your arm. \"You still came for me... and you lost the whole election.\""]],
+            Z2: [["\"I'm sorry...\" Chisato whispers, voice cracking. \"You went through all that for me... and we lost everything...\"", "\"I'm sorry...\" Chisato whispers, voice cracking. Even after walking away from the campaign, she can't look away from the cast on your arm. \"You still came for me... and you lost everything...\""]],
             Z3: [
                 ["Chisato: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"", "You: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, sir. Please wait while I confirm Candidate Oojima's badge number.\"<br> You: \"My name is literally on the Runoff poster behind your head!\""],
                 ["Chisato drops her weight into an empty chair in the front row.", "You drop your weight into an empty chair in the front row."]
@@ -566,10 +566,10 @@ function formatYuukiEndingHtml(code, overall_results) {
 
     if (F["nonchanLeft"]) {
         if (code === "B1") {
-            html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the desk.", "Mifuyu and Hazuki pile around the desk. Non-chan's seat stays empty.");
-            html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the desk,", "Mifuyu and Hazuki pile around the desk,");
+            html = html.replace("while Mifuyu, Non-chan, and Hazuki pile around the table.", "while Mifuyu and Hazuki pile around the table. Non-chan's seat stays empty.");
+            html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the table,", "Mifuyu and Hazuki pile around the table,");
         } else if (code === "B2") {
-            html = html.replace("before Non-chan eats the whole tray.", "before Oboro eats the whole tray.");
+            html = html.replace("before Non-chan finishes the whole tray.", "before Oboro finishes the whole tray.");
         } else if (code === "C1") {
             html = html.replace(
                 "as the rest of the club cheer themselves hoarse.",
@@ -594,7 +594,7 @@ function formatYuukiEndingHtml(code, overall_results) {
     if (takafujiState.Satsuki >= 4) {
         if (code === "A3") {
             html = html.replace(
-                "and the CRC has nothing left to bargain with.",
+                "and the CRC has zero leverage left.",
                 "so you figured the CRC was done for. A week later, a short Treasury memo signed by Shinonome Satsuki clears the club on a probation waiver anyway."
             );
         } else if (code === "B3") {
@@ -604,7 +604,7 @@ function formatYuukiEndingHtml(code, overall_results) {
             );
         } else if (code === "D3") {
             html = html.replace(
-                "and the CRC is left hoping " + (winMoheiji ? "his" : "her") + " new council goes easy on you.",
+                "and the CRC is stuck hoping " + (winMoheiji ? "his" : "her") + " new council goes easy on you.",
                 "and you figured your leverage was gone. A week later, an unexpected audit exemption stamped with Shinonome Satsuki's seal lands in the CRC mailbox anyway."
             );
         } else if (["C3", "E3", "Z1", "Z2", "Z3"].includes(code)) {

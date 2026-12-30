@@ -292,13 +292,13 @@ function formatSatsukiEndingHtml(code) {
 
     if (code === "S2") {
         if (takafujiState.Yuuki < 3) html = html.replace(
-            "Even Yuuki stops by the Student Council hallway with a revised club charter, offering a crooked grin before heading downstairs.",
-            "Even skeptical club officers stop by the Student Council hallway with revised charters, offering a brief nod before heading downstairs."
+            "Even Yuuki drops by the Student Council hallway with a revised club charter, flashing a crooked grin before heading back downstairs.",
+            "Even skeptical club captains drop by the Student Council hallway with revised charters, giving a quick nod before heading back downstairs."
         );
 
         if (takafujiState.Hazuki < 2 && !(takafujiState.flags && takafujiState.flags["hazukiReconciled"])) html = html.replace(
-            "<p>Later that evening, someone knocks once at your door. Hazuki steps inside holding a battered thermos of hot tea, not even teasing you for once. She sets two paper cups beside your ledger and opens the curtain. \"You're going to ruin your eyes reading in this light, Satsuki.\"</p>",
-            "<p>Later that evening, the hallway outside your office is dead quiet. Hazuki hasn't stopped by once since the Primary. You turn your desk lamp up and get back to the Q3 ledger.</p>"
+            "<p>That night, someone knocks once at your door. Hazuki walks in with a beat-up thermos of hot tea, weirdly quiet for once. She sets two paper cups next to your ledger and pulls the curtain back. \"You're gonna wreck your eyes reading in the dark, Satsuki.\"</p>",
+            "<p>That night, the hallway outside your office is dead quiet. Hazuki hasn't stopped by once since the Primary. You turn your desk lamp up and get back to the Q3 ledger.</p>"
         );
     }
 
@@ -316,35 +316,35 @@ function formatSatsukiEndingHtml(code) {
 
     if (code === "SX" && (takafujiState.Yuuki <= -50 || !!(takafujiState.nuked && takafujiState.nuked[1001]))) {
         html = html.replace(
-            "Outside, the hallways buzz as pollsters scramble to model a two-way Runoff between Moheiji and Yuuki.",
+            "Outside, the hallways are already buzzing as pollsters scramble to figure out a two-way Runoff between Moheiji and Yuuki.",
             "With Yuuki already out of the race, your withdrawal leaves Moheiji unopposed, handing General Affairs the Presidency by default."
         );
 
         if (takafujiState.Yuuki <= -50) html = html.replace(
-            "Your phone lights up on the desk: one message from Yuuki asking if you're alright, and another from Hazuki.",
-            "Your phone lights up on the desk with a single message from Hazuki."
+            "Your phone buzzes twice: one text from Yuuki asking if you're okay, then another from Hazuki.",
+            "Your phone buzzes once with a text from Hazuki."
         );
     }
 
     if (takafujiState.flags["AmiDismissed"]) {
         if (code === "SM") {
             html = html.replace(
-                "Beside you, Ami adjusts her glasses, already listing General Affairs' uncosted promises on a yellow pad.",
-                "Even with Ami gone, your remaining staff are already lined up beside you with their notebooks out."
+                "Next to you, Ami pushes her glasses up, already jotting down General Affairs' unfunded promises on a yellow notepad.",
+                "Even with Ami gone, your remaining staff are already lined up next to you with their notebooks out."
             );
 
             html = html.replace("\"Start with the maintenance bids,\" you tell her.", "\"Start with the maintenance bids,\" you tell your deputy.");
         }
 
         if (code === "SY") html = html.replace(
-            "Back at Treasury HQ, Ami is already drafting an aggressive opposition memo. You take it from her desk and slide it into the bottom drawer. \"Keep the numbers ready,\" you tell her. \"Leave the speeches out of it.\"",
+            "Back at HQ, Ami is already typing up an attack memo for Monday. You pull it off her desk and drop it into the bottom drawer. \"Keep the numbers ready,\" you tell her. \"But skip the speeches.\"",
             "With Ami's old guard gone from Treasury HQ, nobody is pushing you to sabotage him out of spite. You open a fresh notebook and start marking the first-month budget items Oojima will need to sign."
         );
     }
 
     if (code === "SY" && takafujiState.flags["DateRevealed"]) html = html.replace(
-        "Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean handshake in front of the cameras. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, watching his smile stiffen for half a second. \"Try not to bankrupt the school in your first month.\"",
-        "Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a formal handshake in front of the cameras. You keep a straight face even when he squeezes your hand a little longer than necessary. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, watching him blink. \"Try not to bankrupt the school in your first month.\""
+        "A little while later, you walk out to the crowd by Main Hall, go straight up to President-elect Oojima, and shake his hand in front of the cameras. \"The ledgers will be on your desk at eight tomorrow morning,\" you tell him, watching his smile freeze for half a second. \"Try not to bankrupt the school in your first month.\"",
+        "A little while later, you walk out to the crowd by Main Hall, go straight up to President-elect Oojima, and shake his hand in front of the cameras. You keep a straight face even when he holds on a second longer than necessary. \"The ledgers will be on your desk at eight tomorrow morning,\" you tell him, watching him blink. \"Try not to bankrupt the school in your first month.\""
     );
 
     return html;

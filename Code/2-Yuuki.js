@@ -17007,27 +17007,27 @@ const takafujiBank = {
 const takafujiEndings = {
     "A1": {
         "title": "Co-Signed",
-        "html": "<h3>A1: Co-Signed</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN MAJOR UPSET</p><p>The Main Hall erupts when the gold banner hits the screen. Half the room is clapping out of sheer disbelief. Inside your campaign room, the noise dies fast. Mouri walks in carrying a thick leather binder and sets it right on top of your victory notes. He flips it open to page one, where committee appointments and staffing lists are already typed up with Security names penciled in the margins.</p><p>\"Congratulations, President Oojima,\" Mouri says. \"Let's make sure the transition goes smoothly.\" You glance over at Chisato and the rest of the CRC. Chisato leans over the desk, squinting at the list. \"Wait,\" she says. \"Who's Tanaka?\"</p>"
+        "html": "<h3>A1: Co-Signed</h3><p>[BREAKING NEWS] INDEPENDENT OOJIMA ELECTED PRESIDENT IN MAJOR UPSET</p><p>The Main Hall goes nuts when the gold bar crosses the line. Half the crowd claps just because they can't believe it actually happened. Back in the CRC room, the party lasts for about five minutes. Mouri walks in with a thick, black binder and drops it right on top of your victory speech draft. Page one is already typed up: committee chairs, department liaisons, and a whole column of Security names penciled into the margins.</p><p>\"Congratulations, President Oojima,\" Mouri says. \"Let's make sure the handover goes smoothly.\" You look over at Chisato and the rest of the club. Chisato leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\"</p>"
     },
     "A2": {
         "title": "Bass Player",
-        "html": "<h3>A2: Bass Player</h3><p>Second place, right behind Satsuki. Chisato slumps back against the radiator, kicking her shoes off. \"Well,\" she mutters, \"at least Treasury can't just steamroll us tomorrow.\"</p><p>Ten minutes later, Mouri is leaning back in his office chair, tapping a pencil against the General Affairs column on his precinct sheet. He looks weirdly content for a guy whose candidate lost. \"Very tidy result,\" he says, sliding a committee appointment form across the desk. Vice-Chair of the Oversight Committee. \"Sign it by Friday,\" he adds, already turning back to his monitor. On the walk back to the CRC room, two Security aides pass you carrying your old campaign whiteboard down the stairs.</p>"
+        "html": "<h3>A2: Bass Player</h3><p>Second place, right behind Satsuki. Chisato flops onto the radiator and kicks her shoes off. \"Well,\" she sighs, \"at least Treasury can't just steamroll us tomorrow.\"</p><p>Upstairs, Mouri is kicked back in his office chair, tapping a pen against the General Affairs column on his precinct printout. He looks weirdly pleased for a guy whose horse came in second. \"Not a bad night,\" he says, sliding a committee form across the desk. Vice-Chair of the Oversight Committee. \"Have that signed by Friday,\" he adds, already looking back at his screen. On your way back to the CRC room, two Security guys walk past you down the stairs carrying your old campaign whiteboard.</p>"
     },
     "A3": {
         "title": "Return to Sender",
-        "html": "<h3>A3: Return to Sender</h3><p>The post-election panel hasn't even cut to commercial before two Security aides show up at the CRC room to unplug the borrowed monitors. They're the same uniformed aides who stood around your booth all week, packing up the printers fast, like they've been waiting in the hall since eight. Mouri doesn't come by himself. One of the aides drops a two-line memo on the desk closing out the arrangement and leaves.</p><p>Third place means Satsuki takes the office next week, and the CRC has nothing left to bargain with. Chisato sits on a half-taped cardboard box, peeling a campaign sticker off her fingernail. \"Do we even own this extension cord?\" she asks.</p>"
+        "html": "<h3>A3: Return to Sender</h3><p>The Asougi panel hasn't even gone to break before two Security guys show up at the CRC room to unplug the borrowed monitors. They're the same uniformed aides who stood around your booth all week, boxing up the printers so fast they must've been waiting in the hall since eight. Mouri doesn't bother coming himself. One of them leaves a two-line memo on the table closing out the arrangement and walks out.</p><p>Third place means Satsuki takes the office next week, and the CRC has zero leverage left. Chisato sits on a half-taped box, staring at the bare power strip. \"Wait, was that extension cord ours?\" she asks.</p>"
     },
     "B1": {
         "title": "Split the Check",
-        "html": "<h3>B1: Split the Check</h3><p>Oboro pulls the celebratory Yaoi Sticks out of the clubroom corner before the last precinct even finishes loading. When the gold banner hits the Asougi feed, the room goes deafening. Chisato throws her arms around your neck, laughing hard enough to choke. Mifuyu, Non-chan, and Hazuki pile around the desk.</p><p>Ten minutes later, somebody knocks. Mouri steps inside alone, hands empty. \"Well played, President Oojima. That can't have been easy.\" He gives a short nod and heads back down the hall.</p><p>The door clicks shut behind him. Chisato snaps a chocolate bar in half, shoving the bigger piece into your hand before squinting back toward the hallway. \"Heyyyyy,\" she says. \"Did he forget to give us the keys?\"</p>"
+        "html": "<h3>B1: Split the Check</h3><p>Oboro drags the celebratory Yaoi Sticks out of the corner before the last precinct even finishes loading. When the gold banner hits the screen, the room gets so loud somebody bangs on the wall. Chisato grabs you in a headlock, laughing so hard she almost chokes, while Mifuyu, Non-chan, and Hazuki pile around the table.</p><p>Not long after, someone knocks. Mouri steps in by himself, empty-handed. \"Well played, President Oojima. Honestly didn't think you had it in you.\" He gives a quick nod and heads back down the hall.</p><p>Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"</p>"
     },
     "B2": {
         "title": "Line-Item Veto",
-        "html": "<h3>B2: Line-Item Veto</h3><p>Close enough to hurt, still second to Satsuki. Nobody in the CRC room says anything for a full minute until somebody knocks. It's Ami from Satsuki's camp, already looking to cut a deal before tomorrow morning. The CRC budget line stays intact, and FinAid gets a real slot on the council agenda.</p><p>Mouri stops by the open doorway on his way out of the building. \"You didn't take the chair,\" he says, \"but you kept enough of the floor to make the transition messy.\" Chisato starts tossing leftover flyers in the recycling bin. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\"</p>"
+        "html": "<h3>B2: Line-Item Veto</h3><p>Close enough to sting, still second to Satsuki. Nobody in the room talks for a solid minute until someone knocks on the door. It's Ami from Satsuki's camp, already here to hash out a deal before homeroom tomorrow. The CRC stays off the cut list, and FinAid actually gets a slot on the council agenda.</p><p>Mouri pokes his head in on his way out of the building. \"You missed the chair,\" he says, \"but you did just enough to make their first month annoying.\" Chisato starts dumping leftover flyers into the recycling bin. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\"</p>"
     },
     "B3": {
         "title": "Split the Difference",
-        "html": "<h3>B3: Split the Difference</h3><p>Mifuyu reaches over and turns the TV off as the Asougi anchors waffle through the third-place totals. Mouri's note arrived five minutes ago, folded in half under the door. Two sentences thanking you for your time and wrapping up the partnership.</p><p>Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table. Chisato sits at her desk, chewing the end of a marker and staring at a stack of unused flyers. \"The budget hearing is Tuesday,\" Mifuyu says, sliding the club receipt spike into her bag. \"We should probably start counting.\"</p>"
+        "html": "<h3>B3: Split the Difference</h3><p>Mifuyu walks over and hits the power button on the TV while the Asougi anchors are still waffling about your third-place finish. Mouri's note showed up five minutes ago, shoved under the door: two lines thanking you for your time and ending the arrangement.</p><p>Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table. Chisato sits at her desk with a stack of unused flyers we never got to hand out. \"Budget hearing's on Tuesday,\" Mifuyu says, packing the club receipt book into her bag. \"We should probably start counting.\"</p>"
     },
     "C1": {
         "title": "Twelve Thousand Yen",
@@ -17047,11 +17047,11 @@ const takafujiEndings = {
     },
     "D2": {
         "title": "Non-Disclosure",
-        "html": "<h3>D2: Non-Disclosure</h3><p>Close second behind Satsuki. To most of campus, you're the scrappy Independent who almost pulled off an upset. Ten minutes after the call, Mouri and Ami step in. Mouri sets a sealed envelope on the table. \"Second place gives everyone room to breathe,\" he says. \"Don't say a word about Katagiri or Kana, and nobody touches your line item.\" Ami gives a stiff nod. You nod back, leaving the envelope untouched until their footsteps clear the hall before sliding it into your coat.</p><p>Once the door shuts, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and walks straight back out.</p>"
+        "html": "<h3>D2: Non-Disclosure</h3><p>Close second behind Satsuki. To everyone else on campus, you're just the snack-club kid who almost pulled off an upset. Before the broadcast even wraps, Mouri and Ami walk in. Mouri drops a sealed envelope on the table. \"Second place works for everybody,\" he says. \"Keep quiet about Katagiri and Kana, and nobody touches your club's budget.\" Ami gives a stiff nod. You nod back, waiting until their footsteps fade down the hall before stuffing the envelope into your coat.</p><p>Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and heads straight back out.</p>"
     },
     "D3": {
         "title": "Three Paces Back",
-        "html": "<h3>D3: Three Paces Back</h3><p>Third place. Mouri never had to touch you in public. His office just choked your permits until your ground game died out. Inside the CRC room, Michiru stands near the corner with her hands jammed in her pockets. Chisato slowly folds leftover banners.</p><p>Before the broadcast wraps up, two Security aides stop by to clear the open files. Three minutes later, your desk is bare. Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that the matter is closed. Satsuki takes the office tomorrow, and the CRC is left hoping her new council goes easy on you. On the walk home, Michiru stays three paces behind you all the way to the station.</p>"
+        "html": "<h3>D3: Three Paces Back</h3><p>Third place. Mouri didn't even have to go after you in public. His office just sat on your permits until your whole ground game ran out of steam. In the CRC room, Michiru stands by the corner with her hands jammed in her pockets while Chisato folds up leftover banners.</p><p>Before the TV broadcast finishes, two Security guys drop by to grab the open files. Three minutes later, the desk is cleared out. Mouri never shows up himself; Michiru's phone just buzzes once to tell her the whole thing is wrapped up. Satsuki takes the office tomorrow, and the CRC is stuck hoping her new council goes easy on you. Walking to the station, Michiru stays three paces behind you the whole way.</p>"
     },
     "E1": {
         "title": "Hostile Takeover",
@@ -17063,7 +17063,7 @@ const takafujiEndings = {
     },
     "E3": {
         "title": "Thanks, Kid",
-        "html": "<h3>E3: Thanks, Kid</h3><p>The Asougi anchor gives your third-place finish a passing mention before cutting straight to Moheiji's numbers. Over at General Affairs HQ, Moheiji barely pauses as the results roll in. He flashes you a breezy wave and a cheerful \"Thanks for the help, kid!\" before turning right back to his inner circle.</p><p>You walk back to the CRC room alone. The posters are down and the snacks are packed away. Non-chan left weeks ago; Reiji and Ariake broke up the Supporters' Association. Chisato sits at her desk staring at the draft withdrawal speech she found in your folder. \"Was it worth it?\" she asks, without looking up. You open your mouth, then hear the janitor's cart rattling down the hall.</p>"
+        "html": "<h3>E3: Thanks, Kid</h3><p>The Asougi anchor gives your third-place total about two seconds before cutting straight to Moheiji's numbers. Over at General Affairs HQ, Moheiji barely looks up from his crowd as the call comes in. He throws you a lazy wave and a \"Thanks for the help, kid!\" before going right back to his guys.</p><p>You head back to the CRC room by yourself. The posters are already down and the snacks are boxed up. Non-chan quit weeks ago; Reiji and Ariake folded the Supporters' Association. Chisato is sitting at her desk with the draft withdrawal speech she found in your folder. \"Was it worth it?\" she asks, not even looking up. You start to answer, then realize you don't have one.</p>"
     },
     "PA": {
         "title": "Equipment Return",
@@ -17107,7 +17107,7 @@ const takafujiEndings = {
     },
     "S2": {
         "title": "Probation Track",
-        "html": "<h3>S2: Probation Track</h3><p>The applause in the Main Hall reaches past Treasury's usual rows into the FinAid section. Over the first month, probation windows and targeted merit waivers replace blanket dissolutions on the blueprint. Even Yuuki stops by the Student Council hallway with a revised club charter, offering a crooked grin before heading downstairs. Ami files a transfer request back to Records rather than sit on a softer cabinet, and you sign it later that afternoon.</p><p>Later that evening, someone knocks once at your door. Hazuki steps inside holding a battered thermos of hot tea, not even teasing you for once. She sets two paper cups beside your ledger and opens the curtain. \"You're going to ruin your eyes reading in this light, Satsuki.\"</p>"
+        "html": "<h3>S2: Probation Track</h3><p>The clapping in Main Hall actually spills past Treasury's usual rows into the FinAid section this time. Over the first month, probation windows and merit waivers replace the blanket cut list in the final blueprint. Even Yuuki drops by the Student Council hallway with a revised club charter, flashing a crooked grin before heading back downstairs. Ami puts in a transfer back to Records rather than sit in a softer cabinet, and you sign it that afternoon.</p><p>That night, someone knocks once at your door. Hazuki walks in with a beat-up thermos of hot tea, weirdly quiet for once. She sets two paper cups next to your ledger and pulls the curtain back. \"You're gonna wreck your eyes reading in the dark, Satsuki.\"</p>"
     },
     "S3": {
         "title": "Queen of Hearts",
@@ -17115,15 +17115,15 @@ const takafujiEndings = {
     },
     "SM": {
         "title": "Deficit Spending",
-        "html": "<h3>SM: Deficit Spending</h3><p>The crimson banner locks onto the monitor at Treasury HQ. Across the quad, music and loud cheers from General Affairs nearly drown out Asougi's commentary. The shift starts by Monday. Moheiji signs off on bloated grants for the clubs that backed him, hands out maintenance contracts to his friends, and buries the Club Reform Plan in a drawer.</p><p>From the Treasury window, you watch him wave to passing students and joke with reporters without a care for the budget. Beside you, Ami adjusts her glasses, already listing General Affairs' uncosted promises on a yellow pad. You straighten your cufflinks and uncap your red pen. \"Start with the maintenance bids,\" you tell her. \"By November he'll be nineteen percent over.\"</p>"
+        "html": "<h3>SM: Deficit Spending</h3><p>The crimson banner locks onto the TV at Treasury HQ. Across the quad, General Affairs is already blasting music loud enough to drown out Asougi's panel. It doesn't take long for the spending to start. By Monday, Moheiji is signing off on padded grants for his favorite clubs, handing maintenance contracts to his buddies, and shoving the Club Reform Plan in the bottom drawer.</p><p>From the Treasury window, you watch him wave at students and joke with Hidaka's crew like the deficit doesn't exist. Next to you, Ami pushes her glasses up, already jotting down General Affairs' unfunded promises on a yellow notepad. You pull a red pen out of your pocket. \"Start with the maintenance bids,\" you tell her. \"He'll be nineteen percent over budget by November.\"</p>"
     },
     "SX": {
         "title": "Voluntary Audit",
-        "html": "<h3>SX: Voluntary Audit</h3><p>[BREAKING NEWS] SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING LEAK</p><p>Nobody in the Annex Hall says a word as you step back from the mic, just camera shutters going off. You took responsibility for Ami's fabricated blackmail leak, issued a brief apology to the student body, and withdrew. Outside, the hallways buzz as pollsters scramble to model a two-way Runoff between Moheiji and Yuuki. Asougi's evening column, clearly expecting a meltdown, ends up sounding weirdly respectful about how you handled it.</p><p>Back in your dorm room at dusk, you drape your Treasury blazer over a chair as the kettle shuts off. Your phone lights up on the desk: one message from Yuuki asking if you're alright, and another from Hazuki. \"Dinner tonight? My treat.\" You pour the tea, leave it on the counter, and reach for your coat.</p>"
+        "html": "<h3>SX: Voluntary Audit</h3><p>[BREAKING NEWS] SHINONOME SATSUKI SUSPENDS CAMPAIGN FOLLOWING LEAK</p><p>Nobody in the Annex Hall says a word when you step away from the mic. You owned up to the leak, gave the student body a short apology, and dropped out. Outside, the hallways are already buzzing as pollsters scramble to figure out a two-way Runoff between Moheiji and Yuuki. Asougi's evening column, clearly expecting a meltdown, ends up sounding weirdly decent about how you handled it.</p><p>Back in your dorm room, you toss your Treasury blazer over a chair right as the kettle clicks off. Your phone buzzes twice: one text from Yuuki asking if you're okay, then another from Hazuki. \"Dinner tonight? My treat.\" You leave the tea on the counter and grab your coat.</p>"
     },
     "SY": {
         "title": "Margin of Error",
-        "html": "<h3>SY: Margin of Error</h3><p>When the final precinct posts, Treasury HQ goes dead quiet. Your advisors stare at the tables, muttering about turnout swings and undecided voters. You fold your handkerchief neatly and set it beside your pen. There won't be a recount fight or sour leaks to Asougi.</p><p>Ten minutes later, you walk out to the crowd outside the Main Hall, step up to President-elect Oojima, and offer him a clean handshake in front of the cameras. \"The ledgers will be on your desk by eight tomorrow morning,\" you tell him, watching his smile stiffen for half a second. \"Try not to bankrupt the school in your first month.\"</p><p>Back at Treasury HQ, Ami is already drafting an aggressive opposition memo. You take it from her desk and slide it into the bottom drawer. \"Keep the numbers ready,\" you tell her. \"Leave the speeches out of it.\"</p>"
+        "html": "<h3>SY: Margin of Error</h3><p>When the last precinct drops, nobody in Treasury HQ says a word. Your staff just stare at the printouts, muttering about turnout swings and undecideds. You cap your pen and tuck your notes away. There isn't going to be a recount stunt or petty leaks to Asougi.</p><p>A little while later, you walk out to the crowd by Main Hall, go straight up to President-elect Oojima, and shake his hand in front of the cameras. \"The ledgers will be on your desk at eight tomorrow morning,\" you tell him, watching his smile freeze for half a second. \"Try not to bankrupt the school in your first month.\"</p><p>Back at HQ, Ami is already typing up an attack memo for Monday. You pull it off her desk and drop it into the bottom drawer. \"Keep the numbers ready,\" you tell her. \"But skip the speeches.\"</p>"
     },
     "XS": {
         "title": "Bongcloud Opening",
@@ -17135,11 +17135,11 @@ const takafujiEndings = {
     },
     "Z1": {
         "title": "11:15",
-        "html": "<h3>Z1: 11:15</h3><p>You push open the back doors of the Main Hall, both of you wheezing from sprinting across campus. You straighten your uniform and grip your crumpled speech notes. The hall is nearly empty, spotlights off. A couple of stagehands are already packing up the mics. The digital clock above the stage reads 11:15. You missed the bell by under ten minutes.</p><p>The moderator steps down from the platform with his hands in his pockets. He doesn't ask where you were or why Chisato is still catching her breath beside you. \"Candidate Oojima. Under Clause 14-B of the Election Bylaws, failing to report to the podium before the closing bell counts as a formal forfeiture of your Final Presidential Address.\"</p><p>Your crumpled notes slip out of your hand. Satsuki and Moheiji have already wrapped up, and the press won't need five minutes to spin this as a rookie no-show. Chisato sinks onto an empty chair and buries her face in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two need the lights left on.</p>"
+        "html": "<h3>Z1: 11:15</h3><p>You shove open the back doors of Main Hall, both of you wheezing from sprinting across campus. Your uniform's a mess and your speech notes are crumpled in your fist. The hall is basically empty now, stage lights off, a couple of stagehands already coiling up the mic cables. The clock over the stage says 11:15. You missed the bell by less than ten minutes.</p><p>The moderator walks down from the platform with his hands in his pockets. He doesn't even ask where you were or why Chisato is still gasping for air. \"Candidate Oojima. Under Clause 14-B of the Election Bylaws, failing to reach the podium before the closing bell counts as an automatic forfeiture of your Final Presidential Address.\"</p><p>Your notes slip out of your hand. Satsuki and Moheiji already wrapped up, and Asougi won't need five minutes to spin this as a rookie no-show. Chisato drops into an empty chair and puts her head in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two want the lights left on.</p>"
     },
     "Z2": {
         "title": "Kenkou Hoken",
-        "html": "<h3>Z2: Kenkou Hoken</h3><p>You wake up to the beep of a monitor under the Medical Annex lights. A dull throb runs down your arm from the box-cutter at the River Lock Gate. Your torn uniform shirt sits folded on a chair in the corner. Chisato is sitting beside the bed with fresh gauze wrapped around a scrape on her arm, eyes red. The moment you blink awake, her shoulders drop and she grabs your uninjured hand.</p><p>[BREAKING NEWS] INDEPENDENT CANDIDATE OOJIMA FORFEITS RUNOFF DUE TO MEDICAL EMERGENCY</p><p>On the wall opposite the bed, a muted TV scrolls the Asougi ticker as the moderator gives a brief closing remark before cutting to commercial. Kii and Ai's bicycle sprint ended outside the clinic doors instead of the Main Hall. \"I'm sorry...\" Chisato whispers, voice shaking. \"You went through all of that for me... and we lost the whole campaign.\" You squeeze her hand back. Behind the curtain, a nurse rattles a steel tray and calls your name for the next check.</p>"
+        "html": "<h3>Z2: Kenkou Hoken</h3><p>You wake up to the fluorescent lights of the Medical Annex and a dull ache running down your arm. Your ripped uniform shirt is sitting folded on a chair in the corner. Chisato's right next to the bed with fresh gauze taped over a scrape on her arm, eyes still red. The second you blink awake, she lets out a shaky breath and grabs your good hand.</p><p>\"I'm sorry...\" Chisato whispers, voice cracking. \"You went through all that for me... and we lost everything...\" You squeeze her hand back, trying to say anything. Behind the curtain, a nurse rattles a steel tray and calls your name for the next check.</p>"
     },
     "Z3": {
         "title": "Clause 38-C",
@@ -27172,20 +27172,20 @@ function formatYuukiEndingHtml(code, overall_results) {
 
             if (winMoheiji) {
                 html = html.replace(
-                    "Ten minutes later, Mouri is leaning back in his office chair, tapping a pencil against the General Affairs column on his precinct sheet. He looks weirdly content for a guy whose candidate lost.",
-                    "Ten minutes later, Mouri is leaning back in his office chair, tapping a pencil against the Treasury column on his precinct sheet. He looks annoyed that Moheiji still slipped through, though not enough to drop his smile."
+                    "Upstairs, Mouri is kicked back in his office chair, tapping a pen against the General Affairs column on his precinct printout. He looks weirdly pleased for a guy whose horse came in second.",
+                    "Upstairs, Mouri is kicked back in his office chair, tapping a pen against the Treasury column on his precinct printout. He looks annoyed that Moheiji still slipped through, though not enough to drop his smirk."
                 );
             }
         } else if (code === "A3") {
             html = html.replace("Third place means Satsuki takes the office next week,", "Third place means " + wName + " takes the office next week,");
         } else if (code === "B2") {
-            html = html.replace("Close enough to hurt, still second to Satsuki.", "Close enough to hurt, still second to " + wName + ".");
+            html = html.replace("Close enough to sting, still second to Satsuki.", "Close enough to sting, still second to " + wName + ".");
 
             html = html.replace(
-                "It's Ami from Satsuki's camp, already looking to cut a deal before tomorrow morning.",
+                "It's Ami from Satsuki's camp, already here to hash out a deal before homeroom tomorrow.",
                 winMoheiji
-                    ? "It's one of Moheiji's aides, grinning like he's known you for years, already looking to cut a deal before tomorrow morning."
-                    : "It's a Katagiri representative, already looking to cut a deal before tomorrow morning."
+                    ? "It's one of Moheiji's aides, grinning like he's known you for years, already here to hash out a deal before homeroom tomorrow."
+                    : "It's a Katagiri representative, already here to hash out a deal before homeroom tomorrow."
             );
         } else if (code === "B3") {
             html = html.replace("Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table.", wName + " takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at " + wPron + " table.");
@@ -27196,10 +27196,10 @@ function formatYuukiEndingHtml(code, overall_results) {
             html = html.replace("Tomorrow Satsuki takes the chair,", "Tomorrow " + wName + " takes the chair,");
         } else if (code === "D2") {
             html = html.replace("Close second behind Satsuki.", "Close second behind "  +   wName + ".");
-            html = html.replace("Mouri and Ami step in.",       "Mouri and one of "     +   wName + "'s senior aides step in.");
+            html = html.replace("Mouri and Ami walk in.",       "Mouri and one of "     +   wName + "'s senior aides walk in.");
             html = html.replace("Ami gives a stiff nod.",                                   wName + "'s aide gives a stiff nod.");
         } else if (code === "D3") {
-            html = html.replace("Satsuki takes the office tomorrow, and the CRC is left hoping her new council goes easy on you.", wName + " takes the office tomorrow, and the CRC is left hoping " + wPron + " new council goes easy on you.");
+            html = html.replace("Satsuki takes the office tomorrow, and the CRC is stuck hoping her new council goes easy on you.", wName + " takes the office tomorrow, and the CRC is stuck hoping " + wPron + " new council goes easy on you.");
         } else if (code === "E2") {
             if (winMoheiji) {
                 html = html.replace(
@@ -27222,8 +27222,8 @@ function formatYuukiEndingHtml(code, overall_results) {
         if (!sawQ13A) {
             if (code === "PA") html = html.replace("4x Folding Tables (Collected from booth by uniformed Security aides)", "4x Folding Tables (Emergency last-minute loan, collected from clubroom)");
             else html = html.replace(
-                "They're the same uniformed aides who stood around your booth all week, packing up the printers fast, like they've been waiting in the hall since eight.",
-                "You've barely spoken two words to them all week, and they pack up Security's borrowed printers fast, like they've been waiting in the hall since eight."
+                "They're the same uniformed aides who stood around your booth all week, boxing up the printers so fast they must've been waiting in the hall since eight.",
+                "You've barely said two words to them all week, and they box up Security's borrowed printers so fast they must've been waiting in the hall since eight."
             );
         } else if (q13aBackend) {
             if (code === "PA")  html = html.replace("4x Folding Tables (Collected from booth by uniformed Security aides)", "4x Folding Tables (Collected from back-room Security crates)");
@@ -27261,39 +27261,39 @@ function formatYuukiEndingHtml(code, overall_results) {
     );
 
     if (code === "D2" && !sawDReveal) html = html.replace(
-        "\"Don't say a word about Katagiri or Kana, and nobody touches your line item.\"",
-        "\"You stayed out of Security's internal business, and nobody touches your line item.\""
+        "\"Keep quiet about Katagiri and Kana, and nobody touches your club's budget.\"",
+        "\"You stayed out of Security's business, and nobody touches your club's budget.\""
     );
 
     if (code === "D3" && !sawDReveal) {
         html = html.replace(
-            "Mouri never had to touch you in public. His office just choked your permits until your ground game died out.",
-            "Ever since you caught Michiru outside Takos, you knew Security was hovering over the race. Without digging in or finding a way to push back, your ground game ran out of gas."
+            "Mouri didn't even have to go after you in public. His office just sat on your permits until your whole ground game ran out of steam.",
+            "Ever since you caught Michiru outside Takos, you knew Security was hovering over the race. Without digging in or pushing back, your ground game just ran out of gas."
         );
 
         html = html.replace(
-            "Before the broadcast wraps up, two Security aides stop by to clear the open files. Three minutes later, your desk is bare. Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that the matter is closed.",
-            "Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that her monitoring detail is closed."
+            "Before the TV broadcast finishes, two Security guys drop by to grab the open files. Three minutes later, the desk is cleared out. Mouri never shows up himself; Michiru's phone just buzzes once to tell her the whole thing is wrapped up.",
+            "Mouri never shows up himself; Michiru's phone just buzzes once to tell her the monitoring detail is wrapped up."
         );
     } else if (code === "D3" && sawDReveal) {
         if (F["Q33-3BCD-3"]) {
             html = html.replace(
-                "Michiru stands near the corner with her hands jammed in her pockets.",
-                "Michiru stands near the corner, her expression steady."
+                "Michiru stands by the corner with her hands jammed in her pockets",
+                "Michiru stands by the corner, looking steadier than usual"
             );
 
             html = html.replace(
-                "Before the broadcast wraps up, two Security aides stop by to clear the open files. Three minutes later, your desk is bare. Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that the matter is closed.",
-                "Mouri doesn't come himself; Michiru's phone buzzes once with a confirmation that her monitoring detail is closed, followed by the hospital room number she's been looking for. She pulls her harmonica out of her pocket and turns it over once."
+                "Before the TV broadcast finishes, two Security guys drop by to grab the open files. Three minutes later, the desk is cleared out. Mouri never shows up himself; Michiru's phone just buzzes once to tell her the whole thing is wrapped up.",
+                "Mouri never shows up himself; Michiru's phone just buzzes once to tell her the monitoring detail is wrapped up, followed by the hospital room number she's been looking for. She pulls her harmonica out of her pocket and turns it over once."
             );
         } else html = html.replace(
-            "Mouri never had to touch you in public. His office just choked your permits until your ground game died out.",
-            "Going along with Mouri got you dirt on General Affairs, though keeping secrets from your own club wrecked the mood in HQ."
+            "Mouri didn't even have to go after you in public. His office just sat on your permits until your whole ground game ran out of steam.",
+            "Playing along with Mouri got you dirt on General Affairs, though keeping secrets from your own club wrecked the mood in HQ."
         );
     }
 
     if (code === "D1" && F["Q33-3BCD-3"]) html = html.replace("\"Are we actually going to open that?\"",                                    "\"Michiru just sent a photo from Kana's hospital room.\"");
-    if (code === "D2" && F["Q33-3BCD-3"]) html = html.replace("\"I'm going to go wash my face,\" she says, and walks straight back out.",   "\"At least Michiru finally got to see Kana,\" she says, and walks straight back out.");
+    if (code === "D2" && F["Q33-3BCD-3"]) html = html.replace("\"I'm going to go wash my face,\" she says, and heads straight back out.",   "\"At least Michiru finally got to see Kana,\" she says, and heads straight back out.");
 
     if (code === "E1" && F["Q37E-3"]) {
         html = html.replace(
@@ -27328,39 +27328,39 @@ function formatYuukiEndingHtml(code, overall_results) {
     }
 
     if (code === "E3" && F["Q37E-1"]) html = html.replace(
-        "The Asougi anchor gives your third-place finish a passing mention before cutting straight to Moheiji's numbers.",
-        "After your formal withdrawal on stage, the Asougi anchor barely mentions your name before cutting straight to Moheiji collecting your spillover."
+        "The Asougi anchor gives your third-place total about two seconds before cutting straight to Moheiji's numbers.",
+        "After your withdrawal on stage, the Asougi anchor barely mentions your name before cutting straight to Moheiji soaking up your spillover."
     );
 
     if (code === "E3" && (F["Q37E-2"] || F["Q37E-3"])) {
         const moheijiRep = F["Q37E-2"]
             ? "Over at General Affairs HQ, Moheiji isn't smiling anymore. Your live double-cross bruised his pride, though his machine still had enough margin to outlast you."
-            : "Over at General Affairs HQ, Moheiji doesn't spare you a second glance. Stripping your permits and locking your clubroom did its job.";
+            : "Over at General Affairs HQ, Moheiji doesn't spare you a second glance. Pulling your permits and locking your clubroom did its job.";
 
         html = html.replace(
-            "Over at General Affairs HQ, Moheiji barely pauses as the results roll in. He flashes you a breezy wave and a cheerful \"Thanks for the help, kid!\" before turning right back to his inner circle.",
+            "Over at General Affairs HQ, Moheiji barely looks up from his crowd as the call comes in. He throws you a lazy wave and a \"Thanks for the help, kid!\" before going right back to his guys.",
             moheijiRep
         );
 
-        html = html.replace("Chisato sits at her desk staring at the draft withdrawal speech she found in your folder.", "Chisato sits at her desk staring at the empty chairs around her.");
+        html = html.replace("Chisato is sitting at her desk with the draft withdrawal speech she found in your folder.", "Chisato is sitting at her desk staring at the empty chairs around her.");
     }
 
     if (!F["reijiJoined"]) {
         if      (code === "E1") html = html.replace("Non-chan quit when you made the deal, Reiji and Ariake walked away,",              "Non-chan quit when you made the deal, the rest of the club drifted away,");
-        else if (code === "E3") html = html.replace("Non-chan left weeks ago; Reiji and Ariake broke up the Supporters' Association.",  "Non-chan left weeks ago; the rest of your volunteers drifted away.");
+        else if (code === "E3") html = html.replace("Non-chan quit weeks ago; Reiji and Ariake folded the Supporters' Association.",    "Non-chan quit weeks ago; the rest of your volunteers drifted away.");
     }
 
     if (chisatoLeft) {
         const swaps = {
-            A1: [["You glance over at Chisato and the rest of the CRC. Chisato leans over the desk, squinting at the list. \"Wait,\" she says. \"Who's Tanaka?\"", "You glance over at the rest of the CRC, and the empty chair where Chisato used to sit. Mifuyu leans over the desk, squinting at the list. \"Wait,\" she says. \"Who's Tanaka?\""]],
-            A2: [["Chisato slumps back against the radiator, kicking her shoes off. \"Well,\" she mutters,", "Mifuyu slumps back against the radiator, wiping her glasses on her sleeve. \"Well,\" she mutters,"]],
-            A3: [["Chisato sits on a half-taped cardboard box, peeling a campaign sticker off her fingernail. \"Do we even own this extension cord?\" she asks.", "Mifuyu sits on a half-taped cardboard box, checking an inventory sheet. \"Do we even own this extension cord?\" she asks."]],
+            A1: [["You look over at Chisato and the rest of the club. Chisato leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\"", "You look over at the rest of the club, and the empty chair where Chisato used to sit. Mifuyu leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\""]],
+            A2: [["Chisato flops onto the radiator and kicks her shoes off. \"Well,\" she sighs,", "Mifuyu flops onto the radiator, wiping her glasses on her sleeve. \"Well,\" she sighs,"]],
+            A3: [["Chisato sits on a half-taped box, staring at the bare power strip. \"Wait, was that extension cord ours?\" she asks.", "Mifuyu sits on a half-taped box, checking an inventory sheet. \"Wait, was that extension cord ours?\" she asks."]],
             B1: [
-                ["Chisato throws her arms around your neck, laughing hard enough to choke. Mifuyu, Non-chan, and Hazuki pile around the desk.", "Mifuyu, Non-chan, and Hazuki pile around the desk, though Chisato's empty chair sits right next to the whiteboard."],
-                ["Chisato snaps a chocolate bar in half, shoving the bigger piece into your hand before squinting back toward the hallway. \"Heyyyyy,\" she says. \"Did he forget to give us the keys?\"", "Mifuyu squints back toward the hallway. \"Hey,\" she says. \"Did he forget to give us the keys?\""]
+                ["Chisato grabs you in a headlock, laughing so hard she almost chokes, while Mifuyu, Non-chan, and Hazuki pile around the table.", "Mifuyu, Non-chan, and Hazuki pile around the table, though Chisato's empty chair sits right next to the whiteboard."],
+                ["Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"", "Once the door shuts, Mifuyu squints back at the hallway. \"Hey... Did he forget to give us the keys?\""]
             ],
-            B2: [["Chisato starts tossing leftover flyers in the recycling bin. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\"", "Mifuyu starts tossing leftover flyers in the recycling bin, glancing once at Chisato's empty desk. \"Somebody grab the Oojima Rolls out of the fridge before Non-chan eats the whole tray.\""]],
-            B3: [["Chisato sits at her desk, chewing the end of a marker and staring at a stack of unused flyers.", "You sit beside Chisato's empty desk, staring at a stack of unused flyers."]],
+            B2: [["Chisato starts dumping leftover flyers into the recycling bin. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\"", "Mifuyu starts dumping leftover flyers into the recycling bin, glancing once at Chisato's empty desk. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\""]],
+            B3: [["Chisato sits at her desk with a stack of unused flyers we never got to hand out.", "You sit next to Chisato's empty desk with a stack of unused flyers you never got to hand out."]],
             C1: [
                 ["Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse.", "The rest of the club cheer themselves hoarse, though Chisato's empty chair sits right by the door."],
                 ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Mifuyu hands you the presidential seal and checks her watch. \"Okay,\" she says. \"Now what?\""]
@@ -27373,20 +27373,20 @@ function formatYuukiEndingHtml(code, overall_results) {
                 ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Are we actually going to open that?\""],
                 ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Michiru just sent a photo from Kana's hospital room.\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Michiru just sent a photo from Kana's hospital room.\""]
             ],
-            D2: [["Once the door shuts, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and walks straight back out.", "Once the door shuts, you look across at Chisato's empty desk in the corner."], ["Once the door shuts, Chisato pulls out a chair and sits down hard. \"At least Michiru finally got to see Kana,\" she says, and walks straight back out.", "Once the door shuts, you look across at Chisato's empty desk. At least Michiru finally got to see Kana."]],
-            D3: [["Chisato slowly folds leftover banners.", "Mifuyu slowly folds leftover banners."]],
+            D2: [["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato's empty desk in the corner."], ["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"At least Michiru finally got to see Kana,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato's empty desk. At least Michiru finally got to see Kana."]],
+            D3: [["while Chisato folds up leftover banners.", "while Mifuyu folds up leftover banners."]],
             E1: [["and Chisato sits near the window with her coat already on. \"Congrats,\" she says, without getting up.", "and Chisato's chair sits empty by the window."]],
             E3: [
-                ["Chisato sits at her desk staring at the draft withdrawal speech she found in your folder.", "Chisato's empty desk sits near the window."],
-                ["Chisato sits at her desk staring at the empty chairs around her.", "Chisato's empty desk sits near the window."],
-                ["\"Was it worth it?\" she asks, without looking up. You open your mouth, then hear the janitor's cart rattling down the hall.", "Out in the corridor, the janitor's cart rattles past the door."]
+                ["Chisato is sitting at her desk with the draft withdrawal speech she found in your folder.", "Chisato's empty desk sits near the window."],
+                ["Chisato is sitting at her desk staring at the empty chairs around her.", "Chisato's empty desk sits near the window."],
+                ["\"Was it worth it?\" she asks, not even looking up. You start to answer, then realize you don't have one.", "Out in the corridor, a janitor's cart rattles past the door."]
             ],
             Z1: [
-                ["You push open the back doors of the Main Hall, both of you wheezing from sprinting across campus.", "You push open the back doors of the Main Hall, wheezing from sprinting across campus after getting Chisato to safety."],
-                ["He doesn't ask where you were or why Chisato is still catching her breath beside you.", "He doesn't ask where you were or why you're still catching your breath."],
-                ["Chisato sinks onto an empty chair and buries her face in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two need the lights left on.", "You sink onto an empty chair. Up on stage, a stagehand unplugs the last mic and asks if you need the lights left on."]
+                ["You shove open the back doors of Main Hall, both of you wheezing from sprinting across campus.", "You shove open the back doors of Main Hall, wheezing from sprinting across campus after getting Chisato to safety."],
+                ["He doesn't even ask where you were or why Chisato is still gasping for air.", "He doesn't even ask where you were or why you're still gasping for air."],
+                ["Chisato drops into an empty chair and puts her head in her hands. Up on stage, a stagehand unplugs the last mic and asks if you two want the lights left on.", "You drop into an empty chair. Up on stage, a stagehand unplugs the last mic and asks if you want the lights left on."]
             ],
-            Z2: [["\"I'm sorry...\" Chisato whispers, voice shaking. \"You went through all of that for me... and we lost the whole campaign.\"", "\"I'm sorry...\" Chisato whispers, voice shaking. Even after walking away from the campaign, she can't look away from the cast on your arm. \"You still came for me... and you lost the whole election.\""]],
+            Z2: [["\"I'm sorry...\" Chisato whispers, voice cracking. \"You went through all that for me... and we lost everything...\"", "\"I'm sorry...\" Chisato whispers, voice cracking. Even after walking away from the campaign, she can't look away from the cast on your arm. \"You still came for me... and you lost everything...\""]],
             Z3: [
                 ["Chisato: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"", "You: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, sir. Please wait while I confirm Candidate Oojima's badge number.\"<br> You: \"My name is literally on the Runoff poster behind your head!\""],
                 ["Chisato drops her weight into an empty chair in the front row.", "You drop your weight into an empty chair in the front row."]
@@ -27398,10 +27398,10 @@ function formatYuukiEndingHtml(code, overall_results) {
 
     if (F["nonchanLeft"]) {
         if (code === "B1") {
-            html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the desk.", "Mifuyu and Hazuki pile around the desk. Non-chan's seat stays empty.");
-            html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the desk,", "Mifuyu and Hazuki pile around the desk,");
+            html = html.replace("while Mifuyu, Non-chan, and Hazuki pile around the table.", "while Mifuyu and Hazuki pile around the table. Non-chan's seat stays empty.");
+            html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the table,", "Mifuyu and Hazuki pile around the table,");
         } else if (code === "B2") {
-            html = html.replace("before Non-chan eats the whole tray.", "before Oboro eats the whole tray.");
+            html = html.replace("before Non-chan finishes the whole tray.", "before Oboro finishes the whole tray.");
         } else if (code === "C1") {
             html = html.replace(
                 "as the rest of the club cheer themselves hoarse.",
@@ -27426,7 +27426,7 @@ function formatYuukiEndingHtml(code, overall_results) {
     if (takafujiState.Satsuki >= 4) {
         if (code === "A3") {
             html = html.replace(
-                "and the CRC has nothing left to bargain with.",
+                "and the CRC has zero leverage left.",
                 "so you figured the CRC was done for. A week later, a short Treasury memo signed by Shinonome Satsuki clears the club on a probation waiver anyway."
             );
         } else if (code === "B3") {
@@ -27436,7 +27436,7 @@ function formatYuukiEndingHtml(code, overall_results) {
             );
         } else if (code === "D3") {
             html = html.replace(
-                "and the CRC is left hoping " + (winMoheiji ? "his" : "her") + " new council goes easy on you.",
+                "and the CRC is stuck hoping " + (winMoheiji ? "his" : "her") + " new council goes easy on you.",
                 "and you figured your leverage was gone. A week later, an unexpected audit exemption stamped with Shinonome Satsuki's seal lands in the CRC mailbox anyway."
             );
         } else if (["C3", "E3", "Z1", "Z2", "Z3"].includes(code)) {
