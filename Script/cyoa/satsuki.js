@@ -462,13 +462,15 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const q = takafujiBank[qid];
     if (!q) return;
 
-    const yuukiOut  = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
-    const F         = takafujiState.flags || {};
-    const sLeading  = getCandidatePopularShare(1002) >= Math.max(getCandidatePopularShare(1001), getCandidatePopularShare(1003));
+    const yuukiOut  = takafujiState.Yuuki <= -50        || !!takafujiState.nuked[1001];
+    const F         = takafujiState.flags               || {};
+    const AC        = takafujiState.answeredChoices     || {};
+    const sLeading  = getCandidatePopularShare(1002)    >= Math.max(getCandidatePopularShare(1001), getCandidatePopularShare(1003));
     let promptText  = q.prompt;
 
-    if (qid === "Q08" && !sLeading) promptText = promptText.replace("hurt your current polling lead.",          "cost you ground in a tightening race.");
-    if (qid === "Q16" && yuukiOut)  promptText = promptText.replace("Oboro, on a legitimately free period,",    "someone from Moheiji's ranks, on a legitimately free period,");
+    if (qid === "Q05" && !AC["Q01-3"])  promptText = promptText.replace("You're late to your other meeting. After that's done and you're back at HQ,",  "Once you're back at HQ,");
+    if (qid === "Q08" && !sLeading)     promptText = promptText.replace("hurt your current polling lead.",                                              "cost you ground in a tightening race.");
+    if (qid === "Q16" && yuukiOut)      promptText = promptText.replace("Oboro, on a legitimately free period,",                                        "someone from Moheiji's ranks, on a legitimately free period,");
 
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) promptText = promptText.replace(
         "\"Satsuki... Satsuki... Com'ere.\" Drunk and tired of the hostility, Hazuki calls you at midnight",
@@ -485,7 +487,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (yuukiOut)   promptText = promptText.replace("Moheiji's PR people and Yuuki's clubmates are already working the reporters",  "Moheiji's PR people are already working the reporters");
     }
 
-    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots to a new scandal implicating Chisato's father.", "pivots to Yuuki's push to repeal the mandate and a new scandal implicating Chisato's father.");
+    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("pivots into a new scandal implicating Chisato's father,", "pivots into Yuuki's push to repeal the 80% Rule and a new scandal implicating Chisato's father,");
     else if (qid === "Q21" && yuukiOut)     promptText = "With campus vendor contracts drawing fresh scrutiny over the 80% Rule, Asougi pivots to a new rumor: anonymous flyers accusing your Treasury of propping up Takos' campus monopoly at the expense of student budgets. With students arguing over whether the store's contract is fair or indispensable, they're looking to you for a clear stance on campus vendors.";
 
     if (qid === "Q23") {
@@ -522,8 +524,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q19") {
             if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("The morning papers all rake you over the coals for it.",                                          "By morning, Moheiji is all the papers want to talk about.");
-            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six straight questions on the Club Reform Plan and leave them with nothing to twist.",   "You take six straight questions on your surprise on-stage confession and leave them with nothing to twist.");
-            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six straight questions on the Club Reform Plan and leave them with nothing to twist.",   "You take six straight questions on the rumors Moheiji raised and leave them with nothing to twist.");
+            if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.",                                       "You take six questions from her about your surprise on-stage confession and answer them flawlessly.");
+            else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from her and answer them flawlessly.",                                       "You take six questions from her about the rumors Moheiji raised and answer them flawlessly.");
         }
 
         if (qid === "Q20" && ch.index === 3) {
@@ -533,7 +535,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             )} else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "and Yuuki grins right back while Chisato rolls her eyes.");
         }
 
-        if (qid === "Q21" && yuukiOut && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Satsuki, Yuuki, and Takos", "Satsuki and Takos");
+        if (qid === "Q21" && ch.index === 1 && yuukiOut)        previewOut.feedback = previewOut.feedback.replace("Satsuki, Yuuki, and Takos",                  "Satsuki and Takos");
+        if (qid === "Q23" && ch.index === 2 && !AC["Q07-1"])    previewOut.feedback = previewOut.feedback.replace("You bring back the 33-slide PowerPoint.",    "You pull out a 33-slide PowerPoint.");
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",

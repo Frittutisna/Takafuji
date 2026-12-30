@@ -28,7 +28,7 @@ Q03. [Survey] Finally: any word for Moheiji and the Independents?
 [ ] I believe Tatsumi Moheiji's platform of unfunded promises is not what our campus needs
 (She practically beams as she writes it down. Expect a clapback from them anytime now.)
 {Poll += 1, MoheijiPoll -= 2, Gov -= 1, Econ += 1}
-[ ] I don't think this is time to elect an Independent
+[ ] I don't think this is the time to elect an Independent
 ("You cannot take a risk for the Presidency on character, on inexperience.
 Theirs do not add up and don't meet the demands of this high office that I'll be honored to hold," you elaborate further.
 Fair point, but don't say it out loud.)
@@ -371,7 +371,7 @@ As the Head Treasurer and front-runner, how do you deploy your surrogates?
 [ ] Press our fiscal figures and highlight the holes in Moheiji's math
 (Your senior staff rush the scrum with a bunch of manila folders
 and spend twenty minutes dismantling General Affairs' talking points.
-"Why do we call those Manila again?" a junior staff asks.)
+"Why do we call those Manila again?" a junior staffer asks.)
 {Econ += 2, Optics += 1, Staff += 2, Poll += 2, MoheijiPoll -= 2}
 [ ] Walk broadsheet reporters through potential merit-based waiver safeguards
 (Ami skips the Asougi scrum and hands Asahara a 14-page annex over coffee.
@@ -464,7 +464,7 @@ With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, h
 [ ] Ask the Election Committee to swap turns with Yuuki
 [Poise >= 3, else 50%]: (Moheiji shrugs, confident his speech carries the hall either way, and agrees.)
 {Yuuki += 3, Optics -= 2, Poise += 2, Poll += 3}
-[Fail]: ("Miss Shinonome, forgive me for the bad impression, but 'rules are rules,' no~?".
+[Fail]: ("Miss Shinonome, forgive me for the bad impression, but 'rules are rules,' no~?"
 Without unanimous consent, the moderator begrudgingly denies the swap and disqualifies Yuuki under Clause 14-B.
 Half the hall boos Moheiji before he even steps up.)
 {Yuuki += 1, Optics -= 1, Poll += 2, MoheijiPoll -= 2, YuukiPoll -= 100}

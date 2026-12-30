@@ -18537,7 +18537,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 59,
         "scope": "satsuki",
         "trigger": "ASQ20",
-        "gate": "SQ20-3",
+        "gate": "SQ20-3 and !YuukiOut",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Shinonome Satsuki clears afternoon schedule to visit the damaged CRC clubroom following bombing #Takafuji2010",
@@ -18561,6 +18561,32 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     },
     {
         "id": 60,
+        "scope": "satsuki",
+        "trigger": "ASQ20",
+        "gate": "SQ20-3 and YuukiOut",
+        "author": "Asougi Campus Desk",
+        "handle": "@asougi_news",
+        "text": "Shinonome Satsuki clears afternoon schedule to visit the damaged CRC clubroom following bombing #Takafuji2010",
+        "avatar": "",
+        "replies": [
+            {
+                "depth": 1,
+                "delay": 0,
+                "author": "Oboro",
+                "handle": "@oboro_crc",
+                "text": "She even promised to fast-track our repair claim!!"
+            },
+            {
+                "depth": 1,
+                "delay": 1,
+                "author": "mai",
+                "handle": "@mai_art",
+                "text": "okay she gets one point for that"
+            }
+        ]
+    },
+    {
+        "id": 61,
         "scope": "all",
         "trigger": "AYQ37/ASQ21",
         "gate": "",
@@ -18607,7 +18633,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 61,
+        "id": 62,
         "scope": "yuuki",
         "trigger": "AYQ37BCD-Alt",
         "gate": "!YQ37BCD-Alt-4",
@@ -18640,7 +18666,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 62,
+        "id": 63,
         "scope": "satsuki",
         "trigger": "ASQ21",
         "gate": "SQ21-3",
@@ -18673,7 +18699,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         ]
     },
     {
-        "id": 63,
+        "id": 64,
         "scope": "yuuki",
         "trigger": "AYQ38ABCD",
         "gate": "YQ38ABCD-3",
