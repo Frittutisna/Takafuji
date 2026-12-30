@@ -23908,10 +23908,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 }
 
                 if (tweetBtn) {
-                    tweetBtn.classList.toggle("tk-tw-btn-hidden", !visitsEnabled);
-                    if (tweetBtn.style.display !== wantDisplay) tweetBtn.style.display = wantDisplay;
+                    const hideTweet = isElectionCoverageActive();
 
-                    if (!visitsEnabled) {
+                    tweetBtn.classList.toggle("tk-tw-btn-hidden", hideTweet);
+                    if (tweetBtn.style.display !== (hideTweet ? "none" : "")) tweetBtn.style.display = hideTweet ? "none" : "";
+
+                    if (hideTweet) {
                         const tw = document.getElementById("takafuji_tweet_window");
                         if (tw) tw.classList.remove("is-open");
                     }
