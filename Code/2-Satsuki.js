@@ -7416,7 +7416,7 @@ tooltipList = [
     },
     {
         "searchString": "Katagiri",
-        "explanationText": "The Katagiri Faction is a hardline rogue clique inside Security. Rumored to run outside President Mouri's direct control, their unauthorized meddling makes them a messy wildcard during."
+        "explanationText": "The Katagiri Faction is a hardline rogue clique inside Security. Rumored to run outside President Mouri's direct control, their unauthorized meddling makes them a messy wildcard during election season."
     },
     {
         "searchString": "Non-chan",

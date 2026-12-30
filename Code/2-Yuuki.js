@@ -9153,7 +9153,7 @@ tooltipList = [
     },
     {
         "searchString": "Katagiri",
-        "explanationText": "The Katagiri Faction is a hardline rogue clique inside Security. Rumored to run outside President Mouri's direct control, their unauthorized meddling makes them a messy wildcard during."
+        "explanationText": "The Katagiri Faction is a hardline rogue clique inside Security. Rumored to run outside President Mouri's direct control, their unauthorized meddling makes them a messy wildcard during election season."
     },
     {
         "searchString": "Non-chan",
@@ -26786,6 +26786,8 @@ function formatYuukiEndingHtml(code, overall_results) {
         if (code === "B1") {
             html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the desk.", "Mifuyu and Hazuki pile around the desk. Non-chan's seat stays empty.");
             html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the desk,", "Mifuyu and Hazuki pile around the desk,");
+        } else if (code === "B2") {
+            html = html.replace("before Non-chan eats the whole tray.", "before Oboro eats the whole tray.");
         } else if (code === "C1") {
             html = html.replace(
                 "as the rest of the club cheer themselves hoarse.",
@@ -26795,6 +26797,14 @@ function formatYuukiEndingHtml(code, overall_results) {
             html = html.replace(
                 "though Chisato's empty chair sits right by the door.",
                 "though Chisato's empty chair sits right by the door, and Non-chan never came back after your talk with Moheiji."
+            );
+        } else if (code === "C2") {
+            html = html.replace("[21:43] Non-chan:", "[21:43] Oboro:");
+            html = html.replace("[21:45] Non-chan:", "[21:45] Mifuyu:");
+        } else if (code === "C3") {
+            html = html.replace(
+                "In the corner, Non-chan is already wiping off the left side of the board to write next week's menu.",
+                "In the corner, Oboro is already wiping off the left side of the board to write next week's menu."
             );
         }
     }
@@ -27538,11 +27548,11 @@ cyoAdventure = function (a) {
     if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
     if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
 
-    if (takafujiState.currentQid === "Q08"      && choiceIdx === 3)                         takafujiState.flags["mouriRejected"]    = true;
-    if (takafujiState.currentQid === "Q09A"     && choiceIdx === 3)                         takafujiState.flags["Q09A-3"]           = true;
-    if ((takafujiState.currentQid === "Q13BCD" && (choiceIdx === 1 || choiceIdx === 2)) || (takafujiState.currentQid === "Q13A" && choiceIdx === 3)) takafujiState.flags["reijiJoined"] = true;
-    if (takafujiState.currentQid === "Q14A"     && choiceIdx === 3)                         takafujiState.flags["Q14A-3"]           = true;
-    if (takafujiState.currentQid === "Q14BCD"   && choiceIdx === 3)                         takafujiState.flags["Q14BCD-3"]         = true;
+    if (takafujiState.currentQid    === "Q08"       && choiceIdx    === 3)                                                                                  takafujiState.flags["mouriRejected"]    = true;
+    if (takafujiState.currentQid    === "Q09A"      && choiceIdx    === 3)                                                                                  takafujiState.flags["Q09A-3"]           = true;
+    if ((takafujiState.currentQid   === "Q13BCD"    && (choiceIdx   === 1 || choiceIdx === 2)) || (takafujiState.currentQid === "Q13A" && choiceIdx === 3)) takafujiState.flags["reijiJoined"]      = true;
+    if (takafujiState.currentQid    === "Q14A"      && choiceIdx    === 3)                                                                                  takafujiState.flags["Q14A-3"]           = true;
+    if (takafujiState.currentQid    === "Q14BCD"    && choiceIdx    === 3)                                                                                  takafujiState.flags["Q14BCD-3"]         = true;
 
     const hadMouriBefore = takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !takafujiState.flags["mouriRejected"]);
 

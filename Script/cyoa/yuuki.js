@@ -519,6 +519,8 @@ function formatYuukiEndingHtml(code, overall_results) {
         if (code === "B1") {
             html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the desk.", "Mifuyu and Hazuki pile around the desk. Non-chan's seat stays empty.");
             html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the desk,", "Mifuyu and Hazuki pile around the desk,");
+        } else if (code === "B2") {
+            html = html.replace("before Non-chan eats the whole tray.", "before Oboro eats the whole tray.");
         } else if (code === "C1") {
             html = html.replace(
                 "as the rest of the club cheer themselves hoarse.",
@@ -528,6 +530,14 @@ function formatYuukiEndingHtml(code, overall_results) {
             html = html.replace(
                 "though Chisato's empty chair sits right by the door.",
                 "though Chisato's empty chair sits right by the door, and Non-chan never came back after your talk with Moheiji."
+            );
+        } else if (code === "C2") {
+            html = html.replace("[21:43] Non-chan:", "[21:43] Oboro:");
+            html = html.replace("[21:45] Non-chan:", "[21:45] Mifuyu:");
+        } else if (code === "C3") {
+            html = html.replace(
+                "In the corner, Non-chan is already wiping off the left side of the board to write next week's menu.",
+                "In the corner, Oboro is already wiping off the left side of the board to write next week's menu."
             );
         }
     }
