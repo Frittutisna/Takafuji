@@ -22016,7 +22016,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (document.documentElement) document.documentElement.addEventListener("mouseleave", hideTooltip);
     }
 
-    const escapedTerms  = (typeof tooltipList !== "undefined" ? tooltipList : []).map(t => t.searchString.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).filter(Boolean);
+    const rawTerms = new Set();
+
+    for (const t of (typeof tooltipList !== "undefined" ? tooltipList : [])) {
+        const s = String((t && t.searchString) || "").trim();
+        if (!s) continue;
+
+        rawTerms.add(s);
+        if (s.length >= 3) rawTerms.add(s.toUpperCase());
+    }
+
+    const escapedTerms  = Array.from(rawTerms).sort((a, b) => b.length - a.length).map(s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
     const termLookup    = {};
 
     for (const t of (typeof tooltipList !== "undefined" ? tooltipList : [])) {termLookup[t.searchString.toLowerCase()] = {text: t.explanationText, image: t.imageUrl || ""}}
