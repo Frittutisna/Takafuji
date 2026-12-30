@@ -6023,7 +6023,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10039,
             "candidate": 1001,
-            "answer_feedback": "\"WAIT, THE PANDAN ONES?!\" \"YES! THAT ONE!\" \"That's enougb, thank you.\""
+            "answer_feedback": "\"WAIT, THE PANDAN ONES?!\" \"YES! THAT ONE!\" \"That's enough, thank you.\""
         }
     },
     {
@@ -11122,7 +11122,7 @@ const takafujiBank = {
                                 "val": -2
                             }
                         ],
-                        "feedback": "\"WAIT, THE PANDAN ONES?!\" \"YES! THAT ONE!\" \"That's enougb, thank you.\""
+                        "feedback": "\"WAIT, THE PANDAN ONES?!\" \"YES! THAT ONE!\" \"That's enough, thank you.\""
                     }
                 ]
             }

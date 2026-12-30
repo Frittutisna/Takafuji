@@ -257,7 +257,7 @@ Suddenly talking like a TV pundit just gets you weird looks.)
 (Satsuki's fans in the back don't even bother to hide their snickering.)
 {Poise -= 2, Poll -= 2, Clubs -= 1, Econ -= 2}
 [ ] Keep it short and promise free Oojima Rolls if I make the Runoff
-("WAIT, THE PANDAN ONES?!" "YES! THAT ONE!" "That's enougb, thank you.")
+("WAIT, THE PANDAN ONES?!" "YES! THAT ONE!" "That's enough, thank you.")
 {Poise += 1, Poll += 1, Clubs -= 1, Optics -= 2}
 
 Q12. [Primary] You're walking across the courtyard when you're ambushed by Hidaka, the same Asougi reporter who interrogated you earlier.
