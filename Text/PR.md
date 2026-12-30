@@ -17,14 +17,15 @@ Adds **2010 Takafuji (`2010TK`)**, an adaptation of the visual novel *Koi to Sen
 ### Features
 - Primary Day mechanic for Yuuki
 - Live TV-style Election Night coverage
-- 35 endings, 30 achievements, and 74 Glossary tooltips
-- In-game social media feed
+- 35 endings, 30 achievements, and 78 Glossary tooltips
+- In-game social media feed (66 dynamic threads)
 - Custom music player with 3 playlists, 86 songs, Election Night music, and custom ending themes
 - Winner-based ending themes and mobile-friendly responsive UI
 
 ## Notes
+- Following the initial review feedback, I've manually rewritten the advisor feedbacks, social media feed, and other prose to cut down on AI-generated phrasing from the earlier draft
 - Tested both candidates in the CTS Custom Mod Loader without issue
 
 ## Disclaimer
 - **Code:** Compiled from a modular build script, with Gemini used to assist with custom UI/CSS/CYOA scripting
-- **Writing:** All scenario design, branching logic, lore, characters, and initial drafts were written by me, with Gemini used for ESL copy-editing
+- **Writing:** All scenario design, branching logic, lore, characters, and drafts were written by me, with Gemini used for ESL copy-editing. After the initial review, the prose across both sides and the social media feed was rewritten by hand.
