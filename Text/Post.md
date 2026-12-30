@@ -2,7 +2,7 @@
 
 Hello again! I'm happy to announce that my adaptation of the visual novel *Koi to Senkyo to Chocolate (KoiChoco)* is now officially live on CTS!
 
-If you saw the initial announcement a few days ago and wondered why it took a bit longer to show up on the loader: during CTS review, the team fairly pointed out that parts of the earlier build (especially the Advisor Feedback and the in-game social media feed) relied too heavily on Gemini beyond ESL copy-writing. Rather than leaving them as-is, I spent the last few days going back through the mod and rewriting them and other prose by hand. Thank you in particular to @StrawberryMaster for the fair review and patience!
+If you saw the initial announcement a few days ago and wondered why it took a bit longer to show up on the loader: during CTS review, the team fairly pointed out that parts of the earlier build (especially the Advisor Feedback and the in-game social media feed) relied too heavily on Gemini beyond ESL copy-writing. Rather than leaving them as-is, I spent the last few days going back and rewriting a lot of them by hand. Thank you in particular to @StrawberryMaster for the fair review and patience!
 
 Set during the 2010 Takafuji Academy Student Council Presidential Election, this mod puts you in the middle of a 6,000-student campus election where entrenched administrative machines clash with grassroots revolts. No prior knowledge of *KoiChoco* is needed to play this mod, as the 78 Glossary entries explain everything you need to know about the world of Takafuji.
 
