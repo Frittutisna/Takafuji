@@ -27483,39 +27483,39 @@ function resolveOutcome(choice) {
         const c = (o.cond || "").trim();
         if (!c) return o;
 
-        if (c === "(Route = B)"     && takafujiState.Route ===  "B")                            return o;
-        if (c === "(Route = C)"     && takafujiState.Route ===  "C")                            return o;
-        if (c === "(Route = D)"     && takafujiState.Route ===  "D")                            return o;
+        if (c === "(Route = B)"     && takafujiState.Route === "B")                             return o;
+        if (c === "(Route = C)"     && takafujiState.Route === "C")                             return o;
+        if (c === "(Route = D)"     && takafujiState.Route === "D")                             return o;
         if (c === "(Q30-1)"         && takafujiState.flags["Q30-1"])                            return o;
         if (c === "Q14BCD-3"        && takafujiState.flags["Q14BCD-3"])                         return o;
         if (c === "Q14A-3"          && takafujiState.flags["Q14A-3"])                           return o;
         if (c === "Q38E-1"          && takafujiState.flags["Q38E-1"])                           return o;
         if (c === "Q38E-2"          && takafujiState.flags["Q38E-2"])                           return o;
-        if (c === "[Mouri >= 1]"    && takafujiState.Mouri >=   1)                              return o;
-        if (c === "[Mouri < 1]"     && takafujiState.Mouri <    1)                              return o;
-        if (c === "[Poise >= 3]"    && takafujiState.Poise >=   3)                              return o;
-        if (c === "[Poise 0..2]"    && takafujiState.Poise >=   0 && takafujiState.Poise <= 2)  return o;
-        if (c === "[Poise < 0]"     && takafujiState.Poise <    0)                              return o;
-        if (c === "[Poise < 3]"     && takafujiState.Poise <    3)                              return o;
+        if (c === "[Mouri >= 1]"    && takafujiState.Mouri >= 1)                                return o;
+        if (c === "[Mouri < 1]"     && takafujiState.Mouri <  1)                                return o;
+        if (c === "[Poise >= 3]"    && takafujiState.Poise >= 3)                                return o;
+        if (c === "[Poise 0..2]"    && takafujiState.Poise >= 0 && takafujiState.Poise <= 2)    return o;
+        if (c === "[Poise < 0]"     && takafujiState.Poise <  0)                                return o;
+        if (c === "[Poise < 3]"     && takafujiState.Poise <  3)                                return o;
 
         const mGate = c.match(/^\[(.+),\s*else\s*(\d+)%\]$/);
 
         if (mGate) {
-            const expr  = mGate[1];
-            const pct   = parseInt(mGate[2], 10);
-            let pass    = false;
+            const expr      = mGate[1];
+            let bestGap     = Infinity;
+            const termRe    = /([A-Za-z]+)\s*>=\s*(-?\d+)/g;
+            let tm;
 
-            if      (expr.includes("Poise >= 5 or CRC >= 6"))   pass = takafujiState.Poise      >= 5 || takafujiState.CRC >= 6;
-            else if (expr.includes("Poise >= 3 or CRC >= 4"))   pass = takafujiState.Poise      >= 3 || takafujiState.CRC >= 4;
-            else if (expr.includes("Poise >= 6 or CRC >= 8"))   pass = takafujiState.Poise      >= 6 || takafujiState.CRC >= 8;
-            else if (expr.includes("Poise >= 4 or CRC >= 5"))   pass = takafujiState.Poise      >= 4 || takafujiState.CRC >= 5;
-            else if (expr === "Poise >= 5")                     pass = takafujiState.Poise      >= 5;
-            else if (expr === "Poise >= 6")                     pass = takafujiState.Poise      >= 6;
-            else if (expr === "Chisato >= 6")                   pass = takafujiState.Chisato    >= 6;
-            else if (expr === "CRC >= 6")                       pass = takafujiState.CRC        >= 6;
-            else if (expr === "CRC >= 8")                       pass = takafujiState.CRC        >= 8;
+            while ((tm = termRe.exec(expr)) !== null) {
+                const statVal   = Number(takafujiState[tm[1]]) || 0;
+                const reqVal    = parseInt(tm[2], 10);
+                const gap       = Math.max(0, reqVal - statVal);
 
-            if (pass || Math.random() * 100 < pct) return o;
+                if (gap < bestGap) bestGap = gap;
+            }
+
+            const prob = bestGap <= 0 ? 100 : (isFinite(bestGap) ? Math.max(35, 100 - bestGap * 10) : parseInt(mGate[2], 10));
+            if (Math.random() * 100 < prob) return o;
         }
 
         const mPct = c.match(/^(\d+)%$/);

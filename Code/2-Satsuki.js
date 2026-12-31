@@ -21136,13 +21136,21 @@ function resolveOutcome(choice) {
     for (const o of outs) {
         const c = (o.cond || "").trim();
 
-        if (!c)                                                                                     return o;
-        if (c === "[Poise >= 2]"            && takafujiState.Poise  >= 2)                           return o;
-        if (c === "[Poise < 2]"             && takafujiState.Poise  <  2)                           return o;
-        if (c === "[Poise >= 4]"            && takafujiState.Poise  >= 4)                           return o;
-        if (c === "[Poise < 4]"             && takafujiState.Poise  <  4)                           return o;
-        if (c === "[Poise >= 6, else 50%]"  && (takafujiState.Poise >= 6 || Math.random() < 0.5))   return o;
-        if (c === "[Fail]")                                                                         return o;
+        if (!c)                                                     return o;
+        if (c === "[Poise >= 2]"    && takafujiState.Poise  >= 2)   return o;
+        if (c === "[Poise < 2]"     && takafujiState.Poise  <  2)   return o;
+        if (c === "[Poise >= 4]"    && takafujiState.Poise  >= 4)   return o;
+        if (c === "[Poise < 4]"     && takafujiState.Poise  <  4)   return o;
+
+        if (c === "[Poise >= 6, else 50%]") {
+            const gap   = Math.max(0, 6 - (Number(takafujiState.Poise) || 0));
+            const prob  = gap <= 0 ? 100 : Math.max(25, 100 - gap * 15);
+
+            if (Math.random() * 100 < prob) return o;
+            continue;
+        }
+
+        if (c === "[Fail]") return o;
     }
 
     return outs[outs.length - 1];
