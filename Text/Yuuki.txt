@@ -183,9 +183,6 @@ which leaves everyone else even more confused.)
 (Non-chan works the courtyard like a street magician,
 and somehow she comes back with a pile of signatures and three marriage proposals.)
 {Clubs -= 3, Poll += 3}
-[ ] One of the Monkeys
-("Gimme that pen." "Hey, that's my pen!" "You've got two!" "Don't steal MINE!")
-{Clubs += 2, Poll -= 3}
 [ ] Mifuyu
 (Mifuyu sets up a neat clipboard station with color-coded pens.
 Nobody is quite sure what they signed, only that her handwriting was too pretty to say no to.)
