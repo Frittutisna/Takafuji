@@ -187,7 +187,7 @@ def parse_social_media(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: raw = f.read()
 
     posts       = []
-    header_re   = re.compile(r"^\[([^|\]]+)\|\s*([^|\]]+)(?:\|\s*([^\]]+))?\]\s*(.+?)\s*\((@[^)]+)\)\s*$")
+    header_re   = re.compile(r"^\[([^|\]]+)\|\s*([^|\]]+)(?:\|\s*((?:[^\[\]]|\[[^\]]*\])+))?\]\s*(.+?)\s*\((@[^)]+)\)\s*$")
     reply_re    = re.compile(r"^(>+)\s*(?:\[\+?(\d+)\]\s*)?(.+?)\s*\((@[^)]+)\)\s*:\s*(.+)$")
 
     def find_avatar(author_name):

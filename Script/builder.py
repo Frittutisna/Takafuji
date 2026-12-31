@@ -129,7 +129,7 @@ def main():
     _, y_bank       = parse_script          (os.path.join(TEXT_DIR, "Yuuki.txt"))
     _, s_bank       = parse_script          (os.path.join(TEXT_DIR, "Satsuki.txt"))
 
-    checked_swaps, stale_swaps = validate_all_swaps(endings, y_bank, s_bank)
+    checked_swaps, stale_swaps = validate_all_swaps(endings, y_bank, s_bank, social_media, achievements)
 
     if stale_swaps:
         print(f"[!] Found {len(stale_swaps)} stale swap(s) out of {checked_swaps} checked. Aborting build (Code/1.js and Code/2-*.js were not modified):", file = sys.stderr)

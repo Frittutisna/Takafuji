@@ -1,8 +1,9 @@
-import os
+import os, re
 
 from .config import ROOT
 
 _CYOA_DIR       = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cyoa")
+_UI_DIR         = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ui")
 _TWO_CHAR_OPS   = {"==", "!=", "<=", ">=", "&&", "||", "+=", "-="}
 _THREE_CHAR_OPS = {"===", "!=="}
 
@@ -660,9 +661,296 @@ def _validate_question_function(rel_path, mode_label, tokens, bank):
     walk(body, None, None, {})
     return checked, stale
 
-def validate_all_swaps(endings, y_bank, s_bank):
+def _js_regex_to_py(pattern, flags):
+    py_flags = re.IGNORECASE if "i" in flags else 0
+    return re.compile(pattern, py_flags)
+
+def _extract_state_vars_and_flags(cyoa_sources):
+    state_vars = set()
+    flag_names = set()
+
+    for src in cyoa_sources.values():
+        m = re.search(r"const\s+takafujiState\s*=\s*\{([\s\S]*?)\n\};", src)
+
+        if m:
+            for key in re.findall(r"^\s*([A-Za-z_][A-Za-z0-9_]*)\s*:", m.group(1), re.M): state_vars.add(key)
+
+        for fl in re.findall(r'takafujiState\.flags\s*\[\s*"([^"]+)"\s*\]', src): flag_names.add(fl)
+
+    return state_vars, flag_names
+
+def _validate_social_media(social_media, y_bank, s_bank, cyoa_sources):
+    if not social_media: return 0, []
+
+    sm_path     = os.path.join      (_UI_DIR, "social_media.js")
+    rel_path    = os.path.relpath   (sm_path, ROOT).replace("\\", "/")
+
+    with open(sm_path, "r", encoding = "utf-8") as f: sm_src = f.read()
+
+    checked         = 0
+    stale           = []
+    dokkei_posts    = [p for p in social_media if (p.get("handle") or "").lower() == "@dokkei256"]
+    matched_by_kind = {}
+    kind_m          = re.search(r"function\s+getDokkeiModelKind\s*\([^)]*\)\s*\{([\s\S]*?)\n\}", sm_src)
+
+    if kind_m:
+        kind_start_line = sm_src[:kind_m.start()].count("\n") + 1
+
+        for rm in re.finditer(r"/((?:\\/|[^/\n])+)/([gimsuy]*)\s*\.test\([^\n]*?\)\s*return\s*\"([^\"]+)\"", kind_m.group(1)):
+            pat, fl, kind   =   rm.group(1), rm.group(2), rm.group(3)
+            line_no         =   kind_start_line + kind_m.group(1)[:rm.start()].count("\n")
+            py_re           =   _js_regex_to_py(pat, fl)
+            checked         +=  1
+            hits            =   [p for p in dokkei_posts if py_re.search(p.get("text") or "")]
+
+            if hits: matched_by_kind[kind] = hits
+            else: stale.append({
+                "file"      : rel_path,
+                "line"      : line_no,
+                "target"    : f"SocialMedia @dokkei256 ({kind} model)",
+                "needle"    : f"/{pat}/{fl}",
+            })
+
+    rep_m = re.search(r"function\s+getDynamicReplyText\s*\([^)]*\)\s*\{([\s\S]*?)\n\}", sm_src)
+
+    if rep_m:
+        rep_body        = rep_m.group(1)
+        rep_start_line  = sm_src[:rep_m.start()].count("\n") + 1
+        split_m         = re.search(r"\}\s*else\s*\{", rep_body)
+
+        branches = [
+            ("early", rep_body[:split_m.start()], 0)            if split_m else ("early", rep_body, 0),
+            ("final", rep_body[split_m.end():], split_m.end())  if split_m else ("final", "",       0),
+        ]
+
+        for kind, branch_src, base_off in branches:
+            posts_for_kind = matched_by_kind.get(kind, [])
+            if not posts_for_kind: continue
+
+            all_replies = [r for p in posts_for_kind for r in (p.get("replies") or [])]
+
+            for hm in re.finditer(r'h\s*===\s*"(@[^"]+)"(?:\s*&&\s*/((?:\\/|[^/\n])+)/([gimsuy]*)\.test\(reply\.text\))?', branch_src):
+                handle          =   hm.group(1).lower()
+                text_pat        =   hm.group(2)
+                text_fl         =   hm.group(3) or ""
+                line_no         =   rep_start_line + rep_body[:base_off + hm.start()].count("\n")
+                checked         +=  1
+                handle_replies  =   [r for r in all_replies if (r.get("handle") or "").lower() == handle]
+
+                if not handle_replies: stale.append({
+                    "file"      : rel_path,
+                    "line"      : line_no,
+                    "target"    : f"SocialMedia @dokkei256 ({kind} reply handle)",
+                    "needle"    : handle,
+                })
+
+                elif text_pat:
+                    py_re = _js_regex_to_py(text_pat, text_fl)
+
+                    if not any(py_re.search(r.get("text") or "") for r in handle_replies): stale.append({
+                        "file"      : rel_path,
+                        "line"      : line_no,
+                        "target"    : f"SocialMedia @dokkei256 ({kind} reply {handle})",
+                        "needle"    : f"/{text_pat}/{text_fl}",
+                    })
+
+    state_vars, flag_names  = _extract_state_vars_and_flags(cyoa_sources)
+    builtin_atoms           = set(re.findall(r'atom\s*===\s*"([^"]+)"', sm_src))
+    known_flags             = builtin_atoms | flag_names
+
+    for post in social_media:
+        scope = post.get("scope") or "all"
+
+        for field_name in ("trigger", "gate"):
+            expr = (post.get(field_name) or "").strip()
+            if not expr: continue
+
+            for raw_atom in re.split(r"\s+(?:and|or)\s+|&&|\|\||(?<!\()/(?![^()]*\))", expr, flags = re.I):
+                atom = raw_atom.strip().strip("()!").strip()
+                if not atom: continue
+
+                checked += 1
+
+                if re.match(r"^\d+(?:\.\d+)?%$", atom):                                     continue
+                if re.match(r"^Route\s*(?:=|==|!=)\s*[A-E](?:\s*,\s*[A-E])*$", atom, re.I): continue
+
+                qm = re.match(r"^([BA])([YS])(Q[0-9A-Za-z\-()/]+)$", atom, re.I)
+
+                if qm:
+                    mode, qid = qm.group(2).upper(), qm.group(3)
+                    if re.match(r"^Q\d+$", qid, re.I): continue
+
+                    bank = y_bank if mode == "Y" else s_bank
+
+                    if qid not in bank: stale.append({
+                        "file"      : "Text/SocialMedia.txt",
+                        "line"      : post["id"] + 1,
+                        "target"    : f"Tweet #{post['id']} ({post['handle']}) {field_name}",
+                        "needle"    : atom,
+                    })
+
+                    continue
+
+                cm = re.match(r"^([YS])?(Q[0-9A-Za-z\-()/]+)-(\d+|\[[0-9]+\])$", atom, re.I)
+
+                if cm:
+                    mode    = (cm.group(1) or ("Y" if scope == "yuuki" else "S")).upper()
+                    qid     = cm.group(2)
+                    idx_raw = cm.group(3)
+                    bank    = y_bank if mode == "Y" else s_bank
+
+                    if qid not in bank:
+                        stale.append({
+                            "file"      : "Text/SocialMedia.txt",
+                            "line"      : post["id"] + 1,
+                            "target"    : f"Tweet #{post['id']} ({post['handle']}) {field_name}",
+                            "needle"    : atom,
+                        })
+
+                        continue
+
+                    valid_idxs  = {c["index"]   for c   in bank[qid].get("choices", [])}
+                    want_idxs   = [int(ch)      for ch  in idx_raw[1:-1]] if idx_raw.startswith("[") else [int(idx_raw)]
+
+                    for idx in want_idxs:
+                        if idx not in valid_idxs: stale.append({
+                            "file"      : "Text/SocialMedia.txt",
+                            "line"      : post["id"] + 1,
+                            "target"    : f"Tweet #{post['id']} ({post['handle']}) {field_name} (invalid choice {idx})",
+                            "needle"    : atom,
+                        })
+                    continue
+
+                vm = re.match(r"^([A-Za-z]+)\s*(?:>=|<=|!=|==|=|>|<)\s*-?\d+$", atom)
+
+                if vm:
+                    if vm.group(1) not in state_vars: stale.append({
+                        "file"      : "Text/SocialMedia.txt",
+                        "line"      : post["id"] + 1,
+                        "target"    : f"Tweet #{post['id']} ({post['handle']}) {field_name} (unknown var)",
+                        "needle"    : atom,
+                    })
+
+                    continue
+
+                if atom not in known_flags: stale.append({
+                    "file"      : "Text/SocialMedia.txt",
+                    "line"      : post["id"] + 1,
+                    "target"    : f"Tweet #{post['id']} ({post['handle']}) {field_name} (unknown flag)",
+                    "needle"    : atom,
+                })
+
+    return checked, stale
+
+def _validate_achievements(achievements, cyoa_sources):
+    if not achievements: return 0, []
+
+    checked = 0
+    stale   = []
+    files   = dict(cyoa_sources)
+
+    for fname in os.listdir(_UI_DIR):
+        if fname.endswith(".js"):
+            p = os.path.join(_UI_DIR, fname)
+            with open(p, "r", encoding = "utf-8") as f: files[os.path.relpath(p, ROOT).replace("\\", "/")] = f.read()
+
+    for rel_path, src in files.items():
+        for m in re.finditer(r'\b(?:unlock|unlockAch|takafujiUnlockAchievement)\s*\(\s*"([^"]+)"\s*\)', src):
+            ach_name    =   m.group(1)
+            line_no     =   src[:m.start()].count("\n") + 1
+            checked     +=  1
+
+            if ach_name not in achievements: stale.append({
+                "file"      : rel_path,
+                "line"      : line_no,
+                "target"    : "Achievement (missing in Text/Achievement.txt)",
+                "needle"    : ach_name,
+            })
+
+    return checked, stale
+
+def _validate_qid_and_ending_refs(endings, y_bank, s_bank, cyoa_sources):
+    checked = 0
+    stale   = []
+    specs   = [("Script/cyoa/yuuki.js", "Yuuki", y_bank), ("Script/cyoa/satsuki.js", "Satsuki", s_bank)]
+
+    for rel_path, mode_label, bank in specs:
+        src = cyoa_sources.get(rel_path)
+        if not src: continue
+
+        for m in re.finditer(r'(?:seenQids|answeredQids)\s*\[\s*"(Q[^"]+)"\s*\]', src):
+            qid     =   m.group(1)
+            line_no =   src[:m.start()].count("\n") + 1
+            checked +=  1
+
+            if qid not in bank: stale.append({
+                "file"      : rel_path,
+                "line"      : line_no,
+                "target"    : f"{mode_label} QID ref (missing in {mode_label}.txt)",
+                "needle"    : qid,
+            })
+
+        for m in re.finditer(r'answeredChoices\s*\[\s*"(Q[^"]+)-(\d+)"\s*\]', src):
+            qid, idx    =   m.group(1), int(m.group(2))
+            line_no     =   src[:m.start()].count("\n") + 1
+            checked     +=  1
+            valid_idxs  =   {c["index"] for c in bank[qid].get("choices", [])} if qid in bank else set()
+
+            if qid not in bank or idx not in valid_idxs: stale.append({
+                "file"      : rel_path,
+                "line"      : line_no,
+                "target"    : f"{mode_label} choice ref (missing in {mode_label}.txt)",
+                "needle"    : f"{qid}-{idx}",
+            })
+
+        for set_m in re.finditer(r"(?:VISIT|HIDDEN_OUTCOME)_QIDS\s*=\s*new\s+Set\s*\(\s*\[([\s\S]*?)\]\s*\)", src):
+            base_line = src[:set_m.start()].count("\n") + 1
+
+            for qm in re.finditer(r'"(Q[^"]+)"', set_m.group(1)):
+                qid     =   qm.group(1)
+                line_no =   base_line + set_m.group(1)[:qm.start()].count("\n")
+                checked +=  1
+
+                if qid not in bank: stale.append({
+                    "file"      : rel_path,
+                    "line"      : line_no,
+                    "target"    : f"{mode_label} QID set (missing in {mode_label}.txt)",
+                    "needle"    : qid,
+                })
+
+        for m in re.finditer(r'forcedEnding\s*=\s*"([A-Z][A-Z0-9]+)"', src):
+            code    =   m.group(1)
+            line_no =   src[:m.start()].count("\n") + 1
+            checked +=  1
+
+            if code not in endings: stale.append({
+                "file"      : rel_path,
+                "line"      : line_no,
+                "target"    : "Ending code (missing in Text/Ending.txt)",
+                "needle"    : code,
+            })
+
+        for qid, q in bank.items():
+            for ch in q.get("choices", []):
+                for o in ch.get("outcomes", []):
+                    for eff in o.get("effects", []):
+                        if eff.get("op") == "ending":
+                            code    =   eff.get("val")
+                            checked +=  1
+
+                            if code not in endings: stale.append({
+                                "file"      : f"Text/{mode_label}.txt",
+                                "line"      : 0,
+                                "target"    : f"{mode_label} {qid} choice {ch['index']} ending",
+                                "needle"    : str(code),
+                            })
+
+    return checked, stale
+
+def validate_all_swaps(endings, y_bank, s_bank, social_media = None, achievements = None):
     total_checked   = 0
     all_stale       = []
+    cyoa_sources    = {}
     specs           = [("yuuki.js", "Yuuki", "formatYuukiEndingHtml", y_bank), ("satsuki.js", "Satsuki", "formatSatsukiEndingHtml", s_bank)]
 
     for filename, mode_label, ending_fn, bank in specs:
@@ -670,7 +958,9 @@ def validate_all_swaps(endings, y_bank, s_bank):
         rel_path    = os.path.relpath(full_path, ROOT).replace("\\", "/")
 
         with open(full_path, "r", encoding = "utf-8") as f: src = f.read()
-        tokens = _tokenize_js(src)
+
+        cyoa_sources[rel_path]  = src
+        tokens                  = _tokenize_js(src)
 
         c1, s1 = _validate_ending_function      (rel_path, tokens,      ending_fn,  endings)
         c2, s2 = _validate_question_function    (rel_path, mode_label,  tokens,     bank)
@@ -679,5 +969,15 @@ def validate_all_swaps(endings, y_bank, s_bank):
 
         all_stale.extend(s1)
         all_stale.extend(s2)
+
+    c3, s3 = _validate_social_media         (social_media, y_bank, s_bank, cyoa_sources)
+    c4, s4 = _validate_achievements         (achievements, cyoa_sources)
+    c5, s5 = _validate_qid_and_ending_refs  (endings, y_bank, s_bank, cyoa_sources)
+
+    total_checked += c3 + c4 + c5
+
+    all_stale.extend(s3)
+    all_stale.extend(s4)
+    all_stale.extend(s5)
 
     return total_checked, all_stale
