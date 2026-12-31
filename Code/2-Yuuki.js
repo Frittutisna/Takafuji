@@ -27205,12 +27205,12 @@ function formatYuukiEndingHtml(code, overall_results) {
         } else if (code === "C1") {
             html = html.replace(
                 "\"We did that on twelve thousand yen!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks.",
-                "\"We dumped Security and STILL won!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks."
+                "\"We broke with Security and STILL won!\" Oboro shouts at nobody in particular, waving a pack of Yaoi Sticks."
             );
         } else if (code === "C2") {
             html = html.replace(
                 "[21:43] Non-chan: So we survived.",
-                "[21:43] Non-chan: Even after dumping Security mid-race, we survived."
+                "[21:43] Non-chan: Even after breaking with Security mid-race, we survived."
             );
         } else if (code === "C3") html = html.replace(
             "Still the first Independent to hit the Runoff since 2003.",
@@ -27858,7 +27858,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q18A" && !takafujiState.ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Ayame's name is off the board", "Security disciplines the rogue Katagiri officers");
         if (qid === "Q19A" && !takafujiState.ayamePassed && ch.index === 3) chText              = "Express sympathy for the students caught in the power struggle";
 
-        if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"] && ch.index === 1) chText = "Let her go. We can't just ignore what Mouri knows";
+        if (qid === "Q18BD" && takafujiState.Route === "D" && F["mouriRejected"]) {
+            if (ch.index === 1) chText = "Let her go. We can't just ignore what Mouri knows";
+            if (ch.index === 2) chText = chText.replace("text Mouri that strategy can wait until morning", "text Mouri that whatever he wants can wait until morning");
+        }
 
         if (qid === "Q19BD") {
             if (!takafujiState  .ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame.", "Within hours, Security disciplines the Katagiri officers.");
@@ -27870,7 +27873,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                     previewOut.feedback = previewOut.feedback   .replace("signed over full control and unlocked",   "unlocked");
                 }
 
-                if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Losing Security's backing leaves your team", "Cutting off Security leaves your team");
+                if (ch.index === 3) {
+                    chText              = "Make it clear that we want nothing to do with him";
+                    previewOut.feedback = previewOut.feedback.replace("Losing Security's backing leaves your team", "Turning him away again keeps your team");
+                }
             }
         }
 
@@ -27890,8 +27896,14 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
 
             if ((takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
-                previewOut.feedback = "Creative clubs love open-market shopping, and since you've already cut ties with Security, Mouri can't do a thing about it.";
-                previewOut.effects  = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget" && e.var !== "Mouri");
+                previewOut.feedback = previewOut.feedback.replace(
+                    'Mouri is the opposite of "creative clubs," though. By evening, he pulls his people out and leaves you running solo.',
+                    F["mouriRejected"]
+                        ? "Without Security's backing to hold over you, Mouri can't do a thing about it."
+                        : "With Security already out of the picture, Mouri can't do a thing about it."
+                );
+
+                previewOut.effects = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget" && e.var !== "Mouri");
             }
         }
 
@@ -27955,6 +27967,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "what just happened by the River Lock Gate.",
             "how General Affairs' marshals just tried to lock you out of the hall."
         );
+
+        if (qid === "Q40E" && F["Q37E-3"] && ch.index === 3) chText = "Step up to the mic and say my piece before the polls open";
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("\"No, just... don't. Let's just... save it for tomorrow, okay?\"",   "\"Save it for tomorrow,\" Chisato says flatly from the doorway.");
