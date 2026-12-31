@@ -1,0 +1,33 @@
+Copy: (b => { if (b) b.style.display = ""; else document.querySelector(".footer")?.insertAdjacentHTML("afterbegin", '<button id="copyLinkButton">Copy Mod Link</button>'); })(document.getElementById("copyLinkButton"))
+
+Phase 1A:
+1. Settings strip
+2. Audio SFX: School bell to start, Election Night call stinger, achievement unlock
+3. Ending tracker
+
+Phase 1B:
+1. Polling-over-time
+2. Primary-runoff swings
+
+Phase 1C:
+1. Witty quotes
+2. Background: Academy Primer, About and Credits
+
+Phase 2:
+Expand Tweet stat trackers into a separate tab:
+Whiteboard for Yuuki: Heroines + Security/GA
+Ledger for Satsuki: Voter bases + Ami/Yuuki/Hazuki
+
+Phase 3:
+Living World: Dynamic, stat-based NPC actions
+
+Phase 4:
+VP: Post-Primary selection for Yuuki, Runoff VP Debate for both.
+Satsuki is locked to Ami from the start. Both may change down the line
+
+Phase 5:
+Endings:
+Yuuki: Election-Club-Asougi-(Heroine: best of)
+Satsuki: Election-Asougi-Future-(Relation: most extreme of Ami/Yuuki/Hazuki)
+
+Phase 6: Moheiji
