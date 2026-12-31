@@ -868,7 +868,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 #game_window        button,
 .overlay_window     button,
 #map_footer         button,
-.footer             button,
+.footer             button, #copyLinkButton,
 #site_credits       button,
 #achwindow          button:not(#achclose):not(.pin-button),
 #benefitwindow      button:not(#benefitclose),
@@ -904,7 +904,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 #game_window        button:hover,
 .overlay_window     button:hover,
 #map_footer         button:hover,
-.footer             button:hover,
+.footer             button:hover, #copyLinkButton:hover,
 #site_credits       button:hover,
 #achwindow          button:not(#achclose):not(.pin-button):hover,
 #benefitwindow      button:not(#benefitclose):hover,
@@ -920,6 +920,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 .overlay_window     button:active,
 #map_footer         button:active,
 .footer             button:active,
+#copyLinkButton:active,
 #site_credits       button:active,
 #achwindow          button:not(#achclose):not(.pin-button):active,
 #benefitwindow      button:not(#benefitclose):active,
@@ -933,6 +934,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 
 #game_window    button:disabled,
 .footer         button:disabled,
+#copyLinkButton:disabled,
 #site_credits   button:disabled,
 #achwindow      button:disabled {
     opacity     : 0.5           !important;
@@ -1081,8 +1083,13 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     padding         : 0         !important;
 }
 
-#takafujiCheatBar.is-open   {display    : inline-flex   !important}
-#copyLinkButton             {margin     : 0             !important}
+#takafujiCheatBar.is-open {display: inline-flex !important}
+
+#copyLinkButton {
+    margin          : 0                 !important;
+    font-family     : var(--tk-font)    !important;
+    text-decoration : none              !important;
+}
 
 #music_player:not([style*="display: none"]):not([style*="display:none"]) {
     display     : inline-flex   !important;
@@ -2665,10 +2672,13 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
         if (btn.textContent.trim() !== "Copy")  btn.textContent = "Copy";
         if (btn.hasAttribute("onclick"))        btn.removeAttribute("onclick");
+        if (btn.dataset.takafujiCopyMoved)      return;
 
-        const footer    = document.querySelector(".footer");
-        const achBtn    = document.getElementById("achButton");
-        const hr        = footer ? footer.querySelector(":scope > hr") : null;
+        btn.dataset.takafujiCopyMoved = "1";
+
+        const footer    = document.querySelector        (".footer");
+        const achBtn    = document.getElementById       ("achButton");
+        const hr        = footer ? footer.querySelector (":scope > hr") : null;
 
         if (footer && btn.parentElement === footer) {
             if      (achBtn     && achBtn.parentElement === footer  && btn.nextElementSibling !== achBtn)   footer.insertBefore(btn, achBtn);
@@ -3537,13 +3547,27 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
                 for (let j = 0; j < added.length; j++) {
                     const node = added[j];
-                    if (!node || node.nodeType !== 1) continue;
-
-                    if (node.classList && node.classList.contains("terminal-container"))                                patchConsoleWindow  (node);
-                    if (node.id === "copyLinkButton" || (node.querySelector && node.querySelector("#copyLinkButton")))  patchCopyLinkButton ();
+                    if (node && node.nodeType === 1 && node.classList && node.classList.contains("terminal-container")) patchConsoleWindow(node);
                 }
             }
-        }).observe(document.body, {childList: true, subtree: true});
+        }).observe(document.body, {childList: true});
+
+        const footerEl = document.querySelector(".footer");
+
+        if (footerEl && !footerEl.dataset.takafujiCopyObserved) {
+            footerEl.dataset.takafujiCopyObserved = "1";
+
+            new MutationObserver(function (mutations) {
+                for (let i = 0; i < mutations.length; i++) {
+                    const added = mutations[i].addedNodes;
+
+                    for (let j = 0; j < added.length; j++) {
+                        const node = added[j];
+                        if (node && node.nodeType === 1 && node.id === "copyLinkButton") patchCopyLinkButton();
+                    }
+                }
+            }).observe(footerEl, {childList: true});
+        }
     }
 
     if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
