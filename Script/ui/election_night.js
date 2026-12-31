@@ -191,7 +191,8 @@ function syncElectionNightBroadcast() {
     const mainArea  = document.getElementById("main_content_area");
     const mapCont   = document.getElementById("map_container");
 
-    if (!finalBtn || !mainArea || !mapCont) return;
+    if (!finalBtn || !mainArea || !mapCont)                 return;
+    if (document.getElementById("resume_questions_button")) return;
 
     mainArea.classList.add("takafuji-election-night");
     closeTweetWindow();
@@ -855,6 +856,8 @@ function syncElectionNightBroadcast() {
                 window.handleFinalResults(500);
                 if (typeof window.m === "function") window.m();
             } else {
+                if (typeof window.takafujiFinalizePrimary === "function") window.takafujiFinalizePrimary();
+
                 ct.question_number++;
                 if (typeof window.nextQuestion === "function") window.nextQuestion();
 

@@ -23232,13 +23232,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (!snap) return post.text;
 
         if (!snap.isFinal) {
-            return "Preliminary #Takafuji2010 model: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% over " + snap.secondName +
+            return "Early #Takafuji2010 tracking: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% over " + snap.secondName +
                 " (" + snap.firstPct.toFixed(1) + "%–" + snap.secondPct.toFixed(1) + "%)";
         }
 
-        return "Final Runoff model: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% (" +
-            snap.firstPct.toFixed(1)    + "% to " + snap.secondName + "'s " + snap.secondPct.toFixed(1) + "%) with MoE ±2.8%, " +
-            snap.closestName            + " turnout crucial #Takafuji2010";
+        return "Final Runoff projection: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% (" +
+            snap.firstPct.toFixed(1) + "% to " + snap.secondName + "'s " + snap.secondPct.toFixed(1) + "%, MoE ±2.8%). " +
+            snap.closestName + " turnout decisive #Takafuji2010";
     }
 
     function getDynamicReplyText(reply, meta) {
@@ -23248,21 +23248,21 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const h = String(reply.handle || "").toLowerCase();
 
         if (!snap.isFinal) {
-            if (h === "@shohei_track" && /\+\d/.test(reply.text)) {
-                if (snap.firstName === "Satsuki") return "+" + snap.margin.toFixed(1) + "% already? wrap it up";
-                return snap.firstName + " up +" + snap.margin.toFixed(1) + "%? wait till real ballots drop, Satsuki still takes it";
+            if (h === "@shohei_track") {
+                if (snap.firstName === "Satsuki") return "+" + snap.margin.toFixed(1) + "% already? pack it up, treasury wins again";
+                return snap.firstName + " up +" + snap.margin.toFixed(1) + "%? wait till real ballots drop, treasury still takes it";
             }
 
             if (h === "@asahara_256") {
-                if (snap.margin <= 6)   return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is within baseline variance";
-                if (snap.margin <= 12)  return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a measurable margin, though early Primary figures remain volatile";
-                                        return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a wide early lead, subject to turnout variance";
+                if (snap.margin <= 6)   return snap.restPct.toFixed(1) + "% minor tickets and undecideds, mostly 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is within margin of error";
+                if (snap.margin <= 12)  return snap.restPct.toFixed(1) + "% minor tickets and undecideds, mostly 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a measurable margin, though early figures remain volatile";
+                                        return snap.restPct.toFixed(1) + "% minor tickets and undecideds, mostly 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a wide early lead, subject to turnout variance";
             }
         } else {
-            if (h === "@asahara_256" && /^Correct\./i.test(reply.text) && snap.margin > 2.8) return "Models still assume normal turnout. Please vote";
+            if (h === "@asahara_256" && snap.margin > 2.8) return "Models still assume normal turnout. Please vote";
 
             if (h === "@shota_2a") {
-                if (snap.margin <= 2.8) return "+" + snap.margin.toFixed(1) + "% with a 2.8 margin is just \"we have no idea\"";
+                if (snap.margin <= 2.8) return "+" + snap.margin.toFixed(1) + "% with a 2.8 margin is basically a coin flip";
                 if (snap.margin <= 8)   return "+" + snap.margin.toFixed(1) + "%? watch " + snap.firstName + " still sweat it out tomorrow";
 
                 return "+" + snap.margin.toFixed(1) + "%? yeah nobody's sweating tomorrow's count";
@@ -23272,22 +23272,29 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return reply.text;
     }
 
+    function getDokkeiModelKind(post) {
+        if (!post || String(post.handle || "").toLowerCase() !== "@dokkei256") return null;
+        const txt = post.text || "";
+
+        if (/^(?:Early|Preliminary)\s+#Takafuji2010\s+(?:tracking|model):/i.test(txt))  return "early";
+        if (/^Final\s+Runoff\s+(?:projection|model):/i.test(txt))                       return "final";
+
+        return null;
+    }
+
     function syncTweetSeen() {
         const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
         const curSlot   = getCurrentTweetSlot();
 
         for (let i = 0; i < allPosts.length; i++) {
-            const p = allPosts[i];
+            const p         = allPosts[i];
+            const modelKind = getDokkeiModelKind(p);
 
             if (!takafujiTweetSeen[p.id] && isTweetUnlocked(p)) {
-                let modelSnap = null;
-
-                if (String(p.handle || "").toLowerCase() === "@dokkei256") {
-                    if      (/^Preliminary #Takafuji2010 model:/i.test(p.text || ""))   modelSnap = computeDokkeiModelSnapshot(false);
-                    else if (/^Final Runoff model:/i.test(p.text || ""))                modelSnap = computeDokkeiModelSnapshot(true);
-                }
-
+                const modelSnap = modelKind ? computeDokkeiModelSnapshot(modelKind === "final") : null;
                 takafujiTweetSeen[p.id] = {firstSlot: curSlot, seq: ++takafujiTweetSeq, modelSnap: modelSnap};
+            } else if (takafujiTweetSeen[p.id] && modelKind && !takafujiTweetSeen[p.id].modelSnap) {
+                takafujiTweetSeen[p.id].modelSnap = computeDokkeiModelSnapshot(modelKind === "final");
             }
         }
     }
@@ -24506,7 +24513,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const mainArea  = document.getElementById("main_content_area");
         const mapCont   = document.getElementById("map_container");
 
-        if (!finalBtn || !mainArea || !mapCont) return;
+        if (!finalBtn || !mainArea || !mapCont)                 return;
+        if (document.getElementById("resume_questions_button")) return;
 
         mainArea.classList.add("takafuji-election-night");
         closeTweetWindow();
@@ -25170,6 +25178,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     window.handleFinalResults(500);
                     if (typeof window.m === "function") window.m();
                 } else {
+                    if (typeof window.takafujiFinalizePrimary === "function") window.takafujiFinalizePrimary();
+
                     ct.question_number++;
                     if (typeof window.nextQuestion === "function") window.nextQuestion();
 
@@ -27914,6 +27924,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
 
+        if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"] && ch.index === 1) previewOut.feedback = previewOut.feedback.replace(
+            "what just happened by the River Lock Gate.",
+            "how General Affairs' marshals just tried to lock you out of the hall."
+        );
+
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("\"No, just... don't. Let's just... save it for tomorrow, okay?\"",   "\"Save it for tomorrow,\" Chisato says flatly from the doorway.");
             if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway watching.");
@@ -28028,10 +28043,13 @@ function finalizeTakafujiPrimary() {
     campaignTrail_temp.final_state_results      = null;
     campaignTrail_temp.final_overall_results    = null;
 
+    if (typeof window !== "undefined") window.primary_breaks = null;
+
     zeroCandidate(1005);
     if (!takafujiState.ayamePassed) zeroCandidate(1004);
 
     adjustGlobal(1001, takafujiState.ayamePassed ? 0.03 : 0.08);
+    if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
 
     const nextQid = R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;

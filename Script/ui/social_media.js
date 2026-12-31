@@ -340,13 +340,13 @@ function getDynamicTweetText(post, meta) {
     if (!snap) return post.text;
 
     if (!snap.isFinal) {
-        return "Preliminary #Takafuji2010 model: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% over " + snap.secondName +
+        return "Early #Takafuji2010 tracking: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% over " + snap.secondName +
             " (" + snap.firstPct.toFixed(1) + "%–" + snap.secondPct.toFixed(1) + "%)";
     }
 
-    return "Final Runoff model: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% (" +
-        snap.firstPct.toFixed(1)    + "% to " + snap.secondName + "'s " + snap.secondPct.toFixed(1) + "%) with MoE ±2.8%, " +
-        snap.closestName            + " turnout crucial #Takafuji2010";
+    return "Final Runoff projection: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% (" +
+        snap.firstPct.toFixed(1) + "% to " + snap.secondName + "'s " + snap.secondPct.toFixed(1) + "%, MoE ±2.8%). " +
+        snap.closestName + " turnout decisive #Takafuji2010";
 }
 
 function getDynamicReplyText(reply, meta) {
@@ -356,21 +356,21 @@ function getDynamicReplyText(reply, meta) {
     const h = String(reply.handle || "").toLowerCase();
 
     if (!snap.isFinal) {
-        if (h === "@shohei_track" && /\+\d/.test(reply.text)) {
-            if (snap.firstName === "Satsuki") return "+" + snap.margin.toFixed(1) + "% already? wrap it up";
-            return snap.firstName + " up +" + snap.margin.toFixed(1) + "%? wait till real ballots drop, Satsuki still takes it";
+        if (h === "@shohei_track") {
+            if (snap.firstName === "Satsuki") return "+" + snap.margin.toFixed(1) + "% already? pack it up, treasury wins again";
+            return snap.firstName + " up +" + snap.margin.toFixed(1) + "%? wait till real ballots drop, treasury still takes it";
         }
 
         if (h === "@asahara_256") {
-            if (snap.margin <= 6)   return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is within baseline variance";
-            if (snap.margin <= 12)  return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a measurable margin, though early Primary figures remain volatile";
-                                    return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a wide early lead, subject to turnout variance";
+            if (snap.margin <= 6)   return snap.restPct.toFixed(1) + "% minor tickets and undecideds, mostly 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is within margin of error";
+            if (snap.margin <= 12)  return snap.restPct.toFixed(1) + "% minor tickets and undecideds, mostly 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a measurable margin, though early figures remain volatile";
+                                    return snap.restPct.toFixed(1) + "% minor tickets and undecideds, mostly 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a wide early lead, subject to turnout variance";
         }
     } else {
-        if (h === "@asahara_256" && /^Correct\./i.test(reply.text) && snap.margin > 2.8) return "Models still assume normal turnout. Please vote";
+        if (h === "@asahara_256" && snap.margin > 2.8) return "Models still assume normal turnout. Please vote";
 
         if (h === "@shota_2a") {
-            if (snap.margin <= 2.8) return "+" + snap.margin.toFixed(1) + "% with a 2.8 margin is just \"we have no idea\"";
+            if (snap.margin <= 2.8) return "+" + snap.margin.toFixed(1) + "% with a 2.8 margin is basically a coin flip";
             if (snap.margin <= 8)   return "+" + snap.margin.toFixed(1) + "%? watch " + snap.firstName + " still sweat it out tomorrow";
 
             return "+" + snap.margin.toFixed(1) + "%? yeah nobody's sweating tomorrow's count";
@@ -380,22 +380,29 @@ function getDynamicReplyText(reply, meta) {
     return reply.text;
 }
 
+function getDokkeiModelKind(post) {
+    if (!post || String(post.handle || "").toLowerCase() !== "@dokkei256") return null;
+    const txt = post.text || "";
+
+    if (/^(?:Early|Preliminary)\s+#Takafuji2010\s+(?:tracking|model):/i.test(txt))  return "early";
+    if (/^Final\s+Runoff\s+(?:projection|model):/i.test(txt))                       return "final";
+
+    return null;
+}
+
 function syncTweetSeen() {
     const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
     const curSlot   = getCurrentTweetSlot();
 
     for (let i = 0; i < allPosts.length; i++) {
-        const p = allPosts[i];
+        const p         = allPosts[i];
+        const modelKind = getDokkeiModelKind(p);
 
         if (!takafujiTweetSeen[p.id] && isTweetUnlocked(p)) {
-            let modelSnap = null;
-
-            if (String(p.handle || "").toLowerCase() === "@dokkei256") {
-                if      (/^Preliminary #Takafuji2010 model:/i.test(p.text || ""))   modelSnap = computeDokkeiModelSnapshot(false);
-                else if (/^Final Runoff model:/i.test(p.text || ""))                modelSnap = computeDokkeiModelSnapshot(true);
-            }
-
+            const modelSnap = modelKind ? computeDokkeiModelSnapshot(modelKind === "final") : null;
             takafujiTweetSeen[p.id] = {firstSlot: curSlot, seq: ++takafujiTweetSeq, modelSnap: modelSnap};
+        } else if (takafujiTweetSeen[p.id] && modelKind && !takafujiTweetSeen[p.id].modelSnap) {
+            takafujiTweetSeen[p.id].modelSnap = computeDokkeiModelSnapshot(modelKind === "final");
         }
     }
 }

@@ -1129,6 +1129,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
 
+        if (qid === "Q40ABCD" && takafujiState.seenQids && takafujiState.seenQids["Q39(BC/E-Alt)"] && ch.index === 1) previewOut.feedback = previewOut.feedback.replace(
+            "what just happened by the River Lock Gate.",
+            "how General Affairs' marshals just tried to lock you out of the hall."
+        );
+
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("\"No, just... don't. Let's just... save it for tomorrow, okay?\"",   "\"Save it for tomorrow,\" Chisato says flatly from the doorway.");
             if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway watching.");
@@ -1243,10 +1248,13 @@ function finalizeTakafujiPrimary() {
     campaignTrail_temp.final_state_results      = null;
     campaignTrail_temp.final_overall_results    = null;
 
+    if (typeof window !== "undefined") window.primary_breaks = null;
+
     zeroCandidate(1005);
     if (!takafujiState.ayamePassed) zeroCandidate(1004);
 
     adjustGlobal(1001, takafujiState.ayamePassed ? 0.03 : 0.08);
+    if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
 
     const nextQid = R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
