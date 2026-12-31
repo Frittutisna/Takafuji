@@ -27607,13 +27607,22 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q16"    || curQid === "Q16-Alt")    return "Q17";
     if (curQid === "Q17")                               return null;
 
+    function disqualifyAyameInRunoff() {
+        if (takafujiState.ayamePassed && !takafujiState.nuked[1004]) {
+            zeroCandidate   (1004);
+            adjustGlobal    (1001, 0.025);
+
+            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+        } else zeroCandidate(1004);
+    }
+
     function rollRouteCAyameDisqualification() {
         if (!takafujiState.ayamePassed || F["ayameCRolled"]) return false;
         F["ayameCRolled"] = true;
 
         if (Math.random() < 0.25) {
             F["ayameDisqualifiedC"] = true;
-            zeroCandidate(1004);
+            disqualifyAyameInRunoff();
             return true;
         }
 
@@ -27621,7 +27630,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     }
 
     if (curQid === "Q18A") {
-        if (R !== "C")  zeroCandidate                   (1004);
+        if (R !== "C")  disqualifyAyameInRunoff         ();
         else            rollRouteCAyameDisqualification ();
 
         return R !== "C" ? "Q19A" : "Q19C";
@@ -27642,7 +27651,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     }
 
     if (curQid === "Q19A" || curQid === "Q19BD") {
-        if (R !== "C")  zeroCandidate                   (1004);
+        if (R !== "C")  disqualifyAyameInRunoff         ();
         else            rollRouteCAyameDisqualification ();
 
         return "Q20";
@@ -28066,7 +28075,7 @@ function finalizeTakafujiPrimary() {
     zeroCandidate(1005);
     if (!takafujiState.ayamePassed) zeroCandidate(1004);
 
-    adjustGlobal(1001, takafujiState.ayamePassed ? 0.03 : 0.08);
+    adjustGlobal(1001, takafujiState.ayamePassed ? 0.055 : 0.08);
     if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
 
     const nextQid = R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
