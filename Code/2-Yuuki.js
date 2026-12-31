@@ -27255,7 +27255,14 @@ function formatYuukiEndingHtml(code, overall_results) {
         );
     }
 
-    if (code === "D1" && F["Q33-3BCD-3"]) html = html.replace("\"Are we actually going to open that?\"",                                    "\"Michiru just sent a photo from Kana's hospital room.\"");
+    if (code === "D1" && F["Q33-3BCD-3"]) {
+        html = html.replace(
+            "You got more mileage out of those files than I expected.<br> Just don't think winning the vote makes us even.",
+            "You went behind my back to tell Michiru everything, and you still pulled off the upset.<br> Just don't think winning the vote makes us even."
+        );
+
+        html = html.replace("\"Are we actually going to open that?\"", "\"Michiru just sent a photo from Kana's hospital room.\"");
+    }
     if (code === "D2" && F["Q33-3BCD-3"]) html = html.replace("\"I'm going to go wash my face,\" she says, and heads straight back out.",   "\"At least Michiru finally got to see Kana,\" she says, and heads straight back out.");
 
     if (code === "E1" && F["Q37E-3"]) {
