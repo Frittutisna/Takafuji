@@ -27607,16 +27607,44 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q16"    || curQid === "Q16-Alt")    return "Q17";
     if (curQid === "Q17")                               return null;
 
+    function rollRouteCAyameDisqualification() {
+        if (!takafujiState.ayamePassed || F["ayameCRolled"]) return false;
+        F["ayameCRolled"] = true;
+
+        if (Math.random() < 0.25) {
+            F["ayameDisqualifiedC"] = true;
+            zeroCandidate(1004);
+            return true;
+        }
+
+        return false;
+    }
+
     if (curQid === "Q18A") {
-        if (R !== "C") zeroCandidate(1004);
+        if (R !== "C")  zeroCandidate                   (1004);
+        else            rollRouteCAyameDisqualification ();
+
         return R !== "C" ? "Q19A" : "Q19C";
     }
 
-    if (curQid === "Q18BD") return R === "C" ? "Q19C" : "Q19BD";
-    if (curQid === "Q18C")  return "Q19C";
+    if (curQid === "Q18BD") {
+        if (R === "C") {
+            rollRouteCAyameDisqualification();
+            return "Q19C";
+        }
+
+        return "Q19BD";
+    }
+
+    if (curQid === "Q18C") {
+        rollRouteCAyameDisqualification();
+        return "Q19C";
+    }
 
     if (curQid === "Q19A" || curQid === "Q19BD") {
-        if (R !== "C") zeroCandidate(1004);
+        if (R !== "C")  zeroCandidate                   (1004);
+        else            rollRouteCAyameDisqualification ();
+
         return "Q20";
     }
 
@@ -27725,7 +27753,9 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         "Asougi: Security disciplines Katagiri officers tied to Ayame. They clearly suspect something is off about the quiet crackdown,"
     );
 
-    if (qid === "Q23"   && takafujiState.Route === "D") promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
+    if (qid === "Q19C"  && F["ayameDisqualifiedC"])                                                                 promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
+    if (qid === "Q20"   && F["ayameDisqualifiedC"] && !(takafujiState.seenQids && takafujiState.seenQids["Q19C"]))  promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
+    if (qid === "Q23"   && takafujiState.Route === "D")                                                             promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) promptText = promptText.replace(
         "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
