@@ -114,8 +114,8 @@ function computeSatsukiAnswerScores(qid, choiceIdx, effects) {
             if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "Poll" && val > -50 && !takafujiState.nuked[1002]) {
             const staffClamped  = Math.max(-10, Math.min(10, Number(takafujiState.Staff) || 0));
-            const staffMult     = val > 0 ? (1 + staffClamped * 0.03) : (1 - staffClamped * 0.02);
-            const delta         = val * (val > 0 ? 0.008 : 0.050) * staffMult;
+            const staffMult     = val > 0 ? (1 + staffClamped * 0.02) : (1 - staffClamped * 0.02);
+            const delta         = val * (val > 0 ? 0.0065 : 0.050) * staffMult;
 
             globals.push({cand: 1002, mult: +(delta / SATSUKI_BASE_MULT[1002]).toFixed(4)});
         } else if (v === "MoheijiPoll" && val > -50 && !takafujiState.nuked[1003]) {

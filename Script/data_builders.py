@@ -122,8 +122,8 @@ def build_candidate_state_multiplier_json(mode):
                 1001: 0.155, # Yuuki                (~6%)
                 1002: 2.050, # Satsuki              (~44%)
                 1003: 0.840, # Moheiji              (~33%)
-                1004: 0.275, # Ayame                (~11%, bubble threat)
-                1005: 0.155, # Other Independents   (~5%)
+                1004: 0.230, # Ayame                (~10.5%, bubble threat)
+                1005: 0.195, # Other Independents   (~6.5%)
             }
 
             if abbr in ("AH", "Y2", "CA")   : base[1001] += 0.06
