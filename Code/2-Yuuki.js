@@ -19783,12 +19783,12 @@ const TAKAFUJI_STATS = [
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Chisato.webp",
         "tiers": [
             {
-                "cond": "sentinel:chisatoLeft",
+                "cond": "state:out",
                 "word": "Out",
                 "quote": "Her chair by the window sits empty, and her campaign clipboard hasn't moved since noon."
             },
             {
-                "cond": "flag:chisatoReconciled",
+                "cond": "state:reconciled",
                 "word": "Reconciled",
                 "quote": "Still bruised, still stubborn, yet she's back at your side with a marker in hand."
             },
@@ -20978,7 +20978,7 @@ const TAKAFUJI_STINGER_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/
     width           : 32px;
     height          : 32px;
     flex            : 0 0 32px;
-    border-radius   : 50%;
+    border-radius   : 6px;
     overflow        : hidden;
     background      : var(--tk-tv-avatar-bg, #0c2628);
     border          : 1.5px solid var(--tk-border, #5f9696);
@@ -26602,14 +26602,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
     }
 
     function evalStatTierCond(rawCond, val, ctx) {
-        const c = String(rawCond || "").trim();
+        const c = String(rawCond || "").trim().replace(/\s+/g, " ");
         if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-        if (c === "sentinel:chisatoLeft")       return {matched: ctx.chisatoLeft,       sentinel: true,     hideNum: true};
-        if (c === "flag:chisatoReconciled")     return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
-        if (c === "sentinel:amiDismissed")      return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
-        if (c === "sentinel:yuukiWithdrawn")    return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
-        if (c === "sentinel:yuukiForfeited")    return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
+        if (c === "state:out"        || c === "sentinel:chisatoLeft")    return {matched: ctx.chisatoLeft,       sentinel: true,     hideNum: true};
+        if (c === "state:reconciled" || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+        if (c === "state:dismissed"  || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
+        if (c === "state:withdrawn"  || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
+        if (c === "state:forfeited"  || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
 
         const m = c.match(/^(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
 

@@ -451,14 +451,14 @@ function getStatDisplayValue(key, st, mode) {
 }
 
 function evalStatTierCond(rawCond, val, ctx) {
-    const c = String(rawCond || "").trim();
+    const c = String(rawCond || "").trim().replace(/\s+/g, " ");
     if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-    if (c === "sentinel:chisatoLeft")       return {matched: ctx.chisatoLeft,       sentinel: true,     hideNum: true};
-    if (c === "flag:chisatoReconciled")     return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
-    if (c === "sentinel:amiDismissed")      return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
-    if (c === "sentinel:yuukiWithdrawn")    return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
-    if (c === "sentinel:yuukiForfeited")    return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
+    if (c === "state:out"           || c === "sentinel:chisatoLeft")    return {matched: ctx.chisatoLeft,       sentinel: true,     hideNum: true};
+    if (c === "state:reconciled"    || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+    if (c === "state:dismissed"     || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
+    if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
+    if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
 
     const m = c.match(/^(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
 

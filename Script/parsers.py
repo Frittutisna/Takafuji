@@ -1,6 +1,6 @@
 import json, os, re
 
-from .config import GLOSSARY_IMAGE_TERMS, IMAGE_BASE_URL, MUSIC_BASE_URL, MUSIC_PLAYLISTS
+from .config import GLOSSARY_IMAGE_TERMS, IMAGE_BASE_URL, IMAGE_DIR, MUSIC_BASE_URL, MUSIC_PLAYLISTS, STAT_BOARD_LAYOUT
 
 def join_text_lines(lines):
     out = ""
@@ -287,8 +287,19 @@ def parse_stats(filepath):
     if not os.path.exists(filepath): return {"yuuki": [], "satsuki": []}
     with open(filepath, "r", encoding = "utf-8") as f: raw = f.read()
 
-    stats       = {"yuuki": [], "satsuki": []}
-    header_re   = re.compile(r"^\[([^|\]]+)\|\s*([^|\]]+)\|\s*(left|right)\s*(?:\|\s*([^\]]+))?\]\s*$", re.I)
+    image_by_stem = {}
+
+    if os.path.isdir(IMAGE_DIR):
+        for fname in sorted(os.listdir(IMAGE_DIR)):
+            stem, ext = os.path.splitext(fname)
+            if ext.lower() in (".webp", ".png", ".jpg", ".jpeg"):
+                key_l = stem.lower()
+                if key_l not in image_by_stem or ext.lower() == ".webp": image_by_stem[key_l] = fname
+
+    raw_stats   = {"yuuki": {}, "satsuki": {}}
+    order       = {"yuuki": [], "satsuki": []}
+    header_re   = re.compile(r"^\s*([A-Za-z]+)\s*/\s*([A-Za-z0-9 _\-]+)\s*$")
+    cmp_re      = re.compile(r"^(>=|<=|!=|==|=|>|<)\s*(-?\d+)$")
 
     for block in re.split(r"\r?\n\s*\r?\n", raw.strip()):
         lines = [ln.strip() for ln in block.splitlines() if ln.strip() and not ln.strip().startswith("#")]
@@ -297,23 +308,55 @@ def parse_stats(filepath):
         m = header_re.match(lines[0])
         if not m: continue
 
-        mode    = m.group(1).strip().lower()
-        key     = m.group(2).strip()
-        col     = m.group(3).strip().lower()
-        img_raw = (m.group(4) or "").strip()
-        img_url = (img_raw if re.match(r"^https?://", img_raw, re.I) else f"{IMAGE_BASE_URL}/{img_raw}") if img_raw else ""
+        mode = m.group(1).strip().lower()
+        key  = re.sub(r"\s+", " ", m.group(2).strip())
 
-        if mode not in stats: continue
+        if mode not in raw_stats: continue
         tiers = []
 
         for ln in lines[1:]:
-            parts = [p.strip() for p in ln.split("|", 2)]
-            if len(parts) < 3: continue
+            parts = [p.strip() for p in ln.split("|")]
 
-            tiers.append({"cond": parts[0], "word": parts[1], "quote": parts[2]})
+            if len(parts) >= 3:
+                cond_raw    = re.sub(r"\s+", " ", parts[0])
+                cm          = cmp_re.match(cond_raw)
+                cond        = f"{cm.group(1)} {cm.group(2)}" if cm else cond_raw
+                word        = re.sub(r"\s+", " ", parts[1])
+                quote       = "|".join(parts[2:]).strip()
+            elif len(parts) == 2:
+                word    = re.sub(r"\s+", " ", parts[0])
+                cond    = f"state:{word.lower()}"
+                quote   = parts[1]
+            else: continue
+
+            if not word: continue
+            tiers.append({"cond": cond, "word": word, "quote": quote})
 
         if not tiers: continue
-        stats[mode].append({"key": key, "label": key, "col": col, "image": img_url, "tiers": tiers})
+
+        img_file    = image_by_stem.get(key.lower(), "")
+        img_url     = f"{IMAGE_BASE_URL}/{img_file}" if img_file else ""
+        layout      = STAT_BOARD_LAYOUT.get(mode, {})
+        right_set   = {k.lower() for k in layout.get("right", [])}
+        col         = "right" if key.lower() in right_set else "left"
+
+        raw_stats[mode][key] = {"key": key, "label": key, "col": col, "image": img_url, "tiers": tiers}
+        if key not in order[mode]: order[mode].append(key)
+
+    stats = {"yuuki": [], "satsuki": []}
+
+    for mode in ("yuuki", "satsuki"):
+        layout          = STAT_BOARD_LAYOUT.get(mode, {})
+        ordered_keys    = list(layout.get("left", [])) + list(layout.get("right", []))
+        seen            = set()
+
+        for k in ordered_keys:
+            if k in raw_stats[mode]:
+                stats[mode].append(raw_stats[mode][k])
+                seen.add(k)
+
+        for k in order[mode]:
+            if k not in seen: stats[mode].append(raw_stats[mode][k])
 
     return stats
 
