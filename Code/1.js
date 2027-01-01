@@ -1335,17 +1335,11 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     text-shadow : none !important;
 }
 
-#site_credits .tk-credits-mod {
+#site_credits .tk-credits-mod, #site_credits .tk-credits-source {
     color       : #ffffff !important;
     font-size   : 12.5px !important;
     font-weight : 500 !important;
     margin      : 0 0 2px 0 !important;
-}
-
-#site_credits .tk-credits-source {
-    color       : var(--tk-ink-light)   !important;
-    font-size   : 12px                  !important;
-    margin      : 0 0 5px 0             !important;
 }
 
 #site_credits .tk-credits-mob-br, #site_credits .tk-credits-mob-break {display: none !important}
@@ -1422,7 +1416,7 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     justify-content : center    !important;
     align-items     : center    !important;
     gap             : 4px 12px  !important;
-    margin          : 2px 0 0 0 !important;
+    margin          : 0         !important;
 }
 
 #site_credits .tk-credits-item, #site_credits a.tk-credits-item {
