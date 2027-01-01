@@ -820,12 +820,8 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q17")                               return null;
 
     function disqualifyAyameInRunoff() {
-        if (takafujiState.ayamePassed && !takafujiState.nuked[1004]) {
-            zeroCandidate   (1004);
-            adjustGlobal    (1001, 0.025);
-
-            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
-        } else zeroCandidate(1004);
+        if (takafujiState.ayamePassed && !takafujiState.nuked[1004])    transferYuukiEliminated([1004]);
+        else                                                            zeroCandidate(1004);
     }
 
     function rollRouteCAyameDisqualification() {
@@ -1236,6 +1232,19 @@ function computePrimaryVoteTotals() {
     return {votesByCand, totalVotes, shareByCand};
 }
 
+function transferYuukiEliminated(elimPks) {
+    const R = takafujiState.Route;
+    const F = takafujiState.flags || {};
+
+    const hasMouri          = R === "A" || R === "B" || (R === "D" && !F["mouriRejected"]);
+    const indSplit          = R === "A" ? {1001: 0.44, 1003: 0.28, 1002: 0.12, 1004: 0.16} : (R === "C" ? {1001: 0.54, 1003: 0.20, 1002: 0.08, 1004: 0.18} : {1001: 0.48, 1003: 0.22, 1002: 0.10, 1004: 0.20});
+    const ayameSplit        = R === "A" ? {1001: 0.55, 1002: 0.30, 1003: 0.15} : (R === "E" ? {1001: 0.25, 1002: 0.45, 1003: 0.30} : (hasMouri ? {1001: 0.45, 1002: 0.35, 1003: 0.20} : {1001: 0.34, 1002: 0.44, 1003: 0.22}));
+    const precinctOverrides = {SC: {1004: hasMouri ? {1001: 0.65, 1002: 0.25, 1003: 0.10} : {1001: 0.25, 1002: 0.55, 1003: 0.20}}};
+
+    if (typeof window !== "undefined" && typeof window.takafujiTransferEliminatedVoters === "function") window.takafujiTransferEliminatedVoters(elimPks, {1005: indSplit, 1004: ayameSplit}, precinctOverrides);
+    else                                                                                                for (const pk of elimPks) zeroCandidate(pk);
+}
+
 function finalizeTakafujiPrimary() {
     if (!takafujiState.primaryActive || takafujiState.primaryResolved) return;
 
@@ -1298,11 +1307,20 @@ function finalizeTakafujiPrimary() {
 
     if (typeof window !== "undefined") window.primary_breaks = null;
 
-    zeroCandidate(1005);
-    if (!takafujiState.ayamePassed) zeroCandidate(1004);
+    const elimPks = takafujiState.ayamePassed ? [1005] : [1004, 1005];
+    transferYuukiEliminated(elimPks);
 
-    adjustGlobal(1001, takafujiState.ayamePassed ? 0.055 : 0.08);
-    if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+    if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineTransfer === "function") {
+        const transferDetail = takafujiState.ayamePassed
+            ? "Other Independents eliminated; voters transfer to the 4-way Runoff field"
+            : "Ayame and Other Independents eliminated; voters transfer to the 3-way Runoff field";
+
+        window.takafujiRecordTimelineTransfer({
+            label           : "Primary → Runoff",
+            detail          : transferDetail,
+            beforeShares    : shareByCand
+        });
+    }
 
     const nextQid = R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
@@ -1418,7 +1436,16 @@ cyoAdventure = function (a) {
         });
     } else if (fbRow) campaignTrail_temp.answer_feedback_json = campaignTrail_temp.answer_feedback_json.filter(f => Number(f.fields.answer) !== ansPk);
 
+    const curQObj   = campaignTrail_temp.questions_json && campaignTrail_temp.questions_json[takafujiState.slot];
+    const qPrompt   = (curQObj && curQObj.fields && curQObj.fields.description) || q.prompt || "";
+    const aText     = (ansObj && ansObj.fields && ansObj.fields.description) || "";
+    const qDispNum  = takafujiState.slot + 1;
+
     if (takafujiState.currentQid === "Q17") {
+        if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {
+            window.takafujiRecordTimelineStep({qNum: qDispNum, qid: takafujiState.currentQid, questionText: qPrompt, answerText: aText});
+        }
+
         const q17Slot               = takafujiState.slot;
         takafujiState.primaryActive = true;
 
@@ -1433,6 +1460,11 @@ cyoAdventure = function (a) {
     }
 
     const nextQid       =   nextYuukiQuestionId(takafujiState.currentQid, choiceIdx);
+
+    if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {
+        window.takafujiRecordTimelineStep({qNum: qDispNum, qid: takafujiState.currentQid, questionText: qPrompt, answerText: aText});
+    }
+
     takafujiState.slot  +=  1;
 
     if (takafujiState.forcedEnding || !nextQid) {
@@ -1564,6 +1596,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
 
 endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.takafujiLastOverallResults = aa;
+    if (typeof window !== "undefined" && typeof window.takafujiFinalizeTimeline === "function") window.takafujiFinalizeTimeline(aa);
 
     const code      = resolveYuukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XY"];
@@ -1599,6 +1632,7 @@ if (typeof window !== "undefined") {
     unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
     if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatYuukiEndingHtml   (code, campaignTrail_temp   .final_overall_results || []);
+    if (typeof window.takafujiFinalizeTimeline === "function")  window.takafujiFinalizeTimeline         (campaignTrail_temp         .final_overall_results || []);
     if (typeof window.takafujiApplyWinnerTheme === "function")  window.takafujiApplyWinnerTheme         (campaignTrail_temp         .final_overall_results || []);
 
     frd.dataset.takafujiEndingDone = "1";

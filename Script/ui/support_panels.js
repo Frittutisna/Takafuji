@@ -510,8 +510,9 @@ function syncInlineQuestionNumber(root) {
         if (m) qNum = m[1];
     }
 
-    if (!qNum && typeof campaignTrail_temp !== "undefined") qNum = String((Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers.length : 0) + 1)
-    if (!qNum)                                              return;
+    if (!qNum && typeof campaignTrail_temp !== "undefined")                                                             qNum = String((Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers.length : 0) + 1)
+    if (!qNum)                                                                                                          return;
+    if (qNum === "1" && typeof window !== "undefined" && typeof window.takafujiEnsureTimelineBaseline === "function")   window.takafujiEnsureTimelineBaseline();
 
     const prefix    = "Q" + qNum + ": ";
     let tag         = qH3.querySelector("span.takafuji-qnum");

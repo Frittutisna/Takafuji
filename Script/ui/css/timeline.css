@@ -1,0 +1,268 @@
+#takafuji_timeline_panel {
+    width       : 100%          !important;
+    padding     : 10px 18px 6px !important;
+    box-sizing  : border-box    !important;
+}
+
+.tk-tl-card {
+    background      : var(--tk-tv-bg-top, rgba(0, 32, 36, 0.96))  !important;
+    border          : 1.5px solid var(--tk-tv-border, rgba(110, 195, 195, 0.36)) !important;
+    border-radius   : 7px !important;
+    padding         : 10px 14px 10px !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    box-sizing      : border-box !important;
+}
+
+.tk-tl-legend {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    width           : 100%          !important;
+    margin-bottom   : 6px           !important;
+    padding         : 0             !important;
+    background      : transparent   !important;
+    overflow        : hidden        !important;
+    box-sizing      : border-box    !important;
+}
+
+.tk-tl-legend-track {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+}
+
+.tk-tl-legend-group {
+    display         : inline-flex   !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+    gap             : 6px 16px      !important;
+}
+
+.tk-tl-legend-dup {display: none !important}
+
+.tk-tl-leg-item {
+    display         : inline-flex !important;
+    align-items     : center !important;
+    gap             : 5px !important;
+    font-size       : 12.5px !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    white-space     : nowrap !important;
+}
+
+.tk-tl-leg-swatch {
+    display         : inline-block !important;
+    width           : 10px !important;
+    height          : 10px !important;
+    border-radius   : 2px !important;
+    border          : 1px solid rgba(255, 255, 255, 0.45) !important;
+    flex-shrink     : 0 !important;
+}
+
+.tk-tl-leg-name {font-weight: 600 !important}
+
+.tk-tl-leg-val {
+    color                   : var(--tk-tv-meta, #cbe8e8) !important;
+    font-variant-numeric    : tabular-nums !important;
+}
+
+.tk-tl-chart-wrap {
+    display     : flex      !important;
+    align-items : stretch   !important;
+    width       : 100%      !important;
+    position    : relative  !important;
+    user-select : none      !important;
+}
+
+.tk-tl-yaxis-svg {
+    display : block     !important;
+    flex    : 0 0 auto  !important;
+}
+
+.tk-tl-plot-scroll {
+    flex                        : 1 1 auto  !important;
+    min-width                   : 0         !important;
+    overflow-x                  : auto      !important;
+    overflow-y                  : hidden    !important;
+    -webkit-overflow-scrolling  : touch     !important;
+    scrollbar-width             : thin      !important;
+}
+
+.tk-tl-plot-svg {display: block !important}
+
+.tk-tl-grid {
+    stroke          : rgba(255, 255, 255, 0.14);
+    stroke-width    : 1;
+}
+
+.tk-tl-axis-lbl {
+    fill        : var(--tk-tv-sub, #9cc6c6);
+    font-size   : 11px;
+    font-weight : 500;
+}
+
+.tk-tl-crosshair {
+    stroke          : rgba(255, 255, 255, 0.85);
+    stroke-width    : 1.4;
+    pointer-events  : none;
+}
+
+.tk-tl-dot {pointer-events: none}
+
+#takafuji_tl_tooltip {
+    position        : fixed !important;
+    z-index         : 99999 !important;
+    pointer-events  : none !important;
+    opacity         : 0 !important;
+    visibility      : hidden !important;
+    transition      : opacity 0.1s ease !important;
+    width           : max-content !important;
+    min-width       : 260px !important;
+    max-width       : min(440px, calc(100vw - 24px)) !important;
+    background      : var(--tk-tooltip-bg, #122828) !important;
+    color           : var(--tk-tooltip-fg, #f4fafa) !important;
+    border          : 1.5px solid var(--tk-tooltip-border, #4aa3a3) !important;
+    border-radius   : 7px !important;
+    padding         : 9px 11px !important;
+    box-shadow      : 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+    font-size       : 12.5px !important;
+    line-height     : 1.38 !important;
+    box-sizing      : border-box !important;
+}
+
+#takafuji_tl_tooltip.is-visible {
+    opacity     : 1         !important;
+    visibility  : visible   !important;
+}
+
+.tk-tl-tt-head {
+    padding-bottom  : 7px !important;
+    margin-bottom   : 7px !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.tk-tl-tt-head.is-centered {text-align: center !important}
+
+.tk-tl-tt-q {
+    color       : #ffffff !important;
+    font-weight : 600 !important;
+    margin      : 0 0 4px 0 !important;
+    text-align  : justify !important;
+    word-break  : break-word !important;
+}
+
+.tk-tl-tt-qnum {
+    color       : var(--tk-map-tooltip-underline, #8ad8d8) !important;
+    font-weight : 700 !important;
+}
+
+.tk-tl-tt-ans {
+    display     : block !important;
+    color       : var(--tk-tv-meta, #cbe8e8) !important;
+    font-style  : normal !important;
+    font-size   : 12px !important;
+    text-align  : justify !important;
+    word-break  : break-word !important;
+}
+
+.tk-tl-tt-rows {
+    display         : flex      !important;
+    flex-direction  : column    !important;
+    gap             : 4px       !important;
+}
+
+.tk-tl-tt-row {
+    display                 : grid                          !important;
+    grid-template-columns   : 11px minmax(90px, 1fr) auto   !important;
+    align-items             : center                        !important;
+    gap                     : 7px                           !important;
+    font-variant-numeric    : tabular-nums                  !important;
+}
+
+.tk-tl-tt-swatch {
+    display         : inline-block !important;
+    width           : 10px !important;
+    height          : 10px !important;
+    border-radius   : 2px !important;
+    border          : 1px solid rgba(255, 255, 255, 0.4) !important;
+}
+
+.tk-tl-tt-name-wrap {
+    display     : inline-flex   !important;
+    align-items : center        !important;
+    gap         : 6px           !important;
+    min-width   : 0             !important;
+}
+
+.tk-tl-tt-name {
+    color           : #ffffff !important;
+    font-weight     : 600 !important;
+    white-space     : nowrap !important;
+    overflow        : hidden !important;
+    text-overflow   : ellipsis !important;
+}
+
+.tk-tl-tt-rank {
+    font-size   : 11.5px    !important;
+    font-weight : 700       !important;
+    white-space : nowrap    !important;
+    flex-shrink : 0         !important;
+}
+
+.tk-tl-tt-rank.is-up    {color: #6ee7a8 !important}
+.tk-tl-tt-rank.is-down  {color: #f87171 !important}
+
+.tk-tl-tt-nums {
+    display         : inline-flex   !important;
+    align-items     : center        !important;
+    justify-content : flex-end      !important;
+    white-space     : nowrap        !important;
+}
+
+.tk-tl-tt-before {
+    text-align  : right !important;
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+}
+
+.tk-tl-tt-arrow {
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+    font-size   : 9.5px !important;
+    margin      : 0 4px !important;
+}
+
+.tk-tl-tt-after, .tk-tl-tt-val {
+    text-align  : right !important;
+    color       : #ffffff !important;
+    font-weight : 700 !important;
+}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_timeline_panel {padding: 8px 8px 4px !important}
+    .tk-tl-card              {padding: 8px 8px 8px !important}
+
+    .tk-tl-legend {
+        display     : block     !important;
+        width       : 100%      !important;
+        max-width   : 100%      !important;
+        overflow    : hidden    !important;
+    }
+
+    .tk-tl-legend-track {
+        display         : inline-flex                       !important;
+        justify-content : flex-start                        !important;
+        flex-wrap       : nowrap                            !important;
+        width           : max-content                       !important;
+        white-space     : nowrap                            !important;
+        animation       : tkTickerRoll 6s linear infinite   !important;
+    }
+
+    .tk-tl-legend-group {
+        flex-wrap       : nowrap    !important;
+        gap             : 10px      !important;
+        padding-right   : 10px      !important;
+    }
+
+    .tk-tl-leg-item     {gap        : 4px           !important}
+    .tk-tl-legend-dup   {display    : inline-flex   !important}
+}

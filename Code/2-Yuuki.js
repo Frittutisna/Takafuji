@@ -21078,6 +21078,275 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 #game_window .takafuji-state-controls select, .takafuji-state-controls select {margin: 0 !important}
 
+#takafuji_timeline_panel {
+    width       : 100%          !important;
+    padding     : 10px 18px 6px !important;
+    box-sizing  : border-box    !important;
+}
+
+.tk-tl-card {
+    background      : var(--tk-tv-bg-top, rgba(0, 32, 36, 0.96))  !important;
+    border          : 1.5px solid var(--tk-tv-border, rgba(110, 195, 195, 0.36)) !important;
+    border-radius   : 7px !important;
+    padding         : 10px 14px 10px !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    box-sizing      : border-box !important;
+}
+
+.tk-tl-legend {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    width           : 100%          !important;
+    margin-bottom   : 6px           !important;
+    padding         : 0             !important;
+    background      : transparent   !important;
+    overflow        : hidden        !important;
+    box-sizing      : border-box    !important;
+}
+
+.tk-tl-legend-track {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+}
+
+.tk-tl-legend-group {
+    display         : inline-flex   !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+    gap             : 6px 16px      !important;
+}
+
+.tk-tl-legend-dup {display: none !important}
+
+.tk-tl-leg-item {
+    display         : inline-flex !important;
+    align-items     : center !important;
+    gap             : 5px !important;
+    font-size       : 12.5px !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    white-space     : nowrap !important;
+}
+
+.tk-tl-leg-swatch {
+    display         : inline-block !important;
+    width           : 10px !important;
+    height          : 10px !important;
+    border-radius   : 2px !important;
+    border          : 1px solid rgba(255, 255, 255, 0.45) !important;
+    flex-shrink     : 0 !important;
+}
+
+.tk-tl-leg-name {font-weight: 600 !important}
+
+.tk-tl-leg-val {
+    color                   : var(--tk-tv-meta, #cbe8e8) !important;
+    font-variant-numeric    : tabular-nums !important;
+}
+
+.tk-tl-chart-wrap {
+    display     : flex      !important;
+    align-items : stretch   !important;
+    width       : 100%      !important;
+    position    : relative  !important;
+    user-select : none      !important;
+}
+
+.tk-tl-yaxis-svg {
+    display : block     !important;
+    flex    : 0 0 auto  !important;
+}
+
+.tk-tl-plot-scroll {
+    flex                        : 1 1 auto  !important;
+    min-width                   : 0         !important;
+    overflow-x                  : auto      !important;
+    overflow-y                  : hidden    !important;
+    -webkit-overflow-scrolling  : touch     !important;
+    scrollbar-width             : thin      !important;
+}
+
+.tk-tl-plot-svg {display: block !important}
+
+.tk-tl-grid {
+    stroke          : rgba(255, 255, 255, 0.14);
+    stroke-width    : 1;
+}
+
+.tk-tl-axis-lbl {
+    fill        : var(--tk-tv-sub, #9cc6c6);
+    font-size   : 11px;
+    font-weight : 500;
+}
+
+.tk-tl-crosshair {
+    stroke          : rgba(255, 255, 255, 0.85);
+    stroke-width    : 1.4;
+    pointer-events  : none;
+}
+
+.tk-tl-dot {pointer-events: none}
+
+#takafuji_tl_tooltip {
+    position        : fixed !important;
+    z-index         : 99999 !important;
+    pointer-events  : none !important;
+    opacity         : 0 !important;
+    visibility      : hidden !important;
+    transition      : opacity 0.1s ease !important;
+    width           : max-content !important;
+    min-width       : 260px !important;
+    max-width       : min(440px, calc(100vw - 24px)) !important;
+    background      : var(--tk-tooltip-bg, #122828) !important;
+    color           : var(--tk-tooltip-fg, #f4fafa) !important;
+    border          : 1.5px solid var(--tk-tooltip-border, #4aa3a3) !important;
+    border-radius   : 7px !important;
+    padding         : 9px 11px !important;
+    box-shadow      : 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+    font-size       : 12.5px !important;
+    line-height     : 1.38 !important;
+    box-sizing      : border-box !important;
+}
+
+#takafuji_tl_tooltip.is-visible {
+    opacity     : 1         !important;
+    visibility  : visible   !important;
+}
+
+.tk-tl-tt-head {
+    padding-bottom  : 7px !important;
+    margin-bottom   : 7px !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.tk-tl-tt-head.is-centered {text-align: center !important}
+
+.tk-tl-tt-q {
+    color       : #ffffff !important;
+    font-weight : 600 !important;
+    margin      : 0 0 4px 0 !important;
+    text-align  : justify !important;
+    word-break  : break-word !important;
+}
+
+.tk-tl-tt-qnum {
+    color       : var(--tk-map-tooltip-underline, #8ad8d8) !important;
+    font-weight : 700 !important;
+}
+
+.tk-tl-tt-ans {
+    display     : block !important;
+    color       : var(--tk-tv-meta, #cbe8e8) !important;
+    font-style  : normal !important;
+    font-size   : 12px !important;
+    text-align  : justify !important;
+    word-break  : break-word !important;
+}
+
+.tk-tl-tt-rows {
+    display         : flex      !important;
+    flex-direction  : column    !important;
+    gap             : 4px       !important;
+}
+
+.tk-tl-tt-row {
+    display                 : grid                          !important;
+    grid-template-columns   : 11px minmax(90px, 1fr) auto   !important;
+    align-items             : center                        !important;
+    gap                     : 7px                           !important;
+    font-variant-numeric    : tabular-nums                  !important;
+}
+
+.tk-tl-tt-swatch {
+    display         : inline-block !important;
+    width           : 10px !important;
+    height          : 10px !important;
+    border-radius   : 2px !important;
+    border          : 1px solid rgba(255, 255, 255, 0.4) !important;
+}
+
+.tk-tl-tt-name-wrap {
+    display     : inline-flex   !important;
+    align-items : center        !important;
+    gap         : 6px           !important;
+    min-width   : 0             !important;
+}
+
+.tk-tl-tt-name {
+    color           : #ffffff !important;
+    font-weight     : 600 !important;
+    white-space     : nowrap !important;
+    overflow        : hidden !important;
+    text-overflow   : ellipsis !important;
+}
+
+.tk-tl-tt-rank {
+    font-size   : 11.5px    !important;
+    font-weight : 700       !important;
+    white-space : nowrap    !important;
+    flex-shrink : 0         !important;
+}
+
+.tk-tl-tt-rank.is-up    {color: #6ee7a8 !important}
+.tk-tl-tt-rank.is-down  {color: #f87171 !important}
+
+.tk-tl-tt-nums {
+    display         : inline-flex   !important;
+    align-items     : center        !important;
+    justify-content : flex-end      !important;
+    white-space     : nowrap        !important;
+}
+
+.tk-tl-tt-before {
+    text-align  : right !important;
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+}
+
+.tk-tl-tt-arrow {
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+    font-size   : 9.5px !important;
+    margin      : 0 4px !important;
+}
+
+.tk-tl-tt-after, .tk-tl-tt-val {
+    text-align  : right !important;
+    color       : #ffffff !important;
+    font-weight : 700 !important;
+}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_timeline_panel {padding: 8px 8px 4px !important}
+    .tk-tl-card              {padding: 8px 8px 8px !important}
+
+    .tk-tl-legend {
+        display     : block     !important;
+        width       : 100%      !important;
+        max-width   : 100%      !important;
+        overflow    : hidden    !important;
+    }
+
+    .tk-tl-legend-track {
+        display         : inline-flex                       !important;
+        justify-content : flex-start                        !important;
+        flex-wrap       : nowrap                            !important;
+        width           : max-content                       !important;
+        white-space     : nowrap                            !important;
+        animation       : tkTickerRoll 6s linear infinite   !important;
+    }
+
+    .tk-tl-legend-group {
+        flex-wrap       : nowrap    !important;
+        gap             : 10px      !important;
+        padding-right   : 10px      !important;
+    }
+
+    .tk-tl-leg-item     {gap        : 4px           !important}
+    .tk-tl-legend-dup   {display    : inline-flex   !important}
+}
+
 @keyframes tkEqBar1 {
     0%, 100%    {height: 4px}
     50%         {height: 13px}
@@ -22878,8 +23147,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (m) qNum = m[1];
         }
 
-        if (!qNum && typeof campaignTrail_temp !== "undefined") qNum = String((Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers.length : 0) + 1)
-        if (!qNum)                                              return;
+        if (!qNum && typeof campaignTrail_temp !== "undefined")                                                             qNum = String((Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers.length : 0) + 1)
+        if (!qNum)                                                                                                          return;
+        if (qNum === "1" && typeof window !== "undefined" && typeof window.takafujiEnsureTimelineBaseline === "function")   window.takafujiEnsureTimelineBaseline();
 
         const prefix    = "Q" + qNum + ": ";
         let tag         = qH3.querySelector("span.takafuji-qnum");
@@ -22892,6 +23162,807 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         if (tag.textContent !== prefix) tag.textContent = prefix;
+    }
+
+    function takafujiTransferEliminatedVoters(eliminatedPks, transferMap, precinctOverrides) {
+        if (typeof campaignTrail_temp === "undefined" || !Array.isArray(eliminatedPks) || !eliminatedPks.length) return;
+        const ct = campaignTrail_temp;
+
+        const elimList = eliminatedPks.map(Number).filter(function (pk) {return !(typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[pk])});
+        if (!elimList.length) return;
+
+        const elimSet       = new Set(elimList);
+        const states        = ct.states_json                        || [];
+        const stateIssues   = ct.state_issue_score_json             || [];
+        const candIssues    = ct.candidate_issue_score_json         || [];
+        const rmIssues      = ct.running_mate_issue_score_json      || [];
+        const mults         = ct.candidate_state_multiplier_json    || [];
+        const ansIss        = ct.answer_score_issue_json            || [];
+        const playerAns     = Array.isArray(ct.player_answers) ? ct.player_answers.map(Number) : [];
+        const paSet         = new Set(playerAns);
+        const playerPk      = Number(ct.candidate_id || (ct.candidate_last_name === "Satsuki" ? 1002 : 1001));
+        const diffMult      = Math.max(0.1, Number(ct.difficulty_level_multiplier || 1));
+        const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
+        const allCands      = [1001, 1002, 1003, 1004, 1005];
+        const nukedMap      = (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) ? takafujiState.nuked : {};
+        const gBoost        = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+        const sBoost        = {};
+
+        for (const sg of ct.answer_score_global_json || []) {
+            const f = sg && sg.fields;
+            if (f && Number(f.candidate) === playerPk && paSet.has(Number(f.answer))) gBoost[f.affected_candidate] = (gBoost[f.affected_candidate] || 0) + (Number(f.global_multiplier) || 0);
+        }
+
+        for (const ss of ct.answer_score_state_json || []) {
+            const f = ss && ss.fields;
+
+            if (f && Number(f.candidate) === playerPk && paSet.has(Number(f.answer))) {
+                const k     = f.state + "|" + f.affected_candidate;
+                sBoost[k]   = (sBoost[k] || 0) + (Number(f.state_multiplier) || 0);
+            }
+        }
+
+        const cIssMap = {};
+
+        for (const c of allCands) {
+            cIssMap[c] = {};
+            const rmPk = rmMap[c];
+
+            for (const row of candIssues) {
+                if (Number(row.fields.candidate) === c) {
+                    const iss   = row.fields.issue;
+                    let num     = 10 * row.fields.issue_score;
+                    let den     = 10;
+
+                    if (rmPk) {
+                        const rmRow = rmIssues.find(function (r) {return Number(r.fields.candidate) === rmPk && r.fields.issue === iss});
+
+                        if (rmRow) {
+                            num += 3 * rmRow.fields.issue_score;
+                            den += 3;
+                        }
+                    }
+
+                    if (c === playerPk && playerAns.length) {
+                        for (const ansPk of playerAns) {
+                            for (const ai of ansIss) {
+                                if (Number(ai.fields.answer) === ansPk && ai.fields.issue === iss) {
+                                    const imp = Number(ai.fields.issue_importance || 0);
+
+                                    num += Number(ai.fields.issue_score || 0) * imp;
+                                    den += imp;
+                                }
+                            }
+                        }
+                    }
+
+                    cIssMap[c][iss] = den > 0 ? num / den : 0;
+                }
+            }
+        }
+
+        const multIndex = new Map();
+        for (const m of mults) if (m && m.fields) multIndex.set(m.fields.state + "|" + m.fields.candidate, m);
+
+        const overrides = precinctOverrides || {};
+
+        for (const st of states) {
+            const stPk  = st.pk;
+            const abbr  = st.fields && st.fields.abbr;
+            const sIss  = stateIssues   .filter(function (r)        {return r.fields.state === stPk});
+            const wSum  = sIss          .reduce(function (acc, r)   {return acc + (r.fields.weight || 1)}, 0) || 1;
+            const align = {};
+            const gMult = {};
+            const dMult = {};
+            const raw   = {};
+
+            for (const c of allCands) {
+                if (nukedMap[c]) {
+                    align[c]    = 1;
+                    gMult[c]    = 1;
+                    dMult[c]    = 1;
+                    raw[c]      = 0;
+                    continue;
+                }
+
+                let dist2 = 0;
+
+                for (const r of sIss) {
+                    const cSc   =   (cIssMap[c] && cIssMap[c][r.fields.issue] != null) ? cIssMap[c][r.fields.issue] : 0;
+                    const d     =   r.fields.state_issue_score - cSc;
+                    dist2       +=  (r.fields.weight || 1) * d * d;
+                }
+
+                const al    = Math.exp(-1.125 * (dist2 / wSum));
+                const gCum  = gBoost[c] || 0;
+                const gm    = Math.max(0.15, (c === playerPk && gCum < -0.4) ? 0.6 : (1 + gCum));
+                const dm    = c === playerPk ? diffMult : 1;
+                const mRow  = multIndex.get(stPk + "|" + c);
+                const baseM = mRow ? Math.max(0, Number(mRow.fields.state_multiplier) || 0) : 0;
+                const mVal  = Math.max(0, (baseM * gm + (sBoost[stPk + "|" + c] || 0)) * dm);
+                align   [c] = Math.max(0.05, al);
+                gMult   [c] = gm;
+                dMult   [c] = dm;
+                raw     [c] = mVal * al;
+            }
+
+            const deltaRaw      = {};
+            const stOverride    = overrides[abbr] || overrides[stPk] || overrides[String(stPk)] || null;
+
+            for (const ePk of elimList) {
+                const eRaw = raw[ePk] || 0;
+                if (eRaw <= 0) continue;
+
+                const rawWeights    = (stOverride && stOverride[ePk]) || (transferMap && transferMap[ePk]) || null;
+                const validPairs    = [];
+                let wTotal          = 0;
+
+                if (rawWeights) {
+                    for (const k in rawWeights) {
+                        const rPk   = Number(k);
+                        const w     = Math.max(0, Number(rawWeights[k]) || 0);
+
+                        if (w > 0 && !elimSet.has(rPk) && !nukedMap[rPk]) {
+                            validPairs.push([rPk, w]);
+                            wTotal += w;
+                        }
+                    }
+                }
+
+                if (wTotal <= 0) continue;
+
+                for (const pair of validPairs) {
+                    const rPk       = pair[0];
+                    const share     = pair[1] / wTotal;
+                    deltaRaw[rPk]   = (deltaRaw[rPk] || 0) + eRaw * share;
+                }
+            }
+
+            for (const k in deltaRaw) {
+                const rPk   = Number(k);
+                const dRaw  = deltaRaw[k];
+                const mRow  = multIndex.get(stPk + "|" + rPk);
+
+                if (!mRow || dRaw <= 0) continue;
+
+                const denom                     = align[rPk] * gMult[rPk] * dMult[rPk];
+                const dBaseMult                 = denom > 0 ? (dRaw / denom) : 0;
+                mRow.fields.state_multiplier    = Math.max(0.00001, +(Number(mRow.fields.state_multiplier || 0) + dBaseMult).toFixed(4));
+            }
+        }
+
+        for (const ePk of elimList) {
+            if (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) takafujiState.nuked[ePk] = true;
+            for (const m of mults) if (m && m.fields && Number(m.fields.candidate) === ePk) m.fields.state_multiplier = 0;
+
+            if (Array.isArray(ct.answer_score_global_json)) {
+                for (const sg of ct.answer_score_global_json) {
+                    if (sg && sg.fields && Number(sg.fields.affected_candidate) === ePk) sg.fields.global_multiplier = 0;
+                }
+            }
+
+            if (Array.isArray(ct.answer_score_state_json)) {
+                for (const ss of ct.answer_score_state_json) {
+                    if (ss && ss.fields && Number(ss.fields.affected_candidate) === ePk) ss.fields.state_multiplier = 0;
+                }
+            }
+        }
+
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+    }
+
+    if (typeof window !== "undefined") window.takafujiTransferEliminatedVoters = takafujiTransferEliminatedVoters;
+
+    const takafujiTimelineState = {
+        baselineShares  : null,
+        lastShares      : null,
+        points          : [],
+        active          : false,
+        finalized       : false,
+        hiddenNodes     : []
+    };
+
+    function tlStripHtml(html) {
+        if (!html) return "";
+
+        return String(html)
+            .replace(/<br\s*\/?>/gi, " ")
+            .replace(/<[^>]+>/g, "")
+            .replace(/&nbsp;/gi, " ")
+            .replace(/&amp;/gi, "&")
+            .replace(/&lt;/gi, "<")
+            .replace(/&gt;/gi, ">")
+            .replace(/&quot;/gi, '"')
+            .replace(/&#39;/gi, "'")
+            .replace(/\s+/g, " ")
+            .trim();
+    }
+
+    function tlEscapeHtml(str) {return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function tlNormalizeShares(rawMap) {
+        const out = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+        let total = 0;
+
+        for (const pk of [1001, 1002, 1003, 1004, 1005]) {
+            const v =   Math.max(0, Number(rawMap && rawMap[pk]) || 0);
+            out[pk] =   v;
+            total   +=  v;
+        }
+
+        if (total > 0) for (const pk of [1001, 1002, 1003, 1004, 1005]) out[pk] = (out[pk] / total) * 100;
+        return out;
+    }
+
+    function tlCaptureCurrentShares(useFinalOverall) {
+        const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        if (!ct) return {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+
+        if (useFinalOverall && Array.isArray(ct.final_overall_results) && ct.final_overall_results.length) {
+            const raw   = {};
+            let sumV    = 0;
+
+            for (const r of ct.final_overall_results) {
+                const pk    =   Number(r.candidate);
+                const v     =   Math.max(0, Number(r.popular_votes) || 0);
+                raw[pk]     =   (raw[pk] || 0) + v;
+                sumV        +=  v;
+            }
+
+            if (sumV > 0) return tlNormalizeShares(raw);
+        }
+
+        const prevFinal = ct.final_overall_results;
+        const prevState = ct.final_state_results;
+
+        if (!useFinalOverall) {
+            ct.final_overall_results    = null;
+            ct.final_state_results      = null;
+        }
+
+        let entries = [];
+        try {if (typeof computeExactTctEntries === "function") entries = computeExactTctEntries(null)} catch (e) {}
+
+        if (!useFinalOverall) {
+            ct.final_overall_results    = prevFinal;
+            ct.final_state_results      = prevState;
+        }
+
+        const raw = {};
+        for (const e of entries) raw[Number(e.pk)] = Number(e.pct) || 0;
+
+        return tlNormalizeShares(raw);
+    }
+
+    function tlEnsureBaseline() {
+        if (takafujiTimelineState.baselineShares) return takafujiTimelineState.baselineShares;
+
+        const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp        : null;
+        const prevPa    = ct && Array.isArray(ct.player_answers)    ? ct.player_answers.slice() : null;
+
+        if (ct && prevPa && prevPa.length > 0 && takafujiTimelineState.points.length === 0) {
+            ct.player_answers = [];
+            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+        }
+
+        const shares = tlCaptureCurrentShares(false);
+
+        if (ct && prevPa && prevPa.length > 0 && takafujiTimelineState.points.length === 0) {
+            ct.player_answers = prevPa;
+            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+        }
+
+        takafujiTimelineState.baselineShares    = shares;
+        takafujiTimelineState.lastShares        = shares;
+
+        return shares;
+    }
+
+    function takafujiRecordTimelineStep(info) {
+        if (!info) return;
+
+        const beforeShares = takafujiTimelineState.lastShares ? Object.assign({}, takafujiTimelineState.lastShares) : Object.assign({}, tlEnsureBaseline());
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+
+        const afterShares = tlCaptureCurrentShares(false);
+
+        takafujiTimelineState.points.push({
+            kind            : "question",
+            qNum            : Number(info.qNum) || (takafujiTimelineState.points.length + 1),
+            qid             : info.qid || "",
+            label           : String(Number(info.qNum) || (takafujiTimelineState.points.length + 1)),
+            questionText    : tlStripHtml(info.questionText || ""),
+            answerText      : tlStripHtml(info.answerText   || ""),
+            before          : beforeShares,
+            after           : afterShares
+        });
+
+        takafujiTimelineState.lastShares = afterShares;
+    }
+
+    function takafujiRecordTimelineTransfer(info) {
+        const beforeShares = (info && info.beforeShares)
+            ? tlNormalizeShares(info.beforeShares)
+            : (takafujiTimelineState.lastShares ? Object.assign({}, takafujiTimelineState.lastShares) : Object.assign({}, tlEnsureBaseline()));
+
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+        const afterShares = tlCaptureCurrentShares(false);
+
+        takafujiTimelineState.points.push({
+            kind            : "transfer",
+            qNum            : null,
+            qid             : "PRIMARY_TRANSFER",
+            label           : "Primary",
+            questionText    : "Primary",
+            answerText      : "",
+            before          : beforeShares,
+            after           : afterShares
+        });
+
+        takafujiTimelineState.lastShares = afterShares;
+    }
+
+    function takafujiFinalizeTimeline(overallResults) {
+        if (takafujiTimelineState.finalized) return;
+
+        const raw   = {};
+        let sumV    = 0;
+
+        if (Array.isArray(overallResults) && overallResults.length) {
+            for (const r of overallResults) {
+                const pk    =   Number(r.candidate);
+                const v     =   Math.max(0, Number(r.popular_votes) || 0);
+                raw[pk]     =   (raw[pk] || 0) + v;
+                sumV        +=  v;
+            }
+        }
+
+        if (sumV > 0 && takafujiTimelineState.points.length > 0) {
+            const finalShares = tlNormalizeShares(raw);
+
+            takafujiTimelineState.points[takafujiTimelineState.points.length - 1].after = finalShares;
+            takafujiTimelineState.lastShares = finalShares;
+        }
+
+        takafujiTimelineState.finalized = true;
+    }
+
+    function tlGetCandidateMeta() {
+        const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        const candJson  = (ct && Array.isArray(ct.candidate_json)) ? ct.candidate_json : [];
+        const map       = {};
+
+        for (const c of candJson) {
+            if (!c || !c.fields || c.fields.running_mate) continue;
+            const pk = Number(c.pk);
+
+            map[pk] = {
+                pk          : pk,
+                name        : (c.fields.last_name   || "").trim() || ("Candidate " + pk),
+                fullName    : ((c.fields.first_name || "") + " " + (c.fields.last_name || "")).trim() || ("Candidate " + pk),
+                color       : c.fields.color_hex    || "#888888"
+            };
+        }
+
+        return map;
+    }
+
+    function tlBuildTooltipHtml(pt, candMeta) {
+        if (!pt) return "";
+
+        let headerHtml = "";
+
+        if      (pt.kind === "start")       headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Opening</span></div>';
+        else if (pt.kind === "transfer")    headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Primary</span></div>';
+        else headerHtml =
+            '<div class="tk-tl-tt-head">' +
+                '<div class="tk-tl-tt-q"><span class="tk-tl-tt-qnum">Q' + pt.qNum + ':</span> ' + tlEscapeHtml(pt.questionText) + '</div>' +
+                (pt.answerText ? '<div class="tk-tl-tt-ans">' + tlEscapeHtml(pt.answerText) + '</div>' : '') +
+            '</div>';
+
+        const activePks = [1001, 1002, 1003, 1004, 1005].filter(function (pk) {return ((pt.before && pt.before[pk]) || 0) > 0.005 || ((pt.after && pt.after[pk]) || 0) > 0.005});
+
+        const beforeRankOrder = activePks.slice().sort(function (a, b) {
+            const diff = ((pt.before && pt.before[b]) || 0) - ((pt.before && pt.before[a]) || 0);
+            if (Math.abs(diff) > 1e-6) return diff;
+
+            return a - b;
+        });
+
+        const afterRankOrder = activePks.slice().sort(function (a, b) {
+            const diff = ((pt.after && pt.after[b]) || 0) - ((pt.after && pt.after[a]) || 0);
+            if (Math.abs(diff) > 1e-6) return diff;
+
+            return a - b;
+        });
+
+        const rankBefore = {};
+        const rankAfter  = {};
+
+        beforeRankOrder .forEach(function (pk, idx) {rankBefore [pk] = idx + 1});
+        afterRankOrder  .forEach(function (pk, idx) {rankAfter  [pk] = idx + 1});
+
+        const rowsHtml = afterRankOrder.map(function (pk) {
+            const meta      = candMeta[pk] || {name: String(pk), color: "#888888"};
+            const bVal      = (pt.before && pt.before   [pk]) || 0;
+            const aVal      = (pt.after  && pt.after    [pk]) || 0;
+            const rDelta    = rankBefore[pk] - rankAfter[pk];
+
+            let rankBadge = "";
+
+            if      (rDelta > 0) rankBadge = ' <span class="tk-tl-tt-rank is-up">▲ '    + rDelta            + '</span>';
+            else if (rDelta < 0) rankBadge = ' <span class="tk-tl-tt-rank is-down">▼ '  + Math.abs(rDelta)  + '</span>';
+
+            if (pt.kind === "start") return (
+                '<div class="tk-tl-tt-row is-start">' +
+                    '<span class="tk-tl-tt-swatch" style="background:' + meta.color + '"></span>' +
+                    '<span class="tk-tl-tt-name-wrap"><span class="tk-tl-tt-name">' + tlEscapeHtml(meta.name) + '</span></span>' +
+                    '<span class="tk-tl-tt-val">' + aVal.toFixed(2) + '%</span>' +
+                '</div>'
+            );
+
+            return (
+                '<div class="tk-tl-tt-row">' +
+                    '<span class="tk-tl-tt-swatch" style="background:' + meta.color + '"></span>' +
+                    '<span class="tk-tl-tt-name-wrap"><span class="tk-tl-tt-name">' + tlEscapeHtml(meta.name) + '</span>' + rankBadge + '</span>' +
+                    '<span class="tk-tl-tt-nums">' +
+                        '<span class="tk-tl-tt-before">' + bVal.toFixed(2) + '%</span>' +
+                        '<span class="tk-tl-tt-arrow">▶</span>' +
+                        '<span class="tk-tl-tt-after">' + aVal.toFixed(2) + '%</span>' +
+                    '</span>' +
+                '</div>'
+            );
+        }).join("");
+
+        return headerHtml + '<div class="tk-tl-tt-rows">' + rowsHtml + '</div>';
+    }
+
+    function tlEnsureTooltipEl() {
+        let tip = document.getElementById("takafuji_tl_tooltip");
+
+        if (!tip && document.body) {
+            tip     = document.createElement("div");
+            tip.id  = "takafuji_tl_tooltip";
+
+            document.body.appendChild(tip);
+        }
+
+        return tip;
+    }
+
+    function tlHideTooltip() {
+        const tip = document.getElementById("takafuji_tl_tooltip");
+        if (tip) tip.classList.remove("is-visible");
+    }
+
+    function tlPositionTooltip(tip, clientX, clientY) {
+        if (!tip) return;
+
+        const pad   = 12;
+        const vw    = window.innerWidth || 1024;
+        const vh    = window.innerHeight || 768;
+
+        tip.style.left  = "0px";
+        tip.style.top   = "0px";
+
+        tip.classList.add("is-visible");
+
+        const rect  = tip.getBoundingClientRect();
+        let x       = clientX + 16;
+        let y       = clientY - rect.height / 2;
+
+        if (x + rect.width + pad > vw)  x = clientX - rect.width - 16;
+        if (x < pad)                    x = pad;
+        if (y + rect.height + pad > vh) y = vh - rect.height - pad;
+        if (y < pad)                    y = pad;
+
+        tip.style.left  = Math.round(x) + "px";
+        tip.style.top   = Math.round(y) + "px";
+    }
+
+    function renderTakafujiTimelinePanel(panel) {
+        if (!panel) return;
+
+        const candMeta      = tlGetCandidateMeta();
+        const rawPts        = takafujiTimelineState.points;
+        const baseShares    = takafujiTimelineState.baselineShares || (rawPts[0] && rawPts[0].before) || tlCaptureCurrentShares(true);
+
+        const seriesPts = [{
+            kind            : "start",
+            label           : "Opening",
+            questionText    : "Opening",
+            answerText      : "",
+            before          : baseShares,
+            after           : baseShares
+        }].concat(rawPts);
+
+        const allPks        = [1001, 1002, 1003, 1004, 1005];
+        const presentCands  = allPks.filter(function (pk) {return seriesPts.some(function (pt) {return ((pt.after && pt.after[pk]) || 0) > 0.005})});
+        const lastPt        = seriesPts[seriesPts.length - 1];
+        const finalCands    = presentCands.filter(function (pk) {return ((lastPt.after && lastPt.after[pk]) || 0) > 0.005});
+        const isMobile      = typeof window !== "undefined" && window.innerWidth <= 768;
+        const yAxisW        = 50;
+        const padL          = 8;
+        const padR          = 16;
+        const padT          = 24;
+        const padB          = 26;
+        const n             = seriesPts.length;
+        const availW        = Math.max(240, (panel.clientWidth || 720) - (isMobile ? 34 : 66) - yAxisW);
+        const plotSvgW      = isMobile ? Math.max(availW, Math.round((n - 1) * 34 + padL + padR)) : Math.max(540, availW);
+        const plotW         = plotSvgW - padL - padR;
+
+        function xFor(i) {return n <= 1 ? (padL + plotW / 2) : (padL + (i / (n - 1)) * plotW)}
+        let peak = 0;
+
+        seriesPts.forEach(function (pt) {presentCands.forEach(function (pk) {
+            const v = (pt.after && pt.after[pk]) || 0;
+            if (v > peak) peak = v;
+        })});
+
+        const yMax      = Math.min(100, Math.max(10, Math.ceil(peak / 10) * 10));
+        const pxPerTen  = isMobile ? 34 : 38;
+        const plotH     = (yMax / 10) * pxPerTen;
+        const H         = padT + plotH + padB;
+        const yTicks    = [];
+
+        for (let v = 0; v <= yMax; v += 10) yTicks.push(v);
+        function yFor(pct) {return padT + plotH * (1 - Math.max(0, Math.min(yMax, pct)) / yMax)}
+
+        const yAxisParts    = [];
+        const plotParts     = [];
+
+        yTicks.forEach(function (val) {
+            const y         = yFor(val);
+            const isCheck   = val === 10 || val === 50;
+            const lblText   = (isCheck ? "▶ " : "") + val + "%";
+
+            yAxisParts  .push('<text x="'   + (yAxisW - 7)  + '" y="'   + (y + 3.5) .toFixed(1) + '" text-anchor="end" class="tk-tl-axis-lbl">' + lblText + '</text>');
+            plotParts   .push('<line x1="'  + padL          + '" y1="'  + y         .toFixed(1) + '" x2="' + (plotSvgW - padR) + '" y2="' + y.toFixed(1) + '" class="tk-tl-grid"/>');
+        });
+
+        seriesPts.forEach(function (pt, i) {
+            if (pt.kind !== "transfer") return;
+            const x = xFor(i);
+
+            plotParts.push(
+                '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
+                '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">Primary</text>'
+            );
+        });
+
+        const pointCoordsByCand = {};
+
+        presentCands.forEach(function (pk) {
+            const meta      = candMeta[pk] || {color: "#888888"};
+            const dots      = [];
+            const segments  = [];
+            let curSeg      = [];
+
+            for (let i = 0; i < n; i++) {
+                const pt    = seriesPts[i];
+                const x     = xFor(i);
+                const val   = (pt.after && pt.after[pk]) || 0;
+                const y     = yFor(val);
+
+                dots.push({x: x, y: y, val: val});
+
+                if (val > 0.005) curSeg.push(x.toFixed(1) + "," + y.toFixed(1));
+                else {
+                    if (((pt.before && pt.before[pk]) || 0) > 0.005 && curSeg.length) curSeg.push(x.toFixed(1) + "," + yFor(pt.before[pk]).toFixed(1));
+
+                    if (curSeg.length) {
+                        segments.push(curSeg);
+                        curSeg = [];
+                    }
+                }
+            }
+
+            if (curSeg.length) segments.push(curSeg);
+            pointCoordsByCand[pk] = dots;
+
+            segments.forEach(function (seg) {
+                if      (seg.length >=  2) plotParts.push('<polyline fill="none" stroke="' + meta.color + '" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="' + seg.join(" ") + '"/>');
+                else if (seg.length === 1) {
+                    const xy = seg[0].split(",");
+                    plotParts.push('<circle cx="' + xy[0] + '" cy="' + xy[1] + '" r="2.5" fill="' + meta.color + '"/>');
+                }
+            });
+        });
+
+        let lastQIdx = -1;
+        let lastQNum = 0;
+
+        for (let i = n - 1; i >= 0; i--) if (seriesPts[i].kind === "question") {
+            lastQIdx = i;
+            lastQNum = seriesPts[i].qNum;
+
+            break;
+        }
+
+        const omitFiveBeforeLast = lastQNum > 0 ? Math.floor((lastQNum - 1) / 5) * 5 : 0;
+
+        for (let i = 1; i < n; i++) {
+            const pt = seriesPts[i];
+            if (pt.kind !== "question") continue;
+
+            const isLast = i === lastQIdx;
+            const isFive = pt.qNum % 5 === 0;
+
+            if (!isLast && (!isFive || (lastQNum % 5 !== 0 && pt.qNum === omitFiveBeforeLast))) continue;
+
+            const x = xFor(i);
+            plotParts.push('<text x="' + x.toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle" class="tk-tl-axis-lbl">' + pt.qNum + '</text>');
+        }
+
+        plotParts.push('<line id="tk_tl_crosshair" x1="0" y1="' + padT + '" x2="0" y2="' + (H - padB) + '" class="tk-tl-crosshair" style="display:none"/>');
+
+        presentCands.forEach(function (pk) {
+            const meta = candMeta[pk] || {color: "#888888"};
+            plotParts.push('<circle class="tk-tl-dot" data-cand-pk="' + pk + '" cx="0" cy="0" r="4.5" fill="' + meta.color + '" stroke="#ffffff" stroke-width="1.6" style="display:none"/>');
+        });
+
+        plotParts.push('<rect id="tk_tl_hitarea" x="' + padL + '" y="' + padT + '" width="' + plotW + '" height="' + plotH + '" fill="transparent" style="cursor:crosshair"/>');
+        const legendOrder = finalCands.slice().sort(function (a, b) {return (((lastPt.after && lastPt.after[b]) || 0) - ((lastPt.after && lastPt.after[a]) || 0)) || (a - b)});
+
+        const legendItemsHtml = legendOrder.map(function (pk) {
+            const meta  = candMeta[pk] || {name: String(pk), color: "#888888"};
+            const final = (lastPt.after && lastPt.after[pk]) || 0;
+
+            return (
+                '<span class="tk-tl-leg-item">' +
+                    '<span class="tk-tl-leg-swatch" style="background:' + meta.color + '"></span>' +
+                    '<span class="tk-tl-leg-name">' + tlEscapeHtml(meta.name) + '</span>' +
+                    '<span class="tk-tl-leg-val">' + final.toFixed(2) + '%</span>' +
+                '</span>'
+            );
+        }).join("");
+
+        panel.innerHTML =
+            '<div class="tk-tl-card">' +
+                '<div class="tk-tl-legend">' +
+                    '<div class="tk-tl-legend-track">' +
+                        '<div class="tk-tl-legend-group">' + legendItemsHtml + '</div>' +
+                        '<div class="tk-tl-legend-group tk-tl-legend-dup" aria-hidden="true">' + legendItemsHtml + '</div>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="tk-tl-chart-wrap">' +
+                    '<svg class="tk-tl-yaxis-svg" width="' + yAxisW + '" height="' + H + '" viewBox="0 0 ' + yAxisW + ' ' + H + '">' +
+                        yAxisParts.join("") +
+                    '</svg>' +
+                    '<div class="tk-tl-plot-scroll">' +
+                        '<svg class="tk-tl-plot-svg" width="' + plotSvgW + '" height="' + H + '" viewBox="0 0 ' + plotSvgW + ' ' + H + '">' +
+                            plotParts.join("") +
+                        '</svg>' +
+                    '</div>' +
+                '</div>' +
+            '</div>';
+
+        const svgEl     = panel.querySelector("svg.tk-tl-plot-svg");
+        const hitEl     = panel.querySelector("#tk_tl_hitarea");
+        const crossEl   = panel.querySelector("#tk_tl_crosshair");
+
+        if (!svgEl || !hitEl || !crossEl) return;
+
+        function updateHoverAtClientPos(clientX, clientY) {
+            const rect = svgEl.getBoundingClientRect();
+            if (!rect || rect.width <= 0) return;
+
+            const svgX  = ((clientX - rect.left) / rect.width) * plotSvgW;
+            const frac  = Math.max(0, Math.min(1, (svgX - padL) / plotW));
+            const idx   = n <= 1 ? 0 : Math.round(frac * (n - 1));
+            const pt    = seriesPts[idx];
+            const cx    = xFor(idx);
+
+            crossEl.setAttribute("x1", cx.toFixed(1));
+            crossEl.setAttribute("x2", cx.toFixed(1));
+
+            crossEl.style.display = "";
+
+            panel.querySelectorAll(".tk-tl-dot").forEach(function (dot) {
+                const pk    = Number(dot.getAttribute("data-cand-pk"));
+                const arr   = pointCoordsByCand[pk];
+                const coord = arr && arr[idx];
+
+                if (coord && coord.val > 0.005) {
+                    dot.setAttribute("cx", coord.x.toFixed(1));
+                    dot.setAttribute("cy", coord.y.toFixed(1));
+
+                    dot.style.display = "";
+                } else dot.style.display = "none";
+            });
+
+            const tip = tlEnsureTooltipEl();
+
+            if (tip) {
+                tip.innerHTML = tlBuildTooltipHtml(pt, candMeta);
+                tlPositionTooltip(tip, clientX, clientY);
+            }
+        }
+
+        function clearHover() {
+            crossEl.style.display = "none";
+            panel.querySelectorAll(".tk-tl-dot").forEach(function (dot) {dot.style.display = "none"});
+            tlHideTooltip();
+        }
+
+        hitEl.addEventListener("mousemove",     function (ev) {updateHoverAtClientPos(ev.clientX, ev.clientY)});
+        hitEl.addEventListener("mouseleave",    clearHover);
+        hitEl.addEventListener("click",         function (ev) {updateHoverAtClientPos(ev.clientX, ev.clientY)});
+
+        const scrollEl = panel.querySelector(".tk-tl-plot-scroll");
+        if (scrollEl) scrollEl.addEventListener("scroll", clearHover, {passive: true});
+    }
+
+    let takafujiTlResizeTimer = null;
+
+    if (typeof window !== "undefined" && !window._takafujiTlResizeBound) {
+        window._takafujiTlResizeBound = true;
+
+        window.addEventListener("resize", function () {
+            if (!takafujiTimelineState.active) return;
+            clearTimeout(takafujiTlResizeTimer);
+
+            takafujiTlResizeTimer = setTimeout(function () {
+                const panel = document.getElementById("takafuji_timeline_panel");
+                if (panel && takafujiTimelineState.active) renderTakafujiTimelinePanel(panel);
+            }, 120);
+        });
+    }
+
+    function showTakafujiTimelineView(navParent) {
+        const gw = document.getElementById("game_window");
+        if (!gw || !navParent) return;
+
+        takafujiTimelineState.active        = true;
+        const navAnchor                     = navParent.parentElement === gw ? navParent : (navParent.closest("#game_window > *") || navParent);
+        takafujiTimelineState.hiddenNodes   = [];
+
+        Array.from(gw.children).forEach(function (ch) {
+            if (ch === navAnchor || ch.id === "takafuji_timeline_panel" || ch.classList.contains("game_header"))    return;
+            if (ch.style.display === "none")                                                                        return;
+
+            takafujiTimelineState.hiddenNodes.push({el: ch, prevDisplay: ch.style.display});
+            ch.style.display = "none";
+        });
+
+        let panel = document.getElementById("takafuji_timeline_panel");
+
+        if (!panel) {
+            panel       = document.createElement("div");
+            panel.id    = "takafuji_timeline_panel";
+
+            gw.insertBefore(panel, navAnchor);
+        }
+
+        panel.style.display = "";
+        renderTakafujiTimelinePanel(panel);
+    }
+
+    function hideTakafujiTimelineView() {
+        takafujiTimelineState.active = false;
+        tlHideTooltip();
+
+        const panel = document.getElementById("takafuji_timeline_panel");
+        if (panel) panel.remove();
+
+        (takafujiTimelineState.hiddenNodes || []).forEach(function (item) {if (item && item.el && item.el.isConnected) item.el.style.display = item.prevDisplay || ""});
+        takafujiTimelineState.hiddenNodes = [];
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiEnsureTimelineBaseline   = tlEnsureBaseline;
+        window.takafujiRecordTimelineStep       = takafujiRecordTimelineStep;
+        window.takafujiRecordTimelineTransfer   = takafujiRecordTimelineTransfer;
+        window.takafujiFinalizeTimeline         = takafujiFinalizeTimeline;
+        window.takafujiShowTimelineView         = showTakafujiTimelineView;
+        window.takafujiHideTimelineView         = hideTakafujiTimelineView;
+        window.takafujiIsTimelineActive         = function () {return Boolean(takafujiTimelineState.active)};
+        window.takafujiGetTimelineState         = function () {return takafujiTimelineState};
     }
 
     let takafujiTweetSavedPos       = null;
@@ -24120,7 +25191,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     mapBtn.style.display = "none";
                     brkBtn.style.display = "none";
 
-                    const activeVal = resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"));
+                    const tlActive  = typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive();
+                    const activeVal = tlActive ? "timeline" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results")));
                     let sel         = parent.querySelector("#takafuji_end_view_select");
 
                     if (!sel) {
@@ -24131,7 +25203,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         [
                             {val: "results",    label: "Results"},
                             {val: "map",        label: "Map"},
-                            {val: "breakdown",  label: "Breakdown"}
+                            {val: "breakdown",  label: "Breakdown"},
+                            {val: "timeline",   label: "Timeline"}
                         ].forEach(function (opt) {
                             const o         = document.createElement("option");
                             o.value         = opt.val;
@@ -24142,6 +25215,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                         sel.addEventListener("change", function () {
                             const v = sel.value;
+
+                            if (v === "timeline") {
+                                if (typeof window !== "undefined" && typeof window.takafujiShowTimelineView === "function") window.takafujiShowTimelineView(parent);
+                                return;
+                            }
+
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
 
                             if      (v === "results"    && !resBtn.disabled) resBtn.click();
                             else if (v === "map"        && !mapBtn.disabled) mapBtn.click();
@@ -24158,6 +25238,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 }
             }
         });
+
+        if (!root.querySelector("#takafuji_end_view_select") && typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive()) {
+            if (typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+        }
 
         root.querySelectorAll("h1, h2, h3, h4, p, div, span, u, strong").forEach(function (el) {
             if (el.children.length > 0 && (el.tagName === "DIV" || el.tagName === "P") && !/^Difficulty\s+Multiplier/i.test((el.textContent || "").trim())) return;
@@ -27794,12 +28878,8 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q17")                               return null;
 
     function disqualifyAyameInRunoff() {
-        if (takafujiState.ayamePassed && !takafujiState.nuked[1004]) {
-            zeroCandidate   (1004);
-            adjustGlobal    (1001, 0.025);
-
-            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
-        } else zeroCandidate(1004);
+        if (takafujiState.ayamePassed && !takafujiState.nuked[1004])    transferYuukiEliminated([1004]);
+        else                                                            zeroCandidate(1004);
     }
 
     function rollRouteCAyameDisqualification() {
@@ -28210,6 +29290,19 @@ function computePrimaryVoteTotals() {
     return {votesByCand, totalVotes, shareByCand};
 }
 
+function transferYuukiEliminated(elimPks) {
+    const R = takafujiState.Route;
+    const F = takafujiState.flags || {};
+
+    const hasMouri          = R === "A" || R === "B" || (R === "D" && !F["mouriRejected"]);
+    const indSplit          = R === "A" ? {1001: 0.44, 1003: 0.28, 1002: 0.12, 1004: 0.16} : (R === "C" ? {1001: 0.54, 1003: 0.20, 1002: 0.08, 1004: 0.18} : {1001: 0.48, 1003: 0.22, 1002: 0.10, 1004: 0.20});
+    const ayameSplit        = R === "A" ? {1001: 0.55, 1002: 0.30, 1003: 0.15} : (R === "E" ? {1001: 0.25, 1002: 0.45, 1003: 0.30} : (hasMouri ? {1001: 0.45, 1002: 0.35, 1003: 0.20} : {1001: 0.34, 1002: 0.44, 1003: 0.22}));
+    const precinctOverrides = {SC: {1004: hasMouri ? {1001: 0.65, 1002: 0.25, 1003: 0.10} : {1001: 0.25, 1002: 0.55, 1003: 0.20}}};
+
+    if (typeof window !== "undefined" && typeof window.takafujiTransferEliminatedVoters === "function") window.takafujiTransferEliminatedVoters(elimPks, {1005: indSplit, 1004: ayameSplit}, precinctOverrides);
+    else                                                                                                for (const pk of elimPks) zeroCandidate(pk);
+}
+
 function finalizeTakafujiPrimary() {
     if (!takafujiState.primaryActive || takafujiState.primaryResolved) return;
 
@@ -28272,11 +29365,20 @@ function finalizeTakafujiPrimary() {
 
     if (typeof window !== "undefined") window.primary_breaks = null;
 
-    zeroCandidate(1005);
-    if (!takafujiState.ayamePassed) zeroCandidate(1004);
+    const elimPks = takafujiState.ayamePassed ? [1005] : [1004, 1005];
+    transferYuukiEliminated(elimPks);
 
-    adjustGlobal(1001, takafujiState.ayamePassed ? 0.055 : 0.08);
-    if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+    if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineTransfer === "function") {
+        const transferDetail = takafujiState.ayamePassed
+            ? "Other Independents eliminated; voters transfer to the 4-way Runoff field"
+            : "Ayame and Other Independents eliminated; voters transfer to the 3-way Runoff field";
+
+        window.takafujiRecordTimelineTransfer({
+            label           : "Primary → Runoff",
+            detail          : transferDetail,
+            beforeShares    : shareByCand
+        });
+    }
 
     const nextQid = R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
@@ -28392,7 +29494,16 @@ cyoAdventure = function (a) {
         });
     } else if (fbRow) campaignTrail_temp.answer_feedback_json = campaignTrail_temp.answer_feedback_json.filter(f => Number(f.fields.answer) !== ansPk);
 
+    const curQObj   = campaignTrail_temp.questions_json && campaignTrail_temp.questions_json[takafujiState.slot];
+    const qPrompt   = (curQObj && curQObj.fields && curQObj.fields.description) || q.prompt || "";
+    const aText     = (ansObj && ansObj.fields && ansObj.fields.description) || "";
+    const qDispNum  = takafujiState.slot + 1;
+
     if (takafujiState.currentQid === "Q17") {
+        if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {
+            window.takafujiRecordTimelineStep({qNum: qDispNum, qid: takafujiState.currentQid, questionText: qPrompt, answerText: aText});
+        }
+
         const q17Slot               = takafujiState.slot;
         takafujiState.primaryActive = true;
 
@@ -28407,6 +29518,11 @@ cyoAdventure = function (a) {
     }
 
     const nextQid       =   nextYuukiQuestionId(takafujiState.currentQid, choiceIdx);
+
+    if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {
+        window.takafujiRecordTimelineStep({qNum: qDispNum, qid: takafujiState.currentQid, questionText: qPrompt, answerText: aText});
+    }
+
     takafujiState.slot  +=  1;
 
     if (takafujiState.forcedEnding || !nextQid) {
@@ -28538,6 +29654,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
 
 endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.takafujiLastOverallResults = aa;
+    if (typeof window !== "undefined" && typeof window.takafujiFinalizeTimeline === "function") window.takafujiFinalizeTimeline(aa);
 
     const code      = resolveYuukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XY"];
@@ -28573,6 +29690,7 @@ if (typeof window !== "undefined") {
     unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
     if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatYuukiEndingHtml   (code, campaignTrail_temp   .final_overall_results || []);
+    if (typeof window.takafujiFinalizeTimeline === "function")  window.takafujiFinalizeTimeline         (campaignTrail_temp         .final_overall_results || []);
     if (typeof window.takafujiApplyWinnerTheme === "function")  window.takafujiApplyWinnerTheme         (campaignTrail_temp         .final_overall_results || []);
 
     frd.dataset.takafujiEndingDone = "1";

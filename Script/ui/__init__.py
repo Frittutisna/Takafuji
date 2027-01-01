@@ -9,6 +9,7 @@ _CSS_FILES = [
     "layout.css",
     "broadcast.css",
     "results.css",
+    "timeline.css",
     "music_player.css",
     "responsive.css",
 ]
@@ -17,6 +18,8 @@ _JS_FILES = [
     "tooltips.js",
     "map_renderer.js",
     "support_panels.js",
+    "voter_transfers.js",
+    "polling_timeline.js",
     "social_media.js",
     "ui_polish.js",
     "election_night.js",
