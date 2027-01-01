@@ -1,8 +1,5 @@
 Copy: (b => { if (b) b.style.display = ""; else document.querySelector(".footer")?.insertAdjacentHTML("afterbegin", '<button id="copyLinkButton">Copy Mod Link</button>'); })(document.getElementById("copyLinkButton"))
 
-Phase 1B:
-1. Primary-runoff swings
-
 Phase 1C:
 1. Witty quotes
 2. Background: Academy Primer, About and Credits
