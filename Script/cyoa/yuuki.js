@@ -1571,6 +1571,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
+    if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
     unlockYuukiEndingAchievements(code, aa);
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png";
@@ -1592,7 +1593,9 @@ if (typeof window !== "undefined") {
     const code  = resolveYuukiEndingCode(campaignTrail_temp.final_overall_results || []);
     const end   = takafujiEndings[code] || takafujiEndings["XY"];
 
-    if (!end) return;
+    if (!end)                                                                               return;
+    if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
+
     unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
     if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatYuukiEndingHtml   (code, campaignTrail_temp   .final_overall_results || []);

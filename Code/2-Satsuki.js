@@ -13632,6 +13632,10 @@ const TAKAFUJI_ELECTION_MUSIC_URL = "https://raw.githubusercontent.com/Frittutis
 
 const TAKAFUJI_ENDING_MUSIC_URL = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/22.mp3";
 
+const TAKAFUJI_CHIME_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Effect/Chime.mp3";
+
+const TAKAFUJI_STINGER_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Effect/Stinger.mp3";
+
 (function initTakafujiUI() {
     let takafujiActiveThemeKey = null;
 
@@ -19170,7 +19174,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             });
 
             const step              = 5;
-            const tickMs            = 2000;
+            const speedMode         = (typeof window.takafujiGetSettings === "function" && window.takafujiGetSettings().electionSpeed) || "normal";
+            const tickMs            = speedMode === "fast" ? 1000 : (speedMode === "slow" ? 3000 : 2000);
             let outcomeShown        = false;
             ct._takafujiClockMins   = 0;
 
@@ -19203,6 +19208,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         if (shouldShowOutcome && typeof window.showOutcomePopup === "function") {
                             outcomeShown    = true;
                             const msg       = buildTakafujiOutcomeMessage(ct, !isGeneral, callState);
+
+                            const playCallStinger = isGeneral ? Boolean(callState.winnerCalled) : Boolean(callState.primaryOutcome && (
+                                callState.primaryOutcome.type === "pass"            ||
+                                callState.primaryOutcome.type === "win_majority"    ||
+                                callState.primaryOutcome.type === "lose_majority"
+                            ));
+
+                            if (playCallStinger && typeof window.takafujiPlayStinger === "function") window.takafujiPlayStinger();
 
                             window.showOutcomePopup(ct.election_id, overallRes, msg);
 
@@ -19675,6 +19688,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const STORAGE_KEY       = "takafuji_music_state_v2";
         const ELECTION_BG_URL   = (typeof TAKAFUJI_ELECTION_MUSIC_URL   !== "undefined" && TAKAFUJI_ELECTION_MUSIC_URL) ? TAKAFUJI_ELECTION_MUSIC_URL   : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/21.mp3";
         const ENDING_BG_URL     = (typeof TAKAFUJI_ENDING_MUSIC_URL     !== "undefined" && TAKAFUJI_ENDING_MUSIC_URL)   ? TAKAFUJI_ENDING_MUSIC_URL     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/22.mp3";
+        const CHIME_URL         = (typeof TAKAFUJI_CHIME_SFX_URL        !== "undefined" && TAKAFUJI_CHIME_SFX_URL)      ? TAKAFUJI_CHIME_SFX_URL        : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Effect/Chime.mp3";
         const MUSIC_BASE_DIR    = ENDING_BG_URL.replace(/\/[^/]+$/, "");
 
         const SVG = {
@@ -19744,7 +19758,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let isShuffle           = Boolean(saved.shuffle);
         let repeatMode          = ["all", "one", "none"].includes(saved.repeatMode) ? saved.repeatMode : "all";
         let volume              = (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 1) ? saved.volume : 0.1;
-        let isMuted             = Boolean(saved.muted);
+        const initSettings      = (typeof window.takafujiGetSettings === "function") ? window.takafujiGetSettings() : null;
+        let isMuted             = (initSettings && typeof initSettings.music === "boolean") ? !initSettings.music : Boolean(saved.muted);
         let lastNonZeroVol      = volume > 0 ? volume : 0.1;
         let likedIds            = new Set(Array.isArray(saved.favorites) ? saved.favorites : []);
         let order               = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
@@ -19767,12 +19782,19 @@ table.takafuji-styled-table .takafuji-table-swatch {
         bgAudio.loop            = true;
         const preloadAudio      = new Audio();
         preloadAudio.preload    = "auto";
+        const chimeAudio        = new Audio();
+        chimeAudio.preload      = "auto";
         const blobCache         = new Map();
         const inFlightDownloads = new Map();
         let isDestroyed         = false;
         let loadSeq             = 0;
         let isLoadingTrack      = false;
         let pendingAutoPlay     = false;
+        let pendingEaseIn       = false;
+        let chimeIntroActive    = false;
+        let chimeHandedOff      = false;
+        let mainFadeFactor      = 1;
+        let fadeRafId           = 0;
         let downloadPct         = 0;
         let bgLoadSeq           = 0;
         let activeBgTargetUrl   = "";
@@ -19881,7 +19903,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         function applyVolume() {
             const effVol                = isMuted ? 0 : volume;
             const pct                   = Math.round(effVol * 100);
-            mainAudio.volume            = effVol;
+            mainAudio.volume            = Math.max(0, Math.min(1, effVol * mainFadeFactor));
             mainAudio.muted             = isMuted;
             bgAudio.volume              = effVol;
             bgAudio.muted               = isMuted;
@@ -19893,6 +19915,66 @@ table.takafuji-styled-table .takafuji-table-swatch {
             muteBtn.title               = (isMuted || effVol === 0) ? "Unmute" : "Mute";
 
             muteBtn.setAttribute("aria-label", muteBtn.title);
+        }
+
+        function stopMainFade() {
+            if (fadeRafId) {
+                cancelAnimationFrame(fadeRafId);
+                fadeRafId = 0;
+            }
+
+            mainFadeFactor = 1;
+        }
+
+        function easeInMainAudio(durationMs) {
+            stopMainFade();
+            if (isDestroyed || userPaused || currentMode !== "normal") return;
+
+            const dur       = durationMs || 1800;
+            mainFadeFactor  = 0;
+
+            applyVolume();
+
+            const startTs   = performance.now();
+            const p         = mainAudio.play();
+
+            if (p && typeof p.catch === "function") p.catch(function () {
+                stopMainFade    ();
+                applyVolume     ();
+                syncPlayStateUI ();
+            });
+
+            function step(now) {
+                if (isDestroyed || mainAudio.paused || currentMode !== "normal") {
+                    fadeRafId       = 0;
+                    mainFadeFactor  = 1;
+
+                    applyVolume();
+                    return;
+                }
+
+                const t         = Math.min(1, Math.max(0, (now - startTs) / dur));
+                mainFadeFactor  = t * t * (3 - 2 * t);
+
+                applyVolume();
+
+                if (t < 1)  fadeRafId = requestAnimationFrame(step);
+                else        fadeRafId = 0;
+            }
+
+            fadeRafId = requestAnimationFrame(step);
+        }
+
+        function cancelChimeIntro() {
+            if (!chimeIntroActive && !pendingEaseIn) return;
+
+            chimeIntroActive    = false;
+            chimeHandedOff      = true;
+            pendingEaseIn       = false;
+
+            stopMainFade();
+            try {chimeAudio.pause(); chimeAudio.currentTime = 0} catch (e) {}
+            applyVolume();
         }
 
         function updateProgressUI(pct, bufPct) {
@@ -20173,8 +20255,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     preloadNextTrack();
 
                     if (pendingAutoPlay && !userPaused && currentMode === "normal") {
-                        const p = mainAudio.play();
-                        if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+                        if (pendingEaseIn) {
+                            pendingEaseIn = false;
+                            easeInMainAudio(1800);
+                        } else {
+                            const p = mainAudio.play();
+                            if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+                        }
                     }
 
                     syncPlayStateUI();
@@ -20196,8 +20283,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     preloadNextTrack();
 
                     if (pendingAutoPlay && !userPaused && currentMode === "normal") {
-                        const p = mainAudio.play();
-                        if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+                        if (pendingEaseIn) {
+                            pendingEaseIn = false;
+                            easeInMainAudio(1800);
+                        } else {
+                            const p = mainAudio.play();
+                            if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+                        }
                     }
 
                     syncPlayStateUI();
@@ -20223,6 +20315,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         function togglePlay() {
             if (currentMode !== "normal") return;
+            cancelChimeIntro();
 
             if (isLoadingTrack) {
                 if (pendingAutoPlay && !userPaused) {
@@ -20249,11 +20342,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         function playNext(forcePlay) {
+            cancelChimeIntro();
+
             const shouldPlay = typeof forcePlay === "boolean" ? forcePlay : isWantingPlay();
             loadTrack(currentIndex + 1, shouldPlay);
         }
 
         function playPrev() {
+            cancelChimeIntro();
+
             if (!isLoadingTrack && mainAudio.currentTime > 3) {
                 mainAudio.currentTime   = 0;
                 curEl.textContent       = "0:00";
@@ -20266,6 +20363,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         function selectPlaylist(id, autoPlay) {
+            cancelChimeIntro();
+
             const nextPl = findPlaylist(id);
             if (!nextPl || nextPl.id === activePlaylist.id) return;
 
@@ -20332,6 +20431,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             applyVolume ();
             saveState   ({volume: volume, muted: isMuted});
+
+            if (typeof window.takafujiSetSetting === "function") window.takafujiSetSetting("music", !isMuted);
         });
 
         volSlider.addEventListener("input", function () {
@@ -20345,6 +20446,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             applyVolume ();
             saveState   ({volume: volume, muted: isMuted});
+
+            if (typeof window.takafujiSetSetting === "function") window.takafujiSetSetting("music", !isMuted);
         });
 
         seeker.addEventListener("pointerdown", function () {isSeeking = true});
@@ -20661,12 +20764,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
             loadSeq     ++;
             bgLoadSeq   ++;
 
-            stopRaf();
+            stopRaf         ();
+            stopMainFade    ();
+
             if (ro) {try {ro.disconnect()} catch (e) {} ro = null;}
 
             try {mainAudio      .pause(); mainAudio     .src = ""} catch (e) {}
             try {bgAudio        .pause(); bgAudio       .src = ""} catch (e) {}
             try {preloadAudio   .pause(); preloadAudio  .src = ""} catch (e) {}
+            try {chimeAudio     .pause(); chimeAudio    .src = ""} catch (e) {}
 
             blobCache.forEach(function (objUrl) {try {URL.revokeObjectURL(objUrl)} catch (e) {}});
 
@@ -20679,9 +20785,70 @@ table.takafuji-styled-table .takafuji-table-swatch {
         window._takafujiMusicCleanup = cleanupMusicPlayer;
         window.addEventListener("beforeunload", cleanupMusicPlayer);
 
+        function startCampaignAudio() {
+            const cfg       = (typeof window.takafujiGetSettings === "function") ? window.takafujiGetSettings() : {sfx: true, music: true};
+            const wantChime = Boolean(cfg.sfx) && currentMode === "normal";
+
+            if (!wantChime) {
+                loadTrack(currentIndex, true);
+                return;
+            }
+
+            chimeIntroActive    = true;
+            chimeHandedOff      = false;
+
+            loadTrack(currentIndex, false);
+
+            function handoffToFirstTrack() {
+                if (chimeHandedOff || isDestroyed) return;
+
+                chimeHandedOff      = true;
+                chimeIntroActive    = false;
+
+                if (userPaused || currentMode !== "normal") return;
+
+                if (isLoadingTrack) {
+                    pendingAutoPlay = true;
+                    pendingEaseIn   = true;
+
+                    syncPlayStateUI();
+                } else easeInMainAudio(1800);
+            }
+
+            chimeAudio.addEventListener("timeupdate", function () {
+                if (!chimeIntroActive || chimeHandedOff) return;
+                if (isFinite(chimeAudio.duration) && chimeAudio.duration > 1.5 && chimeAudio.currentTime >= chimeAudio.duration - 1.1) handoffToFirstTrack();
+            });
+
+            chimeAudio.addEventListener("ended", handoffToFirstTrack);
+            chimeAudio.addEventListener("error", handoffToFirstTrack);
+
+            downloadTrack(CHIME_URL, null).then(function (res) {
+                if (isDestroyed || !chimeIntroActive) return;
+
+                chimeAudio.src      = (res && !res.fallback && res.objectUrl) ? res.objectUrl : CHIME_URL;
+                chimeAudio.volume   = Math.min(1, Math.max(0.22, volume * 1.5));
+
+                chimeAudio.load();
+                const p = chimeAudio.play();
+
+                if (p && typeof p.catch === "function") p.catch(function () {
+                    const retryChime = function () {
+                        if (!chimeIntroActive || isDestroyed) return;
+
+                        const r = chimeAudio.play();
+                        if (r && typeof r.catch === "function") r.catch(handoffToFirstTrack);
+                    };
+
+                    document.addEventListener("pointerdown",    retryChime, {once: true});
+                    document.addEventListener("keydown",        retryChime, {once: true});
+                });
+            });
+        }
+
         applyVolume         ();
-        loadTrack           (currentIndex, true);
         syncMusicPlayerMode ();
+        startCampaignAudio  ();
     })();
 
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
@@ -21515,6 +21682,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
+    if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
     unlockSatsukiEndingAchievements(code, aa);
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png";
@@ -21570,6 +21738,7 @@ if (typeof window !== "undefined") {
         const end = takafujiEndings[code] || takafujiEndings["XS"];
         if (!end) return;
 
+        if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
         unlockSatsukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
         if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatSatsukiEndingHtml(code);

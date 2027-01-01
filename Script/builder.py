@@ -4,12 +4,14 @@ from .campus_map import build_usmap_shapes
 
 from .config import (
     CHARACTER_COLOR_HEX,
+    CHIME_SFX_URL,
     ELECTION_MUSIC_URL,
     ENDING_MUSIC_URL,
     IMAGE_BASE_URL,
     MUSIC_PLAYLISTS,
     SATSUKI_DEFAULT_QUESTIONS,
     SCRIPT_DIR,
+    STINGER_SFX_URL,
     TEXT_DIR,
     YUUKI_DEFAULT_QUESTIONS,
 )
@@ -36,6 +38,7 @@ from .parsers import (
     parse_social_media,
     sync_code1_achievements,
     sync_code1_credits_tooltip,
+    sync_code1_endings,
     sync_code1_text,
 )
 
@@ -113,6 +116,8 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
         f"const TAKAFUJI_MUSIC_TRACKS = {json                           .dumps(music_tracks,                                                    indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_ELECTION_MUSIC_URL = {json                     .dumps(ELECTION_MUSIC_URL,                                              indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_ENDING_MUSIC_URL = {json                       .dumps(ENDING_MUSIC_URL,                                                indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_CHIME_SFX_URL = {json                          .dumps(CHIME_SFX_URL,                                                   indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_STINGER_SFX_URL = {json                        .dumps(STINGER_SFX_URL,                                                 indent = 4, ensure_ascii = False)};", "",
         SHARED_UI_JS.strip(), "", cyoa_js.strip()
     ]
 
@@ -141,6 +146,7 @@ def main():
         sys.exit(1)
 
     sync_code1_achievements     (os.path.join(SCRIPT_DIR, "1.js"), achievements)
+    sync_code1_endings          (os.path.join(SCRIPT_DIR, "1.js"), endings)
     sync_code1_credits_tooltip  (os.path.join(SCRIPT_DIR, "1.js"), glossary)
     sync_code1_text             (os.path.join(SCRIPT_DIR, "1.js"), code1_text)
 

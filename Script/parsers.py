@@ -73,6 +73,16 @@ def sync_code1_achievements(code1_path, achievements):
     assert count == 1, "[!] Could not locate campaignTrail_temp.achievements in Code/1.js"
     with open(code1_path, "w", encoding = "utf-8") as f: f.write(new_src)
 
+def sync_code1_endings(code1_path, endings):
+    with open(code1_path, "r", encoding = "utf-8") as f: src = f.read()
+
+    catalog         = {code: {"title": data.get("title", code)} for code, data in endings.items()}
+    block           = f"const TAKAFUJI_ENDING_CATALOG = {json.dumps(catalog, indent = 4, ensure_ascii = False)};"
+    new_src, count  = re.subn(r"const TAKAFUJI_ENDING_CATALOG\s*=\s*\{[\s\S]*?\n\};", lambda _m: block, src, count = 1)
+
+    assert count == 1, "[!] Could not locate TAKAFUJI_ENDING_CATALOG in Code/1.js"
+    with open(code1_path, "w", encoding = "utf-8") as f: f.write(new_src)
+
 def sync_code1_credits_tooltip(code1_path, glossary):
     tip = next((e["explanationText"] for e in glossary if e["searchString"].lower() == "coding and english assistance"), "")
     if not tip: return

@@ -912,7 +912,8 @@ function syncElectionNightBroadcast() {
         });
 
         const step              = 5;
-        const tickMs            = 2000;
+        const speedMode         = (typeof window.takafujiGetSettings === "function" && window.takafujiGetSettings().electionSpeed) || "normal";
+        const tickMs            = speedMode === "fast" ? 1000 : (speedMode === "slow" ? 3000 : 2000);
         let outcomeShown        = false;
         ct._takafujiClockMins   = 0;
 
@@ -945,6 +946,14 @@ function syncElectionNightBroadcast() {
                     if (shouldShowOutcome && typeof window.showOutcomePopup === "function") {
                         outcomeShown    = true;
                         const msg       = buildTakafujiOutcomeMessage(ct, !isGeneral, callState);
+
+                        const playCallStinger = isGeneral ? Boolean(callState.winnerCalled) : Boolean(callState.primaryOutcome && (
+                            callState.primaryOutcome.type === "pass"            ||
+                            callState.primaryOutcome.type === "win_majority"    ||
+                            callState.primaryOutcome.type === "lose_majority"
+                        ));
+
+                        if (playCallStinger && typeof window.takafujiPlayStinger === "function") window.takafujiPlayStinger();
 
                         window.showOutcomePopup(ct.election_id, overallRes, msg);
 

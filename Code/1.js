@@ -396,6 +396,114 @@ campaignTrail_temp.achievements = {
     }
 };
 
+const TAKAFUJI_ENDING_CATALOG = {
+    "A1": {
+        "title": "Co-Signed"
+    },
+    "A2": {
+        "title": "Bass Player"
+    },
+    "A3": {
+        "title": "Return to Sender"
+    },
+    "B1": {
+        "title": "Split the Check"
+    },
+    "B2": {
+        "title": "Line-Item Veto"
+    },
+    "B3": {
+        "title": "Split the Difference"
+    },
+    "C1": {
+        "title": "Twelve Thousand Yen"
+    },
+    "C2": {
+        "title": "Ninety-Eight Votes"
+    },
+    "C3": {
+        "title": "Since 2003"
+    },
+    "D1": {
+        "title": "Shadow Minister"
+    },
+    "D2": {
+        "title": "Non-Disclosure"
+    },
+    "D3": {
+        "title": "Three Paces Back"
+    },
+    "E1": {
+        "title": "Hostile Takeover"
+    },
+    "E2": {
+        "title": "Frankenstein Gambit"
+    },
+    "E3": {
+        "title": "Thanks, Kid"
+    },
+    "PA": {
+        "title": "Equipment Return"
+    },
+    "PB": {
+        "title": "9.8%"
+    },
+    "PD": {
+        "title": "After Hours"
+    },
+    "PC": {
+        "title": "House Odds"
+    },
+    "PK": {
+        "title": "N21C-03-257"
+    },
+    "PM": {
+        "title": "Ballot One"
+    },
+    "PS": {
+        "title": "First-Round Audit"
+    },
+    "PX": {
+        "title": "Missing Piece"
+    },
+    "PY": {
+        "title": "Veritas Girls"
+    },
+    "S1": {
+        "title": "Memo 04-11"
+    },
+    "S2": {
+        "title": "Probation Track"
+    },
+    "S3": {
+        "title": "Queen of Hearts"
+    },
+    "SM": {
+        "title": "Deficit Spending"
+    },
+    "SX": {
+        "title": "Voluntary Audit"
+    },
+    "SY": {
+        "title": "Margin of Error"
+    },
+    "XS": {
+        "title": "Bongcloud Opening"
+    },
+    "XY": {
+        "title": "System Failure"
+    },
+    "Z1": {
+        "title": "11:15"
+    },
+    "Z2": {
+        "title": "Kenkou Hoken"
+    },
+    "Z3": {
+        "title": "Clause 38-C"
+    }
+};
+
 const TAKAFUJI_BANNER_URL       = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Header.jpeg";
 const TAKAFUJI_BACKGROUND_URL   = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Background.png";
 
@@ -870,7 +978,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 #map_footer         button,
 .footer             button, #copyLinkButton,
 #site_credits       button,
-#achwindow          button:not(#achclose):not(.pin-button),
+#achwindow          button:not(#achclose):not(.pin-button):not(.tk-milestone-tab),
 #benefitwindow      button:not(#benefitclose),
 #customAlertModal   button,
 #customConfirmModal button,
@@ -906,7 +1014,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 #map_footer         button:hover,
 .footer             button:hover, #copyLinkButton:hover,
 #site_credits       button:hover,
-#achwindow          button:not(#achclose):not(.pin-button):hover,
+#achwindow          button:not(#achclose):not(.pin-button):not(.tk-milestone-tab):hover,
 #benefitwindow      button:not(#benefitclose):hover,
 #customAlertModal   button:hover,
 #customConfirmModal button:hover,
@@ -922,7 +1030,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 .footer             button:active,
 #copyLinkButton:active,
 #site_credits       button:active,
-#achwindow          button:not(#achclose):not(.pin-button):active,
+#achwindow          button:not(#achclose):not(.pin-button):not(.tk-milestone-tab):active,
 #benefitwindow      button:not(#benefitclose):active,
 #customAlertModal   button:active,
 #customConfirmModal button:active,
@@ -1609,6 +1717,128 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     line-height     : 1.5;
 }
 
+#achwindow.is-endings {width: min(320px, 92vw) !important}
+
+.tk-milestone-tabs {
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    gap             : 20px;
+    padding         : 7px 12px 0 12px;
+    background      : transparent;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.14);
+    box-sizing      : border-box;
+}
+
+.tk-milestone-tab {
+    flex            : 0 0 auto;
+    padding         : 4px 2px 7px 2px !important;
+    margin          : 0 0 -1px 0 !important;
+    border          : none !important;
+    border-bottom   : 2px solid transparent !important;
+    border-radius   : 0 !important;
+    background      : transparent !important;
+    box-shadow      : none !important;
+    color           : rgba(255, 255, 255, 0.62) !important;
+    font-size       : 13px !important;
+    font-weight     : 500 !important;
+    cursor          : pointer !important;
+    transition      : color 0.15s ease, border-color 0.15s ease;
+}
+
+.tk-milestone-tab:hover {
+    background  : transparent !important;
+    color       : rgba(255, 255, 255, 0.9) !important;
+}
+
+.tk-milestone-tab.is-active {
+    background      : transparent !important;
+    border-bottom   : 2px solid var(--tk-mp-eq, #8ad8d8) !important;
+    color           : #ffffff !important;
+    font-weight     : 600 !important;
+}
+
+.tk-end-grid {
+    display                 : grid;
+    grid-template-columns   : repeat(4, minmax(0, 1fr));
+    gap                     : 7px;
+    width                   : 100%;
+    box-sizing              : border-box;
+}
+
+.tk-end-card, .tk-end-card.mytooltip {
+    display         : flex !important;
+    align-items     : center;
+    justify-content : center;
+    aspect-ratio    : 1 / 1;
+    padding         : 4px;
+    border-radius   : 5px;
+    background      : rgba(255, 255, 255, 0.05);
+    border          : 1px solid rgba(255, 255, 255, 0.16) !important;
+    box-sizing      : border-box;
+    text-align      : center;
+    cursor          : default !important;
+    color           : inherit !important;
+    text-decoration : none !important;
+    transition      : background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.tk-end-card.is-unlocked {
+    background      : rgba(255, 255, 255, 0.13);
+    border-color    : var(--tk-mp-btn-active-border, #5f9696) !important;
+}
+
+.tk-end-card.is-locked {opacity: 0.58}
+
+.tk-end-code {
+    font-size       : 21px;
+    font-weight     : 700;
+    letter-spacing  : 0.04em;
+    color           : #ffffff;
+    line-height     : 1;
+    user-select     : none;
+}
+
+.tk-end-card.is-locked .tk-end-code {color: var(--tk-tv-sub, rgba(255, 255, 255, 0.68))}
+
+.tk-end-spacer {
+    aspect-ratio    : 1 / 1;
+    visibility      : hidden;
+    pointer-events  : none;
+}
+
+.tk-settings-strip {
+    display         : flex;
+    flex-wrap       : wrap;
+    align-items     : center;
+    justify-content : center;
+    gap             : 7px;
+    margin          : 10px auto 0 auto;
+    padding         : 0;
+    background      : transparent;
+    border          : none;
+    box-sizing      : border-box;
+}
+
+.tk-setting-btn {
+    display         : inline-flex   !important;
+    align-items     : center        !important;
+    padding         : 4px 10px      !important;
+    margin          : 0             !important;
+    font-size       : 12px          !important;
+    font-weight     : 600           !important;
+    border-radius   : 4px           !important;
+    cursor          : pointer       !important;
+}
+
+body.tk-tooltips-off .mytooltip:not(.tk-credits-tip):not(.tk-end-tip) {
+    border-bottom   : none      !important;
+    text-decoration : none      !important;
+    font-weight     : inherit   !important;
+    cursor          : inherit   !important;
+    color           : inherit   !important;
+}
+
 .tk-ach-toast-stack {
     position        : fixed;
     right           : 16px;
@@ -2175,6 +2405,73 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 "<strong>Primary:</strong> Over 100 candidates compete during the campus festival. Candidates must clear the <strong>10%</strong> popular vote threshold to advance.<br>" +
                 "<strong>Runoff:</strong> The surviving candidates face off in the Runoff, with the Presidency going to the FPTP winner.";
 
+            if (descBox && !document.getElementById("takafuji_settings_strip")) {
+                const strip         = document.createElement("div");
+                strip.id            = "takafuji_settings_strip";
+                strip.className     = "tk-settings-strip";
+                const SPEED_ORDER   = ["slow", "normal", "fast"];
+                const SPEED_LABELS  = {slow: "Slow", normal: "Normal", fast: "Fast"};
+
+                const defs = [
+                    {key: "music",          label: "Music",     bool: true},
+                    {key: "sfx",            label: "SFX",       bool: true},
+                    {key: "tooltips",       label: "Tooltips",  bool: true},
+                    {key: "electionSpeed",  label: "Returns",   bool: false},
+                ];
+
+                function refreshStripButtons() {
+                    const cfg = (typeof window.takafujiGetSettings === "function") ? window.takafujiGetSettings() : {music: true, sfx: true, tooltips: true, electionSpeed: "normal"};
+
+                    strip.querySelectorAll(".tk-setting-btn").forEach(function (btn) {
+                        const k = btn.dataset.settingKey;
+
+                        const def = defs.find(function (d) {return d.key === k});
+                        if (!def) return;
+
+                        if (def.bool) {
+                            const isOn      = Boolean(cfg[k]);
+                            btn.textContent = def.label;
+
+                            btn.setAttribute("aria-pressed", String(isOn));
+                        } else {
+                            const sp        = SPEED_LABELS[cfg[k]] ? cfg[k] : "normal";
+                            btn.textContent = def.label + ": " + SPEED_LABELS[sp];
+
+                            btn.removeAttribute("aria-pressed");
+                        }
+                    });
+                }
+
+                defs.forEach(function (def) {
+                    const btn               = document.createElement("button");
+                    btn.type                = "button";
+                    btn.className           = "tk-setting-btn";
+                    btn.dataset.settingKey  = def.key;
+
+                    btn.addEventListener("click", function (ev) {
+                        ev.preventDefault();
+                        const cfg = (typeof window.takafujiGetSettings === "function") ? window.takafujiGetSettings() : {music: true, sfx: true, tooltips: true, electionSpeed: "normal"};
+
+                        if (typeof window.takafujiSetSetting === "function") {
+                            if (def.bool) window.takafujiSetSetting(def.key, !cfg[def.key]);
+                            else {
+                                const curIdx = SPEED_ORDER.indexOf(cfg[def.key]);
+                                const nextSp = SPEED_ORDER[(curIdx === -1 ? 1 : curIdx + 1) % SPEED_ORDER.length];
+
+                                window.takafujiSetSetting(def.key, nextSp);
+                            }
+                        }
+
+                        refreshStripButtons();
+                    });
+
+                    strip.appendChild(btn);
+                });
+
+                descBox.insertAdjacentElement("afterend", strip);
+                refreshStripButtons();
+            }
+
             const diffH3 = Array.from(win4.querySelectorAll("h3")).find(function (h3) {return /difficulty/i.test((h3.textContent || "").trim())});
 
             if (diffSel) {
@@ -2207,8 +2504,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 win4.insertBefore(topWrap, win4.firstChild);
 
                 Array.from(win4.children).forEach(function (ch) {
-                    if (ch === topWrap || ch === descBox)   return;
-                    if (descBox && ch.contains(descBox))    return;
+                    if (ch === topWrap || ch === descBox || ch.id === "takafuji_settings_strip")    return;
+                    if (descBox && ch.contains(descBox))                                            return;
 
                     if (ch.querySelector && ch.querySelector("#game_type_id")) {
                         ch.style.display = "none";
@@ -2247,6 +2544,93 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
 (function initTakafujiShellUI() {
     if (typeof document === "undefined") return;
+
+    const SETTINGS_KEY          = "takafuji_settings_v1";
+    const MUSIC_STORAGE_KEY     = "takafuji_music_state_v2";
+    const ENDINGS_STORAGE_KEY   = "takafuji_unlocked_endings_v1";
+    const STINGER_SFX_URL       = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Effect/Stinger.mp3";
+    const DEFAULT_SETTINGS      = {music: true, sfx: true, tooltips: true, electionSpeed: "normal"};
+    let lastStingerTs           = 0;
+
+    function getTakafujiSettings() {
+        let parsed = {};
+
+        try {
+            const raw = localStorage.getItem(SETTINGS_KEY);
+            if (raw) parsed = JSON.parse(raw) || {};
+        } catch (e) {}
+
+        const out = Object.assign({}, DEFAULT_SETTINGS, parsed);
+
+        try {
+            const mRaw = localStorage.getItem(MUSIC_STORAGE_KEY);
+
+            if (mRaw) {
+                const mParsed = JSON.parse(mRaw);
+                if (mParsed && typeof mParsed.muted === "boolean" && typeof parsed.music !== "boolean") out.music = !mParsed.muted;
+            }
+        } catch (e) {}
+
+        return out;
+    }
+
+    function applyTakafujiSettingsDOM(cfg) {if (document.body) document.body.classList.toggle("tk-tooltips-off", cfg.tooltips === false)}
+
+    function setTakafujiSetting(key, val) {
+        const cur   = getTakafujiSettings();
+        cur[key]    = val;
+
+        try {localStorage.setItem(SETTINGS_KEY, JSON.stringify(cur))} catch (e) {}
+
+        if (key === "music") {try {
+            const mRaw      = localStorage.getItem(MUSIC_STORAGE_KEY);
+            const mParsed   = mRaw ? JSON.parse(mRaw) : {};
+            mParsed.muted   = !val;
+
+            localStorage.setItem(MUSIC_STORAGE_KEY, JSON.stringify(mParsed));
+        } catch (e) {}}
+
+        applyTakafujiSettingsDOM(cur);
+        return cur;
+    }
+
+    function playTakafujiStinger() {
+        const cfg = getTakafujiSettings();
+        if (!cfg.sfx) return;
+
+        const now = Date.now();
+        if (now - lastStingerTs < 250) return;
+
+        lastStingerTs = now;
+
+        try {
+            let vol = 0.25;
+
+            try {
+                const mRaw = localStorage.getItem(MUSIC_STORAGE_KEY);
+
+                if (mRaw) {
+                    const mParsed = JSON.parse(mRaw);
+                    if (mParsed && typeof mParsed.volume === "number" && mParsed.volume > 0) vol = Math.min(1, Math.max(0.22, mParsed.volume * 1.6));
+                }
+            } catch (e) {}
+
+            const url   = (typeof TAKAFUJI_STINGER_SFX_URL !== "undefined" && TAKAFUJI_STINGER_SFX_URL) ? TAKAFUJI_STINGER_SFX_URL : STINGER_SFX_URL;
+            const sfx   = new Audio(url);
+            sfx.volume  = vol;
+
+            const p = sfx.play();
+            if (p && typeof p.catch === "function") p.catch(function () {});
+        } catch (e) {}
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiGetSettings  = getTakafujiSettings;
+        window.takafujiSetSetting   = setTakafujiSetting;
+        window.takafujiPlayStinger  = playTakafujiStinger;
+    }
+
+    applyTakafujiSettingsDOM(getTakafujiSettings());
 
     function clampFloatingWindowPos(el, left, top, fallbackW, fallbackH) {
         const w     = el.offsetWidth    || fallbackW || 420;
@@ -2419,9 +2803,125 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         return false;
     }
 
-    function renderTakafujiAchievements() {
+    const TAKAFUJI_ENDING_ROWS = [
+        ["A1", "A2", "A3", "PA"],
+        ["B1", "B2", "B3", "PB"],
+        ["C1", "C2", "C3", "PC"],
+        ["D1", "D2", "D3", "PD"],
+        ["E1", "E2", "E3", null],
+        ["PK", "PM", "PS", "PY"],
+        ["PX", "Z1", "Z2", "Z3"],
+        ["S1", "S2", "S3", "SY"],
+        ["SM", "SX", "XS", "XY"],
+    ];
+
+    let activeMilestoneTab = "achievements";
+
+    function getUnlockedEndingsMap() {try {
+        const raw = localStorage.getItem(ENDINGS_STORAGE_KEY);
+        return raw ? (JSON.parse(raw) || {}) : {};
+    } catch (e) {return {}}}
+
+    function unlockTakafujiEnding(code) {
+        const clean = code ? String(code).trim() : "";
+        if (!clean) return;
+
+        const map = getUnlockedEndingsMap();
+        if (map[clean]) return;
+
+        map[clean] = true;
+        try {localStorage.setItem(ENDINGS_STORAGE_KEY, JSON.stringify(map))} catch (e) {}
+
+        renderTakafujiMilestone();
+    }
+
+    if (typeof window !== "undefined") window.takafujiUnlockEnding = unlockTakafujiEnding;
+
+    function getEndingTitle(code) {
+        if (typeof TAKAFUJI_ENDING_CATALOG  === "object" && TAKAFUJI_ENDING_CATALOG && TAKAFUJI_ENDING_CATALOG  [code] && TAKAFUJI_ENDING_CATALOG   [code].title) return TAKAFUJI_ENDING_CATALOG    [code].title;
+        if (typeof takafujiEndings          === "object" && takafujiEndings         && takafujiEndings          [code] && takafujiEndings           [code].title) return takafujiEndings            [code].title;
+
+        return code;
+    }
+
+    function syncMilestoneTabsUI() {
+        const aw = document.getElementById("achwindow");
+        if (!aw) return;
+
+        const tabAch = aw.querySelector('.tk-milestone-tab[data-tab="achievements"]');
+        const tabEnd = aw.querySelector('.tk-milestone-tab[data-tab="endings"]');
+
+        if (tabAch) {
+            tabAch.textContent = "Achievements";
+            tabAch.classList.toggle("is-active", activeMilestoneTab === "achievements");
+        }
+
+        if (tabEnd) {
+            tabEnd.textContent = "Endings";
+            tabEnd.classList.toggle("is-active", activeMilestoneTab === "endings");
+        }
+    }
+
+    function renderTakafujiEndings(contentEl) {
+        const unlockedMap   = getUnlockedEndingsMap();
+        contentEl.innerHTML = "";
+        const grid          = document.createElement("div");
+        grid.className      = "tk-end-grid";
+
+        TAKAFUJI_ENDING_ROWS.forEach(function (row) {row.forEach(function (code) {
+            if (!code) {
+                const sp        = document.createElement("div");
+                sp.className    = "tk-end-spacer";
+
+                sp.setAttribute("aria-hidden", "true");
+                grid.appendChild(sp);
+
+                return;
+            }
+
+            const unlocked  = Boolean(unlockedMap[code]);
+            const card      = document.createElement("div");
+            card.className  = "tk-end-card " + (unlocked ? "mytooltip tk-end-tip is-unlocked" : "is-locked");
+
+            if (unlocked) card.setAttribute("data-tip", getEndingTitle(code));
+
+            const codeEl        = document.createElement("div");
+            codeEl.className    = "tk-end-code";
+            codeEl.textContent  = code;
+
+            card.appendChild(codeEl);
+            grid.appendChild(card);
+        })});
+
+        contentEl.appendChild(grid);
+        contentEl.style.setProperty("max-height", "440px", "important");
+    }
+
+    function renderTakafujiMilestone() {
         const contentEl = document.getElementById("achcontent");
         if (!contentEl) return;
+
+        const aw        = document.getElementById("achwindow");
+        const isEndings = activeMilestoneTab === "endings";
+
+        if (aw) {
+            const wasEndings = aw.classList.contains("is-endings");
+            aw.classList.toggle("is-endings", isEndings);
+
+            if (wasEndings !== isEndings && aw.style.display !== "none" && getComputedStyle(aw).display !== "none") requestAnimationFrame(function () {
+                const w = aw.offsetWidth    || (isEndings ? 320 : 680);
+                const h = aw.offsetHeight   || 420;
+
+                applyClampedFloatingPos(aw, (window.innerWidth - w) / 2, (window.innerHeight - h) / 2, w, h);
+            });
+        }
+
+        syncMilestoneTabsUI();
+
+        if (isEndings) {
+            renderTakafujiEndings(contentEl);
+            return;
+        }
 
         const achMap        = getTakafujiAchievements();
         const entries       = Object.entries(achMap).sort(function (a, b) {return a[0].localeCompare(b[0])});
@@ -2502,6 +3002,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         });
     }
 
+    function renderTakafujiAchievements() {renderTakafujiMilestone()}
+
     function patchAchievementsWindow() {
         const aw = document.getElementById("achwindow");
 
@@ -2513,7 +3015,45 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         const closeBtn = document.getElementById("achclose");
         if (closeBtn && closeBtn.textContent.trim() !== "✕") closeBtn.textContent = "✕";
 
-        bindClampedFloatingDrag (aw, document.getElementById("achwindowheader"));
+        const headerEl = document.getElementById("achwindowheader");
+
+        if (headerEl) {
+            Array.from(headerEl.childNodes).forEach(function (node) {
+                if (node.nodeType === 3 && /Achievement/i.test(node.nodeValue || "")) {
+                    if (node.nodeValue.trim() !== "Milestone") node.nodeValue = " Milestone";
+                }
+            });
+        }
+
+        if (aw && !aw.querySelector(".tk-milestone-tabs")) {
+            const tabs      = document.createElement("div");
+            tabs.className  = "tk-milestone-tabs";
+
+            [{id: "achievements", label: "Achievements"}, {id: "endings", label: "Endings"}].forEach(function (def) {
+                const btn       = document.createElement("button");
+                btn.type        = "button";
+                btn.className   = "tk-milestone-tab";
+                btn.dataset.tab = def.id;
+                btn.textContent = def.label;
+
+                btn.addEventListener("click", function (ev) {
+                    ev.preventDefault();
+
+                    activeMilestoneTab = def.id;
+                    renderTakafujiMilestone();
+                });
+
+                tabs.appendChild(btn);
+            });
+
+            const contentEl = document.getElementById("achcontent");
+
+            if      (contentEl  && contentEl    .parentNode === aw) aw.insertBefore(tabs, contentEl);
+            else if (headerEl   && headerEl     .parentNode === aw) headerEl.insertAdjacentElement("afterend", tabs);
+        }
+
+        bindClampedFloatingDrag (aw, headerEl);
+        syncMilestoneTabsUI     ();
         syncAchButton           ();
     }
 
@@ -2723,6 +3263,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
         renderTakafujiAchievements  ();
         showTakafujiAchToast        (achName, achData);
+        playTakafujiStinger         ();
     }
 
     if (typeof window !== "undefined") {
@@ -3451,6 +3992,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         }
 
         const achBtn = document.getElementById("achButton");
+        if (achBtn && achBtn.textContent.trim() !== "Milestone") achBtn.textContent = "Milestone";
 
         if (achBtn && !achBtn.dataset.takafujiAchBound) {
             achBtn.dataset.takafujiAchBound = "1";
@@ -3634,6 +4176,11 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         }
 
         function showTooltipFor(target) {
+            if (!target.classList.contains("tk-credits-tip") && !target.classList.contains("tk-end-tip") && getTakafujiSettings().tooltips === false) {
+                hideTooltip();
+                return;
+            }
+
             const text      = target.getAttribute("data-tip");
             const imgUrl    = target.getAttribute("data-tip-img");
             const box       = getTooltipPortal();
