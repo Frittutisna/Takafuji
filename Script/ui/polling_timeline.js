@@ -350,7 +350,7 @@ function renderTakafujiTimelinePanel(panel) {
     })});
 
     const yMax      = Math.min(100, Math.max(10, Math.ceil(peak / 10) * 10));
-    const pxPerTen  = isMobile ? 34 : 38;
+    const pxPerTen  = 60;
     const plotH     = (yMax / 10) * pxPerTen;
     const H         = padT + plotH + padB;
     const yTicks    = [];

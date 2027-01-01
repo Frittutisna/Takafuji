@@ -122,7 +122,7 @@ let syncMusicPlayerMode = function () {};
     let rafId               = 0;
     let barWidth            = 0;
     let currentMode         = "normal";
-    let userPaused          = false;
+    let userPaused          = Boolean(isMuted);
     let resumeAfterBg       = false;
     let pendingBgRetry      = false;
     let pendingMainRetry    = false;
@@ -1107,10 +1107,11 @@ let syncMusicPlayerMode = function () {};
 
     function startCampaignAudio() {
         const cfg       = (typeof window.takafujiGetSettings === "function") ? window.takafujiGetSettings() : {sfx: true, music: true};
+        const wantMusic = Boolean(cfg.music) && !isMuted && !userPaused;
         const wantChime = Boolean(cfg.sfx) && currentMode === "normal";
 
         if (!wantChime) {
-            loadTrack(currentIndex, true);
+            loadTrack(currentIndex, wantMusic);
             return;
         }
 
@@ -1125,7 +1126,7 @@ let syncMusicPlayerMode = function () {};
             chimeHandedOff      = true;
             chimeIntroActive    = false;
 
-            if (userPaused || currentMode !== "normal") return;
+            if (userPaused || isMuted || !wantMusic || currentMode !== "normal") return;
 
             if (isLoadingTrack) {
                 pendingAutoPlay = true;

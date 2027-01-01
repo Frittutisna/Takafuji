@@ -21117,7 +21117,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     justify-content : center        !important;
     align-items     : center        !important;
     flex-wrap       : wrap          !important;
-    gap             : 6px 16px      !important;
+    gap             : 4px 10px      !important;
 }
 
 .tk-tl-legend-dup {display: none !important}
@@ -22640,7 +22640,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (!scope || !scope.querySelectorAll) return;
 
         scope.querySelectorAll(".overlay_window").forEach(function (ov) {
-            if (ov.id === "visit_window" || ov.dataset.takafujiAutoSkipped) return;
+            if (ov.id === "visit_window" || ov.id === "election_night_window" || ov.id === "new_game_window" || ov.id === "confirm_info" || ov.id === "election_winner_window" || ov.dataset.takafujiAutoSkipped) return;
 
             const btns = Array.from(ov.querySelectorAll("button"));
             if (!btns.length) return;
@@ -22663,14 +22663,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             const bodyTxt = (clone.textContent || "").replace(/[\s\u00a0]+/g, "").trim();
             if (!bodyTxt || bodyTxt === "null" || bodyTxt === "undefined") isEmpty = true;
-
-            if (!isEmpty && typeof campaignTrail_temp !== "undefined" && Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length) {
-                const lastAnsPk = Number(campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length - 1]);
-                const fbList    = campaignTrail_temp.answer_feedback_json || [];
-
-                const fbRow = fbList.find(f => f && f.fields && Number(f.fields.answer) === lastAnsPk);
-                if (!fbRow || !(fbRow.fields.answer_feedback || "").trim()) isEmpty = true;
-            }
 
             if (isEmpty) {
                 ov.dataset.takafujiAutoSkipped = "1";
@@ -23705,7 +23697,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         })});
 
         const yMax      = Math.min(100, Math.max(10, Math.ceil(peak / 10) * 10));
-        const pxPerTen  = isMobile ? 34 : 38;
+        const pxPerTen  = 60;
         const plotH     = (yMax / 10) * pxPerTen;
         const H         = padT + plotH + padB;
         const yTicks    = [];
@@ -26950,7 +26942,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let rafId               = 0;
         let barWidth            = 0;
         let currentMode         = "normal";
-        let userPaused          = false;
+        let userPaused          = Boolean(isMuted);
         let resumeAfterBg       = false;
         let pendingBgRetry      = false;
         let pendingMainRetry    = false;
@@ -27935,10 +27927,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         function startCampaignAudio() {
             const cfg       = (typeof window.takafujiGetSettings === "function") ? window.takafujiGetSettings() : {sfx: true, music: true};
+            const wantMusic = Boolean(cfg.music) && !isMuted && !userPaused;
             const wantChime = Boolean(cfg.sfx) && currentMode === "normal";
 
             if (!wantChime) {
-                loadTrack(currentIndex, true);
+                loadTrack(currentIndex, wantMusic);
                 return;
             }
 
@@ -27953,7 +27946,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 chimeHandedOff      = true;
                 chimeIntroActive    = false;
 
-                if (userPaused || currentMode !== "normal") return;
+                if (userPaused || isMuted || !wantMusic || currentMode !== "normal") return;
 
                 if (isLoadingTrack) {
                     pendingAutoPlay = true;
@@ -28000,6 +27993,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
     })();
 
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
+        if (typeof window !== "undefined" && window._takafujiObserver) try {window._takafujiObserver.disconnect()} catch (e) {}
+
         let ticking     = false;
         const target    = document.getElementById("game_window") || document.body;
 
@@ -28052,7 +28047,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }, 30);
         });
 
-        if (target && target.nodeType === 1) {obs.observe(target, {childList: true, subtree: true})}
+        if (target && target.nodeType === 1) {
+            obs.observe(target, {childList: true, subtree: true});
+            if (typeof window !== "undefined") window._takafujiObserver = obs;
+        }
     }
 })();
 

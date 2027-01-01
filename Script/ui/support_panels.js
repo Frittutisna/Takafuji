@@ -3,7 +3,7 @@ function skipEmptyAdvisorFeedback(root) {
     if (!scope || !scope.querySelectorAll) return;
 
     scope.querySelectorAll(".overlay_window").forEach(function (ov) {
-        if (ov.id === "visit_window" || ov.dataset.takafujiAutoSkipped) return;
+        if (ov.id === "visit_window" || ov.id === "election_night_window" || ov.id === "new_game_window" || ov.id === "confirm_info" || ov.id === "election_winner_window" || ov.dataset.takafujiAutoSkipped) return;
 
         const btns = Array.from(ov.querySelectorAll("button"));
         if (!btns.length) return;
@@ -26,14 +26,6 @@ function skipEmptyAdvisorFeedback(root) {
 
         const bodyTxt = (clone.textContent || "").replace(/[\s\u00a0]+/g, "").trim();
         if (!bodyTxt || bodyTxt === "null" || bodyTxt === "undefined") isEmpty = true;
-
-        if (!isEmpty && typeof campaignTrail_temp !== "undefined" && Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length) {
-            const lastAnsPk = Number(campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length - 1]);
-            const fbList    = campaignTrail_temp.answer_feedback_json || [];
-
-            const fbRow = fbList.find(f => f && f.fields && Number(f.fields.answer) === lastAnsPk);
-            if (!fbRow || !(fbRow.fields.answer_feedback || "").trim()) isEmpty = true;
-        }
 
         if (isEmpty) {
             ov.dataset.takafujiAutoSkipped = "1";

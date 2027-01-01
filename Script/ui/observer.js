@@ -1,4 +1,6 @@
 if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
+    if (typeof window !== "undefined" && window._takafujiObserver) try {window._takafujiObserver.disconnect()} catch (e) {}
+
     let ticking     = false;
     const target    = document.getElementById("game_window") || document.body;
 
@@ -51,5 +53,8 @@ if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") 
         }, 30);
     });
 
-    if (target && target.nodeType === 1) {obs.observe(target, {childList: true, subtree: true})}
+    if (target && target.nodeType === 1) {
+        obs.observe(target, {childList: true, subtree: true});
+        if (typeof window !== "undefined") window._takafujiObserver = obs;
+    }
 }
