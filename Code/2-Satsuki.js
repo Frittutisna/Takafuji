@@ -15422,8 +15422,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
     border-bottom   : 1px solid rgba(255, 255, 255, 0.18) !important;
 }
 
-.tk-tr-tt-head.is-centered                  {text-align     : center    !important}
-.tk-tr-tt-head.is-centered .tk-tr-tt-stage  {margin-bottom  : 0         !important}
+.tk-tr-tt-head.is-centered                              {text-align         : center    !important}
+.tk-tr-tt-head.is-centered .tk-tr-tt-stage:last-child   {margin-bottom      : 0         !important}
+.tk-tr-tt-head.is-centered .tk-tr-tt-title              {justify-content    : center    !important}
 
 .tk-tr-tt-stage, .tk-tr-tt-sec-lbl {
     font-size       : 11.5px !important;
@@ -18610,7 +18611,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             ? '<div class="tk-tr-tt-head is-centered">' +
                   '<div class="tk-tr-tt-stage">' + trEscapeHtml(rb.fromLabel) + ' ▶ ' + trEscapeHtml(rb.toLabel) + '</div>' +
               '</div>'
-            : '<div class="tk-tr-tt-head">' +
+            : '<div class="tk-tr-tt-head is-centered">' +
                   '<div class="tk-tr-tt-stage">' + trEscapeHtml(rb.fromLabel) + ' ▶ ' + trEscapeHtml(rb.toLabel) + '</div>' +
                   '<div class="tk-tr-tt-title">' +
                       '<span class="tk-tr-tt-swatch" style="background:' + srcMeta.color + '"></span>' +
@@ -18908,15 +18909,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 )} else if (node.h >= 16) {
                     const pctTxt    = node.pct.toFixed(2) + "%";
                     const maxChars  = Math.max(meta.name.length, pctTxt.length);
-                    const pillW     = Math.max(54, maxChars * 6.4 + 18);
-                    const pillH     = 34;
+                    const pillW     = Math.max(40, maxChars * 5.8 + 8);
+                    const pillH     = 26;
                     const px        = cx - pillW / 2;
                     const py        = midY - pillH / 2;
 
                     labelParts.push('<g class="tk-tr-mid-pill">' +
-                        '<rect x="' + px.toFixed(1) + '" y="' + py              .toFixed(1) + '" width="' + pillW.toFixed(1) + '" height="' + pillH + '" rx="5" fill="rgba(4, 20, 24, 0.84)" stroke="' + meta.color + '" stroke-opacity="0.65" stroke-width="1"/>' +
-                        '<text x="' + cx.toFixed(1) + '" y="' + (midY - 3)      .toFixed(1) + '" text-anchor="middle" class="tk-tr-lbl-mid">'       + trEscapeHtml(meta.name)   + '</text>' +
-                        '<text x="' + cx.toFixed(1) + '" y="' + (midY + 10.5)   .toFixed(1) + '" text-anchor="middle" class="tk-tr-lbl-mid-pct">'   + trEscapeHtml(pctTxt)      + '</text>' +
+                        '<rect x="' + px.toFixed(1) + '" y="' + py              .toFixed(1) + '" width="' + pillW.toFixed(1) + '" height="' + pillH + '" rx="4" fill="rgba(4, 20, 24, 0.84)" stroke="' + meta.color + '" stroke-opacity="0.65" stroke-width="1"/>' +
+                        '<text x="' + cx.toFixed(1) + '" y="' + (midY - 2)      .toFixed(1) + '" text-anchor="middle" class="tk-tr-lbl-mid">'       + trEscapeHtml(meta.name)   + '</text>' +
+                        '<text x="' + cx.toFixed(1) + '" y="' + (midY + 9.5)    .toFixed(1) + '" text-anchor="middle" class="tk-tr-lbl-mid-pct">'   + trEscapeHtml(pctTxt)      + '</text>' +
                     '</g>');
                 }
             });

@@ -137,8 +137,9 @@
     border-bottom   : 1px solid rgba(255, 255, 255, 0.18) !important;
 }
 
-.tk-tr-tt-head.is-centered                  {text-align     : center    !important}
-.tk-tr-tt-head.is-centered .tk-tr-tt-stage  {margin-bottom  : 0         !important}
+.tk-tr-tt-head.is-centered                              {text-align         : center    !important}
+.tk-tr-tt-head.is-centered .tk-tr-tt-stage:last-child   {margin-bottom      : 0         !important}
+.tk-tr-tt-head.is-centered .tk-tr-tt-title              {justify-content    : center    !important}
 
 .tk-tr-tt-stage, .tk-tr-tt-sec-lbl {
     font-size       : 11.5px !important;
