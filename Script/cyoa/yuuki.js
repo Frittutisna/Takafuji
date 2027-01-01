@@ -36,7 +36,7 @@ const takafujiState = {
 };
 
 const ISSUE_KEY_TO_PK           = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
-const YUUKI_BASE_MULT           = {1001: 0.155, 1002: 2.05, 1003: 0.84};
+const YUUKI_BASE_MULT           = {1001: 0.155, 1002: 2.26, 1003: 0.77};
 const YUUKI_STATE_VARS          = new Set(["Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"]);
 const YUUKI_STAT_CAPS           = {Poise: 6, CRC: 8, Mouri: 6, Chisato: 8, Satsuki: 6};
 const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);

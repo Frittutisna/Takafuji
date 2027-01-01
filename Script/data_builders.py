@@ -120,8 +120,8 @@ def build_candidate_state_multiplier_json(mode):
         if mode == "yuuki":
             base = {
                 1001: 0.155, # Yuuki                (~6%)
-                1002: 2.050, # Satsuki              (~44%)
-                1003: 0.840, # Moheiji              (~33%)
+                1002: 2.260, # Satsuki              (~39-46%)
+                1003: 0.770, # Moheiji              (~30-34%)
                 1004: 0.230, # Ayame                (~10.5%, bubble threat)
                 1005: 0.195, # Other Independents   (~6.5%)
             }
@@ -166,7 +166,7 @@ def build_candidate_state_multiplier_json(mode):
     return out
 
 SATSUKI_BASE_MULT   = {1002: 1.800, 1003: 1.086, 1001: 0.504}
-YUUKI_BASE_MULT     = {1001: 0.155, 1002: 2.05,  1003: 0.840}
+YUUKI_BASE_MULT     = {1001: 0.155, 1002: 2.26,  1003: 0.770}
 SATSUKI_STATE_VARS  = {"Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"}
 YUUKI_STATE_VARS    = {"Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"}
 
