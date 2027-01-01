@@ -85,11 +85,11 @@ Satsuki/Clubs
 <  -4 | Furious     | Every hobby club on campus is rallying against you like their clubrooms depend on it—because they do.
 
 Satsuki/FinAid
->= 3    | Reassured | Word spreads through the FinAid Office that you're actually willing to build real safeguards into the plan.
->= 1    | Open      | Cautious relief—students on aid aren't thrilled with audits, yet they don't feel cornered anymore.
->= -1   | Wary      | Nervous glances around the FinAid wing whenever Grant Conversion comes up in morning homeroom.
->= -4   | Hostile   | A low hiss follows your name down the FinAid corridor; nobody wants their scholarship turned into debt.
-< -4    | Furious   | To FinAid students, your platform reads like an eviction notice dressed up in neat spreadsheets.
+>=  3 | Reassured   | Word spreads through the FinAid Office that you're actually willing to build real safeguards into the plan.
+>=  1 | Open        | Cautious relief—students on aid aren't thrilled with audits, yet they don't feel cornered anymore.
+>= -1 | Wary        | Nervous glances around the FinAid wing whenever Grant Conversion comes up in morning homeroom.
+>= -4 | Hostile     | A low hiss follows your name down the FinAid corridor; nobody wants their scholarship turned into debt.
+<  -4 | Furious     | To FinAid students, your platform reads like an eviction notice dressed up in neat spreadsheets.
 
 Satsuki/Ami
 Dismissed               | Her desk is cleared out, her keycard pulled, and her silence louder than any briefing she ever gave.
