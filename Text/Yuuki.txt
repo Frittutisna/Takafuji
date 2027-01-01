@@ -342,7 +342,7 @@ Worth it: the booth sells out before lunch with 50,000 yen in pure profit and a 
 {Route = A, Budget = 3, Gov += 5, Poll += 2}
 [Mouri < 1]: (Asougi gets a tip before the cash even moves.
 Mouri cancels the whole thing, acts like he's never met you, and tells his guys to clear out of the CRC.)
-{Route = C, Budget = 0, Poll -= 4}
+{Route = C, Budget = 0, Mouri -= 100, Poll -= 4}
 
 Q15. [Primary] It's finally Primary Day. Festival booths line the campus from end to end,
 and you spend too much time milling around. Noticing that you're almost late, you rush back to your booth

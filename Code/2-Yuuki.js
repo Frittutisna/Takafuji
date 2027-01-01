@@ -11728,6 +11728,11 @@ const takafujiBank = {
                                 "val": 0
                             },
                             {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -4
@@ -19775,11 +19780,6 @@ const TAKAFUJI_STATS = [
                 "cond": ">= -3",
                 "word": "Frosty",
                 "quote": "His replies are shorter, his favors drier, and you can feel him calculating his exit."
-            },
-            {
-                "cond": "< -3",
-                "word": "Burned",
-                "quote": "Security's backing is hanging by a thread, and Mouri isn't known for sentimental charity."
             }
         ]
     },
@@ -31303,12 +31303,16 @@ function applyEffects(effects) {
 
     let mouriDropped = false;
 
-    if ((takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]))) && takafujiState.Mouri <= -4) {
-        takafujiState.Route     = "C";
-        takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
-        mouriDropped            = true;
+    if (takafujiState.Mouri <= -4) {
+        if (takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]))) {
+            takafujiState.Route     = "C";
+            takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
+            mouriDropped            = true;
 
-        if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Off the Leash");
+            if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Off the Leash");
+        }
+
+        takafujiState.Mouri = -100;
     }
 
     syncCandidateEndingMessages();
@@ -31933,7 +31937,7 @@ cyoAdventure = function (a) {
     if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
     if (takafujiState.currentQid === "Q38E")                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
 
-    if (takafujiState.Chisato <= -50 && (
+    if ((takafujiState.Chisato <= -50 || takafujiState.CRC <= -50) && (
         (takafujiState.currentQid === "Q38E"        && choiceIdx === 2) ||
         (takafujiState.currentQid === "Q38E-Alt"    && choiceIdx === 1) ||
         (takafujiState.currentQid === "Q40E"        && choiceIdx === 2 && takafujiState.flags["Q38E-1"])

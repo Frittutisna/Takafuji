@@ -32,7 +32,6 @@ Burned              | "I understand. Just close the door on your way out." Secur
 >=   1 | Cordial    | He speaks softly, shares his maps, and keeps his eyes glued to the precinct margins.
 >=  -1 | Neutral    | Calm, polite, and impossible to read—watching to see whether you're an asset or a headache.
 >=  -3 | Frosty     | His replies are shorter, his favors drier, and you can feel him calculating his exit.
-<   -3 | Burned     | Security's backing is hanging by a thread, and Mouri isn't known for sentimental charity.
 
 Yuuki/Moheiji
 Hostile                 | The easygoing grin is gone behind that mask. General Affairs isn't playing nice anymore.

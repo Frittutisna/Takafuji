@@ -797,12 +797,16 @@ function applyEffects(effects) {
 
     let mouriDropped = false;
 
-    if ((takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]))) && takafujiState.Mouri <= -4) {
-        takafujiState.Route     = "C";
-        takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
-        mouriDropped            = true;
+    if (takafujiState.Mouri <= -4) {
+        if (takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]))) {
+            takafujiState.Route     = "C";
+            takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
+            mouriDropped            = true;
 
-        if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Off the Leash");
+            if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Off the Leash");
+        }
+
+        takafujiState.Mouri = -100;
     }
 
     syncCandidateEndingMessages();
@@ -1427,7 +1431,7 @@ cyoAdventure = function (a) {
     if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
     if (takafujiState.currentQid === "Q38E")                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
 
-    if (takafujiState.Chisato <= -50 && (
+    if ((takafujiState.Chisato <= -50 || takafujiState.CRC <= -50) && (
         (takafujiState.currentQid === "Q38E"        && choiceIdx === 2) ||
         (takafujiState.currentQid === "Q38E-Alt"    && choiceIdx === 1) ||
         (takafujiState.currentQid === "Q40E"        && choiceIdx === 2 && takafujiState.flags["Q38E-1"])
