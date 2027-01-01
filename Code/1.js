@@ -2881,9 +2881,9 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         ["B1", "B2", "B3", "PB"],
         ["C1", "C2", "C3", "PC"],
         ["D1", "D2", "D3", "PD"],
-        ["E1", "E2", "E3", null],
-        ["PK", "PM", "PS", "PY"],
-        ["PX", "Z1", "Z2", "Z3"],
+        ["E1", "E2", "E3", "PK"],
+        ["PM", "PS", "PY", "PX"],
+        ["Z1", "Z2", "Z3", "Z4"],
         ["S1", "S2", "S3", "SY"],
         ["SM", "SX", "XS", "XY"],
     ];

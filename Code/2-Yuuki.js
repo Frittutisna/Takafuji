@@ -12972,6 +12972,16 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z4"
@@ -13001,6 +13011,16 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z4"
@@ -13029,6 +13049,16 @@ const takafujiBank = {
                     {
                         "cond": "[Fail]",
                         "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -100
+                            },
                             {
                                 "var": "Ending",
                                 "op": "ending",
@@ -15030,7 +15060,7 @@ const takafujiBank = {
                 "text": "Keep the documents hidden and play along with Mouri to use the intel against Moheiji",
                 "outcomes": [
                     {
-                        "cond": "[Michiru <= 0]",
+                        "cond": "[Michiru <= 3]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -15061,7 +15091,7 @@ const takafujiBank = {
                         "feedback": "\"Sorry for being late! I got stuck in uh... traffic. Yeah.\" You're really, really bad at lying. Michiru reads your face in half a second, slips out the back door, and stops showing up to the clubroom altogether."
                     },
                     {
-                        "cond": "[Michiru > 0]",
+                        "cond": "[Michiru > 3]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -15099,7 +15129,7 @@ const takafujiBank = {
                 "text": "Put campaigning on hold and track down Michiru to tell her the whole truth about Kana and Mouri's cover-up",
                 "outcomes": [
                     {
-                        "cond": "[Michiru >= 2]",
+                        "cond": "[Michiru >= 4]",
                         "effects": [
                             {
                                 "var": "CRC",
@@ -15120,7 +15150,7 @@ const takafujiBank = {
                         "feedback": "You barely escape the guards as you rush your way out and find Michiru by the River Lock Gate, clutching Kana's harmonica to her chest. \"Michiru! Michiru! I've got... I've got... [hyperventilating] She's here! Kana!\" She rushes you, bawling her eyes out."
                     },
                     {
-                        "cond": "[Michiru < 2]",
+                        "cond": "[Michiru < 4]",
                         "effects": [
                             {
                                 "var": "CRC",
@@ -16924,6 +16954,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z1"
@@ -16963,6 +16998,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z1"
@@ -17001,6 +17041,11 @@ const takafujiBank = {
                     {
                         "cond": "[Fail]",
                         "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
                             {
                                 "var": "Ending",
                                 "op": "ending",
@@ -17048,6 +17093,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z3"
@@ -17087,6 +17137,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z3"
@@ -17125,6 +17180,11 @@ const takafujiBank = {
                     {
                         "cond": "[Fail]",
                         "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
                             {
                                 "var": "Ending",
                                 "op": "ending",
@@ -17177,6 +17237,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z2"
@@ -17221,6 +17286,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z2"
@@ -17264,6 +17334,11 @@ const takafujiBank = {
                     {
                         "cond": "[Fail]",
                         "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
                             {
                                 "var": "Ending",
                                 "op": "ending",
@@ -17661,7 +17736,7 @@ const takafujiEndings = {
     },
     "B3": {
         "title": "Split the Difference",
-        "html": "<h3>B3: Split the Difference</h3><p>Mifuyu walks over and hits the power button on the TV while the Asougi anchors are still waffling about your third-place finish. Mouri's note showed up five minutes ago, shoved under the door: two lines thanking you for your time and ending the arrangement.</p><p>Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table. Chisato sits at her desk with a stack of unused flyers we never got to hand out. \"Budget hearing's on Tuesday,\" Mifuyu says, packing the club receipt book into her bag. \"We should probably start counting.\"</p>"
+        "html": "<h3>B3: Split the Difference</h3><p>Mifuyu walks over and hits the power button on the TV while the Asougi anchors are still waffling about your third-place finish. Mouri's note showed up five minutes ago, shoved under the door: two lines thanking you for your time and ending the arrangement.</p><p>Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table. Chisato sits at her desk with a stack of unused flyers you never got to hand out. \"Budget hearing's on Tuesday,\" Mifuyu says, packing the club receipt book into her bag. \"We should probably start counting.\"</p>"
     },
     "C1": {
         "title": "Twelve Thousand Yen",
@@ -19745,7 +19820,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 60,
         "scope": "satsuki",
         "trigger": "ASQ20",
-        "gate": "SQ20-3 and !YuukiOut",
+        "gate": "SQ20-3 and !YuukiOut and !Q20Blocked",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Shinonome Satsuki cancels afternoon briefing to visit the damaged CRC clubroom #Takafuji2010",
@@ -30921,6 +30996,26 @@ function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
     }
 }
 
+function mergeEffects(effects) {
+    const out = [];
+    const idx = new Map();
+
+    for (const raw of effects || []) {
+        if (!raw) continue;
+
+        if (raw.op === "add" && raw.val > -50 && idx.has(raw.var)) {
+            const slot  =   out[idx.get(raw.var)];
+            slot.val    +=  raw.val;
+        } else {
+            const copy = {...raw};
+            if (copy.op === "add" && copy.val > -50) idx.set(copy.var, out.length);
+            out.push(copy);
+        }
+    }
+
+    return out.filter(e => !(e.op === "add" && e.val === 0));
+}
+
 function formatVarChanges(effects) {
     const out = [];
 
@@ -31056,15 +31151,15 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
         else if (choiceIdx === 3) states.push({cand: 1001, state: 113, delta: -0.25});
     }
 
-    if      (qid        === "Q14BCD"    && choiceIdx    === 4   && simRoute === "A")                    states.push({cand: 1001, state: 113, delta:  0.30});
-    if      (qid        === "Q19BD"     && choiceIdx    === 2)                                          states.push({cand: 1001, state: 113, delta:  0.25});
-    if      (hadMouriBefore             && (simRoute    === "C" || mouriDropped))                       states.push({cand: 1001, state: 113, delta: -0.60});
-    if      (qid        === "Q33-3BCD"  && choiceIdx    === 3)                                          states.push({cand: 1001, state: 113, delta: -0.35});
-    if      (prevRoute  !== "E"         && simRoute     === "E")                                        states.push({cand: 1001, state: 112, delta:  1.25});
-    if      (qid        === "Q30-1"     && choiceIdx    === 3)                                          states.push({cand: 1001, state: 112, delta: -0.15});
-    if      ((qid       === "Q37E"      && choiceIdx    === 3)  || (qid === "Q40E" && choiceIdx === 2)) states.push({cand: 1001, state: 112, delta: -1.50});
-    if      (simEighty  >   prevEighty)                                                                 states.push({cand: 1001, state: 116, delta: prevEighty === 0 ? -0.65 : -0.30});
-    else if (prevEighty > 0 && simEighty === 0)                                                         states.push({cand: 1001, state: 116, delta:  0.25});
+    if      (qid        === "Q14BCD"    && choiceIdx    === 4   && simRoute === "A")                                                states.push({cand: 1001, state: 113, delta:  0.30});
+    if      (qid        === "Q19BD"     && choiceIdx    === 2   && (effects || []).some(e => e.var === "Budget" && e.val === 4))    states.push({cand: 1001, state: 113, delta: 0.25});
+    if      (hadMouriBefore             && (simRoute    === "C" || mouriDropped))                                                   states.push({cand: 1001, state: 113, delta: -0.60});
+    if      (qid        === "Q33-3BCD"  && choiceIdx    === 3)                                                                      states.push({cand: 1001, state: 113, delta: -0.35});
+    if      (prevRoute  !== "E"         && simRoute     === "E")                                                                    states.push({cand: 1001, state: 112, delta:  1.25});
+    if      (qid        === "Q30-1"     && choiceIdx    === 3)                                                                      states.push({cand: 1001, state: 112, delta: -0.15});
+    if      ((qid       === "Q37E"      && choiceIdx    === 3)  || (qid === "Q40E" && choiceIdx === 2))                             states.push({cand: 1001, state: 112, delta: -1.50});
+    if      (simEighty  >   prevEighty)                                                                                             states.push({cand: 1001, state: 116, delta: prevEighty === 0 ? -0.65 : -0.30});
+    else if (prevEighty > 0 && simEighty === 0)                                                                                     states.push({cand: 1001, state: 116, delta:  0.25});
 
     const mergedGlobals = new Map();
 
@@ -31438,13 +31533,20 @@ function formatYuukiEndingHtml(code, overall_results) {
                 ["Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"", "Once the door shuts, Oboro squints back at the hallway. \"Hey... Did he forget to give us the keys?\""]
             ],
             B2: [["Chisato starts dumping leftover flyers into the recycling bin. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\"", "Oboro starts dumping leftover flyers into the recycling bin, glancing once at Chisato and Mifuyu's empty desks. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\""]],
-            B3: [["Chisato sits at her desk with a stack of unused flyers we never got to hand out.", "You sit next to Chisato and Mifuyu's empty desks with a stack of unused flyers you never got to hand out."]],
+            B3: [
+                ["Mifuyu walks over and hits the power button on the TV", "Oboro walks over and hits the power button on the TV"],
+                ["Chisato sits at her desk with a stack of unused flyers you never got to hand out.", "You sit next to Chisato and Mifuyu's empty desks with a stack of unused flyers you never got to hand out."],
+                ["\"Budget hearing's on Tuesday,\" Mifuyu says, packing the club receipt book into her bag.", "\"Budget hearing's on Tuesday,\" Non-chan says, packing the club receipt book into her bag."]
+            ],
             C1: [
                 ["Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse.", "The rest of the club cheer themselves hoarse, though Chisato and Mifuyu's empty chairs sit right by the door."],
                 ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Oboro hands you the presidential seal and grins. \"Okay,\" he says. \"Now what?\""]
             ],
             C2: [
+                ["[21:42] Mifuyu: Ninety-seven, actually.<br> [21:42] Mifuyu: Two of Satsuki's aides just left the clubroom.<br> [21:42] Mifuyu: No dissolutions for now, and FinAid's on next week's agenda.<br> ", "[21:42] Non-chan: Ninety-seven, actually.<br> [21:42] Non-chan: Two of Satsuki's aides just left the clubroom.<br> [21:42] Non-chan: No dissolutions for now, and FinAid's on next week's agenda.<br> "],
                 ["[21:43] Chisato: Barely.<br> [21:43] Chisato: My eyes are swollen shut and my throat feels like gravel.<br> ", ""],
+                ["[21:44] Mifuyu: No.", "[21:44] Non-chan: No."],
+                ["[21:45] Mifuyu: Also no.", "[21:45] Non-chan: Also no."],
                 ["[21:45] Chisato: Yuuki's paying. He's the one who made us hand out flyers in the rain.", "[21:45] Non-chan: Yuuki's paying. He's the one who made us hand out flyers in the rain."]
             ],
             D1: [
@@ -31691,6 +31793,7 @@ function resolveOutcome(choice, qid) {
                 let statVal     = Number(takafujiState[tm[1]]) || 0;
 
                 if (tm[1] === "Chisato") {
+                    if (statVal <= -50 && takafujiState.flags && takafujiState.flags["chisatoReconciled"]) statVal = 4;
                     const mifuyu = Number(takafujiState.Mifuyu) || 0;
 
                     if      (mifuyu >=  4) statVal += 1;
@@ -31751,7 +31854,11 @@ function applyEffects(effects) {
         const {var: v, op, val} = eff;
 
         if (op === "ending") {
-            if (["Z1", "Z2", "Z3", "Z4"].includes(val)) takafujiState.forcedEnding = val;
+            if (["Z1", "Z2", "Z3", "Z4"].includes(val)) {
+                takafujiState.forcedEnding = val;
+                zeroCandidate(1001);
+            }
+
             continue;
         }
 
@@ -32143,14 +32250,21 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
 
             if ((takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
+                const noMouriLine = F["mouriRejected"]
+                    ? "Without Security's backing to hold over you, Mouri can't do a thing about it."
+                    : "With Security already out of the picture, Mouri can't do a thing about it.";
+
                 previewOut.feedback = previewOut.feedback.replace(
                     'Mouri is the opposite of "creative clubs," though. By evening, he pulls his people out and leaves you running solo.',
-                    F["mouriRejected"]
-                        ? "Without Security's backing to hold over you, Mouri can't do a thing about it."
-                        : "With Security already out of the picture, Mouri can't do a thing about it."
+                    noMouriLine
                 );
 
-                previewOut.effects = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget" && e.var !== "Mouri");
+                previewOut.feedback = previewOut.feedback.replace(
+                    'Mouri calls you into his office looking ready to snap a pen in half, though he stops short of pulling his team. "One more stunt like that and you\'re on your own, Oojima."',
+                    noMouriLine
+                );
+
+                previewOut.effects = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget" && e.var !== "Mouri" && e.var !== "Poise");
             }
         }
 
@@ -32165,13 +32279,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             previewOut.feedback = "You and Isara spend all day knocking on doors and eating crow across campus. Half your crew is still grumpy about the HR mess, but by sunset the whole team is back at HQ.";
         }
 
-        if (qid === "Q33BCD" && takafujiState.Route !== "D" && ch.index === 3) {
+        if (qid === "Q33BCD" && takafujiState.Route !== "D" && ch.index === 3 && previewOut.cond !== "[Michiru < 0]") {
             previewOut.feedback = previewOut.feedback.replace(
                 "As you two walk back under the sunset, she finally confesses something to you...",
                 "As you two walk back under the sunset, she gives you a quick wave and heads off before you can ask what's on her mind."
             );
 
-            previewOut.effects = [{var: "CRC", op: "add", val: 1}, {var: "Poise", op: "add", val: 1}];
+            previewOut.effects = [{var: "CRC", op: "add", val: 1}, {var: "Poise", op: "add", val: 1}, {var: "Michiru", op: "add", val: 2}];
         }
 
         if (qid === "Q33-3BCD" && F["mouriRejected"] && ch.index === 1) previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
@@ -32271,6 +32385,21 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("\"No, just... don't. Let's just... save it for tomorrow, okay?\"",   "\"Save it for tomorrow,\" Chisato says flatly from the doorway.");
             if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway, life deserted from her eyes.");
         }
+
+        const allowChisatoReconcile = qid === "Q38E" || qid === "Q38E-Alt" || qid === "Q40E";
+
+        previewOut.effects = previewOut.effects.filter(e => {
+            if (e.op !== "add")                                                                                             return true;
+            if (e.var === "Satsuki" && takafujiState.Satsuki <= -50)                                                        return false;
+            if (e.var === "Isara"   && takafujiState.Isara   <= -50)                                                        return false;
+            if (e.var === "Michiru" && takafujiState.Michiru <= -50)                                                        return false;
+            if (e.var === "Mifuyu"  && takafujiState.Mifuyu  <= -50)                                                        return false;
+            if (e.var === "Chisato" && takafujiState.Chisato <= -50 && !F["chisatoReconciled"] && !allowChisatoReconcile)   return false;
+
+            return true;
+        });
+
+        previewOut.effects = mergeEffects(previewOut.effects);
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",

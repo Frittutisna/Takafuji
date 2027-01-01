@@ -592,7 +592,7 @@ Satsuki freezes for a while, then locks the door. She offers you protection on o
 [Fail]: (You tell her everything, including that drunken kiss from way before the election.
 Her eyes go ice-cold. Before you can finish,
 she swings the door wide open and steps aside as the dorm monitors rush in.)
-{Ending: Z4}
+{Poll -= 100, Satsuki -= 100, Ending: Z4}
 [ ] Explain the situation honestly, leaving out the most intimate moments
 [Satsuki >= 0, else 60%]: (You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss.
 She stares at you, unblinking, then lets you stay until the coast clears.)
@@ -600,7 +600,7 @@ She stares at you, unblinking, then lets you stay until the coast clears.)
 [Fail]: (You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss.
 She doesn't buy a word of it. "Convenient timing, Oojima-kun."
 She unlocks the door and steps out of the way right as the dorm monitors reach the hall.)
-{Ending: Z4}
+{Poll -= 100, Satsuki -= 100, Ending: Z4}
 [ ] Give her the bare minimum required and keep it strictly business
 [Satsuki >= 0, else 45%]: (You give her the short, awkward version and leave it at that.
 She lets you wait until the footsteps pass,
@@ -609,7 +609,7 @@ See also: [Last Week Tonight, S4E9])
 {Satsuki -= 1}
 [Fail]: (You give her the short, awkward version and leave it at that.
 "That won't do." She swings the door open to the search party before you can even grab the handle.)
-{Ending: Z4}
+{Poll -= 100, Satsuki -= 100, Ending: Z4}
 
 Q23. [Runoff] Through way too many grumbles and three cans of Frenzy MAX apiece,
 Kii and Ai have surprisingly put real effort into the campaign poster.
@@ -949,19 +949,19 @@ but they're too late and your clubmates get the message anyway.
 You somehow make it out alive.)
 {Route = C, Budget = 1, Mouri -= 100, Gov -= 3, Michiru += 1}
 [ ] Keep the documents hidden and play along with Mouri to use the intel against Moheiji
-[Michiru <= 0]: ("Sorry for being late! I got stuck in uh... traffic. Yeah."
+[Michiru <= 3]: ("Sorry for being late! I got stuck in uh... traffic. Yeah."
 You're really, really bad at lying. Michiru reads your face in half a second,
 slips out the back door, and stops showing up to the clubroom altogether.)
 {Mouri += 3, Chisato -= 2, CRC -= 2, MoheijiPoll -= 2, Michiru -= 100}
-[Michiru > 0]: ("Sorry for being late! I got stuck in uh... traffic. Yeah."
+[Michiru > 3]: ("Sorry for being late! I got stuck in uh... traffic. Yeah."
 You're really, really bad at lying.)
 {Mouri += 3, Chisato -= 2, CRC -= 2, MoheijiPoll -= 2, Michiru -= 3}
 [ ] Put campaigning on hold and track down Michiru to tell her the whole truth about Kana and Mouri's cover-up
-[Michiru >= 2]: (You barely escape the guards as you rush your way out and find Michiru by the River Lock Gate,
+[Michiru >= 4]: (You barely escape the guards as you rush your way out and find Michiru by the River Lock Gate,
 clutching Kana's harmonica to her chest. "Michiru! Michiru! I've got... I've got... [hyperventilating] She's here! Kana!"
 She rushes you, bawling her eyes out.)
 {CRC += 3, Gov -= 1, Michiru += 4}
-[Michiru < 2]: (You barely escape the guards and track Michiru down by the River Lock Gate.
+[Michiru < 4]: (You barely escape the guards and track Michiru down by the River Lock Gate.
 She flinches back at first, staring at you like you're another one of Mouri's handlers,
 before the hospital room number finally breaks through and she sinks to her knees crying.)
 {CRC += 1, Poise -= 1, Gov -= 1, Michiru += 2}
@@ -1232,20 +1232,20 @@ You untie Chisato, pile onto Kii and Ai's bikes, and gun it back to the Main Hal
 {Poise += 2, Poll += 2, Gov -= 2}
 [Fail]: (Click. Nothing. You burn through three wrong buildings
 before finding Chisato in the storehouse, way too late for your slot.)
-{Ending: Z1}
+{Poll -= 100, Ending: Z1}
 [ ] Play along with her rant
 [Poise >= 3 or CRC >= 4, else 90%]: (You let her vent about "that scum" until she slips and mentions the control room.
 You kick the latch open, grab Chisato, and jump on the Monkeys' bikes with no time to spare.)
 {Poise += 2, Poll += 2, Gov -= 2}
 [Fail]: ("If it isn't Mr. Cheeky on the line..." She doesn't shut up for fifteen minutes straight.
 By the time you find Chisato, the Main Hall doors are already closed.)
-{Ending: Z1}
+{Poll -= 100, Ending: Z1}
 [ ] Threaten to hand this call straight to the Election Committee and Asougi
 [Poise >= 6 or CRC >= 8, else 60%]: ("Go ahead, tell Hidaka!" Her voice still cracks as she gives away the room and hangs up.
 You grab Chisato and hop on the back pegs of the Monkeys' bikes.)
 {Poise += 2, Poll += 3, Gov -= 3}
 [Fail]: ("What do I have to lose?" she laughs, leaving the line open until the clock kills your turn.)
-{Ending: Z1}
+{Poll -= 100, Ending: Z1}
 
 Q39(BC/E-Alt). [Crisis/GA-Puppet, (Route = B, C and (Q37ABCD or Q36BCD-Alt-4 or Q37BCD-Alt-4)) or Q37E-3] On the morning
 of the Final Presidential Address, General Affairs tries one last trick to keep you off the stage.
@@ -1257,20 +1257,20 @@ How do you make your way through?
 The marshals step aside fast.)
 {Poll += 3, Gov -= 3, Poise += 2}
 [Fail]: (Four GA guys crowd in around you, talking over you about "lobby rules" until your turn gets called off.)
-{Ending: Z3}
+{Poll -= 100, Ending: Z3}
 [Still a member] Have Chisato create a distraction so I can slip past
 [Chisato >= 6, else 90%]: (Chisato bullet-passes a whole box of flyers right into the lead guy's face.
 You duck past him and sprint backstage right as they call your name.)
 {Chisato += 2, Poise += 2, Poll += 1}
 [Fail]: (The flyers scatter everywhere and nobody budges.
 Two of them plant themselves in front of the side door until time runs out.)
-{Ending: Z3}
+{Poll -= 100, Ending: Z3}
 [ ] Try to reason with them using the election bylaws
 [Poise >= 6, else 70%]: (You waste three minutes arguing bylaws before giving up and just shoving past them.)
 {Poise -= 2, Poll -= 2, Optics -= 1}
 [Fail]: ("Let's check Section 45, subsection B-26-S..."
 They keep flipping through clipboards until the moderator moves on.)
-{Ending: Z3}
+{Poll -= 100, Ending: Z3}
 
 Q39BC-Alt. [Crisis, Route != D, Q37BCD-Alt-[123]] Chisato is surprisingly late for your Final Presidential Address,
 that is until you hear the worst possible news: an anonymous number calls to let you know that Chisato has been kidnapped.
@@ -1284,7 +1284,7 @@ and Kii and Ai skid up on their bikes right as you get Chisato loose.)
 {Poise += 2, Poll += 3, Gov -= 3, CRC += 2}
 [Fail]: (She panics and swings wild, cutting deep into both Chisato's arm and yours before you get the blade away.
 The Monkeys show up just in time to haul you to the Medical Annex instead of the Main Hall.)
-{Ending: Z2}
+{Poll -= 100, Ending: Z2}
 [ ] Play along with her lecture to buy time and watch for an opening
 [Poise >= 4 or CRC >= 5, else 90%]: (You keep your hands up and let her yell about Takos until her wrist dips.
 You pull Chisato clear right as the Monkeys skid up behind you.)
@@ -1292,14 +1292,14 @@ You pull Chisato clear right as the Monkeys skid up behind you.)
 [Fail]: (Your voice breaks halfway through. She shoves Chisato down
 and catches both of you with the cutter before you get it off her.
 You're not making it to Main Hall, sorry.)
-{Ending: Z2}
+{Poll -= 100, Ending: Z2}
 [ ] Appeal to her better nature and remind her of all the years she's known the CRC and the school
 [CRC >= 8, else 70%]: ("You used to slip us extra curry bread after club!"
 She hesitates for a second, just long enough to knock the cutter loose and get Chisato onto Ai's bike.)
 {Poise += 2, Poll += 2, CRC += 3, Gov -= 1}
 [Fail]: (That only makes her yell louder. She pushes Chisato aside and slashes your forearm,
 and the Monkeys end up hauling you straight to the Medical Annex.)
-{Ending: Z2}
+{Poll -= 100, Ending: Z2}
 
 Q39E. [GA-Puppet, Q37E-[12]] It's now Election Day. General Affairs officers happily escort you in,
 waiting for your endorsement of Tatsumi Moheiji as students boo your name being announced on the PA.
