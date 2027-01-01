@@ -945,7 +945,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
             if (ch.index === 3 && (Number(takafujiState.Hazuki) || 0) < 0 && !F["hazukiReconciled"]) {
                 previewOut.effects.push({var: "Poise", op: "add", val: -2}, {var: "Poll", op: "add", val: -2});
-                previewOut.feedback = (previewOut.feedback || "").trim() + " Your voice catches once on your family's name; reconciliation still a long way off.";
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Your voice catches once on your family's name; reconciliation is still a long way off.";
             }
         }
 

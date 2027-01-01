@@ -680,7 +680,7 @@ function formatYuukiEndingHtml(code, overall_results) {
         } else if (code === "B2") {
             html = html.replace("before Non-chan finishes the whole tray.", "before the Monkeys finish the whole tray.");
         } else if (code === "B3") {
-            html = html.replace("\"Budget hearing's on Tuesday,\" Non-chan says,", "\"Budget hearing's on Tuesday,\" Oboro says,");
+            html = html.replace("\"Budget hearing's on Tuesday,\" Non-chan says, packing the club receipt book into her bag.", "\"Budget hearing's on Tuesday,\" Oboro says, packing the club receipt book into his bag.");
         } else if (code === "C1") {
             html = html.replace(
                 "as the rest of the club cheer themselves hoarse.",
@@ -1346,7 +1346,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
                 if (ch.index === 3) {
                     chText              = "Make it clear that we want nothing to do with him";
+                    previewOut.effects  = previewOut.effects.filter(e => e.var !== "Budget");
                     previewOut.feedback = previewOut.feedback.replace("Losing Security's backing leaves your team", "Turning him away again keeps your team");
+
+                    if ((Number(takafujiState.Budget) || 0) >= 2) previewOut.feedback = previewOut.feedback.replace("grinding out the Runoff on chump change.", "grinding out the Runoff on your own.");
                 }
             }
         }
@@ -1731,7 +1734,6 @@ cyoAdventure = function (a) {
 
     if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2 && outcome && outcome.cond === "[Mouri >= 1]")   takafujiState.flags["mouriRejected"]        = false;
     if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2)                                                 takafujiState.flags["nonchanLeft"]          = true;
-    if (takafujiState.currentQid === "Q33BCD"       && choiceIdx === 4)                                                 takafujiState.flags["nonchanLeft"]          = false;
     if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3)                                                 takafujiState.flags["Q33-3BCD-3"]           = true;
     if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4)                                                 takafujiState.flags["Q37BCD-Alt-4"]         = true;
     if (takafujiState.currentQid === "Q37E")                                                                            takafujiState.flags["Q37E-" + choiceIdx]    = true;

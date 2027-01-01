@@ -458,7 +458,7 @@ function evalStatTierCond(rawCond, val, ctx, key) {
     if (c === "state:burned")                                               return {matched: val <= -50, sentinel: true, hideNum: true};
     if (c === "state:hostile")                                              return {matched: val <= -50, sentinel: true, hideNum: true};
     if (c === "state:out"           || c === "sentinel:chisatoLeft")        return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : (key === "Isara" ? ctx.isaraLeft : (key === "Michiru" ? ctx.michiruLeft : ctx.chisatoLeft)), sentinel: true, hideNum: true};
-    if (c === "state:reconciled"    || c === "flag:chisatoReconciled")      return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+    if (c === "state:reconciled"    || c === "flag:chisatoReconciled")      return {matched: key === "Hazuki" ? ctx.hazukiReconciled : ctx.chisatoReconciled, sentinel: false,    hideNum: true};
     if (c === "state:dismissed"     || c === "sentinel:amiDismissed")       return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
     if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn")     return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
     if (c === "state:eliminated"    || c === "sentinel:yuukiPrimaryOut")    return {matched: ctx.yuukiPrimaryOut,   sentinel: true,     hideNum: true};
@@ -499,6 +499,7 @@ function buildStatItems() {
     const caps              = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
     const crcSplit          = (Number(st.CRC)       || 0) <= -50;
     const chisatoReconciled = Boolean(st.flags      && st.flags["chisatoReconciled"]);
+    const hazukiReconciled  = Boolean(st.flags      && st.flags["hazukiReconciled"]);
     const chisatoLeft       = ((Number(st.Chisato)  || 0) <= -50 || crcSplit)   && !chisatoReconciled;
     const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit    || chisatoLeft;
     const isaraLeft         = (Number(st.Isara)     || 0) <= -50 || crcSplit;
@@ -513,6 +514,7 @@ function buildStatItems() {
         crcSplit            : crcSplit,
         crcPhase            : crcPhase,
         chisatoReconciled   : chisatoReconciled,
+        hazukiReconciled    : hazukiReconciled,
         chisatoLeft         : chisatoLeft,
         mifuyuLeft          : mifuyuLeft,
         isaraLeft           : isaraLeft,

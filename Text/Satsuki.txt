@@ -477,7 +477,7 @@ Head Treasurer's take on the school's supply contracts.
 though Asougi's column accuses you of protecting cozy contracts.)
 {Econ += 2, Gov += 2, Poll -= 1, Conservatives += 1}
 [ ] Open an immediate audit of Takos' past ledgers
-(Auditing Takos forty-eight hours before polls open goes over like a fire drill during Suneung.)
+(Auditing Takos the day before polls open goes over like a fire drill during Suneung.)
 {Econ += 1, Gov += 3, Optics += 2, Poll -= 3}
 
 Q22. [Crisis] The Main Hall is packed for the Final Presidential Address.

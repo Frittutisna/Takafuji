@@ -353,7 +353,7 @@ Shinonome Satsuki cancels afternoon briefing to visit the damaged CRC clubroom #
 > [0] Oboro (@oboro_crc): She even brought snacks!! (nobodytellchisatowhatsinthebox)
 > [1] mai (@mai_art): ok fair, ill give her that one
 
-[Satsuki | ASQ20 | SQ20-3 and YuukiOut] Asougi Campus Desk (@asougi_news)
+[Satsuki | ASQ20 | SQ20-3 and (yuukiPrimaryOut or Yuuki <= -50)] Asougi Campus Desk (@asougi_news)
 Shinonome Satsuki cancels afternoon briefing to visit the damaged CRC clubroom #Takafuji2010
 > [0] Oboro (@oboro_crc): She even promised to fast-track our repair claim!!
 > [1] mai (@mai_art): ok fair, ill give her that one
@@ -373,7 +373,7 @@ Overnight flyers hit dorm hallways alleging Oojima's 80% Rule repeal is a person
 > [1] keiko (@keiko_takos): dont care who printed it, leave takos alone
 
 [Satsuki | ASQ21 | SQ21-3] keiko (@keiko_takos)
-treasury really opened a takos audit TWO DAYS before election day??
+treasury really opened a takos audit the day before election day??
 > [0] aya (@aya_pan): what is she doing???
 > [0] naoki (@naoki_kpk): if this messes up the kopiko delivery im voting moheiji
 > [0] riku (@riku_304): even the treasury kids in my homeroom looked confused

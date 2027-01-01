@@ -5252,7 +5252,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10069,
             "candidate": 1002,
-            "answer_feedback": "Auditing Takos forty-eight hours before polls open goes over like a fire drill during Suneung."
+            "answer_feedback": "Auditing Takos the day before polls open goes over like a fire drill during Suneung."
         }
     },
     {
@@ -10992,7 +10992,7 @@ const takafujiBank = {
                                 "val": -3
                             }
                         ],
-                        "feedback": "Auditing Takos forty-eight hours before polls open goes over like a fire drill during Suneung."
+                        "feedback": "Auditing Takos the day before polls open goes over like a fire drill during Suneung."
                     }
                 ]
             }
@@ -13397,7 +13397,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 61,
         "scope": "satsuki",
         "trigger": "ASQ20",
-        "gate": "SQ20-3 and YuukiOut",
+        "gate": "SQ20-3 and (yuukiPrimaryOut or Yuuki <= -50)",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Shinonome Satsuki cancels afternoon briefing to visit the damaged CRC clubroom #Takafuji2010",
@@ -13506,7 +13506,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ21-3",
         "author": "keiko",
         "handle": "@keiko_takos",
-        "text": "treasury really opened a takos audit TWO DAYS before election day??",
+        "text": "treasury really opened a takos audit the day before election day??",
         "avatar": "",
         "replies": [
             {
@@ -13760,6 +13760,11 @@ const TAKAFUJI_STATS = [
         "col": "right",
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hazuki.webp",
         "tiers": [
+            {
+                "cond": "state:reconciled",
+                "word": "Reconciled",
+                "quote": "\"You're gonna wreck your eyes reading in the dark, Satsuki.\" The warm thermos says the rest."
+            },
             {
                 "cond": ">= 4",
                 "word": "Reconciled",
@@ -20515,7 +20520,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (c === "state:burned")                                               return {matched: val <= -50, sentinel: true, hideNum: true};
         if (c === "state:hostile")                                              return {matched: val <= -50, sentinel: true, hideNum: true};
         if (c === "state:out"           || c === "sentinel:chisatoLeft")        return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : (key === "Isara" ? ctx.isaraLeft : (key === "Michiru" ? ctx.michiruLeft : ctx.chisatoLeft)), sentinel: true, hideNum: true};
-        if (c === "state:reconciled"    || c === "flag:chisatoReconciled")      return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+        if (c === "state:reconciled"    || c === "flag:chisatoReconciled")      return {matched: key === "Hazuki" ? ctx.hazukiReconciled : ctx.chisatoReconciled, sentinel: false,    hideNum: true};
         if (c === "state:dismissed"     || c === "sentinel:amiDismissed")       return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
         if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn")     return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
         if (c === "state:eliminated"    || c === "sentinel:yuukiPrimaryOut")    return {matched: ctx.yuukiPrimaryOut,   sentinel: true,     hideNum: true};
@@ -20556,6 +20561,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const caps              = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
         const crcSplit          = (Number(st.CRC)       || 0) <= -50;
         const chisatoReconciled = Boolean(st.flags      && st.flags["chisatoReconciled"]);
+        const hazukiReconciled  = Boolean(st.flags      && st.flags["hazukiReconciled"]);
         const chisatoLeft       = ((Number(st.Chisato)  || 0) <= -50 || crcSplit)   && !chisatoReconciled;
         const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit    || chisatoLeft;
         const isaraLeft         = (Number(st.Isara)     || 0) <= -50 || crcSplit;
@@ -20570,6 +20576,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             crcSplit            : crcSplit,
             crcPhase            : crcPhase,
             chisatoReconciled   : chisatoReconciled,
+            hazukiReconciled    : hazukiReconciled,
             chisatoLeft         : chisatoLeft,
             mifuyuLeft          : mifuyuLeft,
             isaraLeft           : isaraLeft,
@@ -25282,7 +25289,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
             if (ch.index === 3 && (Number(takafujiState.Hazuki) || 0) < 0 && !F["hazukiReconciled"]) {
                 previewOut.effects.push({var: "Poise", op: "add", val: -2}, {var: "Poll", op: "add", val: -2});
-                previewOut.feedback = (previewOut.feedback || "").trim() + " Your voice catches once on your family's name; reconciliation still a long way off.";
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Your voice catches once on your family's name; reconciliation is still a long way off.";
             }
         }
 
