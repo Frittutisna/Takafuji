@@ -1404,6 +1404,13 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     border          : 2px solid var(--tk-base)  !important;
     border-radius   : 7px                       !important;
     box-shadow      : none                      !important;
+    width           : fit-content               !important;
+    min-width       : 200px                     !important;
+    max-width       : min(400px, 90%)           !important;
+    left            : 0                         !important;
+    right           : 0                         !important;
+    margin-left     : auto                      !important;
+    margin-right    : auto                      !important;
     height          : auto                      !important;
     min-height      : 0                         !important;
     max-height      : 84vh                      !important;
@@ -1412,16 +1419,6 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     padding         : 0 0 10px 0                !important;
     justify-content : flex-start                !important;
     color           : var(--tk-ink)             !important;
-}
-
-#feedback_window {
-    width           : fit-content       !important;
-    min-width       : 260px             !important;
-    max-width       : min(560px, 90%)   !important;
-    left            : 0                 !important;
-    right           : 0                 !important;
-    margin-left     : auto              !important;
-    margin-right    : auto              !important;
 }
 
 .overlay_window         h3,
