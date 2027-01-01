@@ -441,14 +441,24 @@ def _validate_ending_function(rel_path, tokens, fn_name, endings):
             for needle in needles:
                 checked +=  1
                 matched =   False
+                seen    =   set(pool)
 
-                for text in list(pool):
-                    if needle in text:
-                        matched = True
+                for repl in (repls or [None]):
+                    added = 0
 
-                        for repl in (repls or []):
+                    for text in list(pool):
+                        if needle in text:
+                            matched = True
+                            if repl is None: break
+
                             updated = text.replace(needle, repl, 1)
-                            if updated not in pool: pool.append(updated)
+
+                            if updated not in seen:
+                                seen.add(updated)
+                                pool.append(updated)
+                                added += 1
+
+                                if added >= 4: break
 
                 if not matched: stale.append({
                     "file"      : rel_path,
@@ -586,13 +596,24 @@ def _validate_question_function(rel_path, mode_label, tokens, bank):
                 matched =   False
 
                 for _, pool in pools_to_check:
-                    for text in list(pool):
-                        if needle in text:
-                            matched = True
+                    seen = set(pool)
 
-                            for repl in (repls or []):
+                    for repl in (repls or [None]):
+                        added = 0
+
+                        for text in list(pool):
+                            if needle in text:
+                                matched = True
+                                if repl is None: break
+
                                 updated = text.replace(needle, repl, 1)
-                                if updated not in pool: pool.append(updated)
+
+                                if updated not in seen:
+                                    seen.add(updated)
+                                    pool.append(updated)
+                                    added += 1
+
+                                    if added >= 4: break
 
                 if not matched:
                     desc = pools_to_check[0][0] if len(pools_to_check) == 1 else f"{mode_label} {qid} ({target})"

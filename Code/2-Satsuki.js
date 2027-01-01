@@ -24719,15 +24719,31 @@ function formatSatsukiEndingHtml(code) {
     }
 
     if (code === "SX") {
+        const hazukiEstranged = takafujiState.Hazuki < 0 && !(takafujiState.flags && takafujiState.flags["hazukiReconciled"]);
+
         if (yuukiOut) html = html.replace(
             "Outside, the hallways are already buzzing as pollsters scramble to figure out a two-way Runoff between Moheiji and Yuuki.",
             "With Yuuki already out of the race, your withdrawal leaves Moheiji unopposed, handing General Affairs the Presidency by default."
         );
 
-        if (yuukiOut || takafujiState.Yuuki < 3) html = html.replace(
-            "Your phone buzzes twice: one text from Yuuki asking if you're okay, then another from Hazuki.",
-            "Your phone buzzes once with a text from Hazuki."
-        );
+        if (hazukiEstranged) {
+            if (yuukiOut || takafujiState.Yuuki < 3) {
+                html = html.replace(
+                    "Your phone buzzes twice: one text from Yuuki asking if you're okay, then another from Hazuki. \"Dinner tonight? My treat.\" You leave the tea on the counter and grab your coat.",
+                    "Your phone stays dark on the desk. You pour the tea, sit down by the window, and let the quiet settle."
+                );
+            } else {
+                html = html.replace(
+                    "Your phone buzzes twice: one text from Yuuki asking if you're okay, then another from Hazuki. \"Dinner tonight? My treat.\" You leave the tea on the counter and grab your coat.",
+                    "Your phone buzzes once with a text from Yuuki asking if you're okay. You leave the tea on the counter and start typing back."
+                );
+            }
+        } else if (yuukiOut || takafujiState.Yuuki < 3) {
+            html = html.replace(
+                "Your phone buzzes twice: one text from Yuuki asking if you're okay, then another from Hazuki.",
+                "Your phone buzzes once with a text from Hazuki."
+            );
+        }
     }
 
     if (takafujiState.flags["AmiDismissed"]) {
@@ -25166,7 +25182,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
                 previewOut.feedback = previewOut.feedback.replace(
                     "At least half the moderate club captains stop giving you death stares, though.",
-                    "After your hardline stance on the Club Reform Plan, though, even moderate club captains wave your olive branch away."
+                    "After your hardline stance on the Club Reform Plan, even moderate club captains wave your olive branch away."
                 );
             }
 
@@ -25182,7 +25198,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q15" && ch.index === 1 && (Number(takafujiState.FinAid) || 0) >= 4) {
             previewOut.effects.push({var: "Poll", op: "add", val: -1});
-            previewOut.feedback = (previewOut.feedback || "").trim() + " Angry FinAid flyers go up across the entire left section before you finish speaking.";
+
+            previewOut.feedback = previewOut.feedback.replace(
+                "A low hiss runs through the FinAid section.",
+                "A low hiss runs through the FinAid section, and angry flyers go up across the entire left row before you finish speaking."
+            );
         }
 
         if (qid === "Q18-1-A-3" && F["PolicyLeak"] && !F["DateRevealed"]) {
@@ -25209,11 +25229,6 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
             if (ch.index === 3 && yuukiOut) previewOut.feedback = previewOut.feedback.replace("leave the Runoff to Moheiji and Yuuki.", "hand the Runoff to Moheiji unopposed.");
         }
-
-        if (qid === "Q18-1" && yuukiOut) promptText = promptText.replace(
-            "You turn your focus to Moheiji. What do you press him with?",
-            "The Main Hall is buzzing for the two-way Runoff Debate. The moderator turns to you for your opening cross-examination of Moheiji. What do you press him with?"
-        );
 
         if (qid === "Q19") {
             if (ch.index === 1 && (Number(takafujiState.Staff) || 0) <= -1) {
@@ -25256,14 +25271,18 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (qid === "Q23") {
             if (ch.index === 1 && (Number(takafujiState.Conservatives) || 0) <= -1) {
                 previewOut.effects.push({var: "Poll", op: "add", val: -2});
-                previewOut.feedback = (previewOut.feedback || "").trim() + " Your own Treasury rows sit on their hands, still sore over how much you softened the line.";
+
+                previewOut.feedback = previewOut.feedback.replace(
+                    "Halfway through, the middle rows start clapping before your own Treasury section can.",
+                    "Halfway through, the middle rows start clapping while your own Treasury section sits on its hands, still sore over how much you softened the line."
+                );
             }
 
             if (ch.index === 2 && !AC["Q07-1"]) previewOut.feedback = previewOut.feedback.replace("You bring back the 33-slide PowerPoint.", "You pull out a 33-slide PowerPoint.");
 
             if (ch.index === 3 && (Number(takafujiState.Hazuki) || 0) < 0 && !F["hazukiReconciled"]) {
                 previewOut.effects.push({var: "Poise", op: "add", val: -2}, {var: "Poll", op: "add", val: -2});
-                previewOut.feedback = (previewOut.feedback || "").trim() + " Your voice catches once on your family's name; the reconciliation still a long way off.";
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Your voice catches once on your family's name; reconciliation still a long way off.";
             }
         }
 

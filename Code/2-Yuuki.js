@@ -15173,7 +15173,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You barely escape the guards and track Michiru down by the River Lock Gate. She flinches back at first, staring at you like you're another one of Mouri's handlers, before the hospital room number finally breaks through and she sinks to her knees crying."
+                        "feedback": "You barely escape the guards and track Michiru down by the River Lock Gate. She flinches back at first, staring at you like you're another one of Mouri's handlers, before Kana's name finally breaks through and she sinks to her knees crying."
                     }
                 ]
             }
@@ -31545,11 +31545,13 @@ function formatYuukiEndingHtml(code, overall_results) {
                 ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Oboro hands you the presidential seal and grins. \"Okay,\" he says. \"Now what?\""]
             ],
             C2: [
-                ["[21:42] Mifuyu: Ninety-seven, actually.<br> [21:42] Mifuyu: Two of Satsuki's aides just left the clubroom.<br> [21:42] Mifuyu: No dissolutions for now, and FinAid's on next week's agenda.<br> ", "[21:42] Non-chan: Ninety-seven, actually.<br> [21:42] Non-chan: Two of Satsuki's aides just left the clubroom.<br> [21:42] Non-chan: No dissolutions for now, and FinAid's on next week's agenda.<br> "],
+                ["[21:42] Mifuyu: Ninety-seven, actually.", "[21:42] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": Ninety-seven, actually."],
+                ["[21:42] Mifuyu: Two of ", "[21:42] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": Two of "],
+                ["[21:42] Mifuyu: No dissolutions for now,", "[21:42] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": No dissolutions for now,"],
                 ["[21:43] Chisato: Barely.<br> [21:43] Chisato: My eyes are swollen shut and my throat feels like gravel.<br> ", ""],
-                ["[21:44] Mifuyu: No.", "[21:44] Non-chan: No."],
-                ["[21:45] Mifuyu: Also no.", "[21:45] Non-chan: Also no."],
-                ["[21:45] Chisato: Yuuki's paying. He's the one who made us hand out flyers in the rain.", "[21:45] Non-chan: Yuuki's paying. He's the one who made us hand out flyers in the rain."]
+                ["[21:44] Mifuyu: No.", "[21:44] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": No."],
+                ["[21:45] Mifuyu: Also no.", "[21:45] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": Also no."],
+                ["[21:45] Chisato: Yuuki's paying. He's the one who made us hand out flyers in the rain.", "[21:45] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": Yuuki's paying. He's the one who made us hand out flyers in the rain."]
             ],
             D1: [
                 ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Oboro.\"<br> \"Are we actually going to open that?\""],
@@ -31584,6 +31586,8 @@ function formatYuukiEndingHtml(code, overall_results) {
             html = html.replace("Oboro, Non-chan, and Hazuki pile around the table,", "Oboro and Hazuki pile around the table,");
         } else if (code === "B2") {
             html = html.replace("before Non-chan finishes the whole tray.", "before the Monkeys finish the whole tray.");
+        } else if (code === "B3") {
+            html = html.replace("\"Budget hearing's on Tuesday,\" Non-chan says,", "\"Budget hearing's on Tuesday,\" Oboro says,");
         } else if (code === "C1") {
             html = html.replace(
                 "as the rest of the club cheer themselves hoarse.",
@@ -32119,7 +32123,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         "Your team wheels out Non-chan's soapbox (now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
     );
 
-    if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -2) promptText = promptText.replace(
+    if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -1) promptText = promptText.replace(
         "\"Sometimes it just doesn't work out, huh? I've been there before, fella. Say, care for a little chat inside?\"",
         "\"Didn't think I'd be bailing out my favorite critic, you know? Care for a little chat inside, or do you want to keep digging?\""
     );
@@ -32169,10 +32173,17 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         "on the other end of the line. Right as you pick up, your phone buzzes with a one-line text from Michiru off Security's radio: \"Oosawa's car is parked by the River Lock Gate. Don't let her stall you.\""
     );
 
-    if (qid === "Q39AD" && takafujiState.Chisato <= -50) promptText = promptText.replace(
-        "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
-        "Right before your Final Presidential Address, your phone rings with the worst possible news:"
-    );
+    if (qid === "Q39AD" && takafujiState.Chisato <= -50) {
+        promptText = promptText.replace(
+            "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
+            "Right before your Final Presidential Address, your phone rings with the worst possible news:"
+        );
+
+        promptText = promptText.replace(
+            "Oosawa called to let you know that she has been kidnapped.",
+            "Oosawa called to let you know that Chisato has been kidnapped."
+        );
+    }
 
     if (qid === "Q39BC-Alt" && takafujiState.Chisato <= -50) promptText = promptText.replace(
         "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
@@ -32227,8 +32238,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q19BD") {
-            if (!takafujiState  .ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame.", "Within hours, Security disciplines the Katagiri officers.");
-            if (takafujiState   .ayamePassed && ch.index === 2) previewOut.feedback = (previewOut.feedback || "").trim() + " Overnight, Security disqualifies Ayame on procedural grounds anyway, leaving a clean three-way Runoff.";
+            const q19DropMouri = ch.index === 2 && previewOut.cond === "[Mouri < 1]" && !F["mouriRejected"] && ((Number(takafujiState.Mouri) || 0) - 2 <= -4);
+
+            if (!takafujiState  .ayamePassed && ch.index === 1)                     previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame.", "Within hours, Security disciplines the Katagiri officers.");
+            if (takafujiState   .ayamePassed && ch.index === 2 && !q19DropMouri)    previewOut.feedback = (previewOut.feedback || "").trim() + " Overnight, Security disqualifies Ayame on procedural grounds anyway, leaving a clean three-way Runoff.";
+            if (q19DropMouri)                                                       previewOut.feedback = previewOut.feedback.replace("leaves your team on a tighter leash.", "calls it off on the spot.");
 
             if (takafujiState.Route === "D" && F["mouriRejected"]) {
                 if (ch.index === 2) {
@@ -32342,11 +32356,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
 
         if (qid === "Q40E"  && F["Q37E-3"]                                  && ch.index === 3) chText = "Step up to the mic and say my piece before the polls open";
-        if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -2   && ch.index === 1) previewOut.effects.push({var: "Poise", op: "add", val: -1});
+        if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -1   && ch.index === 1) previewOut.effects.push({var: "Poise", op: "add", val: -1});
 
         if (qid === "Q32" && takafujiState.Satsuki <= -50 && (ch.index === 3 || ch.index === 4)) {
             previewOut.effects  = previewOut.effects.filter(e => e.var !== "Satsuki");
-            previewOut.feedback = (previewOut.feedback || "").trim() + " Across the plaza, Satsuki's aides don't even bother nodding back.";
+            if (ch.index === 3) previewOut.feedback = (previewOut.feedback || "").trim() + " Across the plaza, Satsuki's aides don't even bother nodding back.";
         }
 
         if (qid === "Q33BCD" && F["Q30-1"] && (Number(takafujiState.Isara) || 0) >= 3 && ch.index === 4) previewOut.effects.push({var: "Poll", op: "add", val: 1});
@@ -32363,6 +32377,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q33-1BCD" && (Number(takafujiState.Chisato) || 0) < 0 && ch.index === 1) {
             previewOut.feedback = previewOut.feedback.replace("\"YAAAAY! Of course, Aunt. Let's go!\"", "\"...Fine. For Aunt Nonomi, okay?\"");
+            previewOut.feedback = previewOut.feedback.replace("Chisato frames a copy anyway.",          "Chisato folds a copy into her bag without saying a word.");
         }
 
         if (qid === "Q37E") {

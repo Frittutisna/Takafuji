@@ -963,7 +963,7 @@ She rushes you, bawling her eyes out.)
 {CRC += 3, Gov -= 1, Michiru += 4}
 [Michiru < 4]: (You barely escape the guards and track Michiru down by the River Lock Gate.
 She flinches back at first, staring at you like you're another one of Mouri's handlers,
-before the hospital room number finally breaks through and she sinks to her knees crying.)
+before Kana's name finally breaks through and she sinks to her knees crying.)
 {CRC += 1, Poise -= 1, Gov -= 1, Michiru += 2}
 
 Q33E. [Runoff] You have a rare day off in the middle of the hectic Runoff.
