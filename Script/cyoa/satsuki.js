@@ -439,7 +439,10 @@ function applyEffects(effects) {
 
         if (["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
             let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
+
             if (Object.prototype.hasOwnProperty.call(SATSUKI_STAT_CAPS, v)) nextVal = Math.min(SATSUKI_STAT_CAPS[v], nextVal);
+            if (v === "Clubs" || v === "FinAid")                            nextVal = Math.max(-4, nextVal);
+
             takafujiState[v] = nextVal;
         }
 

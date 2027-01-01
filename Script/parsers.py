@@ -299,7 +299,7 @@ def parse_stats(filepath):
     raw_stats   = {"yuuki": {}, "satsuki": {}}
     order       = {"yuuki": [], "satsuki": []}
     header_re   = re.compile(r"^\s*([A-Za-z]+)\s*/\s*([A-Za-z0-9 _\-]+)\s*$")
-    cmp_re      = re.compile(r"^(>=|<=|!=|==|=|>|<)\s*(-?\d+)$")
+    cmp_re      = re.compile(r"^(?:(pre|primary|runoff)\s*,\s*)?(>=|<=|!=|==|=|>|<)\s*(-?\d+)$", re.I)
 
     for block in re.split(r"\r?\n\s*\r?\n", raw.strip()):
         lines = [ln.strip() for ln in block.splitlines() if ln.strip() and not ln.strip().startswith("#")]
@@ -320,13 +320,20 @@ def parse_stats(filepath):
             if len(parts) >= 3:
                 cond_raw    = re.sub(r"\s+", " ", parts[0])
                 cm          = cmp_re.match(cond_raw)
-                cond        = f"{cm.group(1)} {cm.group(2)}" if cm else cond_raw
-                word        = re.sub(r"\s+", " ", parts[1])
-                quote       = "|".join(parts[2:]).strip()
+
+                if cm:
+                    phase_pre   = f"{cm.group(1).lower()}," if cm.group(1) else ""
+                    cond        = f"{phase_pre}{cm.group(2)} {cm.group(3)}"
+                else: cond      = cond_raw
+
+                word    = re.sub(r"\s+", " ", parts[1])
+                quote   = "|".join(parts[2:]).strip()
+
             elif len(parts) == 2:
                 word    = re.sub(r"\s+", " ", parts[0])
                 cond    = f"state:{word.lower()}"
                 quote   = parts[1]
+
             else: continue
 
             if not word: continue

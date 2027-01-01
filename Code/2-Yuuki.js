@@ -19674,29 +19674,69 @@ const TAKAFUJI_STATS = [
         "image": "",
         "tiers": [
             {
-                "cond": "<= -50",
+                "cond": "state:split",
                 "word": "Split",
                 "quote": "Half the chairs around the table sit empty, and nobody wants to look each other in the eye."
             },
             {
-                "cond": ">= 5",
+                "cond": "pre,>= 5",
                 "word": "United",
-                "quote": "\"Whatever happens tomorrow, we're walking into that hall together.\""
+                "quote": "The clubroom is loud, warm, and packed with fresh Oojima Rolls—nothing can touch this crew."
             },
             {
-                "cond": ">= 3",
+                "cond": "pre,>= 3",
                 "word": "Solid",
-                "quote": "Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes without much whining."
+                "quote": "Snacks on the table, Oboro cracking jokes, and everyone hanging out like it's any other afternoon."
             },
             {
-                "cond": ">= 1",
+                "cond": "pre,>= 1",
                 "word": "Supportive",
-                "quote": "They dragged you into this race, and they're not about to let you sink alone."
+                "quote": "Just a cozy snack club trying to enjoy their afternoon before politics barges through the door."
             },
             {
-                "cond": "< 1",
+                "cond": "pre,< 1",
                 "word": "Tense",
-                "quote": "Short tempers, late nights, and quiet glances wondering if this campaign is costing the club too much."
+                "quote": "The clubroom feels unusually quiet, with everyone glancing sideways over Satsuki's disbandment rumors."
+            },
+            {
+                "cond": "primary,>= 5",
+                "word": "United",
+                "quote": "\"Ten percent? Please—we're dragging this snack club straight into the Runoff!\""
+            },
+            {
+                "cond": "primary,>= 3",
+                "word": "Solid",
+                "quote": "Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes for the Primary push."
+            },
+            {
+                "cond": "primary,>= 1",
+                "word": "Supportive",
+                "quote": "They dragged you into this race, and they're not about to let you miss the 10% cutoff alone."
+            },
+            {
+                "cond": "primary,< 1",
+                "word": "Tense",
+                "quote": "Late nights and empty snack tins have everyone wondering if running for Primary was a mistake."
+            },
+            {
+                "cond": "runoff,>= 5",
+                "word": "United",
+                "quote": "\"Whatever happens tomorrow, we're walking into that Main Hall together.\""
+            },
+            {
+                "cond": "runoff,>= 3",
+                "word": "Solid",
+                "quote": "Battle-tested from the Primary, the whole crew is running shifts like a real campaign HQ."
+            },
+            {
+                "cond": "runoff,>= 1",
+                "word": "Supportive",
+                "quote": "Tired, bruised, and outnumbered by the Big Three, yet nobody in the clubroom is backing down."
+            },
+            {
+                "cond": "runoff,< 1",
+                "word": "Tense",
+                "quote": "Short tempers, late nights, and quiet glances wondering if the Runoff is costing the club too much."
             }
         ]
     },
@@ -19707,7 +19747,7 @@ const TAKAFUJI_STATS = [
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Mouri.webp",
         "tiers": [
             {
-                "cond": "<= -50",
+                "cond": "state:burned",
                 "word": "Burned",
                 "quote": "\"I understand. Just close the door on your way out.\" Security's line goes permanently dead."
             },
@@ -19745,7 +19785,7 @@ const TAKAFUJI_STATS = [
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp",
         "tiers": [
             {
-                "cond": "<= -50",
+                "cond": "state:hostile",
                 "word": "Hostile",
                 "quote": "The easygoing grin is gone behind that mask. General Affairs isn't playing nice anymore."
             },
@@ -19887,6 +19927,11 @@ const TAKAFUJI_STATS = [
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Mifuyu.webp",
         "tiers": [
             {
+                "cond": "state:out",
+                "word": "Out",
+                "quote": "Her desk is cleared of its color-coded binders, leaving only a neatly folded note beside the empty budget tin."
+            },
+            {
                 "cond": ">= 4",
                 "word": "Devoted",
                 "quote": "\"Every receipt is color-coded and cross-checked. Just focus on the crowd, Yuuki—I have the rest.\""
@@ -19920,7 +19965,7 @@ const TAKAFUJI_STATS = [
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp",
         "tiers": [
             {
-                "cond": "<= -50",
+                "cond": "state:burned",
                 "word": "Burned",
                 "quote": "\"Good. Get out.\" The door shuts with a click that feels permanent."
             },
@@ -20956,14 +21001,16 @@ const TAKAFUJI_STINGER_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/
 }
 
 .tk-stat-card.is-maxed {
-    background      : #006464;
-    border-color    : #339999 !important;
+    background      : #146c43;
+    border-color    : #2fa36b !important;
 }
 
 .tk-stat-card.is-maxed:hover {
-    background      : #007474;
-    border-color    : #4db8b8 !important;
+    background      : #198754;
+    border-color    : #46c286 !important;
 }
+
+.tk-stat-card.is-maxed .tk-stat-status {color: #ffffff}
 
 .tk-stat-card.is-sentinel {
     background      : #111315;
@@ -20972,7 +21019,7 @@ const TAKAFUJI_STINGER_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/
 }
 
 .tk-stat-card.is-sentinel .tk-stat-name     {color: #d1d5db}
-.tk-stat-card.is-sentinel .tk-stat-status   {color: #9ca3af}
+.tk-stat-card.is-sentinel .tk-stat-status   {color: #d1d5db}
 
 .tk-stat-avatar {
     width           : 32px;
@@ -23308,6 +23355,18 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         function showTooltipFor(target) {
+            if (
+                !target.classList.contains("tk-credits-tip")            &&
+                !target.classList.contains("tk-end-tip")                &&
+                !target.classList.contains("tk-stat-tip")               &&
+                typeof window                           !== "undefined" &&
+                typeof window.takafujiGetSettings       === "function"  &&
+                window.takafujiGetSettings().tooltips   === false
+            ) {
+                hideTooltip();
+                return;
+            }
+
             const text      = target.getAttribute("data-tip");
             const title     = target.getAttribute("data-tip-title");
             const imgUrl    = target.getAttribute("data-tip-img");
@@ -26593,7 +26652,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     const TAKAFUJI_STAT_CAPS_DISPLAY = {
         yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
-        satsuki : {Conservatives: 6, Clubs: 6, FinAid: 6, Ami: 6, Hazuki: 6, Yuuki: 8}
+        satsuki : {Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
     };
 
     function getStatDisplayValue(key, st, mode) {
@@ -26601,15 +26660,25 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return Number(st[key]) || 0;
     }
 
-    function evalStatTierCond(rawCond, val, ctx) {
-        const c = String(rawCond || "").trim().replace(/\s+/g, " ");
+    function evalStatTierCond(rawCond, val, ctx, key) {
+        let c = String(rawCond || "").trim().replace(/\s+/g, " ");
         if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-        if (c === "state:out"           || c === "sentinel:chisatoLeft")    return {matched: ctx.chisatoLeft,       sentinel: true,     hideNum: true};
-        if (c === "state:reconciled"    || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
-        if (c === "state:dismissed"     || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
-        if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
-        if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
+        if (c === "state:split")                                            return {matched: val <= -50,                                            sentinel: true,     hideNum: true};
+        if (c === "state:burned")                                           return {matched: val <= -50,                                            sentinel: true,     hideNum: true};
+        if (c === "state:hostile")                                          return {matched: val <= -50,                                            sentinel: true,     hideNum: true};
+        if (c === "state:out"           || c === "sentinel:chisatoLeft")    return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : ctx.chisatoLeft,   sentinel: true,     hideNum: true};
+        if (c === "state:reconciled"    || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled,                                 sentinel: false,    hideNum: true};
+        if (c === "state:dismissed"     || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,                                      sentinel: true,     hideNum: true};
+        if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,                                    sentinel: true,     hideNum: true};
+        if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,                                    sentinel: true,     hideNum: true};
+
+        const pm = c.match(/^(pre|primary|runoff)\s*,\s*(.+)$/i);
+
+        if (pm) {
+            if (pm[1].toLowerCase() !== ctx.crcPhase) return {matched: false, sentinel: false, hideNum: false};
+            c = pm[2].trim();
+        }
 
         const m = c.match(/^(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
 
@@ -26638,15 +26707,21 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const defs  = (typeof TAKAFUJI_STATS !== "undefined" && Array.isArray(TAKAFUJI_STATS)) ? TAKAFUJI_STATS : [];
         const caps  = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
 
+        const crcSplit          = (Number(st.CRC) || 0) <= -50;
         const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
-        const chisatoLeft       = (Number(st.Chisato) || 0) <= -50 && !chisatoReconciled;
+        const chisatoLeft       = ((Number(st.Chisato) || 0) <= -50 || crcSplit) && !chisatoReconciled;
+        const mifuyuLeft        = (Number(st.Mifuyu) || 0) <= -50 || crcSplit;
         const amiDismissed      = Boolean(st.flags && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
         const yuukiWithdrawn    = (Number(st.Yuuki) || 0) <= -50;
         const yuukiForfeited    = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
+        const crcPhase          = st.primaryPassed ? "runoff" : ((st.answeredQids && st.answeredQids["Q06"]) ? "primary" : "pre");
 
         const ctx = {
+            crcSplit            : crcSplit,
+            crcPhase            : crcPhase,
             chisatoReconciled   : chisatoReconciled,
             chisatoLeft         : chisatoLeft,
+            mifuyuLeft          : mifuyuLeft,
             amiDismissed        : amiDismissed,
             yuukiWithdrawn      : yuukiWithdrawn,
             yuukiForfeited      : yuukiForfeited
@@ -26660,7 +26735,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             let hideNum = false;
 
             for (let i = 0; i < tiers.length; i++) {
-                const res = evalStatTierCond(tiers[i].cond, val, ctx);
+                const res = evalStatTierCond(tiers[i].cond, val, ctx, def.key);
 
                 if (res.matched) {
                     chosen  = tiers[i];
@@ -26732,7 +26807,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             list.forEach(function (item) {
                 const card      = document.createElement("div");
-                card.className  = "tk-stat-card mytooltip" + (item.image ? " has-img" : "") + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
+                card.className  = "tk-stat-card mytooltip tk-stat-tip" + (item.image ? " has-img" : "") + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
 
                 card.setAttribute("data-tip-title", item.text);
                 card.setAttribute("data-tip",       item.quote);
@@ -30452,7 +30527,7 @@ const takafujiState = {
 const ISSUE_KEY_TO_PK           = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 const YUUKI_BASE_MULT           = {1001: 0.155, 1002: 2.26, 1003: 0.77};
 const YUUKI_STATE_VARS          = new Set(["Route", "Eighty", "Mouri", "Moheiji", "CRC", "Chisato", "Isara", "Michiru", "Mifuyu", "Budget", "Poise", "Satsuki"]);
-const YUUKI_STAT_CAPS           = {Poise: 6, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6};
+const YUUKI_STAT_CAPS           = {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6};
 const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);
 
 function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
@@ -31166,6 +31241,7 @@ function applyEffects(effects) {
     const hasChisatoEff     = effList.some(e => e.var === "Chisato");
     const chisatoWasActive  = (Number(takafujiState.Chisato) || 0) > -50;
     let mifuyuDelta         = 0;
+    let chisatoDelta        = 0;
 
     for (const eff of effList) {
         const {var: v, op, val} = eff;
@@ -31180,8 +31256,9 @@ function applyEffects(effects) {
         else if (["Eighty", "Mouri", "Moheiji", "CRC", "Chisato", "Isara", "Michiru", "Mifuyu", "Budget", "Poise", "Satsuki"].includes(v)) {
             let effVal = val;
 
-            if (v === "Chisato" && op === "add" && effVal <= -2 && effVal > -50 && chisatoWasActive && (Number(takafujiState.Mifuyu) || 0) >= 3)    effVal      += 1;
-            if (v === "Mifuyu"  && op === "add")                                                                                                    mifuyuDelta += effVal;
+            if (v === "Chisato" && op === "add" && effVal <= -2 && effVal > -50 && chisatoWasActive && (Number(takafujiState.Mifuyu) || 0) >= 3)    effVal          += 1;
+            if (v === "Mifuyu"  && op === "add")                                                                                                    mifuyuDelta     += effVal;
+            if (v === "Chisato" && op === "add" && effVal > -50)                                                                                    chisatoDelta    += effVal;
 
             let nextVal = op === "set" ? effVal : (takafujiState[v] || 0) + effVal;
             if (Object.prototype.hasOwnProperty.call(YUUKI_STAT_CAPS, v)) nextVal = Math.min(YUUKI_STAT_CAPS[v], nextVal);
@@ -31193,8 +31270,13 @@ function applyEffects(effects) {
         else if (v === "SatsukiPoll"    && val <= -50) zeroCandidate(1002);
     }
 
-    if      (chisatoWasActive   && (Number(takafujiState.Chisato) || 0) <= -50) takafujiState.Mifuyu    = (takafujiState.Mifuyu     || 0) - 2;
-    else if (!hasChisatoEff     && chisatoWasActive && mifuyuDelta      <= -2)  takafujiState.Chisato   = (takafujiState.Chisato    || 0) - 1;
+    if (chisatoWasActive && (Number(takafujiState.Chisato) || 0) <= -50) takafujiState.Mifuyu = (takafujiState.Mifuyu || 0) - 2;
+    else {
+        if      (chisatoDelta >=  2) takafujiState.Mifuyu = Math.min(YUUKI_STAT_CAPS.Mifuyu, (takafujiState.Mifuyu || 0) + 1);
+        else if (chisatoDelta <= -2) takafujiState.Mifuyu = (takafujiState.Mifuyu || 0) - 1;
+
+        if (!hasChisatoEff && chisatoWasActive && mifuyuDelta <= -2) takafujiState.Chisato = (takafujiState.Chisato || 0) - 1;
+    }
 
     let mouriDropped = false;
 

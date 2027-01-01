@@ -1404,6 +1404,15 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     text-align  : justify;
 }
 
+#takafuji_floating_tooltip .tk-tooltip-title {
+    font-weight     : 700;
+    color           : #ffffff;
+    margin-bottom   : 3px;
+    text-align      : left;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-quote {text-align: justify}
+
 #takafuji_floating_tooltip.has-img .tk-tooltip-text {
     flex        : 0 0 auto;
     width       : 296px;
@@ -1892,7 +1901,7 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     cursor          : pointer       !important;
 }
 
-body.tk-tooltips-off .mytooltip:not(.tk-credits-tip):not(.tk-end-tip) {
+body.tk-tooltips-off .mytooltip:not(.tk-credits-tip):not(.tk-end-tip):not(.tk-stat-tip) {
     border-bottom   : none      !important;
     text-decoration : none      !important;
     font-weight     : inherit   !important;
@@ -4246,16 +4255,17 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         }
 
         function showTooltipFor(target) {
-            if (!target.classList.contains("tk-credits-tip") && !target.classList.contains("tk-end-tip") && getTakafujiSettings().tooltips === false) {
+            if (!target.classList.contains("tk-credits-tip") && !target.classList.contains("tk-end-tip") && !target.classList.contains("tk-stat-tip") && getTakafujiSettings().tooltips === false) {
                 hideTooltip();
                 return;
             }
 
             const text      = target.getAttribute("data-tip");
+            const title     = target.getAttribute("data-tip-title");
             const imgUrl    = target.getAttribute("data-tip-img");
             const box       = getTooltipPortal();
 
-            if (!text || !box) {
+            if ((!text && !title) || !box) {
                 hideTooltip();
                 return;
             }
@@ -4286,9 +4296,24 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 bodyEl.appendChild(img);
             }
 
-            const txtEl         = document.createElement("div");
-            txtEl.className     = "tk-tooltip-text";
-            txtEl.textContent   = text;
+            const txtEl     = document.createElement("div");
+            txtEl.className = "tk-tooltip-text";
+
+            if (title) {
+                const titleEl       = document.createElement("div");
+                titleEl.className   = "tk-tooltip-title";
+                titleEl.textContent = title;
+
+                txtEl.appendChild(titleEl);
+            }
+
+            if (text) {
+                const quoteEl       = document.createElement("div");
+                quoteEl.className   = "tk-tooltip-quote";
+                quoteEl.textContent = text;
+
+                txtEl.appendChild(quoteEl);
+            }
 
             bodyEl  .appendChild(txtEl);
             box     .appendChild(bodyEl);

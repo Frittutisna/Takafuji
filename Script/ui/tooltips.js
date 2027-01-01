@@ -62,6 +62,18 @@ if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
     }
 
     function showTooltipFor(target) {
+        if (
+            !target.classList.contains("tk-credits-tip")            &&
+            !target.classList.contains("tk-end-tip")                &&
+            !target.classList.contains("tk-stat-tip")               &&
+            typeof window                           !== "undefined" &&
+            typeof window.takafujiGetSettings       === "function"  &&
+            window.takafujiGetSettings().tooltips   === false
+        ) {
+            hideTooltip();
+            return;
+        }
+
         const text      = target.getAttribute("data-tip");
         const title     = target.getAttribute("data-tip-title");
         const imgUrl    = target.getAttribute("data-tip-img");

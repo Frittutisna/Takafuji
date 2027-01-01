@@ -442,7 +442,7 @@ function computeTweetCounters(post, age, visibleRepliesCount) {
 
 const TAKAFUJI_STAT_CAPS_DISPLAY = {
     yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
-    satsuki : {Conservatives: 6, Clubs: 6, FinAid: 6, Ami: 6, Hazuki: 6, Yuuki: 8}
+    satsuki : {Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
 };
 
 function getStatDisplayValue(key, st, mode) {
@@ -450,15 +450,25 @@ function getStatDisplayValue(key, st, mode) {
     return Number(st[key]) || 0;
 }
 
-function evalStatTierCond(rawCond, val, ctx) {
-    const c = String(rawCond || "").trim().replace(/\s+/g, " ");
+function evalStatTierCond(rawCond, val, ctx, key) {
+    let c = String(rawCond || "").trim().replace(/\s+/g, " ");
     if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-    if (c === "state:out"           || c === "sentinel:chisatoLeft")    return {matched: ctx.chisatoLeft,       sentinel: true,     hideNum: true};
-    if (c === "state:reconciled"    || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
-    if (c === "state:dismissed"     || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
-    if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
-    if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
+    if (c === "state:split")                                            return {matched: val <= -50,                                            sentinel: true,     hideNum: true};
+    if (c === "state:burned")                                           return {matched: val <= -50,                                            sentinel: true,     hideNum: true};
+    if (c === "state:hostile")                                          return {matched: val <= -50,                                            sentinel: true,     hideNum: true};
+    if (c === "state:out"           || c === "sentinel:chisatoLeft")    return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : ctx.chisatoLeft,   sentinel: true,     hideNum: true};
+    if (c === "state:reconciled"    || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled,                                 sentinel: false,    hideNum: true};
+    if (c === "state:dismissed"     || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,                                      sentinel: true,     hideNum: true};
+    if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,                                    sentinel: true,     hideNum: true};
+    if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,                                    sentinel: true,     hideNum: true};
+
+    const pm = c.match(/^(pre|primary|runoff)\s*,\s*(.+)$/i);
+
+    if (pm) {
+        if (pm[1].toLowerCase() !== ctx.crcPhase) return {matched: false, sentinel: false, hideNum: false};
+        c = pm[2].trim();
+    }
 
     const m = c.match(/^(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
 
@@ -487,15 +497,21 @@ function buildStatItems() {
     const defs  = (typeof TAKAFUJI_STATS !== "undefined" && Array.isArray(TAKAFUJI_STATS)) ? TAKAFUJI_STATS : [];
     const caps  = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
 
+    const crcSplit          = (Number(st.CRC) || 0) <= -50;
     const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
-    const chisatoLeft       = (Number(st.Chisato) || 0) <= -50 && !chisatoReconciled;
+    const chisatoLeft       = ((Number(st.Chisato) || 0) <= -50 || crcSplit) && !chisatoReconciled;
+    const mifuyuLeft        = (Number(st.Mifuyu) || 0) <= -50 || crcSplit;
     const amiDismissed      = Boolean(st.flags && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
     const yuukiWithdrawn    = (Number(st.Yuuki) || 0) <= -50;
     const yuukiForfeited    = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
+    const crcPhase          = st.primaryPassed ? "runoff" : ((st.answeredQids && st.answeredQids["Q06"]) ? "primary" : "pre");
 
     const ctx = {
+        crcSplit            : crcSplit,
+        crcPhase            : crcPhase,
         chisatoReconciled   : chisatoReconciled,
         chisatoLeft         : chisatoLeft,
+        mifuyuLeft          : mifuyuLeft,
         amiDismissed        : amiDismissed,
         yuukiWithdrawn      : yuukiWithdrawn,
         yuukiForfeited      : yuukiForfeited
@@ -509,7 +525,7 @@ function buildStatItems() {
         let hideNum = false;
 
         for (let i = 0; i < tiers.length; i++) {
-            const res = evalStatTierCond(tiers[i].cond, val, ctx);
+            const res = evalStatTierCond(tiers[i].cond, val, ctx, def.key);
 
             if (res.matched) {
                 chosen  = tiers[i];
@@ -581,7 +597,7 @@ function renderStatsBoard(body) {
 
         list.forEach(function (item) {
             const card      = document.createElement("div");
-            card.className  = "tk-stat-card mytooltip" + (item.image ? " has-img" : "") + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
+            card.className  = "tk-stat-card mytooltip tk-stat-tip" + (item.image ? " has-img" : "") + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
 
             card.setAttribute("data-tip-title", item.text);
             card.setAttribute("data-tip",       item.quote);

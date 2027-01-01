@@ -158,14 +158,16 @@
 }
 
 .tk-stat-card.is-maxed {
-    background      : #006464;
-    border-color    : #339999 !important;
+    background      : #146c43;
+    border-color    : #2fa36b !important;
 }
 
 .tk-stat-card.is-maxed:hover {
-    background      : #007474;
-    border-color    : #4db8b8 !important;
+    background      : #198754;
+    border-color    : #46c286 !important;
 }
+
+.tk-stat-card.is-maxed .tk-stat-status {color: #ffffff}
 
 .tk-stat-card.is-sentinel {
     background      : #111315;
@@ -174,7 +176,7 @@
 }
 
 .tk-stat-card.is-sentinel .tk-stat-name     {color: #d1d5db}
-.tk-stat-card.is-sentinel .tk-stat-status   {color: #9ca3af}
+.tk-stat-card.is-sentinel .tk-stat-status   {color: #d1d5db}
 
 .tk-stat-avatar {
     width           : 32px;

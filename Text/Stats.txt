@@ -12,11 +12,19 @@ Yuuki/Budget
 <  1 | Depleted     | The budget tin echoes when you tap it. Hope you like hand-lettering cardboard scraps.
 
 Yuuki/CRC
-Split               | Half the chairs around the table sit empty, and nobody wants to look each other in the eye.
->=   5 | United     | "Whatever happens tomorrow, we're walking into that hall together."
->=   3 | Solid      | Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes without much whining.
->=   1 | Supportive | They dragged you into this race, and they're not about to let you sink alone.
-<    1 | Tense      | Short tempers, late nights, and quiet glances wondering if this campaign is costing the club too much.
+Split                       | Half the chairs around the table sit empty, and nobody wants to look each other in the eye.
+Pre,     >= 5 | United      | The clubroom is loud, warm, and packed with fresh Oojima Rolls—nothing can touch this crew.
+Pre,     >= 3 | Solid       | Snacks on the table, Oboro cracking jokes, and everyone hanging out like it's any other afternoon.
+Pre,     >= 1 | Supportive  | Just a cozy snack club trying to enjoy their afternoon before politics barges through the door.
+Pre,     <  1 | Tense       | The clubroom feels unusually quiet, with everyone glancing sideways over Satsuki's disbandment rumors.
+Primary, >= 5 | United      | "Ten percent? Please—we're dragging this snack club straight into the Runoff!"
+Primary, >= 3 | Solid       | Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes for the Primary push.
+Primary, >= 1 | Supportive  | They dragged you into this race, and they're not about to let you miss the 10% cutoff alone.
+Primary, <  1 | Tense       | Late nights and empty snack tins have everyone wondering if running for Primary was a mistake.
+Runoff,  >= 5 | United      | "Whatever happens tomorrow, we're walking into that Main Hall together."
+Runoff,  >= 3 | Solid       | Battle-tested from the Primary, the whole crew is running shifts like a real campaign HQ.
+Runoff,  >= 1 | Supportive  | Tired, bruised, and outnumbered by the Big Three, yet nobody in the clubroom is backing down.
+Runoff,  <  1 | Tense       | Short tempers, late nights, and quiet glances wondering if the Runoff is costing the club too much.
 
 Yuuki/Mouri
 Burned              | "I understand. Just close the door on your way out." Security's line goes permanently dead.
@@ -57,6 +65,7 @@ Yuuki/Michiru
 <  0 | Guarded      | Strictly two paces back, eyes flat, saying nothing at all unless you ask twice.
 
 Yuuki/Mifuyu
+Out                 | Her desk is cleared of its color-coded binders, leaving only a neatly folded note beside the empty budget tin.
 >= 4 | Devoted      | "Every receipt is color-coded and cross-checked. Just focus on the crowd, Yuuki—I have the rest."
 >= 2 | Supportive   | Calm, organized, and quietly steering the campaign out of trouble before anyone notices the cliff.
 >= 1 | Dependable   | She keeps the ledgers spotless and watches over Chisato from behind her neat stack of binders.
