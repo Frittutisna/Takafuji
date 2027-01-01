@@ -1267,6 +1267,9 @@ function finalizeTakafujiPrimary() {
     const moheijiPassed = (shareByCand[1003] || 0) >= 10;
     const yuukiPassed   = (shareByCand[1001] || 0) >= 10;
     const ayamePassed   = (shareByCand[1004] || 0) >= 10;
+    const endsAtPrimary = Boolean(majorityEnding || !satsukiPassed || !moheijiPassed || !yuukiPassed);
+
+    if (typeof window !== "undefined" && typeof window.takafujiRecordTransferPrimary === "function") window.takafujiRecordTransferPrimary(true, endsAtPrimary);
 
     if (majorityEnding) {
         takafujiState.forcedEnding = majorityEnding;

@@ -1,0 +1,243 @@
+#takafuji_transfer_panel {
+    width       : 100%          !important;
+    padding     : 10px 18px 6px !important;
+    box-sizing  : border-box    !important;
+}
+
+.tk-tr-card {
+    background      : var(--tk-tv-bg-top, rgba(0, 32, 36, 0.96)) !important;
+    border          : 1.5px solid var(--tk-tv-border, rgba(110, 195, 195, 0.36)) !important;
+    border-radius   : 7px !important;
+    padding         : 10px 14px 10px !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    box-sizing      : border-box !important;
+}
+
+.tk-tr-head {
+    display         : flex      !important;
+    justify-content : center    !important;
+    align-items     : center    !important;
+    margin-bottom   : 8px       !important;
+}
+
+#game_window #takafuji_tr_precinct_select.tk-tr-select, #takafuji_tr_precinct_select.tk-tr-select {
+    margin      : 0     !important;
+    max-width   : 260px !important;
+}
+
+.tk-tr-empty {
+    text-align  : center !important;
+    padding     : 28px 12px !important;
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+    font-size   : 13.5px !important;
+}
+
+.tk-tr-chart-scroll {
+    width       : 100%      !important;
+    overflow-x  : hidden    !important;
+    overflow-y  : hidden    !important;
+    user-select : none      !important;
+}
+
+.tk-tr-svg {
+    display     : block     !important;
+    max-width   : 100%      !important;
+    height      : auto      !important;
+    margin      : 0 auto    !important;
+}
+
+.tk-tr-col-head {
+    fill            : var(--tk-tv-meta, #cbe8e8);
+    font-size       : 12px;
+    font-weight     : 700;
+    letter-spacing  : 0.03em;
+}
+
+.tk-tr-ribbon {
+    cursor      : pointer;
+    transition  : opacity 0.14s ease;
+}
+
+.tk-tr-ribbon.is-retain     {opacity: 0.36}
+.tk-tr-ribbon.is-transfer   {opacity: 0.56}
+.tk-tr-ribbon.is-dimmed     {opacity: 0.10}
+.tk-tr-ribbon.is-active     {opacity: 0.88}
+
+.tk-tr-node {
+    cursor          : pointer;
+    stroke          : rgba(255, 255, 255, 0.32);
+    stroke-width    : 1;
+    transition      : opacity 0.14s ease, stroke 0.14s ease;
+}
+
+.tk-tr-node.is-dimmed {opacity: 0.35}
+
+.tk-tr-node.is-active {
+    opacity         : 1;
+    stroke          : #ffffff;
+    stroke-width    : 1.5;
+}
+
+.tk-tr-labels, .tk-tr-mid-pill {pointer-events: none}
+
+.tk-tr-lbl-name {
+    fill        : #ffffff;
+    font-size   : 12px;
+    font-weight : 600;
+}
+
+.tk-tr-lbl-pct {
+    fill        : var(--tk-tv-sub, #9cc6c6);
+    font-size   : 11px;
+    font-weight : 500;
+}
+
+.tk-tr-lbl-mid {
+    fill        : #ffffff;
+    font-size   : 10.5px;
+    font-weight : 600;
+}
+
+.tk-tr-lbl-mid-pct {
+    fill        : var(--tk-tv-sub, #9cc6c6);
+    font-size   : 9.5px;
+    font-weight : 500;
+}
+
+#takafuji_tr_tooltip {
+    position                : fixed !important;
+    z-index                 : 99999 !important;
+    pointer-events          : none !important;
+    opacity                 : 0 !important;
+    visibility              : hidden !important;
+    transition              : opacity 0.1s ease !important;
+    width                   : max-content !important;
+    min-width               : 240px !important;
+    max-width               : min(360px, calc(100vw - 24px)) !important;
+    background              : var(--tk-tooltip-bg, #122828) !important;
+    color                   : var(--tk-tooltip-fg, #f4fafa) !important;
+    border                  : 1.5px solid var(--tk-tooltip-border, #4aa3a3) !important;
+    border-radius           : 7px !important;
+    padding                 : 9px 11px !important;
+    box-shadow              : 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+    font-size               : 12.5px !important;
+    line-height             : 1.38 !important;
+    box-sizing              : border-box !important;
+    font-variant-numeric    : tabular-nums !important;
+}
+
+#takafuji_tr_tooltip.is-visible {
+    opacity     : 1         !important;
+    visibility  : visible   !important;
+}
+
+.tk-tr-tt-head {
+    padding-bottom  : 6px !important;
+    margin-bottom   : 6px !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.tk-tr-tt-head.is-centered                  {text-align     : center    !important}
+.tk-tr-tt-head.is-centered .tk-tr-tt-stage  {margin-bottom  : 0         !important}
+
+.tk-tr-tt-stage, .tk-tr-tt-sec-lbl {
+    font-size       : 11.5px !important;
+    font-weight     : 700 !important;
+    color           : var(--tk-map-tooltip-underline, #8ad8d8) !important;
+    margin-bottom   : 3px !important;
+}
+
+.tk-tr-tt-title {
+    display     : flex      !important;
+    align-items : center    !important;
+    gap         : 6px       !important;
+    flex-wrap   : wrap      !important;
+}
+
+.tk-tr-tt-swatch {
+    display         : inline-block !important;
+    width           : 10px !important;
+    height          : 10px !important;
+    border-radius   : 2px !important;
+    border          : 1px solid rgba(255, 255, 255, 0.45) !important;
+    flex-shrink     : 0 !important;
+}
+
+.tk-tr-tt-cand {
+    font-weight : 700 !important;
+    color       : #ffffff !important;
+}
+
+.tk-tr-tt-arrow {
+    font-size   : 9.5px !important;
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+}
+
+.tk-tr-tt-head-val {
+    margin-left : auto !important;
+    font-weight : 700 !important;
+    color       : #ffffff !important;
+    white-space : nowrap !important;
+}
+
+.tk-tr-tt-rows {
+    display         : flex      !important;
+    flex-direction  : column    !important;
+    gap             : 4px       !important;
+}
+
+.tk-tr-tt-stat {
+    display         : flex !important;
+    justify-content : space-between !important;
+    align-items     : center !important;
+    gap             : 14px !important;
+    color           : var(--tk-tv-meta, #cbe8e8) !important;
+}
+
+.tk-tr-tt-sec {margin-top: 0 !important}
+
+.tk-tr-tt-sec + .tk-tr-tt-sec {
+    margin-top  : 6px !important;
+    padding-top : 6px !important;
+    border-top  : 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.tk-tr-tt-row {
+    display                 : grid                          !important;
+    grid-template-columns   : 11px minmax(80px, 1fr) auto   !important;
+    align-items             : center                        !important;
+    gap                     : 7px                           !important;
+    margin                  : 2px 0                         !important;
+}
+
+.tk-tr-tt-name {
+    color       : #ffffff !important;
+    font-weight : 600 !important;
+    white-space : nowrap !important;
+}
+
+.tk-tr-tt-val {
+    text-align  : right !important;
+    color       : #ffffff !important;
+    font-weight : 600 !important;
+    white-space : nowrap !important;
+}
+
+.tk-tr-tt-muted {
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+    font-weight : 400 !important;
+}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_transfer_panel    {padding: 8px 6px 4px !important}
+    .tk-tr-card                 {padding: 8px 6px 8px !important}
+
+    .tk-tr-chart-scroll {
+        overflow-x                  : auto  !important;
+        -webkit-overflow-scrolling  : touch !important;
+        scrollbar-width             : thin  !important;
+    }
+
+    .tk-tr-svg                                                                                          {max-width: none !important}
+    #game_window #takafuji_tr_precinct_select.tk-tr-select, #takafuji_tr_precinct_select.tk-tr-select   {max-width: 100% !important}
+}

@@ -1,9 +1,162 @@
+const takafujiTransferState = {
+    opening         : null,
+    primary         : null,
+    elimPks         : [],
+    elimWeights     : null,
+    runoff          : null,
+    hasRunoff       : false,
+    endedAtPrimary  : false,
+    finalized       : false,
+    active          : false,
+    selectedSt      : "ALL",
+    hiddenNodes     : []
+};
+
+function trMakeEmptyCandMap() {return {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0}}
+
+function trCapturePrecinctSnapshot(useFinalState, overallFallback) {
+    const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+    const allCands  = [1001, 1002, 1003, 1004, 1005];
+    const byState   = {};
+    const total     = trMakeEmptyCandMap();
+    let grandTotal  = 0;
+
+    if (!ct) return {byState: byState, total: total, grandTotal: 0};
+    let stateRes = null;
+
+    if (useFinalState && Array.isArray(ct.final_state_results) && ct.final_state_results.length) stateRes = ct.final_state_results;
+    else if (!useFinalState) {
+        const prevFinal = ct.final_overall_results;
+        const prevState = ct.final_state_results;
+
+        ct.final_overall_results    = null;
+        ct.final_state_results      = null;
+
+        try {if (typeof getCachedA2StateResults === "function") stateRes = getCachedA2StateResults()} catch (e) {}
+
+        ct.final_overall_results    = prevFinal;
+        ct.final_state_results      = prevState;
+    }
+
+    if (Array.isArray(stateRes) && stateRes.length) {
+        for (const st of stateRes) {
+            const stPk  = Number(st.state);
+            const map   = trMakeEmptyCandMap();
+            const rows  = st.result || st.results || [];
+
+            for (const r of rows) {
+                const pk = Number(r.candidate);
+                if (!allCands.includes(pk)) continue;
+
+                const v     =   Math.max(0, Number(r.votes || r.popular_votes) || 0);
+                map[pk]     +=  v;
+                total[pk]   +=  v;
+                grandTotal  +=  v;
+            }
+
+            byState[stPk] = map;
+        }
+    }
+
+    if (grandTotal <= 0 && Array.isArray(ct.states_json) && ct.states_json.length && typeof computeExactTctEntries === "function") {
+        const prevFinal = ct.final_overall_results;
+        const prevState = ct.final_state_results;
+
+        if (!useFinalState) {
+            ct.final_overall_results    = null;
+            ct.final_state_results      = null;
+        }
+
+        for (const st of ct.states_json) {
+            const stPk  = Number(st.pk);
+            const pop   = Math.max(1, Number(st.fields && st.fields.popular_votes) || 1);
+            const abbr  = st.fields && st.fields.abbr;
+            const map   = trMakeEmptyCandMap();
+            let entries = [];
+
+            try {entries = computeExactTctEntries(abbr)} catch (e) {}
+
+            let sumPct = 0;
+            for (const e of entries) sumPct += Math.max(0, Number(e.pct) || 0);
+
+            if (sumPct > 0) {
+                for (const e of entries) {
+                    const pk = Number(e.pk);
+                    if (!allCands.includes(pk)) continue;
+
+                    const v     =   pop * (Math.max(0, Number(e.pct) || 0) / sumPct);
+                    map[pk]     +=  v;
+                    total[pk]   +=  v;
+                    grandTotal  +=  v;
+                }
+            }
+
+            byState[stPk] = map;
+        }
+
+        if (!useFinalState) {
+            ct.final_overall_results    = prevFinal;
+            ct.final_state_results      = prevState;
+        }
+    }
+
+    if (grandTotal <= 0 && Array.isArray(overallFallback) && overallFallback.length) {
+        for (const r of overallFallback) {
+            const pk = Number(r.candidate);
+            if (!allCands.includes(pk)) continue;
+
+            const v     =   Math.max(0, Number(r.popular_votes) || 0);
+            total[pk]   +=  v;
+            grandTotal  +=  v;
+        }
+    }
+
+    return {byState: byState, total: total, grandTotal: grandTotal};
+}
+
+function takafujiRecordTransferOpening() {
+    if (takafujiTransferState.opening) return takafujiTransferState.opening;
+    takafujiTransferState.opening = trCapturePrecinctSnapshot(false, null);
+
+    return takafujiTransferState.opening;
+}
+
+function takafujiRecordTransferPrimary(useFinalState, endedAtPrimary) {
+    if (takafujiTransferState.primary) {
+        if (endedAtPrimary) takafujiTransferState.endedAtPrimary = true;
+        return takafujiTransferState.primary;
+    }
+
+    takafujiTransferState.primary = trCapturePrecinctSnapshot(Boolean(useFinalState), null);
+    if (endedAtPrimary) takafujiTransferState.endedAtPrimary = true;
+
+    return takafujiTransferState.primary;
+}
+
+function takafujiFinalizeTransfer(overallResults) {
+    if (takafujiTransferState   .finalized) return;
+    if (!takafujiTransferState  .opening)   takafujiTransferState.opening = trCapturePrecinctSnapshot(false, overallResults);
+
+    const finalSnap = trCapturePrecinctSnapshot(true, overallResults);
+
+    if (takafujiTransferState.hasRunoff) takafujiTransferState.runoff = finalSnap;
+    else {
+        if (!takafujiTransferState.primary) takafujiTransferState.primary = finalSnap;
+        takafujiTransferState.runoff = null;
+    }
+
+    takafujiTransferState.finalized = true;
+}
+
 function takafujiTransferEliminatedVoters(eliminatedPks, transferMap, precinctOverrides) {
     if (typeof campaignTrail_temp === "undefined" || !Array.isArray(eliminatedPks) || !eliminatedPks.length) return;
     const ct = campaignTrail_temp;
 
     const elimList = eliminatedPks.map(Number).filter(function (pk) {return !(typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[pk])});
     if (!elimList.length) return;
+
+    if (!takafujiTransferState.primary) takafujiRecordTransferPrimary(false, false);
+    const recordedWeights = {};
 
     const elimSet       = new Set(elimList);
     const states        = ct.states_json                        || [];
@@ -143,12 +296,15 @@ function takafujiTransferEliminatedVoters(eliminatedPks, transferMap, precinctOv
                 }
             }
 
-            if (wTotal <= 0) continue;
+            if (wTotal <= 0)                    continue;
+            if (!recordedWeights[stPk])         recordedWeights[stPk]       = {};
+            if (!recordedWeights[stPk][ePk])    recordedWeights[stPk][ePk]  = {};
 
             for (const pair of validPairs) {
-                const rPk       = pair[0];
-                const share     = pair[1] / wTotal;
-                deltaRaw[rPk]   = (deltaRaw[rPk] || 0) + eRaw * share;
+                const rPk                       = pair[0];
+                const share                     = pair[1] / wTotal;
+                deltaRaw[rPk]                   = (deltaRaw[rPk] || 0) + eRaw * share;
+                recordedWeights[stPk][ePk][rPk] = share;
             }
         }
 
@@ -164,6 +320,10 @@ function takafujiTransferEliminatedVoters(eliminatedPks, transferMap, precinctOv
             mRow.fields.state_multiplier    = Math.max(0.00001, +(Number(mRow.fields.state_multiplier || 0) + dBaseMult).toFixed(4));
         }
     }
+
+    takafujiTransferState.elimPks       = elimList.slice();
+    takafujiTransferState.elimWeights   = recordedWeights;
+    takafujiTransferState.hasRunoff     = true;
 
     for (const ePk of elimList) {
         if (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) takafujiState.nuked[ePk] = true;
@@ -185,4 +345,10 @@ function takafujiTransferEliminatedVoters(eliminatedPks, transferMap, precinctOv
     if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
 }
 
-if (typeof window !== "undefined") window.takafujiTransferEliminatedVoters = takafujiTransferEliminatedVoters;
+if (typeof window !== "undefined") {
+    window.takafujiTransferEliminatedVoters = takafujiTransferEliminatedVoters;
+    window.takafujiRecordTransferOpening    = takafujiRecordTransferOpening;
+    window.takafujiRecordTransferPrimary    = takafujiRecordTransferPrimary;
+    window.takafujiFinalizeTransfer         = takafujiFinalizeTransfer;
+    window.takafujiGetTransferState         = function () {return takafujiTransferState};
+}

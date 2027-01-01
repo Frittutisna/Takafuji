@@ -309,7 +309,8 @@ function patchEndGameScreens(root) {
                 brkBtn.style.display = "none";
 
                 const tlActive  = typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive();
-                const activeVal = tlActive ? "timeline" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results")));
+                const trActive  = typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive();
+                const activeVal = tlActive ? "timeline" : (trActive ? "transfer" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"))));
                 let sel         = parent.querySelector("#takafuji_end_view_select");
 
                 if (!sel) {
@@ -321,7 +322,8 @@ function patchEndGameScreens(root) {
                         {val: "results",    label: "Results"},
                         {val: "map",        label: "Map"},
                         {val: "breakdown",  label: "Breakdown"},
-                        {val: "timeline",   label: "Timeline"}
+                        {val: "timeline",   label: "Timeline"},
+                        {val: "transfer",   label: "Transfer"}
                     ].forEach(function (opt) {
                         const o         = document.createElement("option");
                         o.value         = opt.val;
@@ -334,11 +336,21 @@ function patchEndGameScreens(root) {
                         const v = sel.value;
 
                         if (v === "timeline") {
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
                             if (typeof window !== "undefined" && typeof window.takafujiShowTimelineView === "function") window.takafujiShowTimelineView(parent);
+
+                            return;
+                        }
+
+                        if (v === "transfer") {
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+                            if (typeof window !== "undefined" && typeof window.takafujiShowTransferView === "function") window.takafujiShowTransferView(parent);
+
                             return;
                         }
 
                         if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+                        if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
 
                         if      (v === "results"    && !resBtn.disabled) resBtn.click();
                         else if (v === "map"        && !mapBtn.disabled) mapBtn.click();
@@ -356,8 +368,14 @@ function patchEndGameScreens(root) {
         }
     });
 
-    if (!root.querySelector("#takafuji_end_view_select") && typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive()) {
-        if (typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+    if (!root.querySelector("#takafuji_end_view_select")) {
+        if (typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive()) {
+            if (typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+        }
+
+        if (typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive()) {
+            if (typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+        }
     }
 
     root.querySelectorAll("h1, h2, h3, h4, p, div, span, u, strong").forEach(function (el) {
@@ -372,7 +390,7 @@ function patchEndGameScreens(root) {
         ) if (el.style.display !== "none") el.style.display = "none";
     });
 
-    const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none");
+    const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none" && !t.closest("#takafuji_transfer_panel"));
     allTables.forEach(function (tbl) {styleResultsTable(tbl, true)});
 
     const sortTab = root.querySelector("#sort_tab");
@@ -416,7 +434,7 @@ function patchEndGameScreens(root) {
     }
 
     const stateSelects = Array.from(root.querySelectorAll("select")).filter(function (s) {
-        return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.offsetParent !== null;
+        return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.id !== "takafuji_tr_precinct_select" && s.offsetParent !== null;
     });
 
     if (stateSelects.length === 2 && !stateSelects[0].closest(".takafuji-state-controls")) {

@@ -10,6 +10,7 @@ _CSS_FILES = [
     "broadcast.css",
     "results.css",
     "timeline.css",
+    "transfer.css",
     "music_player.css",
     "responsive.css",
 ]
@@ -20,6 +21,7 @@ _JS_FILES = [
     "support_panels.js",
     "voter_transfers.js",
     "polling_timeline.js",
+    "transfer_view.js",
     "social_media.js",
     "ui_polish.js",
     "election_night.js",

@@ -96,6 +96,7 @@ function tlEnsureBaseline() {
     }
 
     const shares = tlCaptureCurrentShares(false);
+    if (typeof window !== "undefined" && typeof window.takafujiRecordTransferOpening === "function") window.takafujiRecordTransferOpening();
 
     if (ct && prevPa && prevPa.length > 0 && takafujiTimelineState.points.length === 0) {
         ct.player_answers = prevPa;
@@ -175,6 +176,7 @@ function takafujiFinalizeTimeline(overallResults) {
     }
 
     takafujiTimelineState.finalized = true;
+    if (typeof window !== "undefined" && typeof window.takafujiFinalizeTransfer === "function") window.takafujiFinalizeTransfer(overallResults);
 }
 
 function tlGetCandidateMeta() {
@@ -184,12 +186,15 @@ function tlGetCandidateMeta() {
 
     for (const c of candJson) {
         if (!c || !c.fields || c.fields.running_mate) continue;
-        const pk = Number(c.pk);
+
+        const pk        = Number(c.pk);
+        const rawLast   = (c.fields.last_name || "").trim() || ("Candidate " + pk);
+        const dispName  = (pk === 1005 || /^independents$/i.test(rawLast)) ? "Others" : rawLast;
 
         map[pk] = {
             pk          : pk,
-            name        : (c.fields.last_name   || "").trim() || ("Candidate " + pk),
-            fullName    : ((c.fields.first_name || "") + " " + (c.fields.last_name || "")).trim() || ("Candidate " + pk),
+            name        : dispName,
+            fullName    : ((c.fields.first_name || "") + " " + rawLast).trim() || ("Candidate " + pk),
             color       : c.fields.color_hex    || "#888888"
         };
     }
@@ -338,7 +343,7 @@ function renderTakafujiTimelinePanel(panel) {
     const padB          = 26;
     const n             = seriesPts.length;
     const availW        = Math.max(240, (panel.clientWidth || 720) - (isMobile ? 34 : 66) - yAxisW);
-    const plotSvgW      = isMobile ? Math.max(availW, Math.round((n - 1) * 34 + padL + padR)) : Math.max(540, availW);
+    const plotSvgW      = isMobile ? Math.max(availW, Math.round((n - 1) * 18 + padL + padR)) : Math.max(540, availW);
     const plotW         = plotSvgW - padL - padR;
 
     function xFor(i) {return n <= 1 ? (padL + plotW / 2) : (padL + (i / (n - 1)) * plotW)}
@@ -562,6 +567,8 @@ if (typeof window !== "undefined" && !window._takafujiTlResizeBound) {
 function showTakafujiTimelineView(navParent) {
     const gw = document.getElementById("game_window");
     if (!gw || !navParent) return;
+
+    if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
 
     takafujiTimelineState.active        = true;
     const navAnchor                     = navParent.parentElement === gw ? navParent : (navParent.closest("#game_window > *") || navParent);

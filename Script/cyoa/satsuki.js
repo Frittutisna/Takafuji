@@ -705,6 +705,7 @@ cyoAdventure = function (a) {
     }
 
     if (wasQ10) {
+        if (typeof window !== "undefined" && typeof window.takafujiRecordTransferPrimary === "function") window.takafujiRecordTransferPrimary(false, false);
         transferSatsukiEliminated([1004, 1005]);
 
         if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineTransfer === "function") window.takafujiRecordTimelineTransfer({
