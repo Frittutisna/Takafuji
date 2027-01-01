@@ -1405,7 +1405,7 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     border-radius   : 7px                       !important;
     box-shadow      : none                      !important;
     width           : fit-content               !important;
-    min-width       : 200px                     !important;
+    min-width       : min(280px, 90%)           !important;
     max-width       : min(400px, 90%)           !important;
     left            : 0                         !important;
     right           : 0                         !important;
@@ -1445,6 +1445,8 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
 
 .overlay_window img {
     display         : block                     !important;
+    max-width       : calc(100% - 36px)         !important;
+    height          : auto                      !important;
     border          : 2px solid var(--tk-base)  !important;
     border-radius   : 5px                       !important;
     box-shadow      : none                      !important;
@@ -2902,15 +2904,23 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         const isEndings = activeMilestoneTab === "endings";
 
         if (aw) {
-            const wasEndings = aw.classList.contains("is-endings");
+            const wasEndings    = aw.classList.contains("is-endings");
+            const isVisible     = aw.style.display !== "none" && getComputedStyle(aw).display !== "none";
+            const prevRect      = (wasEndings !== isEndings && isVisible) ? aw.getBoundingClientRect() : null;
+
             aw.classList.toggle("is-endings", isEndings);
 
-            if (wasEndings !== isEndings && aw.style.display !== "none" && getComputedStyle(aw).display !== "none") requestAnimationFrame(function () {
-                const w = aw.offsetWidth    || (isEndings ? 320 : 680);
-                const h = aw.offsetHeight   || 420;
+            if (prevRect) {
+                const anchorCenterX = prevRect.left + prevRect.width / 2;
+                const anchorTop     = prevRect.top;
 
-                applyClampedFloatingPos(aw, (window.innerWidth - w) / 2, (window.innerHeight - h) / 2, w, h);
-            });
+                requestAnimationFrame(function () {
+                    const w = aw.offsetWidth    || (isEndings ? 320 : 680);
+                    const h = aw.offsetHeight   || 420;
+
+                    applyClampedFloatingPos(aw, anchorCenterX - w / 2, anchorTop, w, h);
+                });
+            }
         }
 
         syncMilestoneTabsUI();
