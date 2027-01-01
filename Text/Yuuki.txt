@@ -487,9 +487,12 @@ Within hours, Security moves to sideline Ayame.
 Asougi has a field day with the sloppy cover-up, though.)
 {CRC -= 1, Mouri += 1, Poll -= 1}
 [ ] Use his slip-up as leverage to demand full control
-(Mouri stares at you for a beat, then chuckles under his breath.
+[Mouri >= 1]: (Mouri stares at you for a beat, then chuckles under his breath.
 By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included.)
 {Mouri += 2, Budget = 4, Poll += 2}
+[Mouri < 1]: (Mouri's eyes go flat. "You haven't earned that kind of leverage yet, Oojima."
+He keeps the print shop locked and leaves your team on a tighter leash.)
+{Mouri -= 2, Poise -= 1}
 [ ] Make it clear that we no longer trust him
 ("I understand. Just close the door on your way out."
 Losing Security's backing leaves your team grinding out the Runoff on chump change.)
@@ -544,10 +547,16 @@ far beyond their means, she also begs you not to put her woes in the spotlight.
 Given that she works off-campus, any increased scrutiny on FinAid students
 could put her scholarship in danger. What do you do?
 [ ] Drag the Grant Conversion plan into the open and stake the whole campaign on defending them
-(Chisato stares at the pavement, unable to tell you that you just painted a target on Isara's back.)
+[Isara <= -1]: (Chisato stares at the pavement while Isara goes dead pale.
+The next morning, her volunteer badge sits in an envelope on the CRC table, and she avoids your hallway altogether.)
+{CRC -= 4, Chisato -= 1, FinAid -= 5, Gov -= 3, Isara -= 100}
+[Isara >= 0]: (Chisato stares at the pavement, unable to tell you that you just painted a target on Isara's back.)
 {CRC -= 4, Chisato -= 1, FinAid -= 5, Gov -= 3, Isara -= 3}
 [Route = A, B] Bring the issue privately to Mouri and ask if Security can step in behind the scenes to protect FinAid students
-("Too small a bloc, Oojima. Don't burn capital this early.")
+[Mouri >= 3]: (Mouri taps his pen twice, then nods. "Fine. I'll tell my patrols to stop hassling off-campus work permits."
+It isn't a full repeal, though Isara's shoulders visibly drop when you tell her.)
+{Mouri -= 1, FinAid -= 2, Gov += 1, Isara += 2, Poll += 1}
+[Mouri < 3]: ("Too small a bloc, Oojima. Don't burn capital this early.")
 {Mouri -= 2, FinAid += 2, Gov -= 1, Isara += 1}
 [ ] Respect her plea and keep FinAid off the campaign trail for now
 (Isara's shoulders drop in relief at not being put on a poster.
@@ -577,19 +586,30 @@ Q22-3. [Runoff] "Where did that guy go?" "I don't know, he was here a second ago
 Satsuki freezes for a while, then locks the door. She offers you protection on one condition:
 "Tell me everything between you and Hazuki."
 [ ] Spill every single detail and hold nothing back
-(You tell her everything, including that drunken kiss from way before the election.
+[Satsuki >= 0]: (You tell her everything, including that drunken kiss from way before the election.
 "..." "I think they're done?" "Good. Get out.")
 {Satsuki -= 100}
+[Fail]: (You tell her everything, including that drunken kiss from way before the election.
+Her eyes go ice-cold. Before you can finish,
+she swings the door wide open and steps aside as the dorm monitors rush in.)
+{Ending: Z4}
 [ ] Explain the situation honestly, leaving out the most intimate moments
-(You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss.
+[Satsuki >= 0, else 60%]: (You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss.
 She stares at you, unblinking, then lets you stay until the coast clears.)
 {Satsuki += 3}
+[Fail]: (You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss.
+She doesn't buy a word of it. "Convenient timing, Oojima-kun."
+She unlocks the door and steps out of the way right as the dorm monitors reach the hall.)
+{Ending: Z4}
 [ ] Give her the bare minimum required and keep it strictly business
-(You give her the short, awkward version and leave it at that.
+[Satsuki >= 0, else 45%]: (You give her the short, awkward version and leave it at that.
 She lets you wait until the footsteps pass,
 staring at you the whole time like you're about to steal her wallpaper.
 See also: [Last Week Tonight, S4E9])
 {Satsuki -= 1}
+[Fail]: (You give her the short, awkward version and leave it at that.
+"That won't do." She swings the door open to the search party before you can even grab the handle.)
+{Ending: Z4}
 
 Q23. [Runoff] Through way too many grumbles and three cans of Frenzy MAX apiece,
 Kii and Ai have surprisingly put real effort into the campaign poster.
@@ -643,11 +663,17 @@ When her breathing evens out, she wipes her eyes on your sleeve.
 "I called our parents. I'll be here for a while. Don't argue.")
 {Chisato += 6}
 [ ] Thank her for caring, but tell her that she should head home for now and clear her head
-(She sits up, folds her knees, then sinks her head into them for a while.
+[Chisato >= -2]: (She sits up, folds her knees, then sinks her head into them for a while.
 She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened.)
 {Chisato += 4, Optics += 1}
+[Chisato < -2]: (She sits up stiffly, wiping her eyes without looking at you.
+She still shows up for Town Hall prep at seven, though she barely speaks two words all morning.)
+{Chisato += 1, CRC -= 2, Poise -= 1}
 [ ] Tell her that everything is fine and her crying isn't helping anything
-("Fine. Do it yourself then." By noon, her desk is already empty.)
+[Chisato >= 0 and Mifuyu >= 2]: ("Fine. Do it yourself then." She slams the door behind her.
+By noon, Mifuyu manages to talk her out of handing in her badge, though Chisato refuses to sit anywhere near your desk.)
+{Chisato -= 4, Mifuyu -= 2, CRC -= 3, Poise -= 2, Poll -= 3}
+[Fail]: ("Fine. Do it yourself then." By noon, her desk is already empty.)
 {Chisato -= 100, Mifuyu -= 100, CRC -= 5, Poise -= 3, Poll -= 5}
 
 Q26. [Runoff] Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck,
@@ -775,7 +801,11 @@ What do you do about this?
 (You buy a round of Kopiko and talk it out face-to-face. At least you know they're still in your corner.)
 {CRC += 1, Optics += 1}
 [ ] Counter his pitch by promising to abolish the 80% Rule so clubs can spend their budgets off-campus freely
-(Creative clubs love the idea of open-market shopping.
+[Mouri >= 4]: (Creative clubs love the idea of open-market shopping.
+Mouri calls you into his office looking ready to snap a pen in half, though he stops short of pulling his team.
+"One more stunt like that and you're on your own, Oojima.")
+{Mouri -= 3, Poise -= 1, Clubs -= 2, Econ -= 2, Eighty += 1}
+[Mouri < 4]: (Creative clubs love the idea of open-market shopping.
 Mouri is the opposite of "creative clubs," though.
 By evening, he pulls his people out and leaves you running solo.)
 {Route = C, Budget = 1, Mouri -= 100, Clubs -= 2, Econ -= 2, Eighty += 1}
@@ -859,8 +889,11 @@ Mentioning the mistaken envelope turns her face bright red,
 then she talks about repeating a year from bad health and how Chisato dragged her into joining the CRC.
 "Look out for her, okay?" she says, stirring her chamomile tea.)
 {CRC += 1, Poise += 1, Mifuyu += 3}
-[ ] Michiru
-("How was it?" Between her delayed replies, she fingers the worn harmonica in her pocket.
+[Still a member] Michiru
+[Michiru < 0]: (She keeps two paces behind you the whole walk, barely touching her lunch.
+Before sunset, she slips away down a side corridor without a word and stops showing up to the clubroom altogether.)
+{Michiru -= 100}
+[Michiru >= 0]: ("How was it?" Between her delayed replies, she fingers the worn harmonica in her pocket.
 "The pasta was good. The rest was... long. I'm hungry..."
 You treat her to Joyfull and buy her a cheap necklace.
 When you ask her about the harmonica, she tells you about Kana,
@@ -868,7 +901,7 @@ her only friend from the foster home before she vanished,
 then murmurs that your color is "warm yellow."
 As you two walk back under the sunset, she finally confesses something to you...)
 {Michiru += 2}
-[ ] Isara
+[Still a member] Isara
 (Q30-1): (You and Isara spend all day knocking on doors and eating crow around town.
 Half your crew is still grumpy about the HR mess, but by sunset most of them show back up at HQ anyway.)
 {CRC += 25, Isara += 2}
@@ -916,14 +949,22 @@ but they're too late and your clubmates get the message anyway.
 You somehow make it out alive.)
 {Route = C, Budget = 1, Mouri -= 100, Gov -= 3, Michiru += 1}
 [ ] Keep the documents hidden and play along with Mouri to use the intel against Moheiji
-("Sorry for being late! I got stuck in uh... traffic. Yeah."
+[Michiru <= 0]: ("Sorry for being late! I got stuck in uh... traffic. Yeah."
+You're really, really bad at lying. Michiru reads your face in half a second,
+slips out the back door, and stops showing up to the clubroom altogether.)
+{Mouri += 3, Chisato -= 2, CRC -= 2, MoheijiPoll -= 2, Michiru -= 100}
+[Michiru > 0]: ("Sorry for being late! I got stuck in uh... traffic. Yeah."
 You're really, really bad at lying.)
 {Mouri += 3, Chisato -= 2, CRC -= 2, MoheijiPoll -= 2, Michiru -= 3}
 [ ] Put campaigning on hold and track down Michiru to tell her the whole truth about Kana and Mouri's cover-up
-(You barely escape the guards as you rush your way out and find Michiru by the River Lock Gate,
+[Michiru >= 2]: (You barely escape the guards as you rush your way out and find Michiru by the River Lock Gate,
 clutching Kana's harmonica to her chest. "Michiru! Michiru! I've got... I've got... [hyperventilating] She's here! Kana!"
 She rushes you, bawling her eyes out.)
 {CRC += 3, Gov -= 1, Michiru += 4}
+[Michiru < 2]: (You barely escape the guards and track Michiru down by the River Lock Gate.
+She flinches back at first, staring at you like you're another one of Mouri's handlers,
+before the hospital room number finally breaks through and she sinks to her knees crying.)
+{CRC += 1, Poise -= 1, Gov -= 1, Michiru += 2}
 
 Q33E. [Runoff] You have a rare day off in the middle of the hectic Runoff.
 Normally, you'd spend it catching your breath with Chisato or the rest of the CRC.
@@ -1112,8 +1153,11 @@ against your candidacy, alleging off-book funding and accounting irregularities.
 Clear your books by 6AM, or you'll be disqualified under Clause 12-C.
 How do you survive this?
 [Route = A, B] Call Mouri and ask Security's legal team to step in
-(Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit.)
+[Mouri >= 1]: (Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit.)
 {Mouri += 2, Gov += 4, Poise += 1, Optics += 1}
+[Mouri < 1]: (Mouri lets you sweat until 5:30AM before finally filing the procedural stay.
+You stay on the ballot, though word of the midnight scramble leaks before homeroom.)
+{Mouri -= 1, Gov += 2, Poise -= 2, Poll -= 2}
 [Still a member] Hand over our financial ledger right away and let Mifuyu dismantle their claims
 Q14BCD-3: (The Committee zooms straight in on Hazuki's 30,000 yen and calls it faculty financing.
 Mifuyu manages to refile it in time to keep you on the ballot, though word still gets out before homeroom.)
@@ -1154,9 +1198,12 @@ then asks, barely holding back tears: "Did you really do all this just for..."
 ("Who are you..." "Don't... just... don't... say anything," she follows, burying her face again.)
 {Chisato -= 5, CRC -= 5, Poise -= 2}
 [Q37E-2] Reassure her in secret that it's a trap. I'm going to blow up Moheiji's deal live on stage tomorrow
-(You lean in and whisper the plan. Chisato half-lifts her head, wipes her eyes on her hand, then grabs your shoulder.
+[Chisato >= 0]: (You lean in and whisper the plan. Chisato half-lifts her head, wipes her eyes on her hand, then grabs your shoulder.
 "God, you're such an IDIOT... Gah... Just... don't mess this up, okay?")
 {Chisato += 5, CRC += 3, Poise += 2}
+[Chisato < 0]: (You lean in and whisper the plan. Chisato doesn't reach for your shoulder this time, just stares at the empty table.
+"Save the heroics for tomorrow. I'll believe it when I see it.")
+{Chisato += 2, CRC += 1, Poise += 1}
 
 Q38E-Alt. [GA-Puppet, Q37E-3] Now that you've left Moheiji behind too,
 you walk back to find your clubroom cleared out down to the bare shelves.

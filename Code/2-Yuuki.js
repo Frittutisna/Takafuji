@@ -4615,7 +4615,7 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Mouri",
-                    "change": "-2"
+                    "change": "-1"
                 }
             ]
         }
@@ -4823,15 +4823,15 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Chisato",
-                    "change": "-100"
+                    "change": "-4"
                 },
                 {
                     "var": "CRC",
-                    "change": "-5"
+                    "change": "-3"
                 },
                 {
                     "var": "Poise",
-                    "change": "-3"
+                    "change": "-2"
                 }
             ]
         }
@@ -5167,16 +5167,12 @@ campaignTrail_temp.answers_json = [
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
-                    "var": "Route",
-                    "change": "= C"
-                },
-                {
-                    "var": "Budget",
-                    "change": "= 1"
-                },
-                {
                     "var": "Mouri",
-                    "change": "-100"
+                    "change": "-3"
+                },
+                {
+                    "var": "Poise",
+                    "change": "-1"
                 },
                 {
                     "var": "Eighty",
@@ -6229,7 +6225,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1001,
-            "answer_feedback": "Chisato stares at the pavement, unable to tell you that you just painted a target on Isara's back."
+            "answer_feedback": "Chisato stares at the pavement while Isara goes dead pale. The next morning, her volunteer badge sits in an envelope on the CRC table, and she avoids your hallway altogether."
         }
     },
     {
@@ -6238,7 +6234,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10064,
             "candidate": 1001,
-            "answer_feedback": "\"Too small a bloc, Oojima. Don't burn capital this early.\""
+            "answer_feedback": "Mouri taps his pen twice, then nods. \"Fine. I'll tell my patrols to stop hassling off-campus work permits.\" It isn't a full repeal, though Isara's shoulders visibly drop when you tell her."
         }
     },
     {
@@ -6364,7 +6360,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10078,
             "candidate": 1001,
-            "answer_feedback": "\"Fine. Do it yourself then.\" By noon, her desk is already empty."
+            "answer_feedback": "\"Fine. Do it yourself then.\" She slams the door behind her. By noon, Mifuyu manages to talk her out of handing in her badge, though Chisato refuses to sit anywhere near your desk."
         }
     },
     {
@@ -6553,7 +6549,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10099,
             "candidate": 1001,
-            "answer_feedback": "Creative clubs love the idea of open-market shopping. Mouri is the opposite of \"creative clubs,\" though. By evening, he pulls his people out and leaves you running solo."
+            "answer_feedback": "Creative clubs love the idea of open-market shopping. Mouri calls you into his office looking ready to snap a pen in half, though he stops short of pulling his team. \"One more stunt like that and you're on your own, Oojima.\""
         }
     },
     {
@@ -6625,7 +6621,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10107,
             "candidate": 1001,
-            "answer_feedback": "\"How was it?\" Between her delayed replies, she fingers the worn harmonica in her pocket. \"The pasta was good. The rest was... long. I'm hungry...\" You treat her to Joyfull and buy her a cheap necklace. When you ask her about the harmonica, she tells you about Kana, her only friend from the foster home before she vanished, then murmurs that your color is \"warm yellow.\" As you two walk back under the sunset, she finally confesses something to you..."
+            "answer_feedback": "She keeps two paces behind you the whole walk, barely touching her lunch. Before sunset, she slips away down a side corridor without a word and stops showing up to the clubroom altogether."
         }
     },
     {
@@ -7202,7 +7198,7 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30037,
         "fields": {
-            "answer": 10069,
+            "answer": 10064,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": 0.0968
@@ -7212,7 +7208,7 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30038,
         "fields": {
-            "answer": 10070,
+            "answer": 10069,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": 0.0968
@@ -7222,6 +7218,16 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30039,
         "fields": {
+            "answer": 10070,
+            "candidate": 1001,
+            "affected_candidate": 1001,
+            "global_multiplier": 0.0968
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 30040,
+        "fields": {
             "answer": 10071,
             "candidate": 1001,
             "affected_candidate": 1001,
@@ -7230,7 +7236,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30040,
+        "pk": 30041,
         "fields": {
             "answer": 10072,
             "candidate": 1001,
@@ -7240,17 +7246,17 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30041,
+        "pk": 30042,
         "fields": {
             "answer": 10078,
             "candidate": 1001,
             "affected_candidate": 1001,
-            "global_multiplier": -0.7742
+            "global_multiplier": -0.4645
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30042,
+        "pk": 30043,
         "fields": {
             "answer": 10079,
             "candidate": 1001,
@@ -7260,7 +7266,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30043,
+        "pk": 30044,
         "fields": {
             "answer": 10080,
             "candidate": 1001,
@@ -7270,7 +7276,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30044,
+        "pk": 30045,
         "fields": {
             "answer": 10081,
             "candidate": 1001,
@@ -7280,7 +7286,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30045,
+        "pk": 30046,
         "fields": {
             "answer": 10082,
             "candidate": 1001,
@@ -7290,7 +7296,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30046,
+        "pk": 30047,
         "fields": {
             "answer": 10083,
             "candidate": 1001,
@@ -7300,7 +7306,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30047,
+        "pk": 30048,
         "fields": {
             "answer": 10084,
             "candidate": 1001,
@@ -7310,7 +7316,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30048,
+        "pk": 30049,
         "fields": {
             "answer": 10085,
             "candidate": 1001,
@@ -7320,7 +7326,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30049,
+        "pk": 30050,
         "fields": {
             "answer": 10086,
             "candidate": 1001,
@@ -7330,7 +7336,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30050,
+        "pk": 30051,
         "fields": {
             "answer": 10087,
             "candidate": 1001,
@@ -7340,7 +7346,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30051,
+        "pk": 30052,
         "fields": {
             "answer": 10088,
             "candidate": 1001,
@@ -7350,7 +7356,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30052,
+        "pk": 30053,
         "fields": {
             "answer": 10089,
             "candidate": 1001,
@@ -7360,7 +7366,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30053,
+        "pk": 30054,
         "fields": {
             "answer": 10090,
             "candidate": 1001,
@@ -7370,7 +7376,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30054,
+        "pk": 30055,
         "fields": {
             "answer": 10091,
             "candidate": 1001,
@@ -7380,7 +7386,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30055,
+        "pk": 30056,
         "fields": {
             "answer": 10092,
             "candidate": 1001,
@@ -7390,7 +7396,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30056,
+        "pk": 30057,
         "fields": {
             "answer": 10093,
             "candidate": 1001,
@@ -7400,7 +7406,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30057,
+        "pk": 30058,
         "fields": {
             "answer": 10095,
             "candidate": 1001,
@@ -7410,7 +7416,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30058,
+        "pk": 30059,
         "fields": {
             "answer": 10096,
             "candidate": 1001,
@@ -7420,7 +7426,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30059,
+        "pk": 30060,
         "fields": {
             "answer": 10097,
             "candidate": 1001,
@@ -7430,7 +7436,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30060,
+        "pk": 30061,
         "fields": {
             "answer": 10100,
             "candidate": 1001,
@@ -7440,7 +7446,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30061,
+        "pk": 30062,
         "fields": {
             "answer": 10103,
             "candidate": 1001,
@@ -7450,7 +7456,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30062,
+        "pk": 30063,
         "fields": {
             "answer": 10104,
             "candidate": 1001,
@@ -7460,7 +7466,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30063,
+        "pk": 30064,
         "fields": {
             "answer": 10113,
             "candidate": 1001,
@@ -7470,7 +7476,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30064,
+        "pk": 30065,
         "fields": {
             "answer": 10113,
             "candidate": 1001,
@@ -7480,7 +7486,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30065,
+        "pk": 30066,
         "fields": {
             "answer": 10115,
             "candidate": 1001,
@@ -7490,7 +7496,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30066,
+        "pk": 30067,
         "fields": {
             "answer": 10116,
             "candidate": 1001,
@@ -7500,7 +7506,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30067,
+        "pk": 30068,
         "fields": {
             "answer": 10117,
             "candidate": 1001,
@@ -7510,7 +7516,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30068,
+        "pk": 30069,
         "fields": {
             "answer": 10118,
             "candidate": 1001,
@@ -7520,7 +7526,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30069,
+        "pk": 30070,
         "fields": {
             "answer": 10119,
             "candidate": 1001,
@@ -7530,7 +7536,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30070,
+        "pk": 30071,
         "fields": {
             "answer": 10120,
             "candidate": 1001,
@@ -7540,7 +7546,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30071,
+        "pk": 30072,
         "fields": {
             "answer": 10121,
             "candidate": 1001,
@@ -7550,7 +7556,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30072,
+        "pk": 30073,
         "fields": {
             "answer": 10122,
             "candidate": 1001,
@@ -7560,7 +7566,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30073,
+        "pk": 30074,
         "fields": {
             "answer": 10125,
             "candidate": 1001,
@@ -7570,7 +7576,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30074,
+        "pk": 30075,
         "fields": {
             "answer": 10128,
             "candidate": 1001,
@@ -7580,7 +7586,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30075,
+        "pk": 30076,
         "fields": {
             "answer": 10129,
             "candidate": 1001,
@@ -7590,7 +7596,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30076,
+        "pk": 30077,
         "fields": {
             "answer": 10130,
             "candidate": 1001,
@@ -8337,7 +8343,7 @@ campaignTrail_temp.answer_score_issue_json = [
         "fields": {
             "answer": 10064,
             "issue": 502,
-            "issue_score": 0.5,
+            "issue_score": -0.5,
             "issue_importance": 1.2
         }
     },
@@ -8347,7 +8353,7 @@ campaignTrail_temp.answer_score_issue_json = [
         "fields": {
             "answer": 10064,
             "issue": 503,
-            "issue_score": -0.25,
+            "issue_score": 0.25,
             "issue_importance": 0.6
         }
     },
@@ -12442,7 +12448,7 @@ const takafujiBank = {
                 "text": "Use his slip-up as leverage to demand full control",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Mouri >= 1]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -12461,6 +12467,22 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "Mouri stares at you for a beat, then chuckles under his breath. By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included."
+                    },
+                    {
+                        "cond": "[Mouri < 1]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            }
+                        ],
+                        "feedback": "Mouri's eyes go flat. \"You haven't earned that kind of leverage yet, Oojima.\" He keeps the print shop locked and leaves your team on a tighter leash."
                     }
                 ]
             },
@@ -12692,7 +12714,38 @@ const takafujiBank = {
                 "text": "Drag the Grant Conversion plan into the open and stake the whole campaign on defending them",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Isara <= -1]",
+                        "effects": [
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -4
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "FinAid",
+                                "op": "add",
+                                "val": -5
+                            },
+                            {
+                                "var": "Gov",
+                                "op": "add",
+                                "val": -3
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": -100
+                            }
+                        ],
+                        "feedback": "Chisato stares at the pavement while Isara goes dead pale. The next morning, her volunteer badge sits in an envelope on the CRC table, and she avoids your hallway altogether."
+                    },
+                    {
+                        "cond": "[Isara >= 0]",
                         "effects": [
                             {
                                 "var": "CRC",
@@ -12730,7 +12783,38 @@ const takafujiBank = {
                 "text": "Bring the issue privately to Mouri and ask if Security can step in behind the scenes to protect FinAid students",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Mouri >= 3]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "FinAid",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Gov",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": 1
+                            }
+                        ],
+                        "feedback": "Mouri taps his pen twice, then nods. \"Fine. I'll tell my patrols to stop hassling off-campus work permits.\" It isn't a full repeal, though Isara's shoulders visibly drop when you tell her."
+                    },
+                    {
+                        "cond": "[Mouri < 3]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -12874,7 +12958,7 @@ const takafujiBank = {
                 "text": "Spill every single detail and hold nothing back",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Satsuki >= 0]",
                         "effects": [
                             {
                                 "var": "Satsuki",
@@ -12883,6 +12967,17 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "You tell her everything, including that drunken kiss from way before the election. \"...\" \"I think they're done?\" \"Good. Get out.\""
+                    },
+                    {
+                        "cond": "[Fail]",
+                        "effects": [
+                            {
+                                "var": "Ending",
+                                "op": "ending",
+                                "val": "Z4"
+                            }
+                        ],
+                        "feedback": "You tell her everything, including that drunken kiss from way before the election. Her eyes go ice-cold. Before you can finish, she swings the door wide open and steps aside as the dorm monitors rush in."
                     }
                 ]
             },
@@ -12892,7 +12987,7 @@ const takafujiBank = {
                 "text": "Explain the situation honestly, leaving out the most intimate moments",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Satsuki >= 0, else 60%]",
                         "effects": [
                             {
                                 "var": "Satsuki",
@@ -12901,6 +12996,17 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss. She stares at you, unblinking, then lets you stay until the coast clears."
+                    },
+                    {
+                        "cond": "[Fail]",
+                        "effects": [
+                            {
+                                "var": "Ending",
+                                "op": "ending",
+                                "val": "Z4"
+                            }
+                        ],
+                        "feedback": "You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss. She doesn't buy a word of it. \"Convenient timing, Oojima-kun.\" She unlocks the door and steps out of the way right as the dorm monitors reach the hall."
                     }
                 ]
             },
@@ -12910,7 +13016,7 @@ const takafujiBank = {
                 "text": "Give her the bare minimum required and keep it strictly business",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Satsuki >= 0, else 45%]",
                         "effects": [
                             {
                                 "var": "Satsuki",
@@ -12919,6 +13025,17 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "You give her the short, awkward version and leave it at that. She lets you wait until the footsteps pass, staring at you the whole time like you're about to steal her wallpaper. See also: [Last Week Tonight, S4E9]"
+                    },
+                    {
+                        "cond": "[Fail]",
+                        "effects": [
+                            {
+                                "var": "Ending",
+                                "op": "ending",
+                                "val": "Z4"
+                            }
+                        ],
+                        "feedback": "You give her the short, awkward version and leave it at that. \"That won't do.\" She swings the door open to the search party before you can even grab the handle."
                     }
                 ]
             }
@@ -13143,7 +13260,7 @@ const takafujiBank = {
                 "text": "Thank her for caring, but tell her that she should head home for now and clear her head",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Chisato >= -2]",
                         "effects": [
                             {
                                 "var": "Chisato",
@@ -13157,6 +13274,27 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "She sits up, folds her knees, then sinks her head into them for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
+                    },
+                    {
+                        "cond": "[Chisato < -2]",
+                        "effects": [
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            }
+                        ],
+                        "feedback": "She sits up stiffly, wiping her eyes without looking at you. She still shows up for Town Hall prep at seven, though she barely speaks two words all morning."
                     }
                 ]
             },
@@ -13166,7 +13304,38 @@ const takafujiBank = {
                 "text": "Tell her that everything is fine and her crying isn't helping anything",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Chisato >= 0 and Mifuyu >= 2]",
+                        "effects": [
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -4
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -3
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -3
+                            }
+                        ],
+                        "feedback": "\"Fine. Do it yourself then.\" She slams the door behind her. By noon, Mifuyu manages to talk her out of handing in her badge, though Chisato refuses to sit anywhere near your desk."
+                    },
+                    {
+                        "cond": "[Fail]",
                         "effects": [
                             {
                                 "var": "Chisato",
@@ -14092,7 +14261,38 @@ const takafujiBank = {
                 "text": "Counter his pitch by promising to abolish the 80% Rule so clubs can spend their budgets off-campus freely",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Mouri >= 4]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -3
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Clubs",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Econ",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Eighty",
+                                "op": "add",
+                                "val": 1
+                            }
+                        ],
+                        "feedback": "Creative clubs love the idea of open-market shopping. Mouri calls you into his office looking ready to snap a pen in half, though he stops short of pulling his team. \"One more stunt like that and you're on your own, Oojima.\""
+                    },
+                    {
+                        "cond": "[Mouri < 4]",
                         "effects": [
                             {
                                 "var": "Route",
@@ -14585,11 +14785,22 @@ const takafujiBank = {
             },
             {
                 "index": 3,
-                "cond": "",
+                "cond": "Still a member",
                 "text": "Michiru",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Michiru < 0]",
+                        "effects": [
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": -100
+                            }
+                        ],
+                        "feedback": "She keeps two paces behind you the whole walk, barely touching her lunch. Before sunset, she slips away down a side corridor without a word and stops showing up to the clubroom altogether."
+                    },
+                    {
+                        "cond": "[Michiru >= 0]",
                         "effects": [
                             {
                                 "var": "Michiru",
@@ -14603,7 +14814,7 @@ const takafujiBank = {
             },
             {
                 "index": 4,
-                "cond": "",
+                "cond": "Still a member",
                 "text": "Isara",
                 "outcomes": [
                     {
@@ -14819,7 +15030,38 @@ const takafujiBank = {
                 "text": "Keep the documents hidden and play along with Mouri to use the intel against Moheiji",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Michiru <= 0]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": 3
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "MoheijiPoll",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": -100
+                            }
+                        ],
+                        "feedback": "\"Sorry for being late! I got stuck in uh... traffic. Yeah.\" You're really, really bad at lying. Michiru reads your face in half a second, slips out the back door, and stops showing up to the clubroom altogether."
+                    },
+                    {
+                        "cond": "[Michiru > 0]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -14857,7 +15099,7 @@ const takafujiBank = {
                 "text": "Put campaigning on hold and track down Michiru to tell her the whole truth about Kana and Mouri's cover-up",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Michiru >= 2]",
                         "effects": [
                             {
                                 "var": "CRC",
@@ -14876,6 +15118,32 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "You barely escape the guards as you rush your way out and find Michiru by the River Lock Gate, clutching Kana's harmonica to her chest. \"Michiru! Michiru! I've got... I've got... [hyperventilating] She's here! Kana!\" She rushes you, bawling her eyes out."
+                    },
+                    {
+                        "cond": "[Michiru < 2]",
+                        "effects": [
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Gov",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 2
+                            }
+                        ],
+                        "feedback": "You barely escape the guards and track Michiru down by the River Lock Gate. She flinches back at first, staring at you like you're another one of Mouri's handlers, before the hospital room number finally breaks through and she sinks to her knees crying."
                     }
                 ]
             }
@@ -16198,7 +16466,7 @@ const takafujiBank = {
                 "text": "Call Mouri and ask Security's legal team to step in",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Mouri >= 1]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -16222,6 +16490,32 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit."
+                    },
+                    {
+                        "cond": "[Mouri < 1]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Gov",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -2
+                            }
+                        ],
+                        "feedback": "Mouri lets you sweat until 5:30AM before finally filing the procedural stay. You stay on the ballot, though word of the midnight scramble leaks before homeroom."
                     }
                 ]
             },
@@ -16459,7 +16753,7 @@ const takafujiBank = {
                 "text": "Reassure her in secret that it's a trap. I'm going to blow up Moheiji's deal live on stage tomorrow",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Chisato >= 0]",
                         "effects": [
                             {
                                 "var": "Chisato",
@@ -16478,6 +16772,27 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "You lean in and whisper the plan. Chisato half-lifts her head, wipes her eyes on her hand, then grabs your shoulder. \"God, you're such an IDIOT... Gah... Just... don't mess this up, okay?\""
+                    },
+                    {
+                        "cond": "[Chisato < 0]",
+                        "effects": [
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": 1
+                            }
+                        ],
+                        "feedback": "You lean in and whisper the plan. Chisato doesn't reach for your shoulder this time, just stares at the empty table. \"Save the heroics for tomorrow. I'll believe it when I see it.\""
                     }
                 ]
             }
@@ -17463,6 +17778,10 @@ const takafujiEndings = {
     "Z3": {
         "title": "Clause 38-C",
         "html": "<h3>Z3: Clause 38-C</h3><p>Chisato: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"<br> General Affairs Marshal: \"Protocol is protocol. Just one more minute.\"</p><p>PA System (muffled, through the closed doors): \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\"<br> General Affairs Marshal (stepping aside with a breezy wave): \"All cleared up now, Candidate! Feel free to head on in.\"</p><p>Inside, technicians are already packing away the mics as students file for the exits. Chisato drops her weight into an empty chair in the front row. Across the hall, Moheiji steps out from the wings, waves from behind his mask, and strolls off talking to his staff.</p>"
+    },
+    "Z4": {
+        "title": "2AM Intruder",
+        "html": "<h3>Z4: 2AM Intruder</h3><p>The dorm monitors don't even let you grab your shoes before escorting you down to the lobby. By first period, the disciplinary slip is already on the Election Committee's desk, and Asougi's morning headline doesn't bother with quotation marks around the word \"intruder.\"</p><p>Your disqualification notice arrives before third period. Back in the CRC room, nobody knows where to look. Hazuki won't answer her phone, and across the quad, Satsuki walks past the bulletin board without slowing down for a second.</p>"
     }
 };
 
@@ -19294,7 +19613,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 56,
         "scope": "satsuki",
         "trigger": "ASQ18-1-A-3-1",
-        "gate": "SQ18-1-A-3-1-2",
+        "gate": "SQ18-1-A-3-1-2 && DateRevealed && Yuuki >= 5",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Joint press conference: Satsuki and Oojima debunk blackmail claim as ex-Treasury aide fabrication #Takafuji2010",
@@ -26352,7 +26671,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (atom === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
         if (atom === "AmiDismissed")    return Boolean(st.flags && st.flags["AmiDismissed"]);
         if (atom === "MoheijiRumors")   return Boolean(st.flags && st.flags["MoheijiRumors"]);
-        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50);
+        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
 
         const routeMatch = atom.match(/^Route\s*(=|==|!=)\s*([A-E](?:\s*,\s*[A-E])*)$/i);
 
@@ -26685,14 +27004,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let c = String(rawCond || "").trim().replace(/\s+/g, " ");
         if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-        if (c === "state:split")                                            return {matched: val <= -50, sentinel: true, hideNum: true};
-        if (c === "state:burned")                                           return {matched: val <= -50, sentinel: true, hideNum: true};
-        if (c === "state:hostile")                                          return {matched: val <= -50, sentinel: true, hideNum: true};
-        if (c === "state:out"           || c === "sentinel:chisatoLeft")    return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : (key === "Isara" ? ctx.isaraLeft : (key === "Michiru" ? ctx.michiruLeft : ctx.chisatoLeft)), sentinel: true, hideNum: true};
-        if (c === "state:reconciled"    || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
-        if (c === "state:dismissed"     || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
-        if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
-        if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
+        if (c === "state:split")                                                return {matched: val <= -50, sentinel: true, hideNum: true};
+        if (c === "state:burned")                                               return {matched: val <= -50, sentinel: true, hideNum: true};
+        if (c === "state:hostile")                                              return {matched: val <= -50, sentinel: true, hideNum: true};
+        if (c === "state:out"           || c === "sentinel:chisatoLeft")        return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : (key === "Isara" ? ctx.isaraLeft : (key === "Michiru" ? ctx.michiruLeft : ctx.chisatoLeft)), sentinel: true, hideNum: true};
+        if (c === "state:reconciled"    || c === "flag:chisatoReconciled")      return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+        if (c === "state:dismissed"     || c === "sentinel:amiDismissed")       return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
+        if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn")     return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
+        if (c === "state:eliminated"    || c === "sentinel:yuukiPrimaryOut")    return {matched: ctx.yuukiPrimaryOut,   sentinel: true,     hideNum: true};
+        if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited")     return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
 
         const pm = c.match(/^(pre|primary|runoff)\s*,\s*(.+)$/i);
 
@@ -26735,7 +27055,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const michiruLeft       = (Number(st.Michiru)   || 0) <= -50 || crcSplit;
         const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
         const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
-        const yuukiForfeited    = !yuukiWithdrawn       && Boolean(st.nuked && st.nuked[1001]);
+        const yuukiPrimaryOut   = Boolean(st.flags      && st.flags["yuukiPrimaryOut"]);
+        const yuukiForfeited    = !yuukiWithdrawn       && !yuukiPrimaryOut && Boolean(st.nuked && st.nuked[1001]);
         const crcPhase          = st.primaryPassed ? "runoff" : ((st.answeredQids && st.answeredQids["Q06"]) ? "primary" : "pre");
 
         const ctx = {
@@ -26748,6 +27069,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             michiruLeft         : michiruLeft,
             amiDismissed        : amiDismissed,
             yuukiWithdrawn      : yuukiWithdrawn,
+            yuukiPrimaryOut     : yuukiPrimaryOut,
             yuukiForfeited      : yuukiForfeited
         };
 
@@ -30551,7 +30873,7 @@ const ISSUE_KEY_TO_PK           = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504,
 const YUUKI_BASE_MULT           = {1001: 0.155, 1002: 2.26, 1003: 0.77};
 const YUUKI_STATE_VARS          = new Set(["Route", "Eighty", "Mouri", "Moheiji", "CRC", "Chisato", "Isara", "Michiru", "Mifuyu", "Budget", "Poise", "Satsuki"]);
 const YUUKI_STAT_CAPS           = {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6};
-const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);
+const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q22-3", "Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);
 
 function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
     const scores = computeYuukiAnswerScores(qid, choiceIdx, effects);
@@ -31179,6 +31501,27 @@ function formatYuukiEndingHtml(code, overall_results) {
         }
     }
 
+    if (takafujiState.Isara <= -50 && code === "C1") html = html.replace(
+        "Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front.",
+        "Out on the balcony, club members and FinAid students are yelling up from the courtyard."
+    );
+
+    if (takafujiState.Michiru <= -50 && code === "D3") {
+        html = html.replace(
+            "In the CRC room, Michiru stands by the corner with her hands jammed in her pockets while Chisato folds up leftover banners.",
+            "In the CRC room, Chisato folds up leftover banners in dead silence."
+        );
+
+        html = html.replace(
+            "In the CRC room, Michiru stands by the corner with her hands jammed in her pockets while Oboro folds up leftover banners.",
+            "In the CRC room, Oboro folds up leftover banners in dead silence."
+        );
+
+        html = html.replace("Mouri never shows up himself; Michiru's phone just buzzes once to tell her the whole thing is wrapped up.",        "Mouri never shows up himself.");
+        html = html.replace("Mouri never shows up himself; Michiru's phone just buzzes once to tell her the monitoring detail is wrapped up.",  "Mouri never shows up himself.");
+        html = html.replace("Walking to the station, Michiru stays three paces behind you the whole way.",                                      "You walk back to the station alone.");
+    }
+
     if (takafujiState.Satsuki >= 4) {
         if (code === "A3") {
             html = html.replace(
@@ -31247,6 +31590,8 @@ function choiceAllowed(cond, choiceText) {
 
         if (txt.includes("Chisato") && takafujiState.Chisato <= -50 && !F["chisatoReconciled"]) return false;
         if (txt.includes("Mifuyu")  && takafujiState.Mifuyu  <= -50)                            return false;
+        if (txt.includes("Isara")   && takafujiState.Isara   <= -50)                            return false;
+        if (txt.includes("Michiru") && takafujiState.Michiru <= -50)                            return false;
 
         return true;
     }
@@ -31258,7 +31603,53 @@ function choiceAllowed(cond, choiceText) {
     return true;
 }
 
-function resolveOutcome(choice) {
+function evalYuukiStatClause(clause) {
+    const mRange = clause.match(/^([A-Za-z]+)\s+(-?\d+)\.\.(-?\d+)$/);
+
+    if (mRange) {
+        const v = Number(takafujiState[mRange[1]]) || 0;
+        return v >= parseInt(mRange[2], 10) && v <= parseInt(mRange[3], 10);
+    }
+
+    const mCmp = clause.match(/^([A-Za-z]+)\s*(>=|<=|>|<|==)\s*(-?\d+)$/);
+    if (!mCmp) return null;
+
+    const v     = Number(takafujiState[mCmp[1]]) || 0;
+    const op    = mCmp[2];
+    const rhs   = parseInt(mCmp[3], 10);
+
+    if (op === ">=")    return v >=  rhs;
+    if (op === "<=")    return v <=  rhs;
+    if (op === ">")     return v >   rhs;
+    if (op === "<")     return v <   rhs;
+    if (op === "==")    return v === rhs;
+
+    return null;
+}
+
+function evalYuukiStatExpr(expr) {
+    const orParts   = expr.split(/\s+or\s+/i);
+    let sawAny      = false;
+
+    for (const orPart of orParts) {
+        const andParts  = orPart.split(/\s+and\s+/i);
+        let andOk       = true;
+
+        for (const raw of andParts) {
+            const res = evalYuukiStatClause(raw.trim());
+            if (res === null) return null;
+
+            sawAny = true;
+            if (!res) andOk = false;
+        }
+
+        if (andOk) return true;
+    }
+
+    return sawAny ? false : null;
+}
+
+function resolveOutcome(choice, qid) {
     const outs = choice.outcomes || [];
     if (outs.length <= 1) return outs[0] || {feedback: "", effects: []};
 
@@ -31278,25 +31669,20 @@ function resolveOutcome(choice) {
         const c = (o.cond || "").trim();
         if (!c) return o;
 
-        if (c === "(Route = B)"     && takafujiState.Route === "B")                             return o;
-        if (c === "(Route = C)"     && takafujiState.Route === "C")                             return o;
-        if (c === "(Route = D)"     && takafujiState.Route === "D")                             return o;
-        if (c === "(Q30-1)"         && takafujiState.flags["Q30-1"])                            return o;
-        if (c === "Q14BCD-3"        && takafujiState.flags["Q14BCD-3"])                         return o;
-        if (c === "Q14A-3"          && takafujiState.flags["Q14A-3"])                           return o;
-        if (c === "Q38E-1"          && takafujiState.flags["Q38E-1"])                           return o;
-        if (c === "Q38E-2"          && takafujiState.flags["Q38E-2"])                           return o;
-        if (c === "[Mouri >= 1]"    && takafujiState.Mouri >= 1)                                return o;
-        if (c === "[Mouri < 1]"     && takafujiState.Mouri <  1)                                return o;
-        if (c === "[Poise >= 3]"    && takafujiState.Poise >= 3)                                return o;
-        if (c === "[Poise 0..2]"    && takafujiState.Poise >= 0 && takafujiState.Poise <= 2)    return o;
-        if (c === "[Poise < 0]"     && takafujiState.Poise <  0)                                return o;
-        if (c === "[Poise < 3]"     && takafujiState.Poise <  3)                                return o;
+        if (c === "(Route = B)"     && takafujiState.Route === "B")     return o;
+        if (c === "(Route = C)"     && takafujiState.Route === "C")     return o;
+        if (c === "(Route = D)"     && takafujiState.Route === "D")     return o;
+        if (c === "(Q30-1)"         && takafujiState.flags["Q30-1"])    return o;
+        if (c === "Q14BCD-3"        && takafujiState.flags["Q14BCD-3"]) return o;
+        if (c === "Q14A-3"          && takafujiState.flags["Q14A-3"])   return o;
+        if (c === "Q38E-1"          && takafujiState.flags["Q38E-1"])   return o;
+        if (c === "Q38E-2"          && takafujiState.flags["Q38E-2"])   return o;
 
         const mGate = c.match(/^\[(.+),\s*else\s*(\d+)%\]$/);
 
         if (mGate) {
             const expr      = mGate[1];
+            const basePct   = parseInt(mGate[2], 10);
             let bestGap     = Infinity;
             const termRe    = /([A-Za-z]+)\s*>=\s*(-?\d+)/g;
             let tm;
@@ -31311,14 +31697,38 @@ function resolveOutcome(choice) {
                     else if (mifuyu <= -2) statVal -= 1;
                 }
 
+                if (qid === "Q39AD" && (tm[1] === "Poise" || tm[1] === "CRC") && (Number(takafujiState.Michiru) || 0) >= 4) statVal += 1;
+
+                if (qid === "Q39(BC/E-Alt)" && (tm[1] === "Poise" || tm[1] === "Chisato")) {
+                    const moh = Number(takafujiState.Moheiji) || 0;
+
+                    if      (moh >=   2) statVal += 2;
+                    else if (moh <= -50) statVal -= 2;
+                    else if (moh <=  -2) statVal -= 1;
+                }
+
                 const reqVal    = parseInt(tm[2], 10);
                 const gap       = Math.max(0, reqVal - statVal);
 
                 if (gap < bestGap) bestGap = gap;
             }
 
-            const prob = bestGap <= 0 ? 100 : (isFinite(bestGap) ? Math.max(35, 100 - bestGap * 10) : parseInt(mGate[2], 10));
+            let prob;
+
+            if (qid === "Q22-3")    prob = bestGap <= 0 ? 100 : (bestGap === 1      ? basePct : Math.max(10, basePct - 35));
+            else                    prob = bestGap <= 0 ? 100 : (isFinite(bestGap)  ? Math.max(35, 100 - bestGap * 10) : basePct);
+
             if (Math.random() * 100 < prob) return o;
+            continue;
+        }
+
+        const mBracket = c.match(/^\[(.+)\]$/);
+
+        if (mBracket && c !== "[Fail]") {
+            const evalRes = evalYuukiStatExpr(mBracket[1].trim());
+
+            if (evalRes === true)   return o;
+            if (evalRes === false)  continue;
         }
 
         const mPct = c.match(/^(\d+)%$/);
@@ -31341,7 +31751,7 @@ function applyEffects(effects) {
         const {var: v, op, val} = eff;
 
         if (op === "ending") {
-            if (["Z1", "Z2", "Z3"].includes(val)) takafujiState.forcedEnding = val;
+            if (["Z1", "Z2", "Z3", "Z4"].includes(val)) takafujiState.forcedEnding = val;
             continue;
         }
 
@@ -31509,7 +31919,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q33BCD") {
         if (choiceIdx === 1 && choiceAllowed("Still a member", "Chisato"))  return "Q33-1BCD";
-        if (choiceIdx === 3 && R === "D")                                   return "Q33-3BCD";
+        if (choiceIdx === 3 && R === "D" && takafujiState.Michiru > -50)    return "Q33-3BCD";
 
         return "Q34ABCD";
     }
@@ -31587,11 +31997,22 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q19C"  && F["ayameDisqualifiedC"])                                                                 promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
     if (qid === "Q20"   && F["ayameDisqualifiedC"] && !(takafujiState.seenQids && takafujiState.seenQids["Q19C"]))  promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
-    if (qid === "Q23"   && takafujiState.Route === "D")                                                             promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
+
+    if (qid === "Q21" && (Number(takafujiState.Isara) || 0) < 0) promptText = promptText.replace(
+        "Before you can even say sorry, however, she hands you two a small paper bag of surprisingly good homemade cookies she made at home using pancake mix and cheap margarine from the 100-yen store as thanks for letting her leave early.",
+        "Before you can even say sorry, however, she keeps two paces back and hugs her bag tighter, either to warm herself up on a cold night, or to shield herself from you."
+    );
+
+    if (qid === "Q23" && takafujiState.Route === "D") promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) promptText = promptText.replace(
         "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
         "Your team wheels out Non-chan's soapbox (now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
+    );
+
+    if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -2) promptText = promptText.replace(
+        "\"Sometimes it just doesn't work out, huh? I've been there before, fella. Say, care for a little chat inside?\"",
+        "\"Didn't think I'd be bailing out my favorite critic, you know? Care for a little chat inside, or do you want to keep digging?\""
     );
 
     if (qid === "Q32" && takafujiState.Route === "E") promptText = promptText.replace(
@@ -31628,6 +32049,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "as you find Chisato coming back to salvage whatever's left, sitting in the corner, folding herself as small as she can just so that the world hurts her less."
         );
     }
+
+    if (qid === "Q39AD" && (Number(takafujiState.Michiru) || 0) >= 4) promptText = "Halfway across campus, your phone buzzes with a one-line text from Michiru off Security's radio: \"River Lock Gate. Old storehouse side.\" " + promptText;
 
     if (qid === "Q39AD" && takafujiState.Chisato <= -50) promptText = promptText.replace(
         "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
@@ -31674,8 +32097,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     for (const ch of validChoices) {
         const aPk           = takafujiState.nextAnswerPk++;
-        const rawOut        = resolveOutcome(ch);
-        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
+        const rawOut        = resolveOutcome(ch, qid);
+        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: (rawOut.effects || []).map(e => ({...e}))};
         let chText          = ch.text;
 
         if (qid === "Q18A" && !takafujiState.ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Ayame's name is off the board", "Security disciplines the rogue Katagiri officers");
@@ -31793,11 +32216,60 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "how General Affairs' marshals just tried to lock you out of the hall."
         );
 
-        if (qid === "Q40E" && F["Q37E-3"] && ch.index === 3) chText = "Step up to the mic and say my piece before the polls open";
+        if (qid === "Q40E"  && F["Q37E-3"]                                  && ch.index === 3) chText = "Step up to the mic and say my piece before the polls open";
+        if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -2   && ch.index === 1) previewOut.effects.push({var: "Poise", op: "add", val: -1});
+
+        if (qid === "Q32" && takafujiState.Satsuki <= -50 && (ch.index === 3 || ch.index === 4)) {
+            previewOut.effects  = previewOut.effects.filter(e => e.var !== "Satsuki");
+            previewOut.feedback = (previewOut.feedback || "").trim() + " Across the plaza, Satsuki's aides don't even bother nodding back.";
+        }
+
+        if (qid === "Q33BCD" && F["Q30-1"] && (Number(takafujiState.Isara) || 0) >= 3 && ch.index === 4) previewOut.effects.push({var: "Poll", op: "add", val: 1});
+
+        if (qid === "Q34(-1ABCD/E)") {
+            if (takafujiState.Satsuki <= -50 && (ch.index === 2 || ch.index === 3)) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Her tone is noticeably icier than usual, drawing sharp murmurs from the front rows.";
+            } else if ((Number(takafujiState.Satsuki) || 0) >= 3 && ch.index === 1) {
+                previewOut.effects.push({var: "Poll", op: "add", val: 1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " For half a second, Satsuki hesitates before answering, and the hall notices.";
+            }
+        }
+
+        if (qid === "Q37E") {
+            const moh = Number(takafujiState.Moheiji) || 0;
+
+            if (moh >= 3) {
+                if (ch.index === 1) {
+                    previewOut.effects.push({var: "CRC", op: "add", val: 2});
+                    previewOut.feedback = (previewOut.feedback || "").trim() + " He even promises a quiet liaison seat to keep the CRC's charter safe.";
+                } else if (ch.index === 2) previewOut.effects.push({var: "Poise", op: "add", val: 1});
+            } else if (moh < 0 && ch.index === 1) {
+                previewOut.effects.push({var: "CRC", op: "add", val: -2});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " His smile doesn't reach his eyes. You can tell he's only keeping the CRC off the chopping block on a short leash.";
+            }
+        }
+
+        if (qid === "Q38ABCD" && (ch.index === 3 || ch.index === 4)) {
+            const moh = Number(takafujiState.Moheiji) || 0;
+
+            if (moh >= 2) {
+                previewOut.effects.push({var: "Poise", op: "add", val: 1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " General Affairs' own clerks seemed oddly slow to press the paperwork, giving you extra breathing room.";
+            } else if (moh <= -2) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " General Affairs stacked the docket with extra nuisance filings to bleed your morning dry.";
+            }
+        }
+
+        if (qid === "Q40ABCD" && ch.index === 3 && takafujiState.Satsuki <= -50) {
+            previewOut.effects  = previewOut.effects.filter(e => e.var !== "Satsuki");
+            previewOut.feedback = previewOut.feedback.replace("Satsuki gives you one small nod from the front row.", "Satsuki keeps her eyes locked straight ahead from the front row.");
+        }
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("\"No, just... don't. Let's just... save it for tomorrow, okay?\"",   "\"Save it for tomorrow,\" Chisato says flatly from the doorway.");
-            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway watching.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway, life deserted from her eyes.");
         }
 
         campaignTrail_temp.answers_json.push({
@@ -32000,18 +32472,20 @@ cyoAdventure = function (a) {
 
     const hadMouriBefore = takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !takafujiState.flags["mouriRejected"]);
 
-    if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2) takafujiState.flags["mouriRejected"]        = false;
-    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2) takafujiState.flags["nonchanLeft"]          = true;
-    if (takafujiState.currentQid === "Q33BCD"       && choiceIdx === 4) takafujiState.flags["nonchanLeft"]          = false;
-    if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3) takafujiState.flags["Q33-3BCD-3"]           = true;
-    if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"]         = true;
-    if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
-    if (takafujiState.currentQid === "Q38E")                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
+    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch, takafujiState.currentQid);
+
+    if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2 && outcome && outcome.cond === "[Mouri >= 1]")   takafujiState.flags["mouriRejected"]        = false;
+    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2)                                                 takafujiState.flags["nonchanLeft"]          = true;
+    if (takafujiState.currentQid === "Q33BCD"       && choiceIdx === 4)                                                 takafujiState.flags["nonchanLeft"]          = false;
+    if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3)                                                 takafujiState.flags["Q33-3BCD-3"]           = true;
+    if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4)                                                 takafujiState.flags["Q37BCD-Alt-4"]         = true;
+    if (takafujiState.currentQid === "Q37E")                                                                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
+    if (takafujiState.currentQid === "Q38E")                                                                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
 
     if ((takafujiState.Chisato <= -50 || takafujiState.CRC <= -50) && (
-        (takafujiState.currentQid === "Q38E"        && choiceIdx === 2) ||
+        (takafujiState.currentQid === "Q38E"        && choiceIdx === 2 && outcome && outcome.cond === "[Chisato >= 0]") ||
         (takafujiState.currentQid === "Q38E-Alt"    && choiceIdx === 1) ||
-        (takafujiState.currentQid === "Q40E"        && choiceIdx === 2 && takafujiState.flags["Q38E-1"])
+        (takafujiState.currentQid === "Q40E"        && choiceIdx === 2)
     )) takafujiState.flags["chisatoReconciled"] = true;
 
     const prevRoute = takafujiState.Route;
@@ -32024,8 +32498,6 @@ cyoAdventure = function (a) {
         if (takafujiState.currentQid    === "Q29"       && choiceIdx === 2)                                                                                     unlockAch("Long-Form Audit");
         if (takafujiState.currentQid    === "Q33-1BCD"  && choiceIdx === 1)                                                                                     unlockAch("Save the Date");
     }
-
-    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
 
     if (ansObj.fields._takafujiHiddenOutcome) {
         pushYuukiAnswerScores(ansPk, takafujiState.currentQid, choiceIdx, outcome.effects);
@@ -32179,7 +32651,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     if (code === "Z2") unlock("Kenkou Hoken");
 
     if (takafujiState.forcedEnding) {
-        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3"].includes(code) && isVeryEasy) unlock("Participation Ribbon");
+        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3", "Z4"].includes(code) && isVeryEasy) unlock("Participation Ribbon");
         return;
     }
 

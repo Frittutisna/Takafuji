@@ -43,7 +43,7 @@ const ISSUE_KEY_TO_PK           = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504,
 const YUUKI_BASE_MULT           = {1001: 0.155, 1002: 2.26, 1003: 0.77};
 const YUUKI_STATE_VARS          = new Set(["Route", "Eighty", "Mouri", "Moheiji", "CRC", "Chisato", "Isara", "Michiru", "Mifuyu", "Budget", "Poise", "Satsuki"]);
 const YUUKI_STAT_CAPS           = {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6};
-const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);
+const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q22-3", "Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);
 
 function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
     const scores = computeYuukiAnswerScores(qid, choiceIdx, effects);
@@ -671,6 +671,27 @@ function formatYuukiEndingHtml(code, overall_results) {
         }
     }
 
+    if (takafujiState.Isara <= -50 && code === "C1") html = html.replace(
+        "Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front.",
+        "Out on the balcony, club members and FinAid students are yelling up from the courtyard."
+    );
+
+    if (takafujiState.Michiru <= -50 && code === "D3") {
+        html = html.replace(
+            "In the CRC room, Michiru stands by the corner with her hands jammed in her pockets while Chisato folds up leftover banners.",
+            "In the CRC room, Chisato folds up leftover banners in dead silence."
+        );
+
+        html = html.replace(
+            "In the CRC room, Michiru stands by the corner with her hands jammed in her pockets while Oboro folds up leftover banners.",
+            "In the CRC room, Oboro folds up leftover banners in dead silence."
+        );
+
+        html = html.replace("Mouri never shows up himself; Michiru's phone just buzzes once to tell her the whole thing is wrapped up.",        "Mouri never shows up himself.");
+        html = html.replace("Mouri never shows up himself; Michiru's phone just buzzes once to tell her the monitoring detail is wrapped up.",  "Mouri never shows up himself.");
+        html = html.replace("Walking to the station, Michiru stays three paces behind you the whole way.",                                      "You walk back to the station alone.");
+    }
+
     if (takafujiState.Satsuki >= 4) {
         if (code === "A3") {
             html = html.replace(
@@ -739,6 +760,8 @@ function choiceAllowed(cond, choiceText) {
 
         if (txt.includes("Chisato") && takafujiState.Chisato <= -50 && !F["chisatoReconciled"]) return false;
         if (txt.includes("Mifuyu")  && takafujiState.Mifuyu  <= -50)                            return false;
+        if (txt.includes("Isara")   && takafujiState.Isara   <= -50)                            return false;
+        if (txt.includes("Michiru") && takafujiState.Michiru <= -50)                            return false;
 
         return true;
     }
@@ -750,7 +773,53 @@ function choiceAllowed(cond, choiceText) {
     return true;
 }
 
-function resolveOutcome(choice) {
+function evalYuukiStatClause(clause) {
+    const mRange = clause.match(/^([A-Za-z]+)\s+(-?\d+)\.\.(-?\d+)$/);
+
+    if (mRange) {
+        const v = Number(takafujiState[mRange[1]]) || 0;
+        return v >= parseInt(mRange[2], 10) && v <= parseInt(mRange[3], 10);
+    }
+
+    const mCmp = clause.match(/^([A-Za-z]+)\s*(>=|<=|>|<|==)\s*(-?\d+)$/);
+    if (!mCmp) return null;
+
+    const v     = Number(takafujiState[mCmp[1]]) || 0;
+    const op    = mCmp[2];
+    const rhs   = parseInt(mCmp[3], 10);
+
+    if (op === ">=")    return v >=  rhs;
+    if (op === "<=")    return v <=  rhs;
+    if (op === ">")     return v >   rhs;
+    if (op === "<")     return v <   rhs;
+    if (op === "==")    return v === rhs;
+
+    return null;
+}
+
+function evalYuukiStatExpr(expr) {
+    const orParts   = expr.split(/\s+or\s+/i);
+    let sawAny      = false;
+
+    for (const orPart of orParts) {
+        const andParts  = orPart.split(/\s+and\s+/i);
+        let andOk       = true;
+
+        for (const raw of andParts) {
+            const res = evalYuukiStatClause(raw.trim());
+            if (res === null) return null;
+
+            sawAny = true;
+            if (!res) andOk = false;
+        }
+
+        if (andOk) return true;
+    }
+
+    return sawAny ? false : null;
+}
+
+function resolveOutcome(choice, qid) {
     const outs = choice.outcomes || [];
     if (outs.length <= 1) return outs[0] || {feedback: "", effects: []};
 
@@ -770,25 +839,20 @@ function resolveOutcome(choice) {
         const c = (o.cond || "").trim();
         if (!c) return o;
 
-        if (c === "(Route = B)"     && takafujiState.Route === "B")                             return o;
-        if (c === "(Route = C)"     && takafujiState.Route === "C")                             return o;
-        if (c === "(Route = D)"     && takafujiState.Route === "D")                             return o;
-        if (c === "(Q30-1)"         && takafujiState.flags["Q30-1"])                            return o;
-        if (c === "Q14BCD-3"        && takafujiState.flags["Q14BCD-3"])                         return o;
-        if (c === "Q14A-3"          && takafujiState.flags["Q14A-3"])                           return o;
-        if (c === "Q38E-1"          && takafujiState.flags["Q38E-1"])                           return o;
-        if (c === "Q38E-2"          && takafujiState.flags["Q38E-2"])                           return o;
-        if (c === "[Mouri >= 1]"    && takafujiState.Mouri >= 1)                                return o;
-        if (c === "[Mouri < 1]"     && takafujiState.Mouri <  1)                                return o;
-        if (c === "[Poise >= 3]"    && takafujiState.Poise >= 3)                                return o;
-        if (c === "[Poise 0..2]"    && takafujiState.Poise >= 0 && takafujiState.Poise <= 2)    return o;
-        if (c === "[Poise < 0]"     && takafujiState.Poise <  0)                                return o;
-        if (c === "[Poise < 3]"     && takafujiState.Poise <  3)                                return o;
+        if (c === "(Route = B)"     && takafujiState.Route === "B")     return o;
+        if (c === "(Route = C)"     && takafujiState.Route === "C")     return o;
+        if (c === "(Route = D)"     && takafujiState.Route === "D")     return o;
+        if (c === "(Q30-1)"         && takafujiState.flags["Q30-1"])    return o;
+        if (c === "Q14BCD-3"        && takafujiState.flags["Q14BCD-3"]) return o;
+        if (c === "Q14A-3"          && takafujiState.flags["Q14A-3"])   return o;
+        if (c === "Q38E-1"          && takafujiState.flags["Q38E-1"])   return o;
+        if (c === "Q38E-2"          && takafujiState.flags["Q38E-2"])   return o;
 
         const mGate = c.match(/^\[(.+),\s*else\s*(\d+)%\]$/);
 
         if (mGate) {
             const expr      = mGate[1];
+            const basePct   = parseInt(mGate[2], 10);
             let bestGap     = Infinity;
             const termRe    = /([A-Za-z]+)\s*>=\s*(-?\d+)/g;
             let tm;
@@ -803,14 +867,38 @@ function resolveOutcome(choice) {
                     else if (mifuyu <= -2) statVal -= 1;
                 }
 
+                if (qid === "Q39AD" && (tm[1] === "Poise" || tm[1] === "CRC") && (Number(takafujiState.Michiru) || 0) >= 4) statVal += 1;
+
+                if (qid === "Q39(BC/E-Alt)" && (tm[1] === "Poise" || tm[1] === "Chisato")) {
+                    const moh = Number(takafujiState.Moheiji) || 0;
+
+                    if      (moh >=   2) statVal += 2;
+                    else if (moh <= -50) statVal -= 2;
+                    else if (moh <=  -2) statVal -= 1;
+                }
+
                 const reqVal    = parseInt(tm[2], 10);
                 const gap       = Math.max(0, reqVal - statVal);
 
                 if (gap < bestGap) bestGap = gap;
             }
 
-            const prob = bestGap <= 0 ? 100 : (isFinite(bestGap) ? Math.max(35, 100 - bestGap * 10) : parseInt(mGate[2], 10));
+            let prob;
+
+            if (qid === "Q22-3")    prob = bestGap <= 0 ? 100 : (bestGap === 1      ? basePct : Math.max(10, basePct - 35));
+            else                    prob = bestGap <= 0 ? 100 : (isFinite(bestGap)  ? Math.max(35, 100 - bestGap * 10) : basePct);
+
             if (Math.random() * 100 < prob) return o;
+            continue;
+        }
+
+        const mBracket = c.match(/^\[(.+)\]$/);
+
+        if (mBracket && c !== "[Fail]") {
+            const evalRes = evalYuukiStatExpr(mBracket[1].trim());
+
+            if (evalRes === true)   return o;
+            if (evalRes === false)  continue;
         }
 
         const mPct = c.match(/^(\d+)%$/);
@@ -833,7 +921,7 @@ function applyEffects(effects) {
         const {var: v, op, val} = eff;
 
         if (op === "ending") {
-            if (["Z1", "Z2", "Z3"].includes(val)) takafujiState.forcedEnding = val;
+            if (["Z1", "Z2", "Z3", "Z4"].includes(val)) takafujiState.forcedEnding = val;
             continue;
         }
 
@@ -1001,7 +1089,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q33BCD") {
         if (choiceIdx === 1 && choiceAllowed("Still a member", "Chisato"))  return "Q33-1BCD";
-        if (choiceIdx === 3 && R === "D")                                   return "Q33-3BCD";
+        if (choiceIdx === 3 && R === "D" && takafujiState.Michiru > -50)    return "Q33-3BCD";
 
         return "Q34ABCD";
     }
@@ -1079,11 +1167,22 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q19C"  && F["ayameDisqualifiedC"])                                                                 promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
     if (qid === "Q20"   && F["ayameDisqualifiedC"] && !(takafujiState.seenQids && takafujiState.seenQids["Q19C"]))  promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
-    if (qid === "Q23"   && takafujiState.Route === "D")                                                             promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
+
+    if (qid === "Q21" && (Number(takafujiState.Isara) || 0) < 0) promptText = promptText.replace(
+        "Before you can even say sorry, however, she hands you two a small paper bag of surprisingly good homemade cookies she made at home using pancake mix and cheap margarine from the 100-yen store as thanks for letting her leave early.",
+        "Before you can even say sorry, however, she keeps two paces back and hugs her bag tighter, either to warm herself up on a cold night, or to shield herself from you."
+    );
+
+    if (qid === "Q23" && takafujiState.Route === "D") promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) promptText = promptText.replace(
         "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
         "Your team wheels out Non-chan's soapbox (now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
+    );
+
+    if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -2) promptText = promptText.replace(
+        "\"Sometimes it just doesn't work out, huh? I've been there before, fella. Say, care for a little chat inside?\"",
+        "\"Didn't think I'd be bailing out my favorite critic, you know? Care for a little chat inside, or do you want to keep digging?\""
     );
 
     if (qid === "Q32" && takafujiState.Route === "E") promptText = promptText.replace(
@@ -1120,6 +1219,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "as you find Chisato coming back to salvage whatever's left, sitting in the corner, folding herself as small as she can just so that the world hurts her less."
         );
     }
+
+    if (qid === "Q39AD" && (Number(takafujiState.Michiru) || 0) >= 4) promptText = "Halfway across campus, your phone buzzes with a one-line text from Michiru off Security's radio: \"River Lock Gate. Old storehouse side.\" " + promptText;
 
     if (qid === "Q39AD" && takafujiState.Chisato <= -50) promptText = promptText.replace(
         "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
@@ -1166,8 +1267,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     for (const ch of validChoices) {
         const aPk           = takafujiState.nextAnswerPk++;
-        const rawOut        = resolveOutcome(ch);
-        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
+        const rawOut        = resolveOutcome(ch, qid);
+        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: (rawOut.effects || []).map(e => ({...e}))};
         let chText          = ch.text;
 
         if (qid === "Q18A" && !takafujiState.ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Ayame's name is off the board", "Security disciplines the rogue Katagiri officers");
@@ -1285,11 +1386,60 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "how General Affairs' marshals just tried to lock you out of the hall."
         );
 
-        if (qid === "Q40E" && F["Q37E-3"] && ch.index === 3) chText = "Step up to the mic and say my piece before the polls open";
+        if (qid === "Q40E"  && F["Q37E-3"]                                  && ch.index === 3) chText = "Step up to the mic and say my piece before the polls open";
+        if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -2   && ch.index === 1) previewOut.effects.push({var: "Poise", op: "add", val: -1});
+
+        if (qid === "Q32" && takafujiState.Satsuki <= -50 && (ch.index === 3 || ch.index === 4)) {
+            previewOut.effects  = previewOut.effects.filter(e => e.var !== "Satsuki");
+            previewOut.feedback = (previewOut.feedback || "").trim() + " Across the plaza, Satsuki's aides don't even bother nodding back.";
+        }
+
+        if (qid === "Q33BCD" && F["Q30-1"] && (Number(takafujiState.Isara) || 0) >= 3 && ch.index === 4) previewOut.effects.push({var: "Poll", op: "add", val: 1});
+
+        if (qid === "Q34(-1ABCD/E)") {
+            if (takafujiState.Satsuki <= -50 && (ch.index === 2 || ch.index === 3)) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Her tone is noticeably icier than usual, drawing sharp murmurs from the front rows.";
+            } else if ((Number(takafujiState.Satsuki) || 0) >= 3 && ch.index === 1) {
+                previewOut.effects.push({var: "Poll", op: "add", val: 1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " For half a second, Satsuki hesitates before answering, and the hall notices.";
+            }
+        }
+
+        if (qid === "Q37E") {
+            const moh = Number(takafujiState.Moheiji) || 0;
+
+            if (moh >= 3) {
+                if (ch.index === 1) {
+                    previewOut.effects.push({var: "CRC", op: "add", val: 2});
+                    previewOut.feedback = (previewOut.feedback || "").trim() + " He even promises a quiet liaison seat to keep the CRC's charter safe.";
+                } else if (ch.index === 2) previewOut.effects.push({var: "Poise", op: "add", val: 1});
+            } else if (moh < 0 && ch.index === 1) {
+                previewOut.effects.push({var: "CRC", op: "add", val: -2});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " His smile doesn't reach his eyes. You can tell he's only keeping the CRC off the chopping block on a short leash.";
+            }
+        }
+
+        if (qid === "Q38ABCD" && (ch.index === 3 || ch.index === 4)) {
+            const moh = Number(takafujiState.Moheiji) || 0;
+
+            if (moh >= 2) {
+                previewOut.effects.push({var: "Poise", op: "add", val: 1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " General Affairs' own clerks seemed oddly slow to press the paperwork, giving you extra breathing room.";
+            } else if (moh <= -2) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " General Affairs stacked the docket with extra nuisance filings to bleed your morning dry.";
+            }
+        }
+
+        if (qid === "Q40ABCD" && ch.index === 3 && takafujiState.Satsuki <= -50) {
+            previewOut.effects  = previewOut.effects.filter(e => e.var !== "Satsuki");
+            previewOut.feedback = previewOut.feedback.replace("Satsuki gives you one small nod from the front row.", "Satsuki keeps her eyes locked straight ahead from the front row.");
+        }
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("\"No, just... don't. Let's just... save it for tomorrow, okay?\"",   "\"Save it for tomorrow,\" Chisato says flatly from the doorway.");
-            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway watching.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway, life deserted from her eyes.");
         }
 
         campaignTrail_temp.answers_json.push({
@@ -1492,18 +1642,20 @@ cyoAdventure = function (a) {
 
     const hadMouriBefore = takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !takafujiState.flags["mouriRejected"]);
 
-    if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2) takafujiState.flags["mouriRejected"]        = false;
-    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2) takafujiState.flags["nonchanLeft"]          = true;
-    if (takafujiState.currentQid === "Q33BCD"       && choiceIdx === 4) takafujiState.flags["nonchanLeft"]          = false;
-    if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3) takafujiState.flags["Q33-3BCD-3"]           = true;
-    if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"]         = true;
-    if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
-    if (takafujiState.currentQid === "Q38E")                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
+    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch, takafujiState.currentQid);
+
+    if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2 && outcome && outcome.cond === "[Mouri >= 1]")   takafujiState.flags["mouriRejected"]        = false;
+    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2)                                                 takafujiState.flags["nonchanLeft"]          = true;
+    if (takafujiState.currentQid === "Q33BCD"       && choiceIdx === 4)                                                 takafujiState.flags["nonchanLeft"]          = false;
+    if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3)                                                 takafujiState.flags["Q33-3BCD-3"]           = true;
+    if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4)                                                 takafujiState.flags["Q37BCD-Alt-4"]         = true;
+    if (takafujiState.currentQid === "Q37E")                                                                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
+    if (takafujiState.currentQid === "Q38E")                                                                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
 
     if ((takafujiState.Chisato <= -50 || takafujiState.CRC <= -50) && (
-        (takafujiState.currentQid === "Q38E"        && choiceIdx === 2) ||
+        (takafujiState.currentQid === "Q38E"        && choiceIdx === 2 && outcome && outcome.cond === "[Chisato >= 0]") ||
         (takafujiState.currentQid === "Q38E-Alt"    && choiceIdx === 1) ||
-        (takafujiState.currentQid === "Q40E"        && choiceIdx === 2 && takafujiState.flags["Q38E-1"])
+        (takafujiState.currentQid === "Q40E"        && choiceIdx === 2)
     )) takafujiState.flags["chisatoReconciled"] = true;
 
     const prevRoute = takafujiState.Route;
@@ -1516,8 +1668,6 @@ cyoAdventure = function (a) {
         if (takafujiState.currentQid    === "Q29"       && choiceIdx === 2)                                                                                     unlockAch("Long-Form Audit");
         if (takafujiState.currentQid    === "Q33-1BCD"  && choiceIdx === 1)                                                                                     unlockAch("Save the Date");
     }
-
-    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
 
     if (ansObj.fields._takafujiHiddenOutcome) {
         pushYuukiAnswerScores(ansPk, takafujiState.currentQid, choiceIdx, outcome.effects);
@@ -1671,7 +1821,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     if (code === "Z2") unlock("Kenkou Hoken");
 
     if (takafujiState.forcedEnding) {
-        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3"].includes(code) && isVeryEasy) unlock("Participation Ribbon");
+        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3", "Z4"].includes(code) && isVeryEasy) unlock("Participation Ribbon");
         return;
     }
 

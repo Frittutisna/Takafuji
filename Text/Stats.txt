@@ -130,6 +130,7 @@ Satsuki/Hazuki
 
 Satsuki/Yuuki
 Withdrawn           | You feel like the ballot papers should have been marginally taller.
+Eliminated          | Missed the 10% Primary cutoff. The CRC's grassroots gamble ended before the Runoff even started.
 Forfeited           | Disqualified under Clause 14-B after bolting from the Main Hall, his seat on stage stands vacant.
 >= 5 | Close        | Foreign pastries, Kopiko, and an unguarded conversation you'd never let Ami put in a briefing memo.
 >= 3 | Warm         | "You're weirdly stubborn, Oojima-kun." You catch yourself checking his precinct numbers before Moheiji's.

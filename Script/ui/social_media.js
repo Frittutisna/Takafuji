@@ -121,7 +121,7 @@ function evalTweetAtom(rawAtom, st, mode) {
     if (atom === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
     if (atom === "AmiDismissed")    return Boolean(st.flags && st.flags["AmiDismissed"]);
     if (atom === "MoheijiRumors")   return Boolean(st.flags && st.flags["MoheijiRumors"]);
-    if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50);
+    if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
 
     const routeMatch = atom.match(/^Route\s*(=|==|!=)\s*([A-E](?:\s*,\s*[A-E])*)$/i);
 
@@ -454,14 +454,15 @@ function evalStatTierCond(rawCond, val, ctx, key) {
     let c = String(rawCond || "").trim().replace(/\s+/g, " ");
     if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-    if (c === "state:split")                                            return {matched: val <= -50, sentinel: true, hideNum: true};
-    if (c === "state:burned")                                           return {matched: val <= -50, sentinel: true, hideNum: true};
-    if (c === "state:hostile")                                          return {matched: val <= -50, sentinel: true, hideNum: true};
-    if (c === "state:out"           || c === "sentinel:chisatoLeft")    return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : (key === "Isara" ? ctx.isaraLeft : (key === "Michiru" ? ctx.michiruLeft : ctx.chisatoLeft)), sentinel: true, hideNum: true};
-    if (c === "state:reconciled"    || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
-    if (c === "state:dismissed"     || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
-    if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
-    if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
+    if (c === "state:split")                                                return {matched: val <= -50, sentinel: true, hideNum: true};
+    if (c === "state:burned")                                               return {matched: val <= -50, sentinel: true, hideNum: true};
+    if (c === "state:hostile")                                              return {matched: val <= -50, sentinel: true, hideNum: true};
+    if (c === "state:out"           || c === "sentinel:chisatoLeft")        return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : (key === "Isara" ? ctx.isaraLeft : (key === "Michiru" ? ctx.michiruLeft : ctx.chisatoLeft)), sentinel: true, hideNum: true};
+    if (c === "state:reconciled"    || c === "flag:chisatoReconciled")      return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+    if (c === "state:dismissed"     || c === "sentinel:amiDismissed")       return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
+    if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn")     return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
+    if (c === "state:eliminated"    || c === "sentinel:yuukiPrimaryOut")    return {matched: ctx.yuukiPrimaryOut,   sentinel: true,     hideNum: true};
+    if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited")     return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
 
     const pm = c.match(/^(pre|primary|runoff)\s*,\s*(.+)$/i);
 
@@ -504,7 +505,8 @@ function buildStatItems() {
     const michiruLeft       = (Number(st.Michiru)   || 0) <= -50 || crcSplit;
     const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
     const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
-    const yuukiForfeited    = !yuukiWithdrawn       && Boolean(st.nuked && st.nuked[1001]);
+    const yuukiPrimaryOut   = Boolean(st.flags      && st.flags["yuukiPrimaryOut"]);
+    const yuukiForfeited    = !yuukiWithdrawn       && !yuukiPrimaryOut && Boolean(st.nuked && st.nuked[1001]);
     const crcPhase          = st.primaryPassed ? "runoff" : ((st.answeredQids && st.answeredQids["Q06"]) ? "primary" : "pre");
 
     const ctx = {
@@ -517,6 +519,7 @@ function buildStatItems() {
         michiruLeft         : michiruLeft,
         amiDismissed        : amiDismissed,
         yuukiWithdrawn      : yuukiWithdrawn,
+        yuukiPrimaryOut     : yuukiPrimaryOut,
         yuukiForfeited      : yuukiForfeited
     };
 

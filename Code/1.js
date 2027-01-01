@@ -501,6 +501,9 @@ const TAKAFUJI_ENDING_CATALOG = {
     },
     "Z3": {
         "title": "Clause 38-C"
+    },
+    "Z4": {
+        "title": "2AM Intruder"
     }
 };
 

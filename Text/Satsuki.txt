@@ -145,15 +145,15 @@ She's going to miss your mother's memorial service.
 Worse, you spot her across the venue standing near the CRC booth.
 With your turn coming up, what do you do?
 [ ] Pull Hazuki aside for a face-to-face
-50%: ("I told you, I'm not going. Drop it."
+[Poise >= 4, else 60%]: ("I told you, I'm not going. Drop it."
 She turns back toward the booth before you can say anything else.
 You barely make it back to the mic in time.)
 {Hazuki -= 3, Poise -= 1}
-25%: ("You're really doing this right here?"
+[Poise >= 2, else 50%]: ("You're really doing this right here?"
 Neither of you notices Hidaka's camera
 until the flash goes off right next to the CRC table.)
 {Hazuki -= 4, Poll -= 3, Poise -= 2}
-25%: (You drag her into the back hallway, and neither of you backs down.
+[Fail]: (You drag her into the back hallway, and neither of you backs down.
 By the time she walks off, the queue is already over.)
 {Hazuki -= 4, Poll -= 6, Poise -= 3}
 [ ] Ignore her and focus on the speech
@@ -289,21 +289,28 @@ if she loses, she'll drop the cold act and finally tell you why she's cutting ti
 If she wins, you'll drop out of the Presidential race immediately.
 Do you take the deal?
 [ ] Yes, resolving my family's broken past is worth the risk
-("Checkmaaaate!" she yells aimlessly as she blunders her Lance.
+[Hazuki >= -3, else 45%]: ("Checkmaaaate!" she yells aimlessly as she blunders her Lance.
 "Are you sure about this?!"
 "Of course not! Dummmmmyyyyy!"
 "Here," you hand her a warm towel.
 She presses her face against the towel for too long, then starts talking about your mother,
 her birth, and the Shinonome name through held-back tears.)
 {Hazuki += 5, Poise -= 1, Poll -= 1}
+[Fail]: (Hazuki doesn't blunder a single piece. Her eyes stay ice-cold as she traps your King in the corner.
+Before you can resign, she tips her own piece over with a bitter laugh.
+"Relax, I don't want your stupid chair. Just... stay out of my life, Satsuki.")
+{Hazuki -= 2, Poise -= 2, Poll -= 2}
 [ ] No, I'm not gambling the Treasury's future on a personal vendetta
 ("Do you really expect me to—" The line goes dead before you can finish the sentence.)
 {Hazuki -= 5, Optics += 2, Poll += 1}
 [ ] Hear her out, but insist she get professional help for her drinking either way
-("..." "Hello?" "Hello?" "..."
+[Hazuki >= -3]: ("..." "Hello?" "Hello?" "..."
 "...Fine," she says, voice hoarse.
 "Saturday... No beer.")
 {Hazuki += 4, Optics -= 1, Poise += 2}
+[Hazuki < -3]: ("Spare me the FOMC Statement, Satsuki."
+The line clicks dead before you can say another word.)
+{Hazuki -= 2, Poise -= 1}
 
 Q18. [Debate, Q11-[23]] The Main Hall is buzzing as the moderator turns to you for your opening cross-examination in the Runoff Debate.
 Who will you target with your first attack?
@@ -428,9 +435,13 @@ What do you do about this?
 Nobody leaks to Asougi after that, mostly because nobody in HQ wants to talk at all.)
 {Staff -= 4, Gov += 2, Optics += 2, Poll -= 1, Conservatives -= 1}
 [ ] Hold a joint press conference to debunk the claim and expose the leak
-(Side by side with Yuuki, you hand reporters the timestamped copy of Ami's P45.
+[Yuuki >= 5]: (Side by side with Yuuki, you hand reporters the timestamped copy of Ami's P45.
 Asougi: "Ex-Treasury aide caught fabricating blackmail smear.")
 {Yuuki += 3, Poise += 2, Optics -= 2, Poll += 3, Staff += 2}
+[Yuuki < 5]: (Yuuki hesitates to wade into Treasury's internal mess and sends a brief solo statement instead.
+You face the cameras alone with the timestamped P45.
+It technically kills the smear, though without half the punch.)
+{Yuuki += 1, Poise += 1, Optics -= 1, Poll += 1, Staff += 1}
 [ ] Take full responsibility for the chaos, apologize to the student body, and withdraw from the race
 (Dokkei256: "Satsuki exits race as 2010 reshapes."
 You hand your P45 to the Election Committee and leave the Runoff to Moheiji and Yuuki.)

@@ -324,7 +324,7 @@ Shinonome Satsuki dismisses Chief Advisor Tomoshita Ami following leaked backsta
 > [1] Treasury Intern (@treasury_desk): nobody in the office has spoken since 3rd period. someone get me out of here
 >> [2] taka (@taka_208): wait are you guys even getting club credit for this
 
-[Satsuki | ASQ18-1-A-3-1 | SQ18-1-A-3-1-2] Asougi Campus Desk (@asougi_news)
+[Satsuki | ASQ18-1-A-3-1 | SQ18-1-A-3-1-2 && DateRevealed && Yuuki >= 5] Asougi Campus Desk (@asougi_news)
 Joint press conference: Satsuki and Oojima debunk blackmail claim as ex-Treasury aide fabrication #Takafuji2010
 > [0] Ariake Mieru (@ariake_doujin): SIDE BY SIDE?!
 > [1] Shiohama Hidaka (@hidaka_asougi): third front-page rewrite today. my wrists hurt

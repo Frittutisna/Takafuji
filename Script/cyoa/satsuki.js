@@ -36,7 +36,7 @@ const ISSUE_KEY_TO_PK               = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 
 const SATSUKI_BASE_MULT             = {1002: 1.52, 1003: 1.06, 1001: 0.68};
 const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
 const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
-const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q22"]);
+const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q17", "Q22"]);
 
 function pushSatsukiAnswerScores(aPk, qid, choiceIdx, effects) {
     const scores = computeSatsukiAnswerScores(qid, choiceIdx, effects);
@@ -349,7 +349,9 @@ function formatSatsukiEndingHtml(code) {
     if (code === "S3" && !takafujiState.flags["AmiDismissed"]) {
         html = html.replace(
             "still replaying the live confession and Ami's fallout.",
-            "still replaying the live confession and the leaked backstage argument."
+            takafujiState.flags["LeakContained"]
+                ? "still replaying the live confession while Treasury HQ stayed locked down without a single leak."
+                : "still replaying the live confession and the leaked backstage argument."
         );
 
         html = html.replace(
@@ -430,7 +432,61 @@ function choiceAllowed(cond) {
     return true;
 }
 
-function resolveOutcome(choice) {
+function computeMoheijiHostility() {
+    const AC    = takafujiState.answeredChoices || {};
+    const F     = takafujiState.flags           || {};
+    let score   = 0;
+
+    if (AC["Q03-1"])                    score += 1;
+    if (AC["Q11-1-2"])                  score += 1;
+    if (AC["Q14-4"])                    score += 1;
+    if (AC["Q18-1-1"] || AC["Q18-1-2"]) score += 1;
+    if (F["MoheijiRumors"])             score += 1;
+
+    if (getCandidatePopularShare(1003) < getCandidatePopularShare(1002) - 5) score += 1;
+    return score;
+}
+
+function evalSatsukiStatClause(clause) {
+    const mCmp = clause.match(/^([A-Za-z]+)\s*(>=|<=|>|<|==)\s*(-?\d+)$/);
+    if (!mCmp) return null;
+
+    const v     = Number(takafujiState[mCmp[1]]) || 0;
+    const op    = mCmp[2];
+    const rhs   = parseInt(mCmp[3], 10);
+
+    if (op === ">=")    return v >=  rhs;
+    if (op === "<=")    return v <=  rhs;
+    if (op === ">")     return v >   rhs;
+    if (op === "<")     return v <   rhs;
+    if (op === "==")    return v === rhs;
+
+    return null;
+}
+
+function evalSatsukiStatExpr(expr) {
+    const orParts   = expr.split(/\s+or\s+/i);
+    let sawAny      = false;
+
+    for (const orPart of orParts) {
+        const andParts  = orPart.split(/\s+and\s+/i);
+        let andOk       = true;
+
+        for (const raw of andParts) {
+            const res = evalSatsukiStatClause(raw.trim());
+            if (res === null) return null;
+
+            sawAny = true;
+            if (!res) andOk = false;
+        }
+
+        if (andOk) return true;
+    }
+
+    return sawAny ? false : null;
+}
+
+function resolveOutcome(choice, qid) {
     const outs = choice.outcomes || [];
     if (outs.length <= 1) return outs[0] || {feedback: "", effects: []};
 
@@ -448,19 +504,44 @@ function resolveOutcome(choice) {
 
     for (const o of outs) {
         const c = (o.cond || "").trim();
+        if (!c) return o;
 
-        if (!c)                                                     return o;
-        if (c === "[Poise >= 2]"    && takafujiState.Poise  >= 2)   return o;
-        if (c === "[Poise < 2]"     && takafujiState.Poise  <  2)   return o;
-        if (c === "[Poise >= 4]"    && takafujiState.Poise  >= 4)   return o;
-        if (c === "[Poise < 4]"     && takafujiState.Poise  <  4)   return o;
+        const mGate = c.match(/^\[(.+),\s*else\s*(\d+)%\]$/);
 
-        if (c === "[Poise >= 6, else 50%]") {
-            const gap   = Math.max(0, 6 - (Number(takafujiState.Poise) || 0));
-            const prob  = gap <= 0 ? 100 : Math.max(25, 100 - gap * 15);
+        if (mGate) {
+            const expr      = mGate[1];
+            const basePct   = parseInt(mGate[2], 10);
+            let bestGap     = Infinity;
+            const termRe    = /([A-Za-z]+)\s*>=\s*(-?\d+)/g;
+            let tm;
+
+            while ((tm = termRe.exec(expr)) !== null) {
+                let statVal = Number(takafujiState[tm[1]]) || 0;
+                if (qid === "Q22" && tm[1] === "Poise") statVal -= Math.floor(computeMoheijiHostility() / 2);
+
+                const reqVal    = parseInt(tm[2],   10);
+                const gap       = Math.max(0,       reqVal - statVal);
+
+                if (gap < bestGap) bestGap = gap;
+            }
+
+            let prob;
+
+            if      (qid === "Q17") prob = bestGap <= 0 ? 100 : Math.max(20, basePct - Math.max(0, bestGap - 1) * 10);
+            else if (qid === "Q22") prob = bestGap <= 0 ? 100 : Math.max(15, 100 - bestGap * 15);
+            else                    prob = bestGap <= 0 ? 100 : Math.max(25, basePct - Math.max(0, bestGap - 1) * 15);
 
             if (Math.random() * 100 < prob) return o;
             continue;
+        }
+
+        const mBracket = c.match(/^\[(.+)\]$/);
+
+        if (mBracket && c !== "[Fail]") {
+            const evalRes = evalSatsukiStatExpr(mBracket[1].trim());
+
+            if (evalRes === true)   return o;
+            if (evalRes === false)  continue;
         }
 
         if (c === "[Fail]") return o;
@@ -513,6 +594,11 @@ function transferSatsukiEliminated(elimPks) {
             1001: Math.max(0.05, +(0.40 - satsukiBonus * 0.5)   .toFixed(4)),
             1002: Math.max(0.05, +(0.40 + satsukiBonus)         .toFixed(4)),
             1003: Math.max(0.05, +(0.20 - satsukiBonus * 0.5)   .toFixed(4))
+        },
+
+        1001: {
+            1003: Math.max(0.10, +(0.65 - satsukiBonus)         .toFixed(4)),
+            1002: Math.max(0.10, +(0.35 + satsukiBonus)         .toFixed(4))
         }
     };
 
@@ -524,12 +610,13 @@ function transferSatsukiEliminated(elimPks) {
 
 function nextSatsukiQuestionId(curQid, choiceIdx) {
     const F     = takafujiState.flags;
-    const seq   = ["Q01","Q02","Q03","Q04","Q05","Q06","Q07","Q08","Q09","Q10","Q11"];
+    const seq   = ["Q01","Q02","Q03","Q04","Q05","Q06","Q07","Q08","Q09","Q10"];
     const idx   = seq.indexOf(curQid);
 
     if (idx >= 0 && idx < seq.length - 1) return seq[idx + 1];
 
-    if (curQid === "Q11")   return choiceIdx === 1 ? "Q11-1" : "Q12";
+    if (curQid === "Q10")   return F["yuukiPrimaryOut"] ? "Q11-1" : "Q11";
+    if (curQid === "Q11")   return choiceIdx === 1      ? "Q11-1" : "Q12";
     if (curQid === "Q11-1") return "Q12";
     if (curQid === "Q12")   return "Q13";
     if (curQid === "Q13")   return "Q14";
@@ -558,7 +645,23 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
         return "Q19";
     }
 
-    if (curQid === "Q19") return F["DateRevealed"] ? "Q18-1-A-3" : "Q20";
+    if (curQid === "Q19") {
+        if (F["DateRevealed"]) {
+            if ((Number(takafujiState.Ami) || 0) >= 1 && (Number(takafujiState.Staff) || 0) >= 2) {
+                F["LeakContained"] = true;
+                return "Q20";
+            }
+
+            return "Q18-1-A-3";
+        }
+
+        if ((Number(takafujiState.Ami) || 0) <= -2) {
+            F["PolicyLeak"] = true;
+            return "Q18-1-A-3";
+        }
+
+        return "Q20";
+    }
 
     if (curQid === "Q18-1-A-3") {
         if (choiceIdx === 1) {
@@ -597,10 +700,16 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const sLeading  = getCandidatePopularShare(1002)    >= Math.max(getCandidatePopularShare(1001), getCandidatePopularShare(1003));
     let promptText  = q.prompt;
 
-    if (qid === "Q04" && !AC["Q01-3"])  promptText = promptText.replace("Already late to your other meeting,",                      "Heading back to HQ,");
-    if (qid === "Q05" && !AC["Q01-3"])  promptText = promptText.replace("After your other meeting is done and you're back at HQ,",  "Once you're back at HQ,");
-    if (qid === "Q08" && !sLeading)     promptText = promptText.replace("hurt your current polling lead.",                          "cost you ground in a tightening race.");
-    if (qid === "Q16" && yuukiOut)      promptText = promptText.replace("Oboro, on a legitimately free period,",                    "someone from Moheiji's ranks, on a legitimately free period,");
+    if (qid === "Q04"   && !AC["Q01-3"])            promptText = promptText.replace("Already late to your other meeting,",                      "Heading back to HQ,");
+    if (qid === "Q05"   && !AC["Q01-3"])            promptText = promptText.replace("After your other meeting is done and you're back at HQ,",  "Once you're back at HQ,");
+    if (qid === "Q08"   && !sLeading)               promptText = promptText.replace("hurt your current polling lead.",                          "cost you ground in a tightening race.");
+    if (qid === "Q10"   && AC["Q06-2"])             promptText = "Your manifesto finally dropped this morning, catching the AHW flat-footed right as students head to the polls. " + promptText;
+    if (qid === "Q11-1" && F["yuukiPrimaryOut"])    promptText = promptText.replace("Now that Yuuki has been disqualified,", "Now that Yuuki missed the 10% Primary cutoff,");
+
+    if (qid === "Q16") {
+        if (yuukiOut)                                                                           promptText = promptText.replace("Oboro, on a legitimately free period,", "someone from Moheiji's ranks, on a legitimately free period,");
+        if ((Number(takafujiState.Staff) || 0) <= -1 || (Number(takafujiState.Ami) || 0) <= -1) promptText = "With HQ stretched thin and nerves fraying, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
+    }
 
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) promptText = promptText.replace(
         "\"Satsuki... Satsuki... Com'ere.\" Drunk and tired of the hostility, Hazuki calls you at midnight",
@@ -617,15 +726,26 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         if (yuukiOut)   promptText = promptText.replace("Moheiji's PR people and Yuuki's clubmates are already working the reporters",  "Moheiji's PR people are already working the reporters");
     }
 
+    if (qid === "Q18-1-A-3" && F["PolicyLeak"] && !F["DateRevealed"]) {
+        promptText = "Audio of a heated argument between you and Ami has leaked to Asougi. She's clearly fed up with you abandoning Treasury's playbook, shouting that you're \"trying to catch the wind with a bag.\" With \"Treasury Civil War\" set for the morning papers, how do you respond?";
+    }
+
+    if (qid === "Q18-1-A-3-1" && F["PolicyLeak"] && !F["DateRevealed"]) {
+        promptText = "Not long after, Asougi runs an exclusive edition claiming you've been cutting secret side deals behind Treasury's back. It's clearly a fabrication from Ami, bitter from her firing. Your remaining staff is in turmoil, pointing fingers at each other. What do you do about this?";
+    }
+
+    if (qid === "Q20" && F["LeakContained"]) promptText = "Despite the shock of your live confession, Ami kept Treasury HQ sealed tight without a single leak to the press. " + promptText;
     if      (qid === "Q20" && yuukiOut)     promptText = promptText.replace("since the team was still busy campaigning around campus,", "since the club had already packed up for the night,");
     if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("runs a new piece implicating Chisato's father,",           "runs a new piece on Yuuki's push to repeal the 80% Rule, implicating Chisato's father,");
     else if (qid === "Q21" && yuukiOut)     promptText = "Asougi catches wind of the 80% Rule fight and runs a piece on anonymous flyers accusing Treasury of protecting Takos' campus monopoly at students' expense. With students split on whether the store is ripping them off or keeping lunch affordable, everyone is waiting on the Head Treasurer's take.";
 
     if (qid === "Q23") {
-        const yuukiWithdrawn = takafujiState.Yuuki <= -50;
-        const yuukiForfeited = !yuukiWithdrawn && !!takafujiState.nuked[1001];
+        const yuukiWithdrawn    = takafujiState.Yuuki <= -50;
+        const yuukiPrimaryOut   = !!F["yuukiPrimaryOut"];
+        const yuukiForfeited    = !yuukiWithdrawn && !yuukiPrimaryOut && !!takafujiState.nuked[1001];
 
         if      (yuukiWithdrawn)    promptText = promptText.replace("The moderator hands you the mic, and the hall falls silent.", "The Main Hall is packed for the Final Presidential Address. After Moheiji wraps up his warm, crowd-pleasing remarks, the moderator hands you the mic, and the hall falls silent.");
+        else if (yuukiPrimaryOut)   promptText = promptText.replace("The moderator hands you the mic, and the hall falls silent.", "With Oojima eliminated in the Primary and Moheiji wrapping up his remarks, the moderator hands you the mic, and the hall falls silent.");
         else if (yuukiForfeited)    promptText = promptText.replace("The moderator hands you the mic, and the hall falls silent.", "With Oojima formally disqualified under Clause 14-B and Moheiji wrapping up his remarks, the moderator hands you the mic, and the hall falls silent.");
         else                        promptText = promptText.replace("The moderator hands you the mic, and the hall falls silent.", "With the speaking-order swap approved and the moderator calling you to the podium early, the hall falls silent.");
     }
@@ -650,25 +770,107 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     for (const ch of validChoices) {
         const aPk           = takafujiState.nextAnswerPk++;
-        const rawOut        = resolveOutcome(ch);
-        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
+        const rawOut        = resolveOutcome(ch, qid);
+        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: (rawOut.effects || []).map(e => ({...e}))};
         let chText          = ch.text;
 
+        if (qid === "Q04" && AC["Q02-1"] && ch.index === 2) {
+            previewOut.effects.push({var: "Poise", op: "add", val: -1});
+            previewOut.feedback = (previewOut.feedback || "").trim() + " Security takes fifteen minutes to send a single cadet. Mouri clearly remembers your morning quote.";
+        }
+
+        if (qid === "Q10" && AC["Q06-2"]) previewOut.effects.push({var: "YuukiPoll", op: "add", val: -1});
+
+        if (qid === "Q11-1" && ch.index === 1 && (Number(takafujiState.Clubs) || 0) >= 4) {
+            previewOut.effects.push({var: "Poll", op: "add", val: -2});
+
+            previewOut.feedback = previewOut.feedback.replace(
+                "At least half the moderate club captains stop giving you death stares, though.",
+                "After your hardline stance on the Club Reform Plan, though, even moderate club captains wave your olive branch away."
+            );
+        }
+
+        if (qid === "Q13" && (ch.index === 1 || ch.index === 2)) {
+            if ((Number(takafujiState.Clubs) || 0) >= 6) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Half the AHW balcony waves protest flyers over the railing as you finish.";
+            } else if (AC["Q06-1"]) previewOut.feedback = (previewOut.feedback || "").trim() + " Having had a full week to read your manifesto, the AHW balcony comes armed with loud jeers.";
+        }
+
+        if (qid === "Q15" && ch.index === 1 && (Number(takafujiState.FinAid) || 0) >= 4) {
+            previewOut.effects.push({var: "Poll", op: "add", val: -1});
+            previewOut.feedback = (previewOut.feedback || "").trim() + " Angry FinAid flyers go up across the entire left section before you finish speaking.";
+        }
+
+        if (qid === "Q18-1-A-3" && F["PolicyLeak"] && !F["DateRevealed"]) if (ch.index === 2) {
+            chText              = "Reframe the argument as healthy policy debate inside a big-tent campaign";
+            previewOut.feedback = "\"Strong leadership means listening to dissent without being ruled by it.\" It sounds a little robotic, though undecideds buy it.";
+        }
+
+        if (qid === "Q18-1-A-3-1" && F["PolicyLeak"] && !F["DateRevealed"] && ch.index === 2) {
+            chText          = "Hold a press conference with your remaining deputies to debunk the claim and expose the leak";
+            const staffOk   = (Number(takafujiState.Staff) || 0) >= 0;
+
+            previewOut.feedback = staffOk
+                ? "Flanked by your senior deputies, you hand reporters the timestamped copy of Ami's P45. Asougi: \"Ex-Treasury aide caught fabricating smear.\""
+                : "Half your deputies are too rattled to stay on message, though the timestamped P45 still blunts the worst of Ami's smear.";
+
+            previewOut.effects = staffOk
+                ? [{var: "Poise", op: "add", val: 2}, {var: "Optics", op: "add", val: -1}, {var: "Poll", op: "add", val: 2}, {var: "Staff", op: "add", val: 2}]
+                : [{var: "Poise", op: "add", val: 1}, {var: "Poll", op: "add", val: 1}];
+        }
+
         if (qid === "Q19") {
+            if (ch.index === 1 && (Number(takafujiState.Staff) || 0) <= -1) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " One rattled junior drops a stack of budget sheets right in front of Asougi's camera.";
+            }
+
+            if ((ch.index === 2 || ch.index === 3) && (Number(takafujiState.Conservatives) || 0) <= 0) {
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Back at HQ, your traditional backers grumble that you've lost your edge.";
+            }
+
             if      (yuukiOut           && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("The morning papers all rake you over the coals for it.",          "By morning, Moheiji is all the papers want to talk about.");
             if      (F["DateRevealed"]  && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from them and answer them flawlessly.",    "You take six questions from them about your surprise on-stage confession and answer them flawlessly.");
             else if (F["MoheijiRumors"] && ch.index === 4) previewOut.feedback = previewOut.feedback.replace("You take six questions from them and answer them flawlessly.",    "You take six questions from them about the rumors Moheiji raised and answer them flawlessly.");
         }
 
-        if (qid === "Q20" && ch.index === 3) {
-            if (yuukiOut) {previewOut.feedback = previewOut.feedback.replace(
-                "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs.",
-                "You keep the visit brief, check that nobody's hurt, and tell Mifuyu that Treasury will fast-track their damage claim. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs."
-            )} else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "and Yuuki gives you a sheepish grin as he quickly tucks the box behind his back before Chisato sees what's inside.");
+        if (qid === "Q20") {
+            if (ch.index === 1 && AC["Q02-1"]) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Mouri's office sends back a frosty one-line memo, clearly still holding a grudge over your resignation call.";
+            }
+
+            if (ch.index === 3) {
+                if (yuukiOut) {previewOut.feedback = previewOut.feedback.replace(
+                    "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs.",
+                    "You keep the visit brief, check that nobody's hurt, and tell Mifuyu that Treasury will fast-track their damage claim. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs."
+                )} else if ((Number(takafujiState.Clubs) || 0) >= 5 && (Number(takafujiState.Yuuki) || 0) < 2) {
+                    previewOut.effects.push({var: "Yuuki", op: "add", val: -3}, {var: "Poll", op: "add", val: -2});
+
+                    previewOut.feedback = previewOut.feedback.replace(
+                        "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs.",
+                        "Chisato blocks the doorway with her arms crossed, barely taking the box before telling you to save the photo-op for someone whose clubroom you aren't trying to close."
+                    );
+                } else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "and Yuuki gives you a sheepish grin as he quickly tucks the box behind his back before Chisato sees what's inside.");
+            }
         }
 
-        if (qid === "Q21" && ch.index === 1 && yuukiOut)        previewOut.feedback = previewOut.feedback.replace("Satsuki, Yuuki, and Takos",                  "Satsuki and Takos");
-        if (qid === "Q23" && ch.index === 2 && !AC["Q07-1"])    previewOut.feedback = previewOut.feedback.replace("You bring back the 33-slide PowerPoint.",    "You pull out a 33-slide PowerPoint.");
+        if (qid === "Q21" && ch.index === 1 && yuukiOut) previewOut.feedback = previewOut.feedback.replace("Satsuki, Yuuki, and Takos", "Satsuki and Takos");
+
+        if (qid === "Q23") {
+            if (ch.index === 1 && (Number(takafujiState.Conservatives) || 0) <= -1) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -2});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Your own Treasury rows sit on their hands, still sore over how much you softened the line.";
+            }
+
+            if (ch.index === 2 && !AC["Q07-1"]) previewOut.feedback = previewOut.feedback.replace("You bring back the 33-slide PowerPoint.", "You pull out a 33-slide PowerPoint.");
+
+            if (ch.index === 3 && (Number(takafujiState.Hazuki) || 0) < 0 && !F["hazukiReconciled"]) {
+                previewOut.effects.push({var: "Poise", op: "add", val: -2}, {var: "Poll", op: "add", val: -2});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Your voice catches once on your family's name; the reconciliation still a long way off.";
+            }
+        }
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
@@ -708,19 +910,25 @@ cyoAdventure = function (a) {
     const choiceIdx = ansObj.fields._takafujiChoiceIndex || (q.choices.findIndex(ch => ch.text === ansObj.fields.description) + 1);
     const ch        = q.choices.find(c => c.index === choiceIdx) || q.choices[0];
 
-    if (takafujiState.answeredQids)                                                 takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
-    if (takafujiState.answeredChoices)                                              takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
-    if (takafujiState.currentQid === "Q17" && (choiceIdx === 1 || choiceIdx === 3)) takafujiState.flags             ["hazukiReconciled"]                            = true;
+    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch, takafujiState.currentQid);
+
+    if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
+    if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
+
+    const q17Reconciled = takafujiState.currentQid === "Q17" && (
+        (choiceIdx === 1 && outcome && outcome.cond !== "[Fail]") ||
+        (choiceIdx === 3 && outcome && outcome.cond !== "[Hazuki < -3]")
+    );
+
+    if (q17Reconciled) takafujiState.flags["hazukiReconciled"] = true;
 
     const unlockAch = typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function" ? window.takafujiUnlockAchievement : null;
 
     if (unlockAch) {
-        if (takafujiState.currentQid === "Q09" && choiceIdx === 1) unlockAch("Degree in Marketing");
-        if (takafujiState.currentQid === "Q11" && choiceIdx === 1) unlockAch("2AM Intruder");
-        if (takafujiState.currentQid === "Q17" && choiceIdx === 3) unlockAch("Sponsored by BetterHelp");
+        if (takafujiState.currentQid === "Q09" && choiceIdx === 1)                                                  unlockAch("Degree in Marketing");
+        if (takafujiState.currentQid === "Q11" && choiceIdx === 1)                                                  unlockAch("2AM Intruder");
+        if (takafujiState.currentQid === "Q17" && choiceIdx === 3 && outcome && outcome.cond !== "[Hazuki < -3]")   unlockAch("Sponsored by BetterHelp");
     }
-
-    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
 
     if (ansObj.fields._takafujiHiddenOutcome) {
         pushSatsukiAnswerScores(ansPk, takafujiState.currentQid, choiceIdx, outcome.effects);
@@ -754,13 +962,25 @@ cyoAdventure = function (a) {
     }
 
     if (wasQ10) {
+        const yuukiMissedPrimary = getCandidatePopularShare(1001) < 10;
         if (typeof window !== "undefined" && typeof window.takafujiRecordTransferPrimary === "function") window.takafujiRecordTransferPrimary(false, false);
-        transferSatsukiEliminated([1004, 1005]);
 
-        if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineTransfer === "function") window.takafujiRecordTimelineTransfer({
-            label   : "Primary → Runoff",
-            detail  : "Ayame and Other Independents eliminated; voters transfer to the 3-way Runoff field"
-        });
+        if (yuukiMissedPrimary) {
+            takafujiState.flags["yuukiPrimaryOut"] = true;
+            transferSatsukiEliminated([1001, 1004, 1005]);
+
+            if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineTransfer === "function") window.takafujiRecordTimelineTransfer({
+                label   : "Primary → Runoff",
+                detail  : "Yuuki, Ayame, and Other Independents missed the 10% cutoff; voters transfer to a 2-way Runoff between Satsuki and Moheiji"
+            });
+        } else {
+            transferSatsukiEliminated([1004, 1005]);
+
+            if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineTransfer === "function") window.takafujiRecordTimelineTransfer({
+                label   : "Primary → Runoff",
+                detail  : "Ayame and Other Independents eliminated; voters transfer to the 3-way Runoff field"
+            });
+        }
     }
 
     const nextQid       =   nextSatsukiQuestionId(takafujiState.currentQid, choiceIdx);
