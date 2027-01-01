@@ -21654,7 +21654,7 @@ img#running_mate_pic {
 .tk-tv-row {
     position                : relative;
     display                 : grid;
-    grid-template-columns   : 36px 175px 1fr 96px;
+    grid-template-columns   : 36px 175px 1fr auto;
     align-items             : center;
     gap                     : 10px;
     padding                 : 4px 6px;
@@ -21793,6 +21793,8 @@ img#running_mate_pic {
     display                 : flex;
     flex-direction          : column;
     align-items             : flex-end;
+    min-width               : 68px;
+    white-space             : nowrap;
     font-variant-numeric    : tabular-nums;
     line-height             : 1.18;
 }
@@ -26671,7 +26673,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     const TAKAFUJI_STAT_CAPS_DISPLAY = {
         yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
-        satsuki : {Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
+        satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
     };
 
     function getStatDisplayValue(key, st, mode) {
@@ -30625,13 +30627,64 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
     const prevEighty        = simEighty;
     const hadMouriBefore    = simRoute === "A" || simRoute === "B" || (simRoute === "D" && !F["mouriRejected"]);
 
+    function clampStatDelta (v)                     {return v <= -50 ? -4 : Math.max(-5, Math.min(5, v))}
+    function pushGlobal     (cand, rawDelta)        {if (!takafujiState.nuked[cand] && rawDelta)    globals .push({cand: cand, mult: +(rawDelta / YUUKI_BASE_MULT[cand])    .toFixed(4)})}
+    function pushState      (cand, state, delta)    {if (!takafujiState.nuked[cand] && delta)       states  .push({cand: cand, state: state, delta: +delta                  .toFixed(4)})}
+
     for (const eff of effects || []) {
         const {var: v, op, val} = eff;
 
-        if      (v === "Route")     simRoute    = val;
-        else if (v === "Mouri")     simMouri    = Math.min(YUUKI_STAT_CAPS.Mouri, op === "set" ? val : (simMouri  || 0) + val);
-        else if (v === "Budget")    simBudget   = op === "set" ? val : (simBudget || 0) + val;
-        else if (v === "Eighty")    simEighty   = op === "set" ? val : (simEighty || 0) + val;
+        if      (v === "Route") simRoute = val;
+        else if (v === "Mouri") {
+            simMouri = Math.min(YUUKI_STAT_CAPS.Mouri, op === "set" ? val : (simMouri || 0) + val);
+
+            if (op === "add") {
+                const d = clampStatDelta(val);
+
+                pushState(1001, 113, d * 0.09);
+                pushState(1001, 118, d * 0.015);
+            }
+        } else if (v === "Moheiji" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushState(1001, 112, d * 0.09);
+            pushState(1001, 118, d * 0.015);
+        } else if (v === "Chisato" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushGlobal  (1001, d * 0.0035);
+            pushState   (1001, 119, d * 0.02);
+        } else if (v === "Isara" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushState(1001, 115, d * 0.10);
+            pushState(1001, 119, d * 0.02);
+        } else if (v === "Michiru" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushState(1001, 113, d * 0.045);
+            pushState(1001, 101, d * 0.06);
+            pushState(1001, 119, d * 0.02);
+        } else if (v === "Mifuyu" && op === "add") {
+            const d = clampStatDelta(val);
+            pushGlobal(1001, d * 0.002);
+
+            pushState(1001, 114, d * 0.09);
+            pushState(1001, 104, d * 0.09);
+            pushState(1001, 119, d * 0.02);
+        } else if (v === "Satsuki" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushState(1001, 111, d * 0.09);
+            pushState(1001, 119, d * 0.02);
+        } else if (v === "Poise" && op === "add") {
+            const d = clampStatDelta(val);
+            pushGlobal(1001, d * 0.0025);
+        } else if (v === "CRC" && op === "add") {
+            const d = clampStatDelta(val);
+            pushState(1001, 105, d * 0.03);
+        } else if   (v === "Budget") simBudget = op === "set" ? val : (simBudget || 0) + val;
+        else if     (v === "Eighty") simEighty = op === "set" ? val : (simEighty || 0) + val;
 
         else if (v === "Poll" && val > -50 && !takafujiState.nuked[1001]) {
             const R = simRoute;
@@ -30652,9 +30705,11 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
                 } else step         = val * 0.038;
             }
 
-            const b             = Math.max(0, Math.min(4, Number(simBudget) || 0));
-            const budgetMult    = val > 0 ? (1 + (b - 1) * 0.12) : (1 - (b - 1) * 0.06);
-            const delta         = step * budgetMult;
+            const b             = Math.max(0,   Math.min(4, Number(simBudget)           || 0));
+            const budgetMult    = val > 0 ? (1 + (b - 1)    * 0.12)     : (1 - (b - 1)      * 0.06);
+            const crcClamped    = Math.max(-8,  Math.min(8, Number(takafujiState.CRC)   || 0));
+            const crcMult       = val > 0 ? (1 + crcClamped * 0.015)    : (1 - crcClamped   * 0.015);
+            const delta         = step * budgetMult * crcMult;
 
             globals.push({cand: 1001, mult: +(delta / YUUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "MoheijiPoll" && val > -50 && !takafujiState.nuked[1003]) {
@@ -30689,9 +30744,25 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
     if      (simEighty  >   prevEighty)                                                                 states.push({cand: 1001, state: 116, delta: prevEighty === 0 ? -0.65 : -0.30});
     else if (prevEighty > 0 && simEighty === 0)                                                         states.push({cand: 1001, state: 116, delta:  0.25});
 
+    const mergedGlobals = new Map();
+
+    for (const g of globals) {
+        if (!g.mult || takafujiState.nuked[g.cand]) continue;
+        mergedGlobals.set(g.cand, +((mergedGlobals.get(g.cand) || 0) + g.mult).toFixed(4));
+    }
+
+    const mergedStates = new Map();
+
+    for (const s of states) {
+        if (!s.delta || takafujiState.nuked[s.cand]) continue;
+
+        const k = s.cand + "|" + s.state;
+        mergedStates.set(k, {cand: s.cand, state: s.state, delta: +(((mergedStates.get(k) && mergedStates.get(k).delta) || 0) + s.delta).toFixed(4)});
+    }
+
     return {
-        globals : globals.filter(g => g.mult    !== 0 && !takafujiState.nuked[g.cand]),
-        states  : states .filter(s => s.delta   !== 0 && !takafujiState.nuked[s.cand])
+        globals : Array.from(mergedGlobals.entries()).map(([cand, mult]) => ({cand, mult})) .filter(g => g.mult     !== 0),
+        states  : Array.from(mergedStates.values())                                         .filter(s => s.delta    !== 0)
     };
 }
 

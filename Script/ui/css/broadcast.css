@@ -151,7 +151,7 @@
 .tk-tv-row {
     position                : relative;
     display                 : grid;
-    grid-template-columns   : 36px 175px 1fr 96px;
+    grid-template-columns   : 36px 175px 1fr auto;
     align-items             : center;
     gap                     : 10px;
     padding                 : 4px 6px;
@@ -290,6 +290,8 @@
     display                 : flex;
     flex-direction          : column;
     align-items             : flex-end;
+    min-width               : 68px;
+    white-space             : nowrap;
     font-variant-numeric    : tabular-nums;
     line-height             : 1.18;
 }

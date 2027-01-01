@@ -80,6 +80,18 @@ Burned              | "Good. Get out." The door shuts and never opens.
 >=   1 | Cautious   | She doesn't dismiss you out of hand anymore, watching your rallies with a narrower, sharper focus.
 <    1 | Rival      | To the Head Treasurer, you're line one on the Club Reform Plan and a noisy distraction on the ballot.
 
+Satsuki/Poise
+>= 4 | Immaculate   | Not a hair out of place, not a syllable wasted. You hold the room before you even touch the mic.
+>= 2 | Composed     | Crisp, measured, and cool under fire, keeping every follow-up strictly on your own terms.
+>= 0 | Controlled   | Steady enough behind the podium, though a sharp observer can spot the tension in your shoulders.
+<  0 | Rattled      | Your cadence clips, your jaw tightens, and for once Asougi's cameras catch you off balance.
+
+Satsuki/Staff
+>=  3 | United          | Treasury HQ runs like Swiss clockwork: binders tabbed, shifts filled, and zero leaks to the press.
+>=  1 | Disciplined     | Polite, punctual, and buried in spreadsheets, keeping the machine moving without complaint.
+>= -1 | Professional    | They hit their deadlines and file their reports, though nobody is volunteering for extra shifts.
+<  -1 | Restless        | Whispered hallway chatter, jammed printers, and junior aides quietly wondering who's steering HQ.
+
 Satsuki/Conservatives
 >=  5 | Devoted     | Treasury HQ, the Library, and the 3rd-Year Wing are marching in lockstep.
 >=  3 | Loyal       | Fiscal hawks and upperclassmen nod along. This is the disciplined leadership they expect from Treasury.

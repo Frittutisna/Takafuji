@@ -13490,6 +13490,34 @@ const TAKAFUJI_SOCIAL_MEDIA = [
 
 const TAKAFUJI_STATS = [
     {
+        "key": "Poise",
+        "label": "Poise",
+        "col": "left",
+        "image": "",
+        "tiers": [
+            {
+                "cond": ">= 4",
+                "word": "Immaculate",
+                "quote": "Not a hair out of place, not a syllable wasted. You hold the room before you even touch the mic."
+            },
+            {
+                "cond": ">= 2",
+                "word": "Composed",
+                "quote": "Crisp, measured, and cool under fire, keeping every follow-up strictly on your own terms."
+            },
+            {
+                "cond": ">= 0",
+                "word": "Controlled",
+                "quote": "Steady enough behind the podium, though a sharp observer can spot the tension in your shoulders."
+            },
+            {
+                "cond": "< 0",
+                "word": "Rattled",
+                "quote": "Your cadence clips, your jaw tightens, and for once Asougi's cameras catch you off balance."
+            }
+        ]
+    },
+    {
         "key": "Conservatives",
         "label": "Conservatives",
         "col": "left",
@@ -13585,6 +13613,34 @@ const TAKAFUJI_STATS = [
                 "cond": "< -4",
                 "word": "Furious",
                 "quote": "Your platform reads like an eviction notice dressed up in neat spreadsheets."
+            }
+        ]
+    },
+    {
+        "key": "Staff",
+        "label": "Staff",
+        "col": "right",
+        "image": "",
+        "tiers": [
+            {
+                "cond": ">= 3",
+                "word": "United",
+                "quote": "Treasury HQ runs like Swiss clockwork: binders tabbed, shifts filled, and zero leaks to the press."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Disciplined",
+                "quote": "Polite, punctual, and buried in spreadsheets, keeping the machine moving without complaint."
+            },
+            {
+                "cond": ">= -1",
+                "word": "Professional",
+                "quote": "They hit their deadlines and file their reports, though nobody is volunteering for extra shifts."
+            },
+            {
+                "cond": "< -1",
+                "word": "Restless",
+                "quote": "Whispered hallway chatter, jammed printers, and junior aides quietly wondering who's steering HQ."
             }
         ]
     },
@@ -15345,7 +15401,7 @@ img#running_mate_pic {
 .tk-tv-row {
     position                : relative;
     display                 : grid;
-    grid-template-columns   : 36px 175px 1fr 96px;
+    grid-template-columns   : 36px 175px 1fr auto;
     align-items             : center;
     gap                     : 10px;
     padding                 : 4px 6px;
@@ -15484,6 +15540,8 @@ img#running_mate_pic {
     display                 : flex;
     flex-direction          : column;
     align-items             : flex-end;
+    min-width               : 68px;
+    white-space             : nowrap;
     font-variant-numeric    : tabular-nums;
     line-height             : 1.18;
 }
@@ -20362,7 +20420,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     const TAKAFUJI_STAT_CAPS_DISPLAY = {
         yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
-        satsuki : {Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
+        satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
     };
 
     function getStatDisplayValue(key, st, mode) {
@@ -24301,16 +24359,41 @@ function computeSatsukiAnswerScores(qid, choiceIdx, effects) {
     const globals   = [];
     const states    = [];
 
+    function clampStatDelta (v)                     {return v <= -50 ? -4 : Math.max(-5, Math.min(5, v))}
+    function pushGlobal     (cand, rawDelta)        {if (!takafujiState.nuked[cand] && rawDelta)    globals .push({cand: cand, mult: +(rawDelta / SATSUKI_BASE_MULT[cand])  .toFixed(4)})}
+    function pushState      (cand, state, delta)    {if (!takafujiState.nuked[cand] && delta)       states  .push({cand: cand, state: state, delta: +delta                  .toFixed(4)})}
+
     for (const eff of effects || []) {
         const {var: v, op, val} = eff;
         if (op !== "add") continue;
 
         if (v === "Clubs") {
-            states.push({cand: 1002, state: 105, delta: +(val > 0 ? (-0.18 * val) : (-0.14 * val)).toFixed(4)});
+            pushState(1002, 105, val > 0 ? (-0.18 * val) : (-0.14 * val));
+            pushState(1002, 106, val > 0 ? (-0.09 * val) : (-0.07 * val));
+
             if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.022) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "FinAid") {
-            states.push({cand: 1002, state: 115, delta: +(val > 0 ? (-0.22 * val) : (-0.16 * val)).toFixed(4)});
+            pushState(1002, 115, val > 0 ? (-0.22 * val) : (-0.16 * val));
             if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
+        } else if (v === "Conservatives") {
+            const d = clampStatDelta(val);
+
+            pushState(1002, 104, d * 0.08);
+            pushState(1002, 103, d * 0.08);
+        } else if (v === "Ami") {
+            const d = clampStatDelta(val);
+
+            pushGlobal  (1002, d * 0.003);
+            pushState   (1002, 119, d * 0.02);
+        } else if (v === "Hazuki") {
+            const d = clampStatDelta(val);
+            pushState(1002, 119, d * 0.08);
+        } else if (v === "Yuuki") {
+            const d = clampStatDelta(val);
+            pushState(1002, 118, d * 0.08);
+        } else if (v === "Poise") {
+            const d = clampStatDelta(val);
+            pushGlobal(1002, d * 0.0025);
         } else if (v === "Poll" && val > -50 && !takafujiState.nuked[1002]) {
             const amiBonus      = (takafujiState.flags && takafujiState.flags["AmiDismissed"]) ? -2 : ((Number(takafujiState.Ami) || 0) >= 4 ? 1 : ((Number(takafujiState.Ami) || 0) <= -2 ? -1 : 0));
             const staffClamped  = Math.max(-10, Math.min(10, (Number(takafujiState.Staff) || 0) + amiBonus));
@@ -24358,9 +24441,25 @@ function computeSatsukiAnswerScores(qid, choiceIdx, effects) {
         }
     }
 
+    const mergedGlobals = new Map();
+
+    for (const g of globals) {
+        if (!g.mult || takafujiState.nuked[g.cand]) continue;
+        mergedGlobals.set(g.cand, +((mergedGlobals.get(g.cand) || 0) + g.mult).toFixed(4));
+    }
+
+    const mergedStates = new Map();
+
+    for (const s of states) {
+        if (!s.delta || takafujiState.nuked[s.cand]) continue;
+
+        const k = s.cand + "|" + s.state;
+        mergedStates.set(k, {cand: s.cand, state: s.state, delta: +(((mergedStates.get(k) && mergedStates.get(k).delta) || 0) + s.delta).toFixed(4)});
+    }
+
     return {
-        globals : globals.filter(g => g.mult !== 0 && !takafujiState.nuked[g.cand]),
-        states  : states .filter(s => s.delta !== 0 && !takafujiState.nuked[s.cand])
+        globals : Array.from(mergedGlobals  .entries()).map(([cand, mult]) => ({cand, mult}))   .filter(g => g.mult     !== 0),
+        states  : Array.from(mergedStates   .values())                                          .filter(s => s.delta    !== 0)
     };
 }
 

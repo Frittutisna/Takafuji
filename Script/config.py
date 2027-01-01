@@ -110,8 +110,8 @@ STAT_BOARD_LAYOUT = {
     },
 
     "satsuki": {
-        "left"  : ["Conservatives", "Clubs", "FinAid"],
-        "right" : ["Ami", "Hazuki", "Yuuki"],
+        "left"  : ["Poise", "Conservatives", "Clubs", "FinAid"],
+        "right" : ["Staff", "Ami", "Hazuki", "Yuuki"],
     },
 }
 

@@ -442,7 +442,7 @@ function computeTweetCounters(post, age, visibleRepliesCount) {
 
 const TAKAFUJI_STAT_CAPS_DISPLAY = {
     yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
-    satsuki : {Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
+    satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
 };
 
 function getStatDisplayValue(key, st, mode) {
