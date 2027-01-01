@@ -12,14 +12,14 @@ Yuuki/Budget
 <  1 | Depleted     | The budget tin echoes when you tap it. Hope you like hand-lettering cardboard scraps.
 
 Yuuki/CRC
-<= -50 | Split      | Half the chairs around the table sit empty, and nobody wants to look each other in the eye.
+Split               | Half the chairs around the table sit empty, and nobody wants to look each other in the eye.
 >=   5 | United     | "Whatever happens tomorrow, we're walking into that hall together."
 >=   3 | Solid      | Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes without much whining.
 >=   1 | Supportive | They dragged you into this race, and they're not about to let you sink alone.
 <    1 | Tense      | Short tempers, late nights, and quiet glances wondering if this campaign is costing the club too much.
 
 Yuuki/Mouri
-<= -50 | Burned     | "I understand. Just close the door on your way out." Security's line goes permanently dead.
+Burned              | "I understand. Just close the door on your way out." Security's line goes permanently dead.
 >=   3 | Aligned    | "You've got sharper instincts than I gave you credit for, Oojima. Let's finish the job."
 >=   1 | Cordial    | He speaks softly, shares his maps, and keeps his eyes glued to the precinct margins.
 >=  -1 | Neutral    | Calm, polite, and impossible to read—watching to see whether you're an asset or a headache.
@@ -27,7 +27,7 @@ Yuuki/Mouri
 <   -3 | Burned     | Security's backing is hanging by a thread, and Mouri isn't known for sentimental charity.
 
 Yuuki/Moheiji
-<= -50 | Hostile        | The easygoing grin is gone behind that mask. General Affairs isn't playing nice anymore.
+Hostile                 | The easygoing grin is gone behind that mask. General Affairs isn't playing nice anymore.
 >=   4 | Co-opted       | "That's my guy! Stick to the playbook, kid, and we'll make sure your club lands soft."
 >=   2 | Warm           | "Hey, look who it is! Grab a Kopiko—always nice running into someone who gets how campus works."
 >=   0 | Amused         | He waves from across the quad like an old friend, sizing up whether you're a joke or a tool.
@@ -64,7 +64,7 @@ Yuuki/Mifuyu
 <  0 | Mortified    | She keeps her glasses angled down at her desk, still wishing the floor would swallow her whole.
 
 Yuuki/Satsuki
-<= -50 | Burned     | "Good. Get out." The door shuts with a click that feels permanent.
+Burned              | "Good. Get out." The door shuts with a click that feels permanent.
 >=   4 | Close      | Beneath the crisp Treasury composure, she actually listens when you speak—and lingers a beat too long.
 >=   2 | Warming    | "Your numbers are still optimistic, Oojima-kun. That said... you're not as careless as I assumed."
 >=   1 | Cautious   | She doesn't dismiss you out of hand anymore, watching your rallies with a narrower, sharper focus.
