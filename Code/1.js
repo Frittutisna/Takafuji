@@ -2881,11 +2881,11 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         ["B1", "B2", "B3", "PB"],
         ["C1", "C2", "C3", "PC"],
         ["D1", "D2", "D3", "PD"],
-        ["E1", "E2", "E3", "PK"],
-        ["PM", "PS", "PY", "PX"],
+        ["E1", "E2", "E3", "PX"],
+        ["PK", "PM", "PS", "PY"],
         ["Z1", "Z2", "Z3", "Z4"],
-        ["S1", "S2", "S3", "SY"],
-        ["SM", "SX", "XS", "XY"],
+        ["S1", "S2", "S3", "SX"],
+        ["SM", "SY", "XS", "XY"],
     ];
 
     let activeMilestoneTab = "achievements";
