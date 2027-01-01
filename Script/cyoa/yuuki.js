@@ -531,29 +531,29 @@ function formatYuukiEndingHtml(code, overall_results) {
 
     if (chisatoLeft) {
         const swaps = {
-            A1: [["You look over at Chisato and the rest of the club. Chisato leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\"", "You look over at the rest of the club, and the empty chair where Chisato used to sit. Mifuyu leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\""]],
-            A2: [["Chisato flops onto the radiator and kicks her shoes off. \"Well,\" she sighs,", "Mifuyu flops onto the radiator, wiping her glasses on her sleeve. \"Well,\" she sighs,"]],
-            A3: [["Chisato sits on a half-taped box, staring at the bare power strip. \"Wait, was that extension cord ours?\" she asks.", "Mifuyu sits on a half-taped box, checking an inventory sheet. \"Wait, was that extension cord ours?\" she asks."]],
+            A1: [["You look over at Chisato and the rest of the club. Chisato leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\"", "You look over at the rest of the club, and the empty chairs where Chisato and Mifuyu used to sit. Oboro leans in, squinting at the first page. \"Wait a second,\" he says. \"Who the hell is Tanaka?\""]],
+            A2: [["Chisato flops onto the radiator and kicks her shoes off. \"Well,\" she sighs,", "Oboro flops onto the radiator and kicks his shoes off. \"Well,\" he sighs,"]],
+            A3: [["Chisato sits on a half-taped box, staring at the bare power strip. \"Wait, was that extension cord ours?\" she asks.", "Oboro sits on a half-taped box, staring at the bare power strip. \"Wait, was that extension cord ours?\" he asks."]],
             B1: [
-                ["Chisato grabs you in a headlock, laughing so hard she almost chokes, while Mifuyu, Non-chan, and Hazuki pile around the table.", "Mifuyu, Non-chan, and Hazuki pile around the table, though Chisato's empty chair sits right next to the whiteboard."],
-                ["Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"", "Once the door shuts, Mifuyu squints back at the hallway. \"Hey... Did he forget to give us the keys?\""]
+                ["Chisato grabs you in a headlock, laughing so hard she almost chokes, while Mifuyu, Non-chan, and Hazuki pile around the table.", "Oboro, Non-chan, and Hazuki pile around the table, though Chisato and Mifuyu's empty chairs sit right next to the whiteboard."],
+                ["Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"", "Once the door shuts, Oboro squints back at the hallway. \"Hey... Did he forget to give us the keys?\""]
             ],
-            B2: [["Chisato starts dumping leftover flyers into the recycling bin. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\"", "Mifuyu starts dumping leftover flyers into the recycling bin, glancing once at Chisato's empty desk. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\""]],
-            B3: [["Chisato sits at her desk with a stack of unused flyers we never got to hand out.", "You sit next to Chisato's empty desk with a stack of unused flyers you never got to hand out."]],
+            B2: [["Chisato starts dumping leftover flyers into the recycling bin. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\"", "Oboro starts dumping leftover flyers into the recycling bin, glancing once at Chisato and Mifuyu's empty desks. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\""]],
+            B3: [["Chisato sits at her desk with a stack of unused flyers we never got to hand out.", "You sit next to Chisato and Mifuyu's empty desks with a stack of unused flyers you never got to hand out."]],
             C1: [
-                ["Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse.", "The rest of the club cheer themselves hoarse, though Chisato's empty chair sits right by the door."],
-                ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Mifuyu hands you the presidential seal and checks her watch. \"Okay,\" she says. \"Now what?\""]
+                ["Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse.", "The rest of the club cheer themselves hoarse, though Chisato and Mifuyu's empty chairs sit right by the door."],
+                ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Oboro hands you the presidential seal and grins. \"Okay,\" he says. \"Now what?\""]
             ],
             C2: [
                 ["[21:43] Chisato: Barely.<br> [21:43] Chisato: My eyes are swollen shut and my throat feels like gravel.<br> ", ""],
                 ["[21:45] Chisato: Yuuki's paying. He's the one who made us hand out flyers in the rain.", "[21:45] Non-chan: Yuuki's paying. He's the one who made us hand out flyers in the rain."]
             ],
             D1: [
-                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Are we actually going to open that?\""],
-                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Michiru just sent a photo from Kana's hospital room.\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Michiru just sent a photo from Kana's hospital room.\""]
+                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Oboro.\"<br> \"Are we actually going to open that?\""],
+                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Michiru just sent a photo from Kana's hospital room.\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Oboro.\"<br> \"Michiru just sent a photo from Kana's hospital room.\""]
             ],
-            D2: [["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato's empty desk in the corner."], ["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"At least Michiru finally got to see Kana,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato's empty desk. At least Michiru finally got to see Kana."]],
-            D3: [["while Chisato folds up leftover banners.", "while Mifuyu folds up leftover banners."]],
+            D2: [["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato and Mifuyu's empty desks in the corner."], ["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"At least Michiru finally got to see Kana,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato and Mifuyu's empty desks. At least Michiru finally got to see Kana."]],
+            D3: [["while Chisato folds up leftover banners.", "while Oboro folds up leftover banners."]],
             E1: [["and Chisato sits near the window with her coat already on. \"Congrats,\" she says, without getting up.", "and Chisato's chair sits empty by the window."]],
             E3: [
                 ["Chisato is sitting at her desk with the draft withdrawal speech she found in your folder.", "Chisato's empty desk sits near the window."],
@@ -578,9 +578,9 @@ function formatYuukiEndingHtml(code, overall_results) {
     if (F["nonchanLeft"]) {
         if (code === "B1") {
             html = html.replace("while Mifuyu, Non-chan, and Hazuki pile around the table.", "while Mifuyu and Hazuki pile around the table. Non-chan's seat stays empty.");
-            html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the table,", "Mifuyu and Hazuki pile around the table,");
+            html = html.replace("Oboro, Non-chan, and Hazuki pile around the table,", "Oboro and Hazuki pile around the table,");
         } else if (code === "B2") {
-            html = html.replace("before Non-chan finishes the whole tray.", "before Oboro finishes the whole tray.");
+            html = html.replace("before Non-chan finishes the whole tray.", "before the Monkeys finish the whole tray.");
         } else if (code === "C1") {
             html = html.replace(
                 "as the rest of the club cheer themselves hoarse.",
@@ -588,12 +588,12 @@ function formatYuukiEndingHtml(code, overall_results) {
             );
 
             html = html.replace(
-                "though Chisato's empty chair sits right by the door.",
-                "though Chisato's empty chair sits right by the door, and Non-chan never came back after your talk with Moheiji."
+                "though Chisato and Mifuyu's empty chairs sit right by the door.",
+                "though Chisato and Mifuyu's empty chairs sit right by the door, and Non-chan never came back after your talk with Moheiji."
             );
         } else if (code === "C2") {
             html = html.replace("[21:43] Non-chan:", "[21:43] Oboro:");
-            html = html.replace("[21:45] Non-chan:", "[21:45] Mifuyu:");
+            html = html.replace("[21:45] Non-chan:", "[21:45] Oboro:");
         } else if (code === "C3") {
             html = html.replace(
                 "In the corner, Non-chan is already wiping off the left side of the board to write next week's menu.",
@@ -667,7 +667,9 @@ function choiceAllowed(cond, choiceText) {
         if (takafujiState.CRC   <=  -50 && !(takafujiState.currentQid === "Q39(BC/E-Alt)" && F["Q37E-3"])) return false;
 
         const txt = choiceText || "";
+
         if (txt.includes("Chisato") && takafujiState.Chisato <= -50 && !F["chisatoReconciled"]) return false;
+        if (txt.includes("Mifuyu")  && takafujiState.Mifuyu  <= -50)                            return false;
 
         return true;
     }
@@ -785,7 +787,7 @@ function applyEffects(effects) {
         else if (v === "SatsukiPoll"    && val <= -50) zeroCandidate(1002);
     }
 
-    if (chisatoWasActive && (Number(takafujiState.Chisato) || 0) <= -50) takafujiState.Mifuyu = (takafujiState.Mifuyu || 0) - 2;
+    if (chisatoWasActive && (Number(takafujiState.Chisato) || 0) <= -50) takafujiState.Mifuyu = -100;
     else {
         if      (chisatoDelta >=  2) takafujiState.Mifuyu = Math.min(YUUKI_STAT_CAPS.Mifuyu, (takafujiState.Mifuyu || 0) + 1);
         else if (chisatoDelta <= -2) takafujiState.Mifuyu = (takafujiState.Mifuyu || 0) - 1;
@@ -1120,8 +1122,9 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (qid === "Q26" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.",                                                                                 "Mifuyu says.");
+        if (qid === "Q26" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.",                                                                                 "Oboro says.");
         if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
+        if (qid === "Q30" && takafujiState.Mifuyu  <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Mifuyu asks:",                                                                                  "Oboro asks:");
 
         if (qid === "Q31BCD") {
             if (!F["reijiJoined"] && ch.index === 2) chText = chText.replace("Meet with Reiji, Ariake, and the other volunteer leaders privately", "Meet with your remaining allies privately");
@@ -1154,11 +1157,6 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (ch.index === 4) previewOut.feedback = "You pack up and haul the table down the walkway yourself. [Sometime later] \"Ami, is this our speaker?\"";
         }
 
-        if (qid === "Q33BCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
-            "\"Look out for her, okay?\" she says, stirring her chamomile tea.",
-            "\"Make things right with her when this is over, okay?\" she says, stirring her chamomile tea."
-        );
-
         if (qid === "Q33BCD" && takafujiState.answeredChoices && takafujiState.answeredChoices["Q30-1-3"] && ch.index === 4) {
             previewOut.feedback = "You and Isara spend all day knocking on doors and eating crow across campus. Half your crew is still grumpy about the HR mess, but by sunset the whole team is back at HQ.";
         }
@@ -1174,9 +1172,20 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
         if (qid === "Q33-3BCD" && F["mouriRejected"] && ch.index === 1) previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
 
+        if (qid === "Q34ABCD" && takafujiState.Mifuyu <= -50) {
+            if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Mifuyu says,",                                           "Oboro says,");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Mifuyu warns, sliding over her General Affairs folder.", "Oboro warns, sliding over his General Affairs folder.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Mifuyu stresses,",                                       "Oboro stresses,");
+        }
+
         if (qid === "Q34-2ABCD" && !(takafujiState.seenQids && (takafujiState.seenQids["Q31A"] || takafujiState.seenQids["Q31BCD"])) && ch.index === 1) chText = chText.replace(
             "dangles inflated budgets to poach club volunteers behind closed doors?",
             "dangles inflated budgets to buy club support behind closed doors?"
+        );
+
+        if (qid === "Q35" && takafujiState.Route !== "E" && takafujiState.Mifuyu <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(
+            "Mifuyu says, mustering as much power as she can",
+            "Oboro says, mustering as much power as he can"
         );
 
         if (qid === "Q35" && takafujiState.Route === "E") {
@@ -1189,16 +1198,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q36ABCD"       && F["nonchanLeft"]             && ch.index === 3)                                  previewOut.feedback = "A line of students vents about the Council through your borrowed megaphone until the bell rings.";
-        if (qid === "Q36BCD-Alt"    && takafujiState.Chisato <= -50 && takafujiState.Route === "C" && ch.index === 2)   previewOut.feedback = previewOut.feedback.replace("Chisato whispers.", "Mifuyu whispers.");
+        if (qid === "Q36BCD-Alt"    && takafujiState.Chisato <= -50 && takafujiState.Route === "C" && ch.index === 2)   previewOut.feedback = previewOut.feedback.replace("Chisato whispers.", "Oboro whispers.");
 
         if (qid === "Q37BCD-Alt" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
             "Chisato squeezes your arm when you hand out the fact sheets.",
             "From across the quad, Chisato spots the fact sheets and gives you one small nod."
-        );
-
-        if (qid === "Q38ABCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
-            "Chisato hovers anxiously by the doorway in case the midnight stress gets to her fragile health.",
-            "She looks half-asleep on her feet, but she doesn't miss a single receipt."
         );
 
         if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";

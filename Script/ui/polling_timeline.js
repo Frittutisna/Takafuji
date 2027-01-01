@@ -403,7 +403,10 @@ function renderTakafujiTimelinePanel(panel) {
 
             if (val > 0.005) curSeg.push(x.toFixed(1) + "," + y.toFixed(1));
             else {
-                if (((pt.before && pt.before[pk]) || 0) > 0.005 && curSeg.length) curSeg.push(x.toFixed(1) + "," + yFor(pt.before[pk]).toFixed(1));
+                if (((pt.before && pt.before[pk]) || 0) > 0.005 && curSeg.length) {
+                    const dropY = pt.kind === "transfer" ? yFor(pt.before[pk]) : y;
+                    curSeg.push(x.toFixed(1) + "," + dropY.toFixed(1));
+                }
 
                 if (curSeg.length) {
                     segments.push(curSeg);
@@ -514,11 +517,12 @@ function renderTakafujiTimelinePanel(panel) {
         crossEl.style.display = "";
 
         panel.querySelectorAll(".tk-tl-dot").forEach(function (dot) {
-            const pk    = Number(dot.getAttribute("data-cand-pk"));
-            const arr   = pointCoordsByCand[pk];
-            const coord = arr && arr[idx];
+            const pk        = Number(dot.getAttribute("data-cand-pk"));
+            const arr       = pointCoordsByCand[pk];
+            const coord     = arr && arr[idx];
+            const dropped   = pt && pt.kind !== "transfer" && ((pt.before && pt.before[pk]) || 0) > 0.005 && ((pt.after && pt.after[pk]) || 0) <= 0.005;
 
-            if (coord && coord.val > 0.005) {
+            if (coord && (coord.val > 0.005 || dropped)) {
                 dot.setAttribute("cx", coord.x.toFixed(1));
                 dot.setAttribute("cy", coord.y.toFixed(1));
 

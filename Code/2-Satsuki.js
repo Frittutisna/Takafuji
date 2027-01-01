@@ -18896,7 +18896,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                 if (val > 0.005) curSeg.push(x.toFixed(1) + "," + y.toFixed(1));
                 else {
-                    if (((pt.before && pt.before[pk]) || 0) > 0.005 && curSeg.length) curSeg.push(x.toFixed(1) + "," + yFor(pt.before[pk]).toFixed(1));
+                    if (((pt.before && pt.before[pk]) || 0) > 0.005 && curSeg.length) {
+                        const dropY = pt.kind === "transfer" ? yFor(pt.before[pk]) : y;
+                        curSeg.push(x.toFixed(1) + "," + dropY.toFixed(1));
+                    }
 
                     if (curSeg.length) {
                         segments.push(curSeg);
@@ -19007,11 +19010,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
             crossEl.style.display = "";
 
             panel.querySelectorAll(".tk-tl-dot").forEach(function (dot) {
-                const pk    = Number(dot.getAttribute("data-cand-pk"));
-                const arr   = pointCoordsByCand[pk];
-                const coord = arr && arr[idx];
+                const pk        = Number(dot.getAttribute("data-cand-pk"));
+                const arr       = pointCoordsByCand[pk];
+                const coord     = arr && arr[idx];
+                const dropped   = pt && pt.kind !== "transfer" && ((pt.before && pt.before[pk]) || 0) > 0.005 && ((pt.after && pt.after[pk]) || 0) <= 0.005;
 
-                if (coord && coord.val > 0.005) {
+                if (coord && (coord.val > 0.005 || dropped)) {
                     dot.setAttribute("cx", coord.x.toFixed(1));
                     dot.setAttribute("cy", coord.y.toFixed(1));
 
@@ -20408,18 +20412,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
     }
 
     function buildStatItems() {
-        const mode  = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
-        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
-        const defs  = (typeof TAKAFUJI_STATS !== "undefined" && Array.isArray(TAKAFUJI_STATS)) ? TAKAFUJI_STATS : [];
-        const caps  = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
-
-        const crcSplit          = (Number(st.CRC) || 0) <= -50;
-        const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
-        const chisatoLeft       = ((Number(st.Chisato) || 0) <= -50 || crcSplit) && !chisatoReconciled;
-        const mifuyuLeft        = (Number(st.Mifuyu) || 0) <= -50 || crcSplit;
-        const amiDismissed      = Boolean(st.flags && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
-        const yuukiWithdrawn    = (Number(st.Yuuki) || 0) <= -50;
-        const yuukiForfeited    = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
+        const mode              = typeof TAKAFUJI_MODE      !== "undefined" ?   TAKAFUJI_MODE : "yuuki";
+        const st                = typeof takafujiState      !== "undefined" &&  takafujiState ? takafujiState : {};
+        const defs              = (typeof TAKAFUJI_STATS    !== "undefined" &&  Array.isArray(TAKAFUJI_STATS)) ? TAKAFUJI_STATS : [];
+        const caps              = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
+        const crcSplit          = (Number(st.CRC)       || 0) <= -50;
+        const chisatoReconciled = Boolean(st.flags      && st.flags["chisatoReconciled"]);
+        const chisatoLeft       = ((Number(st.Chisato)  || 0) <= -50 || crcSplit)       && !chisatoReconciled;
+        const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit        || chisatoLeft;
+        const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"])    || (Number(st.Ami) || 0) <= -50;
+        const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
+        const yuukiForfeited    = !yuukiWithdrawn       && Boolean(st.nuked && st.nuked[1001]);
         const crcPhase          = st.primaryPassed ? "runoff" : ((st.answeredQids && st.answeredQids["Q06"]) ? "primary" : "pre");
 
         const ctx = {
@@ -20515,8 +20518,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const card      = document.createElement("div");
                 card.className  = "tk-stat-card mytooltip tk-stat-tip" + (item.image ? " has-img" : "") + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
 
-                card.setAttribute("data-tip-title", item.text);
-                card.setAttribute("data-tip",       item.quote);
+                card.setAttribute("data-tip", item.quote);
 
                 if (item.image) {
                     const av        = document.createElement("div");

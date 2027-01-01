@@ -648,7 +648,7 @@ She packs her bag before sunrise and texts you at seven about Town Hall prep lik
 {Chisato += 4, Optics += 1}
 [ ] Tell her that everything is fine and her crying isn't helping anything
 ("Fine. Do it yourself then." By noon, her desk is already empty.)
-{Chisato -= 100, CRC -= 5, Poise -= 3, Poll -= 5}
+{Chisato -= 100, Mifuyu -= 100, CRC -= 5, Poise -= 3, Poll -= 5}
 
 Q26. [Runoff] Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck,
 salvaged floodlights, and dual battery packs) to the park near the Metro Station

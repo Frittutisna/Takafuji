@@ -492,18 +492,17 @@ function evalStatTierCond(rawCond, val, ctx, key) {
 }
 
 function buildStatItems() {
-    const mode  = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
-    const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
-    const defs  = (typeof TAKAFUJI_STATS !== "undefined" && Array.isArray(TAKAFUJI_STATS)) ? TAKAFUJI_STATS : [];
-    const caps  = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
-
-    const crcSplit          = (Number(st.CRC) || 0) <= -50;
-    const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
-    const chisatoLeft       = ((Number(st.Chisato) || 0) <= -50 || crcSplit) && !chisatoReconciled;
-    const mifuyuLeft        = (Number(st.Mifuyu) || 0) <= -50 || crcSplit;
-    const amiDismissed      = Boolean(st.flags && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
-    const yuukiWithdrawn    = (Number(st.Yuuki) || 0) <= -50;
-    const yuukiForfeited    = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
+    const mode              = typeof TAKAFUJI_MODE      !== "undefined" ?   TAKAFUJI_MODE : "yuuki";
+    const st                = typeof takafujiState      !== "undefined" &&  takafujiState ? takafujiState : {};
+    const defs              = (typeof TAKAFUJI_STATS    !== "undefined" &&  Array.isArray(TAKAFUJI_STATS)) ? TAKAFUJI_STATS : [];
+    const caps              = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
+    const crcSplit          = (Number(st.CRC)       || 0) <= -50;
+    const chisatoReconciled = Boolean(st.flags      && st.flags["chisatoReconciled"]);
+    const chisatoLeft       = ((Number(st.Chisato)  || 0) <= -50 || crcSplit)       && !chisatoReconciled;
+    const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit        || chisatoLeft;
+    const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"])    || (Number(st.Ami) || 0) <= -50;
+    const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
+    const yuukiForfeited    = !yuukiWithdrawn       && Boolean(st.nuked && st.nuked[1001]);
     const crcPhase          = st.primaryPassed ? "runoff" : ((st.answeredQids && st.answeredQids["Q06"]) ? "primary" : "pre");
 
     const ctx = {
@@ -599,8 +598,7 @@ function renderStatsBoard(body) {
             const card      = document.createElement("div");
             card.className  = "tk-stat-card mytooltip tk-stat-tip" + (item.image ? " has-img" : "") + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
 
-            card.setAttribute("data-tip-title", item.text);
-            card.setAttribute("data-tip",       item.quote);
+            card.setAttribute("data-tip", item.quote);
 
             if (item.image) {
                 const av        = document.createElement("div");

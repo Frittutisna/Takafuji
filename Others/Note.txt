@@ -1,10 +1,5 @@
 Copy: (b => { if (b) b.style.display = ""; else document.querySelector(".footer")?.insertAdjacentHTML("afterbegin", '<button id="copyLinkButton">Copy Mod Link</button>'); })(document.getElementById("copyLinkButton"))
 
-Phase 2:
-Expand Tweet stat trackers into a separate tab:
-Whiteboard for Yuuki: Heroines + Security/GA
-Ledger for Satsuki: Voter bases + Ami/Yuuki/Hazuki
-
 Phase 3:
 Living World: Dynamic, stat-based NPC actions
 
