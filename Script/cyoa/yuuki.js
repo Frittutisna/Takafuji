@@ -10,8 +10,12 @@ const takafujiState = {
     Route               : "B",
     Eighty              : 0,
     Mouri               : 0,
-    CRC                 : 0,
-    Chisato             : 0,
+    Moheiji             : 0,
+    CRC                 : 1,
+    Chisato             : 1,
+    Isara               : 0,
+    Michiru             : 0,
+    Mifuyu              : 1,
     Budget              : 1,
     Poise               : 0,
     Satsuki             : 0,
@@ -37,8 +41,8 @@ const takafujiState = {
 
 const ISSUE_KEY_TO_PK           = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 const YUUKI_BASE_MULT           = {1001: 0.155, 1002: 2.26, 1003: 0.77};
-const YUUKI_STATE_VARS          = new Set(["Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"]);
-const YUUKI_STAT_CAPS           = {Poise: 6, CRC: 8, Mouri: 6, Chisato: 8, Satsuki: 6};
+const YUUKI_STATE_VARS          = new Set(["Route", "Eighty", "Mouri", "Moheiji", "CRC", "Chisato", "Isara", "Michiru", "Mifuyu", "Budget", "Poise", "Satsuki"]);
+const YUUKI_STAT_CAPS           = {Poise: 6, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6};
 const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);
 
 function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
@@ -719,7 +723,15 @@ function resolveOutcome(choice) {
             let tm;
 
             while ((tm = termRe.exec(expr)) !== null) {
-                const statVal   = Number(takafujiState[tm[1]]) || 0;
+                let statVal     = Number(takafujiState[tm[1]]) || 0;
+
+                if (tm[1] === "Chisato") {
+                    const mifuyu = Number(takafujiState.Mifuyu) || 0;
+
+                    if      (mifuyu >=  4) statVal += 1;
+                    else if (mifuyu <= -2) statVal -= 1;
+                }
+
                 const reqVal    = parseInt(tm[2], 10);
                 const gap       = Math.max(0, reqVal - statVal);
 
@@ -740,7 +752,12 @@ function resolveOutcome(choice) {
 }
 
 function applyEffects(effects) {
-    for (const eff of effects || []) {
+    const effList           = effects || [];
+    const hasChisatoEff     = effList.some(e => e.var === "Chisato");
+    const chisatoWasActive  = (Number(takafujiState.Chisato) || 0) > -50;
+    let mifuyuDelta         = 0;
+
+    for (const eff of effList) {
         const {var: v, op, val} = eff;
 
         if (op === "ending") {
@@ -750,8 +767,13 @@ function applyEffects(effects) {
 
         if (v === "Route") takafujiState.Route = val;
 
-        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v)) {
-            let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
+        else if (["Eighty", "Mouri", "Moheiji", "CRC", "Chisato", "Isara", "Michiru", "Mifuyu", "Budget", "Poise", "Satsuki"].includes(v)) {
+            let effVal = val;
+
+            if (v === "Chisato" && op === "add" && effVal <= -2 && effVal > -50 && chisatoWasActive && (Number(takafujiState.Mifuyu) || 0) >= 3)    effVal      += 1;
+            if (v === "Mifuyu"  && op === "add")                                                                                                    mifuyuDelta += effVal;
+
+            let nextVal = op === "set" ? effVal : (takafujiState[v] || 0) + effVal;
             if (Object.prototype.hasOwnProperty.call(YUUKI_STAT_CAPS, v)) nextVal = Math.min(YUUKI_STAT_CAPS[v], nextVal);
             takafujiState[v] = nextVal;
         }
@@ -760,6 +782,9 @@ function applyEffects(effects) {
         else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate(1003);
         else if (v === "SatsukiPoll"    && val <= -50) zeroCandidate(1002);
     }
+
+    if      (chisatoWasActive   && (Number(takafujiState.Chisato) || 0) <= -50) takafujiState.Mifuyu    = (takafujiState.Mifuyu     || 0) - 2;
+    else if (!hasChisatoEff     && chisatoWasActive && mifuyuDelta      <= -2)  takafujiState.Chisato   = (takafujiState.Chisato    || 0) - 1;
 
     let mouriDropped = false;
 

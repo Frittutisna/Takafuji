@@ -63,10 +63,11 @@ if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
 
     function showTooltipFor(target) {
         const text      = target.getAttribute("data-tip");
+        const title     = target.getAttribute("data-tip-title");
         const imgUrl    = target.getAttribute("data-tip-img");
         const box       = getTooltipPortal();
 
-        if (!text || !box) {
+        if ((!text && !title) || !box) {
             hideTooltip();
             return;
         }
@@ -97,9 +98,24 @@ if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
             bodyEl.appendChild(img);
         }
 
-        const txtEl         = document.createElement("div");
-        txtEl.className     = "tk-tooltip-text";
-        txtEl.textContent   = text;
+        const txtEl     = document.createElement("div");
+        txtEl.className = "tk-tooltip-text";
+
+        if (title) {
+            const titleEl       = document.createElement("div");
+            titleEl.className   = "tk-tooltip-title";
+            titleEl.textContent = title;
+
+            txtEl.appendChild(titleEl);
+        }
+
+        if (text) {
+            const quoteEl       = document.createElement("div");
+            quoteEl.className   = "tk-tooltip-quote";
+            quoteEl.textContent = text;
+
+            txtEl.appendChild(quoteEl);
+        }
 
         bodyEl  .appendChild(txtEl);
         box     .appendChild(bodyEl);

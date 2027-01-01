@@ -55,57 +55,179 @@
 
 #takafuji_tweet_close:hover {background: rgba(255, 255, 255, 0.18)}
 
+.tk-feed-tabs {
+    flex            : 0 0 auto;
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    gap             : 20px;
+    padding         : 7px 12px 0 12px;
+    background      : transparent;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.14);
+    box-sizing      : border-box;
+}
+
+.tk-feed-tab {
+    flex            : 0 0 auto;
+    display         : inline-flex;
+    align-items     : center;
+    gap             : 6px;
+    padding         : 4px 2px 7px 2px !important;
+    margin          : 0 0 -1px 0 !important;
+    border          : none !important;
+    border-bottom   : 2px solid transparent !important;
+    border-radius   : 0 !important;
+    background      : transparent !important;
+    box-shadow      : none !important;
+    color           : rgba(255, 255, 255, 0.62) !important;
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    font-size       : 13px !important;
+    font-weight     : 500 !important;
+    cursor          : pointer !important;
+    outline         : none;
+    transition      : color 0.15s ease, border-color 0.15s ease;
+}
+
+.tk-feed-tab:hover {
+    background  : transparent !important;
+    color       : rgba(255, 255, 255, 0.9) !important;
+}
+
+.tk-feed-tab.is-active {
+    background      : transparent !important;
+    border-bottom   : 2px solid var(--tk-mp-eq, #8ad8d8) !important;
+    color           : #ffffff !important;
+    font-weight     : 600 !important;
+}
+
+.tk-feed-tab-dot {
+    display         : inline-block;
+    width           : 6px;
+    height          : 6px;
+    flex            : 0 0 6px;
+    border-radius   : 50%;
+    background      : #ffffff;
+    animation       : tkLivePulse 1s ease-in-out infinite;
+}
+
 .tk-tw-body {
     flex            : 1 1 auto;
     min-height      : 0;
     overflow-y      : auto;
     overflow-x      : hidden;
     padding         : 10px 12px 12px;
-    max-height      : 390px;
+    max-height      : 450px;
     box-sizing      : border-box;
     scrollbar-width : thin;
     scrollbar-color : var(--tk-border, #5f9696) var(--tk-glass-track, rgba(0, 34, 34, 0.6));
 }
 
-.tk-tw-stats-grid {
-    flex                    : 0 0 auto;
+.tk-stat-board {
     display                 : grid;
     grid-template-columns   : repeat(2, minmax(0, 1fr));
-    gap                     : 6px;
-    margin                  : 0;
-    padding                 : 8px 12px 9px;
-    background              : var(--tk-container-solid, #002424);
-    border-bottom           : 1px solid rgba(255, 255, 255, 0.14);
+    gap                     : 8px;
+    box-sizing              : border-box;
 }
 
-.tk-tw-stat-card {
-    padding         : 6px 9px;
+.tk-stat-col {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 7px;
+    min-width       : 0;
+}
+
+.tk-stat-card, .tk-stat-card.mytooltip {
+    display         : flex !important;
+    align-items     : center;
+    gap             : 9px;
+    min-height      : 48px;
+    padding         : 7px 10px;
     border-radius   : 6px;
-    background      : rgba(255, 255, 255, 0.08);
-    border          : 1px solid rgba(255, 255, 255, 0.16);
-    font-size       : 12.2px;
-    line-height     : 1.35;
-    color           : var(--tk-tv-text, #f2fafa);
+    background      : rgba(255, 255, 255, 0.07);
+    border          : 1px solid rgba(255, 255, 255, 0.16) !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    font-weight     : 400 !important;
+    cursor          : help;
     box-sizing      : border-box;
+    transition      : background-color 0.14s ease, border-color 0.14s ease;
 }
 
-.tk-tw-stat-card b {
-    color       : #ffffff;
-    font-weight : 700;
+.tk-stat-card:hover {
+    background      : rgba(255, 255, 255, 0.13);
+    border-color    : var(--tk-border, #5f9696) !important;
 }
 
-.tk-tw-stat-card.is-maxed {
+.tk-stat-card.is-maxed {
     background      : #006464;
-    border-color    : #339999;
+    border-color    : #339999 !important;
 }
 
-.tk-tw-stat-card.is-sentinel {
+.tk-stat-card.is-maxed:hover {
+    background      : #007474;
+    border-color    : #4db8b8 !important;
+}
+
+.tk-stat-card.is-sentinel {
     background      : #111315;
-    border-color    : rgba(255, 255, 255, 0.12);
-    color           : #9ca3af;
+    border-color    : rgba(255, 255, 255, 0.12) !important;
+    color           : #9ca3af !important;
 }
 
-.tk-tw-stat-card.is-sentinel b {color: #d1d5db}
+.tk-stat-card.is-sentinel .tk-stat-name     {color: #d1d5db}
+.tk-stat-card.is-sentinel .tk-stat-status   {color: #9ca3af}
+
+.tk-stat-avatar {
+    width           : 32px;
+    height          : 32px;
+    flex            : 0 0 32px;
+    border-radius   : 50%;
+    overflow        : hidden;
+    background      : var(--tk-tv-avatar-bg, #0c2628);
+    border          : 1.5px solid var(--tk-border, #5f9696);
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    font-size       : 11.5px;
+    font-weight     : 700;
+    color           : #ffffff;
+    box-sizing      : border-box;
+    user-select     : none;
+}
+
+.tk-stat-avatar img {
+    width           : 100%;
+    height          : 100%;
+    object-fit      : cover;
+    object-position : top center;
+    display         : block;
+}
+
+.tk-stat-info {
+    min-width       : 0;
+    flex            : 1 1 auto;
+    display         : flex;
+    flex-direction  : column;
+    gap             : 1px;
+}
+
+.tk-stat-name {
+    font-size       : 12.8px;
+    font-weight     : 700;
+    line-height     : 1.25;
+    color           : #ffffff;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-stat-status {
+    font-size       : 11.8px;
+    line-height     : 1.25;
+    color           : var(--tk-tv-sub, #9cc6c6);
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
 
 .tk-tw-unread-dot {
     display         : inline-block;

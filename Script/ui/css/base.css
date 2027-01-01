@@ -59,6 +59,15 @@
     text-align  : justify;
 }
 
+#takafuji_floating_tooltip .tk-tooltip-title {
+    font-weight     : 700;
+    color           : #ffffff;
+    margin-bottom   : 3px;
+    text-align      : left;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-quote {text-align: justify}
+
 #takafuji_floating_tooltip.has-img .tk-tooltip-text {
     flex        : 0 0 auto;
     width       : 296px;

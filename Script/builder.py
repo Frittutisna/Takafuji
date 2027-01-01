@@ -37,6 +37,7 @@ from .parsers import (
     parse_quotes,
     parse_script,
     parse_social_media,
+    parse_stats,
     sync_code1_achievements,
     sync_code1_credits_tooltip,
     sync_code1_endings,
@@ -48,7 +49,7 @@ from .swap_validator    import validate_all_swaps
 from .theme             import build_theme_from_hex
 from .ui                import SHARED_UI_JS
 
-def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tracks, social_media, quotes, cyoa_js):
+def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tracks, social_media, stats, quotes, cyoa_js):
     player_pk                                           = 1001 if mode == "yuuki" else 1002
     q_json, a_json, fb_json, sg_json, si_json, ss_json  = build_initial_slots(default_q_ids, bank, player_pk)
     usmap_shapes, usmap_labels                          = build_usmap_shapes()
@@ -113,6 +114,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
         f"const TAKAFUJI_MODE = {json                                   .dumps(mode,                                                            indent = 4, ensure_ascii = False)};", "",
         f"var TAKAFUJI_QUOTES = {json                                   .dumps(quotes,                                                          indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_SOCIAL_MEDIA = {json                           .dumps(social_media,                                                    indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_STATS = {json                                  .dumps(stats.get(mode, []),                                             indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_MUSIC_PLAYLISTS = {json                        .dumps([{'id': p['id'], 'name': p['name']} for p in MUSIC_PLAYLISTS],   indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_MUSIC_TRACKS = {json                           .dumps(music_tracks,                                                    indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_ELECTION_MUSIC_URL = {json                     .dumps(ELECTION_MUSIC_URL,                                              indent = 4, ensure_ascii = False)};", "",
@@ -130,6 +132,7 @@ def main():
     endings         = parse_endings         (os.path.join(TEXT_DIR, "Ending.txt"))
     music_tracks    = parse_music           (os.path.join(TEXT_DIR, "Music.txt"))
     social_media    = parse_social_media    (os.path.join(TEXT_DIR, "SocialMedia.txt"))
+    stats           = parse_stats           (os.path.join(TEXT_DIR, "Stats.txt"))
     achievements    = parse_achievements    (os.path.join(TEXT_DIR, "Achievement.txt"))
     quotes          = parse_quotes          (os.path.join(TEXT_DIR, "Quote.txt"))
     code1_text      = parse_code1_text      (os.path.join(TEXT_DIR, "Code1.txt"))
@@ -153,8 +156,8 @@ def main():
     sync_code1_credits_tooltip  (os.path.join(SCRIPT_DIR, "1.js"), glossary)
     sync_code1_text             (os.path.join(SCRIPT_DIR, "1.js"), code1_text)
 
-    write_code2(os.path.join(SCRIPT_DIR, "2-Yuuki.js"),     "yuuki",    y_bank, YUUKI_DEFAULT_QUESTIONS,    endings, glossary, music_tracks, social_media, quotes, YUUKI_CYOA_JS)
-    write_code2(os.path.join(SCRIPT_DIR, "2-Satsuki.js"),   "satsuki",  s_bank, SATSUKI_DEFAULT_QUESTIONS,  endings, glossary, music_tracks, social_media, quotes, SATSUKI_CYOA_JS)
+    write_code2(os.path.join(SCRIPT_DIR, "2-Yuuki.js"),     "yuuki",    y_bank, YUUKI_DEFAULT_QUESTIONS,    endings, glossary, music_tracks, social_media, stats, quotes, YUUKI_CYOA_JS)
+    write_code2(os.path.join(SCRIPT_DIR, "2-Satsuki.js"),   "satsuki",  s_bank, SATSUKI_DEFAULT_QUESTIONS,  endings, glossary, music_tracks, social_media, stats, quotes, SATSUKI_CYOA_JS)
 
     assert "Common:"            not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Common:"
     assert "Lone Independent:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Lone Independent:"
@@ -162,6 +165,7 @@ def main():
     assert "Two Independents:"  not in y_bank["Q18BD"]["prompt_two_ind"],   "Q18BD two_ind still has Two Independents:"
 
     total_quotes = sum(len(v) for v in quotes.values())
+
     print(f"Verified {checked_swaps} swaps with no stales")
     print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings, {len(music_tracks)} music tracks, {len(social_media)} tweets, {len(achievements)} achievements, and {total_quotes} quotes")
     print(f"Yuuki   : {len(y_bank)} questions, Code/2-Yuuki.js")

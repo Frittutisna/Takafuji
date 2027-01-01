@@ -7751,6 +7751,16 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "Asougi: \"Shinonome Satsuki calls on 'courageous conservatives' to rise up as she announces Presidential run.\" Ami buys two copies before lunch: one for the filing cabinet, and one for the bulletin board."
@@ -7961,6 +7971,11 @@ const takafujiBank = {
                                 "var": "YuukiPoll",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"You cannot take a risk for the Presidency on character, on inexperience. Theirs do not add up and don't meet the demands of this high office that I'll be honored to hold,\" you elaborate further. Fair point, but don't say it out loud."
@@ -7994,6 +8009,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"I see what you're angling for, but you had a clean shot at him and you whiffed,\" Ami mutters, tapping her pen against the desk."
@@ -8120,6 +8140,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "Ami signs it off immediately. Somehow you can hear yells from AHW all the way up to your window."
@@ -8158,6 +8188,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "This offends no one. It's also as exciting as watching paint dry, though."
@@ -8191,6 +8231,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Your staff exchange awkward looks before Ami finally nods. Two of your juniors look like they'd rather be transferred to Records."
@@ -8231,6 +8281,16 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "An emergency order of Frenzy MAX and an all-nighter later, the manifesto is out before first period. The CRC wakes up to a disbandment notice on line one, and the HQ printer jams for the rest of the week."
@@ -8257,6 +8317,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Optics",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
                                 "op": "add",
                                 "val": 1
                             }
@@ -8327,6 +8392,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "Slide 17/33 is what kills your last classmate, except for Asahara, that is."
@@ -8348,6 +8418,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Poll",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
                                 "op": "add",
                                 "val": 1
                             }
@@ -8446,6 +8521,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You hold eye contact until Hidaka is the one who looks down at their notes. \"Just out of curiosity, do you win staring contests a lot?\""
@@ -8507,6 +8587,16 @@ const takafujiBank = {
                                 "var": "Staff",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "Asougi: \"ICE QUEEN WALKS OUT ON SIMPLE QUESTION.\" \"Good,\" Ami says, reading it back to you. \"Let them whine,\" she continues, ripping it in half."
@@ -8542,6 +8632,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"We really should have bought more ink.\" \"Why didn't you?\" \"I mean, it's Satsuki...\" Half the Men's Dormitory is folding the cover into their notebooks by third period."
@@ -8570,6 +8665,16 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"...Yes, ma'am.\" She closes her CS5 window, opens your student ID scan, and doesn't say another word for the rest of the shift."
@@ -8598,6 +8703,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "\"Can we at least make the font interesting?\" \"Arial.\""
@@ -8898,6 +9008,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"We can't just change up the play every time something funny happens,\" Ami grumbles. At least half the moderate club captains stop giving you death stares, though."
@@ -8929,6 +9049,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Poise",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
                                 "op": "add",
                                 "val": 1
                             }
@@ -8969,6 +9094,16 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "Dokkei256: \"Post-Disqualification Yuuki Voters: Moheiji 53%, Satsuki 12%\""
@@ -9009,6 +9144,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"I want the students watching at home to think about this. That's what not having a human soul does. The memorized 25-second speech that is exactly what Ami gave her,\" Moheiji says."
@@ -9037,6 +9182,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 0
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"I don't know why, but it sounded better in my head,\" Ami mutters."
@@ -9110,6 +9265,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"Tight rhyming,\" your junior advisor gestures from the background. Ami disagrees."
@@ -9166,6 +9326,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 0
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Asahara adjusts his glasses, writes down \"explore\" with a question mark next to it, and moves on."
@@ -9335,6 +9500,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "A low hiss runs through the FinAid section. \"Just try not to look at them for a while,\" Ami says in her debrief."
@@ -9401,6 +9571,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "The middle rows let out a collective breath. Somehow, you can hear Ami's pen snap in half."
@@ -9441,6 +9621,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You file the self-report in 5 minutes. Unfortunately, your field captain docks his pay anyway."
@@ -9474,6 +9659,16 @@ const takafujiBank = {
                                 "var": "Yuuki",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "You split the plaza down the middle and keep the kid's name off the sheets. Back at HQ, Ami fixes her slipping glasses back up and mutters about you \"getting doughy.\""
@@ -9505,6 +9700,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Staff",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
                                 "op": "add",
                                 "val": 1
                             }
@@ -9623,6 +9823,11 @@ const takafujiBank = {
                                 "var": "Staff",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"Good. Let's rip that mask off.\""
@@ -9639,6 +9844,11 @@ const takafujiBank = {
                         "effects": [
                             {
                                 "var": "Staff",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Ami",
                                 "op": "add",
                                 "val": -1
                             }
@@ -9986,6 +10196,16 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You gesture to the moderator to tell him to stick to policy. Moheiji shrugs and backs off."
@@ -10073,6 +10293,16 @@ const takafujiBank = {
                                 "var": "Staff",
                                 "op": "add",
                                 "val": -4
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -4
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -4
                             }
                         ],
                         "feedback": "\"I was in Ginji-cho on a private date with Oojima-kun. We had foreign pastries and Kopiko.\" \"HUUUUUUUUUUUUUUUUUUUUUUUUUUUH?!\" somebody yells. Ami loses consciousness for seven seconds."
@@ -10118,6 +10348,16 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "Your senior staff rush the scrum with a bunch of manila folders and spend twenty minutes dismantling General Affairs' talking points. \"Why do we call those Manila again?\" a junior staffer asks."
@@ -10174,6 +10414,11 @@ const takafujiBank = {
                                 "var": "Staff",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "You usher your staff out the side exit. The morning papers all rake you over the coals for it."
@@ -10263,6 +10508,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -100
                             }
                         ],
                         "feedback": "You slide a P45 onto Ami's desk before midnight, pull her office key, then issue two sentences to the press. Expect a lot of traffic on the Treasury website tonight."
@@ -10286,6 +10541,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"If I can sit down with Oojima-kun, I can work with anyone on this campus.\" It sounds a little cheesy coming from you, which is probably why the undecideds buy it."
@@ -10319,6 +10584,11 @@ const takafujiBank = {
                                 "var": "Staff",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "I don't know about that, Miss."
@@ -10357,6 +10627,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Poll",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Conservatives",
                                 "op": "add",
                                 "val": -1
                             }
@@ -10526,6 +10801,16 @@ const takafujiBank = {
                                 "var": "Staff",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "You cancel an afternoon briefing to check on them. You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs."
@@ -10566,6 +10851,11 @@ const takafujiBank = {
                                 "var": "YuukiPoll",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Asougi: \"Playing with political fire: Satsuki, Yuuki, and Takos\""
@@ -10594,6 +10884,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "Takos fans can eat their lunch in peace for now, though Asougi's column accuses you of protecting cozy contracts."
@@ -10847,6 +11142,16 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You bring back the 33-slide PowerPoint. Faculty advisors nod approvingly as half the freshmen scroll through Twitter."
@@ -13183,6 +13488,217 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     }
 ];
 
+const TAKAFUJI_STATS = [
+    {
+        "key": "Conservatives",
+        "label": "Conservatives",
+        "col": "left",
+        "image": "",
+        "tiers": [
+            {
+                "cond": ">= 5",
+                "word": "Devoted",
+                "quote": "Treasury HQ, the Library, and the 3rd-Year Wing are marching in lockstep behind the Shinonome banner."
+            },
+            {
+                "cond": ">= 3",
+                "word": "Loyal",
+                "quote": "Fiscal hawks and upperclassmen nod along—this is the disciplined leadership they expect from Treasury."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Solid",
+                "quote": "Your core base holds firm, trusting your ledgers to keep Takafuji's chaos in check."
+            },
+            {
+                "cond": ">= -1",
+                "word": "Restless",
+                "quote": "Whispers in the back rows wonder if you're softening your line just to chase headlines."
+            },
+            {
+                "cond": "< -1",
+                "word": "Alienated",
+                "quote": "\"Is this still a Treasury campaign?\" Your traditional backers are grumbling, and some are staying home."
+            }
+        ]
+    },
+    {
+        "key": "Clubs",
+        "label": "Clubs",
+        "col": "left",
+        "image": "",
+        "tiers": [
+            {
+                "cond": ">= 3",
+                "word": "Won Over",
+                "quote": "Even moderate club captains admit your framework sounds fairer than the rumor mill claimed."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Receptive",
+                "quote": "The Arts and Hobbies Wing isn't cheering yet, though a few clubs are willing to hear you out."
+            },
+            {
+                "cond": ">= -1",
+                "word": "Wary",
+                "quote": "Small clubs watch your manifesto with crossed arms, waiting to see whose charter gets red-lined next."
+            },
+            {
+                "cond": ">= -4",
+                "word": "Hostile",
+                "quote": "Angry flyers plaster the AHW corridor, painting Treasury's reform plank as an execution list."
+            },
+            {
+                "cond": "< -4",
+                "word": "Furious",
+                "quote": "Every hobby club on campus is rallying against you like their clubrooms depend on it—because they do."
+            }
+        ]
+    },
+    {
+        "key": "FinAid",
+        "label": "FinAid",
+        "col": "left",
+        "image": "",
+        "tiers": [
+            {
+                "cond": ">= 3",
+                "word": "Reassured",
+                "quote": "Word spreads through the FinAid Office that you're actually willing to build real safeguards into the plan."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Open",
+                "quote": "Cautious relief—students on aid aren't thrilled with audits, yet they don't feel cornered anymore."
+            },
+            {
+                "cond": ">= -1",
+                "word": "Wary",
+                "quote": "Nervous glances around the FinAid wing whenever Grant Conversion comes up in morning homeroom."
+            },
+            {
+                "cond": ">= -4",
+                "word": "Hostile",
+                "quote": "A low hiss follows your name down the FinAid corridor; nobody wants their scholarship turned into debt."
+            },
+            {
+                "cond": "< -4",
+                "word": "Furious",
+                "quote": "To FinAid students, your platform reads like an eviction notice dressed up in neat spreadsheets."
+            }
+        ]
+    },
+    {
+        "key": "Ami",
+        "label": "Ami",
+        "col": "right",
+        "image": "",
+        "tiers": [
+            {
+                "cond": "sentinel:amiDismissed",
+                "word": "Dismissed",
+                "quote": "Her desk is cleared out, her keycard pulled, and her silence louder than any briefing she ever gave."
+            },
+            {
+                "cond": ">= 4",
+                "word": "Devoted",
+                "quote": "\"Every talking point is tabbed, every precinct mapped. Let's put this race away by Tuesday, Satsuki.\""
+            },
+            {
+                "cond": ">= 2",
+                "word": "Loyal",
+                "quote": "Pushing her slipping glasses back up, Ami guards the Treasury playbook with fierce, tireless precision."
+            },
+            {
+                "cond": ">= 0",
+                "word": "Professional",
+                "quote": "Sharp, efficient, and keeping her doubts to a quiet tap of her pen against the clipboard."
+            },
+            {
+                "cond": ">= -2",
+                "word": "Frustrated",
+                "quote": "\"We can't keep improvising every time the wind shifts, Satsuki. Stick to the numbers.\""
+            },
+            {
+                "cond": "< -2",
+                "word": "Strained",
+                "quote": "Her jaw is set tight behind her folders; she's starting to wonder if you're listening to HQ at all."
+            }
+        ]
+    },
+    {
+        "key": "Hazuki",
+        "label": "Hazuki",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hazuki.webp",
+        "tiers": [
+            {
+                "cond": ">= 4",
+                "word": "Reconciled",
+                "quote": "\"You're gonna wreck your eyes reading in the dark, Satsuki.\" The thermos of hot tea says the rest."
+            },
+            {
+                "cond": ">= 2",
+                "word": "Thawing",
+                "quote": "Still blunt, still messy, though she actually picks up when you call instead of ducking down the hall."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Guarded",
+                "quote": "A rare truce between sisters—neither of you pushes too hard on the family name yet."
+            },
+            {
+                "cond": ">= 0",
+                "word": "Distant",
+                "quote": "Polite nods in the corridor, separated by years of silence and a table full of empty beer mugs."
+            },
+            {
+                "cond": "< 0",
+                "word": "Icy",
+                "quote": "\"Tell your father I won't be there.\" She won't even look your way when you pass the faculty lounge."
+            }
+        ]
+    },
+    {
+        "key": "Yuuki",
+        "label": "Yuuki",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp",
+        "tiers": [
+            {
+                "cond": "sentinel:yuukiWithdrawn",
+                "word": "Withdrawn",
+                "quote": "His P45 sits on the Election Committee desk, leaving the CRC's corner of the ballot empty."
+            },
+            {
+                "cond": "sentinel:yuukiForfeited",
+                "word": "Forfeited",
+                "quote": "Disqualified under Clause 14-B after bolting from the Main Hall—his seat on stage stands vacant."
+            },
+            {
+                "cond": ">= 5",
+                "word": "Close",
+                "quote": "Foreign pastries, Kopiko, and an unguarded conversation you'd never let Ami put in a briefing memo."
+            },
+            {
+                "cond": ">= 3",
+                "word": "Warm",
+                "quote": "\"You're weirdly stubborn, Oojima-kun.\" You catch yourself checking his precinct numbers before Moheiji's."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Respectful",
+                "quote": "Still an amateur on paper, yet he keeps refusing to fold like a normal fringe candidate."
+            },
+            {
+                "cond": "< 1",
+                "word": "Adversarial",
+                "quote": "An underprepared snack-club candidate turning your clean budget referendum into a noisy street brawl."
+            }
+        ]
+    }
+];
+
 const TAKAFUJI_MUSIC_PLAYLISTS = [
     {
         "id": "flashback",
@@ -13908,6 +14424,15 @@ const TAKAFUJI_STINGER_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/
     text-align  : justify;
 }
 
+#takafuji_floating_tooltip .tk-tooltip-title {
+    font-weight     : 700;
+    color           : #ffffff;
+    margin-bottom   : 3px;
+    text-align      : left;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-quote {text-align: justify}
+
 #takafuji_floating_tooltip.has-img .tk-tooltip-text {
     flex        : 0 0 auto;
     width       : 296px;
@@ -14079,57 +14604,179 @@ const TAKAFUJI_STINGER_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/
 
 #takafuji_tweet_close:hover {background: rgba(255, 255, 255, 0.18)}
 
+.tk-feed-tabs {
+    flex            : 0 0 auto;
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    gap             : 20px;
+    padding         : 7px 12px 0 12px;
+    background      : transparent;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.14);
+    box-sizing      : border-box;
+}
+
+.tk-feed-tab {
+    flex            : 0 0 auto;
+    display         : inline-flex;
+    align-items     : center;
+    gap             : 6px;
+    padding         : 4px 2px 7px 2px !important;
+    margin          : 0 0 -1px 0 !important;
+    border          : none !important;
+    border-bottom   : 2px solid transparent !important;
+    border-radius   : 0 !important;
+    background      : transparent !important;
+    box-shadow      : none !important;
+    color           : rgba(255, 255, 255, 0.62) !important;
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    font-size       : 13px !important;
+    font-weight     : 500 !important;
+    cursor          : pointer !important;
+    outline         : none;
+    transition      : color 0.15s ease, border-color 0.15s ease;
+}
+
+.tk-feed-tab:hover {
+    background  : transparent !important;
+    color       : rgba(255, 255, 255, 0.9) !important;
+}
+
+.tk-feed-tab.is-active {
+    background      : transparent !important;
+    border-bottom   : 2px solid var(--tk-mp-eq, #8ad8d8) !important;
+    color           : #ffffff !important;
+    font-weight     : 600 !important;
+}
+
+.tk-feed-tab-dot {
+    display         : inline-block;
+    width           : 6px;
+    height          : 6px;
+    flex            : 0 0 6px;
+    border-radius   : 50%;
+    background      : #ffffff;
+    animation       : tkLivePulse 1s ease-in-out infinite;
+}
+
 .tk-tw-body {
     flex            : 1 1 auto;
     min-height      : 0;
     overflow-y      : auto;
     overflow-x      : hidden;
     padding         : 10px 12px 12px;
-    max-height      : 390px;
+    max-height      : 450px;
     box-sizing      : border-box;
     scrollbar-width : thin;
     scrollbar-color : var(--tk-border, #5f9696) var(--tk-glass-track, rgba(0, 34, 34, 0.6));
 }
 
-.tk-tw-stats-grid {
-    flex                    : 0 0 auto;
+.tk-stat-board {
     display                 : grid;
     grid-template-columns   : repeat(2, minmax(0, 1fr));
-    gap                     : 6px;
-    margin                  : 0;
-    padding                 : 8px 12px 9px;
-    background              : var(--tk-container-solid, #002424);
-    border-bottom           : 1px solid rgba(255, 255, 255, 0.14);
+    gap                     : 8px;
+    box-sizing              : border-box;
 }
 
-.tk-tw-stat-card {
-    padding         : 6px 9px;
+.tk-stat-col {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 7px;
+    min-width       : 0;
+}
+
+.tk-stat-card, .tk-stat-card.mytooltip {
+    display         : flex !important;
+    align-items     : center;
+    gap             : 9px;
+    min-height      : 48px;
+    padding         : 7px 10px;
     border-radius   : 6px;
-    background      : rgba(255, 255, 255, 0.08);
-    border          : 1px solid rgba(255, 255, 255, 0.16);
-    font-size       : 12.2px;
-    line-height     : 1.35;
-    color           : var(--tk-tv-text, #f2fafa);
+    background      : rgba(255, 255, 255, 0.07);
+    border          : 1px solid rgba(255, 255, 255, 0.16) !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    font-weight     : 400 !important;
+    cursor          : help;
     box-sizing      : border-box;
+    transition      : background-color 0.14s ease, border-color 0.14s ease;
 }
 
-.tk-tw-stat-card b {
-    color       : #ffffff;
-    font-weight : 700;
+.tk-stat-card:hover {
+    background      : rgba(255, 255, 255, 0.13);
+    border-color    : var(--tk-border, #5f9696) !important;
 }
 
-.tk-tw-stat-card.is-maxed {
+.tk-stat-card.is-maxed {
     background      : #006464;
-    border-color    : #339999;
+    border-color    : #339999 !important;
 }
 
-.tk-tw-stat-card.is-sentinel {
+.tk-stat-card.is-maxed:hover {
+    background      : #007474;
+    border-color    : #4db8b8 !important;
+}
+
+.tk-stat-card.is-sentinel {
     background      : #111315;
-    border-color    : rgba(255, 255, 255, 0.12);
-    color           : #9ca3af;
+    border-color    : rgba(255, 255, 255, 0.12) !important;
+    color           : #9ca3af !important;
 }
 
-.tk-tw-stat-card.is-sentinel b {color: #d1d5db}
+.tk-stat-card.is-sentinel .tk-stat-name     {color: #d1d5db}
+.tk-stat-card.is-sentinel .tk-stat-status   {color: #9ca3af}
+
+.tk-stat-avatar {
+    width           : 32px;
+    height          : 32px;
+    flex            : 0 0 32px;
+    border-radius   : 50%;
+    overflow        : hidden;
+    background      : var(--tk-tv-avatar-bg, #0c2628);
+    border          : 1.5px solid var(--tk-border, #5f9696);
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    font-size       : 11.5px;
+    font-weight     : 700;
+    color           : #ffffff;
+    box-sizing      : border-box;
+    user-select     : none;
+}
+
+.tk-stat-avatar img {
+    width           : 100%;
+    height          : 100%;
+    object-fit      : cover;
+    object-position : top center;
+    display         : block;
+}
+
+.tk-stat-info {
+    min-width       : 0;
+    flex            : 1 1 auto;
+    display         : flex;
+    flex-direction  : column;
+    gap             : 1px;
+}
+
+.tk-stat-name {
+    font-size       : 12.8px;
+    font-weight     : 700;
+    line-height     : 1.25;
+    color           : #ffffff;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-stat-status {
+    font-size       : 11.8px;
+    line-height     : 1.25;
+    color           : var(--tk-tv-sub, #9cc6c6);
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
 
 .tk-tw-unread-dot {
     display         : inline-block;
@@ -16413,10 +17060,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         function showTooltipFor(target) {
             const text      = target.getAttribute("data-tip");
+            const title     = target.getAttribute("data-tip-title");
             const imgUrl    = target.getAttribute("data-tip-img");
             const box       = getTooltipPortal();
 
-            if (!text || !box) {
+            if ((!text && !title) || !box) {
                 hideTooltip();
                 return;
             }
@@ -16447,9 +17095,24 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 bodyEl.appendChild(img);
             }
 
-            const txtEl         = document.createElement("div");
-            txtEl.className     = "tk-tooltip-text";
-            txtEl.textContent   = text;
+            const txtEl     = document.createElement("div");
+            txtEl.className = "tk-tooltip-text";
+
+            if (title) {
+                const titleEl       = document.createElement("div");
+                titleEl.className   = "tk-tooltip-title";
+                titleEl.textContent = title;
+
+                txtEl.appendChild(titleEl);
+            }
+
+            if (text) {
+                const quoteEl       = document.createElement("div");
+                quoteEl.className   = "tk-tooltip-quote";
+                quoteEl.textContent = text;
+
+                txtEl.appendChild(quoteEl);
+            }
 
             bodyEl  .appendChild(txtEl);
             box     .appendChild(bodyEl);
@@ -19242,6 +19905,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     let takafujiTweetRead           = {};
     let takafujiTweetLastRendered   = {};
     let takafujiTweetSeq            = 0;
+    let takafujiFeedTab             = "tweet";
 
     const TW_ICON_LIKE      = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 13.8s-5.5-3.3-5.5-7A3.2 3.2 0 0 1 8 4.6a3.2 3.2 0 0 1 5.5 2.2c0 3.7-5.5 7-5.5 7z"/></svg>';
     const TW_ICON_COMMENT   = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M2.6 3h10.8A1.6 1.6 0 0 1 15 4.6v6a1.6 1.6 0 0 1-1.6 1.6H6.3L3.1 14.5a.45.45 0 0 1-.7-.37V12.2A1.6 1.6 0 0 1 1 10.6v-6A1.6 1.6 0 0 1 2.6 3z"/></svg>';
@@ -19678,57 +20342,190 @@ table.takafuji-styled-table .takafuji-table-swatch {
         };
     }
 
-    function buildStatLines() {
-        const mode  = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
-        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+    const TAKAFUJI_STAT_CAPS_DISPLAY = {
+        yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
+        satsuki : {Conservatives: 6, Clubs: 6, FinAid: 6, Ami: 6, Hazuki: 6, Yuuki: 8}
+    };
 
-        if (mode === "yuuki") {
-            const poise     = Number(st.Poise)      || 0;
-            const budget    = Number(st.Budget)     || 0;
-            const crc       = Number(st.CRC)        || 0;
-            const chisato   = Number(st.Chisato)    || 0;
-            const mouri     = Number(st.Mouri)      || 0;
-            const satsuki   = Number(st.Satsuki)    || 0;
+    function getStatDisplayValue(key, st, mode) {
+        if (mode === "satsuki" && (key === "Clubs" || key === "FinAid")) return -(Number(st[key]) || 0);
+        return Number(st[key]) || 0;
+    }
 
-            const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
-            const chisatoLeft       = chisato <= -50 && !chisatoReconciled;
+    function evalStatTierCond(rawCond, val, ctx) {
+        const c = String(rawCond || "").trim();
+        if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-            const poiseWord     = poise     >=   4 ? "Solid"    : (poise    >= 2        ? "Steady"      : (poise    >=  0 ? "Earnest"   : "Rattled"));
-            const budgetWord    = budget    >=   4 ? "Flush"    : (budget   >= 3        ? "Healthy"     : (budget   >=  2 ? "Positive"  : (budget   >=  1 ? "Shoestring"    : "Depleted")));
-            const crcText       = crc       <= -50 ? "Split"    : ((crc     >= 5        ? "United"      : (crc      >=  3 ? "Solid"     : (crc      >=  1 ? "Supportive"    : "Tense")))                                    + " (" + crc        + ")");
-            const chisatoText   = chisatoLeft      ? "Out"      : (chisatoReconciled    ? "Reconciled"  : ((chisato >=  3 ? "Devoted"   : (chisato  >=  1 ? "Steadfast"     : (chisato  >=  0 ? "Cautious"  : "Strained"))) + " (" + chisato    + ")"));
-            const mouriText     = mouri     <= -50 ? "Burned"   : ((mouri   >= 3        ? "Aligned"     : (mouri    >=  1 ? "Cordial"   : (mouri    >= -1 ? "Neutral"       : (mouri    >= -3 ? "Frosty"    : "Burned"))))  + " (" + mouri      + ")");
-            const satsukiText   = satsuki   <= -50 ? "Burned"   : ((satsuki >= 4        ? "Close"       : (satsuki  >=  2 ? "Warming"   : (satsuki  >=  1 ? "Cautious"      : "Rival")))                                    + " (" + satsuki    + ")");
+        if (c === "sentinel:chisatoLeft")       return {matched: ctx.chisatoLeft,       sentinel: true,     hideNum: true};
+        if (c === "flag:chisatoReconciled")     return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+        if (c === "sentinel:amiDismissed")      return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
+        if (c === "sentinel:yuukiWithdrawn")    return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
+        if (c === "sentinel:yuukiForfeited")    return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
 
-            return [
-                {label: "Poise",    text: poiseWord     + " (" + poise      + ")", maxed: poise                                         >= 6},
-                {label: "Budget",   text: budgetWord    + " (" + budget     + ")", maxed: budget                                        >= 4},
-                {label: "CRC",      text: crcText,                                 maxed: crc                                           >= 8, sentinel: crc     <= -50},
-                {label: "Chisato",  text: chisatoText,                             maxed: !chisatoLeft && !chisatoReconciled && chisato >= 8, sentinel: chisatoLeft},
-                {label: "Mouri",    text: mouriText,                               maxed: mouri                                         >= 6, sentinel: mouri   <= -50},
-                {label: "Satsuki",  text: satsukiText,                             maxed: satsuki                                       >= 6, sentinel: satsuki <= -50},
-            ];
+        const m = c.match(/^(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
+
+        if (m) {
+            const op    = m[1];
+            const rhs   = parseInt(m[2], 10);
+            let hit     = false;
+
+            if      (op === ">=")   hit = val >=  rhs;
+            else if (op === "<=")   hit = val <=  rhs;
+            else if (op === ">")    hit = val >   rhs;
+            else if (op === "<")    hit = val <   rhs;
+            else if (op === "!=")   hit = val !== rhs;
+            else                    hit = val === rhs;
+
+            const isSent = op === "<=" && rhs <= -50;
+            return {matched: hit, sentinel: isSent, hideNum: isSent};
         }
 
-        const poise     = Number(st.Poise)  || 0;
-        const staff     = Number(st.Staff)  || 0;
-        const hazuki    = Number(st.Hazuki) || 0;
-        const yuuki     = Number(st.Yuuki)  || 0;
+        return {matched: false, sentinel: false, hideNum: false};
+    }
 
-        const yuukiWithdrawn  = yuuki <= -50;
-        const yuukiForfeited  = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
+    function buildStatItems() {
+        const mode  = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+        const defs  = (typeof TAKAFUJI_STATS !== "undefined" && Array.isArray(TAKAFUJI_STATS)) ? TAKAFUJI_STATS : [];
+        const caps  = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
 
-        const poiseWord     = poise     >= 4 ? "Immaculate" : (poise    >= 2    ? "Composed"    : (poise    >=  0 ? "Controlled"    : "Rattled"));
-        const staffWord     = staff     >= 3 ? "United"     : (staff    >= 1    ? "Disciplined" : (staff    >= -1 ? "Professional"  : "Restless"));
-        const hazukiWord    = hazuki    >= 2 ? "Thawing"    : (hazuki   >= 1    ? "Guarded"     : (hazuki   >=  0 ? "Distant"       : "Icy"));
-        const yuukiText     = yuukiWithdrawn ? "Withdrawn"  : (yuukiForfeited   ? "Forfeited"   : ((yuuki   >=  3 ? "Close"         : (yuuki >= 1 ? "Respectful" : "Adversarial")) + " (" + yuuki + ")"));
+        const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
+        const chisatoLeft       = (Number(st.Chisato) || 0) <= -50 && !chisatoReconciled;
+        const amiDismissed      = Boolean(st.flags && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
+        const yuukiWithdrawn    = (Number(st.Yuuki) || 0) <= -50;
+        const yuukiForfeited    = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
 
-        return [
-            {label: "Poise",    text: poiseWord     + " (" + poise  + ")", maxed: poise                                         >= 6},
-            {label: "Staff",    text: staffWord     + " (" + staff  + ")", maxed: staff                                         >= 8},
-            {label: "Hazuki",   text: hazukiWord    + " (" + hazuki + ")", maxed: hazuki                                        >= 6},
-            {label: "Yuuki",    text: yuukiText,                           maxed: !yuukiWithdrawn && !yuukiForfeited && yuuki   >= 8, sentinel: yuukiWithdrawn || yuukiForfeited},
-        ];
+        const ctx = {
+            chisatoReconciled   : chisatoReconciled,
+            chisatoLeft         : chisatoLeft,
+            amiDismissed        : amiDismissed,
+            yuukiWithdrawn      : yuukiWithdrawn,
+            yuukiForfeited      : yuukiForfeited
+        };
+
+        return defs.map(function (def) {
+            const val   = getStatDisplayValue(def.key, st, mode);
+            const tiers = Array.isArray(def.tiers) ? def.tiers : [];
+            let chosen  = tiers[tiers.length - 1] || {word: String(val), quote: ""};
+            let isSent  = false;
+            let hideNum = false;
+
+            for (let i = 0; i < tiers.length; i++) {
+                const res = evalStatTierCond(tiers[i].cond, val, ctx);
+
+                if (res.matched) {
+                    chosen  = tiers[i];
+                    isSent  = res.sentinel;
+                    hideNum = res.hideNum;
+
+                    break;
+                }
+            }
+
+            const cap       = caps[def.key];
+            const isMaxed   = !isSent && !hideNum && typeof cap === "number" && val >= cap;
+            const text      = hideNum ? chosen.word : (chosen.word + " (" + val + ")");
+
+            return {
+                key         : def.key,
+                label       : def.label || def.key,
+                col         : def.col === "right" ? "right" : "left",
+                image       : def.image || "",
+                text        : text,
+                quote       : chosen.quote || "",
+                maxed       : isMaxed,
+                sentinel    : isSent
+            };
+        });
+    }
+
+    function getStatsTabLabel() {
+        const mode = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+        return mode === "satsuki" ? "Ledger" : "Whiteboard";
+    }
+
+    function syncFeedTabsUI(win) {
+        if (!win) return;
+
+        const tabTweet = win.querySelector('.tk-feed-tab[data-tab="tweet"]');
+        const tabStats = win.querySelector('.tk-feed-tab[data-tab="stats"]');
+
+        if (tabTweet) {
+            tabTweet.classList.toggle("is-active", takafujiFeedTab === "tweet");
+
+            const showDot   = takafujiFeedTab !== "tweet" && hasUnreadTweetItems();
+            let dot         = tabTweet.querySelector(".tk-feed-tab-dot");
+
+            if (showDot && !dot) {
+                dot             = document.createElement("span");
+                dot.className   = "tk-feed-tab-dot";
+
+                tabTweet.appendChild(dot);
+            } else if (!showDot && dot) dot.remove();
+        }
+
+        if (tabStats) {
+            tabStats.textContent = getStatsTabLabel();
+            tabStats.classList.toggle("is-active", takafujiFeedTab === "stats");
+        }
+    }
+
+    function renderStatsBoard(body) {
+        const items         = buildStatItems();
+        const leftItems     = items.filter(function (it) {return it.col === "left"});
+        const rightItems    = items.filter(function (it) {return it.col === "right"});
+        const board         = document.createElement("div");
+        board.className     = "tk-stat-board";
+
+        function buildCol(list) {
+            const col       = document.createElement("div");
+            col.className   = "tk-stat-col";
+
+            list.forEach(function (item) {
+                const card      = document.createElement("div");
+                card.className  = "tk-stat-card mytooltip" + (item.image ? " has-img" : "") + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
+
+                card.setAttribute("data-tip-title", item.text);
+                card.setAttribute("data-tip",       item.quote);
+
+                if (item.image) {
+                    const av        = document.createElement("div");
+                    av.className    = "tk-stat-avatar";
+                    const img       = document.createElement("img");
+                    img.src         = item.image;
+                    img.alt         = item.label;
+                    img.loading     = "lazy";
+
+                    img.onerror = function () {
+                        av.innerHTML    = "";
+                        av.textContent  = getTweetInitials(item.label);
+                    };
+
+                    av      .appendChild(img);
+                    card    .appendChild(av);
+                }
+
+                const info          = document.createElement("div");
+                info.className      = "tk-stat-info";
+                const nameEl        = document.createElement("div");
+                nameEl.className    = "tk-stat-name";
+                nameEl.textContent  = item.label;
+                const valEl         = document.createElement("div");
+                valEl.className     = "tk-stat-status";
+                valEl.textContent   = item.text;
+
+                info    .appendChild(nameEl);
+                info    .appendChild(valEl);
+                card    .appendChild(info);
+                col     .appendChild(card);
+            });
+
+            return col;
+        }
+
+        board   .appendChild(buildCol(leftItems));
+        board   .appendChild(buildCol(rightItems));
+        body    .appendChild(board);
     }
 
     function isElectionCoverageActive() {
@@ -19797,8 +20594,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const win = document.getElementById("takafuji_tweet_window");
 
         if (win && win.classList.contains("is-open")) {
-            markAllTweetsRead       ();
-            win.classList.remove    ("is-open");
+            if (takafujiFeedTab === "tweet") markAllTweetsRead();
+            win.classList.remove("is-open");
         }
 
         syncTweetButtonPressed();
@@ -19808,32 +20605,25 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const win = document.getElementById("takafuji_tweet_window");
         if (!win) return;
 
-        const statsGrid = win.querySelector(".tk-tw-stats-grid");
-
         const body = win.querySelector(".tk-tw-body");
         if (!body) return;
 
-        syncTweetSeen();
-
-        const curSlot   = getCurrentTweetSlot   ();
-        const statLines = buildStatLines        ();
-
-        if (statsGrid) {
-            statsGrid.innerHTML = "";
-
-            statLines.forEach(function (item) {
-                const card      = document.createElement("div");
-                card.className  = "tk-tw-stat-card" + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
-                card.innerHTML  = '<b>' + escapeTweetHtml(item.label) + ':</b> ' + escapeTweetHtml(item.text);
-
-                statsGrid.appendChild(card);
-            });
-        }
-
-        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
-        const visible   = allPosts.filter(function (p) {return Boolean(takafujiTweetSeen[p.id])}).sort(function (a, b) {return takafujiTweetSeen[b.id].seq - takafujiTweetSeen[a.id].seq});
+        syncTweetSeen   ();
+        syncFeedTabsUI  (win);
 
         body.innerHTML = "";
+        body.classList.toggle("is-stats-tab", takafujiFeedTab === "stats");
+
+        if (takafujiFeedTab === "stats") {
+            renderStatsBoard    (body);
+            syncTweetMoreBelow  ();
+
+            return;
+        }
+
+        const curSlot   = getCurrentTweetSlot();
+        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
+        const visible   = allPosts.filter(function (p) {return Boolean(takafujiTweetSeen[p.id])}).sort(function (a, b) {return takafujiTweetSeen[b.id].seq - takafujiTweetSeen[a.id].seq});
 
         if (!visible.length) {
             const empty         = document.createElement("div");
@@ -19975,7 +20765,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const pill = win.querySelector(".tk-tw-more-below");
         if (!body || !pill) return;
 
-        if (!win.classList.contains("is-open")) {
+        if (!win.classList.contains("is-open") || takafujiFeedTab !== "tweet") {
             pill.classList.remove("is-visible");
             return;
         }
@@ -20006,13 +20796,30 @@ table.takafuji-styled-table .takafuji-table-swatch {
         win.innerHTML =
             '<div id="takafuji_tweet_header">' +
                 '<button type="button" id="takafuji_tweet_close" aria-label="Close">✕</button>' +
-                '<span>Tweet</span>' +
+                '<span>Feed</span>' +
             '</div>' +
-            '<div class="tk-tw-stats-grid"></div>' +
+            '<div class="tk-feed-tabs">' +
+                '<button type="button" class="tk-feed-tab is-active" data-tab="tweet">Tweet</button>' +
+                '<button type="button" class="tk-feed-tab" data-tab="stats">' + escapeTweetHtml(getStatsTabLabel()) + '</button>' +
+            '</div>' +
             '<div class="tk-tw-body"></div>' +
             '<button type="button" class="tk-tw-more-below">More Below ↓</button>';
 
         document.body.appendChild(win);
+
+        win.querySelectorAll(".tk-feed-tab").forEach(function (tabBtn) {
+            tabBtn.addEventListener("click", function () {
+                const nextTab = tabBtn.getAttribute("data-tab") || "tweet";
+                if (nextTab === takafujiFeedTab) return;
+
+                if (takafujiFeedTab === "tweet") markRenderedTweetsRead();
+                takafujiFeedTab = nextTab;
+
+                renderTweetWindowContent    ();
+                requestAnimationFrame       (syncTweetMoreBelow);
+                syncTweetButtonPressed      ();
+            });
+        });
 
         const bodyEl    = win.querySelector(".tk-tw-body");
         const morePill  = win.querySelector(".tk-tw-more-below");
@@ -20121,8 +20928,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 syncTweetMoreBelow();
             });
         } else {
-            markAllTweetsRead       ();
-            win.classList.remove    ("is-open");
+            if (takafujiFeedTab === "tweet") markAllTweetsRead();
+            win.classList.remove("is-open");
         }
 
         syncTweetButtonPressed();
@@ -20140,7 +20947,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const win = document.getElementById("takafuji_tweet_window");
 
             const isOpen = Boolean(win && win.classList.contains("is-open"));
-            if (isOpen) markRenderedTweetsRead();
+            if (isOpen && takafujiFeedTab === "tweet") markRenderedTweetsRead();
 
             syncTweetSeen();
 
@@ -20183,7 +20990,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     tweetBtn                = document.createElement("button");
                     tweetBtn.type           = "button";
                     tweetBtn.id             = "takafuji_tweet_btn";
-                    tweetBtn.textContent    = "Tweet";
+                    tweetBtn.textContent    = "Feed";
 
                     tweetBtn.setAttribute("aria-pressed", "false");
 
@@ -23362,12 +24169,14 @@ campaignTrail_temp.global_parameter_json[0].fields.question_count   = 24;
 if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {campaignTrail_temp.election_json[0].fields.has_visits = 1}
 
 const takafujiState = {
-    Hazuki              : 0,
+    Conservatives       : 2,
+    Ami                 : 2,
+    Hazuki              : -1,
     Yuuki               : 0,
-    Staff               : 0,
-    Poise               : 0,
-    Clubs               : 0,
-    FinAid              : 0,
+    Staff               : 1,
+    Poise               : 1,
+    Clubs               : 1,
+    FinAid              : 1,
     flags               : {},
     nuked               : {},
     seenQids            : {"Q01": true},
@@ -23386,8 +24195,8 @@ const takafujiState = {
 
 const ISSUE_KEY_TO_PK               = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 const SATSUKI_BASE_MULT             = {1002: 1.52, 1003: 1.06, 1001: 0.68};
-const SATSUKI_STATE_VARS            = new Set(["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
-const SATSUKI_STAT_CAPS             = {Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
+const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
+const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
 const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q22"]);
 
 function pushSatsukiAnswerScores(aPk, qid, choiceIdx, effects) {
@@ -23467,7 +24276,8 @@ function computeSatsukiAnswerScores(qid, choiceIdx, effects) {
             states.push({cand: 1002, state: 115, delta: +(val > 0 ? (-0.22 * val) : (-0.16 * val)).toFixed(4)});
             if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "Poll" && val > -50 && !takafujiState.nuked[1002]) {
-            const staffClamped  = Math.max(-10, Math.min(10, Number(takafujiState.Staff) || 0));
+            const amiBonus      = (takafujiState.flags && takafujiState.flags["AmiDismissed"]) ? -2 : ((Number(takafujiState.Ami) || 0) >= 4 ? 1 : ((Number(takafujiState.Ami) || 0) <= -2 ? -1 : 0));
+            const staffClamped  = Math.max(-10, Math.min(10, (Number(takafujiState.Staff) || 0) + amiBonus));
             const staffMult     = val > 0 ? (1 + staffClamped * 0.02) : (1 - staffClamped * 0.02);
             const delta         = val * (val > 0 ? 0.0065 : 0.050) * staffMult;
 
@@ -23788,7 +24598,7 @@ function applyEffects(effects) {
             continue;
         }
 
-        if (["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
+        if (["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
             let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
             if (Object.prototype.hasOwnProperty.call(SATSUKI_STAT_CAPS, v)) nextVal = Math.min(SATSUKI_STAT_CAPS[v], nextVal);
             takafujiState[v] = nextVal;
@@ -23799,7 +24609,9 @@ function applyEffects(effects) {
         else if (v === "YuukiPoll"      && val <= -50) zeroCandidate(1001);
     }
 
-    if (takafujiState.Yuuki <= -50) zeroCandidate(1001);
+    if (takafujiState.Ami <= -50 && takafujiState.flags)    takafujiState.flags["AmiDismissed"] = true;
+    if (takafujiState.Yuuki <= -50)                         zeroCandidate(1001);
+
     syncCandidateEndingMessages();
 }
 

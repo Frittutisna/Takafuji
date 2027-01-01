@@ -8,12 +8,14 @@ campaignTrail_temp.global_parameter_json[0].fields.question_count   = 24;
 if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {campaignTrail_temp.election_json[0].fields.has_visits = 1}
 
 const takafujiState = {
-    Hazuki              : 0,
+    Conservatives       : 2,
+    Ami                 : 2,
+    Hazuki              : -1,
     Yuuki               : 0,
-    Staff               : 0,
-    Poise               : 0,
-    Clubs               : 0,
-    FinAid              : 0,
+    Staff               : 1,
+    Poise               : 1,
+    Clubs               : 1,
+    FinAid              : 1,
     flags               : {},
     nuked               : {},
     seenQids            : {"Q01": true},
@@ -32,8 +34,8 @@ const takafujiState = {
 
 const ISSUE_KEY_TO_PK               = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 const SATSUKI_BASE_MULT             = {1002: 1.52, 1003: 1.06, 1001: 0.68};
-const SATSUKI_STATE_VARS            = new Set(["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
-const SATSUKI_STAT_CAPS             = {Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
+const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
+const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
 const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q22"]);
 
 function pushSatsukiAnswerScores(aPk, qid, choiceIdx, effects) {
@@ -113,7 +115,8 @@ function computeSatsukiAnswerScores(qid, choiceIdx, effects) {
             states.push({cand: 1002, state: 115, delta: +(val > 0 ? (-0.22 * val) : (-0.16 * val)).toFixed(4)});
             if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "Poll" && val > -50 && !takafujiState.nuked[1002]) {
-            const staffClamped  = Math.max(-10, Math.min(10, Number(takafujiState.Staff) || 0));
+            const amiBonus      = (takafujiState.flags && takafujiState.flags["AmiDismissed"]) ? -2 : ((Number(takafujiState.Ami) || 0) >= 4 ? 1 : ((Number(takafujiState.Ami) || 0) <= -2 ? -1 : 0));
+            const staffClamped  = Math.max(-10, Math.min(10, (Number(takafujiState.Staff) || 0) + amiBonus));
             const staffMult     = val > 0 ? (1 + staffClamped * 0.02) : (1 - staffClamped * 0.02);
             const delta         = val * (val > 0 ? 0.0065 : 0.050) * staffMult;
 
@@ -434,7 +437,7 @@ function applyEffects(effects) {
             continue;
         }
 
-        if (["Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
+        if (["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
             let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
             if (Object.prototype.hasOwnProperty.call(SATSUKI_STAT_CAPS, v)) nextVal = Math.min(SATSUKI_STAT_CAPS[v], nextVal);
             takafujiState[v] = nextVal;
@@ -445,7 +448,9 @@ function applyEffects(effects) {
         else if (v === "YuukiPoll"      && val <= -50) zeroCandidate(1001);
     }
 
-    if (takafujiState.Yuuki <= -50) zeroCandidate(1001);
+    if (takafujiState.Ami <= -50 && takafujiState.flags)    takafujiState.flags["AmiDismissed"] = true;
+    if (takafujiState.Yuuki <= -50)                         zeroCandidate(1001);
+
     syncCandidateEndingMessages();
 }
 

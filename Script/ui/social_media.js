@@ -3,6 +3,7 @@ let takafujiTweetSeen           = {};
 let takafujiTweetRead           = {};
 let takafujiTweetLastRendered   = {};
 let takafujiTweetSeq            = 0;
+let takafujiFeedTab             = "tweet";
 
 const TW_ICON_LIKE      = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 13.8s-5.5-3.3-5.5-7A3.2 3.2 0 0 1 8 4.6a3.2 3.2 0 0 1 5.5 2.2c0 3.7-5.5 7-5.5 7z"/></svg>';
 const TW_ICON_COMMENT   = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M2.6 3h10.8A1.6 1.6 0 0 1 15 4.6v6a1.6 1.6 0 0 1-1.6 1.6H6.3L3.1 14.5a.45.45 0 0 1-.7-.37V12.2A1.6 1.6 0 0 1 1 10.6v-6A1.6 1.6 0 0 1 2.6 3z"/></svg>';
@@ -439,57 +440,190 @@ function computeTweetCounters(post, age, visibleRepliesCount) {
     };
 }
 
-function buildStatLines() {
-    const mode  = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
-    const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+const TAKAFUJI_STAT_CAPS_DISPLAY = {
+    yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
+    satsuki : {Conservatives: 6, Clubs: 6, FinAid: 6, Ami: 6, Hazuki: 6, Yuuki: 8}
+};
 
-    if (mode === "yuuki") {
-        const poise     = Number(st.Poise)      || 0;
-        const budget    = Number(st.Budget)     || 0;
-        const crc       = Number(st.CRC)        || 0;
-        const chisato   = Number(st.Chisato)    || 0;
-        const mouri     = Number(st.Mouri)      || 0;
-        const satsuki   = Number(st.Satsuki)    || 0;
+function getStatDisplayValue(key, st, mode) {
+    if (mode === "satsuki" && (key === "Clubs" || key === "FinAid")) return -(Number(st[key]) || 0);
+    return Number(st[key]) || 0;
+}
 
-        const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
-        const chisatoLeft       = chisato <= -50 && !chisatoReconciled;
+function evalStatTierCond(rawCond, val, ctx) {
+    const c = String(rawCond || "").trim();
+    if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-        const poiseWord     = poise     >=   4 ? "Solid"    : (poise    >= 2        ? "Steady"      : (poise    >=  0 ? "Earnest"   : "Rattled"));
-        const budgetWord    = budget    >=   4 ? "Flush"    : (budget   >= 3        ? "Healthy"     : (budget   >=  2 ? "Positive"  : (budget   >=  1 ? "Shoestring"    : "Depleted")));
-        const crcText       = crc       <= -50 ? "Split"    : ((crc     >= 5        ? "United"      : (crc      >=  3 ? "Solid"     : (crc      >=  1 ? "Supportive"    : "Tense")))                                    + " (" + crc        + ")");
-        const chisatoText   = chisatoLeft      ? "Out"      : (chisatoReconciled    ? "Reconciled"  : ((chisato >=  3 ? "Devoted"   : (chisato  >=  1 ? "Steadfast"     : (chisato  >=  0 ? "Cautious"  : "Strained"))) + " (" + chisato    + ")"));
-        const mouriText     = mouri     <= -50 ? "Burned"   : ((mouri   >= 3        ? "Aligned"     : (mouri    >=  1 ? "Cordial"   : (mouri    >= -1 ? "Neutral"       : (mouri    >= -3 ? "Frosty"    : "Burned"))))  + " (" + mouri      + ")");
-        const satsukiText   = satsuki   <= -50 ? "Burned"   : ((satsuki >= 4        ? "Close"       : (satsuki  >=  2 ? "Warming"   : (satsuki  >=  1 ? "Cautious"      : "Rival")))                                    + " (" + satsuki    + ")");
+    if (c === "sentinel:chisatoLeft")       return {matched: ctx.chisatoLeft,       sentinel: true,     hideNum: true};
+    if (c === "flag:chisatoReconciled")     return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+    if (c === "sentinel:amiDismissed")      return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
+    if (c === "sentinel:yuukiWithdrawn")    return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
+    if (c === "sentinel:yuukiForfeited")    return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
 
-        return [
-            {label: "Poise",    text: poiseWord     + " (" + poise      + ")", maxed: poise                                         >= 6},
-            {label: "Budget",   text: budgetWord    + " (" + budget     + ")", maxed: budget                                        >= 4},
-            {label: "CRC",      text: crcText,                                 maxed: crc                                           >= 8, sentinel: crc     <= -50},
-            {label: "Chisato",  text: chisatoText,                             maxed: !chisatoLeft && !chisatoReconciled && chisato >= 8, sentinel: chisatoLeft},
-            {label: "Mouri",    text: mouriText,                               maxed: mouri                                         >= 6, sentinel: mouri   <= -50},
-            {label: "Satsuki",  text: satsukiText,                             maxed: satsuki                                       >= 6, sentinel: satsuki <= -50},
-        ];
+    const m = c.match(/^(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
+
+    if (m) {
+        const op    = m[1];
+        const rhs   = parseInt(m[2], 10);
+        let hit     = false;
+
+        if      (op === ">=")   hit = val >=  rhs;
+        else if (op === "<=")   hit = val <=  rhs;
+        else if (op === ">")    hit = val >   rhs;
+        else if (op === "<")    hit = val <   rhs;
+        else if (op === "!=")   hit = val !== rhs;
+        else                    hit = val === rhs;
+
+        const isSent = op === "<=" && rhs <= -50;
+        return {matched: hit, sentinel: isSent, hideNum: isSent};
     }
 
-    const poise     = Number(st.Poise)  || 0;
-    const staff     = Number(st.Staff)  || 0;
-    const hazuki    = Number(st.Hazuki) || 0;
-    const yuuki     = Number(st.Yuuki)  || 0;
+    return {matched: false, sentinel: false, hideNum: false};
+}
 
-    const yuukiWithdrawn  = yuuki <= -50;
-    const yuukiForfeited  = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
+function buildStatItems() {
+    const mode  = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+    const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+    const defs  = (typeof TAKAFUJI_STATS !== "undefined" && Array.isArray(TAKAFUJI_STATS)) ? TAKAFUJI_STATS : [];
+    const caps  = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
 
-    const poiseWord     = poise     >= 4 ? "Immaculate" : (poise    >= 2    ? "Composed"    : (poise    >=  0 ? "Controlled"    : "Rattled"));
-    const staffWord     = staff     >= 3 ? "United"     : (staff    >= 1    ? "Disciplined" : (staff    >= -1 ? "Professional"  : "Restless"));
-    const hazukiWord    = hazuki    >= 2 ? "Thawing"    : (hazuki   >= 1    ? "Guarded"     : (hazuki   >=  0 ? "Distant"       : "Icy"));
-    const yuukiText     = yuukiWithdrawn ? "Withdrawn"  : (yuukiForfeited   ? "Forfeited"   : ((yuuki   >=  3 ? "Close"         : (yuuki >= 1 ? "Respectful" : "Adversarial")) + " (" + yuuki + ")"));
+    const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
+    const chisatoLeft       = (Number(st.Chisato) || 0) <= -50 && !chisatoReconciled;
+    const amiDismissed      = Boolean(st.flags && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
+    const yuukiWithdrawn    = (Number(st.Yuuki) || 0) <= -50;
+    const yuukiForfeited    = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
 
-    return [
-        {label: "Poise",    text: poiseWord     + " (" + poise  + ")", maxed: poise                                         >= 6},
-        {label: "Staff",    text: staffWord     + " (" + staff  + ")", maxed: staff                                         >= 8},
-        {label: "Hazuki",   text: hazukiWord    + " (" + hazuki + ")", maxed: hazuki                                        >= 6},
-        {label: "Yuuki",    text: yuukiText,                           maxed: !yuukiWithdrawn && !yuukiForfeited && yuuki   >= 8, sentinel: yuukiWithdrawn || yuukiForfeited},
-    ];
+    const ctx = {
+        chisatoReconciled   : chisatoReconciled,
+        chisatoLeft         : chisatoLeft,
+        amiDismissed        : amiDismissed,
+        yuukiWithdrawn      : yuukiWithdrawn,
+        yuukiForfeited      : yuukiForfeited
+    };
+
+    return defs.map(function (def) {
+        const val   = getStatDisplayValue(def.key, st, mode);
+        const tiers = Array.isArray(def.tiers) ? def.tiers : [];
+        let chosen  = tiers[tiers.length - 1] || {word: String(val), quote: ""};
+        let isSent  = false;
+        let hideNum = false;
+
+        for (let i = 0; i < tiers.length; i++) {
+            const res = evalStatTierCond(tiers[i].cond, val, ctx);
+
+            if (res.matched) {
+                chosen  = tiers[i];
+                isSent  = res.sentinel;
+                hideNum = res.hideNum;
+
+                break;
+            }
+        }
+
+        const cap       = caps[def.key];
+        const isMaxed   = !isSent && !hideNum && typeof cap === "number" && val >= cap;
+        const text      = hideNum ? chosen.word : (chosen.word + " (" + val + ")");
+
+        return {
+            key         : def.key,
+            label       : def.label || def.key,
+            col         : def.col === "right" ? "right" : "left",
+            image       : def.image || "",
+            text        : text,
+            quote       : chosen.quote || "",
+            maxed       : isMaxed,
+            sentinel    : isSent
+        };
+    });
+}
+
+function getStatsTabLabel() {
+    const mode = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+    return mode === "satsuki" ? "Ledger" : "Whiteboard";
+}
+
+function syncFeedTabsUI(win) {
+    if (!win) return;
+
+    const tabTweet = win.querySelector('.tk-feed-tab[data-tab="tweet"]');
+    const tabStats = win.querySelector('.tk-feed-tab[data-tab="stats"]');
+
+    if (tabTweet) {
+        tabTweet.classList.toggle("is-active", takafujiFeedTab === "tweet");
+
+        const showDot   = takafujiFeedTab !== "tweet" && hasUnreadTweetItems();
+        let dot         = tabTweet.querySelector(".tk-feed-tab-dot");
+
+        if (showDot && !dot) {
+            dot             = document.createElement("span");
+            dot.className   = "tk-feed-tab-dot";
+
+            tabTweet.appendChild(dot);
+        } else if (!showDot && dot) dot.remove();
+    }
+
+    if (tabStats) {
+        tabStats.textContent = getStatsTabLabel();
+        tabStats.classList.toggle("is-active", takafujiFeedTab === "stats");
+    }
+}
+
+function renderStatsBoard(body) {
+    const items         = buildStatItems();
+    const leftItems     = items.filter(function (it) {return it.col === "left"});
+    const rightItems    = items.filter(function (it) {return it.col === "right"});
+    const board         = document.createElement("div");
+    board.className     = "tk-stat-board";
+
+    function buildCol(list) {
+        const col       = document.createElement("div");
+        col.className   = "tk-stat-col";
+
+        list.forEach(function (item) {
+            const card      = document.createElement("div");
+            card.className  = "tk-stat-card mytooltip" + (item.image ? " has-img" : "") + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
+
+            card.setAttribute("data-tip-title", item.text);
+            card.setAttribute("data-tip",       item.quote);
+
+            if (item.image) {
+                const av        = document.createElement("div");
+                av.className    = "tk-stat-avatar";
+                const img       = document.createElement("img");
+                img.src         = item.image;
+                img.alt         = item.label;
+                img.loading     = "lazy";
+
+                img.onerror = function () {
+                    av.innerHTML    = "";
+                    av.textContent  = getTweetInitials(item.label);
+                };
+
+                av      .appendChild(img);
+                card    .appendChild(av);
+            }
+
+            const info          = document.createElement("div");
+            info.className      = "tk-stat-info";
+            const nameEl        = document.createElement("div");
+            nameEl.className    = "tk-stat-name";
+            nameEl.textContent  = item.label;
+            const valEl         = document.createElement("div");
+            valEl.className     = "tk-stat-status";
+            valEl.textContent   = item.text;
+
+            info    .appendChild(nameEl);
+            info    .appendChild(valEl);
+            card    .appendChild(info);
+            col     .appendChild(card);
+        });
+
+        return col;
+    }
+
+    board   .appendChild(buildCol(leftItems));
+    board   .appendChild(buildCol(rightItems));
+    body    .appendChild(board);
 }
 
 function isElectionCoverageActive() {
@@ -558,8 +692,8 @@ function closeTweetWindow() {
     const win = document.getElementById("takafuji_tweet_window");
 
     if (win && win.classList.contains("is-open")) {
-        markAllTweetsRead       ();
-        win.classList.remove    ("is-open");
+        if (takafujiFeedTab === "tweet") markAllTweetsRead();
+        win.classList.remove("is-open");
     }
 
     syncTweetButtonPressed();
@@ -569,32 +703,25 @@ function renderTweetWindowContent() {
     const win = document.getElementById("takafuji_tweet_window");
     if (!win) return;
 
-    const statsGrid = win.querySelector(".tk-tw-stats-grid");
-
     const body = win.querySelector(".tk-tw-body");
     if (!body) return;
 
-    syncTweetSeen();
-
-    const curSlot   = getCurrentTweetSlot   ();
-    const statLines = buildStatLines        ();
-
-    if (statsGrid) {
-        statsGrid.innerHTML = "";
-
-        statLines.forEach(function (item) {
-            const card      = document.createElement("div");
-            card.className  = "tk-tw-stat-card" + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
-            card.innerHTML  = '<b>' + escapeTweetHtml(item.label) + ':</b> ' + escapeTweetHtml(item.text);
-
-            statsGrid.appendChild(card);
-        });
-    }
-
-    const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
-    const visible   = allPosts.filter(function (p) {return Boolean(takafujiTweetSeen[p.id])}).sort(function (a, b) {return takafujiTweetSeen[b.id].seq - takafujiTweetSeen[a.id].seq});
+    syncTweetSeen   ();
+    syncFeedTabsUI  (win);
 
     body.innerHTML = "";
+    body.classList.toggle("is-stats-tab", takafujiFeedTab === "stats");
+
+    if (takafujiFeedTab === "stats") {
+        renderStatsBoard    (body);
+        syncTweetMoreBelow  ();
+
+        return;
+    }
+
+    const curSlot   = getCurrentTweetSlot();
+    const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
+    const visible   = allPosts.filter(function (p) {return Boolean(takafujiTweetSeen[p.id])}).sort(function (a, b) {return takafujiTweetSeen[b.id].seq - takafujiTweetSeen[a.id].seq});
 
     if (!visible.length) {
         const empty         = document.createElement("div");
@@ -736,7 +863,7 @@ function syncTweetMoreBelow() {
     const pill = win.querySelector(".tk-tw-more-below");
     if (!body || !pill) return;
 
-    if (!win.classList.contains("is-open")) {
+    if (!win.classList.contains("is-open") || takafujiFeedTab !== "tweet") {
         pill.classList.remove("is-visible");
         return;
     }
@@ -767,13 +894,30 @@ function ensureTweetWindow() {
     win.innerHTML =
         '<div id="takafuji_tweet_header">' +
             '<button type="button" id="takafuji_tweet_close" aria-label="Close">✕</button>' +
-            '<span>Tweet</span>' +
+            '<span>Feed</span>' +
         '</div>' +
-        '<div class="tk-tw-stats-grid"></div>' +
+        '<div class="tk-feed-tabs">' +
+            '<button type="button" class="tk-feed-tab is-active" data-tab="tweet">Tweet</button>' +
+            '<button type="button" class="tk-feed-tab" data-tab="stats">' + escapeTweetHtml(getStatsTabLabel()) + '</button>' +
+        '</div>' +
         '<div class="tk-tw-body"></div>' +
         '<button type="button" class="tk-tw-more-below">More Below ↓</button>';
 
     document.body.appendChild(win);
+
+    win.querySelectorAll(".tk-feed-tab").forEach(function (tabBtn) {
+        tabBtn.addEventListener("click", function () {
+            const nextTab = tabBtn.getAttribute("data-tab") || "tweet";
+            if (nextTab === takafujiFeedTab) return;
+
+            if (takafujiFeedTab === "tweet") markRenderedTweetsRead();
+            takafujiFeedTab = nextTab;
+
+            renderTweetWindowContent    ();
+            requestAnimationFrame       (syncTweetMoreBelow);
+            syncTweetButtonPressed      ();
+        });
+    });
 
     const bodyEl    = win.querySelector(".tk-tw-body");
     const morePill  = win.querySelector(".tk-tw-more-below");
@@ -882,8 +1026,8 @@ function toggleTweetWindow() {
             syncTweetMoreBelow();
         });
     } else {
-        markAllTweetsRead       ();
-        win.classList.remove    ("is-open");
+        if (takafujiFeedTab === "tweet") markAllTweetsRead();
+        win.classList.remove("is-open");
     }
 
     syncTweetButtonPressed();
@@ -901,7 +1045,7 @@ if (typeof window !== "undefined") {
         const win = document.getElementById("takafuji_tweet_window");
 
         const isOpen = Boolean(win && win.classList.contains("is-open"));
-        if (isOpen) markRenderedTweetsRead();
+        if (isOpen && takafujiFeedTab === "tweet") markRenderedTweetsRead();
 
         syncTweetSeen();
 

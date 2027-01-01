@@ -28,7 +28,7 @@ function hideStateSummaryEvPv(root) {
                 tweetBtn                = document.createElement("button");
                 tweetBtn.type           = "button";
                 tweetBtn.id             = "takafuji_tweet_btn";
-                tweetBtn.textContent    = "Tweet";
+                tweetBtn.textContent    = "Feed";
 
                 tweetBtn.setAttribute("aria-pressed", "false");
 

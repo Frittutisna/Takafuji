@@ -283,6 +283,40 @@ def parse_social_media(filepath):
 
     return posts
 
+def parse_stats(filepath):
+    if not os.path.exists(filepath): return {"yuuki": [], "satsuki": []}
+    with open(filepath, "r", encoding = "utf-8") as f: raw = f.read()
+
+    stats       = {"yuuki": [], "satsuki": []}
+    header_re   = re.compile(r"^\[([^|\]]+)\|\s*([^|\]]+)\|\s*(left|right)\s*(?:\|\s*([^\]]+))?\]\s*$", re.I)
+
+    for block in re.split(r"\r?\n\s*\r?\n", raw.strip()):
+        lines = [ln.strip() for ln in block.splitlines() if ln.strip() and not ln.strip().startswith("#")]
+        if len(lines) < 2: continue
+
+        m = header_re.match(lines[0])
+        if not m: continue
+
+        mode    = m.group(1).strip().lower()
+        key     = m.group(2).strip()
+        col     = m.group(3).strip().lower()
+        img_raw = (m.group(4) or "").strip()
+        img_url = (img_raw if re.match(r"^https?://", img_raw, re.I) else f"{IMAGE_BASE_URL}/{img_raw}") if img_raw else ""
+
+        if mode not in stats: continue
+        tiers = []
+
+        for ln in lines[1:]:
+            parts = [p.strip() for p in ln.split("|", 2)]
+            if len(parts) < 3: continue
+
+            tiers.append({"cond": parts[0], "word": parts[1], "quote": parts[2]})
+
+        if not tiers: continue
+        stats[mode].append({"key": key, "label": key, "col": col, "image": img_url, "tiers": tiers})
+
+    return stats
+
 def parse_music(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
 
