@@ -1252,7 +1252,15 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
-    if (qid === "Q39AD" && (Number(takafujiState.Michiru) || 0) >= 4) promptText = "Halfway across campus, your phone buzzes with a one-line text from Michiru off Security's radio: \"River Lock Gate. Old storehouse side.\" " + promptText;
+    if (qid === "Q33-1BCD" && (Number(takafujiState.Chisato) || 0) < 0) promptText = promptText.replace(
+        "\"FIVE MINUTES!\" she says, rushing to change her clothes. As you two have a fun day out in Ginji-cho,",
+        "She's still stiff from the other night, walking a half-step ahead without saying much. As you two head through Ginji-cho,"
+    );
+
+    if (qid === "Q39AD" && (Number(takafujiState.Michiru) || 0) >= 4) promptText = promptText.replace(
+        "on the other end of the line.",
+        "on the other end of the line. Right as you pick up, your phone buzzes with a one-line text from Michiru off Security's radio: \"Oosawa's car is parked by the River Lock Gate. Don't let her stall you.\""
+    );
 
     if (qid === "Q39AD" && takafujiState.Chisato <= -50) promptText = promptText.replace(
         "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
@@ -1319,6 +1327,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 if (ch.index === 2) {
                     chText              = chText                .replace("demand full control",                     "demand access to Security's resources without strings");
                     previewOut.feedback = previewOut.feedback   .replace("signed over full control and unlocked",   "unlocked");
+                    previewOut.feedback = previewOut.feedback   .replace("leaves your team on a tighter leash.",    "shows you the door.");
                 }
 
                 if (ch.index === 3) {
@@ -1445,6 +1454,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
+        if (qid === "Q33-1BCD" && (Number(takafujiState.Chisato) || 0) < 0 && ch.index === 1) {
+            previewOut.feedback = previewOut.feedback.replace("\"YAAAAY! Of course, Aunt. Let's go!\"", "\"...Fine. For Aunt Nonomi, okay?\"");
+        }
+
         if (qid === "Q37E") {
             const moh = Number(takafujiState.Moheiji) || 0;
 
@@ -1455,7 +1468,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 } else if (ch.index === 2) previewOut.effects.push({var: "Poise", op: "add", val: 1});
             } else if (moh < 0 && ch.index === 1) {
                 previewOut.effects.push({var: "CRC", op: "add", val: -2});
-                previewOut.feedback = (previewOut.feedback || "").trim() + " His smile doesn't reach his eyes. You can tell he's only keeping the CRC off the chopping block on a short leash.";
+                previewOut.feedback = (previewOut.feedback || "").trim() + " His mask stays dead-level. You can tell he's only keeping the CRC off the chopping block on a short leash.";
             }
         }
 
@@ -1467,7 +1480,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
                 previewOut.feedback = (previewOut.feedback || "").trim() + " General Affairs' own clerks seemed oddly slow to press the paperwork, giving you extra breathing room.";
             } else if (moh <= -2) {
                 previewOut.effects.push({var: "Poll", op: "add", val: -1});
-                previewOut.feedback = (previewOut.feedback || "").trim() + " General Affairs stacked the docket with extra nuisance filings to bleed your morning dry.";
+
+                previewOut.feedback = (previewOut.feedback || "").trim() + (ch.index === 3
+                    ? " General Affairs still leaks a cropped clip of the filing to Asougi before homeroom to muddy the waters."
+                    : " General Affairs stacked the docket with extra nuisance filings to bleed your morning dry.");
             }
         }
 

@@ -950,8 +950,8 @@ You somehow make it out alive.)
 {Route = C, Budget = 1, Mouri -= 100, Gov -= 3, Michiru += 1}
 [ ] Keep the documents hidden and play along with Mouri to use the intel against Moheiji
 [Michiru <= 3]: ("Sorry for being late! I got stuck in uh... traffic. Yeah."
-You're really, really bad at lying. Michiru reads your face in half a second,
-slips out the back door, and stops showing up to the clubroom altogether.)
+You're really, really bad at lying. The next morning, Michiru passes you in the hallway,
+reads your face in half a second, and stops showing up to the clubroom altogether.)
 {Mouri += 3, Chisato -= 2, CRC -= 2, MoheijiPoll -= 2, Michiru -= 100}
 [Michiru > 3]: ("Sorry for being late! I got stuck in uh... traffic. Yeah."
 You're really, really bad at lying.)

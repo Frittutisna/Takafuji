@@ -735,12 +735,12 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q04"   && !AC["Q01-3"])            promptText = promptText.replace("Already late to your other meeting,",                      "Heading back to HQ,");
     if (qid === "Q05"   && !AC["Q01-3"])            promptText = promptText.replace("After your other meeting is done and you're back at HQ,",  "Once you're back at HQ,");
     if (qid === "Q08"   && !sLeading)               promptText = promptText.replace("hurt your current polling lead.",                          "cost you ground in a tightening race.");
-    if (qid === "Q10"   && AC["Q06-2"])             promptText = "Your manifesto finally dropped this morning, catching the AHW flat-footed right as students head to the polls. " + promptText;
-    if (qid === "Q11-1" && F["yuukiPrimaryOut"])    promptText = promptText.replace("Now that Yuuki has been disqualified,", "Now that Yuuki missed the 10% Primary cutoff,");
+    if (qid === "Q10"   && AC["Q06-2"])             promptText = "Your full budget breakdown finally dropped this morning, catching the AHW flat-footed with the actual cut list right as students head to the polls. " + promptText;
+    if (qid === "Q11-1" && F["yuukiPrimaryOut"])    promptText = promptText.replace("Now that Yuuki has been disqualified,",                    "Now that Yuuki missed the 10% Primary cutoff,");
 
     if (qid === "Q16") {
         if (yuukiOut)                                                                           promptText = promptText.replace("Oboro, on a legitimately free period,", "someone from Moheiji's ranks, on a legitimately free period,");
-        if ((Number(takafujiState.Staff) || 0) <= -1 || (Number(takafujiState.Ami) || 0) <= -1) promptText = "With HQ stretched thin and nerves fraying, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
+        if ((Number(takafujiState.Staff) || 0) <= -1 || (Number(takafujiState.Ami) || 0) <= -1) promptText = "With HQ stretched thin and nerves fraying, " + promptText;
     }
 
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) promptText = promptText.replace(
@@ -751,6 +751,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     if (qid === "Q18" && !yuukiOut && takafujiState.Yuuki >= 3) promptText = promptText.replace(
         "Who will you target with your first attack?",
         "Across the stage, Moheiji gives you a smug little wave that puts you on edge. Who will you target with your first attack?"
+    );
+
+    if (qid === "Q18-1" && yuukiOut) promptText = promptText.replace(
+        "You turn your focus to Moheiji. What do you press him with?",
+        "The Main Hall is buzzing for the two-way Runoff Debate. The moderator turns to you for your opening cross-examination of Moheiji. What do you press him with?"
     );
 
     if (qid === "Q19") {
@@ -767,8 +772,13 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     }
 
     if (qid === "Q20" && F["LeakContained"]) promptText = "Despite the shock of your live confession, Ami kept Treasury HQ sealed tight without a single leak to the press. " + promptText;
-    if      (qid === "Q20" && yuukiOut)     promptText = promptText.replace("since the team was still busy campaigning around campus,", "since the club had already packed up for the night,");
-    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("runs a new piece implicating Chisato's father,",           "runs a new piece on Yuuki's push to repeal the 80% Rule, implicating Chisato's father,");
+
+    if (qid === "Q20" && yuukiOut) {
+        promptText = promptText.replace("since the team was still busy campaigning around campus,", "since the club had already packed up for the night,");
+        promptText = promptText.replace("a half-burned warning note found near the debris",         "a half-burned warning note and anonymous 80% Rule leaflets found near the debris");
+    }
+
+    if      (qid === "Q21" && !yuukiOut)    promptText = promptText.replace("runs a new piece implicating Chisato's father,", "runs a new piece on Yuuki's push to repeal the 80% Rule, implicating Chisato's father,");
     else if (qid === "Q21" && yuukiOut)     promptText = "Asougi catches wind of the 80% Rule fight and runs a piece on anonymous flyers accusing Treasury of protecting Takos' campus monopoly at students' expense. With students split on whether the store is ripping them off or keeping lunch affordable, everyone is waiting on the Head Treasurer's take.";
 
     if (qid === "Q23") {
@@ -839,7 +849,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q18-1-A-3" && F["PolicyLeak"] && !F["DateRevealed"]) {
-            if (ch.index === 2) {
+            if      (ch.index === 1) chText     = "Dismiss her immediately and release a statement on campaign discipline";
+            else if (ch.index === 2) {
                 chText                          = "Reframe the argument as healthy policy debate inside a big-tent campaign";
                 previewOut.feedback             = "\"Strong leadership means listening to dissent without being ruled by it.\" It sounds a little robotic, though undecideds buy it.";
             } else if (ch.index === 3) chText   = "Issue a brief reminder that internal staff disagreements stay behind closed doors";
@@ -861,6 +872,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
             if (ch.index === 3 && yuukiOut) previewOut.feedback = previewOut.feedback.replace("leave the Runoff to Moheiji and Yuuki.", "hand the Runoff to Moheiji unopposed.");
         }
+
+        if (qid === "Q18-1" && yuukiOut) promptText = promptText.replace(
+            "You turn your focus to Moheiji. What do you press him with?",
+            "The Main Hall is buzzing for the two-way Runoff Debate. The moderator turns to you for your opening cross-examination of Moheiji. What do you press him with?"
+        );
 
         if (qid === "Q19") {
             if (ch.index === 1 && (Number(takafujiState.Staff) || 0) <= -1) {
@@ -892,7 +908,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
                     previewOut.feedback = previewOut.feedback.replace(
                         "You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs.",
-                        "Chisato blocks the doorway with her arms crossed, barely taking the box before telling you to save the photo-op for someone whose clubroom you aren't trying to close."
+                        "Chisato blocks the doorway with her arms crossed, barely glancing at the box of chocolates in your hand before telling you to save the photo-op for someone whose clubroom you aren't trying to close."
                     );
                 } else if (F["DateRevealed"]) previewOut.feedback = previewOut.feedback.replace("only for Yuuki to awkwardly hide it behind his back before Chisato sees it.", "and Yuuki gives you a sheepish grin as he quickly tucks the box behind his back before Chisato sees what's inside.");
             }
