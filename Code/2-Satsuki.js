@@ -20374,14 +20374,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let c = String(rawCond || "").trim().replace(/\s+/g, " ");
         if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-        if (c === "state:split")                                            return {matched: val <= -50,                                            sentinel: true,     hideNum: true};
-        if (c === "state:burned")                                           return {matched: val <= -50,                                            sentinel: true,     hideNum: true};
-        if (c === "state:hostile")                                          return {matched: val <= -50,                                            sentinel: true,     hideNum: true};
-        if (c === "state:out"           || c === "sentinel:chisatoLeft")    return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : ctx.chisatoLeft,   sentinel: true,     hideNum: true};
-        if (c === "state:reconciled"    || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled,                                 sentinel: false,    hideNum: true};
-        if (c === "state:dismissed"     || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,                                      sentinel: true,     hideNum: true};
-        if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,                                    sentinel: true,     hideNum: true};
-        if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,                                    sentinel: true,     hideNum: true};
+        if (c === "state:split")                                            return {matched: val <= -50, sentinel: true, hideNum: true};
+        if (c === "state:burned")                                           return {matched: val <= -50, sentinel: true, hideNum: true};
+        if (c === "state:hostile")                                          return {matched: val <= -50, sentinel: true, hideNum: true};
+        if (c === "state:out"           || c === "sentinel:chisatoLeft")    return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : (key === "Isara" ? ctx.isaraLeft : (key === "Michiru" ? ctx.michiruLeft : ctx.chisatoLeft)), sentinel: true, hideNum: true};
+        if (c === "state:reconciled"    || c === "flag:chisatoReconciled")  return {matched: ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+        if (c === "state:dismissed"     || c === "sentinel:amiDismissed")   return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
+        if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn") return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
+        if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited") return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
 
         const pm = c.match(/^(pre|primary|runoff)\s*,\s*(.+)$/i);
 
@@ -20418,9 +20418,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const caps              = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
         const crcSplit          = (Number(st.CRC)       || 0) <= -50;
         const chisatoReconciled = Boolean(st.flags      && st.flags["chisatoReconciled"]);
-        const chisatoLeft       = ((Number(st.Chisato)  || 0) <= -50 || crcSplit)       && !chisatoReconciled;
-        const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit        || chisatoLeft;
-        const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"])    || (Number(st.Ami) || 0) <= -50;
+        const chisatoLeft       = ((Number(st.Chisato)  || 0) <= -50 || crcSplit)   && !chisatoReconciled;
+        const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit    || chisatoLeft;
+        const isaraLeft         = (Number(st.Isara)     || 0) <= -50 || crcSplit;
+        const michiruLeft       = (Number(st.Michiru)   || 0) <= -50 || crcSplit;
+        const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
         const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
         const yuukiForfeited    = !yuukiWithdrawn       && Boolean(st.nuked && st.nuked[1001]);
         const crcPhase          = st.primaryPassed ? "runoff" : ((st.answeredQids && st.answeredQids["Q06"]) ? "primary" : "pre");
@@ -20431,6 +20433,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             chisatoReconciled   : chisatoReconciled,
             chisatoLeft         : chisatoLeft,
             mifuyuLeft          : mifuyuLeft,
+            isaraLeft           : isaraLeft,
+            michiruLeft         : michiruLeft,
             amiDismissed        : amiDismissed,
             yuukiWithdrawn      : yuukiWithdrawn,
             yuukiForfeited      : yuukiForfeited

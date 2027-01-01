@@ -51,6 +51,7 @@ Reconciled          | Still bruised, still stubborn, yet she's back at your side
 <  0 | Strained     | Her arms stay crossed, her replies stay clipped, and she's starting to wonder who you're running for.
 
 Yuuki/Isara
+Out             | She returns her CRC volunteer badge in an envelope and avoids your hallway altogether.
 >= 4 | Trusting | "Thank you for actually listening, Oojima-senpai. I baked these with pancake mix—please have some!"
 >= 2 | Grateful | She relaxes around the CRC table now, quietly hauling boxes and trading budget recipes with you.
 >= 1 | Warming  | Still bows too low and speaks too softly, though she doesn't flinch when you call her name.
@@ -58,6 +59,7 @@ Yuuki/Isara
 <  0 | Wary     | She keeps her head down and hugs her bag tighter, hoping your campaign doesn't paint a target on her back.
 
 Yuuki/Michiru
+Out                 | She stops showing up to the clubroom altogether, fading back into the hallways without a word.
 >= 4 | Open         | "...Your color is warm yellow." She fingers the worn harmonica in her pocket and stays by your side.
 >= 2 | Curious      | She lingers two paces behind you, sipping strawberry milk and offering blunt, odd little observations.
 >= 1 | Observant    | Still quiet as a stray cat, though she watches you with a little less caution than before.
