@@ -73,6 +73,31 @@ def sync_code1_achievements(code1_path, achievements):
     assert count == 1, "[!] Could not locate campaignTrail_temp.achievements in Code/1.js"
     with open(code1_path, "w", encoding = "utf-8") as f: f.write(new_src)
 
+def parse_quotes(filepath):
+    with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
+
+    pools   = {"yuuki": [], "satsuki": [], "moheiji": []}
+    cur_key = None
+
+    for line in lines:
+        stripped = line.strip()
+        if not stripped: continue
+
+        if      not line.startswith(" ") and stripped.endswith(":") and stripped[:-1].lower() in pools  : cur_key = stripped[:-1].lower()
+        elif    cur_key is not None                                                                     : pools[cur_key].append(stripped)
+
+    for key, items in pools.items(): assert items, f"[!] Empty '{key.capitalize()}:' pool in {filepath}"
+    return pools
+
+def sync_code1_quotes(code1_path, quotes):
+    with open(code1_path, "r", encoding = "utf-8") as f: src = f.read()
+
+    block           = f"var TAKAFUJI_QUOTES = {json.dumps(quotes, indent = 4, ensure_ascii = False)};"
+    new_src, count  = re.subn(r"(?:const|var)\s+TAKAFUJI_QUOTES\s*=\s*\{[\s\S]*?\n\};", lambda _m: block, src, count = 1)
+
+    assert  count == 1, "[!] Could not locate TAKAFUJI_QUOTES in Code/1.js"
+    with    open(code1_path, "w", encoding = "utf-8") as f: f.write(new_src)
+
 def sync_code1_endings(code1_path, endings):
     with open(code1_path, "r", encoding = "utf-8") as f: src = f.read()
 

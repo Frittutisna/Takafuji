@@ -504,10 +504,70 @@ const TAKAFUJI_ENDING_CATALOG = {
     }
 };
 
+var TAKAFUJI_QUOTES = {
+    "yuuki": [
+        "\"It's Oo-JI-ma, not Ooshima!\" - Ooshima Yuuki, whenever people mispronounce his name",
+        "\"Sometimes, you just want to punch them right in their opinion.\" - Ooshima Yuuki, reading Twitter",
+        "\"Why does the vending machine behind the gym only accept 500-yen coins from 1999?\" - Oojima Yuuki, kicking a panel",
+        "\"Look, I just want to go home.\" - Oojima Yuuki, staring at a stack of Primary forms",
+        "\"No, we are not dating. Please stop asking.\" - Oojima Yuuki, to Ariake",
+        "\"Do you eat Oojima Rolls from the front or from the back?\" - Yumeshima Oboro, wondering over his plate",
+        "\"These paper walls are really thin.\" - Sumiyoshi Chisato, hearing rustles from Yuuki's room at midnight",
+        "\"Either you become President or I'm ripping out the stove.\" - Sumiyoshi Chisato, brandishing a whiteboard marker",
+        "\"Anchovy flavor is delicious and no one can tell me otherwise.\" - Yumeshima Oboro, opening another box of Yaoi Sticks",
+        "\"Do fish know they're wet, or do they think we're just really dry?\" - Yumeshima Oboro, at 11PM in the clubroom",
+        "\"We can afford either flyer ink or ramen tonight. Not both.\" - Kiba Mifuyu, closing her binder",
+        "\"Just stand three meters back and smile.\" - Edagawa Nozomi, tightening a car battery clamp",
+        "\"Yakkun's so dramatic. Have a roll and take a nap!\" - Edagawa Nozomi, waving at the Student Council President",
+        "\"... Really though, where is the donkey?\" - Morishita Michiru, staring at the menu again",
+        "\"If you ever tell them I lost to a vending machine, I'm never speaking to you again.\" - Aomi Isara, shaking a can of corn soup",
+        "\"Should I be proud or pouring another drink?\" - Shinonome Hazuki, leaning against the CRC door",
+        "\"Why are WE always stuck hauling the boxes?\" - Monzennaka Kii and Sarue Ai, to Yuuki",
+        "\"I can't walk anymore...\" - Ariake Mieru, at Tokyo Big Sight",
+        "\"The boy is bribing voters with whipped cream. Somehow it's polling.\" - Shinonome Satsuki, pinching the bridge of her nose",
+        "\"We should really check that email from Chihiro.\" - Veritas, on January 2nd"
+    ],
+    "satsuki": [
+        "\"I don't hate fun. I hate unitemized receipts.\" - Shinonome Satsuki, holding a red pen",
+        "\"No, I was not eyeing the croquembouche.\" - Shinonome Satsuki, walking very quickly",
+        "\"I read Dokkei256 for fun.\" - Shinonome Satsuki, folding the broadsheet neatly",
+        "\"Do we really need an altar for this?\" - Shinonome Satsuki, at the budget hearing",
+        "\"Anyone who questions the Treasury way is welcome in Records.\" - Tomoshita Ami, pushing up her glasses",
+        "\"Do not mention foreign pastries or Hazuki before 9AM. That is your entire briefing.\" - Tomoshita Ami, onboarding a first-year aide",
+        "\"Little sis still thinks you can fix a school with a red pen and a frown.\" - Shinonome Hazuki, swirling a glass",
+        "\"She has the discipline of a Fed Chair and the warmth of an Azuki Bar.\" - Mouri Yakumo, scanning early polls",
+        "\"Every time she walks past AHW, receipts automatically sort themselves.\" - Sumiyoshi Chisato, scaring first-year students",
+        "\"Can we do Times New Roman?\" - A junior staffer, on her knees"
+    ],
+    "moheiji": [
+        "\"You know what they say about big hands.\" - Tatsumi Moheiji, talking to himself in the shower",
+        "\"Take off the mask? Half my poll numbers are pure curiosity, pal.\" - Tatsumi Moheiji, dodging a press huddle",
+        "\"Seriously though, when IS that monorail getting done?\" - Tatsumi Moheiji, waiting to cross the street",
+        "\"His expense reports have a dedicated line for 'miscellaneous iced coffee.'\" - Tomoshita Ami, trembling with rage",
+        "\"Surely Takos sells bombs, right?\" - Naoki, staring at an empty cooler"
+    ]
+};
+
 const TAKAFUJI_BANNER_URL       = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Header.jpeg";
 const TAKAFUJI_BACKGROUND_URL   = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Background.png";
 
-corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white">"It\'s Oo-JI-ma, not Ooshima!" - Ooshima Yuuki, whenever people mispronounce his name</font>\n            ';
+(function initTakafujiInitialQuote() {
+    if (typeof window !== "undefined") window.takafujiQuotes = TAKAFUJI_QUOTES;
+
+    const allQuotes = [].concat(TAKAFUJI_QUOTES.yuuki || [], TAKAFUJI_QUOTES.satsuki || [], TAKAFUJI_QUOTES.moheiji || []);
+    const chosen    = allQuotes.length ? allQuotes[Math.floor(Math.random() * allQuotes.length)] : '"It\'s Oo-JI-ma, not Ooshima!" - Ooshima Yuuki, whenever people mispronounce his name';
+    const esc       = String(chosen).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+    if (typeof window !== "undefined") window.takafujiQuoteState = {initial: chosen, campaign: null, ending: null, endingKey: null};
+
+    corrr = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white">' + esc + '</font>\n            ';
+    if (typeof window !== "undefined") window.corrr = corrr;
+
+    if (typeof document !== "undefined") {
+        const wq = document.querySelector("#game_window .game_header #wittyquote");
+        if (wq) wq.textContent = chosen;
+    }
+})();
 
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_title        = "#005959";
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_window       = "#004d4d";
@@ -734,7 +794,7 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
     margin          : 0 !important;
 }
 
-.game_header h2, .game_header em, #wittyquote, #wittyquote em {font-style: normal !important}
+.game_header h2, .game_header em, #game_window .game_header #wittyquote, #game_window .game_header #wittyquote em {font-style: normal !important}
 
 .game_header h2 {
     color           : #ffffff !important;
@@ -745,7 +805,9 @@ body, p, div, span, a, label, td, td span, th, li, li span, h1, h2, h3, h4, butt
     margin          : 0 0 1px !important;
 }
 
-#wittyquote {
+#wittyquote {display: none !important}
+
+#game_window .game_header #wittyquote {
     display     : block                 !important;
     color       : var(--tk-witty-quote) !important;
     font-size   : 13.5px                !important;
@@ -1277,7 +1339,13 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     color       : #ffffff !important;
     font-size   : 12.5px !important;
     font-weight : 500 !important;
-    margin      : 0 0 4px 0 !important;
+    margin      : 0 0 2px 0 !important;
+}
+
+#site_credits .tk-credits-source {
+    color       : var(--tk-ink-light)   !important;
+    font-size   : 12px                  !important;
+    margin      : 0 0 5px 0             !important;
 }
 
 #site_credits .tk-credits-mob-br, #site_credits .tk-credits-mob-break {display: none !important}
@@ -3983,6 +4051,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
 
                 siteCredits.innerHTML =
                     '<p class="tk-credits-mod">Made by @Frittutisna with <span class="mytooltip tk-credits-tip" data-tip="' + escapeAttr(TAKAFUJI_CREDITS_ASSISTANCE_TIP) + '">coding<br class="tk-credits-mob-br"> and English assistance</span> by Gemini</p>' +
+                    '<p class="tk-credits-source">Based on Love, Election and Chocolate by Sprite @ 2010</p>' +
                     '<div class="tk-credits-row">' +
                         '<a class="tk-credits-item" href="https://discord.gg/cqgVSNRKDP" target="_blank" rel="noopener noreferrer">'        + icDiscord + '<span>CTS</span></a>' +
                         '<a class="tk-credits-item" href="https://discord.gg/thecampaigntrail" target="_blank" rel="noopener noreferrer">'  + icDiscord + '<span>TCT</span></a>' +

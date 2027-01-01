@@ -17102,6 +17102,50 @@ const takafujiEndings = {
 
 const TAKAFUJI_MODE = "yuuki";
 
+var TAKAFUJI_QUOTES = {
+    "yuuki": [
+        "\"It's Oo-JI-ma, not Ooshima!\" - Ooshima Yuuki, whenever people mispronounce his name",
+        "\"Sometimes, you just want to punch them right in their opinion.\" - Ooshima Yuuki, reading Twitter",
+        "\"Why does the vending machine behind the gym only accept 500-yen coins from 1999?\" - Oojima Yuuki, kicking a panel",
+        "\"Look, I just want to go home.\" - Oojima Yuuki, staring at a stack of Primary forms",
+        "\"No, we are not dating. Please stop asking.\" - Oojima Yuuki, to Ariake",
+        "\"Do you eat Oojima Rolls from the front or from the back?\" - Yumeshima Oboro, wondering over his plate",
+        "\"These paper walls are really thin.\" - Sumiyoshi Chisato, hearing rustles from Yuuki's room at midnight",
+        "\"Either you become President or I'm ripping out the stove.\" - Sumiyoshi Chisato, brandishing a whiteboard marker",
+        "\"Anchovy flavor is delicious and no one can tell me otherwise.\" - Yumeshima Oboro, opening another box of Yaoi Sticks",
+        "\"Do fish know they're wet, or do they think we're just really dry?\" - Yumeshima Oboro, at 11PM in the clubroom",
+        "\"We can afford either flyer ink or ramen tonight. Not both.\" - Kiba Mifuyu, closing her binder",
+        "\"Just stand three meters back and smile.\" - Edagawa Nozomi, tightening a car battery clamp",
+        "\"Yakkun's so dramatic. Have a roll and take a nap!\" - Edagawa Nozomi, waving at the Student Council President",
+        "\"... Really though, where is the donkey?\" - Morishita Michiru, staring at the menu again",
+        "\"If you ever tell them I lost to a vending machine, I'm never speaking to you again.\" - Aomi Isara, shaking a can of corn soup",
+        "\"Should I be proud or pouring another drink?\" - Shinonome Hazuki, leaning against the CRC door",
+        "\"Why are WE always stuck hauling the boxes?\" - Monzennaka Kii and Sarue Ai, to Yuuki",
+        "\"I can't walk anymore...\" - Ariake Mieru, at Tokyo Big Sight",
+        "\"The boy is bribing voters with whipped cream. Somehow it's polling.\" - Shinonome Satsuki, pinching the bridge of her nose",
+        "\"We should really check that email from Chihiro.\" - Veritas, on January 2nd"
+    ],
+    "satsuki": [
+        "\"I don't hate fun. I hate unitemized receipts.\" - Shinonome Satsuki, holding a red pen",
+        "\"No, I was not eyeing the croquembouche.\" - Shinonome Satsuki, walking very quickly",
+        "\"I read Dokkei256 for fun.\" - Shinonome Satsuki, folding the broadsheet neatly",
+        "\"Do we really need an altar for this?\" - Shinonome Satsuki, at the budget hearing",
+        "\"Anyone who questions the Treasury way is welcome in Records.\" - Tomoshita Ami, pushing up her glasses",
+        "\"Do not mention foreign pastries or Hazuki before 9AM. That is your entire briefing.\" - Tomoshita Ami, onboarding a first-year aide",
+        "\"Little sis still thinks you can fix a school with a red pen and a frown.\" - Shinonome Hazuki, swirling a glass",
+        "\"She has the discipline of a Fed Chair and the warmth of an Azuki Bar.\" - Mouri Yakumo, scanning early polls",
+        "\"Every time she walks past AHW, receipts automatically sort themselves.\" - Sumiyoshi Chisato, scaring first-year students",
+        "\"Can we do Times New Roman?\" - A junior staffer, on her knees"
+    ],
+    "moheiji": [
+        "\"You know what they say about big hands.\" - Tatsumi Moheiji, talking to himself in the shower",
+        "\"Take off the mask? Half my poll numbers are pure curiosity, pal.\" - Tatsumi Moheiji, dodging a press huddle",
+        "\"Seriously though, when IS that monorail getting done?\" - Tatsumi Moheiji, waiting to cross the street",
+        "\"His expense reports have a dedicated line for 'miscellaneous iced coffee.'\" - Tomoshita Ami, trembling with rage",
+        "\"Surely Takos sells bombs, right?\" - Naoki, staring at an empty cooler"
+    ]
+};
+
 const TAKAFUJI_SOCIAL_MEDIA = [
     {
         "id": 0,
@@ -19772,17 +19816,97 @@ const TAKAFUJI_STINGER_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/
         return "default";
     }
 
+    function getTakafujiQuoteStore() {
+        if (typeof window !== "undefined") {
+            if (!window.takafujiQuoteState) window.takafujiQuoteState = {initial: null, campaign: null, ending: null, endingKey: null};
+            return window.takafujiQuoteState;
+        }
+
+        return {initial: null, campaign: null, ending: null, endingKey: null};
+    }
+
+    function getTakafujiQuotePool(poolKey) {
+        const bank = (typeof TAKAFUJI_QUOTES !== "undefined" && TAKAFUJI_QUOTES) ? TAKAFUJI_QUOTES : ((typeof window !== "undefined" && window.takafujiQuotes) ? window.takafujiQuotes : null);
+
+        if (!bank)                                                                                  return [];
+        if (poolKey && poolKey !== "all" && Array.isArray(bank[poolKey]) && bank[poolKey].length)   return bank[poolKey];
+
+        return [].concat(bank.yuuki || [], bank.satsuki || [], bank.moheiji || []);
+    }
+
+    function pickTakafujiQuote(poolKey, excludeList) {
+        const pool = getTakafujiQuotePool(poolKey);
+        if (!pool.length) return "";
+
+        const excluded  = Array.isArray(excludeList) ? excludeList.filter(Boolean) : [];
+        const filtered  = pool.filter(function (q) {return excluded.indexOf(q) === -1});
+        const choices   = filtered.length ? filtered : pool;
+
+        return choices[Math.floor(Math.random() * choices.length)];
+    }
+
+    function applyTakafujiWittyQuote(quote) {
+        if (!quote) return;
+
+        const esc   = String(quote).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        const html  = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white">' + esc + '</font>\n            ';
+
+        try {corrr = html} catch (e) {}
+        if (typeof window !== "undefined") window.corrr = html;
+
+        if (typeof document !== "undefined") {
+            const wq = document.querySelector("#game_window .game_header #wittyquote");
+            if (wq) wq.textContent = quote;
+        }
+    }
+
+    function applyCampaignWittyQuote() {
+        const mode      = (typeof TAKAFUJI_MODE !== "undefined" && TAKAFUJI_MODE) ? String(TAKAFUJI_MODE).toLowerCase() : "all";
+        const state     = getTakafujiQuoteStore();
+        state.ending    = null;
+        state.endingKey = null;
+
+        const quote = pickTakafujiQuote(mode, [state.initial, state.campaign]);
+        if (!quote) return;
+
+        state.campaign = quote;
+        applyTakafujiWittyQuote(quote);
+    }
+
+    function applyWinnerWittyQuote(winnerKey) {
+        const state = getTakafujiQuoteStore();
+
+        if (state.endingKey === winnerKey && state.ending) {
+            applyTakafujiWittyQuote(state.ending);
+            return;
+        }
+
+        const poolMap = {"1001": "yuuki", "1002": "satsuki", "1003": "moheiji"};
+        const poolKey = poolMap[winnerKey] || "all";
+
+        const quote = pickTakafujiQuote(poolKey, [state.initial, state.campaign]);
+        if (!quote) return;
+
+        state.ending    = quote;
+        state.endingKey = winnerKey;
+
+        applyTakafujiWittyQuote(quote);
+    }
+
     function applyWinnerEndingTheme(overall_results) {
         if (typeof TAKAFUJI_ENDING_THEMES === "undefined" || !TAKAFUJI_ENDING_THEMES) return;
 
         const key   = resolveWinnerThemeKey(overall_results);
         const theme = TAKAFUJI_ENDING_THEMES[key] || TAKAFUJI_ENDING_THEMES["default"];
 
-        applyTakafujiTheme(theme, "ending:" + key);
+        applyTakafujiTheme      (theme, "ending:" + key);
+        applyWinnerWittyQuote   (key);
     }
 
     if (typeof window           !== "undefined")                    window.takafujiApplyWinnerTheme = applyWinnerEndingTheme;
     if (typeof TAKAFUJI_THEME   !== "undefined" && TAKAFUJI_THEME)  applyTakafujiTheme(TAKAFUJI_THEME, "campaign");
+
+    applyCampaignWittyQuote();
 
     if (typeof document !== "undefined" && document.head && !document.getElementById("takafuji_ui_css")) {
         const st    = document.createElement("style");

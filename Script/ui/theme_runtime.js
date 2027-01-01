@@ -69,14 +69,94 @@ function resolveWinnerThemeKey(overall_results) {
     return "default";
 }
 
+function getTakafujiQuoteStore() {
+    if (typeof window !== "undefined") {
+        if (!window.takafujiQuoteState) window.takafujiQuoteState = {initial: null, campaign: null, ending: null, endingKey: null};
+        return window.takafujiQuoteState;
+    }
+
+    return {initial: null, campaign: null, ending: null, endingKey: null};
+}
+
+function getTakafujiQuotePool(poolKey) {
+    const bank = (typeof TAKAFUJI_QUOTES !== "undefined" && TAKAFUJI_QUOTES) ? TAKAFUJI_QUOTES : ((typeof window !== "undefined" && window.takafujiQuotes) ? window.takafujiQuotes : null);
+
+    if (!bank)                                                                                  return [];
+    if (poolKey && poolKey !== "all" && Array.isArray(bank[poolKey]) && bank[poolKey].length)   return bank[poolKey];
+
+    return [].concat(bank.yuuki || [], bank.satsuki || [], bank.moheiji || []);
+}
+
+function pickTakafujiQuote(poolKey, excludeList) {
+    const pool = getTakafujiQuotePool(poolKey);
+    if (!pool.length) return "";
+
+    const excluded  = Array.isArray(excludeList) ? excludeList.filter(Boolean) : [];
+    const filtered  = pool.filter(function (q) {return excluded.indexOf(q) === -1});
+    const choices   = filtered.length ? filtered : pool;
+
+    return choices[Math.floor(Math.random() * choices.length)];
+}
+
+function applyTakafujiWittyQuote(quote) {
+    if (!quote) return;
+
+    const esc   = String(quote).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const html  = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white">' + esc + '</font>\n            ';
+
+    try {corrr = html} catch (e) {}
+    if (typeof window !== "undefined") window.corrr = html;
+
+    if (typeof document !== "undefined") {
+        const wq = document.querySelector("#game_window .game_header #wittyquote");
+        if (wq) wq.textContent = quote;
+    }
+}
+
+function applyCampaignWittyQuote() {
+    const mode      = (typeof TAKAFUJI_MODE !== "undefined" && TAKAFUJI_MODE) ? String(TAKAFUJI_MODE).toLowerCase() : "all";
+    const state     = getTakafujiQuoteStore();
+    state.ending    = null;
+    state.endingKey = null;
+
+    const quote = pickTakafujiQuote(mode, [state.initial, state.campaign]);
+    if (!quote) return;
+
+    state.campaign = quote;
+    applyTakafujiWittyQuote(quote);
+}
+
+function applyWinnerWittyQuote(winnerKey) {
+    const state = getTakafujiQuoteStore();
+
+    if (state.endingKey === winnerKey && state.ending) {
+        applyTakafujiWittyQuote(state.ending);
+        return;
+    }
+
+    const poolMap = {"1001": "yuuki", "1002": "satsuki", "1003": "moheiji"};
+    const poolKey = poolMap[winnerKey] || "all";
+
+    const quote = pickTakafujiQuote(poolKey, [state.initial, state.campaign]);
+    if (!quote) return;
+
+    state.ending    = quote;
+    state.endingKey = winnerKey;
+
+    applyTakafujiWittyQuote(quote);
+}
+
 function applyWinnerEndingTheme(overall_results) {
     if (typeof TAKAFUJI_ENDING_THEMES === "undefined" || !TAKAFUJI_ENDING_THEMES) return;
 
     const key   = resolveWinnerThemeKey(overall_results);
     const theme = TAKAFUJI_ENDING_THEMES[key] || TAKAFUJI_ENDING_THEMES["default"];
 
-    applyTakafujiTheme(theme, "ending:" + key);
+    applyTakafujiTheme      (theme, "ending:" + key);
+    applyWinnerWittyQuote   (key);
 }
 
 if (typeof window           !== "undefined")                    window.takafujiApplyWinnerTheme = applyWinnerEndingTheme;
 if (typeof TAKAFUJI_THEME   !== "undefined" && TAKAFUJI_THEME)  applyTakafujiTheme(TAKAFUJI_THEME, "campaign");
+
+applyCampaignWittyQuote();
