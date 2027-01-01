@@ -1,115 +1,115 @@
-[Yuuki | Poise | left]
->= 4 | Solid | You field tough questions without flinching, sounding like you actually belong behind a podium.
->= 2 | Steady | The nerves are still there, though you've stopped tripping over your own sentences.
->= 0 | Earnest | Rough around the edges, a little awkward, and clearly not reading off a consultant's binder.
-< 0 | Rattled | Your palms are sweating, your timing is off, and every camera lens feels two inches from your nose.
+Yuuki/Poise
+>= 4 | Solid    | You field tough questions without flinching, sounding like you actually belong behind a podium.
+>= 2 | Steady   | The nerves are still there, though you've stopped tripping over your own sentences.
+>= 0 | Earnest  | Rough around the edges, a little awkward, and clearly not reading off a consultant's binder.
+<  0 | Rattled  | Your palms are sweating, your timing is off, and every camera lens feels two inches from your nose.
 
-[Yuuki | Budget | left]
->= 4 | Flush | Color flyers, backup batteries, and enough spare toner to drown half the Athletic Field.
->= 3 | Healthy | Enough cash in the tin to keep the printers humming without raiding anyone's lunch money.
->= 2 | Positive | Modest, tidy, and stretching every last yen further than Treasury thinks is legal.
->= 1 | Shoestring | Cheap copy paper, borrowed markers, and whatever coins fell between the clubroom couch cushions.
-< 1 | Depleted | The budget tin echoes when you tap it. Hope you like hand-lettering cardboard scraps.
+Yuuki/Budget
+>= 4 | Flush        | Color flyers, backup batteries, and enough spare toner to drown half the Athletic Field.
+>= 3 | Healthy      | Enough cash in the tin to keep the printers humming without raiding anyone's lunch money.
+>= 2 | Positive     | Modest, tidy, and stretching every last yen further than Treasury thinks is legal.
+>= 1 | Shoestring   | Cheap copy paper, borrowed markers, and whatever coins fell between the clubroom couch cushions.
+<  1 | Depleted     | The budget tin echoes when you tap it. Hope you like hand-lettering cardboard scraps.
 
-[Yuuki | CRC | left]
-<= -50 | Split | Half the chairs around the table sit empty, and nobody wants to look each other in the eye.
->= 5 | United | "Whatever happens tomorrow, we're walking into that hall together."
->= 3 | Solid | Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes without much whining.
->= 1 | Supportive | They dragged you into this race, and they're not about to let you sink alone.
-< 1 | Tense | Short tempers, late nights, and quiet glances wondering if this campaign is costing the club too much.
+Yuuki/CRC
+<= -50 | Split      | Half the chairs around the table sit empty, and nobody wants to look each other in the eye.
+>=   5 | United     | "Whatever happens tomorrow, we're walking into that hall together."
+>=   3 | Solid      | Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes without much whining.
+>=   1 | Supportive | They dragged you into this race, and they're not about to let you sink alone.
+<    1 | Tense      | Short tempers, late nights, and quiet glances wondering if this campaign is costing the club too much.
 
-[Yuuki | Mouri | left | Mouri.webp]
-<= -50 | Burned | "I understand. Just close the door on your way out." Security's line goes permanently dead.
->= 3 | Aligned | "You've got sharper instincts than I gave you credit for, Oojima. Let's finish the job."
->= 1 | Cordial | He speaks softly, shares his maps, and keeps his eyes glued to the precinct margins.
->= -1 | Neutral | Calm, polite, and impossible to read—watching to see whether you're an asset or a headache.
->= -3 | Frosty | His replies are shorter, his favors drier, and you can feel him calculating his exit.
-< -3 | Burned | Security's backing is hanging by a thread, and Mouri isn't known for sentimental charity.
+Yuuki/Mouri
+<= -50 | Burned     | "I understand. Just close the door on your way out." Security's line goes permanently dead.
+>=   3 | Aligned    | "You've got sharper instincts than I gave you credit for, Oojima. Let's finish the job."
+>=   1 | Cordial    | He speaks softly, shares his maps, and keeps his eyes glued to the precinct margins.
+>=  -1 | Neutral    | Calm, polite, and impossible to read—watching to see whether you're an asset or a headache.
+>=  -3 | Frosty     | His replies are shorter, his favors drier, and you can feel him calculating his exit.
+<   -3 | Burned     | Security's backing is hanging by a thread, and Mouri isn't known for sentimental charity.
 
-[Yuuki | Moheiji | left | Moheiji.webp]
-<= -50 | Hostile | The easygoing grin is gone behind that mask. General Affairs isn't playing nice anymore.
->= 4 | Co-opted | "That's my guy! Stick to the playbook, kid, and we'll make sure your club lands soft."
->= 2 | Warm | "Hey, look who it is! Grab a Kopiko—always nice running into someone who gets how campus works."
->= 0 | Amused | He waves from across the quad like an old friend, sizing up whether you're a joke or a tool.
->= -2 | Wary | Still cracking jokes, though his staff have stopped leaving flyers anywhere near your hallway.
-< -2 | Antagonized | "Careful where you swing that stick, kid. People in glass clubrooms shouldn't throw stones."
+Yuuki/Moheiji
+<= -50 | Hostile        | The easygoing grin is gone behind that mask. General Affairs isn't playing nice anymore.
+>=   4 | Co-opted       | "That's my guy! Stick to the playbook, kid, and we'll make sure your club lands soft."
+>=   2 | Warm           | "Hey, look who it is! Grab a Kopiko—always nice running into someone who gets how campus works."
+>=   0 | Amused         | He waves from across the quad like an old friend, sizing up whether you're a joke or a tool.
+>=  -2 | Wary           | Still cracking jokes, though his staff have stopped leaving flyers anywhere near your hallway.
+<   -2 | Antagonized    | "Careful where you swing that stick, kid. People in glass clubrooms shouldn't throw stones."
 
-[Yuuki | Chisato | right | Chisato.webp]
-sentinel:chisatoLeft | Out | Her chair by the window sits empty, and her campaign clipboard hasn't moved since noon.
-flag:chisatoReconciled | Reconciled | Still bruised, still stubborn, yet she's back at your side with a marker in hand.
->= 3 | Devoted | "Don't you dare quit on me now, Yuuki. We're seeing this whole crazy thing through."
->= 1 | Steadfast | Loud, bossy, and running on sheer loyalty—she's the reason half these flyers ever leave the room.
->= 0 | Cautious | She's still showing up for shifts, though her jaw tightens whenever politics crowds out the club.
-< 0 | Strained | Her arms stay crossed, her replies stay clipped, and she's starting to wonder who you're running for.
+Yuuki/Chisato
+Out                 | Her chair by the window sits empty, and her campaign clipboard hasn't moved since noon.
+Reconciled          | Still bruised, still stubborn, yet she's back at your side with a marker in hand.
+>= 3 | Devoted      | "Don't you dare quit on me now, Yuuki. We're seeing this whole crazy thing through."
+>= 1 | Steadfast    | Loud, bossy, and running on sheer loyalty—she's the reason half these flyers ever leave the room.
+>= 0 | Cautious     | She's still showing up for shifts, though her jaw tightens whenever politics crowds out the club.
+<  0 | Strained     | Her arms stay crossed, her replies stay clipped, and she's starting to wonder who you're running for.
 
-[Yuuki | Isara | right | Isara.webp]
+Yuuki/Isara
 >= 4 | Trusting | "Thank you for actually listening, Oojima-senpai. I baked these with pancake mix—please have some!"
 >= 2 | Grateful | She relaxes around the CRC table now, quietly hauling boxes and trading budget recipes with you.
->= 1 | Warming | Still bows too low and speaks too softly, though she doesn't flinch when you call her name.
-== 0 | Distant | Polite, guarded, and careful not to draw any extra eyes toward her FinAid badge.
-< 0 | Wary | She keeps her head down and hugs her bag tighter, hoping your campaign doesn't paint a target on her back.
+>= 1 | Warming  | Still bows too low and speaks too softly, though she doesn't flinch when you call her name.
+== 0 | Distant  | Polite, guarded, and careful not to draw any extra eyes toward her FinAid badge.
+<  0 | Wary     | She keeps her head down and hugs her bag tighter, hoping your campaign doesn't paint a target on her back.
 
-[Yuuki | Michiru | right | Michiru.webp]
->= 4 | Open | "...Your color is warm yellow." She fingers the worn harmonica in her pocket and stays by your side.
->= 2 | Curious | She lingers two paces behind you, sipping strawberry milk and offering blunt, odd little observations.
->= 1 | Observant | Still quiet as a stray cat, though she watches you with a little less caution than before.
->= 0 | Aloof | Blank stare, delayed replies, and an uncanny knack for appearing in hallways you thought were empty.
-< 0 | Guarded | Strictly two paces back, eyes flat, saying nothing at all unless you ask twice.
+Yuuki/Michiru
+>= 4 | Open         | "...Your color is warm yellow." She fingers the worn harmonica in her pocket and stays by your side.
+>= 2 | Curious      | She lingers two paces behind you, sipping strawberry milk and offering blunt, odd little observations.
+>= 1 | Observant    | Still quiet as a stray cat, though she watches you with a little less caution than before.
+>= 0 | Aloof        | Blank stare, delayed replies, and an uncanny knack for appearing in hallways you thought were empty.
+<  0 | Guarded      | Strictly two paces back, eyes flat, saying nothing at all unless you ask twice.
 
-[Yuuki | Mifuyu | right | Mifuyu.webp]
->= 4 | Devoted | "Every receipt is color-coded and cross-checked. Just focus on the crowd, Yuuki—I have the rest."
->= 2 | Supportive | Calm, organized, and quietly steering the campaign out of trouble before anyone notices the cliff.
->= 1 | Dependable | She keeps the ledgers spotless and watches over Chisato from behind her neat stack of binders.
-== 0 | Reserved | Polite and punctual, though she retreats behind her clipboard whenever things get noisy.
-< 0 | Mortified | She keeps her glasses angled down at her desk, still wishing the floor would swallow her whole.
+Yuuki/Mifuyu
+>= 4 | Devoted      | "Every receipt is color-coded and cross-checked. Just focus on the crowd, Yuuki—I have the rest."
+>= 2 | Supportive   | Calm, organized, and quietly steering the campaign out of trouble before anyone notices the cliff.
+>= 1 | Dependable   | She keeps the ledgers spotless and watches over Chisato from behind her neat stack of binders.
+== 0 | Reserved     | Polite and punctual, though she retreats behind her clipboard whenever things get noisy.
+<  0 | Mortified    | She keeps her glasses angled down at her desk, still wishing the floor would swallow her whole.
 
-[Yuuki | Satsuki | right | Satsuki.webp]
-<= -50 | Burned | "Good. Get out." The door shuts with a click that feels permanent.
->= 4 | Close | Beneath the crisp Treasury composure, she actually listens when you speak—and lingers a beat too long.
->= 2 | Warming | "Your numbers are still optimistic, Oojima-kun. That said... you're not as careless as I assumed."
->= 1 | Cautious | She doesn't dismiss you out of hand anymore, watching your rallies with a narrower, sharper focus.
-< 1 | Rival | To the Head Treasurer, you're line one on the Club Reform Plan and a noisy distraction on the ballot.
+Yuuki/Satsuki
+<= -50 | Burned     | "Good. Get out." The door shuts with a click that feels permanent.
+>=   4 | Close      | Beneath the crisp Treasury composure, she actually listens when you speak—and lingers a beat too long.
+>=   2 | Warming    | "Your numbers are still optimistic, Oojima-kun. That said... you're not as careless as I assumed."
+>=   1 | Cautious   | She doesn't dismiss you out of hand anymore, watching your rallies with a narrower, sharper focus.
+<    1 | Rival      | To the Head Treasurer, you're line one on the Club Reform Plan and a noisy distraction on the ballot.
 
-[Satsuki | Conservatives | left]
->= 5 | Devoted | Treasury HQ, the Library, and the 3rd-Year Wing are marching in lockstep behind the Shinonome banner.
->= 3 | Loyal | Fiscal hawks and upperclassmen nod along—this is the disciplined leadership they expect from Treasury.
->= 1 | Solid | Your core base holds firm, trusting your ledgers to keep Takafuji's chaos in check.
->= -1 | Restless | Whispers in the back rows wonder if you're softening your line just to chase headlines.
-< -1 | Alienated | "Is this still a Treasury campaign?" Your traditional backers are grumbling, and some are staying home.
+Satsuki/Conservatives
+>=  5 | Devoted     | Treasury HQ, the Library, and the 3rd-Year Wing are marching in lockstep behind the Shinonome banner.
+>=  3 | Loyal       | Fiscal hawks and upperclassmen nod along—this is the disciplined leadership they expect from Treasury.
+>=  1 | Solid       | Your core base holds firm, trusting your ledgers to keep Takafuji's chaos in check.
+>= -1 | Restless    | Whispers in the back rows wonder if you're softening your line just to chase headlines.
+<  -1 | Alienated   | "Is this still a Treasury campaign?" Your traditional backers are grumbling, and some are staying home.
 
-[Satsuki | Clubs | left]
->= 3 | Won Over | Even moderate club captains admit your framework sounds fairer than the rumor mill claimed.
->= 1 | Receptive | The Arts and Hobbies Wing isn't cheering yet, though a few clubs are willing to hear you out.
->= -1 | Wary | Small clubs watch your manifesto with crossed arms, waiting to see whose charter gets red-lined next.
->= -4 | Hostile | Angry flyers plaster the AHW corridor, painting Treasury's reform plank as an execution list.
-< -4 | Furious | Every hobby club on campus is rallying against you like their clubrooms depend on it—because they do.
+Satsuki/Clubs
+>=  3 | Won Over    | Even moderate club captains admit your framework sounds fairer than the rumor mill claimed.
+>=  1 | Receptive   | The Arts and Hobbies Wing isn't cheering yet, though a few clubs are willing to hear you out.
+>= -1 | Wary        | Small clubs watch your manifesto with crossed arms, waiting to see whose charter gets red-lined next.
+>= -4 | Hostile     | Angry flyers plaster the AHW corridor, painting Treasury's reform plank as an execution list.
+<  -4 | Furious     | Every hobby club on campus is rallying against you like their clubrooms depend on it—because they do.
 
-[Satsuki | FinAid | left]
->= 3 | Reassured | Word spreads through the FinAid Office that you're actually willing to build real safeguards into the plan.
->= 1 | Open | Cautious relief—students on aid aren't thrilled with audits, yet they don't feel cornered anymore.
->= -1 | Wary | Nervous glances around the FinAid wing whenever Grant Conversion comes up in morning homeroom.
->= -4 | Hostile | A low hiss follows your name down the FinAid corridor; nobody wants their scholarship turned into debt.
-< -4 | Furious | To FinAid students, your platform reads like an eviction notice dressed up in neat spreadsheets.
+Satsuki/FinAid
+>= 3    | Reassured | Word spreads through the FinAid Office that you're actually willing to build real safeguards into the plan.
+>= 1    | Open      | Cautious relief—students on aid aren't thrilled with audits, yet they don't feel cornered anymore.
+>= -1   | Wary      | Nervous glances around the FinAid wing whenever Grant Conversion comes up in morning homeroom.
+>= -4   | Hostile   | A low hiss follows your name down the FinAid corridor; nobody wants their scholarship turned into debt.
+< -4    | Furious   | To FinAid students, your platform reads like an eviction notice dressed up in neat spreadsheets.
 
-[Satsuki | Ami | right]
-sentinel:amiDismissed | Dismissed | Her desk is cleared out, her keycard pulled, and her silence louder than any briefing she ever gave.
->= 4 | Devoted | "Every talking point is tabbed, every precinct mapped. Let's put this race away by Tuesday, Satsuki."
->= 2 | Loyal | Pushing her slipping glasses back up, Ami guards the Treasury playbook with fierce, tireless precision.
->= 0 | Professional | Sharp, efficient, and keeping her doubts to a quiet tap of her pen against the clipboard.
->= -2 | Frustrated | "We can't keep improvising every time the wind shifts, Satsuki. Stick to the numbers."
-< -2 | Strained | Her jaw is set tight behind her folders; she's starting to wonder if you're listening to HQ at all.
+Satsuki/Ami
+Dismissed               | Her desk is cleared out, her keycard pulled, and her silence louder than any briefing she ever gave.
+>=  4 | Devoted         | "Every talking point is tabbed, every precinct mapped. Let's put this race away by Tuesday, Satsuki."
+>=  2 | Loyal           | Pushing her slipping glasses back up, Ami guards the Treasury playbook with fierce, tireless precision.
+>=  0 | Professional    | Sharp, efficient, and keeping her doubts to a quiet tap of her pen against the clipboard.
+>= -2 | Frustrated      | "We can't keep improvising every time the wind shifts, Satsuki. Stick to the numbers."
+<  -2 | Strained        | Her jaw is set tight behind her folders; she's starting to wonder if you're listening to HQ at all.
 
-[Satsuki | Hazuki | right | Hazuki.webp]
->= 4 | Reconciled | "You're gonna wreck your eyes reading in the dark, Satsuki." The thermos of hot tea says the rest.
->= 2 | Thawing | Still blunt, still messy, though she actually picks up when you call instead of ducking down the hall.
->= 1 | Guarded | A rare truce between sisters—neither of you pushes too hard on the family name yet.
->= 0 | Distant | Polite nods in the corridor, separated by years of silence and a table full of empty beer mugs.
-< 0 | Icy | "Tell your father I won't be there." She won't even look your way when you pass the faculty lounge.
+Satsuki/Hazuki
+>= 4 | Reconciled   | "You're gonna wreck your eyes reading in the dark, Satsuki." The thermos of hot tea says the rest.
+>= 2 | Thawing      | Still blunt, still messy, though she actually picks up when you call instead of ducking down the hall.
+>= 1 | Guarded      | A rare truce between sisters—neither of you pushes too hard on the family name yet.
+>= 0 | Distant      | Polite nods in the corridor, separated by years of silence and a table full of empty beer mugs.
+<  0 | Icy          | "Tell your father I won't be there." She won't even look your way when you pass the faculty lounge.
 
-[Satsuki | Yuuki | right | Yuuki.webp]
-sentinel:yuukiWithdrawn | Withdrawn | His P45 sits on the Election Committee desk, leaving the CRC's corner of the ballot empty.
-sentinel:yuukiForfeited | Forfeited | Disqualified under Clause 14-B after bolting from the Main Hall—his seat on stage stands vacant.
->= 5 | Close | Foreign pastries, Kopiko, and an unguarded conversation you'd never let Ami put in a briefing memo.
->= 3 | Warm | "You're weirdly stubborn, Oojima-kun." You catch yourself checking his precinct numbers before Moheiji's.
->= 1 | Respectful | Still an amateur on paper, yet he keeps refusing to fold like a normal fringe candidate.
-< 1 | Adversarial | An underprepared snack-club candidate turning your clean budget referendum into a noisy street brawl.
+Satsuki/Yuuki
+Withdrawn           | His P45 sits on the Election Committee desk, leaving the CRC's corner of the ballot empty.
+Forfeited           | Disqualified under Clause 14-B after bolting from the Main Hall—his seat on stage stands vacant.
+>= 5 | Close        | Foreign pastries, Kopiko, and an unguarded conversation you'd never let Ami put in a briefing memo.
+>= 3 | Warm         | "You're weirdly stubborn, Oojima-kun." You catch yourself checking his precinct numbers before Moheiji's.
+>= 1 | Respectful   | Still an amateur on paper, yet he keeps refusing to fold like a normal fringe candidate.
+<  1 | Adversarial  | An underprepared snack-club candidate turning your clean budget referendum into a noisy street brawl.
