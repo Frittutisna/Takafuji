@@ -8,7 +8,7 @@ let syncMusicPlayerMode = function () {};
     const STORAGE_KEY       = "takafuji_music_state_v2";
     const ELECTION_BG_URL   = (typeof TAKAFUJI_ELECTION_MUSIC_URL   !== "undefined" && TAKAFUJI_ELECTION_MUSIC_URL) ? TAKAFUJI_ELECTION_MUSIC_URL   : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/21.mp3";
     const ENDING_BG_URL     = (typeof TAKAFUJI_ENDING_MUSIC_URL     !== "undefined" && TAKAFUJI_ENDING_MUSIC_URL)   ? TAKAFUJI_ENDING_MUSIC_URL     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/22.mp3";
-    const CHIME_URL         = (typeof TAKAFUJI_CHIME_SFX_URL        !== "undefined" && TAKAFUJI_CHIME_SFX_URL)      ? TAKAFUJI_CHIME_SFX_URL        : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Effect/Chime.mp3";
+    const CHIME_URL         = (typeof TAKAFUJI_CHIME_SFX_URL        !== "undefined" && TAKAFUJI_CHIME_SFX_URL)      ? TAKAFUJI_CHIME_SFX_URL        : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/Effect/Chime.mp3";
     const MUSIC_BASE_DIR    = ENDING_BG_URL.replace(/\/[^/]+$/, "");
 
     const SVG = {

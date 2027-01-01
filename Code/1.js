@@ -2609,7 +2609,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
     const SETTINGS_KEY          = "takafuji_settings_v1";
     const MUSIC_STORAGE_KEY     = "takafuji_music_state_v2";
     const ENDINGS_STORAGE_KEY   = "takafuji_unlocked_endings_v1";
-    const STINGER_SFX_URL       = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Effect/Stinger.mp3";
+    const STINGER_SFX_URL       = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/Effect/Stinger.mp3";
     const DEFAULT_SETTINGS      = {music: true, sfx: true, tooltips: true, electionSpeed: "normal"};
     let lastStingerTs           = 0;
 

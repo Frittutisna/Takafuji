@@ -105,7 +105,7 @@ CHARACTER_COLOR_HEX     = {"yuuki": "#d4882a", "satsuki": "#326496"}
 MUSIC_BASE_URL          = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music"
 ELECTION_MUSIC_URL      = f"{MUSIC_BASE_URL}/21.mp3"
 ENDING_MUSIC_URL        = f"{MUSIC_BASE_URL}/22.mp3"
-EFFECT_BASE_URL         = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Effect"
+EFFECT_BASE_URL         = f"{MUSIC_BASE_URL}/Effect"
 CHIME_SFX_URL           = f"{EFFECT_BASE_URL}/Chime.mp3"
 STINGER_SFX_URL         = f"{EFFECT_BASE_URL}/Stinger.mp3"
 
