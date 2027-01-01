@@ -531,9 +531,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const sLeading  = getCandidatePopularShare(1002)    >= Math.max(getCandidatePopularShare(1001), getCandidatePopularShare(1003));
     let promptText  = q.prompt;
 
-    if (qid === "Q05" && !AC["Q01-3"])  promptText = promptText.replace("You're late to your other meeting. After that's done and you're back at HQ,",  "Once you're back at HQ,");
-    if (qid === "Q08" && !sLeading)     promptText = promptText.replace("hurt your current polling lead.",                                              "cost you ground in a tightening race.");
-    if (qid === "Q16" && yuukiOut)      promptText = promptText.replace("Oboro, on a legitimately free period,",                                        "someone from Moheiji's ranks, on a legitimately free period,");
+    if (qid === "Q04" && !AC["Q01-3"])  promptText = promptText.replace("Already late to your other meeting,",                      "Heading back to HQ,");
+    if (qid === "Q05" && !AC["Q01-3"])  promptText = promptText.replace("After your other meeting is done and you're back at HQ,",  "Once you're back at HQ,");
+    if (qid === "Q08" && !sLeading)     promptText = promptText.replace("hurt your current polling lead.",                          "cost you ground in a tightening race.");
+    if (qid === "Q16" && yuukiOut)      promptText = promptText.replace("Oboro, on a legitimately free period,",                    "someone from Moheiji's ranks, on a legitimately free period,");
 
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) promptText = promptText.replace(
         "\"Satsuki... Satsuki... Com'ere.\" Drunk and tired of the hostility, Hazuki calls you at midnight",

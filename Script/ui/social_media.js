@@ -457,17 +457,17 @@ function buildStatLines() {
         const poiseWord     = poise     >=   4 ? "Solid"    : (poise    >= 2        ? "Steady"      : (poise    >=  0 ? "Earnest"   : "Rattled"));
         const budgetWord    = budget    >=   4 ? "Flush"    : (budget   >= 3        ? "Healthy"     : (budget   >=  2 ? "Positive"  : (budget   >=  1 ? "Shoestring"    : "Depleted")));
         const crcText       = crc       <= -50 ? "Split"    : ((crc     >= 5        ? "United"      : (crc      >=  3 ? "Solid"     : (crc      >=  1 ? "Supportive"    : "Tense")))                                    + " (" + crc        + ")");
-        const chisatoText   = chisatoLeft      ? "Out"      : (chisatoReconciled    ? "Reconciled"  : ((chisato >=  3 ? "Devoted"   : (chisato  >=  1 ? "Steadfast"     : (chisato >= 0 ? "Cautious" : "Strained")))    + " (" + chisato    + ")"));
-        const mouriWord     = mouri     >=   3 ? "Aligned"  : (mouri    >= 1        ? "Cordial"     : (mouri    >= -1 ? "Neutral"   : (mouri    >= -3 ? "Frosty"        : "Burned")));
-        const satsukiWord   = satsuki   >=   4 ? "Close"    : (satsuki  >= 2        ? "Warming"     : (satsuki  >=  1 ? "Cautious"  : "Rival"));
+        const chisatoText   = chisatoLeft      ? "Out"      : (chisatoReconciled    ? "Reconciled"  : ((chisato >=  3 ? "Devoted"   : (chisato  >=  1 ? "Steadfast"     : (chisato  >=  0 ? "Cautious"  : "Strained"))) + " (" + chisato    + ")"));
+        const mouriText     = mouri     <= -50 ? "Burned"   : ((mouri   >= 3        ? "Aligned"     : (mouri    >=  1 ? "Cordial"   : (mouri    >= -1 ? "Neutral"       : (mouri    >= -3 ? "Frosty"    : "Burned"))))  + " (" + mouri      + ")");
+        const satsukiText   = satsuki   <= -50 ? "Burned"   : ((satsuki >= 4        ? "Close"       : (satsuki  >=  2 ? "Warming"   : (satsuki  >=  1 ? "Cautious"      : "Rival")))                                    + " (" + satsuki    + ")");
 
         return [
             {label: "Poise",    text: poiseWord     + " (" + poise      + ")", maxed: poise                                         >= 6},
             {label: "Budget",   text: budgetWord    + " (" + budget     + ")", maxed: budget                                        >= 4},
             {label: "CRC",      text: crcText,                                 maxed: crc                                           >= 8, sentinel: crc     <= -50},
             {label: "Chisato",  text: chisatoText,                             maxed: !chisatoLeft && !chisatoReconciled && chisato >= 8, sentinel: chisatoLeft},
-            {label: "Mouri",    text: mouriWord     + " (" + mouri      + ")", maxed: mouri                                         >= 6, sentinel: mouri   <= -50},
-            {label: "Satsuki",  text: satsukiWord   + " (" + satsuki    + ")", maxed: satsuki                                       >= 6, sentinel: satsuki <= -50},
+            {label: "Mouri",    text: mouriText,                               maxed: mouri                                         >= 6, sentinel: mouri   <= -50},
+            {label: "Satsuki",  text: satsukiText,                             maxed: satsuki                                       >= 6, sentinel: satsuki <= -50},
         ];
     }
 

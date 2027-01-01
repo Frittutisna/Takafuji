@@ -38,7 +38,7 @@ Fair point, but don't say it out loud.)
 Ami mutters, tapping her pen against the desk.)
 {Poll -= 1, Staff -= 1, Optics += 1, Poise += 1}
 
-Q04. [Isara] Heading back to HQ, you hear raised voices near the lockers.
+Q04. [Isara] Already late to your other meeting, you hear raised voices near the lockers.
 A group of Track Team students has cornered a timid FinAid girl, kicking her bag like a football.
 How do you intervene?
 [ ] Step in and invoke disciplinary bylaws to disperse the bullies
@@ -54,7 +54,7 @@ Isara gathers her books and rushes off after bowing once.)
 "When's the last time they've won anything again?" you think at the back of your mind.)
 {FinAid += 3, Staff += 1, Poll -= 1}
 
-Q05. [Manifesto] You're late to your other meeting. After that's done and you're back at HQ,
+Q05. [Manifesto] After your other meeting is done and you're back at HQ,
 your advisory team reports that the Treasury manifesto is almost done, just waiting for your word on the front cover.
 Which core plank goes there?
 [ ] Club Reform Plan

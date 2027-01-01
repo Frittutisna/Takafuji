@@ -3260,7 +3260,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1004,
         "fields": {
             "priority": 3,
-            "description": "Heading back to HQ, you hear raised voices near the lockers. A group of Track Team students has cornered a timid FinAid girl, kicking her bag like a football. How do you intervene?",
+            "description": "Already late to your other meeting, you hear raised voices near the lockers. A group of Track Team students has cornered a timid FinAid girl, kicking her bag like a football. How do you intervene?",
             "likelihood": 1.0
         }
     },
@@ -3269,7 +3269,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1005,
         "fields": {
             "priority": 4,
-            "description": "You're late to your other meeting. After that's done and you're back at HQ, your advisory team reports that the Treasury manifesto is almost done, just waiting for your word on the front cover. Which core plank goes there?",
+            "description": "After your other meeting is done and you're back at HQ, your advisory team reports that the Treasury manifesto is almost done, just waiting for your word on the front cover. Which core plank goes there?",
             "likelihood": 1.0
         }
     },
@@ -8089,7 +8089,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Heading back to HQ, you hear raised voices near the lockers. A group of Track Team students has cornered a timid FinAid girl, kicking her bag like a football. How do you intervene?"
+        "prompt": "Already late to your other meeting, you hear raised voices near the lockers. A group of Track Team students has cornered a timid FinAid girl, kicking her bag like a football. How do you intervene?"
     },
     "Q05": {
         "id": "Q05",
@@ -8200,7 +8200,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "You're late to your other meeting. After that's done and you're back at HQ, your advisory team reports that the Treasury manifesto is almost done, just waiting for your word on the front cover. Which core plank goes there?"
+        "prompt": "After your other meeting is done and you're back at HQ, your advisory team reports that the Treasury manifesto is almost done, just waiting for your word on the front cover. Which core plank goes there?"
     },
     "Q06": {
         "id": "Q06",
@@ -17285,17 +17285,17 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const poiseWord     = poise     >=   4 ? "Solid"    : (poise    >= 2        ? "Steady"      : (poise    >=  0 ? "Earnest"   : "Rattled"));
             const budgetWord    = budget    >=   4 ? "Flush"    : (budget   >= 3        ? "Healthy"     : (budget   >=  2 ? "Positive"  : (budget   >=  1 ? "Shoestring"    : "Depleted")));
             const crcText       = crc       <= -50 ? "Split"    : ((crc     >= 5        ? "United"      : (crc      >=  3 ? "Solid"     : (crc      >=  1 ? "Supportive"    : "Tense")))                                    + " (" + crc        + ")");
-            const chisatoText   = chisatoLeft      ? "Out"      : (chisatoReconciled    ? "Reconciled"  : ((chisato >=  3 ? "Devoted"   : (chisato  >=  1 ? "Steadfast"     : (chisato >= 0 ? "Cautious" : "Strained")))    + " (" + chisato    + ")"));
-            const mouriWord     = mouri     >=   3 ? "Aligned"  : (mouri    >= 1        ? "Cordial"     : (mouri    >= -1 ? "Neutral"   : (mouri    >= -3 ? "Frosty"        : "Burned")));
-            const satsukiWord   = satsuki   >=   4 ? "Close"    : (satsuki  >= 2        ? "Warming"     : (satsuki  >=  1 ? "Cautious"  : "Rival"));
+            const chisatoText   = chisatoLeft      ? "Out"      : (chisatoReconciled    ? "Reconciled"  : ((chisato >=  3 ? "Devoted"   : (chisato  >=  1 ? "Steadfast"     : (chisato  >=  0 ? "Cautious"  : "Strained"))) + " (" + chisato    + ")"));
+            const mouriText     = mouri     <= -50 ? "Burned"   : ((mouri   >= 3        ? "Aligned"     : (mouri    >=  1 ? "Cordial"   : (mouri    >= -1 ? "Neutral"       : (mouri    >= -3 ? "Frosty"    : "Burned"))))  + " (" + mouri      + ")");
+            const satsukiText   = satsuki   <= -50 ? "Burned"   : ((satsuki >= 4        ? "Close"       : (satsuki  >=  2 ? "Warming"   : (satsuki  >=  1 ? "Cautious"      : "Rival")))                                    + " (" + satsuki    + ")");
 
             return [
                 {label: "Poise",    text: poiseWord     + " (" + poise      + ")", maxed: poise                                         >= 6},
                 {label: "Budget",   text: budgetWord    + " (" + budget     + ")", maxed: budget                                        >= 4},
                 {label: "CRC",      text: crcText,                                 maxed: crc                                           >= 8, sentinel: crc     <= -50},
                 {label: "Chisato",  text: chisatoText,                             maxed: !chisatoLeft && !chisatoReconciled && chisato >= 8, sentinel: chisatoLeft},
-                {label: "Mouri",    text: mouriWord     + " (" + mouri      + ")", maxed: mouri                                         >= 6, sentinel: mouri   <= -50},
-                {label: "Satsuki",  text: satsukiWord   + " (" + satsuki    + ")", maxed: satsuki                                       >= 6, sentinel: satsuki <= -50},
+                {label: "Mouri",    text: mouriText,                               maxed: mouri                                         >= 6, sentinel: mouri   <= -50},
+                {label: "Satsuki",  text: satsukiText,                             maxed: satsuki                                       >= 6, sentinel: satsuki <= -50},
             ];
         }
 
@@ -18401,20 +18401,30 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function buildTakafujiOutcomeMessage(ct, isPrimary, callState) {
         const playerPk = Number(ct && ct.candidate_id) || 1001;
+        const crcSplit = playerPk === 1001 && typeof takafujiState !== "undefined" && takafujiState && Number(takafujiState.CRC) <= -50;
 
         if (isPrimary && callState && callState.primaryOutcome) {
             const out = callState.primaryOutcome;
 
             if (out.type === "pass")            return "Asougi projects that you have cleared the 10% threshold and advanced to the Runoff! You've just become the first Independent to survive the Takafuji Primary since 2003!";
-            if (out.type === "win_majority")    return "Asougi has called an outright Primary majority in your favor! No Runoff will even be needed, and the CRC room is in total disbelief.";
+            if (out.type === "win_majority")    return crcSplit
+                ? "Asougi has called an outright Primary majority in your favor! No Runoff will even be needed, and you stare at the screen in total disbelief."
+                : "Asougi has called an outright Primary majority in your favor! No Runoff will even be needed, and the CRC room is in total disbelief.";
 
             if (out.type === "lose_majority") {
                 const winName = getTakafujiCandidateName(ct, out.winnerPk);
-                return "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. Inside the CRC room, your team watches in silence as the Runoff is called off.";
+                return crcSplit
+                    ? "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. You watch in silence as the Runoff is called off."
+                    : "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. Inside the CRC room, your team watches in silence as the Runoff is called off.";
             }
 
-            if (out.type === "broken") return "Asougi's decision desk is scrambling in disbelief. With a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. Nobody in the CRC room quite knows what happens next.";
-            return "Asougi projects that your campaign will fall short of the 10% Primary threshold. Your clubmates sink as the broadcast shifts its focus to the Runoff contenders.";
+            if (out.type === "broken") return crcSplit
+                ? "Asougi's decision desk is scrambling in disbelief. With a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. You stare at the screen, unsure what happens next."
+                : "Asougi's decision desk is scrambling in disbelief. With a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. Nobody in the CRC room quite knows what happens next.";
+            
+            return crcSplit
+                ? "Asougi projects that your campaign will fall short of the 10% Primary threshold. You watch alone as the broadcast shifts its focus to the Runoff contenders."
+                : "Asougi projects that your campaign will fall short of the 10% Primary threshold. Your clubmates sink as the broadcast shifts its focus to the Runoff contenders.";
         }
 
         const calledPk  = callState && callState.calledWinnerPk;
@@ -18423,7 +18433,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         if (playerPk === 1001) return playerWon
             ? "Asougi has called the race: You are the next Student Council President of Takafuji Academy! Cheers erupt across the room as your underdog campaign officially topples the Big Three."
-            : "Asougi has called the election for " + winName + ". The CRC room goes silent as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight.";
+            : (crcSplit
+                ? "Asougi has called the election for " + winName + ". You watch in silence as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight."
+                : "Asougi has called the election for " + winName + ". The CRC room goes silent as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight.");
 
         if (playerPk === 1002) return playerWon
             ? "Asougi has called the election: You are the next Student Council President of Takafuji Academy. Your aides exhale as the returns confirm what they projected all along."
@@ -21262,9 +21274,10 @@ function injectQuestionIntoSlot(slotIdx, qid) {
     const sLeading  = getCandidatePopularShare(1002)    >= Math.max(getCandidatePopularShare(1001), getCandidatePopularShare(1003));
     let promptText  = q.prompt;
 
-    if (qid === "Q05" && !AC["Q01-3"])  promptText = promptText.replace("You're late to your other meeting. After that's done and you're back at HQ,",  "Once you're back at HQ,");
-    if (qid === "Q08" && !sLeading)     promptText = promptText.replace("hurt your current polling lead.",                                              "cost you ground in a tightening race.");
-    if (qid === "Q16" && yuukiOut)      promptText = promptText.replace("Oboro, on a legitimately free period,",                                        "someone from Moheiji's ranks, on a legitimately free period,");
+    if (qid === "Q04" && !AC["Q01-3"])  promptText = promptText.replace("Already late to your other meeting,",                      "Heading back to HQ,");
+    if (qid === "Q05" && !AC["Q01-3"])  promptText = promptText.replace("After your other meeting is done and you're back at HQ,",  "Once you're back at HQ,");
+    if (qid === "Q08" && !sLeading)     promptText = promptText.replace("hurt your current polling lead.",                          "cost you ground in a tightening race.");
+    if (qid === "Q16" && yuukiOut)      promptText = promptText.replace("Oboro, on a legitimately free period,",                    "someone from Moheiji's ranks, on a legitimately free period,");
 
     if (qid === "Q17" && !yuukiOut && takafujiState.Yuuki >= 3) promptText = promptText.replace(
         "\"Satsuki... Satsuki... Com'ere.\" Drunk and tired of the hostility, Hazuki calls you at midnight",

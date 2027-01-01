@@ -143,20 +143,30 @@ function getTakafujiCandidateName(ct, pk) {
 
 function buildTakafujiOutcomeMessage(ct, isPrimary, callState) {
     const playerPk = Number(ct && ct.candidate_id) || 1001;
+    const crcSplit = playerPk === 1001 && typeof takafujiState !== "undefined" && takafujiState && Number(takafujiState.CRC) <= -50;
 
     if (isPrimary && callState && callState.primaryOutcome) {
         const out = callState.primaryOutcome;
 
         if (out.type === "pass")            return "Asougi projects that you have cleared the 10% threshold and advanced to the Runoff! You've just become the first Independent to survive the Takafuji Primary since 2003!";
-        if (out.type === "win_majority")    return "Asougi has called an outright Primary majority in your favor! No Runoff will even be needed, and the CRC room is in total disbelief.";
+        if (out.type === "win_majority")    return crcSplit
+            ? "Asougi has called an outright Primary majority in your favor! No Runoff will even be needed, and you stare at the screen in total disbelief."
+            : "Asougi has called an outright Primary majority in your favor! No Runoff will even be needed, and the CRC room is in total disbelief.";
 
         if (out.type === "lose_majority") {
             const winName = getTakafujiCandidateName(ct, out.winnerPk);
-            return "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. Inside the CRC room, your team watches in silence as the Runoff is called off.";
+            return crcSplit
+                ? "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. You watch in silence as the Runoff is called off."
+                : "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. Inside the CRC room, your team watches in silence as the Runoff is called off.";
         }
 
-        if (out.type === "broken") return "Asougi's decision desk is scrambling in disbelief. With a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. Nobody in the CRC room quite knows what happens next.";
-        return "Asougi projects that your campaign will fall short of the 10% Primary threshold. Your clubmates sink as the broadcast shifts its focus to the Runoff contenders.";
+        if (out.type === "broken") return crcSplit
+            ? "Asougi's decision desk is scrambling in disbelief. With a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. You stare at the screen, unsure what happens next."
+            : "Asougi's decision desk is scrambling in disbelief. With a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. Nobody in the CRC room quite knows what happens next.";
+        
+        return crcSplit
+            ? "Asougi projects that your campaign will fall short of the 10% Primary threshold. You watch alone as the broadcast shifts its focus to the Runoff contenders."
+            : "Asougi projects that your campaign will fall short of the 10% Primary threshold. Your clubmates sink as the broadcast shifts its focus to the Runoff contenders.";
     }
 
     const calledPk  = callState && callState.calledWinnerPk;
@@ -165,7 +175,9 @@ function buildTakafujiOutcomeMessage(ct, isPrimary, callState) {
 
     if (playerPk === 1001) return playerWon
         ? "Asougi has called the race: You are the next Student Council President of Takafuji Academy! Cheers erupt across the room as your underdog campaign officially topples the Big Three."
-        : "Asougi has called the election for " + winName + ". The CRC room goes silent as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight.";
+        : (crcSplit
+            ? "Asougi has called the election for " + winName + ". You watch in silence as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight."
+            : "Asougi has called the election for " + winName + ". The CRC room goes silent as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight.");
 
     if (playerPk === 1002) return playerWon
         ? "Asougi has called the election: You are the next Student Council President of Takafuji Academy. Your aides exhale as the returns confirm what they projected all along."
