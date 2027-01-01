@@ -4874,7 +4874,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10027,
             "candidate": 1002,
-            "answer_feedback": "\"...Yes, ma'am.\" She closes her CS5 window, opens your student ID scan, and doesn't say another word for the rest of the shift."
+            "answer_feedback": "\"... Yes, ma'am.\" She closes her CS5 window, opens your student ID scan, and doesn't say another word for the rest of the shift."
         }
     },
     {
@@ -8677,7 +8677,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"...Yes, ma'am.\" She closes her CS5 window, opens your student ID scan, and doesn't say another word for the rest of the shift."
+                        "feedback": "\"... Yes, ma'am.\" She closes her CS5 window, opens your student ID scan, and doesn't say another word for the rest of the shift."
                     }
                 ]
             },

@@ -131,7 +131,7 @@ How do you handle it?
 Half the Men's Dormitory is folding the cover into their notebooks by third period.)
 {Staff += 5, Optics -= 3, Poll += 2, Ami += 1}
 [ ] Swap it for a standard portrait. We're running a Presidential campaign, not marketing a Visual Novel
-("...Yes, ma'am." She closes her CS5 window, opens your student ID scan,
+("... Yes, ma'am." She closes her CS5 window, opens your student ID scan,
 and doesn't say another word for the rest of the shift.)
 {Staff -= 2, Optics += 2, Poise += 1, Conservatives += 1, Ami -= 1}
 [ ] Scrap it. The manifesto should rely strictly on its merits

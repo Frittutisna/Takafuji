@@ -838,7 +838,7 @@ Who do you choose to spend your day off with?
 {Chisato += 3, CRC += 2, Poise += 1}
 [ ] Michiru
 (You drag your assigned minder to Bikkuri Donkey.
-She stares at the menu for five minutes, then asks "...where's the donkey?")
+She stares at the menu for five minutes, then asks "... where's the donkey?")
 {Poise += 1, Mouri += 1, CRC += 1, Michiru += 2}
 [ ] Mouri
 (You spend the whole afternoon at Security HQ going over precinct maps.
@@ -961,7 +961,7 @@ Q34(-1ABCD/E). [Debate] You turn to Satsuki for your Debate cross-examination. W
 
 Q34-2ABCD. [Debate] You turn to Moheiji for your Debate cross-examination. What do you hit him with?
 [ ] How can students trust a candidate who dangles inflated budgets to poach club volunteers behind closed doors?
-("Friendly networking, of course..." "..." "...Please clap.")
+("Friendly networking, of course..." "..." "... Please clap.")
 {Gov -= 1, MoheijiPoll -= 2, Moheiji -= 1}
 [ ] Have you ever said "sorry" once to the FinAid students "working" for you?
 ("Well, you know, we—" Moheiji actually stalls for a second. Even the GA guys in the third row stop grinning.)

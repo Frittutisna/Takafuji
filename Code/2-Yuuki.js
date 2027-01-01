@@ -14466,7 +14466,7 @@ const takafujiBank = {
                                 "val": 2
                             }
                         ],
-                        "feedback": "You drag your assigned minder to Bikkuri Donkey. She stares at the menu for five minutes, then asks \"...where's the donkey?\""
+                        "feedback": "You drag your assigned minder to Bikkuri Donkey. She stares at the menu for five minutes, then asks \"... where's the donkey?\""
                     }
                 ]
             },
@@ -15122,7 +15122,7 @@ const takafujiBank = {
                                 "val": -1
                             }
                         ],
-                        "feedback": "\"Friendly networking, of course...\" \"...\" \"...Please clap.\""
+                        "feedback": "\"Friendly networking, of course...\" \"...\" \"... Please clap.\""
                     }
                 ]
             },
