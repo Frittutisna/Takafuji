@@ -19625,7 +19625,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 4",
                 "word": "Solid",
-                "quote": "You field tough questions without flinching, sounding like you actually belong behind a podium."
+                "quote": "You field tough questions without flinching, sounding like you actually belong there."
             },
             {
                 "cond": ">= 2",
@@ -19635,12 +19635,12 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 0",
                 "word": "Earnest",
-                "quote": "Rough around the edges, a little awkward, and clearly not reading off a consultant's binder."
+                "quote": "Rough around the edges, a little awkward, and clearly not reading through a binder."
             },
             {
                 "cond": "< 0",
                 "word": "Rattled",
-                "quote": "Your palms are sweating, your timing is off, and every camera lens feels two inches from your nose."
+                "quote": "Your palms are sweating, your arms are heavy, and every camera lens feels two inches away."
             }
         ]
     },
@@ -19658,7 +19658,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 3",
                 "word": "Healthy",
-                "quote": "Enough cash in the tin to keep the printers humming without raiding anyone's lunch money."
+                "quote": "Enough cash to keep the printers humming without raiding anyone's lunch money."
             },
             {
                 "cond": ">= 2",
@@ -19668,7 +19668,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 1",
                 "word": "Shoestring",
-                "quote": "Cheap copy paper, borrowed markers, and whatever coins fell between the clubroom couch cushions."
+                "quote": "Cheap copy paper, borrowed markers, and whatever coins fell between the couch cushions."
             },
             {
                 "cond": "< 1",
@@ -19691,12 +19691,12 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "pre,>= 5",
                 "word": "United",
-                "quote": "The clubroom is loud, warm, and packed with fresh Oojima Rolls—nothing can touch this crew."
+                "quote": "The clubroom is loud, warm, and packed with fresh Oojima Rolls."
             },
             {
                 "cond": "pre,>= 3",
                 "word": "Solid",
-                "quote": "Snacks on the table, Oboro cracking jokes, and everyone hanging out like it's any other afternoon."
+                "quote": "Snacks on the table, Oboro cracking jokes, and everyone hanging out like it's any other day."
             },
             {
                 "cond": "pre,>= 1",
@@ -19706,17 +19706,17 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "pre,< 1",
                 "word": "Tense",
-                "quote": "The clubroom feels unusually quiet, with everyone glancing sideways over Satsuki's disbandment rumors."
+                "quote": "The clubroom feels unusually quiet, with everyone glancing sideways over the rumors."
             },
             {
                 "cond": "primary,>= 5",
                 "word": "United",
-                "quote": "\"Ten percent? Please—we're dragging this snack club straight into the Runoff!\""
+                "quote": "\"Ten percent? Please! We're dragging this snack club straight to the Runoff!\""
             },
             {
                 "cond": "primary,>= 3",
                 "word": "Solid",
-                "quote": "Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes for the Primary push."
+                "quote": "Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes without nagging too much."
             },
             {
                 "cond": "primary,>= 1",
@@ -19726,7 +19726,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "primary,< 1",
                 "word": "Tense",
-                "quote": "Late nights and empty snack tins have everyone wondering if running for Primary was a mistake."
+                "quote": "Late nights and empty snack tins have everyone wondering if running was a mistake."
             },
             {
                 "cond": "runoff,>= 5",
@@ -19774,7 +19774,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= -1",
                 "word": "Neutral",
-                "quote": "Calm, polite, and impossible to read—watching to see whether you're an asset or a headache."
+                "quote": "Calm, polite, and impossible to read, he's watching to see whether you're an asset or a headache."
             },
             {
                 "cond": ">= -3",
@@ -19802,7 +19802,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 2",
                 "word": "Warm",
-                "quote": "\"Hey, look who it is! Grab a Kopiko—always nice running into someone who gets how campus works.\""
+                "quote": "\"Hey, look who it is! Always nice running into someone who gets how campus works.\""
             },
             {
                 "cond": ">= 0",
@@ -19817,7 +19817,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "< -2",
                 "word": "Antagonized",
-                "quote": "\"Careful where you swing that stick, kid. People in glass clubrooms shouldn't throw stones.\""
+                "quote": "\"Careful where you swing that stick, kid. People in glass rooms shouldn't throw stones.\""
             }
         ]
     },
@@ -19830,7 +19830,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "state:out",
                 "word": "Out",
-                "quote": "Her chair by the window sits empty, and her campaign clipboard hasn't moved since noon."
+                "quote": "Her chair by the window sits empty, and her clipboard hasn't moved since noon."
             },
             {
                 "cond": "state:reconciled",
@@ -19845,7 +19845,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 1",
                 "word": "Steadfast",
-                "quote": "Loud, bossy, and running on sheer loyalty—she's the reason half these flyers ever leave the room."
+                "quote": "Loud, bossy, and running on sheer loyalty. She's the reason half these flyers ever leave the room."
             },
             {
                 "cond": ">= 0",
@@ -19868,12 +19868,12 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "state:out",
                 "word": "Out",
-                "quote": "She returns her CRC volunteer badge in an envelope and avoids your hallway altogether."
+                "quote": "She returns her volunteer badge in an envelope and avoids your hallway altogether."
             },
             {
                 "cond": ">= 4",
                 "word": "Trusting",
-                "quote": "\"Thank you for actually listening, Oojima-senpai. I baked these with pancake mix—please have some!\""
+                "quote": "\"Thank you for listening, Oojima-senpai. I baked these with pancake mix; please have some!\""
             },
             {
                 "cond": ">= 2",
@@ -19888,12 +19888,12 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "== 0",
                 "word": "Distant",
-                "quote": "Polite, guarded, and careful not to draw any extra eyes toward her FinAid badge."
+                "quote": "Polite, guarded, and careful not to draw any extra eyes toward her badge."
             },
             {
                 "cond": "< 0",
                 "word": "Wary",
-                "quote": "She keeps her head down and hugs her bag tighter, hoping your campaign doesn't paint a target on her back."
+                "quote": "She keeps her head down and hugs her bag tighter."
             }
         ]
     },
@@ -19911,7 +19911,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 4",
                 "word": "Open",
-                "quote": "\"...Your color is warm yellow.\" She fingers the worn harmonica in her pocket and stays by your side."
+                "quote": "\"... Your color is warm yellow.\" She fingers the worn harmonica in her pocket and stays by your side."
             },
             {
                 "cond": ">= 2",
@@ -19944,12 +19944,12 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "state:out",
                 "word": "Out",
-                "quote": "Her desk is cleared of its color-coded binders, leaving only a neatly folded note beside the empty budget tin."
+                "quote": "Her desk is barren grey, leaving only a neatly folded note beside the empty budget tin."
             },
             {
                 "cond": ">= 4",
                 "word": "Devoted",
-                "quote": "\"Every receipt is color-coded and cross-checked. Just focus on the crowd, Yuuki—I have the rest.\""
+                "quote": "\"Every receipt is color-coded and cross-checked. Just focus on the crowd, Yuuki.\""
             },
             {
                 "cond": ">= 2",
@@ -19982,12 +19982,12 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "state:burned",
                 "word": "Burned",
-                "quote": "\"Good. Get out.\" The door shuts with a click that feels permanent."
+                "quote": "\"Good. Get out.\" The door shuts and never opens."
             },
             {
                 "cond": ">= 4",
                 "word": "Close",
-                "quote": "Beneath the crisp Treasury composure, she actually listens when you speak—and lingers a beat too long."
+                "quote": "Beneath the crisp Treasury composure, she actually listens when you speak and lingers a beat too long."
             },
             {
                 "cond": ">= 2",

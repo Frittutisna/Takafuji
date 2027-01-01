@@ -13498,12 +13498,12 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 5",
                 "word": "Devoted",
-                "quote": "Treasury HQ, the Library, and the 3rd-Year Wing are marching in lockstep behind the Shinonome banner."
+                "quote": "Treasury HQ, the Library, and the 3rd-Year Wing are marching in lockstep."
             },
             {
                 "cond": ">= 3",
                 "word": "Loyal",
-                "quote": "Fiscal hawks and upperclassmen nod along—this is the disciplined leadership they expect from Treasury."
+                "quote": "Fiscal hawks and upperclassmen nod along. This is the disciplined leadership they expect from Treasury."
             },
             {
                 "cond": ">= 1",
@@ -13536,7 +13536,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 1",
                 "word": "Receptive",
-                "quote": "The Arts and Hobbies Wing isn't cheering yet, though a few clubs are willing to hear you out."
+                "quote": "AHW isn't cheering yet, though a few clubs are willing to hear you out."
             },
             {
                 "cond": ">= -1",
@@ -13551,7 +13551,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "< -4",
                 "word": "Furious",
-                "quote": "Every hobby club on campus is rallying against you like their clubrooms depend on it—because they do."
+                "quote": "Every hobby club on campus is rallying against you like their clubrooms depend on it, because they do."
             }
         ]
     },
@@ -13569,22 +13569,22 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 1",
                 "word": "Open",
-                "quote": "Cautious relief—students on aid aren't thrilled with audits, yet they don't feel cornered anymore."
+                "quote": "They aren't thrilled with the audits, but they don't feel cornered anymore."
             },
             {
                 "cond": ">= -1",
                 "word": "Wary",
-                "quote": "Nervous glances around the FinAid wing whenever Grant Conversion comes up in morning homeroom."
+                "quote": "Nervous glances whenever Grant Conversion comes up in morning homeroom."
             },
             {
                 "cond": ">= -4",
                 "word": "Hostile",
-                "quote": "A low hiss follows your name down the FinAid corridor; nobody wants their scholarship turned into debt."
+                "quote": "A low hiss follows your name down the FinAid corridor. Nobody wants their scholarship turned into debt."
             },
             {
                 "cond": "< -4",
                 "word": "Furious",
-                "quote": "To FinAid students, your platform reads like an eviction notice dressed up in neat spreadsheets."
+                "quote": "Your platform reads like an eviction notice dressed up in neat spreadsheets."
             }
         ]
     },
@@ -13602,7 +13602,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 4",
                 "word": "Devoted",
-                "quote": "\"Every talking point is tabbed, every precinct mapped. Let's put this race away by Tuesday, Satsuki.\""
+                "quote": "\"Every talking point tabbed, every precinct mapped. Let's put this race away by Tuesday, Satsuki.\""
             },
             {
                 "cond": ">= 2",
@@ -13622,7 +13622,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "< -2",
                 "word": "Strained",
-                "quote": "Her jaw is set tight behind her folders; she's starting to wonder if you're listening to HQ at all."
+                "quote": "Her jaw is set tight behind her folders. She's starting to wonder if you're deaf."
             }
         ]
     },
@@ -13635,17 +13635,17 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 4",
                 "word": "Reconciled",
-                "quote": "\"You're gonna wreck your eyes reading in the dark, Satsuki.\" The thermos of hot tea says the rest."
+                "quote": "\"You're gonna wreck your eyes reading in the dark, Satsuki.\" The warm thermos says the rest."
             },
             {
                 "cond": ">= 2",
                 "word": "Thawing",
-                "quote": "Still blunt, still messy, though she actually picks up when you call instead of ducking down the hall."
+                "quote": "Still blunt, still messy, though she actually picks up when you call."
             },
             {
                 "cond": ">= 1",
                 "word": "Guarded",
-                "quote": "A rare truce between sisters—neither of you pushes too hard on the family name yet."
+                "quote": "A rare truce between sisters. Neither of you pushes too hard on the family name yet."
             },
             {
                 "cond": ">= 0",
@@ -13655,7 +13655,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "< 0",
                 "word": "Icy",
-                "quote": "\"Tell your father I won't be there.\" She won't even look your way when you pass the faculty lounge."
+                "quote": "You two have the same family name. That's about it."
             }
         ]
     },
@@ -13668,12 +13668,12 @@ const TAKAFUJI_STATS = [
             {
                 "cond": "state:withdrawn",
                 "word": "Withdrawn",
-                "quote": "His P45 sits on the Election Committee desk, leaving the CRC's corner of the ballot empty."
+                "quote": "You feel like the ballot papers should have been marginally taller."
             },
             {
                 "cond": "state:forfeited",
                 "word": "Forfeited",
-                "quote": "Disqualified under Clause 14-B after bolting from the Main Hall—his seat on stage stands vacant."
+                "quote": "Disqualified under Clause 14-B after bolting from the Main Hall, his seat on stage stands vacant."
             },
             {
                 "cond": ">= 5",
@@ -13688,7 +13688,7 @@ const TAKAFUJI_STATS = [
             {
                 "cond": ">= 1",
                 "word": "Respectful",
-                "quote": "Still an amateur on paper, yet he keeps refusing to fold like a normal fringe candidate."
+                "quote": "Still an amateur on paper, yet he keeps refusing to fold like a nobody."
             },
             {
                 "cond": "< 1",
