@@ -18629,7 +18629,8 @@ const TAKAFUJI_WIKI_ENDING = {
     "Campaign/Closing/Satsuki/TakosFire": "Late in the campaign, reports of a fire at the CRC clubroom and an Asougi article linking the Takos vendor dispute to Sumiyoshi Chisato's father circulated across campus feeds. Treasury staff weighed how prominently to reference the vendor controversy in closing statements.",
     "Campaign/Closing/Satsuki/Withdraw": "The leak controversy concluded Treasury's campaign at the Annex Hall podium, where Satsuki accepted full responsibility for the internal dispute and formally withdrew from the ballot. Her exit altered late polling projections and left the remaining Runoff candidates to contest the presidency.",
     "Campaign/Closing/Standard": "During the final 48 hours before voting, all remaining campaigns operated continuous canvassing shifts at the Metro Station, Main Canteen, and academic wings. Dokkei256's final pre-election survey projected a competitive finish, setting up election night returns from the Asougi studio.",
-    "Campaign/Precincts/Summary": "On election night, {{winner_short}} recorded {{winner_poss}} highest vote share in {{top_precinct}} at {{top_precinct_pct}}%, while {{runner_up_short}} posted {{runner_up_poss}} strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%. The closest margin on campus occurred in {{closest_precinct}}, where the top two candidates were separated by {{closest_margin}} votes.{{upset_note}}"
+    "Campaign/Precincts/Summary": "On election night, {{winner_short}} recorded {{winner_poss}} highest vote share in {{top_precinct}} at {{top_precinct_pct}}%, while {{runner_up_short}} posted {{runner_up_poss}} strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%. The closest margin on campus occurred in {{closest_precinct}}, where the top two candidates were separated by {{closest_margin}} votes.{{upset_note}}",
+    "Campaign/Precincts/Unopposed": "Running unopposed on election night, {{winner_full}} carried all 19 campus precincts with {{win_votes}} votes (100.00%)."
 };
 
 const TAKAFUJI_MODE = "yuuki";
@@ -29545,16 +29546,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
             campSubchapters.push({title: "Final Stretch and Closing Crises", html: tkWikiParagraphsHtml(closeParts)});
         }
 
-        if (stats.totalVotes > 0) campSubchapters.push({title: "Precinct Returns", html: tkWikiParagraphsHtml([tkRenderWikiTemplate("Campaign/Precincts/Summary", vars)])});
+        if (stats.totalVotes > 0) campSubchapters.push({title: "Precinct Returns", html: tkWikiParagraphsHtml([tkRenderWikiTemplate(stats.rows.length <= 1 ? "Campaign/Precincts/Unopposed" : "Campaign/Precincts/Summary", vars)])});
 
         const campHtml = campSubchapters.map(function (sub, idx) {return '<h5 id="tk-wiki-sec-camp-' + idx + '" class="tk-wiki-h3">' + tkEscHtml(sub.title) + '</h5>' + sub.html}).join("");
         const boxCands = stats.rows.slice(0, 3);
 
-        while (boxCands.length < 2) {
-            const fallbackPk    = boxCands.length === 0 ? 1002 : 1003;
-            const m             = tkGetCandMeta(fallbackPk);
-
-            boxCands.push({pk: fallbackPk, full: m.full, short: m.short, party: m.party, affiliation: m.affiliation, color: m.color, img: m.img, votes: 0, pct: 0, precincts: 0, precinctList: []});
+        if (boxCands.length === 0) {
+            for (const fallbackPk of [1002, 1003]) {
+                const m = tkGetCandMeta(fallbackPk);
+                boxCands.push({pk: fallbackPk, full: m.full, short: m.short, party: m.party, affiliation: m.affiliation, color: m.color, img: m.img, votes: 0, pct: 0, precincts: 0, precinctList: []});
+            }
         }
 
         function vpForCand(c) {

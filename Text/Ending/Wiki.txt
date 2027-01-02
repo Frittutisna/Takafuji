@@ -352,3 +352,6 @@ On election night, {{winner_short}} recorded {{winner_poss}} highest vote share 
 while {{runner_up_short}} posted {{runner_up_poss}} strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%.
 The closest margin on campus occurred in {{closest_precinct}},
 where the top two candidates were separated by {{closest_margin}} votes.{{upset_note}}
+
+Campaign/Precincts/Unopposed:
+Running unopposed on election night, {{winner_full}} carried all 19 campus precincts with {{win_votes}} votes (100.00%).

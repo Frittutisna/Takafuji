@@ -329,16 +329,16 @@ function tkBuildWikiSlide(ctx) {
         campSubchapters.push({title: "Final Stretch and Closing Crises", html: tkWikiParagraphsHtml(closeParts)});
     }
 
-    if (stats.totalVotes > 0) campSubchapters.push({title: "Precinct Returns", html: tkWikiParagraphsHtml([tkRenderWikiTemplate("Campaign/Precincts/Summary", vars)])});
+    if (stats.totalVotes > 0) campSubchapters.push({title: "Precinct Returns", html: tkWikiParagraphsHtml([tkRenderWikiTemplate(stats.rows.length <= 1 ? "Campaign/Precincts/Unopposed" : "Campaign/Precincts/Summary", vars)])});
 
     const campHtml = campSubchapters.map(function (sub, idx) {return '<h5 id="tk-wiki-sec-camp-' + idx + '" class="tk-wiki-h3">' + tkEscHtml(sub.title) + '</h5>' + sub.html}).join("");
     const boxCands = stats.rows.slice(0, 3);
 
-    while (boxCands.length < 2) {
-        const fallbackPk    = boxCands.length === 0 ? 1002 : 1003;
-        const m             = tkGetCandMeta(fallbackPk);
-
-        boxCands.push({pk: fallbackPk, full: m.full, short: m.short, party: m.party, affiliation: m.affiliation, color: m.color, img: m.img, votes: 0, pct: 0, precincts: 0, precinctList: []});
+    if (boxCands.length === 0) {
+        for (const fallbackPk of [1002, 1003]) {
+            const m = tkGetCandMeta(fallbackPk);
+            boxCands.push({pk: fallbackPk, full: m.full, short: m.short, party: m.party, affiliation: m.affiliation, color: m.color, img: m.img, votes: 0, pct: 0, precincts: 0, precinctList: []});
+        }
     }
 
     function vpForCand(c) {
