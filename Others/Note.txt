@@ -1,8 +1,7 @@
 Copy: (b => { if (b) b.style.display = ""; else document.querySelector(".footer")?.insertAdjacentHTML("afterbegin", '<button id="copyLinkButton">Copy Mod Link</button>'); })(document.getElementById("copyLinkButton"))
 
 Phase 4:
-VP: Post-Primary selection for Yuuki, Runoff VP Debate for both.
-Satsuki is locked to Ami from the start. Both may change down the line
+VP: Post-Primary selection, Runoff VP Debate
 
 Phase 5:
 Endings:
