@@ -224,7 +224,13 @@ function tkBuildWikiSlide(ctx) {
         player_short                    : mode === "yuuki" ? "Oojima" : "Shinonome",
         runoff_primary_fail_lead_field  : state.ayamePassed ? "the Big Three contenders and Shirakawa Ayame" : "the Big Three contenders",
         runoff_primary_fail_field       : state.ayamePassed ? "to the Big Three contenders and Shirakawa Ayame" : "exclusively to the Big Three contenders",
-        forfeit_remaining_cands         : state.ayamePassed ? "Satsuki, Moheiji, and Ayame" : "Satsuki and Moheiji"
+        forfeit_remaining_cands         : state.ayamePassed ? "Satsuki, Moheiji, and Ayame" : "Satsuki and Moheiji",
+        satsuki_withdraw_lead_clause    : stats.rows.length <= 1
+            ? ("left " + tkEscHtml(winner.full) + " (" + tkEscHtml(winner.affiliation) + ") unopposed for the presidency, winning with " + tkFmtPct(winner.pct) + "% of the vote (" + tkFmtInt(winner.votes) + " votes across " + String(winner.precincts) + " precincts).")
+            : ("left the remaining Runoff contenders to contest the seat, with " + tkEscHtml(winner.full) + " (" + tkEscHtml(winner.affiliation) + ") winning the presidency with " + tkFmtPct(winner.pct) + "% of the vote (" + tkFmtInt(winner.votes) + " votes across " + String(winner.precincts) + " precincts)."),
+        satsuki_withdraw_closing_clause : stats.rows.length <= 1
+            ? ("left " + tkEscHtml(winner.full) + " unopposed for the presidency.")
+            : "left the remaining Runoff candidates to contest the presidency."
     };
 
     const title = tkRenderWikiTemplate("Title", vars) || "2010 Takafuji Academy Student Council Presidential Election";

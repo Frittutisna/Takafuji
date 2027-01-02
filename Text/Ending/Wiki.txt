@@ -58,9 +58,7 @@ Head Treasurer Shinonome Satsuki entered the election as the polling frontrunner
 
 Following an internal leak controversy during the Runoff period,
 Satsuki formally suspended her candidacy during an appearance at the Annex Hall.
-Her withdrawal left the remaining Runoff contenders to contest the seat,
-with {{winner_full}} ({{winner_affiliation}}) winning the presidency with {{win_pct}}%
-of the vote ({{win_votes}} votes across {{win_precincts}} precincts).
+Her withdrawal {{satsuki_withdraw_lead_clause}}
 
 Background/Oosawa/Base:
 The 2010 cycle took place after the collapse of the Oosawa administration,
@@ -341,7 +339,7 @@ Treasury staff weighed how prominently to reference the vendor controversy in cl
 Campaign/Closing/Satsuki/Withdraw:
 The leak controversy concluded Treasury's campaign at the Annex Hall podium,
 where Satsuki accepted full responsibility for the internal dispute and formally withdrew from the ballot.
-Her exit altered late polling projections and left the remaining Runoff candidates to contest the presidency.
+Her exit altered late polling projections and {{satsuki_withdraw_closing_clause}}
 
 Campaign/Closing/Standard:
 During the final 48 hours before voting, all remaining campaigns operated continuous canvassing shifts at the Metro Station, Main Canteen, and academic wings.
