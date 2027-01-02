@@ -1232,13 +1232,62 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
     } else if (isVeryEasy)              unlock("Participation Ribbon");
 }
 
+function resolveSatsukiPersonalKey() {
+    const F     = takafujiState.flags           || {};
+    const yVal  = Number(takafujiState.Yuuki)   || 0;
+    const hVal  = Number(takafujiState.Hazuki)  || 0;
+    const aVal  = Number(takafujiState.Ami)     || 0;
+    let yScore  = 0;
+
+    if      (F["DateRevealed"]) yScore = 6;
+    else if (yVal >= 5)         yScore = Math.min(6, yVal);
+
+    let hScore = 0;
+
+    if      (F["hazukiReconciled"]) hScore = 6;
+    else if (hVal >= 2)             hScore = Math.min(6, hVal + 2);
+
+    let aScore = 0;
+
+    if (!F["AmiDismissed"] && aVal >= 4) aScore = Math.min(6, aVal);
+
+    const candidates    = [{name: "Yuuki", score: yScore}, {name: "Hazuki", score: hScore}, {name: "Ami", score: aScore}];
+    let best            = null;
+
+    for (const c of candidates) if (c.score >= 3 && (!best || c.score > best.score)) best = c;
+    if (!best) return "Satsuki/None";
+
+    return "Satsuki/" + best.name;
+}
+
+function buildSatsukiEndingViews(code, overall_results) {
+    const routeHtml = formatSatsukiEndingHtml(code);
+    if (code === "XS") return {routeHtml: routeHtml, wikiHtml: "", relationHtml: ""};
+
+    const vpItem    = (typeof TAKAFUJI_VP_DATA !== "undefined" && Array.isArray(TAKAFUJI_VP_DATA)) ? TAKAFUJI_VP_DATA.find(v => v.key === takafujiState.vp) : null;
+    const vpDisplay = vpItem ? ((vpItem.first_name || "") + " " + (vpItem.last_name || "")).trim() : (takafujiState.vp || "Ami");
+
+    const wikiHtml = (typeof window !== "undefined" && typeof window.takafujiBuildWikiSlide === "function") ? window.takafujiBuildWikiSlide({
+        code            : code,
+        mode            : "satsuki",
+        state           : takafujiState,
+        overall_results : overall_results,
+        state_results   : campaignTrail_temp.final_state_results || [],
+        vpDisplay       : vpDisplay
+    }) : "";
+
+    const relationHtml = (typeof window !== "undefined" && typeof window.takafujiBuildPersonalSlide === "function") ? window.takafujiBuildPersonalSlide(resolveSatsukiPersonalKey()) : "";
+    return {routeHtml: routeHtml, wikiHtml: wikiHtml, relationHtml: relationHtml};
+}
+
 endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.takafujiLastOverallResults = aa;
     if (typeof window !== "undefined" && typeof window.takafujiFinalizeTimeline === "function") window.takafujiFinalizeTimeline(aa);
 
     const code      = resolveSatsukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XS"];
-    const html      = formatSatsukiEndingHtml(code);
+    const views     = buildSatsukiEndingViews(code, aa);
+    const html      = views.routeHtml || "";
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
@@ -1249,6 +1298,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [html];
 
+    if (typeof window !== "undefined" && typeof window.takafujiSetEndingViews === "function") window.takafujiSetEndingViews(views, code);
     return html;
 };
 
@@ -1293,17 +1343,21 @@ if (typeof window !== "undefined") {
     window.takafujiRenderEndingIfNeeded = function (frd) {
         if (!frd || frd.dataset.takafujiEndingDone) return;
 
-        const code = resolveSatsukiEndingCode(campaignTrail_temp.final_overall_results || []);
+        const res   = campaignTrail_temp.final_overall_results || campaignTrail_temp.takafujiLastOverallResults || [];
+        const code  = resolveSatsukiEndingCode(res);
 
         const end = takafujiEndings[code] || takafujiEndings["XS"];
         if (!end) return;
 
         if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
-        unlockSatsukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
+        unlockSatsukiEndingAchievements(code, res);
 
-        if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatSatsukiEndingHtml(code);
-        if (typeof window.takafujiFinalizeTimeline === "function")  window.takafujiFinalizeTimeline(campaignTrail_temp.final_overall_results || []);
-        if (typeof window.takafujiApplyWinnerTheme === "function")  window.takafujiApplyWinnerTheme(campaignTrail_temp.final_overall_results || []);
+        const views = buildSatsukiEndingViews(code, res);
+
+        if (typeof window.takafujiSetEndingViews    === "function") window.takafujiSetEndingViews(views, code);
+        if (frd.textContent.trim().length           <   20)         frd.innerHTML = views.routeHtml || "";
+        if (typeof window.takafujiFinalizeTimeline  === "function") window.takafujiFinalizeTimeline(res);
+        if (typeof window.takafujiApplyWinnerTheme  === "function") window.takafujiApplyWinnerTheme(res);
 
         frd.dataset.takafujiEndingDone = "1";
     };

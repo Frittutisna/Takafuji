@@ -1598,7 +1598,12 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     text-align      : left;
 }
 
-#takafuji_floating_tooltip .tk-tooltip-quote {text-align: justify}
+#takafuji_floating_tooltip .tk-tooltip-quote {
+    text-align  : justify;
+    white-space : pre-line;
+}
+
+#takafuji_floating_tooltip.is-list .tk-tooltip-quote {text-align: left}
 
 #takafuji_floating_tooltip.has-img .tk-tooltip-text {
     flex        : 0 0 auto;
@@ -4428,8 +4433,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             syncTooltipImageHeight(box);
 
             const rect      = target.getBoundingClientRect();
-            const isMobile  = window.innerWidth <= 768;
-            const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 300);
+            const isMobile  = window.innerWidth <= 768 && !box.classList.contains("is-list");
+            const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 200);
             const bh        = box.offsetHeight || 80;
             let top         = rect.bottom + 8;
 
@@ -4461,6 +4466,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             box.textContent     = "";
 
             box.classList.toggle("has-img", Boolean(imgUrl));
+            box.classList.toggle("is-list", Boolean(target.classList.contains("tk-ib-prec") || (text && text.indexOf("\n") !== -1)));
 
             const bodyEl        = document.createElement("div");
             bodyEl.className    = "tk-tooltip-body";

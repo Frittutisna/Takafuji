@@ -1,26 +1,350 @@
-1. Top:
-[Insert fitting prose here]
+Title:
+2010 Takafuji Academy Student Council Presidential Election
 
-2. Background:
-[Insert fitting prose here]
+Lead/Runoff:
+The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held
+across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security.
+All enrolled students were eligible to vote under Takafuji's two-round system,
+in which an open Primary narrowed more than 100 filed candidacies to those clearing the 10% Runoff threshold.
 
-2.1. Oosawa Scandal
-[Insert fitting prose here]
+In the Runoff, {{winner_full}} ({{winner_affiliation}}) defeated {{runner_up_full}} ({{runner_up_affiliation}})
+with {{win_pct}}% of the vote ({{win_votes}} votes to {{runner_up_votes}}), carrying {{win_precincts}} of 19 precincts by a margin of {{margin_votes}} votes.
+Campaign coverage by Asougi, Dokkei256, and KitsuNews centered on the Satsuki's Club Reform Plan,
+proposed changes to FinAid scholarships, campus procurement rules, and the administrative balance within the Big Three.
 
-2.2. [Insert background chapter here]
-[Insert fitting prose here]
+Lead/PrimaryWin:
+The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held
+across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security.
+More than 100 candidates registered for the open Primary,
+which under Election Committee bylaws advances all candidates receiving at least 10% to a second round unless one contender obtains an absolute majority.
 
-2.3. [Insert background chapter here]
-[Insert fitting prose here]
+{{winner_full}} ({{winner_affiliation}}) exceeded the 50% threshold on the first ballot
+with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts), winning the presidency outright.
+It was the first Takafuji Student Council Presidential Election decided in the Primary since 1994.
 
-3. Electoral System
-[Insert fitting prose here]
+Lead/PrimaryAnomaly:
+The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held
+across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security.
+More than 100 candidates appeared on the Primary ballot, with all enrolled students eligible to participate.
 
-4. Campaign
-[Insert fitting prose here]
+No candidate reached the 50% majority threshold on Primary Night,
+while at least one expected Big Three contender failed to clear the 10% Runoff cutoff.
+Because the resulting bracket departed from standard administrative assumptions,
+Election Committee clerks conducted extended verification of all 19 precinct sheets before certifying the next stage.
 
-5. Debates
-[Insert fitting prose here]
+Lead/YuukiPrimaryFail:
+The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held
+across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security.
+Pre-election coverage focused in part on whether Independent candidate Oojima Yuuki of the Culinary Research Club could reach the 10% Primary cutoff,
+a threshold no non-Big Three candidate had cleared since 2003.
 
-6. Aftermath
-[Insert fitting prose here]
+Oojima finished below 10% on Primary Night, ending his candidacy in the first round and leaving the Runoff to the Big Three contenders.
+In the second round, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}%
+of the vote ({{win_votes}} votes across {{win_precincts}} precincts).
+
+Lead/YuukiForfeit:
+The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held
+across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security.
+Independent candidate Oojima Yuuki cleared the 10% Primary threshold to enter the Runoff alongside the Big Three nominees.
+
+Prior to voting day, Oojima's candidacy was formally terminated through disqualification under Election Committee bylaws.
+With the Independent slot vacated, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}%
+of the vote ({{win_votes}} votes across {{win_precincts}} precincts).
+
+Lead/SatsukiWithdraw:
+The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held
+across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security.
+Head Treasurer Shinonome Satsuki entered the election as the polling frontrunner on a platform of deficit reduction and club budget audits.
+
+Following an internal leak controversy during the Runoff period,
+Satsuki formally suspended her candidacy during an appearance at the Annex Hall.
+Her withdrawal left the remaining Runoff contenders to contest the seat,
+with {{winner_full}} ({{winner_affiliation}}) winning the presidency with {{win_pct}}%
+of the vote ({{win_votes}} votes across {{win_precincts}} precincts).
+
+Background/Oosawa/Base:
+The 2010 cycle took place after the collapse of the Oosawa administration,
+which had ended in resignation and resulted in Security head Mouri Yakumo assuming office as caretaker president.
+Although Mouri's term restored routine administrative operations,
+questions regarding departmental oversight and and campus vendor contracts remained active topics in student media.
+
+Dissatisfaction with the Big Three was concentrated outside the administrative wings.
+Representatives from the Arts and Hobbies Wing, the Cultural Annex, and the FinAid Office
+regularly stated that executive authority circulated among departmental insiders with limited input from smaller clubs and scholarship recipients.
+
+Background/Oosawa/Dossier:
+During the Runoff period, leaked Security records referencing Security member Kana and splinter faction Katagiri
+linked parts of the previous administration to off-book accounts and informal patronage arrangements.
+Asougi broadcasts subsequently examined whether elements of the Oosawa-era network remained active during Mouri's caretaker presidency.
+
+Background/Oosawa/Eighty:
+Public debate also concerned 80% Rule in particular; a campus procurement regulation requiring
+student organizations and facilities to source the majority of supplies from approved vendors centered around Takos.
+Critics maintained that the rule kept prices artificially high and insulated established suppliers from competitive bidding,
+whereas defenders argued it guaranteed supply stability and simplified auditing.
+
+Background/Reform/Heading:
+Club Reform Plan and Budget Deficit
+
+Background/Reform/Hardline:
+Prior to the election, the Treasury under Head Treasurer Shinonome Satsuki
+reported a persistent operating deficit in the Student Council budget.
+Satsuki's manifesto centered on the Club Reform Plan, a policy framework that proposed
+auditing all registered student organizations against Q2 activity and output benchmarks and dissolving clubs that fell below the threshold.
+Under the draft plan, reallocated funds would be directed toward competitive athletics and school reserve accounts.
+
+In addition to club audits, Treasury proposed a Grant Conversion measure
+that would convert underperforming FinAid scholarships into interest-bearing loans.
+The platform drew support from fiscal conservatives in Treasury HQ, the Library, and the 3rd-Year Wing,
+while generating opposition in the Arts and Hobbies Wing, the Cultural Annex, and the FinAid Office.
+
+Background/Reform/Moderate:
+Prior to the election, the Treasury under Head Treasurer Shinonome Satsuki
+cited a widening operating deficit as the primary issue facing the incoming Student Council.
+Treasury's initial Club Reform Plan and FinAid Grant Conversion proposals drew criticism
+from small hobby clubs and scholarship recipients who anticipated widespread club closures and student debt.
+
+During the campaign, Satsuki's platform incorporated probation periods,
+merit waivers, and formal appeal procedures into the reform framework.
+These revisions reduced opposition among moderate students in swing precincts
+while drawing criticism from fiscal hardliners within Treasury's traditional base.
+
+Background/Field/Heading:
+Factional Alignment and the Independent Bid
+
+Background/Field/Yuuki/A:
+Because Security did not field an official nominee following Mouri's caretaker term,
+Mouri extended logistical and strategic support to second-year Culinary Research Club member Oojima Yuuki.
+With access to Security briefing binders, borrowed broadcast monitors, printing equipment, and precinct analysis,
+Oojima's ticket operated with organizational capacity unusual for an Independent campaign.
+
+Background/Field/Yuuki/B:
+Second-year Culinary Research Club member Oojima Yuuki entered the race
+after Treasury's preliminary dissolution list included his club.
+Oojima accepted limited tactical assistance from Mouri while campaigning publicly
+as an Independent focused on preserving small clubs and maintaining existing FinAid grant structures.
+
+Background/Field/Yuuki/C:
+After declining an offer of logistical support from President Mouri,
+second-year Culinary Research Club member Oojima Yuuki ran an Independent campaign funded by a measly club budget.
+Operating without departmental resources, the campaign relied on clubroom volunteers,
+manual flyer distribution, and grassroots outreach to compete against Treasury and General Affairs.
+
+Background/Field/Yuuki/D:
+Second-year Culinary Research Club member Oojima Yuuki initially filed to oppose the dissolution of small clubs,
+but his campaign shifted focus after obtaining sensitive Security records.
+The resulting strategy centered on challenging backroom departmental influence alongside Treasury's budget proposals.
+
+Background/Field/Yuuki/E:
+Although Oojima Yuuki entered the race on behalf of the Culinary Research Club,
+his campaign later entered a tactical arrangement with General Affairs candidate Tatsumi Moheiji.
+The agreement provided Oojima with wider campus distribution in exchange for political alignment,
+though it prompted resignations among several original club supporters.
+
+Background/Field/Satsuki/Active:
+General Affairs nominated Tatsumi Moheiji,
+who campaigned under a populist platform emphasizing expanded club grants,
+facility spending, and opposition to Treasury's austerity measures.
+The Runoff field was completed by Independent Oojima Yuuki of the Culinary Research Club,
+whose entry divided anti-Treasury votes between General Affairs and grassroots club coalitions.
+
+Background/Field/Satsuki/YuukiOut:
+General Affairs nominated Tatsumi Moheiji,
+who campaigned on expanded club allocations and facility spending
+in direct opposition to Treasury's deficit-reduction proposals.
+After Independent challenger Oojima Yuuki exited contention before the Runoff,
+the contest narrowed to a two-way race between Treasury's austerity platform and General Affairs' spending coalition.
+
+ElectoralSystem/Base:
+The Student Council President of Takafuji Academy is elected
+by direct popular vote across 19 campus precincts representing all eligible students.
+Precinct sizes vary by academic and residential population,
+with the largest voting blocs located in the 1st-Year Wing (463 students),
+2nd-Year Wing (447), 3rd-Year Wing (438), and Metro Station (436),
+with the smallest in the Asougi Office (146), Women's Dormitory (152), and Men's Dormitory (154).
+
+Under Election Committee bylaws, voting is conducted in two stages.
+Any candidate who obtains more than 50% of the valid vote in the open Primary is elected immediately.
+If no candidate reaches an absolute majority, all candidates receiving at least 10% of the Primary vote advance to a campus-wide Runoff.
+Between 2003 and 2010, no Independent candidate had cleared the 10% cutoff.
+
+ElectoralSystem/Outcome/Runoff:
+In 2010, no candidate secured an absolute majority in the Primary, sending qualifying tickets to a Runoff.
+Precinct results were reported sequentially on election night by the Asougi Campus Desk,
+beginning with the Arts and Hobbies Wing and concluding with the Metro Station.
+
+ElectoralSystem/Outcome/Primary:
+In 2010, the election concluded in the first round after one ticket surpassed 50% on Primary Night,
+canceling the scheduled Runoff stage.
+
+ElectoralSystem/Outcome/Anomaly:
+In 2010, fragmented voting across the Primary ballot prevented any candidate from crossing 50%
+while knocking at least one major departmental contender below 10%, delaying final certification past midnight.
+
+Campaign/Primary/Yuuki/Passed:
+During the pre-Primary period, Oojima Yuuki campaigned with {{vp_name}} as his designated running mate{{vp_swap_note}}.
+Operations were based out of the Culinary Research Club room, where volunteers collected filing signatures,
+distributed flyers between classes, and responded to street interviews conducted by Asougi reporter Hidaka.
+On Primary Day, the campaign concentrated on festival booths and student traffic around the Arts and Hobbies Wing and the FinAid Office.
+
+When Primary tallies closed at 6:00 PM, Oojima exceeded the 10% threshold,
+becoming the first Independent candidate to qualify for the Runoff since 2003.
+Post-Primary analysis from Dokkei256 attributed his qualification primarily
+to strong support among small hobby clubs and scholarship recipients.
+
+Campaign/Primary/Yuuki/RouteA:
+On the Security-backed track, Oojima's Primary position was further affected
+by an Election Committee decision disqualifying Katagiri-splinter candidate Shirakawa Ayame for procedural violations.
+Although Asougi reporters questioned the timing of the ruling,
+the disqualification stood and consolidated a share of Independent votes behind Oojima ahead of the Runoff.
+
+Campaign/Primary/Yuuki/Failed:
+During the pre-Primary period, Oojima Yuuki campaigned alongside {{vp_name}} in an effort to reach the 10% Runoff cutoff.
+Volunteers worked the academic hallways and Primary Day festival booths,
+arguing that an Independent presence in the Runoff was necessary to oppose Treasury's Club Reform Plan.
+
+When returns closed at 6:00 PM, Oojima finished short of 10%.
+His elimination ended the Independent campaign on Primary Night and left the Runoff exclusively to the Big Three contenders.
+
+Campaign/Primary/Yuuki/Outright:
+Primary Day produced an immediate resolution without a second round.
+From the earliest precinct reports onward, one candidate maintained a clear lead across both residential and administrative wings,
+surpassing 50% campus-wide and ending the election on the first ballot.
+
+Campaign/Primary/Satsuki/Base:
+Shinonome Satsuki opened her campaign by publishing Treasury's budget projections
+alongside the Club Reform Plan and FinAid Grant Conversion papers.
+Running with {{vp_name}} as her running mate, Treasury HQ organized pamphlet distribution across the Library,
+Treasury HQ, and the 3rd-Year Wing, focusing on fiscal discipline and administrative continuity.
+On Primary Night, Satsuki led the initial ballot across Treasury's core precincts.
+
+Campaign/Primary/Satsuki/YuukiActive:
+Alongside Satsuki and Tatsumi Moheiji, Independent Oojima Yuuki cleared the 10% cutoff on Primary Night.
+His qualification turned the Runoff into a three-way race and required Treasury
+to address criticism from both General Affairs and small hobby clubs simultaneously.
+
+Campaign/Primary/Satsuki/YuukiOut:
+Following the Primary period, Independent challenger Oojima Yuuki was no longer in contention for the Runoff.
+Both Satsuki and Moheiji adjusted their messaging immediately
+to compete for displaced club voters and undecided students in the 1st-Year and 2nd-Year Wings.
+
+Campaign/Mid/TownHallHigh:
+The Runoff phase featured a televised Town Hall in the Main Hall moderated by campus press representatives.
+Asahara of Dokkei256 questioned candidates on multi-year club budget growth,
+Kirsche of KitsuNews pressed the panel on departmental bureaucracy,
+and Hidaka of Asougi focused on running-mate qualifications and FinAid policy.
+{{player_short}} received favorable post-event assessments for
+maintaining steady delivery and citing specific policy figures during cross-examination.
+
+Campaign/Mid/TownHallMid:
+The Runoff phase featured a televised Town Hall in the Main Hall moderated by campus press representatives.
+Asahara of Dokkei256 questioned candidates on multi-year club budget growth,
+Kirsche of KitsuNews challenged Big Three governance,
+and Hidaka of Asougi questioned running-mate roles and FinAid safeguards.
+Observers characterized the session as evenly matched, with no candidate establishing a decisive polling shift afterward.
+
+Campaign/Mid/TownHallLow:
+The Runoff phase featured a televised Town Hall in the Main Hall moderated by campus press representatives.
+Questions from Asahara of Dokkei256, Kirsche of KitsuNews,
+and Hidaka of Asougi placed {{player_short}} on the defensive on several policy details.
+Excerpts from the broadcast circulated across student message boards,
+prompting staff to issue clarifying statements the following day.
+
+Campaign/Mid/Yuuki/ChisatoLeft:
+Internally, disagreements over campaign strategy led to a split within the Culinary Research Club.
+Sumiyoshi Chisato withdrew from active campaign duties midway through the Runoff,
+leaving remaining volunteers to manage scheduling and canvassing without her.
+
+Campaign/Mid/Yuuki/ChisatoReconciled:
+Midway through the Runoff, internal disagreements briefly led Culinary Research Club president Sumiyoshi Chisato to step away from campaign operations.
+A subsequent reconciliation brought her back to the clubroom before the final week of voting.
+
+Campaign/Mid/Yuuki/NonchanLeft:
+The campaign also lost senior club member Edagawa Nozomi,
+who resigned from campaign work in protest over political compromises made during the race.
+Rival staffers pointed to the departure in flyers questioning the cohesion of Oojima's coalition.
+
+Campaign/Mid/Yuuki/ReijiJoined:
+Field operations expanded when Saga Reiji and Ariake Mieru organized a Supporters' Association on Oojima's behalf.
+The group supplied additional canvassers for the Main Canteen and Dormitory wings during the second half of the Runoff.
+
+Campaign/Mid/Yuuki/MouriBurned:
+Cooperation with the outgoing President's Office ended completely
+prior to election week after Mouri terminated backchannel contact with Oojima's camp.
+Without Security's precinct data, the campaign relied solely on its own volunteers for final-week targeting.
+
+Campaign/Mid/Yuuki/MoheijiHostile:
+During the second half of the Runoff,
+General Affairs shifted from informal banter to direct opposition against Oojima.
+Moheiji's staff distributed counter-flyers across academic corridors
+questioning the CRC's administrative readiness and urging voters to not split the anti-Treasury ticket.
+
+Campaign/Mid/Satsuki/MetroAndFinAid:
+Mid-campaign friction surfaced outside the Metro Station after Treasury aides
+moved to secure prime canvassing positions ahead of rival crews.
+The dispute drew renewed attention from FinAid students already critical of Treasury's Grant Conversion proposal.
+
+Campaign/Mid/Satsuki/HazukiReconciled:
+Away from policy briefings, Satsuki's long-standing estrangement from her half-sister Hazuki
+eased following a late-night phone conversation during the Runoff.
+The private reconciliation reduced background family friction during the final week of campaigning.
+
+Campaign/Mid/Satsuki/HazukiIcy:
+Throughout the Runoff, Satsuki's estrangement from her half-sister Hazuki remained unresolved,
+occasionally resurfacing in informal press commentary regarding the Shinonome family.
+
+Campaign/Mid/Satsuki/ConservativesLow:
+Treasury's policy adjustments on club probation and FinAid waivers drew quiet criticism from fiscal hawks inside the 3rd-Year Wing and Treasury HQ.
+Some traditional supporters questioned whether the concessions diluted the department's deficit-reduction mandate.
+
+Campaign/Closing/Yuuki/EightyCrisis:
+In the final week, the dispute over the 80% Rule intensified after a firework device went off
+inside the Culinary Research Club room and printed flyers targeting Sumiyoshi Chisato's father appeared across campus.
+Asougi coverage of the incident and the underlying Takos vendor contracts dominated campus news heading into Election Day.
+
+Campaign/Closing/Yuuki/MidnightChallenge:
+On election eve, General Affairs submitted a midnight eligibility challenge against Oojima's candidacy to the Election Committee.
+Although the committee rejected the challenge and kept Oojima on the ballot,
+the procedural review occupied both campaigns through the night before polls opened.
+
+Campaign/Closing/Yuuki/RouteE:
+In the closing days of the General Affairs arrangement,
+Moheiji reportedly pressed Oojima to withdraw from the race and deliver an endorsement speech from the Main Hall podium.
+The standoff left the CRC room largely empty and produced a contentious Final Presidential Address before an unruly audience.
+
+Campaign/Closing/Yuuki/Forfeit:
+The closing sequence ended in formal disqualification after Oojima failed to complete the Final Presidential Address protocol under Election Committee bylaws.
+With the Independent slot vacated prior to voting, Satsuki and Moheiji concluded the final broadcast without an Independent opponent.
+
+Campaign/Closing/Satsuki/DateRevealed:
+During the Main Hall cross-examination, Moheiji raised rumors regarding a private outing between Satsuki and Oojima.
+Satsuki addressed the matter directly on stage rather than issuing a denial,
+prompting extensive coverage on Asougi and altering voter perceptions of Treasury's candidate during the final days before polls opened.
+
+Campaign/Closing/Satsuki/AmiDismissed:
+Treasury HQ underwent a late staff reorganization after leaked audio of a backstage argument between Satsuki and Chief Advisor Ami reached Asougi.
+Satsuki dismissed Ami from the campaign, leaving remaining aides to manage final-week scheduling and press responses.
+
+Campaign/Closing/Satsuki/LeakContained:
+Despite heightened press scrutiny during the final week,
+Treasury staff maintained strict control over internal briefings and prevented backstage disputes from leaking to Asougi.
+
+Campaign/Closing/Satsuki/TakosFire:
+Late in the campaign, reports of a fire at the CRC clubroom and an Asougi article
+linking the Takos vendor dispute to Sumiyoshi Chisato's father circulated across campus feeds.
+Treasury staff weighed how prominently to reference the vendor controversy in closing statements.
+
+Campaign/Closing/Satsuki/Withdraw:
+The leak controversy concluded Treasury's campaign at the Annex Hall podium,
+where Satsuki accepted full responsibility for the internal dispute and formally withdrew from the ballot.
+Her exit altered late polling projections and left the remaining Runoff candidates to contest the presidency.
+
+Campaign/Closing/Standard:
+During the final 48 hours before voting, all remaining campaigns operated continuous canvassing shifts at the Metro Station, Main Canteen, and academic wings.
+Dokkei256's final pre-election survey projected a competitive finish, setting up election night returns from the Asougi studio.
+
+Campaign/Precincts/Summary:
+On election night, {{winner_short}} recorded their highest vote share in {{top_precinct}} at {{top_precinct_pct}}%,
+while {{runner_up_short}} posted their strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%.
+The closest margin on campus occurred in {{closest_precinct}},
+where the top two candidates were separated by {{closest_margin}} votes.{{upset_note}}

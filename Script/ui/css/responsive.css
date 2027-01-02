@@ -4,7 +4,7 @@
         margin  : 2px 0 6px 0   !important;
     }
 
-    #takafuji_floating_tooltip, #takafuji_floating_tooltip.has-img {
+    #takafuji_floating_tooltip:not(.is-list), #takafuji_floating_tooltip.has-img:not(.is-list) {
         width           : calc(100vw - 24px) !important;
         max-width       : calc(100vw - 24px) !important;
         left            : 12px !important;
@@ -13,6 +13,13 @@
         border          : 1.5px solid var(--tk-tooltip-border, #4aa3a3) !important;
         border-radius   : 6px !important;
         padding         : 9px 11px !important;
+    }
+
+    #takafuji_floating_tooltip.is-list {
+        width       : auto                  !important;
+        max-width   : calc(100vw - 24px)    !important;
+        right       : auto                  !important;
+        box-sizing  : border-box            !important;
     }
 
     #takafuji_floating_tooltip .tk-tooltip-body {display: block !important}

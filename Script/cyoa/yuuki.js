@@ -2043,13 +2043,66 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     } else if (isVeryEasy) unlock("Participation Ribbon");
 }
 
+function resolveYuukiPersonalKey() {
+    const F = takafujiState.flags || {};
+
+    const heroines = [
+        {key: "Chisato",    val: Number(takafujiState.Chisato)  || 0, eligible: (Number(takafujiState.Chisato)  || 0) > -50 || Boolean(F["chisatoReconciled"])},
+        {key: "Mifuyu",     val: Number(takafujiState.Mifuyu)   || 0, eligible: (Number(takafujiState.Mifuyu)   || 0) > -50},
+        {key: "Satsuki",    val: Number(takafujiState.Satsuki)  || 0, eligible: (Number(takafujiState.Satsuki)  || 0) > -50},
+        {key: "Isara",      val: Number(takafujiState.Isara)    || 0, eligible: (Number(takafujiState.Isara)    || 0) > -50},
+        {key: "Michiru",    val: Number(takafujiState.Michiru)  || 0, eligible: (Number(takafujiState.Michiru)  || 0) > -50}
+    ];
+
+    let bestKey     = null;
+    let bestScore   = -1;
+
+    for (const h of heroines) {
+        if (!h.eligible) continue;
+        const clamped = Math.min(6, h.val);
+
+        if (clamped >= 5 && clamped > bestScore) {
+            bestScore   = clamped;
+            bestKey     = h.key;
+        }
+    }
+
+    if (bestKey) return "Yuuki/" + bestKey;
+
+    const crc = Number(takafujiState.CRC) || 0;
+    if (crc > -50 && crc >= 5) return "Yuuki/Oboro";
+
+    return "Yuuki/None";
+}
+
+function buildYuukiEndingViews(code, overall_results) {
+    const routeHtml = formatYuukiEndingHtml(code, overall_results);
+    if (code === "XY") return {routeHtml: routeHtml, wikiHtml: "", relationHtml: ""};
+
+    const vpItem    = (typeof TAKAFUJI_VP_DATA !== "undefined" && Array.isArray(TAKAFUJI_VP_DATA)) ? TAKAFUJI_VP_DATA.find(v => v.key === takafujiState.vp) : null;
+    const vpDisplay = vpItem ? ((vpItem.first_name || "") + " " + (vpItem.last_name || "")).trim() : (takafujiState.vp || "CRC");
+
+    const wikiHtml = (typeof window !== "undefined" && typeof window.takafujiBuildWikiSlide === "function") ? window.takafujiBuildWikiSlide({
+        code            : code,
+        mode            : "yuuki",
+        state           : takafujiState,
+        overall_results : overall_results,
+        state_results   : campaignTrail_temp.final_state_results || [],
+        vpDisplay       : vpDisplay
+    }) : "";
+
+    const relationHtml = (typeof window !== "undefined" && typeof window.takafujiBuildPersonalSlide === "function") ? window.takafujiBuildPersonalSlide(resolveYuukiPersonalKey()) : "";
+    return {routeHtml: routeHtml, wikiHtml: wikiHtml, relationHtml: relationHtml};
+}
+
 endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.takafujiLastOverallResults = aa;
     if (typeof window !== "undefined" && typeof window.takafujiFinalizeTimeline === "function") window.takafujiFinalizeTimeline(aa);
 
     const code      = resolveYuukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XY"];
-    const html      = formatYuukiEndingHtml(code, aa);
+    const views     = buildYuukiEndingViews(code, aa);
+    const html      = views.routeHtml || "";
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
@@ -2060,6 +2113,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [html];
 
+    if (typeof window !== "undefined" && typeof window.takafujiSetEndingViews === "function") window.takafujiSetEndingViews(views, code);
     return html;
 };
 
@@ -2072,17 +2126,20 @@ if (typeof window !== "undefined") {
     window.takafujiRenderEndingIfNeeded = function (frd) {
     if (!frd || frd.dataset.takafujiEndingDone) return;
 
-    const code  = resolveYuukiEndingCode(campaignTrail_temp.final_overall_results || []);
+    const res   = campaignTrail_temp.final_overall_results || campaignTrail_temp.takafujiLastOverallResults || [];
+    const code  = resolveYuukiEndingCode(res);
     const end   = takafujiEndings[code] || takafujiEndings["XY"];
 
     if (!end)                                                                               return;
     if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
 
-    unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
+    unlockYuukiEndingAchievements(code, res);
+    const views = buildYuukiEndingViews(code, res);
 
-    if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatYuukiEndingHtml   (code, campaignTrail_temp   .final_overall_results || []);
-    if (typeof window.takafujiFinalizeTimeline === "function")  window.takafujiFinalizeTimeline         (campaignTrail_temp         .final_overall_results || []);
-    if (typeof window.takafujiApplyWinnerTheme === "function")  window.takafujiApplyWinnerTheme         (campaignTrail_temp         .final_overall_results || []);
+    if (typeof window.takafujiSetEndingViews    === "function") window.takafujiSetEndingViews(views, code);
+    if (frd.textContent.trim().length           <   20)         frd.innerHTML = views.routeHtml || "";
+    if (typeof window.takafujiFinalizeTimeline  === "function") window.takafujiFinalizeTimeline(res);
+    if (typeof window.takafujiApplyWinnerTheme  === "function") window.takafujiApplyWinnerTheme(res);
 
     frd.dataset.takafujiEndingDone = "1";
 }}

@@ -308,10 +308,14 @@ function patchEndGameScreens(root) {
                 mapBtn.style.display = "none";
                 brkBtn.style.display = "none";
 
-                const tlActive  = typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive();
-                const trActive  = typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive();
-                const activeVal = tlActive ? "timeline" : (trActive ? "transfer" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"))));
-                let sel         = parent.querySelector("#takafuji_end_view_select");
+                const tlActive      = typeof window !== "undefined" && typeof window.takafujiIsTimelineActive   === "function" && window.takafujiIsTimelineActive   ();
+                const trActive      = typeof window !== "undefined" && typeof window.takafujiIsTransferActive   === "function" && window.takafujiIsTransferActive   ();
+                const wikiActive    = typeof window !== "undefined" && typeof window.takafujiIsWikiActive       === "function" && window.takafujiIsWikiActive       ();
+                const relActive     = typeof window !== "undefined" && typeof window.takafujiIsRelationActive   === "function" && window.takafujiIsRelationActive   ();
+                const hasWiki       = typeof window !== "undefined" && typeof window.takafujiHasWikiView        === "function" && window.takafujiHasWikiView        ();
+                const hasRelation   = typeof window !== "undefined" && typeof window.takafujiHasRelationView    === "function" && window.takafujiHasRelationView    ();
+                const activeVal     = tlActive ? "timeline" : (trActive ? "transfer" : (wikiActive ? "wiki" : (relActive ? "relation" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"))))));
+                let sel             = parent.querySelector("#takafuji_end_view_select");
 
                 if (!sel) {
                     sel             = document.createElement("select");
@@ -319,11 +323,13 @@ function patchEndGameScreens(root) {
                     sel.className   = "takafuji-end-view-select";
 
                     [
-                        {val: "results",    label: "Results"},
-                        {val: "map",        label: "Map"},
                         {val: "breakdown",  label: "Breakdown"},
+                        {val: "map",        label: "Map"},
+                        {val: "relation",   label: "Relation"},
+                        {val: "results",    label: "Results"},
                         {val: "timeline",   label: "Timeline"},
-                        {val: "transfer",   label: "Transfer"}
+                        {val: "transfer",   label: "Transfer"},
+                        {val: "wiki",       label: "Wiki"}
                     ].forEach(function (opt) {
                         const o         = document.createElement("option");
                         o.value         = opt.val;
@@ -336,21 +342,34 @@ function patchEndGameScreens(root) {
                         const v = sel.value;
 
                         if (v === "timeline") {
-                            if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
-                            if (typeof window !== "undefined" && typeof window.takafujiShowTimelineView === "function") window.takafujiShowTimelineView(parent);
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTransferView     === "function") window.takafujiHideTransferView     ();
+                            if (typeof window !== "undefined" && typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView ();
+                            if (typeof window !== "undefined" && typeof window.takafujiShowTimelineView     === "function") window.takafujiShowTimelineView     (parent);
 
                             return;
                         }
 
                         if (v === "transfer") {
-                            if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
-                            if (typeof window !== "undefined" && typeof window.takafujiShowTransferView === "function") window.takafujiShowTransferView(parent);
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView     === "function") window.takafujiHideTimelineView     ();
+                            if (typeof window !== "undefined" && typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView ();
+                            if (typeof window !== "undefined" && typeof window.takafujiShowTransferView     === "function") window.takafujiShowTransferView     (parent);
 
                             return;
                         }
 
-                        if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
-                        if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+                        if (v === "wiki") {
+                            if (typeof window !== "undefined" && typeof window.takafujiShowWikiView === "function") window.takafujiShowWikiView(parent);
+                            return;
+                        }
+
+                        if (v === "relation") {
+                            if (typeof window !== "undefined" && typeof window.takafujiShowRelationView === "function") window.takafujiShowRelationView(parent);
+                            return;
+                        }
+
+                        if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView     === "function") window.takafujiHideTimelineView     ();
+                        if (typeof window !== "undefined" && typeof window.takafujiHideTransferView     === "function") window.takafujiHideTransferView     ();
+                        if (typeof window !== "undefined" && typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView ();
 
                         if      (v === "results"    && !resBtn.disabled) resBtn.click();
                         else if (v === "map"        && !mapBtn.disabled) mapBtn.click();
@@ -363,7 +382,12 @@ function patchEndGameScreens(root) {
                     else            parent.insertBefore(sel, parent.firstChild);
                 }
 
-                if (sel.value !== activeVal) sel.value = activeVal;
+                const optWiki   = sel.querySelector('option[value="wiki"]');
+                const optRel    = sel.querySelector('option[value="relation"]');
+
+                if (optWiki)                    optWiki .hidden = !hasWiki;
+                if (optRel)                     optRel  .hidden = !hasRelation;
+                if (sel.value !== activeVal)    sel     .value  = activeVal;
             }
         }
     });
@@ -375,6 +399,10 @@ function patchEndGameScreens(root) {
 
         if (typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive()) {
             if (typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+        }
+
+        if (typeof window !== "undefined" && ((typeof window.takafujiIsWikiActive === "function" && window.takafujiIsWikiActive()) || (typeof window.takafujiIsRelationActive === "function" && window.takafujiIsRelationActive()))) {
+            if (typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView();
         }
     }
 
@@ -390,7 +418,7 @@ function patchEndGameScreens(root) {
         ) if (el.style.display !== "none") el.style.display = "none";
     });
 
-    const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none" && !t.closest("#takafuji_transfer_panel"));
+    const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none" && !t.closest("#takafuji_transfer_panel") && !t.closest(".takafuji-wiki-article"));
     allTables.forEach(function (tbl) {styleResultsTable(tbl, true)});
 
     const sortTab = root.querySelector("#sort_tab");

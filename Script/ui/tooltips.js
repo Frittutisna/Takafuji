@@ -48,8 +48,8 @@ if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
         syncTooltipImageHeight(box);
 
         const rect      = target.getBoundingClientRect();
-        const isMobile  = window.innerWidth <= 768;
-        const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 300);
+        const isMobile  = window.innerWidth <= 768 && !box.classList.contains("is-list");
+        const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 200);
         const bh        = box.offsetHeight || 80;
         let top         = rect.bottom + 8;
 
@@ -88,6 +88,7 @@ if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
         box.textContent     = "";
 
         box.classList.toggle("has-img", Boolean(imgUrl));
+        box.classList.toggle("is-list", Boolean(target.classList.contains("tk-ib-prec") || (text && text.indexOf("\n") !== -1)));
 
         const bodyEl        = document.createElement("div");
         bodyEl.className    = "tk-tooltip-body";
@@ -211,10 +212,10 @@ const termRegex = escapedTerms.length ? new RegExp("\\b(" + escapedTerms.join("|
 
 function decorateTooltips(root) {
     if (!termRegex || !root || typeof document === "undefined" || !document.createTreeWalker) return;
-    const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description h3, #final_results_description p") : [];
+    const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description h3, #final_results_description p, #takafuji_ending_custom_panel .tk-personal-slide h3, #takafuji_ending_custom_panel .tk-personal-slide p") : [];
 
     targets.forEach(function (el) {
-        if (el.dataset && el.dataset.takafujiTipped) return;
+        if ((el.dataset && el.dataset.takafujiTipped) || (el.closest && el.closest(".takafuji-wiki-article"))) return;
 
         const walker    = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
         const textNodes = [];

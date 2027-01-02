@@ -18525,6 +18525,112 @@ const takafujiEndings = {
     }
 };
 
+const TAKAFUJI_PERSONAL_ENDINGS = {
+    "Yuuki/Chisato": {
+        "title": "Half the Bar",
+        "html": "<p>You patiently wait in front of her door. She takes a bit longer than usual to get ready. Not that she needs to, but that the moment demands it.</p><p>You two don't talk much on the way there, her right hand tied to your left, your right hand holding an umbrella. There's no tears: just someone who wishes things could have gone a bit differently. \"Here, Daiki. Come and say hi.\" She splits her chocolate bar in half, lays the first on top of the grave, then splits her half and hands you one. \"They're bittersweet.\"</p>"
+    },
+    "Yuuki/Isara": {
+        "title": "May I Take Your Order?",
+        "html": "<p>Sometimes the people with the most to lose are also the easiest to give. You come by every now and then to her part-time shift at the local fast food joint. She always beams that thousand-watt smile whenever she sees you from the corner of her eyes.</p><p>\"Thanks a lot, Yuuki. I feel a lot safer these days.\" You'll be visiting her house next week. Nii and Chii are little rascals, but they'd love to have you as their family.</p>"
+    },
+    "Yuuki/Michiru": {
+        "title": "Warm Yellow",
+        "html": "<p>You find her sitting on the low walls near the River Lock Gate, sipping a box of strawberry milk. For once, she doesn't keep her distance from you when you sit down next to her. She pulls the worn harmonica from her pocket, smiles, then pockets it back without playing a note.</p><p>\"It's quieter now...\" she says, after a long pause. As the faint rumble of the metro passes by, she stands up and brushes dust from her skirt. She walks beside you all the way to the station, close enough that your sleeves brush every time the wind blows.</p>"
+    },
+    "Yuuki/Mifuyu": {
+        "title": "Zero Balance",
+        "html": "<p>The morning after Election Day, Mifuyu arrives 20 minutes before you do, already busy on her laptop. Around her are more receipts than you can count, lined up neatly in their own colorful binders. \"Oh, sorry, I was so focused on the receipts that I didn't see you coming, Yuuki.\" \"No, it's okay. Can I help?\"</p><p>After a while, every single yen has finally been accounted for. \"Let's close this in 3, 2, 1,\" Mifuyu says, trying suspense as she hits Save. \"I don't think that's really your style, Mifuyu...\" \"You're right.\"</p><p>She closes that laptop, then rests her head on it to take a rest. You lay yours next to her, looking at each other. \"I just hope we can start a new one,\" someone mutters.</p>"
+    },
+    "Yuuki/Satsuki": {
+        "title": "Off the Ledger",
+        "html": "<p>Between her all-too-many hearings and dealings, you still run into her more than you expected. Without Ami hovering over her, she looks a little less like that Ice Queen from the pamphlets, and a lot more like a student who hasn't slept for more than six hours in the last three weeks.</p><p>You buy two cans of Kopiko and hands her one. She studies the label for a second before taking it, then pulls a folded slip of paper from her blazer pocket. \"Your club's Q2 projections are still optimistic, Oojima-kun,\" she says, tapping the rim of the can. \"That said, can you bring the revised sheet to my room by Thursday? And bring those pandan rolls, too.\"</p>"
+    },
+    "Yuuki/Oboro": {
+        "title": "Extra Sticks",
+        "html": "<p>By Friday afternoon, the campaign banners are rolled up in the closet and the whiteboard is back to half-erased snack rankings. Oboro drops two family packs of Yaoi Sticks onto the center table and kicks a folding chair out for you with his foot.</p><p>\"Look at us!\" he says, grinning as he tears the plastic open with his teeth. \"Two weeks ago we were just trying to keep the toaster...\" You try to listen to the rest of that sentence, but he's too busy munching down his anchovy Yaoi Sticks.</p><p>You crack open one yourself, and lean back while he starts pitching an absurdly complex pastry for you to try making. \"Who knows? This could be your next Oojima Roll, buddy!\" Win or lose, the room feels like home again, and neither of you is in any hurry to lock up.</p>"
+    },
+    "Yuuki/None": {
+        "title": "Back to the Menu",
+        "html": "<p>A snack club. No matter how many times you re-tell the story to yourself, it never makes that much sense. Everything you've gone through. Blood, sweat, and tears, for a snack club.</p><p>Nevermind that, though. Next week's menu is already waiting for you. You grab a red marker, then put a giant X on your own campaign flyer with a smile. Then, you jot down your next recipe on the back.</p>"
+    },
+    "Satsuki/Ami": {
+        "title": "Tabbed and Ready",
+        "html": "<p>Monday, October 11th, 2010. 8AM. Ami is already seated at the corner desk with four freshly tabbed binders. She pushes her glasses up the second you walk through the door, then goes straight to the first thing on your agenda without so much as small talk.</p><p>\"Maintenance bids are highlighted in yellow, club charters in blue,\" she says, sliding a red pen across the blotter. \"I blocked off thirty minutes before lunch so you can actually eat this week.\"</p><p>You glance at the neat margins she spent all night formatting and nod once. \"Good work, Ami. Let's start with the first folder.\" For the first time since the Primary, she lets herself smile before turning the page. Just a little bit.</p>"
+    },
+    "Satsuki/Hazuki": {
+        "title": "Warm Thermos",
+        "html": "<p>Tuesday, October 5th, 2010. 11PM. Most of the Women's Dormitory has gone dark. Someone knocks twice on the doorframe and walks in before you can answer. Hazuki sets a dented stainless thermos beside your ledger, unscrews the lid, and pours two paper cups of roasted barley tea.</p><p>\"Still reading in bad light.\" \"Dad asked if you're coming home for dinner on Sunday. Told her I'd drag you myself if you tried to send an email instead.\"</p><p>You pick up the warm cup and stare at the steam for a beat. \"Tell him I'll be there at 7.\" Hazuki grins, leans against the filing cabinet, and stays until both cups are empty.</p>"
+    },
+    "Satsuki/Yuuki": {
+        "title": "Foreign Sweets",
+        "html": "<p>Friday, October 8th, 2010. 8PM. You walk to a park nearby and find Yuuki leaning against a camphor trunk with a crumpled paper bag. Inside are two chocolate-glazed pandan rolls and a pair of Kopiko bottles.</p><p>\"Figured Ami wouldn't approve these for an official meeting,\" he says, holding the bag out with a crooked grin. \"Consider it an off-budget donation.\"</p><p>You take a roll and lean next to him while the wind blows your hair softly. For twenty minutes, neither of you mentions the Club Reform Plan, the deficit, or the next council docket.</p>"
+    },
+    "Satsuki/None": {
+        "title": "Desk Lamp",
+        "html": "<p>Wednesday, October 6th, 2010. 1AM. The receipts keep coming through, even on Election Day, and you never complained a word about it. A couple of misreported line items here, a bunch of Kopiko orders there. You can never go more than two inches from a number of some kind.</p><p>Your phone stays quiet beside the blotter. Outside the window, the last clubs have locked up hours ago. Even the Metro Station stops bustling for the night. You adjust the angle of the desk lamp, then turn to the first line of the next term's budget.</p>"
+    }
+};
+
+const TAKAFUJI_WIKI_ENDING = {
+    "Title": "2010 Takafuji Academy Student Council Presidential Election",
+    "Lead/Runoff": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. All enrolled students were eligible to vote under Takafuji's two-round system, in which an open Primary narrowed more than 100 filed candidacies to those clearing the 10% Runoff threshold.\n\nIn the Runoff, {{winner_full}} ({{winner_affiliation}}) defeated {{runner_up_full}} ({{runner_up_affiliation}}) with {{win_pct}}% of the vote ({{win_votes}} votes to {{runner_up_votes}}), carrying {{win_precincts}} of 19 precincts by a margin of {{margin_votes}} votes. Campaign coverage by Asougi, Dokkei256, and KitsuNews centered on the Satsuki's Club Reform Plan, proposed changes to FinAid scholarships, campus procurement rules, and the administrative balance within the Big Three.",
+    "Lead/PrimaryWin": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. More than 100 candidates registered for the open Primary, which under Election Committee bylaws advances all candidates receiving at least 10% to a second round unless one contender obtains an absolute majority.\n\n{{winner_full}} ({{winner_affiliation}}) exceeded the 50% threshold on the first ballot with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts), winning the presidency outright. It was the first Takafuji Student Council Presidential Election decided in the Primary since 1994.",
+    "Lead/PrimaryAnomaly": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. More than 100 candidates appeared on the Primary ballot, with all enrolled students eligible to participate.\n\nNo candidate reached the 50% majority threshold on Primary Night, while at least one expected Big Three contender failed to clear the 10% Runoff cutoff. Because the resulting bracket departed from standard administrative assumptions, Election Committee clerks conducted extended verification of all 19 precinct sheets before certifying the next stage.",
+    "Lead/YuukiPrimaryFail": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Pre-election coverage focused in part on whether Independent candidate Oojima Yuuki of the Culinary Research Club could reach the 10% Primary cutoff, a threshold no non-Big Three candidate had cleared since 2003.\n\nOojima finished below 10% on Primary Night, ending his candidacy in the first round and leaving the Runoff to the Big Three contenders. In the second round, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts).",
+    "Lead/YuukiForfeit": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Independent candidate Oojima Yuuki cleared the 10% Primary threshold to enter the Runoff alongside the Big Three nominees.\n\nPrior to voting day, Oojima's candidacy was formally terminated through disqualification under Election Committee bylaws. With the Independent slot vacated, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts).",
+    "Lead/SatsukiWithdraw": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Head Treasurer Shinonome Satsuki entered the election as the polling frontrunner on a platform of deficit reduction and club budget audits.\n\nFollowing an internal leak controversy during the Runoff period, Satsuki formally suspended her candidacy during an appearance at the Annex Hall. Her withdrawal left the remaining Runoff contenders to contest the seat, with {{winner_full}} ({{winner_affiliation}}) winning the presidency with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts).",
+    "Background/Oosawa/Base": "The 2010 cycle took place after the collapse of the Oosawa administration, which had ended in resignation and resulted in Security head Mouri Yakumo assuming office as caretaker president. Although Mouri's term restored routine administrative operations, questions regarding departmental oversight and and campus vendor contracts remained active topics in student media.\n\nDissatisfaction with the Big Three was concentrated outside the administrative wings. Representatives from the Arts and Hobbies Wing, the Cultural Annex, and the FinAid Office regularly stated that executive authority circulated among departmental insiders with limited input from smaller clubs and scholarship recipients.",
+    "Background/Oosawa/Dossier": "During the Runoff period, leaked Security records referencing Security member Kana and splinter faction Katagiri linked parts of the previous administration to off-book accounts and informal patronage arrangements. Asougi broadcasts subsequently examined whether elements of the Oosawa-era network remained active during Mouri's caretaker presidency.",
+    "Background/Oosawa/Eighty": "Public debate also concerned 80% Rule in particular; a campus procurement regulation requiring student organizations and facilities to source the majority of supplies from approved vendors centered around Takos. Critics maintained that the rule kept prices artificially high and insulated established suppliers from competitive bidding, whereas defenders argued it guaranteed supply stability and simplified auditing.",
+    "Background/Reform/Heading": "Club Reform Plan and Budget Deficit",
+    "Background/Reform/Hardline": "Prior to the election, the Treasury under Head Treasurer Shinonome Satsuki reported a persistent operating deficit in the Student Council budget. Satsuki's manifesto centered on the Club Reform Plan, a policy framework that proposed auditing all registered student organizations against Q2 activity and output benchmarks and dissolving clubs that fell below the threshold. Under the draft plan, reallocated funds would be directed toward competitive athletics and school reserve accounts.\n\nIn addition to club audits, Treasury proposed a Grant Conversion measure that would convert underperforming FinAid scholarships into interest-bearing loans. The platform drew support from fiscal conservatives in Treasury HQ, the Library, and the 3rd-Year Wing, while generating opposition in the Arts and Hobbies Wing, the Cultural Annex, and the FinAid Office.",
+    "Background/Reform/Moderate": "Prior to the election, the Treasury under Head Treasurer Shinonome Satsuki cited a widening operating deficit as the primary issue facing the incoming Student Council. Treasury's initial Club Reform Plan and FinAid Grant Conversion proposals drew criticism from small hobby clubs and scholarship recipients who anticipated widespread club closures and student debt.\n\nDuring the campaign, Satsuki's platform incorporated probation periods, merit waivers, and formal appeal procedures into the reform framework. These revisions reduced opposition among moderate students in swing precincts while drawing criticism from fiscal hardliners within Treasury's traditional base.",
+    "Background/Field/Heading": "Factional Alignment and the Independent Bid",
+    "Background/Field/Yuuki/A": "Because Security did not field an official nominee following Mouri's caretaker term, Mouri extended logistical and strategic support to second-year Culinary Research Club member Oojima Yuuki. With access to Security briefing binders, borrowed broadcast monitors, printing equipment, and precinct analysis, Oojima's ticket operated with organizational capacity unusual for an Independent campaign.",
+    "Background/Field/Yuuki/B": "Second-year Culinary Research Club member Oojima Yuuki entered the race after Treasury's preliminary dissolution list included his club. Oojima accepted limited tactical assistance from Mouri while campaigning publicly as an Independent focused on preserving small clubs and maintaining existing FinAid grant structures.",
+    "Background/Field/Yuuki/C": "After declining an offer of logistical support from President Mouri, second-year Culinary Research Club member Oojima Yuuki ran an Independent campaign funded by a measly club budget. Operating without departmental resources, the campaign relied on clubroom volunteers, manual flyer distribution, and grassroots outreach to compete against Treasury and General Affairs.",
+    "Background/Field/Yuuki/D": "Second-year Culinary Research Club member Oojima Yuuki initially filed to oppose the dissolution of small clubs, but his campaign shifted focus after obtaining sensitive Security records. The resulting strategy centered on challenging backroom departmental influence alongside Treasury's budget proposals.",
+    "Background/Field/Yuuki/E": "Although Oojima Yuuki entered the race on behalf of the Culinary Research Club, his campaign later entered a tactical arrangement with General Affairs candidate Tatsumi Moheiji. The agreement provided Oojima with wider campus distribution in exchange for political alignment, though it prompted resignations among several original club supporters.",
+    "Background/Field/Satsuki/Active": "General Affairs nominated Tatsumi Moheiji, who campaigned under a populist platform emphasizing expanded club grants, facility spending, and opposition to Treasury's austerity measures. The Runoff field was completed by Independent Oojima Yuuki of the Culinary Research Club, whose entry divided anti-Treasury votes between General Affairs and grassroots club coalitions.",
+    "Background/Field/Satsuki/YuukiOut": "General Affairs nominated Tatsumi Moheiji, who campaigned on expanded club allocations and facility spending in direct opposition to Treasury's deficit-reduction proposals. After Independent challenger Oojima Yuuki exited contention before the Runoff, the contest narrowed to a two-way race between Treasury's austerity platform and General Affairs' spending coalition.",
+    "ElectoralSystem/Base": "The Student Council President of Takafuji Academy is elected by direct popular vote across 19 campus precincts representing all eligible students. Precinct sizes vary by academic and residential population, with the largest voting blocs located in the 1st-Year Wing (463 students), 2nd-Year Wing (447), 3rd-Year Wing (438), and Metro Station (436), with the smallest in the Asougi Office (146), Women's Dormitory (152), and Men's Dormitory (154).\n\nUnder Election Committee bylaws, voting is conducted in two stages. Any candidate who obtains more than 50% of the valid vote in the open Primary is elected immediately. If no candidate reaches an absolute majority, all candidates receiving at least 10% of the Primary vote advance to a campus-wide Runoff. Between 2003 and 2010, no Independent candidate had cleared the 10% cutoff.",
+    "ElectoralSystem/Outcome/Runoff": "In 2010, no candidate secured an absolute majority in the Primary, sending qualifying tickets to a Runoff. Precinct results were reported sequentially on election night by the Asougi Campus Desk, beginning with the Arts and Hobbies Wing and concluding with the Metro Station.",
+    "ElectoralSystem/Outcome/Primary": "In 2010, the election concluded in the first round after one ticket surpassed 50% on Primary Night, canceling the scheduled Runoff stage.",
+    "ElectoralSystem/Outcome/Anomaly": "In 2010, fragmented voting across the Primary ballot prevented any candidate from crossing 50% while knocking at least one major departmental contender below 10%, delaying final certification past midnight.",
+    "Campaign/Primary/Yuuki/Passed": "During the pre-Primary period, Oojima Yuuki campaigned with {{vp_name}} as his designated running mate{{vp_swap_note}}. Operations were based out of the Culinary Research Club room, where volunteers collected filing signatures, distributed flyers between classes, and responded to street interviews conducted by Asougi reporter Hidaka. On Primary Day, the campaign concentrated on festival booths and student traffic around the Arts and Hobbies Wing and the FinAid Office.\n\nWhen Primary tallies closed at 6:00 PM, Oojima exceeded the 10% threshold, becoming the first Independent candidate to qualify for the Runoff since 2003. Post-Primary analysis from Dokkei256 attributed his qualification primarily to strong support among small hobby clubs and scholarship recipients.",
+    "Campaign/Primary/Yuuki/RouteA": "On the Security-backed track, Oojima's Primary position was further affected by an Election Committee decision disqualifying Katagiri-splinter candidate Shirakawa Ayame for procedural violations. Although Asougi reporters questioned the timing of the ruling, the disqualification stood and consolidated a share of Independent votes behind Oojima ahead of the Runoff.",
+    "Campaign/Primary/Yuuki/Failed": "During the pre-Primary period, Oojima Yuuki campaigned alongside {{vp_name}} in an effort to reach the 10% Runoff cutoff. Volunteers worked the academic hallways and Primary Day festival booths, arguing that an Independent presence in the Runoff was necessary to oppose Treasury's Club Reform Plan.\n\nWhen returns closed at 6:00 PM, Oojima finished short of 10%. His elimination ended the Independent campaign on Primary Night and left the Runoff exclusively to the Big Three contenders.",
+    "Campaign/Primary/Yuuki/Outright": "Primary Day produced an immediate resolution without a second round. From the earliest precinct reports onward, one candidate maintained a clear lead across both residential and administrative wings, surpassing 50% campus-wide and ending the election on the first ballot.",
+    "Campaign/Primary/Satsuki/Base": "Shinonome Satsuki opened her campaign by publishing Treasury's budget projections alongside the Club Reform Plan and FinAid Grant Conversion papers. Running with {{vp_name}} as her running mate, Treasury HQ organized pamphlet distribution across the Library, Treasury HQ, and the 3rd-Year Wing, focusing on fiscal discipline and administrative continuity. On Primary Night, Satsuki led the initial ballot across Treasury's core precincts.",
+    "Campaign/Primary/Satsuki/YuukiActive": "Alongside Satsuki and Tatsumi Moheiji, Independent Oojima Yuuki cleared the 10% cutoff on Primary Night. His qualification turned the Runoff into a three-way race and required Treasury to address criticism from both General Affairs and small hobby clubs simultaneously.",
+    "Campaign/Primary/Satsuki/YuukiOut": "Following the Primary period, Independent challenger Oojima Yuuki was no longer in contention for the Runoff. Both Satsuki and Moheiji adjusted their messaging immediately to compete for displaced club voters and undecided students in the 1st-Year and 2nd-Year Wings.",
+    "Campaign/Mid/TownHallHigh": "The Runoff phase featured a televised Town Hall in the Main Hall moderated by campus press representatives. Asahara of Dokkei256 questioned candidates on multi-year club budget growth, Kirsche of KitsuNews pressed the panel on departmental bureaucracy, and Hidaka of Asougi focused on running-mate qualifications and FinAid policy. {{player_short}} received favorable post-event assessments for maintaining steady delivery and citing specific policy figures during cross-examination.",
+    "Campaign/Mid/TownHallMid": "The Runoff phase featured a televised Town Hall in the Main Hall moderated by campus press representatives. Asahara of Dokkei256 questioned candidates on multi-year club budget growth, Kirsche of KitsuNews challenged Big Three governance, and Hidaka of Asougi questioned running-mate roles and FinAid safeguards. Observers characterized the session as evenly matched, with no candidate establishing a decisive polling shift afterward.",
+    "Campaign/Mid/TownHallLow": "The Runoff phase featured a televised Town Hall in the Main Hall moderated by campus press representatives. Questions from Asahara of Dokkei256, Kirsche of KitsuNews, and Hidaka of Asougi placed {{player_short}} on the defensive on several policy details. Excerpts from the broadcast circulated across student message boards, prompting staff to issue clarifying statements the following day.",
+    "Campaign/Mid/Yuuki/ChisatoLeft": "Internally, disagreements over campaign strategy led to a split within the Culinary Research Club. Sumiyoshi Chisato withdrew from active campaign duties midway through the Runoff, leaving remaining volunteers to manage scheduling and canvassing without her.",
+    "Campaign/Mid/Yuuki/ChisatoReconciled": "Midway through the Runoff, internal disagreements briefly led Culinary Research Club president Sumiyoshi Chisato to step away from campaign operations. A subsequent reconciliation brought her back to the clubroom before the final week of voting.",
+    "Campaign/Mid/Yuuki/NonchanLeft": "The campaign also lost senior club member Edagawa Nozomi, who resigned from campaign work in protest over political compromises made during the race. Rival staffers pointed to the departure in flyers questioning the cohesion of Oojima's coalition.",
+    "Campaign/Mid/Yuuki/ReijiJoined": "Field operations expanded when Saga Reiji and Ariake Mieru organized a Supporters' Association on Oojima's behalf. The group supplied additional canvassers for the Main Canteen and Dormitory wings during the second half of the Runoff.",
+    "Campaign/Mid/Yuuki/MouriBurned": "Cooperation with the outgoing President's Office ended completely prior to election week after Mouri terminated backchannel contact with Oojima's camp. Without Security's precinct data, the campaign relied solely on its own volunteers for final-week targeting.",
+    "Campaign/Mid/Yuuki/MoheijiHostile": "During the second half of the Runoff, General Affairs shifted from informal banter to direct opposition against Oojima. Moheiji's staff distributed counter-flyers across academic corridors questioning the CRC's administrative readiness and urging voters to not split the anti-Treasury ticket.",
+    "Campaign/Mid/Satsuki/MetroAndFinAid": "Mid-campaign friction surfaced outside the Metro Station after Treasury aides moved to secure prime canvassing positions ahead of rival crews. The dispute drew renewed attention from FinAid students already critical of Treasury's Grant Conversion proposal.",
+    "Campaign/Mid/Satsuki/HazukiReconciled": "Away from policy briefings, Satsuki's long-standing estrangement from her half-sister Hazuki eased following a late-night phone conversation during the Runoff. The private reconciliation reduced background family friction during the final week of campaigning.",
+    "Campaign/Mid/Satsuki/HazukiIcy": "Throughout the Runoff, Satsuki's estrangement from her half-sister Hazuki remained unresolved, occasionally resurfacing in informal press commentary regarding the Shinonome family.",
+    "Campaign/Mid/Satsuki/ConservativesLow": "Treasury's policy adjustments on club probation and FinAid waivers drew quiet criticism from fiscal hawks inside the 3rd-Year Wing and Treasury HQ. Some traditional supporters questioned whether the concessions diluted the department's deficit-reduction mandate.",
+    "Campaign/Closing/Yuuki/EightyCrisis": "In the final week, the dispute over the 80% Rule intensified after a firework device went off inside the Culinary Research Club room and printed flyers targeting Sumiyoshi Chisato's father appeared across campus. Asougi coverage of the incident and the underlying Takos vendor contracts dominated campus news heading into Election Day.",
+    "Campaign/Closing/Yuuki/MidnightChallenge": "On election eve, General Affairs submitted a midnight eligibility challenge against Oojima's candidacy to the Election Committee. Although the committee rejected the challenge and kept Oojima on the ballot, the procedural review occupied both campaigns through the night before polls opened.",
+    "Campaign/Closing/Yuuki/RouteE": "In the closing days of the General Affairs arrangement, Moheiji reportedly pressed Oojima to withdraw from the race and deliver an endorsement speech from the Main Hall podium. The standoff left the CRC room largely empty and produced a contentious Final Presidential Address before an unruly audience.",
+    "Campaign/Closing/Yuuki/Forfeit": "The closing sequence ended in formal disqualification after Oojima failed to complete the Final Presidential Address protocol under Election Committee bylaws. With the Independent slot vacated prior to voting, Satsuki and Moheiji concluded the final broadcast without an Independent opponent.",
+    "Campaign/Closing/Satsuki/DateRevealed": "During the Main Hall cross-examination, Moheiji raised rumors regarding a private outing between Satsuki and Oojima. Satsuki addressed the matter directly on stage rather than issuing a denial, prompting extensive coverage on Asougi and altering voter perceptions of Treasury's candidate during the final days before polls opened.",
+    "Campaign/Closing/Satsuki/AmiDismissed": "Treasury HQ underwent a late staff reorganization after leaked audio of a backstage argument between Satsuki and Chief Advisor Ami reached Asougi. Satsuki dismissed Ami from the campaign, leaving remaining aides to manage final-week scheduling and press responses.",
+    "Campaign/Closing/Satsuki/LeakContained": "Despite heightened press scrutiny during the final week, Treasury staff maintained strict control over internal briefings and prevented backstage disputes from leaking to Asougi.",
+    "Campaign/Closing/Satsuki/TakosFire": "Late in the campaign, reports of a fire at the CRC clubroom and an Asougi article linking the Takos vendor dispute to Chisato's family circulated across campus feeds. Treasury staff weighed how prominently to reference the vendor controversy in closing statements.",
+    "Campaign/Closing/Satsuki/Withdraw": "The leak controversy concluded Treasury's campaign at the Annex Hall podium, where Satsuki accepted full responsibility for the internal dispute and formally withdrew from the ballot. Her exit altered late polling projections and left the remaining Runoff candidates to contest the presidency.",
+    "Campaign/Closing/Standard": "During the final 48 hours before voting, all remaining campaigns operated continuous canvassing shifts at the Metro Station, Main Canteen, and academic wings. Dokkei256's final pre-election survey projected a competitive finish, setting up election night returns from the Asougi studio.",
+    "Campaign/Precincts/Summary": "On election night, {{winner_short}} recorded their highest vote share in {{top_precinct}} at {{top_precinct_pct}}%, while {{runner_up_short}} posted their strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%. The closest margin on campus occurred in {{closest_precinct}}, where the top two candidates were separated by {{closest_margin}} votes.{{upset_note}}"
+};
+
 const TAKAFUJI_MODE = "yuuki";
 
 var TAKAFUJI_QUOTES = {
@@ -23236,6 +23342,341 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 #game_window .takafuji-state-controls select, .takafuji-state-controls select {margin: 0 !important}
 
+.takafuji-slide-frame {animation: tkSlideFadeIn 0.25s ease-out both}
+
+@keyframes tkSlideFadeIn {
+    from    {opacity: 0; transform: translateY(3px)}
+    to      {opacity: 1; transform: translateY(0)}
+}
+
+#takafuji_ending_custom_panel {
+    height      : auto !important;
+    padding     : 6px 20px 2px !important;
+    box-sizing  : border-box !important;
+    color       : #ffffff !important;
+    font-size   : 14.5px !important;
+    line-height : 1.56 !important;
+}
+
+#takafuji_ending_custom_panel .mytooltip {
+    color               : inherit       !important;
+    border-bottom-color : currentColor  !important;
+}
+
+.takafuji-wiki-article {
+    background          : var(--tk-window-solid, transparent) !important;
+    color               : #ffffff !important;
+    border              : 1.5px solid rgba(255, 255, 255, 0.26) !important;
+    border-radius       : 6px !important;
+    padding             : 14px 18px 14px !important;
+    margin              : 4px 0 8px !important;
+    max-height          : 440px !important;
+    overflow-y          : auto !important;
+    overflow-x          : hidden !important;
+    text-align          : left !important;
+    text-shadow         : none !important;
+    font-family         : inherit !important;
+    font-size           : 13.8px !important;
+    line-height         : 1.56 !important;
+    box-sizing          : border-box !important;
+    scrollbar-width     : none !important;
+    -ms-overflow-style  : none !important;
+}
+
+.takafuji-wiki-article::-webkit-scrollbar {
+    display : none  !important;
+    width   : 0     !important;
+    height  : 0     !important;
+}
+
+.takafuji-wiki-article * {
+    font-family : inherit   !important;
+    text-shadow : none      !important;
+    box-sizing  : border-box;
+}
+
+.tk-wiki-header {
+    border-bottom   : 1.5px solid rgba(255, 255, 255, 0.28) !important;
+    padding-bottom  : 6px !important;
+    margin-bottom   : 12px !important;
+}
+
+.takafuji-wiki-article .tk-wiki-title {
+    color       : #ffffff !important;
+    font-size   : 1.38em !important;
+    font-weight : 700 !important;
+    text-align  : left !important;
+    margin      : 0 !important;
+    line-height : 1.24 !important;
+}
+
+.tk-wiki-body::after {
+    content : "";
+    display : table;
+    clear   : both;
+}
+
+.takafuji-wiki-article p {
+    color       : #ffffff !important;
+    margin      : 0 0 10px 0 !important;
+    text-align  : justify !important;
+}
+
+.tk-wiki-h2 {
+    color           : #ffffff !important;
+    font-size       : 1.15em !important;
+    font-weight     : 700 !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.28) !important;
+    margin          : 15px 0 7px 0 !important;
+    padding-bottom  : 3px !important;
+    text-align      : left !important;
+}
+
+.tk-wiki-h3 {
+    color       : #ffffff !important;
+    font-size   : 1.0em !important;
+    font-weight : 700 !important;
+    margin      : 11px 0 5px 0 !important;
+    text-align  : left !important;
+}
+
+.tk-wiki-toc {
+    display         : inline-block;
+    background      : rgba(0, 0, 0, 0.18) !important;
+    border          : 1px solid rgba(255, 255, 255, 0.25) !important;
+    border-radius   : 4px !important;
+    padding         : 8px 14px 8px 12px !important;
+    margin          : 4px 0 10px !important;
+    font-size       : 12.5px !important;
+    line-height     : 1.45 !important;
+    color           : #ffffff !important;
+}
+
+.tk-wiki-toc-title {
+    font-weight     : 700 !important;
+    color           : #ffffff !important;
+    text-align      : center !important;
+    margin-bottom   : 4px !important;
+}
+
+.tk-wiki-toc ol {
+    margin  : 0 !important;
+    padding : 0 0 0 18px !important;
+    color   : rgba(255, 255, 255, 0.92) !important;
+}
+
+.tk-wiki-toc ol ol {padding-left: 16px !important}
+
+.tk-wiki-toc-link {
+    color           : #ffffff !important;
+    text-decoration : none !important;
+    cursor          : pointer !important;
+}
+
+.tk-wiki-toc-link:hover {text-decoration : underline !important}
+
+.tk-wiki-infobox {
+    float           : right;
+    width           : 344px;
+    max-width       : 48%;
+    margin          : 0 0 12px 16px;
+    background      : rgba(0, 0, 0, 0.20) !important;
+    border          : 1.5px solid rgba(255, 255, 255, 0.28) !important;
+    border-radius   : 5px !important;
+    overflow        : hidden !important;
+    font-size       : 12px !important;
+    line-height     : 1.32 !important;
+    color           : #ffffff !important;
+}
+
+.tk-ib-title {
+    background      : rgba(0, 0, 0, 0.28) !important;
+    color           : #ffffff !important;
+    font-weight     : 700 !important;
+    font-size       : 12.8px !important;
+    text-align      : center !important;
+    padding         : 7px 8px !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.22) !important;
+}
+
+.tk-ib-table {
+    width           : 100%      !important;
+    border-collapse : collapse  !important;
+    margin          : 0         !important;
+    table-layout    : fixed     !important;
+}
+
+.tk-ib-table th, .tk-ib-table td {
+    border          : none !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.14) !important;
+    padding         : 4px 5px !important;
+    vertical-align  : middle !important;
+    text-align      : center !important;
+    color           : #ffffff !important;
+    word-wrap       : break-word !important;
+}
+
+.tk-ib-table th.tk-ib-label {
+    width           : 78px !important;
+    text-align      : left !important;
+    font-weight     : 700 !important;
+    color           : rgba(255, 255, 255, 0.92) !important;
+    background      : rgba(0, 0, 0, 0.14) !important;
+    padding-left    : 7px !important;
+    font-size       : 11px !important;
+}
+
+.tk-ib-portrait-cell {padding: 6px 4px 4px !important}
+
+.tk-ib-portrait-wrap {
+    display         : inline-block;
+    border-radius   : 3px;
+    overflow        : hidden;
+    background      : rgba(255, 255, 255, 0.92);
+    line-height     : 0;
+}
+
+.tk-ib-portrait {
+    display                     : block         !important;
+    width                       : 75px          !important;
+    height                      : 75px          !important;
+    object-fit                  : contain       !important;
+    object-position             : center        !important;
+    image-rendering             : auto          !important;
+    -webkit-backface-visibility : hidden        !important;
+    backface-visibility         : hidden        !important;
+    transform                   : translateZ(0) !important;
+}
+
+.tk-ib-cand-name {
+    font-weight : 700 !important;
+    color       : #ffffff !important;
+    font-size   : 11.5px !important;
+}
+
+.tk-ib-prec {
+    font-weight : 700   !important;
+    cursor      : help  !important;
+}
+
+#takafuji_floating_tooltip          .tk-tooltip-quote {white-space  : pre-line  !important}
+#takafuji_floating_tooltip.is-list  .tk-tooltip-quote {text-align   : left      !important}
+
+.tk-ib-pres-row {
+    display                 : grid;
+    grid-template-columns   : 1fr 1fr;
+    border-top              : 1px solid rgba(255, 255, 255, 0.22);
+    background              : rgba(0, 0, 0, 0.28);
+}
+
+.tk-ib-pres-col {
+    padding     : 6px 7px;
+    text-align  : center;
+}
+
+.tk-ib-pres-col + .tk-ib-pres-col {border-left: 1px solid rgba(255, 255, 255, 0.22)}
+
+.tk-ib-pres-k {
+    font-size   : 10.5px;
+    font-weight : 700;
+    color       : rgba(255, 255, 255, 0.82);
+}
+
+.tk-ib-pres-v {
+    font-size   : 11.8px;
+    font-weight : 700;
+    color       : #ffffff;
+    margin-top  : 2px;
+}
+
+.tk-ib-pres-f {
+    font-size   : 10.5px;
+    color       : rgba(255, 255, 255, 0.85);
+}
+
+.tk-personal-slide {padding: 2px 4px 6px}
+
+.tk-personal-title {
+    color       : #ffffff !important;
+    font-size   : 1.45em !important;
+    font-weight : 700 !important;
+    line-height : 1.2 !important;
+    text-align  : center !important;
+    margin      : 0 0 14px 0 !important;
+    padding     : 0 !important;
+    text-shadow : none !important;
+}
+
+.tk-personal-body {
+    display     : flex;
+    align-items : flex-start;
+    gap         : 16px;
+}
+
+.tk-personal-photo {
+    flex    : 0 0 auto;
+    width   : 150px;
+}
+
+.tk-personal-portrait {
+    display         : block !important;
+    width           : 100% !important;
+    height          : auto !important;
+    object-fit      : contain !important;
+    object-position : center !important;
+    border          : 2px solid rgba(255, 255, 255, 0.65) !important;
+    border-radius   : 5px !important;
+    background      : rgba(255, 255, 255, 0.10) !important;
+    box-sizing      : border-box !important;
+}
+
+.tk-personal-prose {
+    flex        : 1 1 auto;
+    min-width   : 0;
+    text-align  : justify;
+    color       : #ffffff !important;
+}
+
+.tk-personal-prose p {
+    color       : #ffffff !important;
+    margin      : 0 0 10px 0 !important;
+    text-align  : justify !important;
+}
+
+.tk-personal-prose p:last-child {margin-bottom: 8px !important}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_ending_custom_panel {padding: 6px 12px 2px !important}
+
+    .takafuji-wiki-article {
+        padding     : 12px 12px 10px    !important;
+        max-height  : 380px             !important;
+    }
+
+    .tk-wiki-infobox {
+        float       : none          !important;
+        width       : 100%          !important;
+        max-width   : 100%          !important;
+        margin      : 0 0 12px 0    !important;
+    }
+
+    .tk-wiki-toc {
+        display : block !important;
+        width   : 100%  !important;
+    }
+
+    .tk-personal-body {
+        flex-direction  : column    !important;
+        align-items     : center    !important;
+        gap             : 12px      !important;
+    }
+
+    .tk-personal-photo {
+        width       : 160px !important;
+        max-width   : 100%  !important;
+    }
+}
+
 #takafuji_timeline_panel {
     width       : 100%          !important;
     padding     : 10px 18px 6px !important;
@@ -24291,7 +24732,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         margin  : 2px 0 6px 0   !important;
     }
 
-    #takafuji_floating_tooltip, #takafuji_floating_tooltip.has-img {
+    #takafuji_floating_tooltip:not(.is-list), #takafuji_floating_tooltip.has-img:not(.is-list) {
         width           : calc(100vw - 24px) !important;
         max-width       : calc(100vw - 24px) !important;
         left            : 12px !important;
@@ -24300,6 +24741,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
         border          : 1.5px solid var(--tk-tooltip-border, #4aa3a3) !important;
         border-radius   : 6px !important;
         padding         : 9px 11px !important;
+    }
+
+    #takafuji_floating_tooltip.is-list {
+        width       : auto                  !important;
+        max-width   : calc(100vw - 24px)    !important;
+        right       : auto                  !important;
+        box-sizing  : border-box            !important;
     }
 
     #takafuji_floating_tooltip .tk-tooltip-body {display: block !important}
@@ -24580,8 +25028,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             syncTooltipImageHeight(box);
 
             const rect      = target.getBoundingClientRect();
-            const isMobile  = window.innerWidth <= 768;
-            const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 300);
+            const isMobile  = window.innerWidth <= 768 && !box.classList.contains("is-list");
+            const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 200);
             const bh        = box.offsetHeight || 80;
             let top         = rect.bottom + 8;
 
@@ -24620,6 +25068,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             box.textContent     = "";
 
             box.classList.toggle("has-img", Boolean(imgUrl));
+            box.classList.toggle("is-list", Boolean(target.classList.contains("tk-ib-prec") || (text && text.indexOf("\n") !== -1)));
 
             const bodyEl        = document.createElement("div");
             bodyEl.className    = "tk-tooltip-body";
@@ -24743,10 +25192,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function decorateTooltips(root) {
         if (!termRegex || !root || typeof document === "undefined" || !document.createTreeWalker) return;
-        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description h3, #final_results_description p") : [];
+        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description h3, #final_results_description p, #takafuji_ending_custom_panel .tk-personal-slide h3, #takafuji_ending_custom_panel .tk-personal-slide p") : [];
 
         targets.forEach(function (el) {
-            if (el.dataset && el.dataset.takafujiTipped) return;
+            if ((el.dataset && el.dataset.takafujiTipped) || (el.closest && el.closest(".takafuji-wiki-article"))) return;
 
             const walker    = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
             const textNodes = [];
@@ -28577,6 +29026,553 @@ table.takafuji-styled-table .takafuji-table-swatch {
         };
     }
 
+    const takafujiEndingViewsState = {
+        wikiHtml        : "",
+        relationHtml    : "",
+        code            : null,
+        activeView      : null,
+        hiddenNodes     : []
+    };
+
+    const TAKAFUJI_CAND_FALLBACK = {
+        1001: {full: "Oojima Yuuki",        short: "Yuuki",     party: "None",              affiliation: "CRC",         color: "#d4882a", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp"},
+        1002: {full: "Shinonome Satsuki",   short: "Satsuki",   party: "Functional Groups", affiliation: "Treasury",    color: "#326496", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp"},
+        1003: {full: "Tatsumi Moheiji",     short: "Moheiji",   party: "Populist",          affiliation: "GA",          color: "#c83232", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp"},
+        1004: {full: "Shirakawa Ayame",     short: "Ayame",     party: "None",              affiliation: "Katagiri",    color: "#7b4ea3", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png"},
+        1005: {full: "Other Independents",  short: "Others",    party: "None",              affiliation: "Ind.",        color: "#6b7280", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png"}
+    };
+
+    const TAKAFUJI_PERSONAL_META = {
+        "Yuuki/Chisato"             : {name: "Sumiyoshi Chisato",   img: "Chisato.webp"},
+        "Yuuki/Isara"               : {name: "Kiba Isara",          img: "Isara.webp"},
+        "Yuuki/Michiru"             : {name: "Morishita Michiru",   img: "Michiru.webp"},
+        "Yuuki/Mifuyu"              : {name: "Kiba Mifuyu",         img: "Mifuyu.webp"},
+        "Yuuki/Satsuki"             : {name: "Shinonome Satsuki",   img: "Satsuki.webp"},
+        "Yuuki/Oboro"               : {name: "Yumejima Oboro",      img: "Oboro.webp"},
+        "Yuuki/None"                : {name: "After the Campaign",  img: null},
+        "Satsuki/Ami"               : {name: "Tomoshita Ami",       img: "Ami.png"},
+        "Satsuki/Hazuki"            : {name: "Shinonome Hazuki",    img: "Hazuki.webp"},
+        "Satsuki/Yuuki"             : {name: "Oojima Yuuki",        img: "Yuuki.webp"},
+        "Satsuki/None"              : {name: "After the Campaign",  img: null}
+    };
+
+    function tkEscHtml(str) {return String(str == null ? "" : str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function tkFmtInt(n)    {return Math.round(Number(n) || 0).toLocaleString("en-US")}
+    function tkFmtPct(val)  {return (Number(val) || 0).toFixed(2)}
+
+    function tkGetCandMeta(pk) {
+        const num   = Number(pk);
+        const fb    = TAKAFUJI_CAND_FALLBACK[num] || {full: "Candidate " + num, short: "Candidate " + num, party: "None", affiliation: "Independent", color: "#5f9696", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png"};
+        const list  = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.candidate_json)) ? campaignTrail_temp.candidate_json : [];
+
+        const hit = list.find(function (c) {return c && Number(c.pk) === num && c.fields});
+        if (!hit) return fb;
+
+        const full = ((hit.fields.first_name || "") + " " + (hit.fields.last_name || "")).trim() || fb.full;
+
+        return {
+            full        : full,
+            short       : (hit.fields.last_name || "").trim() || fb.short,
+            party       : fb.party,
+            affiliation : fb.affiliation,
+            color       : hit.fields.color_hex  || fb.color,
+            img         : hit.fields.image_url  || fb.img
+        };
+    }
+
+    function tkComputeWikiStats(overall_results, state_results) {
+        const res       = (Array.isArray(overall_results)   && overall_results.length)  ? overall_results : ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.final_overall_results))   ? campaignTrail_temp.final_overall_results  : []);
+        const stRes     = (Array.isArray(state_results)     && state_results.length)    ? state_results :   ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.final_state_results))     ? campaignTrail_temp.final_state_results    : []);
+        const statesMap = {};
+
+        ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.states_json)) ? campaignTrail_temp.states_json : []).forEach(function (s) {
+            if (s && s.fields) statesMap[Number(s.pk)] = s.fields.name || s.fields.abbr || ("Precinct " + s.pk);
+        });
+
+        const sorted        = res.slice().sort(function (a, b) {return (Number(b.popular_votes) || 0) - (Number(a.popular_votes) || 0)});
+        const totalV        = sorted.reduce(function (acc, r) {return acc + (Number(r.popular_votes) || 0)}, 0);
+        const precincts     = {};
+        const precinctNames = {};
+        let winnerPk        = sorted[0] ? Number(sorted[0].candidate) : 1002;
+        let runnerUpPk      = sorted[1] ? Number(sorted[1].candidate) : 1003;
+        let topPrecinct     = {name: "Main Hall", pct: 0};
+        let runnerTopPrec   = {name: "Main Hall", pct: 0};
+        let closestPrecinct = {name: "Main Hall", margin: Infinity};
+        let yuukiWonTr      = false;
+        let satsukiWonAh    = false;
+
+        stRes.forEach(function (st) {
+            if (!st || !Array.isArray(st.result) || !st.result.length) return;
+
+            const stSorted  = st.result.slice().sort(function (a, b) {return (Number(b.votes) || 0) - (Number(a.votes) || 0)});
+            const stTotal   = stSorted.reduce(function (acc, r) {return acc + (Number(r.votes) || 0)}, 0);
+            const top       = stSorted[0];
+            const sec       = stSorted[1];
+
+            if (!top || (Number(top.votes) || 0) <= 0) return;
+
+            const topPk     = Number(top.candidate);
+            const stPk      = Number(st.state);
+            const stName    = statesMap[stPk] || ("Precinct " + stPk);
+
+            precincts[topPk] = (precincts[topPk] || 0) + 1;
+            if (!precinctNames[topPk]) precinctNames[topPk] = [];
+            precinctNames[topPk].push(stName);
+
+            if (stPk === 111 && topPk === 1001) yuukiWonTr      = true;
+            if (stPk === 105 && topPk === 1002) satsukiWonAh    = true;
+
+            if (stTotal > 0) {
+                const winEntry = st.result.find(function (r) {return Number(r.candidate) === winnerPk});
+
+                if (winEntry) {
+                    const pct = ((Number(winEntry.votes) || 0) / stTotal) * 100;
+                    if (pct > topPrecinct.pct) topPrecinct = {name: stName, pct: pct};
+                }
+
+                const runEntry = st.result.find(function (r) {return Number(r.candidate) === runnerUpPk});
+
+                if (runEntry) {
+                    const pct = ((Number(runEntry.votes) || 0) / stTotal) * 100;
+                    if (pct > runnerTopPrec.pct) runnerTopPrec = {name: stName, pct: pct};
+                }
+            }
+
+            if (sec) {
+                const margin = Math.abs((Number(top.votes) || 0) - (Number(sec.votes) || 0));
+                if (margin < closestPrecinct.margin) closestPrecinct = {name: stName, margin: margin};
+            }
+        });
+
+        if (!isFinite(closestPrecinct.margin)) closestPrecinct = {name: "Main Hall", margin: 0};
+
+        const rows = sorted.filter(function (r) {return (Number(r.popular_votes) || 0) > 0}).map(function (r) {
+            const pk    = Number(r.candidate);
+            const meta  = tkGetCandMeta(pk);
+            const votes = Math.round(Number(r.popular_votes) || 0);
+            const pct   = totalV > 0 ? (votes / totalV) * 100 : 0;
+
+            return {
+                pk              : pk,
+                full            : meta.full,
+                short           : meta.short,
+                party           : meta.party,
+                affiliation     : meta.affiliation,
+                color           : meta.color,
+                img             : meta.img,
+                votes           : votes,
+                pct             : pct,
+                precincts       : precincts[pk] || 0,
+                precinctList    : (precinctNames[pk] || []).slice().sort()
+            };
+        });
+
+        return {
+            rows            : rows,
+            totalVotes      : Math.round(totalV),
+            winner          : rows[0] || {pk: 1002, full: "Shinonome Satsuki",  short: "Satsuki", party: "Functional Groups",   affiliation: "Treasury",    color: "#326496", img: TAKAFUJI_CAND_FALLBACK[1002].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
+            runnerUp        : rows[1] || {pk: 1003, full: "Tatsumi Moheiji",    short: "Moheiji", party: "Populist",            affiliation: "GA",          color: "#c83232", img: TAKAFUJI_CAND_FALLBACK[1003].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
+            topPrecinct     : topPrecinct,
+            runnerTopPrec   : runnerTopPrec,
+            closestPrecinct : closestPrecinct,
+            yuukiWonTr      : yuukiWonTr,
+            satsukiWonAh    : satsukiWonAh
+        };
+    }
+
+    function tkRenderWikiTemplate(key, vars) {
+        const bank = (typeof TAKAFUJI_WIKI_ENDING !== "undefined" && TAKAFUJI_WIKI_ENDING) ? TAKAFUJI_WIKI_ENDING : {};
+
+        const raw = bank[key] || "";
+        if (!raw) return "";
+
+        return raw.replace(/\{\{([a-zA-Z0-9_]+)\}\}/g, function (_, name) {return Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : ""});
+    }
+
+    function tkWikiParagraphsHtml(textList) {return textList.filter(Boolean).map(function (block) {
+        return String(block).split(/\n\n+/).map(function (p) {return p.trim()}).filter(Boolean).map(function (p) {return "<p>" + p + "</p>"}).join("");
+    }).join("");}
+
+    function tkBuildWikiSlide(ctx) {
+        const code              = ctx.code          || "XY";
+        const mode              = ctx.mode          || "yuuki";
+        const state             = ctx.state         || {};
+        const flags             = state.flags       || {};
+        const seenQids          = state.seenQids    || {};
+        const stats             = tkComputeWikiStats(ctx.overall_results, ctx.state_results);
+        const winner            = stats.winner;
+        const runnerUp          = stats.runnerUp;
+        const marginV           = Math.max(0, winner.votes - runnerUp.votes);
+        const vpName            = ctx.vpDisplay || (mode === "yuuki" ? "CRC" : "Ami");
+        const vpSwapped         = mode === "yuuki" && (Number(state.vpSwaps) || 0) > 0;
+        const isPrimaryWin      = ["PY", "PS", "PM", "PK"].includes(code);
+        const isPrimaryAnomaly  = code === "PX";
+        const isYuukiPrimFail   = ["PA", "PB", "PC", "PD"].includes(code);
+        const isYuukiForfeit    = ["Z1", "Z2", "Z3", "Z4"].includes(code);
+        const isSatsukiWithdraw = code === "SX";
+        const hadRunoff         = !(isPrimaryWin || isPrimaryAnomaly || isYuukiPrimFail);
+        let upsetNote           = "";
+
+        if      (stats.yuukiWonTr)      upsetNote = " Notably, Oojima carried Treasury HQ.";
+        else if (stats.satsukiWonAh)    upsetNote = " Notably, Shinonome carried the Arts and Hobbies Wing.";
+
+        const vars = {
+            winner_full             : tkEscHtml(winner.full),
+            winner_short            : tkEscHtml(winner.short),
+            winner_affiliation      : tkEscHtml(winner.affiliation),
+            win_pct                 : tkFmtPct(winner.pct),
+            win_votes               : tkFmtInt(winner.votes),
+            win_precincts           : String(winner.precincts),
+            runner_up_full          : tkEscHtml(runnerUp.full),
+            runner_up_short         : tkEscHtml(runnerUp.short),
+            runner_up_affiliation   : tkEscHtml(runnerUp.affiliation),
+            runner_up_votes         : tkFmtInt(runnerUp.votes),
+            margin_votes            : tkFmtInt(marginV),
+            vp_name                 : tkEscHtml(vpName),
+            vp_swap_note            : vpSwapped ? " (following a mid-campaign ticket change)" : "",
+            top_precinct            : tkEscHtml(stats.topPrecinct.name),
+            top_precinct_pct        : tkFmtPct(stats.topPrecinct.pct),
+            runner_up_top_precinct  : tkEscHtml(stats.runnerTopPrec.name),
+            runner_up_top_pct       : tkFmtPct(stats.runnerTopPrec.pct),
+            closest_precinct        : tkEscHtml(stats.closestPrecinct.name),
+            closest_margin          : tkFmtInt(stats.closestPrecinct.margin),
+            upset_note              : upsetNote,
+            player_short            : mode === "yuuki" ? "Oojima" : "Shinonome"
+        };
+
+        const title = tkRenderWikiTemplate("Title", vars) || "2010 Takafuji Academy Student Council Presidential Election";
+        let leadKey = "Lead/Runoff";
+
+        if      (isPrimaryWin)      leadKey = "Lead/PrimaryWin";
+        else if (isPrimaryAnomaly)  leadKey = "Lead/PrimaryAnomaly";
+        else if (isYuukiPrimFail)   leadKey = "Lead/YuukiPrimaryFail";
+        else if (isYuukiForfeit)    leadKey = "Lead/YuukiForfeit";
+        else if (isSatsukiWithdraw) leadKey = "Lead/SatsukiWithdraw";
+
+        const leadHtml      = tkWikiParagraphsHtml([tkRenderWikiTemplate(leadKey, vars)]);
+        const oosawaParts   = [tkRenderWikiTemplate("Background/Oosawa/Base", vars)];
+
+        if (mode === "yuuki" && state.Route === "D")                oosawaParts.push(tkRenderWikiTemplate("Background/Oosawa/Dossier", vars));
+        if (mode === "yuuki" && (Number(state.Eighty) || 0) > 0)    oosawaParts.push(tkRenderWikiTemplate("Background/Oosawa/Eighty", vars));
+
+        const reformModerate    = mode === "satsuki" && ((Number(state.Clubs) || 0) >= 1 || (Number(state.FinAid) || 0) >= 1 || code === "S2" || code === "S3");
+        const reformHeading     = tkRenderWikiTemplate("Background/Reform/Heading", vars) || "Club Reform Plan and Budget Deficit";
+        const reformBody        = tkRenderWikiTemplate(reformModerate ? "Background/Reform/Moderate" : "Background/Reform/Hardline", vars);
+        const fieldHeading      = tkRenderWikiTemplate("Background/Field/Heading", vars) || "Factional Alignment and the Independent Bid";
+        let fieldKey            = "Background/Field/Yuuki/B";
+
+        if (mode === "yuuki") {
+            const r     = ["A", "B", "C", "D", "E"].includes(state.Route) ? state.Route : "B";
+            fieldKey    = "Background/Field/Yuuki/" + r;
+        } else {
+            const yuukiOut  = (Number(state.Yuuki) || 0) <= -50 || Boolean(state.nuked && state.nuked[1001]) || Boolean(flags["yuukiPrimaryOut"]);
+            fieldKey        = yuukiOut ? "Background/Field/Satsuki/YuukiOut" : "Background/Field/Satsuki/Active";
+        }
+
+        const fieldBody         = tkRenderWikiTemplate(fieldKey, vars);
+        const sysOutcomeKey     = isPrimaryWin ? "ElectoralSystem/Outcome/Primary" : (isPrimaryAnomaly ? "ElectoralSystem/Outcome/Anomaly" : "ElectoralSystem/Outcome/Runoff");
+        const sysHtml           = tkWikiParagraphsHtml([tkRenderWikiTemplate("ElectoralSystem/Base", vars), tkRenderWikiTemplate(sysOutcomeKey, vars)]);
+        const campSubchapters   = [];
+        const primParts         = [];
+
+        if (mode === "yuuki") {
+            if      (isPrimaryWin || isPrimaryAnomaly)  primParts.push(tkRenderWikiTemplate("Campaign/Primary/Yuuki/Outright", vars));
+            else if (isYuukiPrimFail)                   primParts.push(tkRenderWikiTemplate("Campaign/Primary/Yuuki/Failed", vars));
+            else {
+                primParts.push(tkRenderWikiTemplate("Campaign/Primary/Yuuki/Passed", vars));
+                if (state.Route === "A" || seenQids["Q19A"]) primParts.push(tkRenderWikiTemplate("Campaign/Primary/Yuuki/RouteA", vars));
+            }
+        } else {
+            primParts.push(tkRenderWikiTemplate("Campaign/Primary/Satsuki/Base", vars));
+            const yuukiOut = (Number(state.Yuuki) || 0) <= -50 || Boolean(state.nuked && state.nuked[1001]) || Boolean(flags["yuukiPrimaryOut"]);
+            primParts.push(tkRenderWikiTemplate(yuukiOut ? "Campaign/Primary/Satsuki/YuukiOut" : "Campaign/Primary/Satsuki/YuukiActive", vars));
+        }
+
+        campSubchapters.push({title: "Primary Race and Qualification", html: tkWikiParagraphsHtml(primParts)});
+
+        if (hadRunoff) {
+            const midParts  = [];
+            const poise     = Number(state.Poise) || 0;
+
+            if      (poise >= 3)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallHigh", vars));
+            else if (poise >= 0)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallMid",  vars));
+            else                    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallLow",  vars));
+
+            if (mode === "yuuki") {
+                const chisatoLeft = (Number(state.Chisato) || 0) <= -50 && !flags["chisatoReconciled"];
+
+                if      (chisatoLeft)                           midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoLeft",        vars));
+                else if (flags["chisatoReconciled"])            midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoReconciled",  vars));
+                if      (flags["nonchanLeft"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/NonchanLeft",        vars));
+                if      (flags["reijiJoined"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ReijiJoined",        vars));
+                if      ((Number(state.Mouri)   || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MouriBurned",        vars));
+                if      ((Number(state.Moheiji) || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MoheijiHostile",     vars));
+            } else {
+                midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/MetroAndFinAid", vars));
+
+                if      (flags["hazukiReconciled"]      || (Number(state.Hazuki) || 0)  >= 2) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiReconciled",   vars));
+                else if ((Number(state.Hazuki)          || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiIcy",          vars));
+                if      ((Number(state.Conservatives)   || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/ConservativesLow",   vars));
+            }
+
+            campSubchapters.push({title: "Town Hall and Mid-Campaign Controversies", html: tkWikiParagraphsHtml(midParts)});
+            const closeParts = [];
+
+            if (mode === "yuuki") {
+                if (seenQids["Q36BCD-Alt"] || (Number(state.Eighty) || 0) > 0)  closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/EightyCrisis",         vars));
+                if (state.Route === "E")                                        closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/RouteE",               vars));
+                else if (seenQids["Q38ABCD"])                                   closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/MidnightChallenge",    vars));
+                if (isYuukiForfeit)                                             closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/Forfeit",              vars));
+                else                                                            closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Standard",                   vars));
+            } else {
+                if      (flags["DateRevealed"])                 closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/DateRevealed",   vars));
+                if      (flags["AmiDismissed"])                 closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/AmiDismissed",   vars));
+                else if (flags["LeakContained"])                closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/LeakContained",  vars));
+                if      (seenQids["Q20"] || seenQids["Q21"])    closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/TakosFire",      vars));
+                if      (isSatsukiWithdraw)                     closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/Withdraw",       vars));
+                else                                            closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Standard",               vars));
+            }
+
+            campSubchapters.push({title: "Final Stretch and Closing Crises", html: tkWikiParagraphsHtml(closeParts)});
+        }
+
+        if (stats.totalVotes > 0) campSubchapters.push({title: "Precinct Returns", html: tkWikiParagraphsHtml([tkRenderWikiTemplate("Campaign/Precincts/Summary", vars)])});
+
+        const campHtml = campSubchapters.map(function (sub, idx) {return '<h5 id="tk-wiki-sec-camp-' + idx + '" class="tk-wiki-h3">' + tkEscHtml(sub.title) + '</h5>' + sub.html}).join("");
+        const boxCands = stats.rows.slice(0, 3);
+
+        while (boxCands.length < 2) {
+            const fallbackPk    = boxCands.length === 0 ? 1002 : 1003;
+            const m             = tkGetCandMeta(fallbackPk);
+
+            boxCands.push({pk: fallbackPk, full: m.full, short: m.short, party: m.party, affiliation: m.affiliation, color: m.color, img: m.img, votes: 0, pct: 0, precincts: 0, precinctList: []});
+        }
+
+        function vpForCand(c) {
+            if (c.pk === 1001 && mode === "yuuki")      return vpName;
+            if (c.pk === 1002 && mode === "satsuki")    return vpName;
+            if (c.pk === 1001)                          return "Sumiyoshi Chisato";
+            if (c.pk === 1002)                          return "Tomoshita Ami";
+            if (c.pk === 1003)                          return "Unknown";
+            if (c.pk === 1004)                          return "Unknown";
+
+            return "Unknown";
+        }
+
+        const portraitCells = boxCands.map(function (c) {return '<td class="tk-ib-portrait-cell">'
+            + '<div class="tk-ib-portrait-wrap" style="border-bottom: 3px solid ' + tkEscHtml(c.color) + ';">'
+            + '<img src="' + tkEscHtml(c.img) + '" alt="' + tkEscHtml(c.full) + '" class="tk-ib-portrait" />'
+            + '</div>'
+            + '</td>';
+        }).join("");
+
+        const nameCells     = boxCands.map(function (c) {return '<td class="tk-ib-cand-name">'  + tkEscHtml(c.full)         + '</td>'})         .join("");
+        const partyCells    = boxCands.map(function (c) {return '<td>'                          + tkEscHtml(c.party)        + '</td>'})         .join("");
+        const affCells      = boxCands.map(function (c) {return '<td>'                          + tkEscHtml(c.affiliation)  + '</td>'})         .join("");
+        const vpCells       = boxCands.map(function (c) {return '<td>'                          + tkEscHtml(vpForCand(c))   + '</td>'})         .join("");
+        const voteCells     = boxCands.map(function (c) {return '<td><b>'                       + tkFmtInt(c.votes)         + '</b></td>'})     .join("");
+        const pctCells      = boxCands.map(function (c) {return '<td><b>'                       + tkFmtPct(c.pct)           + '%</b></td>'})    .join("");
+
+        const precCells  = boxCands.map(function (c) {
+            const listAttr = (c.precinctList && c.precinctList.length) ? c.precinctList.map(tkEscHtml).join("&#10;") : "None";
+            return '<td><span class="mytooltip tk-end-tip tk-ib-prec" data-tip="' + listAttr + '">' + String(c.precincts) + '</span></td>';
+        }).join("");
+
+        const electedText = isPrimaryAnomaly ? "Runoff Pending"             : tkEscHtml(winner.full);
+        const electedSub  = isPrimaryAnomaly ? "Election Committee Review"  : tkEscHtml(winner.affiliation);
+
+        const infoboxHtml = ''
+            + '<aside class="tk-wiki-infobox" aria-label="Election summary">'
+            +   '<div class="tk-ib-title">2010 Takafuji Academy Student Council Presidential Election</div>'
+            +   '<table class="tk-ib-table">'
+            +     '<tbody>'
+            +       '<tr><th class="tk-ib-label">Candidate</th>'    + portraitCells + '</tr>'
+            +       '<tr><th class="tk-ib-label">Nominee</th>'      + nameCells     + '</tr>'
+            +       '<tr><th class="tk-ib-label">Party</th>'        + partyCells    + '</tr>'
+            +       '<tr><th class="tk-ib-label">Affiliation</th>'  + affCells      + '</tr>'
+            +       '<tr><th class="tk-ib-label">Running Mate</th>' + vpCells       + '</tr>'
+            +       '<tr><th class="tk-ib-label">Popular Vote</th>' + voteCells     + '</tr>'
+            +       '<tr><th class="tk-ib-label">Percentage</th>'   + pctCells      + '</tr>'
+            +       '<tr><th class="tk-ib-label">Precincts</th>'    + precCells     + '</tr>'
+            +     '</tbody>'
+            +   '</table>'
+            +   '<div class="tk-ib-pres-row">'
+            +     '<div class="tk-ib-pres-col">'
+            +       '<div class="tk-ib-pres-k">Outgoing President</div>'
+            +       '<div class="tk-ib-pres-v">Mouri Yakumo</div>'
+            +       '<div class="tk-ib-pres-f">Security</div>'
+            +     '</div>'
+            +     '<div class="tk-ib-pres-col">'
+            +       '<div class="tk-ib-pres-k">Elected President</div>'
+            +       '<div class="tk-ib-pres-v">' + electedText  + '</div>'
+            +       '<div class="tk-ib-pres-f">' + electedSub   + '</div>'
+            +     '</div>'
+            +   '</div>'
+            + '</aside>';
+
+        const campTocItems = campSubchapters.map(function (sub, idx) {
+            return '<li><a href="#tk-wiki-sec-camp-' + idx + '" class="tk-wiki-toc-link" data-target="tk-wiki-sec-camp-' + idx + '">' + tkEscHtml(sub.title) + '</a></li>';
+        }).join("");
+
+        const tocHtml = ''
+            + '<div class="tk-wiki-toc">'
+            +   '<div class="tk-wiki-toc-title">Contents</div>'
+            +   '<ol>'
+            +     '<li><a href="#tk-wiki-sec-bg" class="tk-wiki-toc-link" data-target="tk-wiki-sec-bg">Background</a>'
+            +       '<ol>'
+            +         '<li><a href="#tk-wiki-sec-bg-oosawa" class="tk-wiki-toc-link" data-target="tk-wiki-sec-bg-oosawa">Oosawa Scandal</a></li>'
+            +         '<li><a href="#tk-wiki-sec-bg-reform" class="tk-wiki-toc-link" data-target="tk-wiki-sec-bg-reform">'  + tkEscHtml(reformHeading)  + '</a></li>'
+            +         '<li><a href="#tk-wiki-sec-bg-field" class="tk-wiki-toc-link" data-target="tk-wiki-sec-bg-field">'    + tkEscHtml(fieldHeading)   + '</a></li>'
+            +       '</ol>'
+            +     '</li>'
+            +     '<li><a href="#tk-wiki-sec-sys" class="tk-wiki-toc-link" data-target="tk-wiki-sec-sys">Electoral System</a></li>'
+            +     '<li><a href="#tk-wiki-sec-camp" class="tk-wiki-toc-link" data-target="tk-wiki-sec-camp">Campaign</a>'
+            +       '<ol>' + campTocItems + '</ol>'
+            +     '</li>'
+            +   '</ol>'
+            + '</div>';
+
+        return ''
+            + '<article class="takafuji-wiki-article">'
+            +   '<header class="tk-wiki-header">'
+            +     '<h3 class="tk-wiki-title">' + tkEscHtml(title) + '</h3>'
+            +   '</header>'
+            +   '<div class="tk-wiki-body">'
+            +     infoboxHtml
+            +     '<div class="tk-wiki-lead">' + leadHtml + '</div>'
+            +     tocHtml
+            +     '<h4 id="tk-wiki-sec-bg" class="tk-wiki-h2">Background</h4>'
+            +     '<h5 id="tk-wiki-sec-bg-oosawa" class="tk-wiki-h3">Oosawa Scandal</h5>'
+            +     tkWikiParagraphsHtml(oosawaParts)
+            +     '<h5 id="tk-wiki-sec-bg-reform" class="tk-wiki-h3">' + tkEscHtml(reformHeading) + '</h5>'
+            +     tkWikiParagraphsHtml([reformBody])
+            +     '<h5 id="tk-wiki-sec-bg-field" class="tk-wiki-h3">' + tkEscHtml(fieldHeading) + '</h5>'
+            +     tkWikiParagraphsHtml([fieldBody])
+            +     '<h4 id="tk-wiki-sec-sys" class="tk-wiki-h2">Electoral System</h4>'
+            +     sysHtml
+            +     '<h4 id="tk-wiki-sec-camp" class="tk-wiki-h2">Campaign</h4>'
+            +     campHtml
+            +   '</div>'
+            + '</article>';
+    }
+
+    function tkBuildPersonalSlide(personalKey) {
+        const bank  = (typeof TAKAFUJI_PERSONAL_ENDINGS !== "undefined" && TAKAFUJI_PERSONAL_ENDINGS) ? TAKAFUJI_PERSONAL_ENDINGS : {};
+        const entry = bank[personalKey] || bank["Yuuki/None"] || bank["Satsuki/None"] || {title: "Epilogue", html: ""};
+        const meta  = TAKAFUJI_PERSONAL_META[personalKey] || {name: "Personal Epilogue", img: null};
+
+        const imgEl = meta.img
+            ? '<div class="tk-personal-photo"><img class="tk-personal-portrait" src="https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/' + tkEscHtml(meta.img) + '" alt="' + tkEscHtml(meta.name) + '" /></div>'
+            : "";
+
+        return ''
+            + '<section class="tk-personal-slide">'
+            +   '<h3 class="tk-personal-title">' + tkEscHtml(entry.title || meta.name) + '</h3>'
+            +   '<div class="tk-personal-body' + (imgEl ? " has-photo" : "") + '">'
+            +     imgEl
+            +     '<div class="tk-personal-prose">' + (entry.html || "") + '</div>'
+            +   '</div>'
+            + '</section>';
+    }
+
+    function tkSetEndingViews(views, code) {
+        const v = views || {};
+
+        takafujiEndingViewsState.wikiHtml       = v.wikiHtml        || "";
+        takafujiEndingViewsState.relationHtml   = v.relationHtml    || "";
+        takafujiEndingViewsState.code           = code              || null;
+    }
+
+    function tkHideEndingCustomView() {
+        takafujiEndingViewsState.activeView = null;
+
+        const panel = document.getElementById("takafuji_ending_custom_panel");
+        if (panel) panel.remove();
+
+        (takafujiEndingViewsState.hiddenNodes || []).forEach(function (item) {if (item && item.el && item.el.isConnected) item.el.style.display = item.prevDisplay || ""});
+        takafujiEndingViewsState.hiddenNodes = [];
+    }
+
+    function tkShowEndingCustomView(viewKey, navParent) {
+        const gw = document.getElementById("game_window");
+        if (!gw || !navParent) return;
+
+        if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+        if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+
+        const html = viewKey === "wiki" ? takafujiEndingViewsState.wikiHtml : takafujiEndingViewsState.relationHtml;
+
+        if (!html) {
+            tkHideEndingCustomView();
+            return;
+        }
+
+        const wasActive                     = Boolean(takafujiEndingViewsState.activeView);
+        takafujiEndingViewsState.activeView = viewKey;
+        const navAnchor                     = navParent.parentElement === gw ? navParent : (navParent.closest("#game_window > *") || navParent);
+
+        if (!wasActive) {
+            takafujiEndingViewsState.hiddenNodes = [];
+
+            Array.from(gw.children).forEach(function (ch) {
+                if (ch === navAnchor || ch.id === "takafuji_ending_custom_panel" || ch.classList.contains("game_header"))   return;
+                if (ch.style.display === "none")                                                                            return;
+
+                takafujiEndingViewsState.hiddenNodes.push({el: ch, prevDisplay: ch.style.display});
+                ch.style.display = "none";
+            });
+        }
+
+        let panel = document.getElementById("takafuji_ending_custom_panel");
+
+        if (!panel) {
+            panel       = document.createElement("div");
+            panel.id    = "takafuji_ending_custom_panel";
+
+            gw.insertBefore(panel, navAnchor);
+        }
+
+        panel.className     = "takafuji-ending-custom-panel is-" + viewKey;
+        panel.style.display = "";
+        panel.innerHTML     = '<div class="takafuji-slide-frame">' + html + '</div>';
+
+        if (viewKey === "relation" && typeof decorateTooltips === "function") decorateTooltips(panel);
+
+        if (viewKey === "wiki") {
+            const article = panel.querySelector(".takafuji-wiki-article");
+
+            if (article) article.querySelectorAll(".tk-wiki-toc-link").forEach(function (link) {link.addEventListener("click", function (ev) {
+                ev.preventDefault();
+                const id = link.getAttribute("data-target");
+
+                const target = id ? article.querySelector("#" + id) : null;
+                if (!target) return;
+
+                const top = target.getBoundingClientRect().top - article.getBoundingClientRect().top + article.scrollTop - 10;
+                article.scrollTo({top: Math.max(0, top), behavior: "smooth"});
+            })});
+        }
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiBuildWikiSlide       = tkBuildWikiSlide;
+        window.takafujiBuildPersonalSlide   = tkBuildPersonalSlide;
+        window.takafujiSetEndingViews       = tkSetEndingViews;
+        window.takafujiHasWikiView          = function ()           {return Boolean(takafujiEndingViewsState.wikiHtml)};
+        window.takafujiHasRelationView      = function ()           {return Boolean(takafujiEndingViewsState.relationHtml)};
+        window.takafujiShowWikiView         = function (navParent)  {tkShowEndingCustomView("wiki",     navParent)};
+        window.takafujiShowRelationView     = function (navParent)  {tkShowEndingCustomView("relation", navParent)};
+        window.takafujiHideEndingCustomView = tkHideEndingCustomView;
+        window.takafujiIsWikiActive         = function ()           {return takafujiEndingViewsState.activeView === "wiki"};
+        window.takafujiIsRelationActive     = function ()           {return takafujiEndingViewsState.activeView === "relation"};
+    }
+
     function hideStateSummaryEvPv(root) {
         if (!root || !root.querySelectorAll)                                                                return;
         if (isElectionCoverageActive())                                                                     closeTweetWindow();
@@ -28887,10 +29883,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     mapBtn.style.display = "none";
                     brkBtn.style.display = "none";
 
-                    const tlActive  = typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive();
-                    const trActive  = typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive();
-                    const activeVal = tlActive ? "timeline" : (trActive ? "transfer" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"))));
-                    let sel         = parent.querySelector("#takafuji_end_view_select");
+                    const tlActive      = typeof window !== "undefined" && typeof window.takafujiIsTimelineActive   === "function" && window.takafujiIsTimelineActive   ();
+                    const trActive      = typeof window !== "undefined" && typeof window.takafujiIsTransferActive   === "function" && window.takafujiIsTransferActive   ();
+                    const wikiActive    = typeof window !== "undefined" && typeof window.takafujiIsWikiActive       === "function" && window.takafujiIsWikiActive       ();
+                    const relActive     = typeof window !== "undefined" && typeof window.takafujiIsRelationActive   === "function" && window.takafujiIsRelationActive   ();
+                    const hasWiki       = typeof window !== "undefined" && typeof window.takafujiHasWikiView        === "function" && window.takafujiHasWikiView        ();
+                    const hasRelation   = typeof window !== "undefined" && typeof window.takafujiHasRelationView    === "function" && window.takafujiHasRelationView    ();
+                    const activeVal     = tlActive ? "timeline" : (trActive ? "transfer" : (wikiActive ? "wiki" : (relActive ? "relation" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"))))));
+                    let sel             = parent.querySelector("#takafuji_end_view_select");
 
                     if (!sel) {
                         sel             = document.createElement("select");
@@ -28898,11 +29898,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         sel.className   = "takafuji-end-view-select";
 
                         [
-                            {val: "results",    label: "Results"},
-                            {val: "map",        label: "Map"},
                             {val: "breakdown",  label: "Breakdown"},
+                            {val: "map",        label: "Map"},
+                            {val: "relation",   label: "Relation"},
+                            {val: "results",    label: "Results"},
                             {val: "timeline",   label: "Timeline"},
-                            {val: "transfer",   label: "Transfer"}
+                            {val: "transfer",   label: "Transfer"},
+                            {val: "wiki",       label: "Wiki"}
                         ].forEach(function (opt) {
                             const o         = document.createElement("option");
                             o.value         = opt.val;
@@ -28915,21 +29917,34 @@ table.takafuji-styled-table .takafuji-table-swatch {
                             const v = sel.value;
 
                             if (v === "timeline") {
-                                if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
-                                if (typeof window !== "undefined" && typeof window.takafujiShowTimelineView === "function") window.takafujiShowTimelineView(parent);
+                                if (typeof window !== "undefined" && typeof window.takafujiHideTransferView     === "function") window.takafujiHideTransferView     ();
+                                if (typeof window !== "undefined" && typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView ();
+                                if (typeof window !== "undefined" && typeof window.takafujiShowTimelineView     === "function") window.takafujiShowTimelineView     (parent);
 
                                 return;
                             }
 
                             if (v === "transfer") {
-                                if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
-                                if (typeof window !== "undefined" && typeof window.takafujiShowTransferView === "function") window.takafujiShowTransferView(parent);
+                                if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView     === "function") window.takafujiHideTimelineView     ();
+                                if (typeof window !== "undefined" && typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView ();
+                                if (typeof window !== "undefined" && typeof window.takafujiShowTransferView     === "function") window.takafujiShowTransferView     (parent);
 
                                 return;
                             }
 
-                            if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
-                            if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+                            if (v === "wiki") {
+                                if (typeof window !== "undefined" && typeof window.takafujiShowWikiView === "function") window.takafujiShowWikiView(parent);
+                                return;
+                            }
+
+                            if (v === "relation") {
+                                if (typeof window !== "undefined" && typeof window.takafujiShowRelationView === "function") window.takafujiShowRelationView(parent);
+                                return;
+                            }
+
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView     === "function") window.takafujiHideTimelineView     ();
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTransferView     === "function") window.takafujiHideTransferView     ();
+                            if (typeof window !== "undefined" && typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView ();
 
                             if      (v === "results"    && !resBtn.disabled) resBtn.click();
                             else if (v === "map"        && !mapBtn.disabled) mapBtn.click();
@@ -28942,7 +29957,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         else            parent.insertBefore(sel, parent.firstChild);
                     }
 
-                    if (sel.value !== activeVal) sel.value = activeVal;
+                    const optWiki   = sel.querySelector('option[value="wiki"]');
+                    const optRel    = sel.querySelector('option[value="relation"]');
+
+                    if (optWiki)                    optWiki .hidden = !hasWiki;
+                    if (optRel)                     optRel  .hidden = !hasRelation;
+                    if (sel.value !== activeVal)    sel     .value  = activeVal;
                 }
             }
         });
@@ -28954,6 +29974,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             if (typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive()) {
                 if (typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+            }
+
+            if (typeof window !== "undefined" && ((typeof window.takafujiIsWikiActive === "function" && window.takafujiIsWikiActive()) || (typeof window.takafujiIsRelationActive === "function" && window.takafujiIsRelationActive()))) {
+                if (typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView();
             }
         }
 
@@ -28969,7 +29993,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             ) if (el.style.display !== "none") el.style.display = "none";
         });
 
-        const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none" && !t.closest("#takafuji_transfer_panel"));
+        const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none" && !t.closest("#takafuji_transfer_panel") && !t.closest(".takafuji-wiki-article"));
         allTables.forEach(function (tbl) {styleResultsTable(tbl, true)});
 
         const sortTab = root.querySelector("#sort_tab");
@@ -34034,13 +35058,66 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     } else if (isVeryEasy) unlock("Participation Ribbon");
 }
 
+function resolveYuukiPersonalKey() {
+    const F = takafujiState.flags || {};
+
+    const heroines = [
+        {key: "Chisato",    val: Number(takafujiState.Chisato)  || 0, eligible: (Number(takafujiState.Chisato)  || 0) > -50 || Boolean(F["chisatoReconciled"])},
+        {key: "Mifuyu",     val: Number(takafujiState.Mifuyu)   || 0, eligible: (Number(takafujiState.Mifuyu)   || 0) > -50},
+        {key: "Satsuki",    val: Number(takafujiState.Satsuki)  || 0, eligible: (Number(takafujiState.Satsuki)  || 0) > -50},
+        {key: "Isara",      val: Number(takafujiState.Isara)    || 0, eligible: (Number(takafujiState.Isara)    || 0) > -50},
+        {key: "Michiru",    val: Number(takafujiState.Michiru)  || 0, eligible: (Number(takafujiState.Michiru)  || 0) > -50}
+    ];
+
+    let bestKey     = null;
+    let bestScore   = -1;
+
+    for (const h of heroines) {
+        if (!h.eligible) continue;
+        const clamped = Math.min(6, h.val);
+
+        if (clamped >= 5 && clamped > bestScore) {
+            bestScore   = clamped;
+            bestKey     = h.key;
+        }
+    }
+
+    if (bestKey) return "Yuuki/" + bestKey;
+
+    const crc = Number(takafujiState.CRC) || 0;
+    if (crc > -50 && crc >= 5) return "Yuuki/Oboro";
+
+    return "Yuuki/None";
+}
+
+function buildYuukiEndingViews(code, overall_results) {
+    const routeHtml = formatYuukiEndingHtml(code, overall_results);
+    if (code === "XY") return {routeHtml: routeHtml, wikiHtml: "", relationHtml: ""};
+
+    const vpItem    = (typeof TAKAFUJI_VP_DATA !== "undefined" && Array.isArray(TAKAFUJI_VP_DATA)) ? TAKAFUJI_VP_DATA.find(v => v.key === takafujiState.vp) : null;
+    const vpDisplay = vpItem ? ((vpItem.first_name || "") + " " + (vpItem.last_name || "")).trim() : (takafujiState.vp || "CRC");
+
+    const wikiHtml = (typeof window !== "undefined" && typeof window.takafujiBuildWikiSlide === "function") ? window.takafujiBuildWikiSlide({
+        code            : code,
+        mode            : "yuuki",
+        state           : takafujiState,
+        overall_results : overall_results,
+        state_results   : campaignTrail_temp.final_state_results || [],
+        vpDisplay       : vpDisplay
+    }) : "";
+
+    const relationHtml = (typeof window !== "undefined" && typeof window.takafujiBuildPersonalSlide === "function") ? window.takafujiBuildPersonalSlide(resolveYuukiPersonalKey()) : "";
+    return {routeHtml: routeHtml, wikiHtml: wikiHtml, relationHtml: relationHtml};
+}
+
 endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.takafujiLastOverallResults = aa;
     if (typeof window !== "undefined" && typeof window.takafujiFinalizeTimeline === "function") window.takafujiFinalizeTimeline(aa);
 
     const code      = resolveYuukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XY"];
-    const html      = formatYuukiEndingHtml(code, aa);
+    const views     = buildYuukiEndingViews(code, aa);
+    const html      = views.routeHtml || "";
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
@@ -34051,6 +35128,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [html];
 
+    if (typeof window !== "undefined" && typeof window.takafujiSetEndingViews === "function") window.takafujiSetEndingViews(views, code);
     return html;
 };
 
@@ -34063,17 +35141,20 @@ if (typeof window !== "undefined") {
     window.takafujiRenderEndingIfNeeded = function (frd) {
     if (!frd || frd.dataset.takafujiEndingDone) return;
 
-    const code  = resolveYuukiEndingCode(campaignTrail_temp.final_overall_results || []);
+    const res   = campaignTrail_temp.final_overall_results || campaignTrail_temp.takafujiLastOverallResults || [];
+    const code  = resolveYuukiEndingCode(res);
     const end   = takafujiEndings[code] || takafujiEndings["XY"];
 
     if (!end)                                                                               return;
     if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
 
-    unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
+    unlockYuukiEndingAchievements(code, res);
+    const views = buildYuukiEndingViews(code, res);
 
-    if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatYuukiEndingHtml   (code, campaignTrail_temp   .final_overall_results || []);
-    if (typeof window.takafujiFinalizeTimeline === "function")  window.takafujiFinalizeTimeline         (campaignTrail_temp         .final_overall_results || []);
-    if (typeof window.takafujiApplyWinnerTheme === "function")  window.takafujiApplyWinnerTheme         (campaignTrail_temp         .final_overall_results || []);
+    if (typeof window.takafujiSetEndingViews    === "function") window.takafujiSetEndingViews(views, code);
+    if (frd.textContent.trim().length           <   20)         frd.innerHTML = views.routeHtml || "";
+    if (typeof window.takafujiFinalizeTimeline  === "function") window.takafujiFinalizeTimeline(res);
+    if (typeof window.takafujiApplyWinnerTheme  === "function") window.takafujiApplyWinnerTheme(res);
 
     frd.dataset.takafujiEndingDone = "1";
 }}

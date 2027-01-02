@@ -35,11 +35,13 @@ from .parsers import (
     parse_endings,
     parse_glossary,
     parse_music,
+    parse_personal_endings,
     parse_quotes,
     parse_script,
     parse_social_media,
     parse_stats,
     parse_vp_text,
+    parse_wiki_ending,
     sync_code1_achievements,
     sync_code1_credits_tooltip,
     sync_code1_endings,
@@ -51,7 +53,7 @@ from .swap_validator    import validate_all_swaps
 from .theme             import build_theme_from_hex
 from .ui                import SHARED_UI_JS
 
-def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tracks, social_media, stats, quotes, vp_descs, cyoa_js):
+def write_code2(out_path, mode, bank, default_q_ids, endings, personal_endings, wiki_ending, glossary, music_tracks, social_media, stats, quotes, vp_descs, cyoa_js):
     player_pk                                           = 1001 if mode == "yuuki" else 1002
     q_json, a_json, fb_json, sg_json, si_json, ss_json  = build_initial_slots(default_q_ids, bank, player_pk)
     usmap_shapes, usmap_labels                          = build_usmap_shapes()
@@ -129,6 +131,8 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
         f"tooltipList = {json                                           .dumps(glossary,                                                        indent = 4, ensure_ascii = False)};", "",
         f"const takafujiBank = {json                                    .dumps(bank,                                                            indent = 4, ensure_ascii = False)};", "",
         f"const takafujiEndings = {json                                 .dumps(endings,                                                         indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_PERSONAL_ENDINGS = {json                       .dumps(personal_endings,                                                indent = 4, ensure_ascii = False)};", "",
+        f"const TAKAFUJI_WIKI_ENDING = {json                            .dumps(wiki_ending,                                                     indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_MODE = {json                                   .dumps(mode,                                                            indent = 4, ensure_ascii = False)};", "",
         f"var TAKAFUJI_QUOTES = {json                                   .dumps(quotes,                                                          indent = 4, ensure_ascii = False)};", "",
         f"const TAKAFUJI_SOCIAL_MEDIA = {json                           .dumps(social_media,                                                    indent = 4, ensure_ascii = False)};", "",
@@ -147,17 +151,19 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
     with open(out_path, "w", encoding = "utf-8") as f: f.write("\n".join(chunks))
 
 def main():
-    glossary        = parse_glossary        (os.path.join(TEXT_DIR, "Glossary.txt"))
-    endings         = parse_endings         (os.path.join(TEXT_DIR, "Ending", "Route.txt"))
-    music_tracks    = parse_music           (os.path.join(TEXT_DIR, "Music.txt"))
-    social_media    = parse_social_media    (os.path.join(TEXT_DIR, "SocialMedia.txt"))
-    stats           = parse_stats           (os.path.join(TEXT_DIR, "Stats.txt"))
-    vp_descs        = parse_vp_text         (os.path.join(TEXT_DIR, "VP.txt"))
-    achievements    = parse_achievements    (os.path.join(TEXT_DIR, "Achievement.txt"))
-    quotes          = parse_quotes          (os.path.join(TEXT_DIR, "Quote.txt"))
-    code1_text      = parse_code1_text      (os.path.join(TEXT_DIR, "Code1.txt"))
-    _, y_bank       = parse_script          (os.path.join(TEXT_DIR, "Yuuki.txt"))
-    _, s_bank       = parse_script          (os.path.join(TEXT_DIR, "Satsuki.txt"))
+    glossary            = parse_glossary            (os.path.join(TEXT_DIR, "Glossary.txt"))
+    endings             = parse_endings             (os.path.join(TEXT_DIR, "Ending", "Route.txt"))
+    personal_endings    = parse_personal_endings    (os.path.join(TEXT_DIR, "Ending", "Personal.txt"))
+    wiki_ending         = parse_wiki_ending         (os.path.join(TEXT_DIR, "Ending", "Wiki.txt"))
+    music_tracks        = parse_music               (os.path.join(TEXT_DIR, "Music.txt"))
+    social_media        = parse_social_media        (os.path.join(TEXT_DIR, "SocialMedia.txt"))
+    stats               = parse_stats               (os.path.join(TEXT_DIR, "Stats.txt"))
+    vp_descs            = parse_vp_text             (os.path.join(TEXT_DIR, "VP.txt"))
+    achievements        = parse_achievements        (os.path.join(TEXT_DIR, "Achievement.txt"))
+    quotes              = parse_quotes              (os.path.join(TEXT_DIR, "Quote.txt"))
+    code1_text          = parse_code1_text          (os.path.join(TEXT_DIR, "Code1.txt"))
+    _, y_bank           = parse_script              (os.path.join(TEXT_DIR, "Yuuki.txt"))
+    _, s_bank           = parse_script              (os.path.join(TEXT_DIR, "Satsuki.txt"))
 
     checked_swaps, stale_swaps = validate_all_swaps(endings, y_bank, s_bank, social_media, achievements)
 
@@ -176,8 +182,8 @@ def main():
     sync_code1_credits_tooltip  (os.path.join(SCRIPT_DIR, "1.js"), glossary)
     sync_code1_text             (os.path.join(SCRIPT_DIR, "1.js"), code1_text)
 
-    write_code2(os.path.join(SCRIPT_DIR, "2-Yuuki.js"),     "yuuki",    y_bank, YUUKI_DEFAULT_QUESTIONS,    endings, glossary, music_tracks, social_media, stats, quotes, vp_descs, YUUKI_CYOA_JS)
-    write_code2(os.path.join(SCRIPT_DIR, "2-Satsuki.js"),   "satsuki",  s_bank, SATSUKI_DEFAULT_QUESTIONS,  endings, glossary, music_tracks, social_media, stats, quotes, vp_descs, SATSUKI_CYOA_JS)
+    write_code2(os.path.join(SCRIPT_DIR, "2-Yuuki.js"),     "yuuki",    y_bank, YUUKI_DEFAULT_QUESTIONS,    endings, personal_endings, wiki_ending, glossary, music_tracks, social_media, stats, quotes, vp_descs, YUUKI_CYOA_JS)
+    write_code2(os.path.join(SCRIPT_DIR, "2-Satsuki.js"),   "satsuki",  s_bank, SATSUKI_DEFAULT_QUESTIONS,  endings, personal_endings, wiki_ending, glossary, music_tracks, social_media, stats, quotes, vp_descs, SATSUKI_CYOA_JS)
 
     assert "Common:"            not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Common:"
     assert "Lone Independent:"  not in y_bank["Q18BD"]["prompt"],           "Q18BD still has Lone Independent:"
@@ -187,6 +193,6 @@ def main():
     total_quotes = sum(len(v) for v in quotes.values())
 
     print(f"Verified {checked_swaps} swaps with no stales")
-    print(f"Parsed {len(glossary)} glossary entries, {len(endings)} endings, {len(music_tracks)} music tracks, {len(social_media)} tweets, {len(achievements)} achievements, and {total_quotes} quotes")
+    print(f"Parsed {len(glossary)} glossary entries, {len(endings)} route endings, {len(personal_endings)} personal endings, {len(wiki_ending)} wiki blocks, {len(music_tracks)} music tracks, {len(social_media)} tweets, {len(achievements)} achievements, and {total_quotes} quotes")
     print(f"Yuuki   : {len(y_bank)} questions, Code/2-Yuuki.js")
     print(f"Satsuki : {len(s_bank)} questions, Code/2-Satsuki.js")

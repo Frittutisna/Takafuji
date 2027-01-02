@@ -502,6 +502,74 @@ def parse_endings(filepath):
     flush()
     return endings
 
+def parse_personal_endings(filepath):
+    with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
+
+    entries     = {}
+    cur_key     = None
+    cur_title   = ""
+    cur_paras   = []
+    cur_para    = []
+    header_re   = re.compile(r"^((?:Yuuki|Satsuki)/[A-Za-z0-9/]+):\s*(.*)$")
+
+    def flush():
+        if cur_key:
+            if cur_para: cur_paras.append(join_text_lines(cur_para))
+            entries[cur_key] = {"title": cur_title, "html" : "".join(f"<p>{p}</p>" for p in cur_paras if p)}
+
+    for line in lines:
+        stripped    = line.strip()
+        m           = header_re.match(stripped)
+
+        if m and not line.startswith(" "):
+            flush()
+
+            cur_key     = m.group(1).strip()
+            cur_title   = m.group(2).strip()
+            cur_paras   = []
+            cur_para    = []
+        elif not stripped:
+            if cur_para:
+                cur_paras.append(join_text_lines(cur_para))
+                cur_para = []
+        else: cur_para.append(stripped)
+
+    flush()
+    return entries
+
+def parse_wiki_ending(filepath):
+    with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
+
+    blocks      = {}
+    cur_key     = None
+    cur_paras   = []
+    cur_para    = []
+    header_re   = re.compile(r"^([A-Za-z0-9/_-]+):$")
+
+    def flush():
+        if cur_key:
+            if cur_para: cur_paras.append(join_text_lines(cur_para))
+            blocks[cur_key] = "\n\n".join(p for p in cur_paras if p)
+
+    for line in lines:
+        stripped    = line.strip()
+        m           = header_re.match(stripped)
+
+        if m and not line.startswith(" "):
+            flush()
+
+            cur_key     = m.group(1).strip()
+            cur_paras   = []
+            cur_para    = []
+        elif not stripped:
+            if cur_para:
+                cur_paras.append(join_text_lines(cur_para))
+                cur_para = []
+        else: cur_para.append(stripped)
+
+    flush()
+    return blocks
+
 def parse_effects_block(raw):
     inner = raw.strip()[1:-1].strip()
     if not inner: return []
