@@ -2,7 +2,7 @@ Copy: (b => { if (b) b.style.display = ""; else document.querySelector(".footer"
 
 Phase 5:
 Endings:
-Yuuki: Route-Club-Asougi-(Heroine: best of)
-Satsuki: Route-Asougi-Future-(Relation: most extreme of Ami/Yuuki/Hazuki)
+Yuuki: Route-Wiki-(Personal: Best of Chisato/Isara/Michiru/Mifuyu/Satsuki)
+Satsuki: Route-Wiki-(Personal: Most extreme of Ami/Yuuki/Hazuki)
 
 Phase 6: Moheiji
