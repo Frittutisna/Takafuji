@@ -18554,12 +18554,12 @@ var TAKAFUJI_QUOTES = {
         "\"I don't hate fun. I hate unitemized receipts.\" - Shinonome Satsuki, holding a red pen",
         "\"No, I was not eyeing the croquembouche.\" - Shinonome Satsuki, walking very quickly",
         "\"I read Dokkei256 for fun.\" - Shinonome Satsuki, folding the broadsheet neatly",
-        "\"Do we really need an altar for this?\" - Shinonome Satsuki, at the budget hearing",
+        "\"Ew, the dropouts are doing something weird again.\" - Tsukimura Temari, walking past the lockers",
         "\"Anyone who questions the Treasury way is welcome in Records.\" - Tomoshita Ami, pushing up her glasses",
         "\"Do not mention foreign pastries or Hazuki before 9AM. That is your entire briefing.\" - Tomoshita Ami, onboarding a first-year aide",
-        "\"Little sis still thinks you can fix a school with a red pen and a frown.\" - Shinonome Hazuki, swirling a glass",
+        "\"VEIL is really good for sleeping.\" - Hanami Saki, teaching her sister",
         "\"She has the discipline of a Fed Chair and the warmth of an Azuki Bar.\" - Mouri Yakumo, scanning early polls",
-        "\"Every time she walks past AHW, receipts automatically sort themselves.\" - Sumiyoshi Chisato, scaring first-year students",
+        "\"I won't forgive you, Fujita Kotone.\" Hataya Misuzu, peeking behind a wall",
         "\"Can we do Times New Roman?\" - A junior staffer, on her knees"
     ],
     "moheiji": [
