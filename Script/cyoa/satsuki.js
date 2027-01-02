@@ -12,6 +12,8 @@ const takafujiState = {
     Ami                 : 2,
     Hazuki              : -1,
     Yuuki               : 0,
+    Mouri               : 0,
+    Moheiji             : 0,
     Staff               : 1,
     Poise               : 1,
     Clubs               : 1,
@@ -34,8 +36,8 @@ const takafujiState = {
 
 const ISSUE_KEY_TO_PK               = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 const SATSUKI_BASE_MULT             = {1002: 1.52, 1003: 1.06, 1001: 0.68};
-const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
-const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
+const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"]);
+const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6};
 const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q17", "Q22"]);
 
 function pushSatsukiAnswerScores(aPk, qid, choiceIdx, effects) {
@@ -485,13 +487,14 @@ function computeMoheijiHostility() {
     const F     = takafujiState.flags           || {};
     let score   = 0;
 
-    if (AC["Q03-1"])                    score += 1;
-    if (AC["Q11-1-2"])                  score += 1;
-    if (AC["Q14-4"])                    score += 1;
-    if (AC["Q18-1-1"] || AC["Q18-1-2"]) score += 1;
-    if (F["MoheijiRumors"])             score += 1;
+    if (AC["Q03-1"])                                                            score += 1;
+    if (AC["Q11-1-2"])                                                          score += 1;
+    if (AC["Q14-4"])                                                            score += 1;
+    if (AC["Q18-1-1"] || AC["Q18-1-2"])                                         score += 1;
+    if (F["MoheijiRumors"])                                                     score += 1;
+    if ((Number(takafujiState.Moheiji) || 0) < 0)                               score += Math.abs(Number(takafujiState.Moheiji) || 0);
+    if (getCandidatePopularShare(1003) < getCandidatePopularShare(1002) - 5)    score += 1;
 
-    if (getCandidatePopularShare(1003) < getCandidatePopularShare(1002) - 5) score += 1;
     return score;
 }
 

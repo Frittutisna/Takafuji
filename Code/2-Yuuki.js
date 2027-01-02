@@ -20260,6 +20260,11 @@ const TAKAFUJI_STATS = [
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Isara.webp",
         "tiers": [
             {
+                "cond": "state:unmet",
+                "word": "Unmet",
+                "quote": "You haven't met her yet."
+            },
+            {
                 "cond": "state:out",
                 "word": "Out",
                 "quote": "She returns her volunteer badge in an envelope and avoids your hallway altogether."
@@ -20297,6 +20302,11 @@ const TAKAFUJI_STATS = [
         "col": "right",
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Michiru.webp",
         "tiers": [
+            {
+                "cond": "state:unmet",
+                "word": "Unmet",
+                "quote": "You haven't met her yet."
+            },
             {
                 "cond": "state:out",
                 "word": "Out",
@@ -22733,14 +22743,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
     #takafuji_timeline_panel {padding: 8px 8px 4px !important}
     .tk-tl-card              {padding: 8px 8px 8px !important}
 
-    .tk-tl-legend {
+    .tk-tl-legend.is-rolling {
         display     : block     !important;
         width       : 100%      !important;
         max-width   : 100%      !important;
         overflow    : hidden    !important;
     }
 
-    .tk-tl-legend-track {
+    .tk-tl-legend.is-rolling .tk-tl-legend-track {
         display         : inline-flex                       !important;
         justify-content : flex-start                        !important;
         flex-wrap       : nowrap                            !important;
@@ -22749,14 +22759,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
         animation       : tkTickerRoll 6s linear infinite   !important;
     }
 
-    .tk-tl-legend-group {
+    .tk-tl-legend.is-rolling .tk-tl-legend-group {
         flex-wrap       : nowrap    !important;
         gap             : 10px      !important;
         padding-right   : 10px      !important;
     }
 
-    .tk-tl-leg-item     {gap        : 4px           !important}
-    .tk-tl-legend-dup   {display    : inline-flex   !important}
+    .tk-tl-leg-item                           {gap     : 4px         !important}
+    .tk-tl-legend.is-rolling .tk-tl-legend-dup {display : inline-flex !important}
 }
 
 #takafuji_transfer_panel {
@@ -25693,6 +25703,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 '</div>' +
             '</div>';
 
+        const legendEl = panel.querySelector(".tk-tl-legend");
+        const firstGrp = panel.querySelector(".tk-tl-legend-group");
+
+        if (legendEl && firstGrp) {
+            legendEl.classList.remove("is-rolling");
+            if (isMobile && firstGrp.scrollWidth > legendEl.clientWidth + 1) legendEl.classList.add("is-rolling");
+        }
+
         const svgEl     = panel.querySelector("svg.tk-tl-plot-svg");
         const hitEl     = panel.querySelector("#tk_tl_hitarea");
         const crossEl   = panel.querySelector("#tk_tl_crosshair");
@@ -27069,7 +27087,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     const TAKAFUJI_STAT_CAPS_DISPLAY = {
         yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
-        satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
+        satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6}
     };
 
     function getStatDisplayValue(key, st, mode) {
@@ -27081,6 +27099,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let c = String(rawCond || "").trim().replace(/\s+/g, " ");
         if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
+        if (c === "state:unmet")                                                return {matched: key === "Isara" ? ctx.isaraUnmet : (key === "Michiru" ? ctx.michiruUnmet : false), sentinel: false, hideNum: true};
         if (c === "state:split")                                                return {matched: val <= -50, sentinel: true, hideNum: true};
         if (c === "state:burned")                                               return {matched: val <= -50, sentinel: true, hideNum: true};
         if (c === "state:hostile")                                              return {matched: val <= -50, sentinel: true, hideNum: true};
@@ -27131,6 +27150,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit    || chisatoLeft;
         const isaraLeft         = (Number(st.Isara)     || 0) <= -50 || crcSplit;
         const michiruLeft       = (Number(st.Michiru)   || 0) <= -50 || crcSplit;
+        const isaraUnmet        = !Boolean(st.answeredQids && st.answeredQids["Q04"])   && (Number(st.Isara) || 0) === 0;
+        const michiruUnmet      = !Boolean(st.answeredQids && (st.answeredQids["Q10A"]  || st.answeredQids["Q10BC"])) && (Number(st.Michiru) || 0) === 0;
         const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
         const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
         const yuukiPrimaryOut   = Boolean(st.flags      && st.flags["yuukiPrimaryOut"]);
@@ -27146,6 +27167,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             mifuyuLeft          : mifuyuLeft,
             isaraLeft           : isaraLeft,
             michiruLeft         : michiruLeft,
+            isaraUnmet          : isaraUnmet,
+            michiruUnmet        : michiruUnmet,
             amiDismissed        : amiDismissed,
             yuukiWithdrawn      : yuukiWithdrawn,
             yuukiPrimaryOut     : yuukiPrimaryOut,

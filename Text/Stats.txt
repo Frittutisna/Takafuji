@@ -50,6 +50,7 @@ Reconciled          | Still bruised, still stubborn, yet she's back at your side
 <  0 | Strained     | Her arms stay crossed, her replies stay clipped, and she's starting to wonder who you're running for.
 
 Yuuki/Isara
+Unmet           | You haven't met her yet.
 Out             | She returns her volunteer badge in an envelope and avoids your hallway altogether.
 >= 4 | Trusting | "Thank you for listening, Oojima-senpai. I baked these with pancake mix; please have some!"
 >= 2 | Grateful | She relaxes around the CRC table now, quietly hauling boxes and trading budget recipes with you.
@@ -58,6 +59,7 @@ Out             | She returns her volunteer badge in an envelope and avoids your
 <  0 | Wary     | She keeps her head down and hugs her bag tighter.
 
 Yuuki/Michiru
+Unmet               | You haven't met her yet.
 Out                 | She stops showing up to the clubroom altogether, fading back into the hallways without a word.
 >= 4 | Open         | "... Your color is warm yellow." She fingers the worn harmonica in her pocket and stays by your side.
 >= 2 | Curious      | She lingers two paces behind you, sipping strawberry milk and offering blunt, odd little observations.
@@ -123,7 +125,6 @@ Dismissed               | Her desk is cleared out, her keycard pulled, and her s
 
 Satsuki/Hazuki
 Reconciled          | "You're gonna wreck your eyes reading in the dark, Satsuki." The warm thermos says the rest.
->= 4 | Reconciled   | "You're gonna wreck your eyes reading in the dark, Satsuki." The warm thermos says the rest.
 >= 2 | Thawing      | Still blunt, still messy, though she actually picks up when you call.
 >= 1 | Guarded      | A rare truce between sisters. Neither of you pushes too hard on the family name yet.
 >= 0 | Distant      | Polite nods in the corridor, separated by years of silence and a table full of empty beer mugs.
@@ -137,3 +138,17 @@ Forfeited           | Disqualified under Clause 14-B after bolting from the Main
 >= 3 | Warm         | "You're weirdly stubborn, Oojima-kun." You catch yourself checking his precinct numbers before Moheiji's.
 >= 1 | Respectful   | Still an amateur on paper, yet he keeps refusing to fold like a nobody.
 <  1 | Adversarial  | An underprepared snack-club candidate turning your clean budget referendum into a noisy street brawl.
+
+Satsuki/Mouri
+Burned              | "If Treasury won't play ball, Security remembers." The line to the President's Office goes cold.
+>=   3 | Aligned    | Quiet nods in the corridor, shared briefings, and the institutional backing to lock down the Runoff.
+>=   1 | Cordial    | Polite, measured, and willing to trade favors as long as your numbers stay on his side of the ledger.
+>=  -1 | Neutral    | Careful distance between you and the President's Office.
+<   -1 | Frosty     | Cool glances across the council table, with Mouri quietly keeping his options open elsewhere.
+
+Satsuki/Moheiji
+Hostile                 | General Affairs has taken the gloves off, and the easygoing grin behind that mask is gone.
+>=   3 | Friendly       | "Come on, Satsuki, we're practically on the same team!" He leans too close, joking like an old ally.
+>=   1 | Cordial        | Light banter and backchannel feelers, both of you testing how much leverage the other really has.
+>=  -1 | Wary           | All smiles in the hallway, while his staff quietly map out how to peel away your moderate wing.
+<   -1 | Antagonized    | Sharp digs behind the podium and flyers targeting your budget sheet before the ink even dries.

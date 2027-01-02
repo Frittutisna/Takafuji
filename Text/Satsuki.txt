@@ -16,10 +16,10 @@ despite Oosawa's testimony directly implicating him in the Scandal?
 [ ] The Scandal damaged trust in this academy. I believe he should step down immediately
 (Your quote spreads like wildfire, especially with Kirsche laundering
 Asougi's wire into a 26-page exclusive on Koalitionsdisziplin.)
-{Poll += 2, Gov -= 2, Poise += 1}
+{Poll += 2, Gov -= 2, Poise += 1, Mouri -= 2}
 [ ] Destabilizing the Student Council weeks from an election helps no one
 ("Boooooooooooooooooooooriiiiiiing," she says.)
-{Optics += 1, Gov += 1}
+{Optics += 1, Gov += 1, Mouri += 1}
 [ ] My focus is on strong institutions that guard against personal drama
 ("Ugh, do you *always* talk like this?")
 {Poll -= 1, Optics += 2, Gov += 2}
@@ -27,16 +27,16 @@ Asougi's wire into a 26-page exclusive on Koalitionsdisziplin.)
 Q03. [Survey] Finally: any word for Moheiji and the Independents?
 [ ] I believe Tatsumi Moheiji's platform of unfunded promises is not what our campus needs
 (She practically beams as she writes it down. Expect a clapback from them anytime now.)
-{Poll += 1, MoheijiPoll -= 2, Gov -= 1, Econ += 1}
+{Poll += 1, MoheijiPoll -= 2, Gov -= 1, Econ += 1, Moheiji -= 2}
 [ ] I don't think this is the time to elect an Independent
 ("You cannot take a risk for the Presidency on character, on inexperience.
 Theirs do not add up and don't meet the demands of this high office that I'll be honored to hold," you elaborate further.
 Fair point, but don't say it out loud.)
-{Poll -= 1, Gov += 2, Optics += 3, YuukiPoll -= 1, Conservatives += 1}
+{Poll -= 1, Gov += 2, Optics += 3, YuukiPoll -= 1, Conservatives += 1, Moheiji -= 1}
 [ ] I welcome an open debate on experience and the budget
 ("I see what you're angling for, but you had a clean shot at him and you whiffed,"
 Ami mutters, tapping her pen against the desk.)
-{Poll -= 1, Staff -= 1, Optics += 1, Poise += 1, Ami -= 1}
+{Poll -= 1, Staff -= 1, Optics += 1, Poise += 1, Ami -= 1, Moheiji += 1}
 
 Q04. [Isara] Already late to your other meeting, you hear raised voices near the lockers.
 A group of Track Team students has cornered a timid FinAid girl, kicking her bag like a football.
@@ -197,10 +197,10 @@ At least half the moderate club captains stop giving you death stares, though.)
 [ ] Yes, fight him directly and make it clear why they shouldn't vote for him
 (Sometimes people just want to believe that 1 + 1 = 3.
 People with a brain listen to what you're saying, though.)
-{Econ += 2, Gov += 1, MoheijiPoll -= 2, Poise += 1, Conservatives += 1}
+{Econ += 2, Gov += 1, MoheijiPoll -= 2, Poise += 1, Conservatives += 1, Moheiji -= 2}
 [ ] No, stay the course
 (Dokkei256: "Post-Disqualification Yuuki Voters: Moheiji 53%, Satsuki 12%")
-{Clubs += 2, Econ += 2, Gov += 2, Poll -= 1, MoheijiPoll += 2, Conservatives += 1, Ami += 1}
+{Clubs += 2, Econ += 2, Gov += 2, Poll -= 1, MoheijiPoll += 2, Conservatives += 1, Ami += 1, Moheiji += 1}
 
 Q12. [Town Hall] The stage is set for the Town Hall.
 You drew the first lot backstage,
@@ -244,14 +244,14 @@ What do you have to say on the matter?"
 [ ] President Mouri's record should be judged on his stalled reforms, not his birth registry
 (You sidestep the question and talk about Mouri's record.
 She rambles German nonsense until the moderator cuts her mic.)
-{Gov -= 1, Optics += 1, Poise += 2, Poll += 2}
+{Gov -= 1, Optics += 1, Poise += 2, Poll += 2, Mouri += 1}
 [ ] I suggest you start with your own journalistic standards
 (Guess how many times KitsuNews printed "LAMESTREAM" in their evening run?
 Trick question: the answer was "too many.")
 {Optics -= 2, Poise += 1, Poll += 1}
 [ ] Politely remind her that Security's personnel records are filed under General Affairs, not Treasury
 (Moheiji nearly chokes on his mask as Kirsche swings her mic straight onto him.)
-{Poise += 1, Poll += 1, MoheijiPoll -= 1, Optics += 1}
+{Poise += 1, Poll += 1, MoheijiPoll -= 1, Optics += 1, Moheiji -= 2}
 
 Q15. [Town Hall] Hidaka steps up to the mic.
 "How do you answer critics who say that your Grant Conversion
@@ -328,15 +328,15 @@ What do you press him with?
 [ ] How exactly do you intend to fund all your promises?
 ("I'd love to get down to the numbers, sweetheart, but-"
 Either his mask actually ate him whole, or he just ran out of tokens.)
-{Econ += 2, Poise += 2, Poll += 2, MoheijiPoll -= 3}
+{Econ += 2, Poise += 2, Poll += 2, MoheijiPoll -= 3, Moheiji -= 1}
 [ ] Isn't your plan to expand club budgets subsidized by leaning on unpaid student labor?
 (Moheiji grins behind his mask and calls it "community spirit."
 You can tell even he thinks he whiffed.)
-{FinAid -= 1, MoheijiPoll -= 1}
+{FinAid -= 1, MoheijiPoll -= 1, Moheiji -= 1}
 [ ] Do you care to explain why General Affairs treats election bylaws like suggestions?
 (Moheiji claps back, asking how your Metro Station shift worked out yesterday.
 The whole auditorium laughs at you.)
-{Poise -= 2, Poll -= 3, MoheijiPoll += 3}
+{Poise -= 2, Poll -= 3, MoheijiPoll += 3, Moheiji -= 2}
 
 Q18-2. [Debate, Q11-[23]] You turn your focus to Yuuki.
 What do you press him with?
@@ -370,7 +370,7 @@ My ears aren't the best, but I heard two rival candidates were spotted having a 
 How do you respond to the allegation of backroom electioneering with Yuuki?
 [ ] Reject the questioning and ask the moderator to intervene
 [Poise >= 4]: (You gesture to the moderator to tell him to stick to policy. Moheiji shrugs and backs off.)
-{Poise += 2, Optics += 2, Poll += 2, MoheijiPoll -= 2, Conservatives += 1, Ami += 1}
+{Poise += 2, Optics += 2, Poll += 2, MoheijiPoll -= 2, Conservatives += 1, Ami += 1, Moheiji -= 1}
 [Poise < 4]: (The moderator hesitates, then allows it anyway.
 Moheiji spreads his hands at the crowd like he just won a bet.)
 {Poise -= 2, Poll -= 4, MoheijiPoll += 3}
@@ -391,7 +391,7 @@ As the Head Treasurer and front-runner, how do you deploy your surrogates?
 (Your senior staff rush the scrum with a bunch of manila folders
 and spend twenty minutes dismantling General Affairs' talking points.
 "Why do we call those Manila again?" a junior staffer asks.)
-{Econ += 2, Optics += 1, Staff += 2, Poll += 2, MoheijiPoll -= 2, Conservatives += 1, Ami += 1}
+{Econ += 2, Optics += 1, Staff += 2, Poll += 2, MoheijiPoll -= 2, Conservatives += 1, Ami += 1, Moheiji -= 1}
 [ ] Walk broadsheet reporters through potential merit-based waiver safeguards
 (Ami skips the Asougi scrum and hands Asahara a 14-page annex over coffee.
 Dokkei256 runs a three-column breakdown the next morning that nobody under a 4.1 GPA will finish reading.)
@@ -485,7 +485,7 @@ Minutes before his opening slot, Yuuki gets a horrifying call: Chisato has been 
 He bolts from the waiting room to save her.
 With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his absence?
 [ ] Ask the Election Committee to swap turns with Yuuki
-[Poise >= 6, else 50%]: (Moheiji shrugs, confident his speech carries the hall either way, and agrees.)
+[Moheiji >= 2 or Poise >= 6, else 50%]: (Moheiji shrugs, confident his speech carries the hall either way, and agrees.)
 {Yuuki += 3, Optics -= 2, Poise += 2, Poll += 3}
 [Fail]: ("Miss Shinonome, forgive me for the bad impression, but 'rules are rules,' no~?"
 Without unanimous consent, the moderator begrudgingly denies the swap and disqualifies Yuuki under Clause 14-B.

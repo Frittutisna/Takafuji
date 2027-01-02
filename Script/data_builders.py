@@ -183,7 +183,7 @@ def build_candidate_state_multiplier_json(mode):
 
 SATSUKI_BASE_MULT   = {1002: 1.800, 1003: 1.086, 1001: 0.504}
 YUUKI_BASE_MULT     = {1001: 0.155, 1002: 2.26,  1003: 0.770}
-SATSUKI_STATE_VARS  = {"Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"}
+SATSUKI_STATE_VARS  = {"Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"}
 YUUKI_STATE_VARS    = {"Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"}
 
 def _format_var_changes(effects, mode):

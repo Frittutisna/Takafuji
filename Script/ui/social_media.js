@@ -442,7 +442,7 @@ function computeTweetCounters(post, age, visibleRepliesCount) {
 
 const TAKAFUJI_STAT_CAPS_DISPLAY = {
     yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
-    satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
+    satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6}
 };
 
 function getStatDisplayValue(key, st, mode) {
@@ -454,6 +454,7 @@ function evalStatTierCond(rawCond, val, ctx, key) {
     let c = String(rawCond || "").trim().replace(/\s+/g, " ");
     if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
+    if (c === "state:unmet")                                                return {matched: key === "Isara" ? ctx.isaraUnmet : (key === "Michiru" ? ctx.michiruUnmet : false), sentinel: false, hideNum: true};
     if (c === "state:split")                                                return {matched: val <= -50, sentinel: true, hideNum: true};
     if (c === "state:burned")                                               return {matched: val <= -50, sentinel: true, hideNum: true};
     if (c === "state:hostile")                                              return {matched: val <= -50, sentinel: true, hideNum: true};
@@ -504,6 +505,8 @@ function buildStatItems() {
     const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit    || chisatoLeft;
     const isaraLeft         = (Number(st.Isara)     || 0) <= -50 || crcSplit;
     const michiruLeft       = (Number(st.Michiru)   || 0) <= -50 || crcSplit;
+    const isaraUnmet        = !Boolean(st.answeredQids && st.answeredQids["Q04"])   && (Number(st.Isara) || 0) === 0;
+    const michiruUnmet      = !Boolean(st.answeredQids && (st.answeredQids["Q10A"]  || st.answeredQids["Q10BC"])) && (Number(st.Michiru) || 0) === 0;
     const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
     const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
     const yuukiPrimaryOut   = Boolean(st.flags      && st.flags["yuukiPrimaryOut"]);
@@ -519,6 +522,8 @@ function buildStatItems() {
         mifuyuLeft          : mifuyuLeft,
         isaraLeft           : isaraLeft,
         michiruLeft         : michiruLeft,
+        isaraUnmet          : isaraUnmet,
+        michiruUnmet        : michiruUnmet,
         amiDismissed        : amiDismissed,
         yuukiWithdrawn      : yuukiWithdrawn,
         yuukiPrimaryOut     : yuukiPrimaryOut,

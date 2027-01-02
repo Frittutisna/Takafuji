@@ -3496,6 +3496,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Mouri",
+                    "change": "-2"
                 }
             ]
         }
@@ -3507,7 +3511,12 @@ campaignTrail_temp.answers_json = [
             "question": 1002,
             "description": "Destabilizing the Student Council weeks from an election helps no one",
             "_takafujiChoiceIndex": 2,
-            "_takafujiVarChanges": []
+            "_takafujiVarChanges": [
+                {
+                    "var": "Mouri",
+                    "change": "+1"
+                }
+            ]
         }
     },
     {
@@ -3527,7 +3536,12 @@ campaignTrail_temp.answers_json = [
             "question": 1003,
             "description": "I believe Tatsumi Moheiji's platform of unfunded promises is not what our campus needs",
             "_takafujiChoiceIndex": 1,
-            "_takafujiVarChanges": []
+            "_takafujiVarChanges": [
+                {
+                    "var": "Moheiji",
+                    "change": "-2"
+                }
+            ]
         }
     },
     {
@@ -3537,7 +3551,12 @@ campaignTrail_temp.answers_json = [
             "question": 1003,
             "description": "I don't think this is the time to elect an Independent",
             "_takafujiChoiceIndex": 2,
-            "_takafujiVarChanges": []
+            "_takafujiVarChanges": [
+                {
+                    "var": "Moheiji",
+                    "change": "-1"
+                }
+            ]
         }
     },
     {
@@ -3554,6 +3573,10 @@ campaignTrail_temp.answers_json = [
                 },
                 {
                     "var": "Poise",
+                    "change": "+1"
+                },
+                {
+                    "var": "Moheiji",
                     "change": "+1"
                 }
             ]
@@ -4100,6 +4123,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+2"
+                },
+                {
+                    "var": "Mouri",
+                    "change": "+1"
                 }
             ]
         }
@@ -4130,6 +4157,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "-2"
                 }
             ]
         }
@@ -4348,6 +4379,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+2"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "-1"
                 }
             ]
         }
@@ -4362,6 +4397,10 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "FinAid",
+                    "change": "-1"
+                },
+                {
+                    "var": "Moheiji",
                     "change": "-1"
                 }
             ]
@@ -4378,6 +4417,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "-2"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "-2"
                 }
             ]
         }
@@ -4393,6 +4436,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Staff",
                     "change": "+2"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "-1"
                 }
             ]
         }
@@ -7847,6 +7894,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Your quote spreads like wildfire, especially with Kirsche laundering Asougi's wire into a 26-page exclusive on Koalitionsdisziplin."
@@ -7868,6 +7920,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Gov",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Mouri",
                                 "op": "add",
                                 "val": 1
                             }
@@ -7938,6 +7995,11 @@ const takafujiBank = {
                                 "var": "Econ",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "She practically beams as she writes it down. Expect a clapback from them anytime now."
@@ -7976,6 +8038,11 @@ const takafujiBank = {
                                 "var": "Conservatives",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"You cannot take a risk for the Presidency on character, on inexperience. Theirs do not add up and don't meet the demands of this high office that I'll be honored to hold,\" you elaborate further. Fair point, but don't say it out loud."
@@ -8014,6 +8081,11 @@ const takafujiBank = {
                                 "var": "Ami",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"I see what you're angling for, but you had a clean shot at him and you whiffed,\" Ami mutters, tapping her pen against the desk."
@@ -9056,6 +9128,11 @@ const takafujiBank = {
                                 "var": "Conservatives",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Sometimes people just want to believe that 1 + 1 = 3. People with a brain listen to what you're saying, though."
@@ -9102,6 +9179,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Ami",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
                                 "op": "add",
                                 "val": 1
                             }
@@ -9399,6 +9481,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You sidestep the question and talk about Mouri's record. She rambles German nonsense until the moderator cuts her mic."
@@ -9460,6 +9547,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Moheiji nearly chokes on his mask as Kirsche swings her mic straight onto him."
@@ -9940,6 +10032,11 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"I'd love to get down to the numbers, sweetheart, but-\" Either his mask actually ate him whole, or he just ran out of tokens."
@@ -9961,6 +10058,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "MoheijiPoll",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Moheiji",
                                 "op": "add",
                                 "val": -1
                             }
@@ -9991,6 +10093,11 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": 3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Moheiji claps back, asking how your Metro Station shift worked out yesterday. The whole auditorium laughs at you."
@@ -10243,6 +10350,11 @@ const takafujiBank = {
                                 "var": "Ami",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "You gesture to the moderator to tell him to stick to policy. Moheiji shrugs and backs off."
@@ -10395,6 +10507,11 @@ const takafujiBank = {
                                 "var": "Ami",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Your senior staff rush the scrum with a bunch of manila folders and spend twenty minutes dismantling General Affairs' talking points. \"Why do we call those Manila again?\" a junior staffer asks."
@@ -11009,7 +11126,7 @@ const takafujiBank = {
                 "text": "Ask the Election Committee to swap turns with Yuuki",
                 "outcomes": [
                     {
-                        "cond": "[Poise >= 6, else 50%]",
+                        "cond": "[Moheiji >= 2 or Poise >= 6, else 50%]",
                         "effects": [
                             {
                                 "var": "Yuuki",
@@ -13691,7 +13808,7 @@ const TAKAFUJI_STATS = [
     {
         "key": "Staff",
         "label": "Staff",
-        "col": "right",
+        "col": "left",
         "image": "",
         "tiers": [
             {
@@ -13766,11 +13883,6 @@ const TAKAFUJI_STATS = [
                 "quote": "\"You're gonna wreck your eyes reading in the dark, Satsuki.\" The warm thermos says the rest."
             },
             {
-                "cond": ">= 4",
-                "word": "Reconciled",
-                "quote": "\"You're gonna wreck your eyes reading in the dark, Satsuki.\" The warm thermos says the rest."
-            },
-            {
                 "cond": ">= 2",
                 "word": "Thawing",
                 "quote": "Still blunt, still messy, though she actually picks up when you call."
@@ -13832,6 +13944,72 @@ const TAKAFUJI_STATS = [
                 "cond": "< 1",
                 "word": "Adversarial",
                 "quote": "An underprepared snack-club candidate turning your clean budget referendum into a noisy street brawl."
+            }
+        ]
+    },
+    {
+        "key": "Mouri",
+        "label": "Mouri",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Mouri.webp",
+        "tiers": [
+            {
+                "cond": "state:burned",
+                "word": "Burned",
+                "quote": "\"If Treasury won't play ball, Security remembers.\" The line to the President's Office goes cold."
+            },
+            {
+                "cond": ">= 3",
+                "word": "Aligned",
+                "quote": "Quiet nods in the corridor, shared briefings, and the institutional backing to lock down the Runoff."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Cordial",
+                "quote": "Polite, measured, and willing to trade favors as long as your numbers stay on his side of the ledger."
+            },
+            {
+                "cond": ">= -1",
+                "word": "Neutral",
+                "quote": "Careful distance between you and the President's Office."
+            },
+            {
+                "cond": "< -1",
+                "word": "Frosty",
+                "quote": "Cool glances across the council table, with Mouri quietly keeping his options open elsewhere."
+            }
+        ]
+    },
+    {
+        "key": "Moheiji",
+        "label": "Moheiji",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp",
+        "tiers": [
+            {
+                "cond": "state:hostile",
+                "word": "Hostile",
+                "quote": "General Affairs has taken the gloves off, and the easygoing grin behind that mask is gone."
+            },
+            {
+                "cond": ">= 3",
+                "word": "Friendly",
+                "quote": "\"Come on, Satsuki, we're practically on the same team!\" He leans too close, joking like an old ally."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Cordial",
+                "quote": "Light banter and backchannel feelers, both of you testing how much leverage the other really has."
+            },
+            {
+                "cond": ">= -1",
+                "word": "Wary",
+                "quote": "All smiles in the hallway, while his staff quietly map out how to peel away your moderate wing."
+            },
+            {
+                "cond": "< -1",
+                "word": "Antagonized",
+                "quote": "Sharp digs behind the podium and flyers targeting your budget sheet before the ink even dries."
             }
         ]
     }
@@ -16168,14 +16346,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
     #takafuji_timeline_panel {padding: 8px 8px 4px !important}
     .tk-tl-card              {padding: 8px 8px 8px !important}
 
-    .tk-tl-legend {
+    .tk-tl-legend.is-rolling {
         display     : block     !important;
         width       : 100%      !important;
         max-width   : 100%      !important;
         overflow    : hidden    !important;
     }
 
-    .tk-tl-legend-track {
+    .tk-tl-legend.is-rolling .tk-tl-legend-track {
         display         : inline-flex                       !important;
         justify-content : flex-start                        !important;
         flex-wrap       : nowrap                            !important;
@@ -16184,14 +16362,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
         animation       : tkTickerRoll 6s linear infinite   !important;
     }
 
-    .tk-tl-legend-group {
+    .tk-tl-legend.is-rolling .tk-tl-legend-group {
         flex-wrap       : nowrap    !important;
         gap             : 10px      !important;
         padding-right   : 10px      !important;
     }
 
-    .tk-tl-leg-item     {gap        : 4px           !important}
-    .tk-tl-legend-dup   {display    : inline-flex   !important}
+    .tk-tl-leg-item                           {gap     : 4px         !important}
+    .tk-tl-legend.is-rolling .tk-tl-legend-dup {display : inline-flex !important}
 }
 
 #takafuji_transfer_panel {
@@ -19128,6 +19306,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 '</div>' +
             '</div>';
 
+        const legendEl = panel.querySelector(".tk-tl-legend");
+        const firstGrp = panel.querySelector(".tk-tl-legend-group");
+
+        if (legendEl && firstGrp) {
+            legendEl.classList.remove("is-rolling");
+            if (isMobile && firstGrp.scrollWidth > legendEl.clientWidth + 1) legendEl.classList.add("is-rolling");
+        }
+
         const svgEl     = panel.querySelector("svg.tk-tl-plot-svg");
         const hitEl     = panel.querySelector("#tk_tl_hitarea");
         const crossEl   = panel.querySelector("#tk_tl_crosshair");
@@ -20504,7 +20690,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     const TAKAFUJI_STAT_CAPS_DISPLAY = {
         yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
-        satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
+        satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6}
     };
 
     function getStatDisplayValue(key, st, mode) {
@@ -20516,6 +20702,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let c = String(rawCond || "").trim().replace(/\s+/g, " ");
         if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
+        if (c === "state:unmet")                                                return {matched: key === "Isara" ? ctx.isaraUnmet : (key === "Michiru" ? ctx.michiruUnmet : false), sentinel: false, hideNum: true};
         if (c === "state:split")                                                return {matched: val <= -50, sentinel: true, hideNum: true};
         if (c === "state:burned")                                               return {matched: val <= -50, sentinel: true, hideNum: true};
         if (c === "state:hostile")                                              return {matched: val <= -50, sentinel: true, hideNum: true};
@@ -20566,6 +20753,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit    || chisatoLeft;
         const isaraLeft         = (Number(st.Isara)     || 0) <= -50 || crcSplit;
         const michiruLeft       = (Number(st.Michiru)   || 0) <= -50 || crcSplit;
+        const isaraUnmet        = !Boolean(st.answeredQids && st.answeredQids["Q04"])   && (Number(st.Isara) || 0) === 0;
+        const michiruUnmet      = !Boolean(st.answeredQids && (st.answeredQids["Q10A"]  || st.answeredQids["Q10BC"])) && (Number(st.Michiru) || 0) === 0;
         const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
         const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
         const yuukiPrimaryOut   = Boolean(st.flags      && st.flags["yuukiPrimaryOut"]);
@@ -20581,6 +20770,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             mifuyuLeft          : mifuyuLeft,
             isaraLeft           : isaraLeft,
             michiruLeft         : michiruLeft,
+            isaraUnmet          : isaraUnmet,
+            michiruUnmet        : michiruUnmet,
             amiDismissed        : amiDismissed,
             yuukiWithdrawn      : yuukiWithdrawn,
             yuukiPrimaryOut     : yuukiPrimaryOut,
@@ -24356,6 +24547,8 @@ const takafujiState = {
     Ami                 : 2,
     Hazuki              : -1,
     Yuuki               : 0,
+    Mouri               : 0,
+    Moheiji             : 0,
     Staff               : 1,
     Poise               : 1,
     Clubs               : 1,
@@ -24378,8 +24571,8 @@ const takafujiState = {
 
 const ISSUE_KEY_TO_PK               = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
 const SATSUKI_BASE_MULT             = {1002: 1.52, 1003: 1.06, 1001: 0.68};
-const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
-const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
+const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"]);
+const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6};
 const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q17", "Q22"]);
 
 function pushSatsukiAnswerScores(aPk, qid, choiceIdx, effects) {
@@ -24829,13 +25022,14 @@ function computeMoheijiHostility() {
     const F     = takafujiState.flags           || {};
     let score   = 0;
 
-    if (AC["Q03-1"])                    score += 1;
-    if (AC["Q11-1-2"])                  score += 1;
-    if (AC["Q14-4"])                    score += 1;
-    if (AC["Q18-1-1"] || AC["Q18-1-2"]) score += 1;
-    if (F["MoheijiRumors"])             score += 1;
+    if (AC["Q03-1"])                                                            score += 1;
+    if (AC["Q11-1-2"])                                                          score += 1;
+    if (AC["Q14-4"])                                                            score += 1;
+    if (AC["Q18-1-1"] || AC["Q18-1-2"])                                         score += 1;
+    if (F["MoheijiRumors"])                                                     score += 1;
+    if ((Number(takafujiState.Moheiji) || 0) < 0)                               score += Math.abs(Number(takafujiState.Moheiji) || 0);
+    if (getCandidatePopularShare(1003) < getCandidatePopularShare(1002) - 5)    score += 1;
 
-    if (getCandidatePopularShare(1003) < getCandidatePopularShare(1002) - 5) score += 1;
     return score;
 }
 

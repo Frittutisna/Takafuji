@@ -495,6 +495,14 @@ function renderTakafujiTimelinePanel(panel) {
             '</div>' +
         '</div>';
 
+    const legendEl = panel.querySelector(".tk-tl-legend");
+    const firstGrp = panel.querySelector(".tk-tl-legend-group");
+
+    if (legendEl && firstGrp) {
+        legendEl.classList.remove("is-rolling");
+        if (isMobile && firstGrp.scrollWidth > legendEl.clientWidth + 1) legendEl.classList.add("is-rolling");
+    }
+
     const svgEl     = panel.querySelector("svg.tk-tl-plot-svg");
     const hitEl     = panel.querySelector("#tk_tl_hitarea");
     const crossEl   = panel.querySelector("#tk_tl_crosshair");

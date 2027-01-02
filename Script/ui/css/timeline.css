@@ -241,14 +241,14 @@
     #takafuji_timeline_panel {padding: 8px 8px 4px !important}
     .tk-tl-card              {padding: 8px 8px 8px !important}
 
-    .tk-tl-legend {
+    .tk-tl-legend.is-rolling {
         display     : block     !important;
         width       : 100%      !important;
         max-width   : 100%      !important;
         overflow    : hidden    !important;
     }
 
-    .tk-tl-legend-track {
+    .tk-tl-legend.is-rolling .tk-tl-legend-track {
         display         : inline-flex                       !important;
         justify-content : flex-start                        !important;
         flex-wrap       : nowrap                            !important;
@@ -257,12 +257,12 @@
         animation       : tkTickerRoll 6s linear infinite   !important;
     }
 
-    .tk-tl-legend-group {
+    .tk-tl-legend.is-rolling .tk-tl-legend-group {
         flex-wrap       : nowrap    !important;
         gap             : 10px      !important;
         padding-right   : 10px      !important;
     }
 
-    .tk-tl-leg-item     {gap        : 4px           !important}
-    .tk-tl-legend-dup   {display    : inline-flex   !important}
+    .tk-tl-leg-item                           {gap     : 4px         !important}
+    .tk-tl-legend.is-rolling .tk-tl-legend-dup {display : inline-flex !important}
 }
