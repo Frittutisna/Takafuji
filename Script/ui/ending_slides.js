@@ -191,7 +191,7 @@ function tkBuildWikiSlide(ctx) {
     const isPrimaryAnomaly  = code === "PX";
     const isYuukiPrimFail   = ["PA", "PB", "PC", "PD"].includes(code);
     const isYuukiForfeit    = ["Z1", "Z2", "Z3", "Z4"].includes(code);
-    const isSatsukiWithdraw = code === "SX";
+    const isSatsukiWithdraw = code === "SX" || (mode === "satsuki" && Boolean(state.nuked && state.nuked[1002]));
     const hadRunoff         = !(isPrimaryWin || isPrimaryAnomaly || isYuukiPrimFail);
     let upsetNote           = "";
 
