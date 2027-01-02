@@ -344,7 +344,7 @@ During the final 48 hours before voting, all remaining campaigns operated contin
 Dokkei256's final pre-election survey projected a competitive finish, setting up election night returns from the Asougi studio.
 
 Campaign/Precincts/Summary:
-On election night, {{winner_short}} recorded their highest vote share in {{top_precinct}} at {{top_precinct_pct}}%,
-while {{runner_up_short}} posted their strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%.
+On election night, {{winner_short}} recorded {{winner_poss}} highest vote share in {{top_precinct}} at {{top_precinct_pct}}%,
+while {{runner_up_short}} posted {{runner_up_poss}} strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%.
 The closest margin on campus occurred in {{closest_precinct}},
 where the top two candidates were separated by {{closest_margin}} votes.{{upset_note}}

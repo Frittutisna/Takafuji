@@ -18625,10 +18625,10 @@ const TAKAFUJI_WIKI_ENDING = {
     "Campaign/Closing/Satsuki/DateRevealed": "During the Main Hall cross-examination, Moheiji raised rumors regarding a private outing between Satsuki and Oojima. Satsuki addressed the matter directly on stage rather than issuing a denial, prompting extensive coverage on Asougi and altering voter perceptions of Treasury's candidate during the final days before polls opened.",
     "Campaign/Closing/Satsuki/AmiDismissed": "Treasury HQ underwent a late staff reorganization after leaked audio of a backstage argument between Satsuki and Chief Advisor Ami reached Asougi. Satsuki dismissed Ami from the campaign, leaving remaining aides to manage final-week scheduling and press responses.",
     "Campaign/Closing/Satsuki/LeakContained": "Despite heightened press scrutiny during the final week, Treasury staff maintained strict control over internal briefings and prevented backstage disputes from leaking to Asougi.",
-    "Campaign/Closing/Satsuki/TakosFire": "Late in the campaign, reports of a fire at the CRC clubroom and an Asougi article linking the Takos vendor dispute to Chisato's family circulated across campus feeds. Treasury staff weighed how prominently to reference the vendor controversy in closing statements.",
+    "Campaign/Closing/Satsuki/TakosFire": "Late in the campaign, reports of a fire at the CRC clubroom and an Asougi article linking the Takos vendor dispute to Sumiyoshi Chisato's father circulated across campus feeds. Treasury staff weighed how prominently to reference the vendor controversy in closing statements.",
     "Campaign/Closing/Satsuki/Withdraw": "The leak controversy concluded Treasury's campaign at the Annex Hall podium, where Satsuki accepted full responsibility for the internal dispute and formally withdrew from the ballot. Her exit altered late polling projections and left the remaining Runoff candidates to contest the presidency.",
     "Campaign/Closing/Standard": "During the final 48 hours before voting, all remaining campaigns operated continuous canvassing shifts at the Metro Station, Main Canteen, and academic wings. Dokkei256's final pre-election survey projected a competitive finish, setting up election night returns from the Asougi studio.",
-    "Campaign/Precincts/Summary": "On election night, {{winner_short}} recorded their highest vote share in {{top_precinct}} at {{top_precinct_pct}}%, while {{runner_up_short}} posted their strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%. The closest margin on campus occurred in {{closest_precinct}}, where the top two candidates were separated by {{closest_margin}} votes.{{upset_note}}"
+    "Campaign/Precincts/Summary": "On election night, {{winner_short}} recorded {{winner_poss}} highest vote share in {{top_precinct}} at {{top_precinct_pct}}%, while {{runner_up_short}} posted {{runner_up_poss}} strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%. The closest margin on campus occurred in {{closest_precinct}}, where the top two candidates were separated by {{closest_margin}} votes.{{upset_note}}"
 };
 
 const TAKAFUJI_MODE = "yuuki";
@@ -23405,7 +23405,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     color       : #ffffff !important;
     font-size   : 1.38em !important;
     font-weight : 700 !important;
-    text-align  : left !important;
+    text-align  : center !important;
     margin      : 0 !important;
     line-height : 1.24 !important;
 }
@@ -23518,11 +23518,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 .tk-ib-table th.tk-ib-label {
     width           : 78px !important;
-    text-align      : left !important;
+    text-align      : center !important;
     font-weight     : 700 !important;
     color           : rgba(255, 255, 255, 0.92) !important;
     background      : rgba(0, 0, 0, 0.14) !important;
-    padding-left    : 7px !important;
+    padding         : 4px 5px !important;
     font-size       : 11px !important;
 }
 
@@ -23546,6 +23546,18 @@ table.takafuji-styled-table .takafuji-table-swatch {
     -webkit-backface-visibility : hidden        !important;
     backface-visibility         : hidden        !important;
     transform                   : translateZ(0) !important;
+}
+
+.tk-ib-initials {
+    display         : flex !important;
+    align-items     : center !important;
+    justify-content : center !important;
+    color           : #ffffff !important;
+    font-weight     : 700 !important;
+    font-size       : 24px !important;
+    letter-spacing  : 0.04em !important;
+    line-height     : 1 !important;
+    user-select     : none !important;
 }
 
 .tk-ib-cand-name {
@@ -29035,11 +29047,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
     };
 
     const TAKAFUJI_CAND_FALLBACK = {
-        1001: {full: "Oojima Yuuki",        short: "Yuuki",     party: "None",              affiliation: "CRC",         color: "#d4882a", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp"},
-        1002: {full: "Shinonome Satsuki",   short: "Satsuki",   party: "Functional Groups", affiliation: "Treasury",    color: "#326496", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp"},
-        1003: {full: "Tatsumi Moheiji",     short: "Moheiji",   party: "Populist",          affiliation: "GA",          color: "#c83232", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp"},
-        1004: {full: "Shirakawa Ayame",     short: "Ayame",     party: "None",              affiliation: "Katagiri",    color: "#7b4ea3", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png"},
-        1005: {full: "Other Independents",  short: "Others",    party: "None",              affiliation: "Ind.",        color: "#6b7280", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png"}
+        1001: {full: "Oojima Yuuki",        short: "Yuuki",     party: "None",              affiliation: "CRC",         color: "#d4882a", poss: "his",      img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp"},
+        1002: {full: "Shinonome Satsuki",   short: "Satsuki",   party: "Functional Groups", affiliation: "Treasury",    color: "#326496", poss: "her",      img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp"},
+        1003: {full: "Tatsumi Moheiji",     short: "Moheiji",   party: "Populist",          affiliation: "GA",          color: "#c83232", poss: "his",      img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp"},
+        1004: {full: "Shirakawa Ayame",     short: "Ayame",     party: "None",              affiliation: "Katagiri",    color: "#7b4ea3", poss: "her",      img: null},
+        1005: {full: "Other Independents",  short: "Others",    party: "None",              affiliation: "Ind.",        color: "#6b7280", poss: "their",    img: null}
     };
 
     const TAKAFUJI_PERSONAL_META = {
@@ -29068,13 +29080,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function tkGetCandMeta(pk) {
         const num   = Number(pk);
-        const fb    = TAKAFUJI_CAND_FALLBACK[num] || {full: "Candidate " + num, short: "Candidate " + num, party: "None", affiliation: "Independent", color: "#5f9696", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png"};
+        const fb    = TAKAFUJI_CAND_FALLBACK[num] || {full: "Candidate " + num, short: "Candidate " + num, party: "None", affiliation: "Independent", color: "#5f9696", poss: "their", img: null};
         const list  = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.candidate_json)) ? campaignTrail_temp.candidate_json : [];
 
         const hit = list.find(function (c) {return c && Number(c.pk) === num && c.fields});
         if (!hit) return fb;
 
-        const full = ((hit.fields.first_name || "") + " " + (hit.fields.last_name || "")).trim() || fb.full;
+        const full      = ((hit.fields.first_name || "") + " " + (hit.fields.last_name || "")).trim() || fb.full;
+        const rawImg    = hit.fields.image_url || "";
+        const cleanImg  = (rawImg && !/Election\.png$/i.test(rawImg)) ? rawImg : fb.img;
 
         return {
             full        : full,
@@ -29082,7 +29096,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             party       : fb.party,
             affiliation : fb.affiliation,
             color       : hit.fields.color_hex  || fb.color,
-            img         : hit.fields.image_url  || fb.img
+            poss        : fb.poss               || "their",
+            img         : cleanImg
         };
     }
 
@@ -29165,6 +29180,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 party           : meta.party,
                 affiliation     : meta.affiliation,
                 color           : meta.color,
+                poss            : meta.poss || "their",
                 img             : meta.img,
                 votes           : votes,
                 pct             : pct,
@@ -29176,8 +29192,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return {
             rows            : rows,
             totalVotes      : Math.round(totalV),
-            winner          : rows[0] || {pk: 1002, full: "Shinonome Satsuki",  short: "Satsuki", party: "Functional Groups",   affiliation: "Treasury",    color: "#326496", img: TAKAFUJI_CAND_FALLBACK[1002].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
-            runnerUp        : rows[1] || {pk: 1003, full: "Tatsumi Moheiji",    short: "Moheiji", party: "Populist",            affiliation: "GA",          color: "#c83232", img: TAKAFUJI_CAND_FALLBACK[1003].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
+            winner          : rows[0] || {pk: 1002, full: "Shinonome Satsuki",  short: "Satsuki", party: "Functional Groups",   affiliation: "Treasury",    color: "#326496", poss: "her", img: TAKAFUJI_CAND_FALLBACK[1002].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
+            runnerUp        : rows[1] || {pk: 1003, full: "Tatsumi Moheiji",    short: "Moheiji", party: "Populist",            affiliation: "GA",          color: "#c83232", poss: "his", img: TAKAFUJI_CAND_FALLBACK[1003].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
             topPrecinct     : topPrecinct,
             runnerTopPrec   : runnerTopPrec,
             closestPrecinct : closestPrecinct,
@@ -29225,12 +29241,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const vars = {
             winner_full             : tkEscHtml(winner.full),
             winner_short            : tkEscHtml(winner.short),
+            winner_poss             : tkEscHtml(winner.poss || "their"),
             winner_affiliation      : tkEscHtml(winner.affiliation),
             win_pct                 : tkFmtPct(winner.pct),
             win_votes               : tkFmtInt(winner.votes),
             win_precincts           : String(winner.precincts),
             runner_up_full          : tkEscHtml(runnerUp.full),
             runner_up_short         : tkEscHtml(runnerUp.short),
+            runner_up_poss          : tkEscHtml(runnerUp.poss || "their"),
             runner_up_affiliation   : tkEscHtml(runnerUp.affiliation),
             runner_up_votes         : tkFmtInt(runnerUp.votes),
             margin_votes            : tkFmtInt(marginV),
@@ -29365,11 +29383,18 @@ table.takafuji-styled-table .takafuji-table-swatch {
             return "Unknown";
         }
 
-        const portraitCells = boxCands.map(function (c) {return '<td class="tk-ib-portrait-cell">'
-            + '<div class="tk-ib-portrait-wrap" style="border-bottom: 3px solid ' + tkEscHtml(c.color) + ';">'
-            + '<img src="' + tkEscHtml(c.img) + '" alt="' + tkEscHtml(c.full) + '" class="tk-ib-portrait" />'
-            + '</div>'
-            + '</td>';
+        const portraitCells = boxCands.map(function (c) {
+            const initials = (c.full || "").split(/\s+/).map(function (w) {return w[0] || ""}).join("").slice(0, 2).toUpperCase() || "??";
+
+            const mediaHtml = c.img
+                ? '<img src="' + tkEscHtml(c.img) + '" alt="' + tkEscHtml(c.full) + '" class="tk-ib-portrait" />'
+                : '<div class="tk-ib-portrait tk-ib-initials" style="background:' + tkEscHtml(c.color) + ';">' + tkEscHtml(initials) + '</div>';
+
+            return '<td class="tk-ib-portrait-cell">'
+                + '<div class="tk-ib-portrait-wrap" style="border-bottom: 3px solid ' + tkEscHtml(c.color) + ';">'
+                + mediaHtml
+                + '</div>'
+                + '</td>';
         }).join("");
 
         const nameCells     = boxCands.map(function (c) {return '<td class="tk-ib-cand-name">'  + tkEscHtml(c.full)         + '</td>'})         .join("");
@@ -29389,7 +29414,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         const infoboxHtml = ''
             + '<aside class="tk-wiki-infobox" aria-label="Election summary">'
-            +   '<div class="tk-ib-title">2010 Takafuji Academy Student Council Presidential Election</div>'
+            +   '<div class="tk-ib-title">2010 Takafuji Student Council Election</div>'
             +   '<table class="tk-ib-table">'
             +     '<tbody>'
             +       '<tr><th class="tk-ib-label">Candidate</th>'    + portraitCells + '</tr>'

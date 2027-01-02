@@ -7,11 +7,11 @@ const takafujiEndingViewsState = {
 };
 
 const TAKAFUJI_CAND_FALLBACK = {
-    1001: {full: "Oojima Yuuki",        short: "Yuuki",     party: "None",              affiliation: "CRC",         color: "#d4882a", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp"},
-    1002: {full: "Shinonome Satsuki",   short: "Satsuki",   party: "Functional Groups", affiliation: "Treasury",    color: "#326496", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp"},
-    1003: {full: "Tatsumi Moheiji",     short: "Moheiji",   party: "Populist",          affiliation: "GA",          color: "#c83232", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp"},
-    1004: {full: "Shirakawa Ayame",     short: "Ayame",     party: "None",              affiliation: "Katagiri",    color: "#7b4ea3", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png"},
-    1005: {full: "Other Independents",  short: "Others",    party: "None",              affiliation: "Ind.",        color: "#6b7280", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png"}
+    1001: {full: "Oojima Yuuki",        short: "Yuuki",     party: "None",              affiliation: "CRC",         color: "#d4882a", poss: "his",      img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp"},
+    1002: {full: "Shinonome Satsuki",   short: "Satsuki",   party: "Functional Groups", affiliation: "Treasury",    color: "#326496", poss: "her",      img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp"},
+    1003: {full: "Tatsumi Moheiji",     short: "Moheiji",   party: "Populist",          affiliation: "GA",          color: "#c83232", poss: "his",      img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp"},
+    1004: {full: "Shirakawa Ayame",     short: "Ayame",     party: "None",              affiliation: "Katagiri",    color: "#7b4ea3", poss: "her",      img: null},
+    1005: {full: "Other Independents",  short: "Others",    party: "None",              affiliation: "Ind.",        color: "#6b7280", poss: "their",    img: null}
 };
 
 const TAKAFUJI_PERSONAL_META = {
@@ -40,13 +40,15 @@ function tkFmtPct(val)  {return (Number(val) || 0).toFixed(2)}
 
 function tkGetCandMeta(pk) {
     const num   = Number(pk);
-    const fb    = TAKAFUJI_CAND_FALLBACK[num] || {full: "Candidate " + num, short: "Candidate " + num, party: "None", affiliation: "Independent", color: "#5f9696", img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png"};
+    const fb    = TAKAFUJI_CAND_FALLBACK[num] || {full: "Candidate " + num, short: "Candidate " + num, party: "None", affiliation: "Independent", color: "#5f9696", poss: "their", img: null};
     const list  = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.candidate_json)) ? campaignTrail_temp.candidate_json : [];
 
     const hit = list.find(function (c) {return c && Number(c.pk) === num && c.fields});
     if (!hit) return fb;
 
-    const full = ((hit.fields.first_name || "") + " " + (hit.fields.last_name || "")).trim() || fb.full;
+    const full      = ((hit.fields.first_name || "") + " " + (hit.fields.last_name || "")).trim() || fb.full;
+    const rawImg    = hit.fields.image_url || "";
+    const cleanImg  = (rawImg && !/Election\.png$/i.test(rawImg)) ? rawImg : fb.img;
 
     return {
         full        : full,
@@ -54,7 +56,8 @@ function tkGetCandMeta(pk) {
         party       : fb.party,
         affiliation : fb.affiliation,
         color       : hit.fields.color_hex  || fb.color,
-        img         : hit.fields.image_url  || fb.img
+        poss        : fb.poss               || "their",
+        img         : cleanImg
     };
 }
 
@@ -137,6 +140,7 @@ function tkComputeWikiStats(overall_results, state_results) {
             party           : meta.party,
             affiliation     : meta.affiliation,
             color           : meta.color,
+            poss            : meta.poss || "their",
             img             : meta.img,
             votes           : votes,
             pct             : pct,
@@ -148,8 +152,8 @@ function tkComputeWikiStats(overall_results, state_results) {
     return {
         rows            : rows,
         totalVotes      : Math.round(totalV),
-        winner          : rows[0] || {pk: 1002, full: "Shinonome Satsuki",  short: "Satsuki", party: "Functional Groups",   affiliation: "Treasury",    color: "#326496", img: TAKAFUJI_CAND_FALLBACK[1002].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
-        runnerUp        : rows[1] || {pk: 1003, full: "Tatsumi Moheiji",    short: "Moheiji", party: "Populist",            affiliation: "GA",          color: "#c83232", img: TAKAFUJI_CAND_FALLBACK[1003].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
+        winner          : rows[0] || {pk: 1002, full: "Shinonome Satsuki",  short: "Satsuki", party: "Functional Groups",   affiliation: "Treasury",    color: "#326496", poss: "her", img: TAKAFUJI_CAND_FALLBACK[1002].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
+        runnerUp        : rows[1] || {pk: 1003, full: "Tatsumi Moheiji",    short: "Moheiji", party: "Populist",            affiliation: "GA",          color: "#c83232", poss: "his", img: TAKAFUJI_CAND_FALLBACK[1003].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
         topPrecinct     : topPrecinct,
         runnerTopPrec   : runnerTopPrec,
         closestPrecinct : closestPrecinct,
@@ -197,12 +201,14 @@ function tkBuildWikiSlide(ctx) {
     const vars = {
         winner_full             : tkEscHtml(winner.full),
         winner_short            : tkEscHtml(winner.short),
+        winner_poss             : tkEscHtml(winner.poss || "their"),
         winner_affiliation      : tkEscHtml(winner.affiliation),
         win_pct                 : tkFmtPct(winner.pct),
         win_votes               : tkFmtInt(winner.votes),
         win_precincts           : String(winner.precincts),
         runner_up_full          : tkEscHtml(runnerUp.full),
         runner_up_short         : tkEscHtml(runnerUp.short),
+        runner_up_poss          : tkEscHtml(runnerUp.poss || "their"),
         runner_up_affiliation   : tkEscHtml(runnerUp.affiliation),
         runner_up_votes         : tkFmtInt(runnerUp.votes),
         margin_votes            : tkFmtInt(marginV),
@@ -337,11 +343,18 @@ function tkBuildWikiSlide(ctx) {
         return "Unknown";
     }
 
-    const portraitCells = boxCands.map(function (c) {return '<td class="tk-ib-portrait-cell">'
-        + '<div class="tk-ib-portrait-wrap" style="border-bottom: 3px solid ' + tkEscHtml(c.color) + ';">'
-        + '<img src="' + tkEscHtml(c.img) + '" alt="' + tkEscHtml(c.full) + '" class="tk-ib-portrait" />'
-        + '</div>'
-        + '</td>';
+    const portraitCells = boxCands.map(function (c) {
+        const initials = (c.full || "").split(/\s+/).map(function (w) {return w[0] || ""}).join("").slice(0, 2).toUpperCase() || "??";
+
+        const mediaHtml = c.img
+            ? '<img src="' + tkEscHtml(c.img) + '" alt="' + tkEscHtml(c.full) + '" class="tk-ib-portrait" />'
+            : '<div class="tk-ib-portrait tk-ib-initials" style="background:' + tkEscHtml(c.color) + ';">' + tkEscHtml(initials) + '</div>';
+
+        return '<td class="tk-ib-portrait-cell">'
+            + '<div class="tk-ib-portrait-wrap" style="border-bottom: 3px solid ' + tkEscHtml(c.color) + ';">'
+            + mediaHtml
+            + '</div>'
+            + '</td>';
     }).join("");
 
     const nameCells     = boxCands.map(function (c) {return '<td class="tk-ib-cand-name">'  + tkEscHtml(c.full)         + '</td>'})         .join("");

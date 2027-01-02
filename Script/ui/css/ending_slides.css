@@ -61,7 +61,7 @@
     color       : #ffffff !important;
     font-size   : 1.38em !important;
     font-weight : 700 !important;
-    text-align  : left !important;
+    text-align  : center !important;
     margin      : 0 !important;
     line-height : 1.24 !important;
 }
@@ -174,11 +174,11 @@
 
 .tk-ib-table th.tk-ib-label {
     width           : 78px !important;
-    text-align      : left !important;
+    text-align      : center !important;
     font-weight     : 700 !important;
     color           : rgba(255, 255, 255, 0.92) !important;
     background      : rgba(0, 0, 0, 0.14) !important;
-    padding-left    : 7px !important;
+    padding         : 4px 5px !important;
     font-size       : 11px !important;
 }
 
@@ -202,6 +202,18 @@
     -webkit-backface-visibility : hidden        !important;
     backface-visibility         : hidden        !important;
     transform                   : translateZ(0) !important;
+}
+
+.tk-ib-initials {
+    display         : flex !important;
+    align-items     : center !important;
+    justify-content : center !important;
+    color           : #ffffff !important;
+    font-weight     : 700 !important;
+    font-size       : 24px !important;
+    letter-spacing  : 0.04em !important;
+    line-height     : 1 !important;
+    user-select     : none !important;
 }
 
 .tk-ib-cand-name {
