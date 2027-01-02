@@ -42,8 +42,6 @@ function takafujiSimulateRestOfElection(opts) {
     if (typeof window !== "undefined" && typeof window.takafujiMarkTimelineExit === "function" && opts.exitLabel) window.takafujiMarkTimelineExit(opts.exitLabel);
 
     for (let step = 1; step <= turns; step++) {
-        const isFinal = step === turns;
-
         survivors.forEach(function (pk) {
             momentum[pk]        = Math.max(-0.032, Math.min(0.032, momentum[pk] * 0.72 + (Math.random() - 0.5) * 0.022));
             const globalFactor  = Math.max(0.955, Math.min(1.045, 1 + momentum[pk] + (Math.random() - 0.5) * 0.026));

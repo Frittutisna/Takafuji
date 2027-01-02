@@ -172,6 +172,12 @@ function buildTakafujiOutcomeMessage(ct, isPrimary, callState) {
     const calledPk  = callState && callState.calledWinnerPk;
     const winName   = calledPk ? getTakafujiCandidateName(ct, calledPk) : "your opponent";
     const playerWon = Boolean(calledPk && Number(calledPk) === playerPk);
+    const playerOut = Boolean(typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[playerPk]);
+
+    if (playerOut) {
+        if (playerPk === 1001) return "Asougi has called the election for " + winName + ". With your name off the Runoff ballot, you watch from the sidelines as the remaining returns lock in.";
+        if (playerPk === 1002) return "Asougi has called the election for " + winName + ". With your campaign suspended, you watch from the sidelines as the remaining returns lock in.";
+    }
 
     if (playerPk === 1001) return playerWon
         ? "Asougi has called the race: You are the next Student Council President of Takafuji Academy! Cheers erupt across the room as your underdog campaign officially topples the Big Three."
