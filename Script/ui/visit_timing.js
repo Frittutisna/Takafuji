@@ -39,7 +39,8 @@
         if (Array.isArray(ct.player_answers) && ct.player_answers.length < ct.question_number) while (ct.player_answers.length !== ct.question_number) ct.player_answers.push(null);
 
         if (ct.question_number === qCount) {
-            if (typeof window.A             === "function") ct.final_state_results = window.A(1);
+            if (typeof takafujiState !== "undefined" && takafujiState && takafujiState.simulatedFinalState && takafujiState.simulatedFinalState.length) ct.final_state_results = takafujiState.simulatedFinalState;
+            else if (typeof window.A === "function") ct.final_state_results = window.A(1);
             if (typeof window.electionNight === "function") window.electionNight();
 
             if (ct.primary) {
