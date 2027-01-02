@@ -15,6 +15,14 @@ def join_text_lines(lines):
 
     return out
 
+def _resolve_term_image_url(term):
+    if os.path.isdir(IMAGE_DIR):
+        for ext in (".webp", ".png", ".jpg", ".jpeg"):
+            fname = f"{term}{ext}"
+            if os.path.exists(os.path.join(IMAGE_DIR, fname)): return f"{IMAGE_BASE_URL}/{fname}"
+
+    return f"{IMAGE_BASE_URL}/{term}.webp"
+
 def parse_glossary(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
 
@@ -24,7 +32,7 @@ def parse_glossary(filepath):
 
     def push_entry(term, body):
         entry = {"searchString": term, "explanationText": join_text_lines(body)}
-        if term in GLOSSARY_IMAGE_TERMS: entry["imageUrl"] = f"{IMAGE_BASE_URL}/{term}.webp"
+        if term in GLOSSARY_IMAGE_TERMS: entry["imageUrl"] = _resolve_term_image_url(term)
         entries.append(entry)
 
     for line in lines:
@@ -227,8 +235,7 @@ def parse_social_media(filepath):
 
     def find_avatar(author_name):
         for term in GLOSSARY_IMAGE_TERMS:
-            if re.search(rf"\b{re.escape(term)}\b", author_name):
-                return f"{IMAGE_BASE_URL}/{term}.webp"
+            if re.search(rf"\b{re.escape(term)}\b", author_name): return _resolve_term_image_url(term)
 
         return ""
 

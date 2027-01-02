@@ -164,8 +164,8 @@ VP_ROSTER = {
             "last_name"     : "Ami",
             "party"         : "Functional Groups",
             "state"         : "Treasury",
-            "image_file"    : "Logo-Satsuki.png",
-            "has_portrait"  : False,
+            "image_file"    : "Ami.png",
+            "has_portrait"  : True,
             "state_mults"   : {111: 0.03, 104: 0.02, 105: -0.04},
             "stat_effects"  : {},
         }, {
@@ -175,8 +175,8 @@ VP_ROSTER = {
             "last_name"     : "Kotone",
             "party"         : "Functional Groups",
             "state"         : "FinAid",
-            "image_file"    : "Logo-Satsuki.png",
-            "has_portrait"  : False,
+            "image_file"    : "Kotone.png",
+            "has_portrait"  : True,
             "state_mults"   : {115: 0.14, 119: 0.06, 117: 0.04},
             "stat_effects"  : {"FinAid": -2},
         }, {
@@ -186,8 +186,8 @@ VP_ROSTER = {
             "last_name"     : "Saki",
             "party"         : "Functional Groups",
             "state"         : "Athletic Field",
-            "image_file"    : "Logo-Satsuki.png",
-            "has_portrait"  : False,
+            "image_file"    : "Saki.png",
+            "has_portrait"  : True,
             "state_mults"   : {105: 0.12, 106: 0.08, 109: 0.08, 110: 0.06},
             "stat_effects"  : {"Clubs": -2},
         }, {
@@ -197,17 +197,39 @@ VP_ROSTER = {
             "last_name"     : "Temari",
             "party"         : "Functional Groups",
             "state"         : "Treasury",
-            "image_file"    : "Logo-Satsuki.png",
-            "has_portrait"  : False,
+            "image_file"    : "Temari.png",
+            "has_portrait"  : True,
             "state_mults"   : {111: 0.10, 104: 0.07, 103: 0.06, 118: 0.04},
             "stat_effects"  : {"Conservatives": 2},
         },
     ],
 }
 
-IMAGE_BASE_URL          = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image"
-IMAGE_DIR               = os.path.join(ROOT, "Image")
-GLOSSARY_IMAGE_TERMS    = {"Ai", "Ariake", "Chisato", "Hazuki", "Hidaka", "Isara", "Kii", "Michiru", "Mifuyu", "Moheiji", "Mouri", "Non-chan", "Oboro", "Reiji", "Satsuki", "Yuuki"}
+IMAGE_BASE_URL  = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image"
+IMAGE_DIR       = os.path.join(ROOT, "Image")
+
+GLOSSARY_IMAGE_TERMS = {
+    "Ai",
+    "Ami",
+    "Ariake",
+    "Chisato",
+    "Hazuki",
+    "Hidaka",
+    "Isara",
+    "Kii",
+    "Kotone",
+    "Michiru",
+    "Mifuyu",
+    "Moheiji",
+    "Mouri",
+    "Non-chan",
+    "Oboro",
+    "Reiji",
+    "Saki",
+    "Satsuki",
+    "Temari",
+    "Yuuki"
+}
 
 STAT_BOARD_LAYOUT = {
     "yuuki": {

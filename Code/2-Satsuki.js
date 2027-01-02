@@ -2734,7 +2734,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 101,
-            "state_multiplier": 0.51
+            "state_multiplier": 0.109
         }
     },
     {
@@ -2761,7 +2761,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 101,
-            "state_multiplier": 0.061
+            "state_multiplier": 0.2
         }
     },
     {
@@ -2779,7 +2779,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 102,
-            "state_multiplier": 1.02
+            "state_multiplier": 0.217
         }
     },
     {
@@ -2806,7 +2806,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 102,
-            "state_multiplier": 0.066
+            "state_multiplier": 0.216
         }
     },
     {
@@ -2824,7 +2824,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 103,
-            "state_multiplier": 0.578
+            "state_multiplier": 0.123
         }
     },
     {
@@ -2851,7 +2851,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 103,
-            "state_multiplier": 0.083
+            "state_multiplier": 0.27
         }
     },
     {
@@ -2869,7 +2869,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 104,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -2896,7 +2896,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 104,
-            "state_multiplier": 0.072
+            "state_multiplier": 0.235
         }
     },
     {
@@ -2914,7 +2914,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 105,
-            "state_multiplier": 0.8
+            "state_multiplier": 0.18
         }
     },
     {
@@ -2941,7 +2941,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 105,
-            "state_multiplier": 0.072
+            "state_multiplier": 0.235
         }
     },
     {
@@ -2959,7 +2959,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 106,
-            "state_multiplier": 0.87
+            "state_multiplier": 0.186
         }
     },
     {
@@ -2986,7 +2986,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 106,
-            "state_multiplier": 0.068
+            "state_multiplier": 0.223
         }
     },
     {
@@ -3004,7 +3004,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 107,
-            "state_multiplier": 0.578
+            "state_multiplier": 0.123
         }
     },
     {
@@ -3031,7 +3031,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 107,
-            "state_multiplier": 0.088
+            "state_multiplier": 0.287
         }
     },
     {
@@ -3049,7 +3049,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 108,
-            "state_multiplier": 0.782
+            "state_multiplier": 0.167
         }
     },
     {
@@ -3076,7 +3076,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 108,
-            "state_multiplier": 0.059
+            "state_multiplier": 0.193
         }
     },
     {
@@ -3094,7 +3094,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 109,
-            "state_multiplier": 0.598
+            "state_multiplier": 0.128
         }
     },
     {
@@ -3121,7 +3121,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 109,
-            "state_multiplier": 0.063
+            "state_multiplier": 0.207
         }
     },
     {
@@ -3139,7 +3139,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 110,
-            "state_multiplier": 0.598
+            "state_multiplier": 0.128
         }
     },
     {
@@ -3166,7 +3166,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 110,
-            "state_multiplier": 0.061
+            "state_multiplier": 0.2
         }
     },
     {
@@ -3184,7 +3184,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 111,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -3211,7 +3211,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 111,
-            "state_multiplier": 0.072
+            "state_multiplier": 0.235
         }
     },
     {
@@ -3229,7 +3229,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 112,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -3256,7 +3256,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 112,
-            "state_multiplier": 0.072
+            "state_multiplier": 0.235
         }
     },
     {
@@ -3274,7 +3274,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 113,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -3301,7 +3301,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 113,
-            "state_multiplier": 1.4
+            "state_multiplier": 4.1
         }
     },
     {
@@ -3319,7 +3319,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 114,
-            "state_multiplier": 0.802
+            "state_multiplier": 0.171
         }
     },
     {
@@ -3346,7 +3346,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 114,
-            "state_multiplier": 0.121
+            "state_multiplier": 0.395
         }
     },
     {
@@ -3364,7 +3364,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 115,
-            "state_multiplier": 0.8
+            "state_multiplier": 0.18
         }
     },
     {
@@ -3391,7 +3391,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 115,
-            "state_multiplier": 0.072
+            "state_multiplier": 0.235
         }
     },
     {
@@ -3409,7 +3409,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 116,
-            "state_multiplier": 0.626
+            "state_multiplier": 0.133
         }
     },
     {
@@ -3436,7 +3436,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 116,
-            "state_multiplier": 0.079
+            "state_multiplier": 0.259
         }
     },
     {
@@ -3454,7 +3454,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 117,
-            "state_multiplier": 0.585
+            "state_multiplier": 0.125
         }
     },
     {
@@ -3481,7 +3481,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 117,
-            "state_multiplier": 0.085
+            "state_multiplier": 0.277
         }
     },
     {
@@ -3499,7 +3499,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 118,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -3526,7 +3526,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 118,
-            "state_multiplier": 0.072
+            "state_multiplier": 0.235
         }
     },
     {
@@ -3544,7 +3544,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 119,
-            "state_multiplier": 0.76
+            "state_multiplier": 0.165
         }
     },
     {
@@ -3571,7 +3571,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 119,
-            "state_multiplier": 0.072
+            "state_multiplier": 0.235
         }
     },
     {
@@ -6086,7 +6086,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10008,
             "candidate": 1002,
             "affected_candidate": 1001,
-            "global_multiplier": -0.0206
+            "global_multiplier": -0.0389
         }
     },
     {
@@ -6596,7 +6596,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10070,
             "candidate": 1002,
             "affected_candidate": 1001,
-            "global_multiplier": 0.0294
+            "global_multiplier": 0.0556
         }
     },
     {
@@ -8537,7 +8537,8 @@ tooltipList = [
     },
     {
         "searchString": "Ami",
-        "explanationText": "Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seem to sit right on her nose, she's a fierce defender of \"the Treasury way,\" in the most traditional meaning of the term."
+        "explanationText": "Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seem to sit right on her nose, she's a fierce defender of \"the Treasury way,\" in the most traditional meaning of the term.",
+        "imageUrl": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ami.png"
     },
     {
         "searchString": "CRC",
@@ -14761,7 +14762,7 @@ const TAKAFUJI_STATS = [
         "key": "Ami",
         "label": "Ami",
         "col": "right",
-        "image": "",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ami.png",
         "tiers": [
             {
                 "cond": "state:dismissed",
@@ -14947,8 +14948,8 @@ const TAKAFUJI_VP_DATA = [
         "last_name": "Ami",
         "party": "Functional Groups",
         "state": "Treasury",
-        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Logo-Satsuki.png",
-        "has_portrait": false,
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ami.png",
+        "has_portrait": true,
         "description": "Tomoshita Ami is Satsuki's Chief Advisor and the sharpest guardian of traditional Treasury orthodoxy. Known for her light blue hair, perpetually slipping round glasses, and zero patience for budgetary excuses, she keeps HQ running like a Swiss watch. Placing her on the ticket locks down Treasury loyalists, upperclassmen, and fiscal conservatives, though her uncompromising reputation does little to soothe angry clubs or FinAid students.",
         "state_mults": {
             "111": 0.03,
@@ -14964,8 +14965,8 @@ const TAKAFUJI_VP_DATA = [
         "last_name": "Kotone",
         "party": "Functional Groups",
         "state": "FinAid",
-        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Logo-Satsuki.png",
-        "has_portrait": false,
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Kotone.png",
+        "has_portrait": true,
         "description": "Fujita Kotone is a sharp-tongued, endlessly resourceful FinAid student who juggles FinAid shifts and singing hustles to help support her big family back home. Loudly proud of her own charm and obsessed with stretching every single yen, she sees a Student Council seat as a practical chance to fix real student finances rather than score ideological points. Bringing her onto the ticket dramatically softens Treasury's cold image among FinAid students and dorm commuters, proving your budget plan has room for people who actually live on the margins.",
         "state_mults": {
             "115": 0.14,
@@ -14983,8 +14984,8 @@ const TAKAFUJI_VP_DATA = [
         "last_name": "Saki",
         "party": "Functional Groups",
         "state": "Athletic Field",
-        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Logo-Satsuki.png",
-        "has_portrait": false,
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Saki.png",
+        "has_portrait": true,
         "description": "Hanami Saki is a hyper-competitive, multi-sport prodigy from the Athletic Field who treats campus politics like just another championship arena to conquer. Tireless, loud, and obsessed with outworking every rival in sight, she commands instant respect across both varsity squads and small hobby clubs alike. Naming her as your running mate helps mend fences with Takafuji's club community, turning the Club Reform Plan from a feared purge into a pitch for merit, energy, and fair competition.",
         "state_mults": {
             "105": 0.12,
@@ -15003,8 +15004,8 @@ const TAKAFUJI_VP_DATA = [
         "last_name": "Temari",
         "party": "Functional Groups",
         "state": "Treasury",
-        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Logo-Satsuki.png",
-        "has_portrait": false,
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Temari.png",
+        "has_portrait": true,
         "description": "Tsukimura Temari is a fiercely disciplined, perfectionist upperclassman from Treasury's inner circle with a notorious temper and sky-high standards for herself and everyone around her. While her blunt tongue occasionally makes PR aides wince, nobody questions her relentless work ethic or her loyalty to clean ledgers and institutional order. Choosing her after Ami's exit steadies rattled Treasury conservatives, Library regulars, and third-year traditionalists who feared the campaign was losing its edge.",
         "state_mults": {
             "111": 0.1,
@@ -24029,6 +24030,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 takafujiState[statKey] = nextVal;
             }
 
+            const prevVp = takafujiState.vp;
+            if (prevVp && prevVp !== vp.key) takafujiState.vpSwaps = (Number(takafujiState.vpSwaps) || 0) + 1;
+
             takafujiState.vp            = vp.key;
             takafujiState.vpPk          = vp.pk;
             takafujiState.pendingVpPick = null;
@@ -25888,7 +25892,7 @@ const takafujiState = {
 };
 
 const ISSUE_KEY_TO_PK               = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
-const SATSUKI_BASE_MULT             = {1002: 2.34, 1003: 0.875, 1001: 0.68};
+const SATSUKI_BASE_MULT             = {1002: 2.34, 1003: 0.875, 1001: 0.36};
 const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"]);
 const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6};
 const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q17", "Q22"]);
@@ -26269,6 +26273,18 @@ function formatSatsukiEndingHtml(code) {
         }
     }
 
+    if (code === "SM" && yuukiOut && takafujiState.nuked && takafujiState.nuked[1002]) {
+        html = html.replace(
+            "The crimson banner locks onto the TV at Treasury HQ. Across the quad, General Affairs is already blasting music loud enough to drown out Asougi's panel.",
+            "With Yuuki already out of the race and your own P45 sitting on the Election Committee's desk, the crimson banner locks onto the TV at 100.0% without a single opponent left on the ballot. Across the quad, General Affairs is already blasting music loud enough to drown out Asougi's stunned panel, with Moheiji taking the Presidency by default without even having to break a sweat."
+        );
+
+        html = html.replace(
+            "From the Treasury window, you watch him wave at students and joke with Hidaka's crew like the deficit doesn't exist. Next to you, Ami pushes her glasses up, already jotting down General Affairs' unfunded promises on a yellow notepad. You pull a red pen out of your pocket. \"Start with the maintenance bids,\" you tell her. \"He'll be nineteen percent over budget by November.\"",
+            "From the empty Treasury window, you watch him wave at students and joke with Hidaka's crew like the deficit doesn't exist or like nobody even ran against him. With Ami gone and your own desk already cleared out, there's nobody left beside you to take notes. You pull a red pen out of your pocket anyway and circle the maintenance bids on the morning sheet. \"Nineteen percent over budget by November,\" you mutter to the empty room."
+        );
+    }
+
     if (takafujiState.flags["AmiDismissed"]) {
         if (code === "S1") html = html.replace(
             "Direct all scheduling and appeal requests through Chief of Staff Ami.",
@@ -26464,7 +26480,9 @@ function applyEffects(effects) {
         const {var: v, op, val} = eff;
 
         if (op === "ending") {
-            takafujiState.forcedEnding = val;
+            const yuukiOut = takafujiState.Yuuki <= -50 || !!(takafujiState.nuked && takafujiState.nuked[1001]);
+            takafujiState.forcedEnding = (val === "SX" && yuukiOut) ? "SM" : val;
+
             continue;
         }
 
@@ -26584,7 +26602,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q18-1-A-3-1") {
         if (choiceIdx === 3) {
-            takafujiState.forcedEnding = "SX";
+            takafujiState.forcedEnding = yuukiOut ? "SM" : "SX";
             syncCandidateEndingMessages();
 
             return null;
@@ -26909,6 +26927,24 @@ cyoAdventure = function (a) {
     const qDispNum  = takafujiState.slot + 1;
     const wasQ10    = takafujiState.currentQid === "Q10";
 
+    if (!takafujiState.nuked[1001]) {
+        const isPrePrimary  = /^Q0[1-9]$|^Q10$/.test(takafujiState.currentQid);
+        const yuukiGrowth   = isPrePrimary ? 0.175 : 0.072;
+
+        campaignTrail_temp.answer_score_global_json.push({
+            model   : "campaign_trail.answer_score_global",
+            pk      : takafujiState.nextSgPk++,
+            fields  : {
+                answer              : ansPk,
+                candidate           : 1002,
+                affected_candidate  : 1001,
+                global_multiplier   : yuukiGrowth
+            }
+        });
+
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+    }
+
     if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {
         window.takafujiRecordTimelineStep({qNum: qDispNum, qid: takafujiState.currentQid, questionText: qPrompt, answerText: aText});
     }
@@ -27009,6 +27045,14 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
         unlock("Cleared Her Desk");
         if (isVeryEasy) unlock("Participation Ribbon");
 
+        return;
+    }
+
+    if (code === "SM" && takafujiState.nuked && takafujiState.nuked[1002]) {
+        unlock("Cleared Her Desk");
+        unlock("Six Dozen Dolphins");
+
+        if (isVeryEasy) unlock("Participation Ribbon");
         return;
     }
 

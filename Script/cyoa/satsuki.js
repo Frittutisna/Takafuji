@@ -40,7 +40,7 @@ const takafujiState = {
 };
 
 const ISSUE_KEY_TO_PK               = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
-const SATSUKI_BASE_MULT             = {1002: 2.34, 1003: 0.875, 1001: 0.68};
+const SATSUKI_BASE_MULT             = {1002: 2.34, 1003: 0.875, 1001: 0.36};
 const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"]);
 const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6};
 const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q17", "Q22"]);
@@ -421,6 +421,18 @@ function formatSatsukiEndingHtml(code) {
         }
     }
 
+    if (code === "SM" && yuukiOut && takafujiState.nuked && takafujiState.nuked[1002]) {
+        html = html.replace(
+            "The crimson banner locks onto the TV at Treasury HQ. Across the quad, General Affairs is already blasting music loud enough to drown out Asougi's panel.",
+            "With Yuuki already out of the race and your own P45 sitting on the Election Committee's desk, the crimson banner locks onto the TV at 100.0% without a single opponent left on the ballot. Across the quad, General Affairs is already blasting music loud enough to drown out Asougi's stunned panel, with Moheiji taking the Presidency by default without even having to break a sweat."
+        );
+
+        html = html.replace(
+            "From the Treasury window, you watch him wave at students and joke with Hidaka's crew like the deficit doesn't exist. Next to you, Ami pushes her glasses up, already jotting down General Affairs' unfunded promises on a yellow notepad. You pull a red pen out of your pocket. \"Start with the maintenance bids,\" you tell her. \"He'll be nineteen percent over budget by November.\"",
+            "From the empty Treasury window, you watch him wave at students and joke with Hidaka's crew like the deficit doesn't exist or like nobody even ran against him. With Ami gone and your own desk already cleared out, there's nobody left beside you to take notes. You pull a red pen out of your pocket anyway and circle the maintenance bids on the morning sheet. \"Nineteen percent over budget by November,\" you mutter to the empty room."
+        );
+    }
+
     if (takafujiState.flags["AmiDismissed"]) {
         if (code === "S1") html = html.replace(
             "Direct all scheduling and appeal requests through Chief of Staff Ami.",
@@ -616,7 +628,9 @@ function applyEffects(effects) {
         const {var: v, op, val} = eff;
 
         if (op === "ending") {
-            takafujiState.forcedEnding = val;
+            const yuukiOut = takafujiState.Yuuki <= -50 || !!(takafujiState.nuked && takafujiState.nuked[1001]);
+            takafujiState.forcedEnding = (val === "SX" && yuukiOut) ? "SM" : val;
+
             continue;
         }
 
@@ -736,7 +750,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q18-1-A-3-1") {
         if (choiceIdx === 3) {
-            takafujiState.forcedEnding = "SX";
+            takafujiState.forcedEnding = yuukiOut ? "SM" : "SX";
             syncCandidateEndingMessages();
 
             return null;
@@ -1061,6 +1075,24 @@ cyoAdventure = function (a) {
     const qDispNum  = takafujiState.slot + 1;
     const wasQ10    = takafujiState.currentQid === "Q10";
 
+    if (!takafujiState.nuked[1001]) {
+        const isPrePrimary  = /^Q0[1-9]$|^Q10$/.test(takafujiState.currentQid);
+        const yuukiGrowth   = isPrePrimary ? 0.175 : 0.072;
+
+        campaignTrail_temp.answer_score_global_json.push({
+            model   : "campaign_trail.answer_score_global",
+            pk      : takafujiState.nextSgPk++,
+            fields  : {
+                answer              : ansPk,
+                candidate           : 1002,
+                affected_candidate  : 1001,
+                global_multiplier   : yuukiGrowth
+            }
+        });
+
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+    }
+
     if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {
         window.takafujiRecordTimelineStep({qNum: qDispNum, qid: takafujiState.currentQid, questionText: qPrompt, answerText: aText});
     }
@@ -1161,6 +1193,14 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
         unlock("Cleared Her Desk");
         if (isVeryEasy) unlock("Participation Ribbon");
 
+        return;
+    }
+
+    if (code === "SM" && takafujiState.nuked && takafujiState.nuked[1002]) {
+        unlock("Cleared Her Desk");
+        unlock("Six Dozen Dolphins");
+
+        if (isVeryEasy) unlock("Participation Ribbon");
         return;
     }
 

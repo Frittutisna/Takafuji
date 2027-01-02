@@ -10117,7 +10117,8 @@ tooltipList = [
     },
     {
         "searchString": "Ami",
-        "explanationText": "Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seem to sit right on her nose, she's a fierce defender of \"the Treasury way,\" in the most traditional meaning of the term."
+        "explanationText": "Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seem to sit right on her nose, she's a fierce defender of \"the Treasury way,\" in the most traditional meaning of the term.",
+        "imageUrl": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ami.png"
     },
     {
         "searchString": "CRC",
@@ -30158,6 +30159,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 takafujiState[statKey] = nextVal;
             }
 
+            const prevVp = takafujiState.vp;
+            if (prevVp && prevVp !== vp.key) takafujiState.vpSwaps = (Number(takafujiState.vpSwaps) || 0) + 1;
+
             takafujiState.vp            = vp.key;
             takafujiState.vpPk          = vp.pk;
             takafujiState.pendingVpPick = null;
@@ -32007,6 +32011,7 @@ const takafujiState = {
     slot                : 0,
     vp                  : null,
     vpPk                : null,
+    vpSwaps             : 0,
     pendingVpPick       : null,
     vpAppliedMults      : [],
     primaryActive       : false,
@@ -32194,8 +32199,8 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
                 }
             } else {
                 if (val > 0) {
-                    const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.78 : 2.00)));
-                    step            = val * 0.0115 * routeGain;
+                    const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.95 : 2.00)));
+                    step            = val * 0.0155 * routeGain;
                 } else step         = val * 0.038;
             }
 
@@ -33948,7 +33953,8 @@ if (typeof window !== "undefined") {
     window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
 
     window.takafujiOnVpSelected = function () {
-        if (takafujiState.currentQid === "Q30V") injectQuestionIntoSlot(takafujiState.slot, "Q30V");
+        if ((Number(takafujiState.vpSwaps) || 0) >= 2 && typeof window.takafujiUnlockAchievement === "function")    window.takafujiUnlockAchievement("Snip-Snap Snip-Snap");
+        if (takafujiState.currentQid === "Q30V")                                                                    injectQuestionIntoSlot(takafujiState.slot, "Q30V");
 
         syncCandidateEndingMessages();
         if (typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();

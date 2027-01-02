@@ -149,20 +149,20 @@ def build_candidate_state_multiplier_json(mode):
             if abbr == "SC"                 : base[1004]  = 4.10
         else:
             base = {
-                1001: 0.680, # Yuuki                (~21%)
-                1002: 2.340, # Satsuki              (~38-39%)
-                1003: 0.875, # Moheiji              (~33%)
-                1004: 0.072, # Ayame                (~3%)
-                1005: 0.140, # Other Independents   (~4%)
+                1001: 0.145, # Yuuki                (~5%, scales to ~12% Primary, ~24% Runoff)
+                1002: 2.340, # Satsuki              (~46%)
+                1003: 0.875, # Moheiji              (~34%)
+                1004: 0.235, # Ayame                (~10%, bubble threat)
+                1005: 0.140, # Other Independents   (~4.5%)
             }
 
             if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.16
-            if abbr in ("AH", "FA")         : base[1001] += 0.12
+            if abbr in ("AH", "FA")         : base[1001] += 0.035
             if abbr == "AF"                 : base[1003] += 0.08
             if abbr == "MD"                 : base[1002] += 0.55; base[1003] -= 0.08
-            if abbr == "WD"                 : base[1002] -= 0.30; base[1001] += 0.08; base[1003] += 0.06
+            if abbr == "WD"                 : base[1002] -= 0.30; base[1001] += 0.02; base[1003] += 0.06
             if abbr == "GA"                 : base[1003] =  5.50
-            if abbr == "SC"                 : base[1004] =  1.40
+            if abbr == "SC"                 : base[1004] =  4.10
 
         for cand_pk, factor in PRECINCT_FLAVOR_MULTS.get(abbr, {}).items(): base[cand_pk] = max(0.01, base[cand_pk] * factor)
 
@@ -181,7 +181,7 @@ def build_candidate_state_multiplier_json(mode):
 
     return out
 
-SATSUKI_BASE_MULT   = {1002: 2.340, 1003: 0.875, 1001: 0.680}
+SATSUKI_BASE_MULT   = {1002: 2.340, 1003: 0.875, 1001: 0.360}
 YUUKI_BASE_MULT     = {1001: 0.155, 1002: 2.26,  1003: 0.770}
 SATSUKI_STATE_VARS  = {"Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"}
 YUUKI_STATE_VARS    = {"Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"}

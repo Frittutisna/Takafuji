@@ -333,7 +333,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#326496",
         "secondary_color_hex"           : null,
         "is_active"                     : 0,
-        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Logo-Satsuki.png",
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ami.png",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -355,7 +355,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#326496",
         "secondary_color_hex"           : null,
         "is_active"                     : 0,
-        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Logo-Satsuki.png",
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Kotone.png",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -377,7 +377,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#326496",
         "secondary_color_hex"           : null,
         "is_active"                     : 0,
-        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Logo-Satsuki.png",
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Saki.png",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -399,7 +399,7 @@ campaignTrail_temp.candidate_json = [{
         "color_hex"                     : "#326496",
         "secondary_color_hex"           : null,
         "is_active"                     : 0,
-        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Logo-Satsuki.png",
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Temari.png",
         "electoral_victory_message"     : "",
         "electoral_loss_message"        : "",
         "no_electoral_majority_message" : "",
@@ -553,6 +553,14 @@ campaignTrail_temp.achievements = {
     "Save the Date": {
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp",
         "description": "Get married"
+    },
+    "Six Dozen Dolphins": {
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp",
+        "description": "Have Moheiji win by default"
+    },
+    "Snip-Snap Snip-Snap": {
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp",
+        "description": "Swap your VP twice in one run"
     },
     "Sponsored by BetterHelp": {
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp",

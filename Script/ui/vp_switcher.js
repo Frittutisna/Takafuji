@@ -68,6 +68,9 @@ function takafujiApplyVpPick(vp) {
             takafujiState[statKey] = nextVal;
         }
 
+        const prevVp = takafujiState.vp;
+        if (prevVp && prevVp !== vp.key) takafujiState.vpSwaps = (Number(takafujiState.vpSwaps) || 0) + 1;
+
         takafujiState.vp            = vp.key;
         takafujiState.vpPk          = vp.pk;
         takafujiState.pendingVpPick = null;
