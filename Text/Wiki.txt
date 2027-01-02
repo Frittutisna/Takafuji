@@ -1,0 +1,231 @@
+{{Infobox scenario|name=2010 Takafuji|created_by=[[Frittutisna]]|genre=Fictional<br>International<br>CYOA|release_date=December 30th, 2026|route(s)=Oojima Yuuki<br>Shinonome Satsuki<br>Tatsumi Moheiji (WIP)|image=2010TK-Header.jpeg}}
+
+'''2010 Takafuji''' (also known as '''2010TK''' or '''Takafuji Campaign Trail''') is a fictional, choose-your-own-adventure (CYOA) mod created by [[Frittutisna]]. Based on the 2010 visual novel ''[[W:Love, Election and Chocolate|Love, Election and Chocolate]]'' (''Koi to Senkyo to Chocolate'' or ''KoiChoco''), the mod depicts the '''2010 Takafuji Student Council Presidential Election''' at Takafuji Academy, a 6,000-student high school where the Student Council manages campus budgets, vendor contracts, club charters, and student aid. After the Oosawa Scandal prevents Security (led by Acting Security Commissioner and incumbent Student Council President Mouri Yakumo) from fielding a candidate, the election centers on Head Treasurer '''Shinonome Satsuki''', Head of General Affairs '''Tatsumi Moheiji''', and '''Oojima Yuuki''' of the Culinary Research Club (CRC), who enters the race to stop Satsuki's Club Reform Plan from dissolving his club.
+
+== Gameplay and Features ==
+The election is contested across a '''19-precinct campus map''' with '''6,000 voters'''. An outright Primary majority or a First-Past-The-Post (FPTP) Runoff plurality is needed to win the election. Answers affect voter alignment across five campus issues: '''Clubs''', '''FinAid''', '''Governance''', '''Economy''', and '''Optics'''. Five difficulty levels are included (Very Easy, Easy, Medium, Hard, and Very Hard). The mod uses branching questions, tracked variables, stat checks, and conditional text swaps. Additional mechanics and interface features include:
+
+* '''Two-Round Election System:''' On Yuuki's route, the first ~17 questions lead into a Primary vote representing the campus festival with over 100 candidates. Candidates must reach at least 10% of the popular vote to advance to the Runoff. If any candidate exceeds 50% in the Primary, they win outright and no Runoff takes place.
+* '''Social Media Feed:''' A movable in-game window displaying up to 66 threads from campus news outlets (Asougi Campus Desk, KitsuNews, and Dokkei256) and students responding to player choices.
+* '''Election Night Coverage:''' TV coverage of Primary and Election Day presented by Asougi with per-precinct reports, Pass/Win call projections, and interface color changes based on the winning candidate's color (gold for Yuuki, blue for Satsuki, red for Moheiji)
+* '''Precinct Visits:''' Valid precincts to visit vary based on the candidate, route, and choices. Certain precincts become unavailable if the player alienates them or lacks departmental access.
+* '''Glossary Tooltips:''' 78 inline tooltips explaining Takafuji Academy lore, Election Bylaws, factions, and characters.
+* '''Soundtrack Player:''' A built-in audio player with three playlists (Flashback, ''KoiChoco'', and Artist), shuffle, repeat, and favorites controls, plus a dedicated Election Night theme, a default Ending theme, and 18 ending-specific tracks.
+
+=== Oojima Yuuki ===
+Oojima Yuuki is the recommended first character for the mod. A second-year member of the Culinary Research Club, Yuuki enters the race at the urging of his childhood friend and campaign manager Sumiyoshi Chisato after Satsuki places the CRC on her dissolution list. A full playthrough lasts ~41 questions drawn from a bank of 75 questions. The first ~17 questions cover the Primary, where Yuuki must clear the 10% cutoff to become the first Independent in the Runoff since 2003, facing off against Satsuki, Moheiji, and potentially fellow outsider '''Shirakawa Ayame'''. The route tracks '''Route''', '''Poise''', '''Budget''', '''CRC''', '''Mouri''', '''Moheiji''', '''Chisato''', '''Isara''', '''Michiru''', '''Mifuyu''', and '''Satsuki'''. Yuuki's campaign branches into five routes, each with 1st-, 2nd-, and 3rd-place Runoff endings, as well as Primary loss endings for non E-routes:
+
+* '''Route A:''' Fully associating with Mouri.
+* '''Route B:''' Partially associating with Mouri.
+* '''Route C:''' Fully independent.
+* '''Route D:''' Associating with Michiru, and
+* '''Route E:''' Associating with Moheiji.
+
+Along with the 19 Runoff and Primary endings (A1-E3, PA-PD), Yuuki's route has 5 Primary endings (P) and 4 forfeiture/crisis (Z) endings:
+
+* '''PK''': Primary majority by Ayame.
+* '''PM''': Primary majority by Moheiji.
+* '''PS''': Primary majority by Satsuki.
+* '''PX''': No primary majority, but a Big Three misses the Runoff.
+* '''PY''': Primary win by Yuuki.
+* '''Z1''': Late after rescuing Chisato.
+* '''Z2''': Hospitalized from knifepoint,
+* '''Z3''': Stalled by General Affairs, and
+* '''Z4''': Caught during the 2AM intrusion.
+Yuuki has '''Chisato''' as his post-Runoff running mate by default, though playing as him might require changing running mate picks down the line. The other available options are '''Mifuyu''', '''Non-chan''', and '''Oboro'''.
+
+=== Shinonome Satsuki ===
+Head Treasurer Shinonome Satsuki starts as the frontrunner, with her strongest base in the Treasury HQ, the Library, the 3rd-Year Wing, and the Men's Dormitory. Her platform centers on the '''Club Reform Plan''' (ROI-based audits to defund or disband low-output clubs), '''Fiscal Modernization''', and '''Grant Conversion''' (converting non-performing FinAid grants into interest-bearing loans). Satsuki's route runs for ~24 questions from a bank of 31 questions. It partially uses the Primary threshold gate; those below 10% are cleared after Q10, but without Primary Night coverage itself. The route tracks '''Poise''', '''Conservatives''', '''Clubs''', '''FinAid''', '''Staff''', '''Ami''', '''Hazuki''', '''Yuuki''', '''Mouri''', and '''Moheiji'''.
+
+Satsuki's route has 6 endings (S):
+
+* '''S1''': Winning as a hardliner.
+* '''S2''': Winning as a moderate.
+* '''S3''': Winning after confessing her relationship with Yuuki.
+* '''SM''': Losing to Moheiji. This ending also has an alternative variant if Moheiji wins by default.
+* '''SX''': Withdawing of the race, and
+* '''SY''': Losing to Yuuki.
+Satsuki has '''Ami''' as her post-Runoff running mate by default, though playing as her might require changing the running mate pick down the line. The other available options are '''Kotone''', '''Saki''', and '''Temari'''.
+
+=== Tatsumi Moheiji ===
+Head of General Affairs Tatsumi Moheiji trails Satsuki in early polling. He currently functions as an antagonist in Yuuki's and Satsuki's routes, as well as the main driver behind Yuuki's E-route. His strongest support can be found in the the General Affairs HQ and the Athletic Field. His route is currently listed as a Work In Progress (WIP).
+
+=== Non-Playable Candidates ===
+* '''Shirakawa Ayame:''' A candidate tied to Security's Katagiri Faction.
+* '''Other Independents:''' Represents the remaining minor and/or joke tickets in the Primary.
+
+== Achievements ==
+The mod contains 32 achievements: 18 for Yuuki, 9 for Satsuki, and 5 for both.
+
+=== Yuuki ===
+
+* [[80% Off]]: Don't back down from the 80% Rule repeal and win the Presidency.
+* [[Audit the Auditors]]: Carry the Treasury HQ.
+* [[Company Man]]: Get pulled deeper into Mouri's machine than you intended.
+* [[Dirty Laundry]]: Unearth Takafuji's darkest secrets and win the Presidency.
+* [[Et Tu, Oojima?]]: Double-cross Moheiji and win the Presidency.
+* [[First Since '03]]: Clear the Primary threshold.
+* [[Frenzy MAX]]: Break the Primary so hard that the Runoff refuses to load.
+* [[Hentai and Gundam]]: Sell it in your booth.
+* [[Hope and Change (2010 Takafuji)|Hope and Change]]: Mimic Obama on the campaign trail.
+* [[Kenkou Hoken]]: Get slashed.
+* [[Long-Form Audit]]: Roast the birther conspiracy with an audit joke.
+* [[Off the Leash]]: Burn the bridge with Mouri.
+* [[Offensive Coordinator]]: Make Moheiji talk like one.
+* [[Record Book]]: Embarrass Mifuyu.
+* [[Save the Date]]: Get married.
+* [[Save the Date|Snip-Snap Snip-Snap]]: Swap your running mate twice in one run.
+* [[The Weave]]: Ramble through your speech.
+* [[Twelve Thousand Yen]]: Win on a pure grassroots campaign.
+
+=== Satsuki ===
+
+* [[2AM Intruder]]: Hand Yuuki to the dorm monitors.
+* [[Cleared Her Desk]]: Drop out of the race.
+* [[Degree in Marketing]]: Approve the gratuitous cover.
+* [[Den of Traitors]]: Lose the Treasury HQ.
+* [[Fair Fight]]: Swap speaking slots with Yuuki.
+* [[Public Disclosure]]: Admit your relationship with Yuuki on stage and win the Presidency.
+* [[Sponsored by BetterHelp|Six Dozen Dolphins]]: Have Moheiji win by default.
+* [[Sponsored by BetterHelp]]: Stop Hazuki from drinking away her woes.
+* [[Voted for the Cuts]]: Carry the Arts and Hobbies Wing.
+
+=== Both ===
+
+* [[19 for 19]]: Carry all 19 precincts.
+* [[Charter Rewrite]]: Win with at least two-thirds of the popular vote.
+* [[Margin of Error]]: Win by less than 0.5%.
+* [[Overqualified]]: Win on Very Hard difficulty.
+* [[Participation Ribbon]]: Lose on Very Easy difficulty.
+
+== Soundtrack ==
+The soundtrack player includes 67 tracks divided into three playlists (defaulting to 26. Signal Graph by Annabel in ''KoiChoco''), along with a dedicated Election Night theme, a default Ending theme, and 18 ending-specific tracks.
+
+=== Flashback ===
+The Flashback playlist contains 20 anime songs from 2003 to 2010, curated by the creator Frittutisna.
+
+# '''Gravity''' by Aqua Timez from ''Star Driver'' (2010)
+# '''Sakasama no Chou''' by SNoW from ''Hell Girl'' (2005)
+# '''CHU-BURA''' by KELUN from ''Bleach'' (2004)
+# '''Tanpopo no Uta''' by THE ALFEE from ''Doraemon'' (1979, released 2003)
+# '''SHINE''' by L'Arc-en-Ciel from ''Moribito: Guardian of the Spirit'' (2007)
+# '''Complication''' by ROOKiEZ is PUNK'D from ''Durarara!!'' (2010)
+# '''HIT IN THE USA''' by BEAT CRUSADERS from ''Beck: Mongolian Chop Squad'' (2004)
+# '''Ai to, Yuuki o.''' by Golden Breeze from ''The Golden Laws'' (2003)
+# '''Tsukiakari no Michishirube''' by Stereopony from ''Darker than Black: Gemini of the Meteor'' (2009)
+# '''COLORS''' by FLOW from ''Code Geass: Lelouch of the Rebellion'' (2006)
+# '''Bokura''' by BAZRA from ''Capeta'' (2005)
+# '''only my railgun''' by fripSide from ''A Certain Scientific Railgun'' (2009)
+# '''Rashinban''' by AUDIO RULEZ from ''Zipang'' (2004)
+# '''We're not alone''' by coldrain from ''Rainbow: Nisha Rokubou no Shichinin'' (2010)
+# '''PAPERMOON''' by Tommy heavenly6 from ''Soul Eater'' (2008)
+# '''Anemoi''' by eufonius from ''Munto'' (2009)
+# '''secret base''' ~Kimi ga Kureta Mono~ by Friends from ''Today in Class 5-2'' (2008)
+# '''Toumei datta Sekai''' by Motohiro Hata from ''Naruto: Shippuden'' (2007)
+# '''Lonely''' '''in Gorgeous''' by Tommy february6 from ''Paradise Kiss'' (2005)
+# '''Super Driver''' by Aya Hirano from ''The Melancholy of Haruhi Suzumiya'' (2009)
+
+=== ''KoiChoco'' ===
+The ''KoiChoco'' playlist contains 25 songs arranged by Daisuke Kikuta for the ''KoiChoco'' Original Soundtrack (1-25), as well as 4 songs from the ''KoiChoco'' (2012) anime adapatation (26-29).
+
+# '''Sawayaka na Asa no Kaze'''
+# '''Classmate'''
+# '''Cafeteria'''
+# '''Shokken'''
+# '''Magic Hour'''
+# '''Hitori no Theme'''
+# '''Kachiki na Osananajimi'''
+# '''Mukiryoku no Bed'''
+# '''Zessan Donbikichuu'''
+# '''Fukitsu na Yokan'''
+# '''Koi no Mebae'''
+# '''Na, Nan Dattee'''
+# '''Iza Shutsujin'''
+# '''Boke wa Muyou'''
+# '''Afureru Omoi'''
+# '''Omoide no Kobako'''
+# '''Kimagure Tenshi'''
+# '''Omoi, Musubarete'''
+# '''Atsukute Amakute Yawarakai'''
+# '''Boku ga Ite, Kimi ga Ite'''
+# '''Senkyo Senkyo Senkyo'''
+# '''Pure Suite'''
+# '''Gekijou'''
+# '''Furusato'''
+# '''Zetsubou no Fuchi de'''
+# '''Signal Graph''' by Annabel (OP)
+# '''Kaze no Naka no Primrose''' by Ceui (ED)
+# '''Hello Mellow''' by Annabel (IN)
+# '''Jewelry Time''' by Ceui (IN)
+
+=== Artist ===
+The Artist playlist contains 18 anime songs sung by Annabel (1-7) and Ceui (8-18) that were released prior to the ''KoiChoco'' anime adaptation in Summer 2012.
+
+# '''Taishou a''' by Annabel from ''Higurashi When They Cry: Kai'' (2007)
+# '''Manazashi''' by Annabel from ''Higurashi When They Cry: Rei'' (2009)
+# '''My heaven''' by Annabel from ''Canaan'' (2009)
+# '''Akashi''' by Annabel from ''Katanagatari'' (2010)
+# '''Light of Dawn''' by Annabel from ''The Book of Bantorra'' (2009)
+# '''anamnesis''' by Annabel from ''Another'' (2012)
+# '''Above your hand''' by Annabel from ''Sankarea: Undying Love'' (2012)
+# '''Madoromi''' '''no Rakuen''' by Ceui from ''Shattered Angels'' (2007)
+# '''Binkan na Fuukei''' by Ceui from ''Sola'' (2007)
+# '''mellow melody''' by Ceui from ''Sola'' (2007)
+# '''espacio''' by Ceui from ''The Girl Who Leapt Through Space'' (2009)
+# '''Hikari to Yami to Toki no Hate''' by Ceui from ''Munto'' (2009)
+# '''Kokoro no Tsubasa''' by Ceui from ''Munto'' (2009)
+# '''Centifolia''' by Ceui from ''Sweet Blue Flowers'' (2009)
+# '''Last Inferno''' by Ceui from ''The Legend of the Legendary Heroes'' (2010)
+# '''Truth Of My Destiny''' by Ceui from ''The Legend of the Legendary Heroes'' (2010)
+# '''Energy''' by Ceui from ''The Legend of the Legendary Heroes'' (2010)
+# '''Stardust Melodia''' by Ceui from ''Horizon in the Middle of Nowhere'' (2011)
+
+=== Ending ===
+18 endings have their own dedicated songs, curated from anime songs (excluding C1, PK, and XY) spanning 2006 to 2024. This playlist was also curated by the creator.
+
+* '''A1''': '''Mephisto''' by Ziyoou-vachi from ''Oshi no Ko'' (2023)
+* '''B1''': '''Fiction''' by sumika from ''Wotakoi: Love Is Hard for Otaku'' (2018)
+* '''C1''': '''Irodori Canvas''' by SUGAR RUSH from ''Blue Archive'' (2021, released 2024)
+* '''D1''': '''STYX HELIX''' by MYTH & ROID from ''Re:ZERO -Starting Life in Another World-'' (2016)
+* '''E1''': '''Kara no Hako''' by Rina, Yuri from ''Girls Band Cry'' (2024)
+* '''PK''': '''Unwelcome School''' by Mitsukiyo from ''Blue Archive'' (2021)
+* '''PX''': '''This Game''' by Konomi Suzuki from ''No Game No Life'' (2014)
+* '''PY''': '''Indoor Outdoor''' by Nor from ''Blue Archive'' (2021)
+* '''S1''': '''Satoudama no Tsuki''' by yanaginagi from ''Kino's Journey -the Beautiful World- the Animated Series'' (2017)
+* '''S2''': '''Daisy''' by STEREO DIVE FOUNDATION from ''Beyond the Boundary'' (2013)
+* '''S3''': '''Heart wa Oteage''' by Airi Suzuki from ''Kaguya-sama: Love Is War -Ultra Romantic-'' (2022)
+* '''SX''': '''Kaeru Basho''' by Thelma Aoyama from ''Doraemon: Nobita's Great Battle of the Mermaid King'' (2010)
+* '''XS''': '''Suneo Oboccha Mambo''' by Tomokazu Seki from ''Doraemon'' (2005, released 2006)
+* '''XY''': '''INTERNET ANGEL''' by OMGkawaiiAngel from ''Needy Streamer Overload'' (2022)
+* '''Z1''': '''1-nichi wa 25-jikan.''' by Anna Tsurushima from ''Jellyfish Can't Swim in the Night'' (2024)
+* '''Z2''': '''Michishirube''' by Minori Chihara from ''Violet Evergarden'' (2018)
+* '''Z3''': '''Koe Naki Sakana''' by Shin Kawasaki (Kari) from ''Girls Band Cry'' (2024)
+* '''Z4''': '''LOST LOVE''' by Michael James from ''The Laws of the Universe: Part 0'' (2015)
+
+=== Others ===
+
+* '''Decision 2010''' by Gordon Miller is used as the dedicated Election Night theme.
+* '''Today''' by Adam Gubman is used as the default Ending theme for endings without dedicated Ending songs.
+
+== Trivia ==
+
+* There are a few naming differences between the original ''KoiChoco'' and the mod: 食品研究部 (''Shokuhin Kenkyū-bu'' or ''Shokken'') is translated as Culinary Research Club (CRC) instead of Food Research Club (FRC), the primary media outlet is ''Asougi'' (a nod to [https://en.wikipedia.org/wiki/Dohna_Dohna:_Let%27s_Do_Bad_Things_Together ''Dohna Dohna: Let's Do Bad Things Together'']) instead of Anti-Suppression Paper (ASP) as seen in English adaptations of ''KoiChoco'', and Security's splinter faction is called ''Katagiri'' instead of ''Katahira''.
+* Satsuki's replacement running mate options are nods to ''[https://en.wikipedia.org/wiki/Gakuen_Idolmaster Gakuen Idolmaster]'': Fujita Kotone, Hanami Saki, and Tsukimura Temari are the three members of the Re;IRIS group.
+* The mod introduces new entities and characters: Asahara Tomoki from Dokkei256 (a nod to [https://en.wikipedia.org/wiki/Nikkei_225 ''Nikkei 225'']), Kirsche Verstahl from KitsuNews (a nod to both [https://virtualyoutuber.fandom.com/wiki/Kirsche ''Kirsche Verstahl (Virtual YouTuber)'']and [https://en.wikipedia.org/wiki/Fox_News ''Fox (kitsune in Japanese) News'']), Veritas (a nod to [https://bluearchive.fandom.com/wiki/Veritas ''Veritas (Blue Archive)'']), and Tomoshita Ami (a nod to [https://bluearchive.fandom.com/wiki/Tomoshita_Ami ''Tomoshita Ami (Blue Archive)'']).
+* The mod contains a lot of Indonesian references. The main commerical district of Ginji-cho is imagined as Little Jakarta due to the wave of Indonesian immigrants settling in the area during the 1960s, mostly working in the service industry. Indonesian food items such as ''Kopiko'', ''Indomie'', and satay are frequently mentioned.
+* The mod places Takafuji Academy and Ginji-cho as stops on the Meijō Line (a nod to [https://en.wikipedia.org/wiki/Meij%C5%8D_Line ''Meijō Line (Nagoya)'']) alongside the real-life [https://en.wikipedia.org/wiki/Horita_Station_(Nagoya_Municipal_Subway) ''Horita Station''].
+* Kirsche Verstahl is written as a conspiracy theorist and columnist for KitsuNews. She's born in Düsseldorf (also known as "Little Tokyo on the Rhine"), and she frequently slips back into speaking German whenever she's agitated.
+
+== External Links ==
+
+* [https://campaigntrailshowcase.com/campaign-trail/?modName=2010TK 2010 Takafuji on Campaign Trail Showcase]
+* [https://github.com/Frittutisna/Takafuji 2010 Takafuji on GitHub]
+* [https://en.wikipedia.org/wiki/Love,_Election_and_Chocolate ''Love, Election and Chocolate'' on Wikipedia]
+
+== References ==
+<references />
+[[Category:Mods]]
+[[Category:2026 scenarios]]
+[[Category:2010s]]
+[[Category:Fan works]]
+[[Category:Choose your own adventure]]
