@@ -321,8 +321,9 @@ function syncElectionNightBroadcast() {
             share   : share,
         };
     }).filter(function (d) {
-        const isNuked = typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[d.pk];
-        return !isNuked && (d.votes > 0 || d.pk === 1001 || d.pk === 1002 || d.pk === 1003 || (isPrimary && (d.pk === 1004 || d.pk === 1005)));
+        const isNuked       = typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[d.pk];
+        const ayameInRunoff = d.pk === 1004 && typeof takafujiState !== "undefined" && takafujiState && Boolean(takafujiState.ayamePassed);
+        return !isNuked && (d.votes > 0 || d.pk === 1001 || d.pk === 1002 || d.pk === 1003 || ayameInRunoff || (isPrimary && (d.pk === 1004 || d.pk === 1005)));
     });
 
     rowsData.sort(function (a, b) {return b.votes - a.votes || a.pk - b.pk});
