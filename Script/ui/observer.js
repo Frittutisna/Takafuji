@@ -20,6 +20,8 @@ if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") 
             syncMusicPlayerMode         ();
             rewriteVisitConfirmText     (gw);
 
+            if (typeof window !== "undefined" && typeof window.takafujiSyncHiddenAnswerHints === "function") window.takafujiSyncHiddenAnswerHints();
+
             const frd = document.getElementById("final_results_description");
             if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
 
@@ -39,6 +41,8 @@ if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") 
                 patchEndGameScreens         (gw);
                 syncElectionNightBroadcast  ();
                 syncMusicPlayerMode         ();
+
+                if (typeof window !== "undefined" && typeof window.takafujiSyncHiddenAnswerHints === "function") window.takafujiSyncHiddenAnswerHints();
             } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
         }
 

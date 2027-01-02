@@ -86,8 +86,8 @@ function hideStateSummaryEvPv(root) {
             btn.style.textTransform = "none";
         } else if (/^(Overall Results Details|Details|Further Reading|Reference)$/i.test(t)) {
             btn.style.display = "none";
-        } else if (/^Play Again!?$/i.test(t) && t !== "Play Again") {
-            btn.textContent         = "Play Again";
+        } else if (/^Play Again!?$/i.test(t) || (btn.id === "play_again_button" && t !== "Replay")) {
+            btn.textContent         = "Replay";
             btn.style.textTransform = "none";
         }
     });
@@ -281,7 +281,7 @@ function styleResultsTable(tbl, omitPercent) {
 
 function patchEndGameScreens(root) {
     if (!root || !root.querySelectorAll) return;
-    const endNavLabels = new Set(["Results", "Map", "Breakdown", "Details", "Reference", "Play Again"]);
+    const endNavLabels = new Set(["Results", "Map", "Breakdown", "Details", "Reference", "Play Again", "Replay"]);
 
     root.querySelectorAll("button").forEach(function (btn) {
         if (!endNavLabels.has((btn.textContent || "").trim())) return;

@@ -195,10 +195,12 @@ def _format_var_changes(effects, mode):
 
         if op == "ending": out.append({"var": "Ending", "change": f"= {val}"})
         elif v in allowed:
-            if op == "set": out.append({"var": v, "change": f"= {val}"})
-            elif op == "add":
-                sign = "+" if val >= 0 else ""
-                out.append({"var": v, "change": f"{sign}{val}"})
+            disp_val = -val if (mode == "satsuki" and v in ("Clubs", "FinAid") and isinstance(val, (int, float))) else val
+
+            if      op == "set": out.append({"var": v, "change": f"= {disp_val}"})
+            elif    op == "add":
+                sign = "+" if disp_val >= 0 else ""
+                out.append({"var": v, "change": f"{sign}{disp_val}"})
 
     return out
 

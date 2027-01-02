@@ -25788,28 +25788,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
         }
 
-        if (typeof campaignTrail_temp !== "undefined") {
-            const st = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState : null;
-
-            const hasFeedback = Boolean(document.getElementById("feedback_window") || Array.from(document.querySelectorAll(".overlay_window")).some(function (ov) {
-                if (ov.id === "visit_window" || ov.id === "election_night_window" || ov.id === "new_game_window" || ov.id === "confirm_info" || ov.id === "election_winner_window") return false;
-                if (ov.style && ov.style.display === "none")                                                                                                                        return false;
-
-                const h3    = ov.querySelector("h3");
-                const title = h3 ? (h3.textContent || "").trim() : "";
-
-                return /advisor\s+feedback|feedback/i.test(title) || Boolean(ov.querySelector("#ok_button"));
-            }));
-
-            const activeQid     = st ? (hasFeedback && st.lastAnsweredQid ? st.lastAnsweredQid : st.currentQid) : null;
-            const swapVpPhotos  = activeQid === "Q15V" || activeQid === "Q30V";
-            const leftUrl       = swapVpPhotos ? campaignTrail_temp.running_mate_image_url  : campaignTrail_temp.candidate_image_url;
-            const rightUrl      = swapVpPhotos ? campaignTrail_temp.candidate_image_url     : campaignTrail_temp.running_mate_image_url;
-
-            if (candPic && leftUrl  && candPic  .getAttribute("src") !== leftUrl)   candPic .setAttribute("src", leftUrl);
-            if (rmPic   && rightUrl && rmPic    .getAttribute("src") !== rightUrl)  rmPic   .setAttribute("src", rightUrl);
-        }
-
         if (!sign) return;
 
         const isSatsuki = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.candidate_last_name === "Satsuki");
@@ -29686,8 +29664,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 btn.style.textTransform = "none";
             } else if (/^(Overall Results Details|Details|Further Reading|Reference)$/i.test(t)) {
                 btn.style.display = "none";
-            } else if (/^Play Again!?$/i.test(t) && t !== "Play Again") {
-                btn.textContent         = "Play Again";
+            } else if (/^Play Again!?$/i.test(t) || (btn.id === "play_again_button" && t !== "Replay")) {
+                btn.textContent         = "Replay";
                 btn.style.textTransform = "none";
             }
         });
@@ -29881,7 +29859,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function patchEndGameScreens(root) {
         if (!root || !root.querySelectorAll) return;
-        const endNavLabels = new Set(["Results", "Map", "Breakdown", "Details", "Reference", "Play Again"]);
+        const endNavLabels = new Set(["Results", "Map", "Breakdown", "Details", "Reference", "Play Again", "Replay"]);
 
         root.querySelectorAll("button").forEach(function (btn) {
             if (!endNavLabels.has((btn.textContent || "").trim())) return;
@@ -31168,9 +31146,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const ct        = campaignTrail_temp;
         const playerPk  = Number(ct.candidate_id || (typeof TAKAFUJI_MODE !== "undefined" && TAKAFUJI_MODE === "satsuki" ? 1002 : 1001));
 
+        const swapped               = Boolean(typeof takafujiState !== "undefined" && takafujiState && takafujiState.vpPhotosSwapped);
         ct.running_mate_id          = vp.pk;
         ct.running_mate_last_name   = vp.last_name;
-        ct.running_mate_image_url   = vp.image_url;
+
+        if (swapped)    ct.candidate_image_url      = vp.image_url;
+        else            ct.running_mate_image_url   = vp.image_url;
 
         const candObj = (ct.candidate_json || []).find(function (c) {return Number(c.pk) === Number(vp.pk)});
         if (candObj) ct.selected_running_mate = candObj;
@@ -31226,7 +31207,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             takafujiState.pendingVpPick = null;
         }
 
-        const rmPic = document.getElementById("running_mate_pic");
+        const rmPic = document.getElementById(swapped ? "candidate_pic" : "running_mate_pic");
         if (rmPic) rmPic.src = vp.image_url;
 
         const sign = document.getElementById("campaign_sign");
@@ -31791,6 +31772,50 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (typeof startVariableObserver === "function") startVariableObserver();
         }
 
+        function syncHiddenAnswerHints() {
+            const qForm = document.getElementById("question_form");
+            if (!qForm) return;
+
+            const inputs = Array.from(qForm.querySelectorAll("input[name='game_answers']"));
+            if (!inputs.length || !inputs.some(function (inp) {return isHiddenOutcomeAnswer(inp.value)})) return;
+
+            if (!qForm.dataset.tkHiddenHintObs) {
+                qForm.dataset.tkHiddenHintObs = "1";
+
+                const hintObs = new MutationObserver(function () {syncHiddenAnswerHints()});
+                hintObs.observe(qForm, {childList: true, subtree: true, attributes: true, attributeFilter: ["style"]});
+            }
+
+            const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+            const paSet     = new Set((ct && Array.isArray(ct.player_answers) ? ct.player_answers : []).map(Number));
+            const answered  = inputs.some   (function (inp) {return paSet.has(Number(inp.value))});
+            const labels    = inputs.map    (function (inp) {return qForm.querySelector('label[for="' + CSS.escape(inp.id) + '"]')}).filter(Boolean);
+
+            if (!answered) {
+                for (const lbl of labels) {
+                    const st = (lbl.getAttribute("style") || "").trim();
+
+                    if (st) {
+                        qForm.dataset.tkHiddenHintStyle = st;
+                        break;
+                    }
+                }
+
+                return;
+            }
+
+            const savedStyle = qForm.dataset.tkHiddenHintStyle || "";
+
+            for (const lbl of labels) {
+                const curStyle = (lbl.getAttribute("style") || "").trim();
+                if (!curStyle) continue;
+
+                if (savedStyle) {
+                    if (curStyle !== savedStyle) lbl.setAttribute("style", savedStyle);
+                } else if (lbl.style.backgroundColor && lbl.style.backgroundColor !== "rgba(255, 255, 0, 0.3)") lbl.style.backgroundColor = "rgba(255, 255, 0, 0.3)";
+            }
+        }
+
         const bcEl = document.getElementById("benefitcontent");
 
         if (bcEl) {
@@ -31798,7 +31823,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
             bcObs.observe(bcEl, {childList: true});
         }
 
-        window.renderVariableChanges = renderTakafujiVariableChanges;
+        window.renderVariableChanges            = renderTakafujiVariableChanges;
+        window.takafujiSyncHiddenAnswerHints    = syncHiddenAnswerHints;
+
+        syncHiddenAnswerHints();
         if (typeof variableChanges !== "undefined" && variableChanges && variableChanges.enabled) renderTakafujiVariableChanges();
     })();
 
@@ -32998,6 +33026,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 syncMusicPlayerMode         ();
                 rewriteVisitConfirmText     (gw);
 
+                if (typeof window !== "undefined" && typeof window.takafujiSyncHiddenAnswerHints === "function") window.takafujiSyncHiddenAnswerHints();
+
                 const frd = document.getElementById("final_results_description");
                 if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
 
@@ -33017,6 +33047,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     patchEndGameScreens         (gw);
                     syncElectionNightBroadcast  ();
                     syncMusicPlayerMode         ();
+
+                    if (typeof window !== "undefined" && typeof window.takafujiSyncHiddenAnswerHints === "function") window.takafujiSyncHiddenAnswerHints();
                 } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
             }
 
@@ -33071,6 +33103,7 @@ const takafujiState = {
     vp                  : null,
     vpPk                : null,
     vpSwaps             : 0,
+    vpPhotosSwapped     : false,
     pendingVpPick       : null,
     vpAppliedMults      : [],
     primaryActive       : false,
@@ -34951,6 +34984,15 @@ cyoAdventure = function (a) {
 
     takafujiState.currentQid = nextQid;
     if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
+
+    const wantVpSwap = nextQid === "Q30V";
+
+    if (wantVpSwap !== Boolean(takafujiState.vpPhotosSwapped)) {
+        const tmpImg                                = campaignTrail_temp.candidate_image_url;
+        campaignTrail_temp.candidate_image_url      = campaignTrail_temp.running_mate_image_url;
+        campaignTrail_temp.running_mate_image_url   = tmpImg;
+        takafujiState.vpPhotosSwapped               = wantVpSwap;
+    }
 
     if (takafujiState.primaryPassed && takafujiState.vp && !isYuukiVpAvailable(takafujiState.vp)) {
         const droppedVp = takafujiState.vp;

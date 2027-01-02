@@ -333,6 +333,50 @@
         if (typeof startVariableObserver === "function") startVariableObserver();
     }
 
+    function syncHiddenAnswerHints() {
+        const qForm = document.getElementById("question_form");
+        if (!qForm) return;
+
+        const inputs = Array.from(qForm.querySelectorAll("input[name='game_answers']"));
+        if (!inputs.length || !inputs.some(function (inp) {return isHiddenOutcomeAnswer(inp.value)})) return;
+
+        if (!qForm.dataset.tkHiddenHintObs) {
+            qForm.dataset.tkHiddenHintObs = "1";
+
+            const hintObs = new MutationObserver(function () {syncHiddenAnswerHints()});
+            hintObs.observe(qForm, {childList: true, subtree: true, attributes: true, attributeFilter: ["style"]});
+        }
+
+        const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        const paSet     = new Set((ct && Array.isArray(ct.player_answers) ? ct.player_answers : []).map(Number));
+        const answered  = inputs.some   (function (inp) {return paSet.has(Number(inp.value))});
+        const labels    = inputs.map    (function (inp) {return qForm.querySelector('label[for="' + CSS.escape(inp.id) + '"]')}).filter(Boolean);
+
+        if (!answered) {
+            for (const lbl of labels) {
+                const st = (lbl.getAttribute("style") || "").trim();
+
+                if (st) {
+                    qForm.dataset.tkHiddenHintStyle = st;
+                    break;
+                }
+            }
+
+            return;
+        }
+
+        const savedStyle = qForm.dataset.tkHiddenHintStyle || "";
+
+        for (const lbl of labels) {
+            const curStyle = (lbl.getAttribute("style") || "").trim();
+            if (!curStyle) continue;
+
+            if (savedStyle) {
+                if (curStyle !== savedStyle) lbl.setAttribute("style", savedStyle);
+            } else if (lbl.style.backgroundColor && lbl.style.backgroundColor !== "rgba(255, 255, 0, 0.3)") lbl.style.backgroundColor = "rgba(255, 255, 0, 0.3)";
+        }
+    }
+
     const bcEl = document.getElementById("benefitcontent");
 
     if (bcEl) {
@@ -340,6 +384,9 @@
         bcObs.observe(bcEl, {childList: true});
     }
 
-    window.renderVariableChanges = renderTakafujiVariableChanges;
+    window.renderVariableChanges            = renderTakafujiVariableChanges;
+    window.takafujiSyncHiddenAnswerHints    = syncHiddenAnswerHints;
+
+    syncHiddenAnswerHints();
     if (typeof variableChanges !== "undefined" && variableChanges && variableChanges.enabled) renderTakafujiVariableChanges();
 })();

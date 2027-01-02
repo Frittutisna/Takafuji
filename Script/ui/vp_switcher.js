@@ -18,9 +18,12 @@ function takafujiApplyVpPick(vp) {
     const ct        = campaignTrail_temp;
     const playerPk  = Number(ct.candidate_id || (typeof TAKAFUJI_MODE !== "undefined" && TAKAFUJI_MODE === "satsuki" ? 1002 : 1001));
 
+    const swapped               = Boolean(typeof takafujiState !== "undefined" && takafujiState && takafujiState.vpPhotosSwapped);
     ct.running_mate_id          = vp.pk;
     ct.running_mate_last_name   = vp.last_name;
-    ct.running_mate_image_url   = vp.image_url;
+
+    if (swapped)    ct.candidate_image_url      = vp.image_url;
+    else            ct.running_mate_image_url   = vp.image_url;
 
     const candObj = (ct.candidate_json || []).find(function (c) {return Number(c.pk) === Number(vp.pk)});
     if (candObj) ct.selected_running_mate = candObj;
@@ -76,7 +79,7 @@ function takafujiApplyVpPick(vp) {
         takafujiState.pendingVpPick = null;
     }
 
-    const rmPic = document.getElementById("running_mate_pic");
+    const rmPic = document.getElementById(swapped ? "candidate_pic" : "running_mate_pic");
     if (rmPic) rmPic.src = vp.image_url;
 
     const sign = document.getElementById("campaign_sign");

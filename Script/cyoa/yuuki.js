@@ -31,6 +31,7 @@ const takafujiState = {
     vp                  : null,
     vpPk                : null,
     vpSwaps             : 0,
+    vpPhotosSwapped     : false,
     pendingVpPick       : null,
     vpAppliedMults      : [],
     primaryActive       : false,
@@ -1911,6 +1912,15 @@ cyoAdventure = function (a) {
 
     takafujiState.currentQid = nextQid;
     if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
+
+    const wantVpSwap = nextQid === "Q30V";
+
+    if (wantVpSwap !== Boolean(takafujiState.vpPhotosSwapped)) {
+        const tmpImg                                = campaignTrail_temp.candidate_image_url;
+        campaignTrail_temp.candidate_image_url      = campaignTrail_temp.running_mate_image_url;
+        campaignTrail_temp.running_mate_image_url   = tmpImg;
+        takafujiState.vpPhotosSwapped               = wantVpSwap;
+    }
 
     if (takafujiState.primaryPassed && takafujiState.vp && !isYuukiVpAvailable(takafujiState.vp)) {
         const droppedVp = takafujiState.vp;

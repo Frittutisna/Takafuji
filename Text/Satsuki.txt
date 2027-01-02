@@ -183,7 +183,7 @@ and Hazuki stops looking at you in the hallway altogether.)
 ("Sorrysorrysorrysorrysorrysorrysorry. Isawhazukiscramblinglikeazombieandthenandthen-"
 You let him catch his breath before he explains everything.
 You wake up with neck pain from staring at the ceiling all night long.)
-{Yuuki += 5, Hazuki += 1, Optics -= 1}
+{Yuuki += 2, Hazuki += 1, Optics -= 1}
 [ ] Get only the bare minimum explanation needed, then send him out ASAP
 ("I was just out to get some fresh air when I saw her scrambling like a zombie."
 "Don't do anything this stupid ever again," you say, before ushering him out as the footsteps fade.)
@@ -267,7 +267,7 @@ Hidaka jots down two lines and looks mildly disappointed that she didn't take th
 [ ] We hear the concerns from clubs and FinAid students, and our administration will keep an open door for every appeal
 (The middle rows nod appreciatively, though Ami's jaw tightens the second the words leave her mouth.
 Backstage, she doesn't look at you for five minutes.)
-{Clubs -= 2, FinAid -= 1, Optics -= 2, Poll += 2, Conservatives -= 1, Ami -= 2}
+{Clubs -= 2, FinAid -= 1, Optics -= 2, Poll += 2, Yuuki += 1, Conservatives -= 1, Ami -= 2}
 
 Q15P. [Town Hall] Hidaka turns next to you.
 "How do you answer critics who say that your Grant Conversion
@@ -474,12 +474,12 @@ How does your campaign react?
 [ ] Quietly offer the club a spare room
 (No press release; you just slide a spare room key across the desk.
 Mifuyu bows twice and slips it into her pocket before anyone from Asougi sees.)
-{Yuuki += 3, Optics -= 1, Poise += 1}
+{Yuuki += 2, Optics -= 1, Poise += 1}
 [ ] Pause the campaign and visit the CRC clubroom
 (You cancel an afternoon briefing to check on them.
 You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it.
 Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs.)
-{Yuuki += 5, Optics -= 3, Poll += 3, Staff -= 2, Conservatives -= 1, Ami -= 2}
+{Yuuki += 3, Optics -= 3, Poll += 3, Staff -= 2, Conservatives -= 1, Ami -= 2}
 
 Q21. [Crisis] Asougi catches wind of the vendor fight and runs a new piece
 implicating Chisato's father, alleging he's using his daughter to push Takos out of business.

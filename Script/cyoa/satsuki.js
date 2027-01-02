@@ -29,6 +29,7 @@ const takafujiState = {
     slot                : 0,
     vp                  : null,
     vpPk                : null,
+    vpPhotosSwapped     : false,
     pendingVpPick       : null,
     vpAppliedMults      : [],
     forcedEnding        : null,
@@ -117,10 +118,12 @@ function formatVarChanges(effects) {
     for (const eff of effects || []) {
         const {var: v, op, val} = eff;
 
-        if (op === "ending")out.push({var: "Ending", change: "= " + val});
+        if (op === "ending") out.push({var: "Ending", change: "= " + val});
         else if (SATSUKI_STATE_VARS.has(v)) {
-            if      (op === "set") out.push({var: v, change: "= " + val});
-            else if (op === "add") out.push({var: v, change: (val >= 0 ? "+" : "") + val});
+            const dispVal = (v === "Clubs" || v === "FinAid") ? (-val || 0) : val;
+
+            if      (op === "set") out.push({var: v, change: "= "                       + dispVal});
+            else if (op === "add") out.push({var: v, change: (dispVal >= 0 ? "+" : "")  + dispVal});
         }
     }
 
@@ -977,7 +980,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (yuukiOut && (qid === "Q16" || qid === "Q20" || qid === "Q21")) previewOut.effects = previewOut.effects.filter(e => e.var !== "Yuuki");
+        if (yuukiOut && (qid === "Q15V" || qid === "Q16" || qid === "Q20" || qid === "Q21")) previewOut.effects = previewOut.effects.filter(e => e.var !== "Yuuki");
         previewOut.effects = mergeEffects(previewOut.effects);
 
         campaignTrail_temp.answers_json.push({
@@ -1146,6 +1149,15 @@ cyoAdventure = function (a) {
 
     takafujiState.currentQid = nextQid;
     if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
+
+    const wantVpSwap = nextQid === "Q15V";
+
+    if (wantVpSwap !== Boolean(takafujiState.vpPhotosSwapped)) {
+        const tmpImg                                = campaignTrail_temp.candidate_image_url;
+        campaignTrail_temp.candidate_image_url      = campaignTrail_temp.running_mate_image_url;
+        campaignTrail_temp.running_mate_image_url   = tmpImg;
+        takafujiState.vpPhotosSwapped               = wantVpSwap;
+    }
 
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
     if (typeof window !== "undefined" && typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
