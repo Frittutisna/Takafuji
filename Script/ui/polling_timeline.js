@@ -118,7 +118,7 @@ function takafujiRecordTimelineStep(info) {
     const afterShares = tlCaptureCurrentShares(false);
 
     takafujiTimelineState.points.push({
-        kind            : "question",
+        kind            : info.kind || "question",
         qNum            : Number(info.qNum) || (takafujiTimelineState.points.length + 1),
         qid             : info.qid || "",
         label           : String(Number(info.qNum) || (takafujiTimelineState.points.length + 1)),
@@ -129,6 +129,13 @@ function takafujiRecordTimelineStep(info) {
     });
 
     takafujiTimelineState.lastShares = afterShares;
+}
+
+function takafujiMarkTimelineExit(label) {
+    const pts = takafujiTimelineState.points;
+    if (!pts.length) return;
+
+    pts[pts.length - 1].exitLabel = String(label || "Withdrew");
 }
 
 function takafujiRecordTimelineTransfer(info) {
@@ -209,6 +216,13 @@ function tlBuildTooltipHtml(pt, candMeta) {
 
     if      (pt.kind === "start")       headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Opening</span></div>';
     else if (pt.kind === "transfer")    headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Primary</span></div>';
+
+    else if (pt.kind === "simulated") headerHtml =
+        '<div class="tk-tl-tt-head is-centered">' +
+            '<span class="tk-tl-tt-qnum">Q' + pt.qNum + ' (Simulated)</span>' +
+            (pt.questionText ? '<div class="tk-tl-tt-ans">' + tlEscapeHtml(pt.questionText) + '</div>' : '') +
+        '</div>';
+
     else headerHtml =
         '<div class="tk-tl-tt-head">' +
             '<div class="tk-tl-tt-q"><span class="tk-tl-tt-qnum">Q' + pt.qNum + ':</span> ' + tlEscapeHtml(pt.questionText) + '</div>' +
@@ -397,13 +411,21 @@ function renderTakafujiTimelinePanel(panel) {
     });
 
     seriesPts.forEach(function (pt, i) {
-        if (pt.kind !== "transfer") return;
-        const x = xFor(i);
+        if (pt.kind === "transfer") {
+            const x = xFor(i);
 
-        plotParts.push(
-            '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
-            '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">Primary</text>'
-        );
+            plotParts.push(
+                '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
+                '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">Primary</text>'
+            );
+        } else if (pt.exitLabel) {
+            const x = xFor(i);
+
+            plotParts.push(
+                '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
+                '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">' + tlEscapeHtml(pt.exitLabel) + '</text>'
+            );
+        }
     });
 
     const pointCoordsByCand = {};
@@ -457,7 +479,7 @@ function renderTakafujiTimelinePanel(panel) {
     let lastQIdx = -1;
     let lastQNum = 0;
 
-    for (let i = n - 1; i >= 0; i--) if (seriesPts[i].kind === "question") {
+    for (let i = n - 1; i >= 0; i--) if (seriesPts[i].kind === "question" || seriesPts[i].kind === "simulated") {
         lastQIdx = i;
         lastQNum = seriesPts[i].qNum;
 
@@ -468,7 +490,7 @@ function renderTakafujiTimelinePanel(panel) {
 
     for (let i = 1; i < n; i++) {
         const pt = seriesPts[i];
-        if (pt.kind !== "question") continue;
+        if (pt.kind !== "question" && pt.kind !== "simulated") continue;
 
         const isLast = i === lastQIdx;
         const isFive = pt.qNum % 5 === 0;
@@ -650,6 +672,7 @@ function hideTakafujiTimelineView() {
 if (typeof window !== "undefined") {
     window.takafujiEnsureTimelineBaseline   = tlEnsureBaseline;
     window.takafujiRecordTimelineStep       = takafujiRecordTimelineStep;
+    window.takafujiMarkTimelineExit         = takafujiMarkTimelineExit;
     window.takafujiRecordTimelineTransfer   = takafujiRecordTimelineTransfer;
     window.takafujiFinalizeTimeline         = takafujiFinalizeTimeline;
     window.takafujiShowTimelineView         = showTakafujiTimelineView;

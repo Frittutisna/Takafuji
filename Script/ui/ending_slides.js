@@ -219,9 +219,12 @@ function tkBuildWikiSlide(ctx) {
         runner_up_top_precinct  : tkEscHtml(stats.runnerTopPrec.name),
         runner_up_top_pct       : tkFmtPct(stats.runnerTopPrec.pct),
         closest_precinct        : tkEscHtml(stats.closestPrecinct.name),
-        closest_margin          : tkFmtInt(stats.closestPrecinct.margin),
-        upset_note              : upsetNote,
-        player_short            : mode === "yuuki" ? "Oojima" : "Shinonome"
+        closest_margin                  : tkFmtInt(stats.closestPrecinct.margin),
+        upset_note                      : upsetNote,
+        player_short                    : mode === "yuuki" ? "Oojima" : "Shinonome",
+        runoff_primary_fail_lead_field  : state.ayamePassed ? "the Big Three contenders and Shirakawa Ayame" : "the Big Three contenders",
+        runoff_primary_fail_field       : state.ayamePassed ? "to the Big Three contenders and Shirakawa Ayame" : "exclusively to the Big Three contenders",
+        forfeit_remaining_cands         : state.ayamePassed ? "Satsuki, Moheiji, and Ayame" : "Satsuki and Moheiji"
     };
 
     const title = tkRenderWikiTemplate("Title", vars) || "2010 Takafuji Academy Student Council Presidential Election";
@@ -275,38 +278,44 @@ function tkBuildWikiSlide(ctx) {
     campSubchapters.push({title: "Primary Race and Qualification", html: tkWikiParagraphsHtml(primParts)});
 
     if (hadRunoff) {
-        const midParts  = [];
-        const poise     = Number(state.Poise) || 0;
+        const isDormForfeit = code === "Z4";
 
-        if      (poise >= 3)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallHigh", vars));
-        else if (poise >= 0)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallMid",  vars));
-        else                    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallLow",  vars));
+        if (!isDormForfeit) {
+            const midParts  = [];
+            const poise     = Number(state.Poise) || 0;
 
-        if (mode === "yuuki") {
-            const chisatoLeft = (Number(state.Chisato) || 0) <= -50 && !flags["chisatoReconciled"];
+            if      (poise >= 3)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallHigh", vars));
+            else if (poise >= 0)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallMid",  vars));
+            else                    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallLow",  vars));
 
-            if      (chisatoLeft)                           midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoLeft",        vars));
-            else if (flags["chisatoReconciled"])            midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoReconciled",  vars));
-            if      (flags["nonchanLeft"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/NonchanLeft",        vars));
-            if      (flags["reijiJoined"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ReijiJoined",        vars));
-            if      ((Number(state.Mouri)   || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MouriBurned",        vars));
-            if      ((Number(state.Moheiji) || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MoheijiHostile",     vars));
-        } else {
-            midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/MetroAndFinAid", vars));
+            if (mode === "yuuki") {
+                const chisatoLeft = (Number(state.Chisato) || 0) <= -50 && !flags["chisatoReconciled"];
 
-            if      (flags["hazukiReconciled"]      || (Number(state.Hazuki) || 0)  >= 2) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiReconciled",   vars));
-            else if ((Number(state.Hazuki)          || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiIcy",          vars));
-            if      ((Number(state.Conservatives)   || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/ConservativesLow",   vars));
+                if      (chisatoLeft)                           midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoLeft",        vars));
+                else if (flags["chisatoReconciled"])            midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoReconciled",  vars));
+                if      (flags["nonchanLeft"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/NonchanLeft",        vars));
+                if      (flags["reijiJoined"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ReijiJoined",        vars));
+                if      ((Number(state.Mouri)   || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MouriBurned",        vars));
+                if      ((Number(state.Moheiji) || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MoheijiHostile",     vars));
+            } else {
+                midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/MetroAndFinAid", vars));
+
+                if      (flags["hazukiReconciled"]      || (Number(state.Hazuki) || 0)  >= 2) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiReconciled",   vars));
+                else if ((Number(state.Hazuki)          || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiIcy",          vars));
+                if      ((Number(state.Conservatives)   || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/ConservativesLow",   vars));
+            }
+
+            campSubchapters.push({title: "Town Hall and Mid-Campaign Controversies", html: tkWikiParagraphsHtml(midParts)});
         }
 
-        campSubchapters.push({title: "Town Hall and Mid-Campaign Controversies", html: tkWikiParagraphsHtml(midParts)});
         const closeParts = [];
 
         if (mode === "yuuki") {
             if (seenQids["Q36BCD-Alt"] || (Number(state.Eighty) || 0) > 0)  closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/EightyCrisis",         vars));
             if (state.Route === "E")                                        closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/RouteE",               vars));
             else if (seenQids["Q38ABCD"])                                   closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/MidnightChallenge",    vars));
-            if (isYuukiForfeit)                                             closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/Forfeit",              vars));
+            if      (isDormForfeit)                                         closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/ForfeitDorm",          vars));
+            else if (isYuukiForfeit)                                        closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/Forfeit",              vars));
             else                                                            closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Standard",                   vars));
         } else {
             if      (flags["DateRevealed"])                 closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/DateRevealed",   vars));

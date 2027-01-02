@@ -324,8 +324,23 @@ function takafujiTransferEliminatedVoters(eliminatedPks, transferMap, precinctOv
         }
     }
 
-    takafujiTransferState.elimPks       = elimList.slice();
-    takafujiTransferState.elimWeights   = recordedWeights;
+    const prevElims = Array.isArray(takafujiTransferState.elimPks) ? takafujiTransferState.elimPks.slice() : [];
+    for (const pk of elimList) if (!prevElims.includes(pk)) prevElims.push(pk);
+
+    const prevWeights = (takafujiTransferState.elimWeights && typeof takafujiTransferState.elimWeights === "object") ? takafujiTransferState.elimWeights : {};
+
+    for (const stKey in recordedWeights) {
+        if (!Object.prototype.hasOwnProperty.call(recordedWeights, stKey))  continue;
+        if (!prevWeights[stKey])                                            prevWeights[stKey] = {};
+
+        for (const eKey in recordedWeights[stKey]) {
+            if (!Object.prototype.hasOwnProperty.call(recordedWeights[stKey], eKey)) continue;
+            prevWeights[stKey][eKey] = recordedWeights[stKey][eKey];
+        }
+    }
+
+    takafujiTransferState.elimPks       = prevElims;
+    takafujiTransferState.elimWeights   = prevWeights;
     takafujiTransferState.hasRunoff     = true;
 
     for (const ePk of elimList) {

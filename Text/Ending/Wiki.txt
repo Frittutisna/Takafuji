@@ -38,7 +38,7 @@ across all 19 campus precincts to elect the successor to outgoing President Mour
 Pre-election coverage focused in part on whether Independent candidate Oojima Yuuki of the Culinary Research Club could reach the 10% Primary cutoff,
 a threshold no non-Big Three candidate had cleared since 2003.
 
-Oojima finished below 10% on Primary Night, ending his candidacy in the first round and leaving the Runoff to the Big Three contenders.
+Oojima finished below 10% on Primary Night, ending his candidacy in the first round and leaving the Runoff to {{runoff_primary_fail_lead_field}}.
 In the second round, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}%
 of the vote ({{win_votes}} votes across {{win_precincts}} precincts).
 
@@ -204,7 +204,7 @@ Volunteers worked the academic hallways and Primary Day festival booths,
 arguing that an Independent presence in the Runoff was necessary to oppose Treasury's Club Reform Plan.
 
 When returns closed at 6:00 PM, Oojima finished short of 10%.
-His elimination ended the Independent campaign on Primary Night and left the Runoff exclusively to the Big Three contenders.
+His elimination ended the Independent campaign on Primary Night and left the Runoff {{runoff_primary_fail_field}}.
 
 Campaign/Primary/Yuuki/Outright:
 Primary Day produced an immediate resolution without a second round.
@@ -314,7 +314,11 @@ The standoff left the CRC room largely empty and produced a contentious Final Pr
 
 Campaign/Closing/Yuuki/Forfeit:
 The closing sequence ended in formal disqualification after Oojima failed to complete the Final Presidential Address protocol under Election Committee bylaws.
-With the Independent slot vacated prior to voting, Satsuki and Moheiji concluded the final broadcast without an Independent opponent.
+With Oojima's slot vacated prior to voting, {{forfeit_remaining_cands}} concluded the final broadcast without him.
+
+Campaign/Closing/Yuuki/ForfeitDorm:
+Oojima's Runoff campaign ended early in formal disqualification following a late-night Women's Dormitory incident reported to the Election Committee.
+With Oojima removed from the ballot, {{forfeit_remaining_cands}} contested the remainder of the Runoff without him.
 
 Campaign/Closing/Satsuki/DateRevealed:
 During the Main Hall cross-examination, Moheiji raised rumors regarding a private outing between Satsuki and Oojima.

@@ -12514,7 +12514,7 @@ const TAKAFUJI_WIKI_ENDING = {
     "Lead/Runoff": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. All enrolled students were eligible to vote under Takafuji's two-round system, in which an open Primary narrowed more than 100 filed candidacies to those clearing the 10% Runoff threshold.\n\nIn the Runoff, {{winner_full}} ({{winner_affiliation}}) defeated {{runner_up_full}} ({{runner_up_affiliation}}) with {{win_pct}}% of the vote ({{win_votes}} votes to {{runner_up_votes}}), carrying {{win_precincts}} of 19 precincts by a margin of {{margin_votes}} votes. Campaign coverage by Asougi, Dokkei256, and KitsuNews centered on the Satsuki's Club Reform Plan, proposed changes to FinAid scholarships, campus procurement rules, and the administrative balance within the Big Three.",
     "Lead/PrimaryWin": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. More than 100 candidates registered for the open Primary, which under Election Committee bylaws advances all candidates receiving at least 10% to a second round unless one contender obtains an absolute majority.\n\n{{winner_full}} ({{winner_affiliation}}) exceeded the 50% threshold on the first ballot with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts), winning the presidency outright. It was the first Takafuji Student Council Presidential Election decided in the Primary since 1994.",
     "Lead/PrimaryAnomaly": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. More than 100 candidates appeared on the Primary ballot, with all enrolled students eligible to participate.\n\nNo candidate reached the 50% majority threshold on Primary Night, while at least one expected Big Three contender failed to clear the 10% Runoff cutoff. Because the resulting bracket departed from standard administrative assumptions, Election Committee clerks conducted extended verification of all 19 precinct sheets before certifying the next stage.",
-    "Lead/YuukiPrimaryFail": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Pre-election coverage focused in part on whether Independent candidate Oojima Yuuki of the Culinary Research Club could reach the 10% Primary cutoff, a threshold no non-Big Three candidate had cleared since 2003.\n\nOojima finished below 10% on Primary Night, ending his candidacy in the first round and leaving the Runoff to the Big Three contenders. In the second round, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts).",
+    "Lead/YuukiPrimaryFail": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Pre-election coverage focused in part on whether Independent candidate Oojima Yuuki of the Culinary Research Club could reach the 10% Primary cutoff, a threshold no non-Big Three candidate had cleared since 2003.\n\nOojima finished below 10% on Primary Night, ending his candidacy in the first round and leaving the Runoff to {{runoff_primary_fail_lead_field}}. In the second round, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts).",
     "Lead/YuukiForfeit": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Independent candidate Oojima Yuuki cleared the 10% Primary threshold to enter the Runoff alongside the Big Three nominees.\n\nPrior to voting day, Oojima's candidacy was formally terminated through disqualification under Election Committee bylaws. With the Independent slot vacated, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts).",
     "Lead/SatsukiWithdraw": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Head Treasurer Shinonome Satsuki entered the election as the polling frontrunner on a platform of deficit reduction and club budget audits.\n\nFollowing an internal leak controversy during the Runoff period, Satsuki formally suspended her candidacy during an appearance at the Annex Hall. Her withdrawal left the remaining Runoff contenders to contest the seat, with {{winner_full}} ({{winner_affiliation}}) winning the presidency with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts).",
     "Background/Oosawa/Base": "The 2010 cycle took place after the collapse of the Oosawa administration, which had ended in resignation and resulted in Security head Mouri Yakumo assuming office as caretaker president. Although Mouri's term restored routine administrative operations, questions regarding departmental oversight and and campus vendor contracts remained active topics in student media.\n\nDissatisfaction with the Big Three was concentrated outside the administrative wings. Representatives from the Arts and Hobbies Wing, the Cultural Annex, and the FinAid Office regularly stated that executive authority circulated among departmental insiders with limited input from smaller clubs and scholarship recipients.",
@@ -12537,7 +12537,7 @@ const TAKAFUJI_WIKI_ENDING = {
     "ElectoralSystem/Outcome/Anomaly": "In 2010, fragmented voting across the Primary ballot prevented any candidate from crossing 50% while knocking at least one major departmental contender below 10%, delaying final certification past midnight.",
     "Campaign/Primary/Yuuki/Passed": "During the pre-Primary period, Oojima Yuuki campaigned with {{vp_name}} as his designated running mate{{vp_swap_note}}. Operations were based out of the Culinary Research Club room, where volunteers collected filing signatures, distributed flyers between classes, and responded to street interviews conducted by Asougi reporter Hidaka. On Primary Day, the campaign concentrated on festival booths and student traffic around the Arts and Hobbies Wing and the FinAid Office.\n\nWhen Primary tallies closed at 6:00 PM, Oojima exceeded the 10% threshold, becoming the first Independent candidate to qualify for the Runoff since 2003. Post-Primary analysis from Dokkei256 attributed his qualification primarily to strong support among small hobby clubs and scholarship recipients.",
     "Campaign/Primary/Yuuki/RouteA": "On the Security-backed track, Oojima's Primary position was further affected by an Election Committee decision disqualifying Katagiri-splinter candidate Shirakawa Ayame for procedural violations. Although Asougi reporters questioned the timing of the ruling, the disqualification stood and consolidated a share of Independent votes behind Oojima ahead of the Runoff.",
-    "Campaign/Primary/Yuuki/Failed": "During the pre-Primary period, Oojima Yuuki campaigned alongside {{vp_name}} in an effort to reach the 10% Runoff cutoff. Volunteers worked the academic hallways and Primary Day festival booths, arguing that an Independent presence in the Runoff was necessary to oppose Treasury's Club Reform Plan.\n\nWhen returns closed at 6:00 PM, Oojima finished short of 10%. His elimination ended the Independent campaign on Primary Night and left the Runoff exclusively to the Big Three contenders.",
+    "Campaign/Primary/Yuuki/Failed": "During the pre-Primary period, Oojima Yuuki campaigned alongside {{vp_name}} in an effort to reach the 10% Runoff cutoff. Volunteers worked the academic hallways and Primary Day festival booths, arguing that an Independent presence in the Runoff was necessary to oppose Treasury's Club Reform Plan.\n\nWhen returns closed at 6:00 PM, Oojima finished short of 10%. His elimination ended the Independent campaign on Primary Night and left the Runoff {{runoff_primary_fail_field}}.",
     "Campaign/Primary/Yuuki/Outright": "Primary Day produced an immediate resolution without a second round. From the earliest precinct reports onward, one candidate maintained a clear lead across both residential and administrative wings, surpassing 50% campus-wide and ending the election on the first ballot.",
     "Campaign/Primary/Satsuki/Base": "Shinonome Satsuki opened her campaign by publishing Treasury's budget projections alongside the Club Reform Plan and FinAid Grant Conversion papers. Running with {{vp_name}} as her running mate, Treasury HQ organized pamphlet distribution across the Library, Treasury HQ, and the 3rd-Year Wing, focusing on fiscal discipline and administrative continuity. On Primary Night, Satsuki led the initial ballot across Treasury's core precincts.",
     "Campaign/Primary/Satsuki/YuukiActive": "Alongside Satsuki and Tatsumi Moheiji, Independent Oojima Yuuki cleared the 10% cutoff on Primary Night. His qualification turned the Runoff into a three-way race and required Treasury to address criticism from both General Affairs and small hobby clubs simultaneously.",
@@ -12558,7 +12558,8 @@ const TAKAFUJI_WIKI_ENDING = {
     "Campaign/Closing/Yuuki/EightyCrisis": "In the final week, the dispute over the 80% Rule intensified after a firework device went off inside the Culinary Research Club room and printed flyers targeting Sumiyoshi Chisato's father appeared across campus. Asougi coverage of the incident and the underlying Takos vendor contracts dominated campus news heading into Election Day.",
     "Campaign/Closing/Yuuki/MidnightChallenge": "On election eve, General Affairs submitted a midnight eligibility challenge against Oojima's candidacy to the Election Committee. Although the committee rejected the challenge and kept Oojima on the ballot, the procedural review occupied both campaigns through the night before polls opened.",
     "Campaign/Closing/Yuuki/RouteE": "In the closing days of the General Affairs arrangement, Moheiji reportedly pressed Oojima to withdraw from the race and deliver an endorsement speech from the Main Hall podium. The standoff left the CRC room largely empty and produced a contentious Final Presidential Address before an unruly audience.",
-    "Campaign/Closing/Yuuki/Forfeit": "The closing sequence ended in formal disqualification after Oojima failed to complete the Final Presidential Address protocol under Election Committee bylaws. With the Independent slot vacated prior to voting, Satsuki and Moheiji concluded the final broadcast without an Independent opponent.",
+    "Campaign/Closing/Yuuki/Forfeit": "The closing sequence ended in formal disqualification after Oojima failed to complete the Final Presidential Address protocol under Election Committee bylaws. With Oojima's slot vacated prior to voting, {{forfeit_remaining_cands}} concluded the final broadcast without him.",
+    "Campaign/Closing/Yuuki/ForfeitDorm": "Oojima's Runoff campaign ended early in formal disqualification following a late-night Women's Dormitory incident reported to the Election Committee. With Oojima removed from the ballot, {{forfeit_remaining_cands}} contested the remainder of the Runoff without him.",
     "Campaign/Closing/Satsuki/DateRevealed": "During the Main Hall cross-examination, Moheiji raised rumors regarding a private outing between Satsuki and Oojima. Satsuki addressed the matter directly on stage rather than issuing a denial, prompting extensive coverage on Asougi and altering voter perceptions of Treasury's candidate during the final days before polls opened.",
     "Campaign/Closing/Satsuki/AmiDismissed": "Treasury HQ underwent a late staff reorganization after leaked audio of a backstage argument between Satsuki and Chief Advisor Ami reached Asougi. Satsuki dismissed Ami from the campaign, leaving remaining aides to manage final-week scheduling and press responses.",
     "Campaign/Closing/Satsuki/LeakContained": "Despite heightened press scrutiny during the final week, Treasury staff maintained strict control over internal briefings and prevented backstage disputes from leaking to Asougi.",
@@ -20344,8 +20345,23 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
         }
 
-        takafujiTransferState.elimPks       = elimList.slice();
-        takafujiTransferState.elimWeights   = recordedWeights;
+        const prevElims = Array.isArray(takafujiTransferState.elimPks) ? takafujiTransferState.elimPks.slice() : [];
+        for (const pk of elimList) if (!prevElims.includes(pk)) prevElims.push(pk);
+
+        const prevWeights = (takafujiTransferState.elimWeights && typeof takafujiTransferState.elimWeights === "object") ? takafujiTransferState.elimWeights : {};
+
+        for (const stKey in recordedWeights) {
+            if (!Object.prototype.hasOwnProperty.call(recordedWeights, stKey))  continue;
+            if (!prevWeights[stKey])                                            prevWeights[stKey] = {};
+
+            for (const eKey in recordedWeights[stKey]) {
+                if (!Object.prototype.hasOwnProperty.call(recordedWeights[stKey], eKey)) continue;
+                prevWeights[stKey][eKey] = recordedWeights[stKey][eKey];
+            }
+        }
+
+        takafujiTransferState.elimPks       = prevElims;
+        takafujiTransferState.elimWeights   = prevWeights;
         takafujiTransferState.hasRunoff     = true;
 
         for (const ePk of elimList) {
@@ -20375,6 +20391,133 @@ table.takafuji-styled-table .takafuji-table-swatch {
         window.takafujiFinalizeTransfer         = takafujiFinalizeTransfer;
         window.takafujiGetTransferState         = function () {return takafujiTransferState};
     }
+
+    function takafujiSimulateRestOfElection(opts) {
+        if (!opts || typeof campaignTrail_temp === "undefined") return;
+
+        const ct        = campaignTrail_temp;
+        const mults     = Array.isArray(ct.candidate_state_multiplier_json)     ? ct.candidate_state_multiplier_json    : [];
+        const states    = Array.isArray(ct.states_json)                         ? ct.states_json                        : [];
+        const playerPk  = Number(opts.playerPk) || 0;
+        const st        = opts.state || (typeof takafujiState !== "undefined"   ? takafujiState                         : null);
+        const nuked     = (st && st.nuked)                                      ? st.nuked                              : {};
+        const turns     = Math.max(0, Math.round(Number(opts.remainingTurns) || 0));
+
+        if (turns <= 0 || !mults.length) return;
+
+        const survivors = [1001, 1002, 1003, 1004, 1005].filter(function (pk) {
+            if (pk === playerPk || nuked[pk]) return false;
+            return mults.some(function (m) {return m && m.fields && Number(m.fields.candidate) === pk && Number(m.fields.state_multiplier) > 0.0001});
+        });
+
+        if (survivors.length <= 1) return;
+
+        const statePks = states.map(function (s) {return Number(s.pk)}).filter(function (pk) {return isFinite(pk)});
+        const momentum = {};
+
+        survivors.forEach(function (pk) {
+            let bias = (Math.random() - 0.5) * 0.014;
+
+            if (opts.mode === "satsuki" && st) {
+                const anger = (Number(st.Clubs) || 0) + (Number(st.FinAid) || 0);
+
+                if (pk === 1001) bias += Math.max(-0.006, Math.min(0.008, anger                         * 0.0012));
+                if (pk === 1003) bias += Math.max(-0.006, Math.min(0.008, -(Number(st.Moheiji) || 0)    * 0.001));
+            } else if (opts.mode === "yuuki" && st) {
+                if (pk === 1003 && st.Route === "E")                    bias += 0.004;
+                if (pk === 1002 && (Number(st.Satsuki) || 0) <= -50)    bias += 0.002;
+            }
+
+            momentum[pk] = bias;
+        });
+
+        const startQNum = Math.max(1, Number(opts.startQNum) || 1);
+
+        if (typeof window !== "undefined" && typeof window.takafujiMarkTimelineExit === "function" && opts.exitLabel) window.takafujiMarkTimelineExit(opts.exitLabel);
+
+        for (let step = 1; step <= turns; step++) {
+            const isFinal = step === turns;
+
+            survivors.forEach(function (pk) {
+                momentum[pk]        = Math.max(-0.032, Math.min(0.032, momentum[pk] * 0.72 + (Math.random() - 0.5) * 0.022));
+                const globalFactor  = Math.max(0.955, Math.min(1.045, 1 + momentum[pk] + (Math.random() - 0.5) * 0.026));
+                const focusPks      = new Set();
+
+                if (statePks.length) {
+                    const focusCount = Math.min(2, statePks.length);
+                    for (let f = 0; f < focusCount; f++) focusPks.add(statePks[Math.floor(Math.random() * statePks.length)]);
+                }
+
+                for (const m of mults) {
+                    if (!m || !m.fields || Number(m.fields.candidate) !== pk) continue;
+
+                    const cur = Number(m.fields.state_multiplier) || 0;
+                    if (cur <= 0) continue;
+
+                    const localFactor           = focusPks.has(Number(m.fields.state)) ? (1 + (Math.random() - 0.5) * 0.05) : 1;
+                    m.fields.state_multiplier   = Math.max(0.01, +(cur * globalFactor * localFactor).toFixed(4));
+                }
+            });
+
+            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+
+            if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {window.takafujiRecordTimelineStep({
+                kind            : "simulated",
+                qNum            : startQNum + step,
+                qid             : "SIM_" + step,
+                questionText    : "",
+                answerText      : ""
+            })}
+        }
+
+        if (opts.populateFinal) {
+            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+            let simStateRes = null;
+
+            try {
+                if      (typeof A                       === "function") simStateRes = A(2);
+                else if (typeof getCachedA2StateResults === "function") simStateRes = getCachedA2StateResults();
+            } catch (e) {}
+
+            if (Array.isArray(simStateRes) && simStateRes.length) {
+                const votesByCand   = {};
+                const evByCand      = {};
+                let totalVotes      = 0;
+
+                for (const stRow of simStateRes) {for (const r of (stRow.result || [])) {
+                    const pk        =   Number(r.candidate);
+                    const v         =   Math.max(0, Math.round(Number(r.votes)  || 0));
+                    const ev        =   Math.max(0, Number(r.electoral_votes)   || 0);
+                    votesByCand[pk] =   (votesByCand[pk]    || 0) + v;
+                    evByCand[pk]    =   (evByCand[pk]       || 0) + ev;
+                    totalVotes      +=  v;
+                }}
+
+                const simOverall = Object.keys(votesByCand).map(function (k) {
+                    const pk    = Number(k);
+                    const v = votesByCand[pk] || 0;
+
+                    return {
+                        candidate               : pk,
+                        electoral_votes         : evByCand[pk] || 0,
+                        popular_votes           : v,
+                        popular_vote_percent    : totalVotes > 0 ? (v / totalVotes) * 100 : 0
+                    };
+                }).sort(function (a, b) {return b.popular_votes - a.popular_votes});
+
+                ct.final_state_results          = simStateRes;
+                ct.final_overall_results        = simOverall;
+                ct.takafujiLastOverallResults   = simOverall;
+
+                if (st) {
+                    st.simulatedFinalState      = simStateRes;
+                    st.simulatedFinalOverall    = simOverall;
+                }
+            }
+        }
+    }
+
+    if (typeof window !== "undefined") window.takafujiSimulateRestOfElection = takafujiSimulateRestOfElection;
 
     const takafujiTimelineState = {
         baselineShares  : null,
@@ -20496,7 +20639,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const afterShares = tlCaptureCurrentShares(false);
 
         takafujiTimelineState.points.push({
-            kind            : "question",
+            kind            : info.kind || "question",
             qNum            : Number(info.qNum) || (takafujiTimelineState.points.length + 1),
             qid             : info.qid || "",
             label           : String(Number(info.qNum) || (takafujiTimelineState.points.length + 1)),
@@ -20507,6 +20650,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
         });
 
         takafujiTimelineState.lastShares = afterShares;
+    }
+
+    function takafujiMarkTimelineExit(label) {
+        const pts = takafujiTimelineState.points;
+        if (!pts.length) return;
+
+        pts[pts.length - 1].exitLabel = String(label || "Withdrew");
     }
 
     function takafujiRecordTimelineTransfer(info) {
@@ -20587,6 +20737,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         if      (pt.kind === "start")       headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Opening</span></div>';
         else if (pt.kind === "transfer")    headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Primary</span></div>';
+
+        else if (pt.kind === "simulated") headerHtml =
+            '<div class="tk-tl-tt-head is-centered">' +
+                '<span class="tk-tl-tt-qnum">Q' + pt.qNum + ' (Simulated)</span>' +
+                (pt.questionText ? '<div class="tk-tl-tt-ans">' + tlEscapeHtml(pt.questionText) + '</div>' : '') +
+            '</div>';
+
         else headerHtml =
             '<div class="tk-tl-tt-head">' +
                 '<div class="tk-tl-tt-q"><span class="tk-tl-tt-qnum">Q' + pt.qNum + ':</span> ' + tlEscapeHtml(pt.questionText) + '</div>' +
@@ -20775,13 +20932,21 @@ table.takafuji-styled-table .takafuji-table-swatch {
         });
 
         seriesPts.forEach(function (pt, i) {
-            if (pt.kind !== "transfer") return;
-            const x = xFor(i);
+            if (pt.kind === "transfer") {
+                const x = xFor(i);
 
-            plotParts.push(
-                '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
-                '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">Primary</text>'
-            );
+                plotParts.push(
+                    '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
+                    '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">Primary</text>'
+                );
+            } else if (pt.exitLabel) {
+                const x = xFor(i);
+
+                plotParts.push(
+                    '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
+                    '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">' + tlEscapeHtml(pt.exitLabel) + '</text>'
+                );
+            }
         });
 
         const pointCoordsByCand = {};
@@ -20835,7 +21000,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let lastQIdx = -1;
         let lastQNum = 0;
 
-        for (let i = n - 1; i >= 0; i--) if (seriesPts[i].kind === "question") {
+        for (let i = n - 1; i >= 0; i--) if (seriesPts[i].kind === "question" || seriesPts[i].kind === "simulated") {
             lastQIdx = i;
             lastQNum = seriesPts[i].qNum;
 
@@ -20846,7 +21011,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         for (let i = 1; i < n; i++) {
             const pt = seriesPts[i];
-            if (pt.kind !== "question") continue;
+            if (pt.kind !== "question" && pt.kind !== "simulated") continue;
 
             const isLast = i === lastQIdx;
             const isFive = pt.qNum % 5 === 0;
@@ -21028,6 +21193,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     if (typeof window !== "undefined") {
         window.takafujiEnsureTimelineBaseline   = tlEnsureBaseline;
         window.takafujiRecordTimelineStep       = takafujiRecordTimelineStep;
+        window.takafujiMarkTimelineExit         = takafujiMarkTimelineExit;
         window.takafujiRecordTimelineTransfer   = takafujiRecordTimelineTransfer;
         window.takafujiFinalizeTimeline         = takafujiFinalizeTimeline;
         window.takafujiShowTimelineView         = showTakafujiTimelineView;
@@ -23151,9 +23317,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
             runner_up_top_precinct  : tkEscHtml(stats.runnerTopPrec.name),
             runner_up_top_pct       : tkFmtPct(stats.runnerTopPrec.pct),
             closest_precinct        : tkEscHtml(stats.closestPrecinct.name),
-            closest_margin          : tkFmtInt(stats.closestPrecinct.margin),
-            upset_note              : upsetNote,
-            player_short            : mode === "yuuki" ? "Oojima" : "Shinonome"
+            closest_margin                  : tkFmtInt(stats.closestPrecinct.margin),
+            upset_note                      : upsetNote,
+            player_short                    : mode === "yuuki" ? "Oojima" : "Shinonome",
+            runoff_primary_fail_lead_field  : state.ayamePassed ? "the Big Three contenders and Shirakawa Ayame" : "the Big Three contenders",
+            runoff_primary_fail_field       : state.ayamePassed ? "to the Big Three contenders and Shirakawa Ayame" : "exclusively to the Big Three contenders",
+            forfeit_remaining_cands         : state.ayamePassed ? "Satsuki, Moheiji, and Ayame" : "Satsuki and Moheiji"
         };
 
         const title = tkRenderWikiTemplate("Title", vars) || "2010 Takafuji Academy Student Council Presidential Election";
@@ -23207,38 +23376,44 @@ table.takafuji-styled-table .takafuji-table-swatch {
         campSubchapters.push({title: "Primary Race and Qualification", html: tkWikiParagraphsHtml(primParts)});
 
         if (hadRunoff) {
-            const midParts  = [];
-            const poise     = Number(state.Poise) || 0;
+            const isDormForfeit = code === "Z4";
 
-            if      (poise >= 3)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallHigh", vars));
-            else if (poise >= 0)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallMid",  vars));
-            else                    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallLow",  vars));
+            if (!isDormForfeit) {
+                const midParts  = [];
+                const poise     = Number(state.Poise) || 0;
 
-            if (mode === "yuuki") {
-                const chisatoLeft = (Number(state.Chisato) || 0) <= -50 && !flags["chisatoReconciled"];
+                if      (poise >= 3)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallHigh", vars));
+                else if (poise >= 0)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallMid",  vars));
+                else                    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallLow",  vars));
 
-                if      (chisatoLeft)                           midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoLeft",        vars));
-                else if (flags["chisatoReconciled"])            midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoReconciled",  vars));
-                if      (flags["nonchanLeft"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/NonchanLeft",        vars));
-                if      (flags["reijiJoined"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ReijiJoined",        vars));
-                if      ((Number(state.Mouri)   || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MouriBurned",        vars));
-                if      ((Number(state.Moheiji) || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MoheijiHostile",     vars));
-            } else {
-                midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/MetroAndFinAid", vars));
+                if (mode === "yuuki") {
+                    const chisatoLeft = (Number(state.Chisato) || 0) <= -50 && !flags["chisatoReconciled"];
 
-                if      (flags["hazukiReconciled"]      || (Number(state.Hazuki) || 0)  >= 2) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiReconciled",   vars));
-                else if ((Number(state.Hazuki)          || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiIcy",          vars));
-                if      ((Number(state.Conservatives)   || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/ConservativesLow",   vars));
+                    if      (chisatoLeft)                           midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoLeft",        vars));
+                    else if (flags["chisatoReconciled"])            midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoReconciled",  vars));
+                    if      (flags["nonchanLeft"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/NonchanLeft",        vars));
+                    if      (flags["reijiJoined"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ReijiJoined",        vars));
+                    if      ((Number(state.Mouri)   || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MouriBurned",        vars));
+                    if      ((Number(state.Moheiji) || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MoheijiHostile",     vars));
+                } else {
+                    midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/MetroAndFinAid", vars));
+
+                    if      (flags["hazukiReconciled"]      || (Number(state.Hazuki) || 0)  >= 2) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiReconciled",   vars));
+                    else if ((Number(state.Hazuki)          || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiIcy",          vars));
+                    if      ((Number(state.Conservatives)   || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/ConservativesLow",   vars));
+                }
+
+                campSubchapters.push({title: "Town Hall and Mid-Campaign Controversies", html: tkWikiParagraphsHtml(midParts)});
             }
 
-            campSubchapters.push({title: "Town Hall and Mid-Campaign Controversies", html: tkWikiParagraphsHtml(midParts)});
             const closeParts = [];
 
             if (mode === "yuuki") {
                 if (seenQids["Q36BCD-Alt"] || (Number(state.Eighty) || 0) > 0)  closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/EightyCrisis",         vars));
                 if (state.Route === "E")                                        closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/RouteE",               vars));
                 else if (seenQids["Q38ABCD"])                                   closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/MidnightChallenge",    vars));
-                if (isYuukiForfeit)                                             closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/Forfeit",              vars));
+                if      (isDormForfeit)                                         closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/ForfeitDorm",          vars));
+                else if (isYuukiForfeit)                                        closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/Forfeit",              vars));
                 else                                                            closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Standard",                   vars));
             } else {
                 if      (flags["DateRevealed"])                 closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/DateRevealed",   vars));
@@ -27702,7 +27877,7 @@ function applyEffects(effects) {
             takafujiState[v] = nextVal;
         }
 
-        else if (v === "Poll"           && val <= -50) zeroCandidate                (1002);
+        else if (v === "Poll"           && val <= -50) transferSatsukiEliminated    ([1002]);
         else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate                (1003);
         else if (v === "YuukiPoll"      && val <= -50) transferSatsukiEliminated    ([1001]);
     }
@@ -27733,6 +27908,11 @@ function transferSatsukiEliminated(elimPks) {
         1001: {
             1003: Math.max(0.10, +(0.75 - satsukiBonus)         .toFixed(4)),
             1002: Math.max(0.10, +(0.25 + satsukiBonus)         .toFixed(4))
+        },
+
+        1002: {
+            1003: Math.max(0.20, +(0.58 - ((Number(takafujiState.Yuuki) || 0) >= 3 ? 0.14 : 0)).toFixed(4)),
+            1001: Math.max(0.20, +(0.42 + ((Number(takafujiState.Yuuki) || 0) >= 3 ? 0.14 : 0)).toFixed(4))
         }
     };
 
@@ -28179,6 +28359,15 @@ cyoAdventure = function (a) {
     takafujiState.slot  +=  1;
 
     if (takafujiState.forcedEnding || !nextQid) {
+        if (takafujiState.forcedEnding === "SX" && typeof window !== "undefined" && typeof window.takafujiSimulateRestOfElection === "function") {window.takafujiSimulateRestOfElection({
+            mode            : "satsuki",
+            playerPk        : 1002,
+            remainingTurns  : 4,
+            startQNum       : qDispNum,
+            exitLabel       : "Withdrew",
+            state           : takafujiState
+        })}
+
         syncCandidateEndingMessages();
 
         campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;

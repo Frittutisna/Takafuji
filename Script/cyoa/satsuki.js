@@ -646,7 +646,7 @@ function applyEffects(effects) {
             takafujiState[v] = nextVal;
         }
 
-        else if (v === "Poll"           && val <= -50) zeroCandidate                (1002);
+        else if (v === "Poll"           && val <= -50) transferSatsukiEliminated    ([1002]);
         else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate                (1003);
         else if (v === "YuukiPoll"      && val <= -50) transferSatsukiEliminated    ([1001]);
     }
@@ -677,6 +677,11 @@ function transferSatsukiEliminated(elimPks) {
         1001: {
             1003: Math.max(0.10, +(0.75 - satsukiBonus)         .toFixed(4)),
             1002: Math.max(0.10, +(0.25 + satsukiBonus)         .toFixed(4))
+        },
+
+        1002: {
+            1003: Math.max(0.20, +(0.58 - ((Number(takafujiState.Yuuki) || 0) >= 3 ? 0.14 : 0)).toFixed(4)),
+            1001: Math.max(0.20, +(0.42 + ((Number(takafujiState.Yuuki) || 0) >= 3 ? 0.14 : 0)).toFixed(4))
         }
     };
 
@@ -1123,6 +1128,15 @@ cyoAdventure = function (a) {
     takafujiState.slot  +=  1;
 
     if (takafujiState.forcedEnding || !nextQid) {
+        if (takafujiState.forcedEnding === "SX" && typeof window !== "undefined" && typeof window.takafujiSimulateRestOfElection === "function") {window.takafujiSimulateRestOfElection({
+            mode            : "satsuki",
+            playerPk        : 1002,
+            remainingTurns  : 4,
+            startQNum       : qDispNum,
+            exitLabel       : "Withdrew",
+            state           : takafujiState
+        })}
+
         syncCandidateEndingMessages();
 
         campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;

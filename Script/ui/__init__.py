@@ -22,6 +22,7 @@ _JS_FILES = [
     "map_renderer.js",
     "support_panels.js",
     "voter_transfers.js",
+    "quit_simulator.js",
     "polling_timeline.js",
     "transfer_view.js",
     "social_media.js",

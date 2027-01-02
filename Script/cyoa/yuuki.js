@@ -962,7 +962,7 @@ function applyEffects(effects) {
         if (op === "ending") {
             if (["Z1", "Z2", "Z3", "Z4"].includes(val)) {
                 takafujiState.forcedEnding = val;
-                zeroCandidate(1001);
+                transferYuukiEliminated([1001]);
             }
 
             continue;
@@ -982,7 +982,7 @@ function applyEffects(effects) {
             takafujiState[v] = nextVal;
         }
 
-        else if (v === "Poll"           && val <= -50) zeroCandidate(1001);
+        else if (v === "Poll"           && val <= -50) transferYuukiEliminated([1001]);
         else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate(1003);
         else if (v === "SatsukiPoll"    && val <= -50) zeroCandidate(1002);
     }
@@ -1650,9 +1650,10 @@ function transferYuukiEliminated(elimPks) {
     const hasMouri          = R === "A" || R === "B" || (R === "D" && !F["mouriRejected"]);
     const indSplit          = R === "A" ? {1001: 0.44, 1003: 0.28, 1002: 0.12, 1004: 0.16} : (R === "C" ? {1001: 0.54, 1003: 0.20, 1002: 0.08, 1004: 0.18} : {1001: 0.48, 1003: 0.22, 1002: 0.10, 1004: 0.20});
     const ayameSplit        = R === "A" ? {1001: 0.55, 1002: 0.30, 1003: 0.15} : (R === "E" ? {1001: 0.25, 1002: 0.45, 1003: 0.30} : (hasMouri ? {1001: 0.45, 1002: 0.35, 1003: 0.20} : {1001: 0.34, 1002: 0.44, 1003: 0.22}));
+    const yuukiSplit        = R === "E" ? {1003: 0.65, 1002: 0.25, 1004: 0.10} : ((Number(takafujiState.Satsuki) || 0) >= 2 ? {1003: 0.45, 1002: 0.45, 1004: 0.10} : {1003: 0.60, 1002: 0.30, 1004: 0.10});
     const precinctOverrides = {SC: {1004: hasMouri ? {1001: 0.65, 1002: 0.25, 1003: 0.10} : {1001: 0.25, 1002: 0.55, 1003: 0.20}}};
 
-    if (typeof window !== "undefined" && typeof window.takafujiTransferEliminatedVoters === "function") window.takafujiTransferEliminatedVoters(elimPks, {1005: indSplit, 1004: ayameSplit}, precinctOverrides);
+    if (typeof window !== "undefined" && typeof window.takafujiTransferEliminatedVoters === "function") window.takafujiTransferEliminatedVoters(elimPks, {1005: indSplit, 1004: ayameSplit, 1001: yuukiSplit}, precinctOverrides);
     else                                                                                                for (const pk of elimPks) zeroCandidate(pk);
 }
 
@@ -1674,11 +1675,11 @@ function finalizeTakafujiPrimary() {
         }
     }
 
-    const satsukiPassed = (shareByCand[1002] || 0) >= 10;
-    const moheijiPassed = (shareByCand[1003] || 0) >= 10;
-    const yuukiPassed   = (shareByCand[1001] || 0) >= 10;
-    const ayamePassed   = (shareByCand[1004] || 0) >= 10;
-    const endsAtPrimary = Boolean(majorityEnding || !satsukiPassed || !moheijiPassed || !yuukiPassed);
+    const satsukiPassed = (shareByCand[1002]        || 0) >= 10;
+    const moheijiPassed = (shareByCand[1003]        || 0) >= 10;
+    const yuukiPassed   = (shareByCand[1001]        || 0) >= 10;
+    const ayamePassed   = (shareByCand[1004]        || 0) >= 10;
+    const endsAtPrimary = Boolean(majorityEnding    || !satsukiPassed || !moheijiPassed);
 
     if (typeof window !== "undefined" && typeof window.takafujiRecordTransferPrimary === "function") window.takafujiRecordTransferPrimary(true, endsAtPrimary);
 
@@ -1701,6 +1702,40 @@ function finalizeTakafujiPrimary() {
     }
 
     if (!yuukiPassed) {
+        takafujiState.ayamePassed                   = ayamePassed;
+        campaignTrail_temp.primary                  = false;
+        campaignTrail_temp.primary_code             = null;
+        campaignTrail_temp.primary_states           = null;
+        campaignTrail_temp.final_state_results      = null;
+        campaignTrail_temp.final_overall_results    = null;
+
+        if (typeof window !== "undefined") window.primary_breaks = null;
+
+        const elimPks = takafujiState.ayamePassed ? [1001, 1005] : [1001, 1004, 1005];
+        transferYuukiEliminated(elimPks);
+
+        if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineTransfer === "function") {
+            const transferDetail = takafujiState.ayamePassed
+                ? "Yuuki and Other Independents eliminated; voters transfer to the 3-way Runoff field"
+                : "Yuuki, Ayame, and Other Independents eliminated; voters transfer to the 2-way Runoff field";
+
+            window.takafujiRecordTimelineTransfer({
+                label           : "Primary → Runoff",
+                detail          : transferDetail,
+                beforeShares    : shareByCand
+            });
+        }
+
+        if (typeof window !== "undefined" && typeof window.takafujiSimulateRestOfElection === "function") {window.takafujiSimulateRestOfElection({
+            mode            : "yuuki",
+            playerPk        : 1001,
+            remainingTurns  : Math.max(1, 40 - takafujiState.slot),
+            startQNum       : takafujiState.slot,
+            exitLabel       : null,
+            state           : takafujiState,
+            populateFinal   : true
+        })}
+
         takafujiState.forcedEnding = "P" + (["A", "B", "C", "D"].includes(R) ? R : "C");
 
         syncCandidateEndingMessages();
@@ -1900,6 +1935,19 @@ cyoAdventure = function (a) {
     takafujiState.slot  +=  1;
 
     if (takafujiState.forcedEnding || !nextQid) {
+        if (["Z1", "Z2", "Z3", "Z4"].includes(takafujiState.forcedEnding) && typeof window !== "undefined" && typeof window.takafujiSimulateRestOfElection === "function") {
+            const remTurns = takafujiState.forcedEnding === "Z4" ? Math.max(1, 40 - qDispNum) : 1;
+
+            window.takafujiSimulateRestOfElection({
+                mode            : "yuuki",
+                playerPk        : 1001,
+                remainingTurns  : remTurns,
+                startQNum       : qDispNum,
+                exitLabel       : "Forfeited",
+                state           : takafujiState
+            });
+        }
+
         syncCandidateEndingMessages();
 
         campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;
@@ -2106,18 +2154,23 @@ function buildYuukiEndingViews(code, overall_results) {
 }
 
 endingPicker = function (out, totv, aa, quickstats) {
-    campaignTrail_temp.takafujiLastOverallResults = aa;
-    if (typeof window !== "undefined" && typeof window.takafujiFinalizeTimeline === "function") window.takafujiFinalizeTimeline(aa);
+    const effOverall = (takafujiState.simulatedFinalOverall && takafujiState.simulatedFinalOverall.length) ? takafujiState.simulatedFinalOverall : aa;
 
-    const code      = resolveYuukiEndingCode(aa);
+    if (takafujiState.simulatedFinalState   && takafujiState.simulatedFinalState.length)    campaignTrail_temp.final_state_results      = takafujiState.simulatedFinalState;
+    if (effOverall                          && effOverall.length)                           campaignTrail_temp.final_overall_results    = effOverall;
+
+    campaignTrail_temp.takafujiLastOverallResults = effOverall;
+    if (typeof window !== "undefined" && typeof window.takafujiFinalizeTimeline === "function") window.takafujiFinalizeTimeline(effOverall);
+
+    const code      = resolveYuukiEndingCode(effOverall);
     const end       = takafujiEndings[code] || takafujiEndings["XY"];
-    const views     = buildYuukiEndingViews(code, aa);
+    const views     = buildYuukiEndingViews(code, effOverall);
     const html      = views.routeHtml || "";
-    const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
+    const sorted    = (effOverall || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
     if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
-    unlockYuukiEndingAchievements(code, aa);
+    unlockYuukiEndingAchievements(code, effOverall);
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png";
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
@@ -2136,7 +2189,10 @@ if (typeof window !== "undefined") {
     window.takafujiRenderEndingIfNeeded = function (frd) {
     if (!frd || frd.dataset.takafujiEndingDone) return;
 
-    const res   = campaignTrail_temp.final_overall_results || campaignTrail_temp.takafujiLastOverallResults || [];
+    if (takafujiState.simulatedFinalState   && takafujiState.simulatedFinalState.length)    campaignTrail_temp.final_state_results      = takafujiState.simulatedFinalState;
+    if (takafujiState.simulatedFinalOverall && takafujiState.simulatedFinalOverall.length)  campaignTrail_temp.final_overall_results    = takafujiState.simulatedFinalOverall;
+
+    const res   = (takafujiState.simulatedFinalOverall && takafujiState.simulatedFinalOverall.length) ? takafujiState.simulatedFinalOverall : (campaignTrail_temp.final_overall_results || campaignTrail_temp.takafujiLastOverallResults || []);
     const code  = resolveYuukiEndingCode(res);
     const end   = takafujiEndings[code] || takafujiEndings["XY"];
 
