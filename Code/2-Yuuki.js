@@ -23863,6 +23863,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
     gap             : 4px       !important;
 }
 
+.tk-tl-tt-sep {
+    margin      : 8px 0 !important;
+    border-top  : 1px solid rgba(255, 255, 255, 0.24) !important;
+}
+
 .tk-tl-tt-row {
     display                 : grid                          !important;
     grid-template-columns   : 11px minmax(90px, 1fr) auto   !important;
@@ -26835,11 +26840,32 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const padT          = 24;
         const padB          = 26;
         const n             = seriesPts.length;
-        const availW        = Math.max(240, (panel.clientWidth || 720) - (isMobile ? 34 : 66) - yAxisW);
-        const plotSvgW      = isMobile ? Math.max(availW, Math.round((n - 1) * 18 + padL + padR)) : Math.max(540, availW);
-        const plotW         = plotSvgW - padL - padR;
+        const xSlots        = [];
+        const slotGroups    = [];
 
-        function xFor(i) {return n <= 1 ? (padL + plotW / 2) : (padL + (i / (n - 1)) * plotW)}
+        for (let i = 0; i < n; i++) {
+            if (i === 0) {
+                xSlots      .push(0);
+                slotGroups  .push([0]);
+            } else if (seriesPts[i].kind === "transfer") {
+                const sameSlot = xSlots[i - 1];
+
+                xSlots                  .push(sameSlot);
+                slotGroups[sameSlot]    .push(i);
+            } else {
+                const nextSlot = xSlots[i - 1] + 1;
+
+                xSlots      .push(nextSlot);
+                slotGroups  .push([i]);
+            }
+        }
+
+        const maxSlot   = slotGroups.length - 1;
+        const availW    = Math.max(240, (panel.clientWidth || 720) - (isMobile ? 34 : 66) - yAxisW);
+        const plotSvgW  = isMobile ? Math.max(availW, Math.round(maxSlot * 18 + padL + padR)) : Math.max(540, availW);
+        const plotW     = plotSvgW - padL - padR;
+
+        function xFor(i) {return maxSlot <= 0 ? (padL + plotW / 2) : (padL + (xSlots[i] / maxSlot) * plotW)}
         let peak = 0;
 
         seriesPts.forEach(function (pt) {presentCands.forEach(function (pk) {
@@ -27008,7 +27034,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             const svgX  = ((clientX - rect.left) / rect.width) * plotSvgW;
             const frac  = Math.max(0, Math.min(1, (svgX - padL) / plotW));
-            const idx   = n <= 1 ? 0 : Math.round(frac * (n - 1));
+            const slot  = maxSlot <= 0 ? 0 : Math.round(frac * maxSlot);
+            const idxs  = slotGroups[slot] || [0];
+            const idx   = idxs[idxs.length - 1];
             const pt    = seriesPts[idx];
             const cx    = xFor(idx);
 
@@ -27034,7 +27062,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const tip = tlEnsureTooltipEl();
 
             if (tip) {
-                tip.innerHTML = tlBuildTooltipHtml(pt, candMeta);
+                tip.innerHTML = idxs.map(function (ptIdx) {return tlBuildTooltipHtml(seriesPts[ptIdx], candMeta)}).join('<div class="tk-tl-tt-sep"></div>');
                 tlPositionTooltip(tip, clientX, clientY);
             }
         }
