@@ -51,39 +51,48 @@
             const nextQid       = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState.currentQid : null;
             const shouldVisit   = Boolean(electionObj.has_visits) && (typeof window.takafujiShouldVisitBefore === "function" ? window.takafujiShouldVisitBefore(nextQid, prevQid) : (ct.question_number % 2 === 0));
 
-            if (shouldVisit && typeof window.rFunc === "function") {
-                $("#game_window").html(
-                    '<div class="game_header">' + (window.corrr || "") + '</div>' +
-                    '<div id="main_content_area">' +
-                        '<div id="map_container"></div>' +
-                        '<div id="menu_container">' +
-                            '<div id="overall_result_container">' +
-                                '<div id="overall_result">' +
-                                    '<h3>ESTIMATED SUPPORT</h3>' +
-                                    '<p>Click on a precinct to view more info.</p>' +
+            function proceedAfterVp(pollData) {
+                if (shouldVisit && typeof window.rFunc === "function") {
+                    $("#game_window").html(
+                        '<div class="game_header">' + (window.corrr || "") + '</div>' +
+                        '<div id="main_content_area">' +
+                            '<div id="map_container"></div>' +
+                            '<div id="menu_container">' +
+                                '<div id="overall_result_container">' +
+                                    '<div id="overall_result">' +
+                                        '<h3>ESTIMATED SUPPORT</h3>' +
+                                        '<p>Click on a precinct to view more info.</p>' +
+                                    '</div>' +
                                 '</div>' +
-                            '</div>' +
-                            '<div id="state_result_container">' +
-                                '<div id="state_info">' +
-                                    '<h3>PRECINCT SUMMARY</h3>' +
-                                    '<p>Click/hover on a precinct to view more info.</p>' +
-                                    '<p>Precise results will be available on election night.</p>' +
+                                '<div id="state_result_container">' +
+                                    '<div id="state_info">' +
+                                        '<h3>PRECINCT SUMMARY</h3>' +
+                                        '<p>Click/hover on a precinct to view more info.</p>' +
+                                        '<p>Precise results will be available on election night.</p>' +
+                                    '</div>' +
                                 '</div>' +
                             '</div>' +
                         '</div>' +
-                    '</div>' +
-                    '<p class="visit_text">' +
-                        '<font size="2">Use this map to click on the next precinct you wish to visit. Choose wisely and focus your efforts where they will have the most impact.</font>' +
-                    '</p>'
-                );
+                        '<p class="visit_text">' +
+                            '<font size="2">Use this map to click on the next precinct you wish to visit. Choose wisely and focus your efforts where they will have the most impact.</font>' +
+                        '</p>'
+                    );
 
-                const visitMap = window.rFunc(t, 1);
-                if (visitMap && typeof visitMap === "object") visitMap._takafujiVisitMode = true;
-                $("#map_container").usmap(visitMap);
-            } else {
-                if (ct.question_number < qCount - 1 && typeof window.mapCache === "function")   setTimeout(function () {window.mapCache(false)}, 0);
-                if (typeof window.questionHTML === "function")                                  window.questionHTML(t);
+                    const visitMap = window.rFunc(pollData, 1);
+                    if (visitMap && typeof visitMap === "object") visitMap._takafujiVisitMode = true;
+                    $("#map_container").usmap(visitMap);
+                } else {
+                    if (ct.question_number < qCount - 1 && typeof window.mapCache === "function")   setTimeout(function () {window.mapCache(false)}, 0);
+                    if (typeof window.questionHTML === "function")                                  window.questionHTML(pollData);
+                }
             }
+
+            if (typeof window.takafujiHasPendingVpPick === "function" && window.takafujiHasPendingVpPick() && typeof window.takafujiShowVpSwitcher === "function") {
+                window.takafujiShowVpSwitcher(function () {
+                    const tAfter = typeof window.A === "function" ? window.A(2) : t;
+                    proceedAfterVp(tAfter);
+                });
+            } else proceedAfterVp(t);
         }
 
         const imp = $("#importfile")[0];

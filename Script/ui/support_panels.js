@@ -177,6 +177,18 @@ function syncCampaignBanner() {
         }
     }
 
+    if (typeof campaignTrail_temp !== "undefined") {
+        const st            = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState : null;
+        const hasFeedback   = Boolean(document.getElementById("feedback_window"));
+        const activeQid     = st ? (hasFeedback && st.lastAnsweredQid ? st.lastAnsweredQid : st.currentQid) : null;
+        const swapVpPhotos  = activeQid === "Q15V" || activeQid === "Q30V";
+        const leftUrl       = swapVpPhotos ? campaignTrail_temp.running_mate_image_url  : campaignTrail_temp.candidate_image_url;
+        const rightUrl      = swapVpPhotos ? campaignTrail_temp.candidate_image_url     : campaignTrail_temp.running_mate_image_url;
+
+        if (candPic && leftUrl  && candPic  .getAttribute("src") !== leftUrl)   candPic .setAttribute("src", leftUrl);
+        if (rmPic   && rightUrl && rmPic    .getAttribute("src") !== rightUrl)  rmPic   .setAttribute("src", rightUrl);
+    }
+
     if (!sign) return;
 
     const isSatsuki = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.candidate_last_name === "Satsuki");
@@ -296,8 +308,11 @@ function computeExactTctEntries(abbr) {
     const playerPk      = Number(campaignTrail_temp.candidate_id                || (campaignTrail_temp.candidate_last_name === "Satsuki" ? 1002 : 1001));
     const diffMult      = Number(campaignTrail_temp.difficulty_level_multiplier || 1);
     const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
-    const cands         = [1001, 1002, 1003, 1004, 1005];
-    const cIssMap       = {};
+
+    if (campaignTrail_temp.running_mate_id && (playerPk === 1001 || playerPk === 1002)) rmMap[playerPk] = Number(campaignTrail_temp.running_mate_id);
+
+    const cands     = [1001, 1002, 1003, 1004, 1005];
+    const cIssMap   = {};
 
     for (const c of cands) {
         cIssMap[c] = {};

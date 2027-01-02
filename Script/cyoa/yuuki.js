@@ -26,7 +26,12 @@ const takafujiState = {
     answeredChoices     : {},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
+    lastAnsweredQid     : null,
     slot                : 0,
+    vp                  : null,
+    vpPk                : null,
+    pendingVpPick       : null,
+    vpAppliedMults      : [],
     primaryActive       : false,
     primaryResolved     : false,
     primaryPassed       : false,
@@ -84,7 +89,7 @@ function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
                     answer              : aPk,
                     issue               : ISSUE_KEY_TO_PK[eff.var],
                     issue_score         : Math.max(-1,  Math.min(1, +(eff.val * 0.25)   .toFixed(3))),
-                    issue_importance    : Math.min( 3,  +(Math.abs(eff.val) * 0.6)      .toFixed(2))
+                    issue_importance    : Math.min(2.0, +(Math.abs(eff.val) * 0.40)     .toFixed(2))
                 }
             });
         }
@@ -212,8 +217,8 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
                 }
             } else {
                 if (val > 0) {
-                    const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.90 : 2.00)));
-                    step            = val * 0.015 * routeGain;
+                    const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.78 : 2.00)));
+                    step            = val * 0.0115 * routeGain;
                 } else step         = val * 0.038;
             }
 
@@ -311,7 +316,7 @@ function getCandidatePopularShare(candPk) {
         }
     }
 
-    const rmMap     = {1001: 2001, 1002: 2002, 1003: 2003};
+    const rmMap     = {1001: Number(campaignTrail_temp.running_mate_id) || 2001, 1002: 2002, 1003: 2003};
     const cands     = [1001, 1002, 1003, 1004, 1005];
     const cIssMap   = {};
 
@@ -1107,9 +1112,10 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q26")   return "Q27";
     if (curQid === "Q27")   return "Q28";
     if (curQid === "Q28")   return "Q29";
-    if (curQid === "Q29")   return "Q30";
+    if (curQid === "Q29")   return "Q30V";
+    if (curQid === "Q30V")  return "Q30P";
 
-    if (curQid === "Q30") {
+    if (curQid === "Q30P") {
         if (choiceIdx === 1) {
             F["Q30-1"] = true;
             return "Q30-1";
@@ -1215,6 +1221,16 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
         "Your team wheels out Non-chan's soapbox (now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
     );
+
+    if (qid === "Q30V" && takafujiState.vp && takafujiState.vp !== "Chisato") {
+        if (takafujiState.vp === "Non-chan") {
+            promptText = "Hidaka now has the mic, turning first to your running mate, Non-chan. \"Edagawa-san, a month ago the CRC was a snack club fighting to keep its room. What qualifies you and this ticket to help run a 6,000-student Council budget?\"";
+        } else if (takafujiState.vp === "Oboro") {
+            promptText = "Hidaka now has the mic, turning first to your running mate, Oboro. \"Yumeshima-san, you're a first-year from a snack club that barely existed on paper a month ago. Are students really supposed to trust this ticket with a 6,000-student Council budget?\"";
+        } else if (takafujiState.vp === "Mifuyu") {
+            promptText = "Hidaka now has the mic, turning first to your running mate, Mifuyu. \"Kiba-san, a month ago the CRC was a snack club fighting to keep its room. What qualifies you and this ticket to help run a 6,000-student Council budget?\"";
+        }
+    }
 
     if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -1) promptText = promptText.replace(
         "\"Sometimes it just doesn't work out, huh? I've been there before, fella. Say, care for a little chat inside?\"",
@@ -1354,9 +1370,55 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (qid === "Q26" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.",                                                                                 "Oboro says.");
-        if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
-        if (qid === "Q30" && takafujiState.Mifuyu  <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Mifuyu asks:",                                                                                  "Oboro asks:");
+        if (qid === "Q30V" && takafujiState.vp && takafujiState.vp !== "Chisato") {
+            if (takafujiState.vp === "Non-chan") {
+                if (ch.index === 1) {
+                    chText              = "I ran the CRC before Yuuki ever touched a ballot! We fix campus problems from the ground up instead of hiding behind committees";
+                    previewOut.feedback = "Non-chan leans on the mic with an easy grin, rattling off club turnaround numbers and practical fixes before Hidaka can cut in. Even the third-year rows sit up and listen.";
+                    previewOut.effects  = [{var: "CRC", op: "add", val: 2}, {var: "Clubs", op: "add", val: -2}, {var: "Gov", op: "add", val: -2}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 2) {
+                    chText              = "Strip away the slogans and a budget is just engineering: open every line item, cut departmental bloat, and let students check the math";
+                    previewOut.feedback = "Non-chan breaks down the Council's line items like an engineer debugging a circuit. Asahara scribbles in lightning speed from the front row.";
+                    previewOut.effects  = [{var: "Poise", op: "add", val: 2}, {var: "Econ", op: "add", val: 1}, {var: "Optics", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 3) {
+                    chText              = "Remind me which \"qualified\" department needed an emergency caretaker after last term's Oosawa Scandal?";
+                    previewOut.feedback = "Non-chan delivers the line with a sweet smile. Mouri's jaw tightens as the back rows whistle.";
+                    previewOut.effects  = [{var: "Gov", op: "add", val: -3}, {var: "Poise", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}, {var: "Mouri", op: "add", val: -1}, {var: "Satsuki", op: "add", val: -1}, {var: "Optics", op: "add", val: -1}];
+                }
+            } else if (takafujiState.vp === "Oboro") {
+                if (ch.index === 1) {
+                    chText              = "Maybe I'm just a first-year, but I'm out in the hallways listening to regular students every day. That's more than the Big Three can say!";
+                    previewOut.feedback = "Oboro beams into the mic. The first-year section cheers while upperclassmen trade amused looks.";
+                    previewOut.effects  = [{var: "CRC", op: "add", val: 2}, {var: "Clubs", op: "add", val: -2}, {var: "Optics", op: "add", val: -2}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 2) {
+                    chText              = "We've got our whole oversight plan and budget timetable right here! Every single yen accounted for, and most importantly, no secret deals";
+                    previewOut.feedback = "Oboro clutches his cue card with both hands and gets through every bullet point without a single joke. It's a little stiff, though nobody can say he wasn't prepared.";
+                    previewOut.effects  = [{var: "Poise", op: "add", val: 1}, {var: "Econ", op: "add", val: 1}, {var: "Optics", op: "add", val: 1}, {var: "Poll", op: "add", val: 1}];
+                } else if (ch.index === 3) {
+                    chText              = "Hey, at least our club never got put on probation over a scandal like the \"qualified\" departments did!";
+                    previewOut.feedback = "Oboro says it so cheerfully that half the auditorium bursts out laughing while Satsuki's pen freezes.";
+                    previewOut.effects  = [{var: "Gov", op: "add", val: -3}, {var: "Poise", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}, {var: "Mouri", op: "add", val: -1}, {var: "Satsuki", op: "add", val: -1}, {var: "Optics", op: "add", val: -1}];
+                }
+            } else if (takafujiState.vp === "Mifuyu") {
+                if (ch.index === 1) {
+                    chText              = "Every yen of our campaign is logged to the decimal in this binder. I'd be happy to trade notes with Miss Satsuki if she wishes to";
+                    previewOut.feedback = "Mifuyu holds up her color-coded binder and walks through every receipt without flinching. Even Satsuki's aides blink in reluctant respect.";
+                    previewOut.effects  = [{var: "CRC", op: "add", val: 2}, {var: "Mifuyu", op: "add", val: 2}, {var: "Econ", op: "add", val: 1}, {var: "Optics", op: "add", val: 2}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 2) {
+                    chText              = "We're proposing transparent line-item budgets and an independent oversight panel so no department can bury its mistakes";
+                    previewOut.feedback = "Mifuyu delivers a calm, measured policy answer that sounds right at home on the Main Hall stage. Asahara nods once from the press row.";
+                    previewOut.effects  = [{var: "Poise", op: "add", val: 2}, {var: "Econ", op: "add", val: 1}, {var: "Optics", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 3) {
+                    chText              = "Experience only counts if you don't abuse it. After the Oosawa Scandal, students deserve a ticket with clean hands";
+                    previewOut.feedback = "Mifuyu keeps her voice quiet and level, which makes the jab land twice as hard.";
+                    previewOut.effects  = [{var: "Gov", op: "add", val: -3}, {var: "Poise", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}, {var: "Mouri", op: "add", val: -1}, {var: "Satsuki", op: "add", val: -1}];
+                }
+            }
+        }
+
+        if (qid === "Q26"   && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.",                                                                                   "Oboro says.");
+        if (qid === "Q28"   && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder",   "");
+        if (qid === "Q30P"  && takafujiState.Mifuyu  <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Mifuyu asks:",                                                                                    "Oboro asks:");
 
         if (qid === "Q31BCD") {
             if (!F["reijiJoined"] && ch.index === 2) chText = chText.replace("Meet with Reiji, Ariake, and the other volunteer leaders privately", "Meet with your remaining allies privately");
@@ -1680,7 +1742,23 @@ function finalizeTakafujiPrimary() {
     if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
 
+    if (typeof window !== "undefined" && typeof window.takafujiQueueVpPick === "function") window.takafujiQueueVpPick({
+        keys    : ["Chisato"],
+        heading : "Now that you have cleared the Primary, please select your running mate:"
+    });
+
     syncCandidateEndingMessages();
+}
+
+function isYuukiVpAvailable(vpKey) {
+    const F = takafujiState.flags || {};
+
+    if (vpKey === "Chisato")    return (Number(takafujiState.Chisato)   || 0) > -50 && !F["chisatoVpDropped"];
+    if (vpKey === "Mifuyu")     return (Number(takafujiState.Mifuyu)    || 0) > -50 && takafujiState.Route !== "E";
+    if (vpKey === "Non-chan")   return !F["nonchanLeft"];
+    if (vpKey === "Oboro")      return true;
+
+    return false;
 }
 
 if (typeof window !== "undefined") window.takafujiFinalizePrimary = finalizeTakafujiPrimary;
@@ -1722,6 +1800,8 @@ cyoAdventure = function (a) {
     if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
     if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
 
+    takafujiState.lastAnsweredQid = takafujiState.currentQid;
+
     if (takafujiState.currentQid    === "Q08"       && choiceIdx    === 3)                                                                                  takafujiState.flags["mouriRejected"]    = true;
     if (takafujiState.currentQid    === "Q09A"      && choiceIdx    === 3)                                                                                  takafujiState.flags["Q09A-3"]           = true;
     if ((takafujiState.currentQid   === "Q13BCD"    && (choiceIdx   === 1 || choiceIdx === 2)) || (takafujiState.currentQid === "Q13A" && choiceIdx === 3)) takafujiState.flags["reijiJoined"]      = true;
@@ -1733,7 +1813,8 @@ cyoAdventure = function (a) {
     const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch, takafujiState.currentQid);
 
     if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2 && outcome && outcome.cond === "[Mouri >= 1]")   takafujiState.flags["mouriRejected"]        = false;
-    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2)                                                 takafujiState.flags["nonchanLeft"]          = true;
+    if (takafujiState.currentQid === "Q25"          && choiceIdx === 3)                                                 takafujiState.flags["chisatoVpDropped"]     = true;
+    if (takafujiState.currentQid === "Q30-1"        && (choiceIdx === 1 || choiceIdx === 2))                            takafujiState.flags["nonchanLeft"]          = true;
     if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3)                                                 takafujiState.flags["Q33-3BCD-3"]           = true;
     if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4)                                                 takafujiState.flags["Q37BCD-Alt-4"]         = true;
     if (takafujiState.currentQid === "Q37E")                                                                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
@@ -1830,6 +1911,16 @@ cyoAdventure = function (a) {
     takafujiState.currentQid = nextQid;
     if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
 
+    if (takafujiState.primaryPassed && takafujiState.vp && !isYuukiVpAvailable(takafujiState.vp)) {
+        const droppedVp = takafujiState.vp;
+        const remaining = ["Mifuyu", "Non-chan", "Oboro"].filter(isYuukiVpAvailable);
+
+        if (remaining.length && typeof window !== "undefined" && typeof window.takafujiQueueVpPick === "function") window.takafujiQueueVpPick({
+            keys    : remaining,
+            heading : "Now that " + droppedVp + " has left the ticket, please select a replacement running mate:"
+        });
+    }
+
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
     if (typeof window !== "undefined" && typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
 };
@@ -1878,6 +1969,13 @@ if (typeof window !== "undefined") {
     };
 
     window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
+
+    window.takafujiOnVpSelected = function () {
+        if (takafujiState.currentQid === "Q30V") injectQuestionIntoSlot(takafujiState.slot, "Q30V");
+
+        syncCandidateEndingMessages();
+        if (typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
+    };
 }
 
 function resolveYuukiEndingCode(overall_results) {

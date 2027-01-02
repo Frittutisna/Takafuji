@@ -97,6 +97,112 @@ RUNNING_MATE_ISSUES = {
     2001: (-0.90, -0.30, -0.70, -0.30, -0.80), # CRC
     2002: ( 0.90,  0.80,  0.85,  0.90,  0.90), # Functional Groups
     2003: (-0.50,  0.40,  0.60, -0.50, -0.10), # General Affairs
+    2011: (-0.95, -0.35, -0.75, -0.35, -0.85), # Yuuki / Chisato
+    2012: (-0.65, -0.30, -0.35,  0.25,  0.45), # Yuuki / Mifuyu
+    2013: (-0.80, -0.40, -0.85, -0.45, -0.30), # Yuuki / Non-chan
+    2014: (-0.85, -0.25, -0.55, -0.20, -0.75), # Yuuki / Oboro
+    2021: ( 0.95,  0.85,  0.90,  0.95,  0.90), # Satsuki / Ami
+    2022: ( 0.35, -0.85,  0.30,  0.15, -0.55), # Satsuki / Kotone
+    2023: (-0.80,  0.35,  0.40,  0.30, -0.40), # Satsuki / Saki
+    2024: ( 0.85,  0.70,  0.85,  0.90,  0.75), # Satsuki / Temari
+}
+
+VP_ROSTER = {
+    "yuuki": [
+        {
+            "pk"            : 2011,
+            "key"           : "Chisato",
+            "first_name"    : "Sumiyoshi",
+            "last_name"     : "Chisato",
+            "party"         : "Independent",
+            "state"         : "CRC",
+            "image_file"    : "Chisato.webp",
+            "has_portrait"  : True,
+            "state_mults"   : {105: 0.08, 106: 0.05, 119: 0.04},
+            "stat_effects"  : {},
+        }, {
+            "pk"            : 2012,
+            "key"           : "Mifuyu",
+            "first_name"    : "Kiba",
+            "last_name"     : "Mifuyu",
+            "party"         : "Independent",
+            "state"         : "CRC",
+            "image_file"    : "Mifuyu.webp",
+            "has_portrait"  : True,
+            "state_mults"   : {104: 0.08, 114: 0.06, 103: 0.04},
+            "stat_effects"  : {},
+        }, {
+            "pk"            : 2013,
+            "key"           : "Non-chan",
+            "first_name"    : "Edagawa",
+            "last_name"     : "Nozomi",
+            "party"         : "Independent",
+            "state"         : "CRC",
+            "image_file"    : "Non-chan.webp",
+            "has_portrait"  : True,
+            "state_mults"   : {103: 0.08, 106: 0.06, 105: 0.05},
+            "stat_effects"  : {},
+        }, {
+            "pk"            : 2014,
+            "key"           : "Oboro",
+            "first_name"    : "Yumeshima",
+            "last_name"     : "Oboro",
+            "party"         : "Independent",
+            "state"         : "CRC",
+            "image_file"    : "Oboro.webp",
+            "has_portrait"  : True,
+            "state_mults"   : {101: 0.08, 108: 0.05, 117: 0.04},
+            "stat_effects"  : {},
+        },
+    ],
+
+    "satsuki": [
+        {
+            "pk"            : 2021,
+            "key"           : "Ami",
+            "first_name"    : "Tomoshita",
+            "last_name"     : "Ami",
+            "party"         : "Functional Groups",
+            "state"         : "Treasury",
+            "image_file"    : "Logo-Satsuki.png",
+            "has_portrait"  : False,
+            "state_mults"   : {111: 0.03, 104: 0.02, 105: -0.04},
+            "stat_effects"  : {},
+        }, {
+            "pk"            : 2022,
+            "key"           : "Kotone",
+            "first_name"    : "Fujita",
+            "last_name"     : "Kotone",
+            "party"         : "Functional Groups",
+            "state"         : "FinAid",
+            "image_file"    : "Logo-Satsuki.png",
+            "has_portrait"  : False,
+            "state_mults"   : {115: 0.14, 119: 0.06, 117: 0.04},
+            "stat_effects"  : {"FinAid": -2},
+        }, {
+            "pk"            : 2023,
+            "key"           : "Saki",
+            "first_name"    : "Hanami",
+            "last_name"     : "Saki",
+            "party"         : "Functional Groups",
+            "state"         : "Athletic Field",
+            "image_file"    : "Logo-Satsuki.png",
+            "has_portrait"  : False,
+            "state_mults"   : {105: 0.12, 106: 0.08, 109: 0.08, 110: 0.06},
+            "stat_effects"  : {"Clubs": -2},
+        }, {
+            "pk"            : 2024,
+            "key"           : "Temari",
+            "first_name"    : "Tsukimura",
+            "last_name"     : "Temari",
+            "party"         : "Functional Groups",
+            "state"         : "Treasury",
+            "image_file"    : "Logo-Satsuki.png",
+            "has_portrait"  : False,
+            "state_mults"   : {111: 0.10, 104: 0.07, 103: 0.06, 118: 0.04},
+            "stat_effects"  : {"Conservatives": 2},
+        },
+    ],
 }
 
 IMAGE_BASE_URL          = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image"
@@ -160,7 +266,8 @@ YUUKI_DEFAULT_QUESTIONS = [
     "Q27",
     "Q28",
     "Q29",
-    "Q30",
+    "Q30V",
+    "Q30P",
     "Q31BCD",
     "Q32",
     "Q33BCD",
@@ -187,7 +294,8 @@ SATSUKI_DEFAULT_QUESTIONS = [
     "Q12",
     "Q13",
     "Q14",
-    "Q15",
+    "Q15V",
+    "Q15P",
     "Q16",
     "Q17",
     "Q18",

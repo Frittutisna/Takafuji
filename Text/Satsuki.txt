@@ -253,7 +253,23 @@ Trick question: the answer was "too many.")
 (Moheiji nearly chokes on his mask as Kirsche swings her mic straight onto him.)
 {Poise += 1, Poll += 1, MoheijiPoll -= 1, Optics += 1, Moheiji -= 2}
 
-Q15. [Town Hall] Hidaka steps up to the mic.
+Q15V. [Town Hall] Hidaka steps up to the mic, turning first to your running mate, Ami.
+"Tomoshita-san, critics say Treasury's old guard treats student clubs and FinAid recipients like line items on a spreadsheet.
+As Shinonome's running mate, will you be a check on austerity, or just its loudest enforcer?"
+[ ] A balanced ledger is the only check that keeps Takafuji solvent. We won't apologize for fiscal discipline
+(Ami pushes her slipping glasses back up without blinking.
+The Treasury rows erupt in crisp applause while the AHW balcony groans.)
+{Econ += 1, Optics += 2, Clubs += 1, Staff += 1, Poll -= 1, Conservatives += 1, Ami += 2}
+[ ] Every yen is published and every appeal is documented. Our audit records speak for themselves
+(Ami ticks points off her clipboard without missing a beat.
+Hidaka jots down two lines and looks mildly disappointed that she didn't take the bait.)
+{Econ += 1, Optics += 1, Poise += 2, Poll += 2}
+[ ] We hear the concerns from clubs and FinAid students, and our administration will keep an open door for every appeal
+(The middle rows nod appreciatively, though Ami's jaw tightens the second the words leave her mouth.
+Backstage, she doesn't look at you for five minutes.)
+{Clubs -= 2, FinAid -= 1, Optics -= 2, Poll += 2, Conservatives -= 1, Ami -= 2}
+
+Q15P. [Town Hall] Hidaka turns next to you.
 "How do you answer critics who say that your Grant Conversion
 plan would turn a vital safety net into a debt trap?"
 [ ] I believe structured loans will instill accountability and keep the program solvent

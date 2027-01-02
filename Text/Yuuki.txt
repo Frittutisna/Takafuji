@@ -753,7 +753,22 @@ why buy one padlock when you can have two at twice the price?")
 It's not nearly as cool when you do it.)
 {Poll -= 1, Mouri += 1, Optics += 2}
 
-Q30. [Town Hall] Hidaka now has the mic, and they ask:
+Q30V. [Town Hall] Hidaka now has the mic, turning first to your running mate, Chisato.
+"Sumiyoshi-san, a month ago the CRC was a snack club fighting to keep its room.
+What qualifies you and this ticket to help run a 6,000-student Council budget?"
+[ ] We don't need a Treasury blazer to know when regular students and small clubs are getting pushed around!
+(Chisato snaps into the mic without missing a beat.
+The AHW balcony roars, even if a few third-years in the front row exchange skeptical looks.)
+{CRC += 2, Chisato += 2, Clubs -= 2, Optics -= 2, Poll += 2}
+[ ] We've already published our audit timetable and oversight plan. Under our administration, every club gets a fair hearing and an open ledger
+(Chisato reads cleanly off the index card Mifuyu drilled her on.
+Not the warmest moment of the night, though even Asahara nods once from the press row.)
+{Poise += 1, Econ += 1, Optics += 1, Poll += 1}
+[ ] Ask the "qualified" Big Three how their last term went after the Oosawa Scandal before lecturing us
+(Mouri's expression goes stone-cold and Satsuki's pen stops moving as the back rows whistle.)
+{Gov -= 3, Poise += 1, Poll += 2, Mouri -= 1, Satsuki -= 1, Optics -= 1}
+
+Q30P. [Town Hall] Hidaka turns next to you, and they ask:
 "Tell us what concrete plan you actually have to fix the FinAid issue."
 Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin:
 more FinAid students means more helping hands around campus. What is your structural fix?

@@ -367,6 +367,29 @@ def parse_stats(filepath):
 
     return stats
 
+def parse_vp_text(filepath):
+    if not os.path.exists(filepath): return {"yuuki": {}, "satsuki": {}}
+    with open(filepath, "r", encoding = "utf-8") as f: raw = f.read()
+
+    out         = {"yuuki": {}, "satsuki": {}}
+    header_re   = re.compile(r"^\s*([A-Za-z]+)\s*/\s*([A-Za-z0-9 _\-]+)\s*$")
+
+    for block in re.split(r"\r?\n\s*\r?\n", raw.strip()):
+        lines = [ln.strip() for ln in block.splitlines() if ln.strip()]
+        if len(lines) < 2: continue
+
+        m = header_re.match(lines[0])
+        if not m: continue
+
+        mode    = m.group(1).strip().lower()
+        key     = m.group(2).strip()
+
+        if mode not in out: continue
+
+        out[mode][key] = join_text_lines(lines[1:])
+
+    return out
+
 def parse_music(filepath):
     with open(filepath, "r", encoding = "utf-8") as f: lines = [l.rstrip("\r\n") for l in f]
 

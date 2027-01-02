@@ -133,27 +133,27 @@ def build_candidate_state_multiplier_json(mode):
 
         if mode == "yuuki":
             base = {
-                1001: 0.155, # Yuuki                (~6%)
+                1001: 0.080, # Yuuki                (~3.5-4%)
                 1002: 2.260, # Satsuki              (~39-46%)
                 1003: 0.770, # Moheiji              (~30-34%)
                 1004: 0.230, # Ayame                (~10.5%, bubble threat)
                 1005: 0.195, # Other Independents   (~6.5%)
             }
 
-            if abbr in ("AH", "Y2", "CA")   : base[1001] += 0.06
+            if abbr in ("AH", "Y2", "CA")   : base[1001] += 0.035
             if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.26
             if abbr == "AF"                 : base[1003] += 0.08
-            if abbr == "MD"                 : base[1002] += 0.45; base[1001] -= 0.02
-            if abbr == "WD"                 : base[1002] -= 0.25; base[1001] += 0.05
-            if abbr == "GA"                 : base[1003] =  5.50
-            if abbr == "SC"                 : base[1004] =  4.10
+            if abbr == "MD"                 : base[1002] += 0.45; base[1001]  = max(0.01, base[1001] - 0.02)
+            if abbr == "WD"                 : base[1002] -= 0.25; base[1001] += 0.03
+            if abbr == "GA"                 : base[1003]  = 5.50
+            if abbr == "SC"                 : base[1004]  = 4.10
         else:
             base = {
                 1001: 0.680, # Yuuki                (~21%)
-                1002: 1.520, # Satsuki              (~38%)
-                1003: 1.060, # Moheiji              (~34%)
-                1004: 0.067, # Ayame                (~3%)
-                1005: 0.134, # Other Independents   (~4%)
+                1002: 2.340, # Satsuki              (~38-39%)
+                1003: 0.875, # Moheiji              (~33%)
+                1004: 0.072, # Ayame                (~3%)
+                1005: 0.140, # Other Independents   (~4%)
             }
 
             if abbr in ("TR", "LB", "Y3")   : base[1002] += 0.16
@@ -181,9 +181,9 @@ def build_candidate_state_multiplier_json(mode):
 
     return out
 
-SATSUKI_BASE_MULT   = {1002: 1.800, 1003: 1.086, 1001: 0.504}
+SATSUKI_BASE_MULT   = {1002: 2.340, 1003: 0.875, 1001: 0.680}
 YUUKI_BASE_MULT     = {1001: 0.155, 1002: 2.26,  1003: 0.770}
-SATSUKI_STATE_VARS  = {"Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"}
+SATSUKI_STATE_VARS  = {"Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"}
 YUUKI_STATE_VARS    = {"Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"}
 
 def _format_var_changes(effects, mode):
@@ -347,6 +347,9 @@ def build_initial_slots(default_q_ids, bank, player_pk):
                 if op != "add": continue
 
                 if v in ISSUE_KEY_TO_PK:
+                    imp_scale   = 0.04 if mode == "satsuki" else 0.40
+                    imp_cap     = 0.25 if mode == "satsuki" else 2.00
+
                     score_issue_json.append({
                         "model"     : "campaign_trail.answer_score_issue",
                         "pk"        : si_pk,
@@ -354,7 +357,7 @@ def build_initial_slots(default_q_ids, bank, player_pk):
                             "answer"            : a_pk,
                             "issue"             : ISSUE_KEY_TO_PK[v],
                             "issue_score"       : max(-1.0, min(1.0, round(val * 0.25, 3))),
-                            "issue_importance"  : min(3.0,  round(abs(val) * 0.6, 2)),
+                            "issue_importance"  : min(imp_cap, round(abs(val) * imp_scale, 2)),
                         },
                     })
 

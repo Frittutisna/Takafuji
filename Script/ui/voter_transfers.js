@@ -170,10 +170,13 @@ function takafujiTransferEliminatedVoters(eliminatedPks, transferMap, precinctOv
     const playerPk      = Number(ct.candidate_id || (ct.candidate_last_name === "Satsuki" ? 1002 : 1001));
     const diffMult      = Math.max(0.1, Number(ct.difficulty_level_multiplier || 1));
     const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
-    const allCands      = [1001, 1002, 1003, 1004, 1005];
-    const nukedMap      = (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) ? takafujiState.nuked : {};
-    const gBoost        = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
-    const sBoost        = {};
+
+    if (ct.running_mate_id && (playerPk === 1001 || playerPk === 1002)) rmMap[playerPk] = Number(ct.running_mate_id);
+
+    const allCands  = [1001, 1002, 1003, 1004, 1005];
+    const nukedMap  = (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) ? takafujiState.nuked : {};
+    const gBoost    = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+    const sBoost    = {};
 
     for (const sg of ct.answer_score_global_json || []) {
         const f = sg && sg.fields;

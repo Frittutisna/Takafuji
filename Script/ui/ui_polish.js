@@ -434,7 +434,7 @@ function patchEndGameScreens(root) {
     }
 
     const stateSelects = Array.from(root.querySelectorAll("select")).filter(function (s) {
-        return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.id !== "takafuji_tr_precinct_select" && s.offsetParent !== null;
+        return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "takafuji_vp_select" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.id !== "takafuji_tr_precinct_select" && s.offsetParent !== null;
     });
 
     if (stateSelects.length === 2 && !stateSelects[0].closest(".takafuji-state-controls")) {

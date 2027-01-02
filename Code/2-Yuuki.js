@@ -2364,6 +2364,366 @@ campaignTrail_temp.running_mate_issue_score_json = [
             "issue": 505,
             "issue_score": -0.1
         }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 16,
+        "fields": {
+            "candidate": 2011,
+            "issue": 501,
+            "issue_score": -0.95
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 17,
+        "fields": {
+            "candidate": 2011,
+            "issue": 502,
+            "issue_score": -0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 18,
+        "fields": {
+            "candidate": 2011,
+            "issue": 503,
+            "issue_score": -0.75
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 19,
+        "fields": {
+            "candidate": 2011,
+            "issue": 504,
+            "issue_score": -0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 20,
+        "fields": {
+            "candidate": 2011,
+            "issue": 505,
+            "issue_score": -0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 21,
+        "fields": {
+            "candidate": 2012,
+            "issue": 501,
+            "issue_score": -0.65
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 22,
+        "fields": {
+            "candidate": 2012,
+            "issue": 502,
+            "issue_score": -0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 23,
+        "fields": {
+            "candidate": 2012,
+            "issue": 503,
+            "issue_score": -0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 24,
+        "fields": {
+            "candidate": 2012,
+            "issue": 504,
+            "issue_score": 0.25
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 25,
+        "fields": {
+            "candidate": 2012,
+            "issue": 505,
+            "issue_score": 0.45
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 26,
+        "fields": {
+            "candidate": 2013,
+            "issue": 501,
+            "issue_score": -0.8
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 27,
+        "fields": {
+            "candidate": 2013,
+            "issue": 502,
+            "issue_score": -0.4
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 28,
+        "fields": {
+            "candidate": 2013,
+            "issue": 503,
+            "issue_score": -0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 29,
+        "fields": {
+            "candidate": 2013,
+            "issue": 504,
+            "issue_score": -0.45
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 30,
+        "fields": {
+            "candidate": 2013,
+            "issue": 505,
+            "issue_score": -0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 31,
+        "fields": {
+            "candidate": 2014,
+            "issue": 501,
+            "issue_score": -0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 32,
+        "fields": {
+            "candidate": 2014,
+            "issue": 502,
+            "issue_score": -0.25
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 33,
+        "fields": {
+            "candidate": 2014,
+            "issue": 503,
+            "issue_score": -0.55
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 34,
+        "fields": {
+            "candidate": 2014,
+            "issue": 504,
+            "issue_score": -0.2
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 35,
+        "fields": {
+            "candidate": 2014,
+            "issue": 505,
+            "issue_score": -0.75
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 36,
+        "fields": {
+            "candidate": 2021,
+            "issue": 501,
+            "issue_score": 0.95
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 37,
+        "fields": {
+            "candidate": 2021,
+            "issue": 502,
+            "issue_score": 0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 38,
+        "fields": {
+            "candidate": 2021,
+            "issue": 503,
+            "issue_score": 0.9
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 39,
+        "fields": {
+            "candidate": 2021,
+            "issue": 504,
+            "issue_score": 0.95
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 40,
+        "fields": {
+            "candidate": 2021,
+            "issue": 505,
+            "issue_score": 0.9
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 41,
+        "fields": {
+            "candidate": 2022,
+            "issue": 501,
+            "issue_score": 0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 42,
+        "fields": {
+            "candidate": 2022,
+            "issue": 502,
+            "issue_score": -0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 43,
+        "fields": {
+            "candidate": 2022,
+            "issue": 503,
+            "issue_score": 0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 44,
+        "fields": {
+            "candidate": 2022,
+            "issue": 504,
+            "issue_score": 0.15
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 45,
+        "fields": {
+            "candidate": 2022,
+            "issue": 505,
+            "issue_score": -0.55
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 46,
+        "fields": {
+            "candidate": 2023,
+            "issue": 501,
+            "issue_score": -0.8
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 47,
+        "fields": {
+            "candidate": 2023,
+            "issue": 502,
+            "issue_score": 0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 48,
+        "fields": {
+            "candidate": 2023,
+            "issue": 503,
+            "issue_score": 0.4
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 49,
+        "fields": {
+            "candidate": 2023,
+            "issue": 504,
+            "issue_score": 0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 50,
+        "fields": {
+            "candidate": 2023,
+            "issue": 505,
+            "issue_score": -0.4
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 51,
+        "fields": {
+            "candidate": 2024,
+            "issue": 501,
+            "issue_score": 0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 52,
+        "fields": {
+            "candidate": 2024,
+            "issue": 502,
+            "issue_score": 0.7
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 53,
+        "fields": {
+            "candidate": 2024,
+            "issue": 503,
+            "issue_score": 0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 54,
+        "fields": {
+            "candidate": 2024,
+            "issue": 504,
+            "issue_score": 0.9
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 55,
+        "fields": {
+            "candidate": 2024,
+            "issue": 505,
+            "issue_score": 0.75
+        }
     }
 ];
 
@@ -2374,7 +2734,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 101,
-            "state_multiplier": 0.116
+            "state_multiplier": 0.06
         }
     },
     {
@@ -2419,7 +2779,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 102,
-            "state_multiplier": 0.323
+            "state_multiplier": 0.173
         }
     },
     {
@@ -2464,7 +2824,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 103,
-            "state_multiplier": 0.132
+            "state_multiplier": 0.068
         }
     },
     {
@@ -2509,7 +2869,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 104,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.08
         }
     },
     {
@@ -2554,7 +2914,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 105,
-            "state_multiplier": 0.215
+            "state_multiplier": 0.115
         }
     },
     {
@@ -2599,7 +2959,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 106,
-            "state_multiplier": 0.275
+            "state_multiplier": 0.147
         }
     },
     {
@@ -2644,7 +3004,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 107,
-            "state_multiplier": 0.132
+            "state_multiplier": 0.068
         }
     },
     {
@@ -2689,7 +3049,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 108,
-            "state_multiplier": 0.178
+            "state_multiplier": 0.092
         }
     },
     {
@@ -2734,7 +3094,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 109,
-            "state_multiplier": 0.136
+            "state_multiplier": 0.07
         }
     },
     {
@@ -2779,7 +3139,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 110,
-            "state_multiplier": 0.136
+            "state_multiplier": 0.07
         }
     },
     {
@@ -2824,7 +3184,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 111,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.08
         }
     },
     {
@@ -2869,7 +3229,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 112,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.08
         }
     },
     {
@@ -2914,7 +3274,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 113,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.08
         }
     },
     {
@@ -2959,7 +3319,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 114,
-            "state_multiplier": 0.183
+            "state_multiplier": 0.094
         }
     },
     {
@@ -3004,7 +3364,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 115,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.08
         }
     },
     {
@@ -3049,7 +3409,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 116,
-            "state_multiplier": 0.143
+            "state_multiplier": 0.074
         }
     },
     {
@@ -3094,7 +3454,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 117,
-            "state_multiplier": 0.133
+            "state_multiplier": 0.069
         }
     },
     {
@@ -3139,7 +3499,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 118,
-            "state_multiplier": 0.135
+            "state_multiplier": 0.06
         }
     },
     {
@@ -3184,7 +3544,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 119,
-            "state_multiplier": 0.205
+            "state_multiplier": 0.11
         }
     },
     {
@@ -3501,7 +3861,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1031,
         "fields": {
             "priority": 30,
-            "description": "Hidaka now has the mic, and they ask: \"Tell us what concrete plan you actually have to fix the FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?",
+            "description": "Hidaka now has the mic, turning first to your running mate, Chisato. \"Sumiyoshi-san, a month ago the CRC was a snack club fighting to keep its room. What qualifies you and this ticket to help run a 6,000-student Council budget?\"",
             "likelihood": 1.0
         }
     },
@@ -3510,7 +3870,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1032,
         "fields": {
             "priority": 31,
-            "description": "Rumors are swirling that Moheiji has been poking around clubs supporting you, charming their socks off and promising them bigger budgets if they flip their support. What do you do about this?",
+            "description": "Hidaka turns next to you, and they ask: \"Tell us what concrete plan you actually have to fix the FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?",
             "likelihood": 1.0
         }
     },
@@ -3519,7 +3879,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1033,
         "fields": {
             "priority": 32,
-            "description": "Oboro had the period before lunch off, so you asked him to camp the Metro Station exit and catch the biggest traffic flow. Unfortunately, Satsuki's camp also had the same idea and sent a FinAid worker to claim the spot before Oboro could. You also find out that the FinAid worker violated Clause 9-A to reserve the spot. How do you handle the standoff?",
+            "description": "Rumors are swirling that Moheiji has been poking around clubs supporting you, charming their socks off and promising them bigger budgets if they flip their support. What do you do about this?",
             "likelihood": 1.0
         }
     },
@@ -3528,7 +3888,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1034,
         "fields": {
             "priority": 33,
-            "description": "You have a rare day off in the middle of the hectic Runoff. Who do you choose to spend the day off with?",
+            "description": "Oboro had the period before lunch off, so you asked him to camp the Metro Station exit and catch the biggest traffic flow. Unfortunately, Satsuki's camp also had the same idea and sent a FinAid worker to claim the spot before Oboro could. You also find out that the FinAid worker violated Clause 9-A to reserve the spot. How do you handle the standoff?",
             "likelihood": 1.0
         }
     },
@@ -3537,7 +3897,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1035,
         "fields": {
             "priority": 34,
-            "description": "The Main Hall buzzes for the Runoff Debate, your last real chance to peel off wavering voters. The moderator turns to you for your opening cross-examination. Who do you target?",
+            "description": "You have a rare day off in the middle of the hectic Runoff. Who do you choose to spend the day off with?",
             "likelihood": 1.0
         }
     },
@@ -3546,7 +3906,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1036,
         "fields": {
             "priority": 35,
-            "description": "You turn to Satsuki for your Debate cross-examination. What do you hit her with?",
+            "description": "The Main Hall buzzes for the Runoff Debate, your last real chance to peel off wavering voters. The moderator turns to you for your opening cross-examination. Who do you target?",
             "likelihood": 1.0
         }
     },
@@ -3555,7 +3915,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1037,
         "fields": {
             "priority": 36,
-            "description": "Asougi is hosting the Post-Debate Spin Room over at the Annex Hall. Satsuki and Moheiji's surrogates are already busy working the headlines for tomorrow. What about you?",
+            "description": "You turn to Satsuki for your Debate cross-examination. What do you hit her with?",
             "likelihood": 1.0
         }
     },
@@ -3564,7 +3924,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1038,
         "fields": {
             "priority": 37,
-            "description": "The morning after the Debate, Dokkei256 publishes their final pre-polling numbers, putting you within shouting distance of the lead. Where do you reach out for one last push before Election Day?",
+            "description": "Asougi is hosting the Post-Debate Spin Room over at the Annex Hall. Satsuki and Moheiji's surrogates are already busy working the headlines for tomorrow. What about you?",
             "likelihood": 1.0
         }
     },
@@ -3573,7 +3933,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1039,
         "fields": {
             "priority": 38,
-            "description": "Inside the CRC room, you gather around the desk for a potluck dinner on Election Eve. Everyone chips in their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team ahead of Election Day?",
+            "description": "The morning after the Debate, Dokkei256 publishes their final pre-polling numbers, putting you within shouting distance of the lead. Where do you reach out for one last push before Election Day?",
             "likelihood": 1.0
         }
     },
@@ -3582,6 +3942,15 @@ campaignTrail_temp.questions_json = [
         "pk": 1040,
         "fields": {
             "priority": 39,
+            "description": "Inside the CRC room, you gather around the desk for a potluck dinner on Election Eve. Everyone chips in their favorite dishes, with chocolates decidedly absent from the dessert section. How do you address your team ahead of Election Day?",
+            "likelihood": 1.0
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 1041,
+        "fields": {
+            "priority": 40,
             "description": "As the clock hits midnight, General Affairs launches a formal challenge against your candidacy, alleging off-book funding and accounting irregularities. Clear your books by 6AM, or you'll be disqualified under Clause 12-C. How do you survive this?",
             "likelihood": 1.0
         }
@@ -5070,6 +5439,63 @@ campaignTrail_temp.answers_json = [
         "pk": 10093,
         "fields": {
             "question": 1031,
+            "description": "We don't need a Treasury blazer to know when regular students and small clubs are getting pushed around!",
+            "_takafujiChoiceIndex": 1,
+            "_takafujiVarChanges": [
+                {
+                    "var": "CRC",
+                    "change": "+2"
+                },
+                {
+                    "var": "Chisato",
+                    "change": "+2"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10094,
+        "fields": {
+            "question": 1031,
+            "description": "We've already published our audit timetable and oversight plan. Under our administration, every club gets a fair hearing and an open ledger",
+            "_takafujiChoiceIndex": 2,
+            "_takafujiVarChanges": [
+                {
+                    "var": "Poise",
+                    "change": "+1"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10095,
+        "fields": {
+            "question": 1031,
+            "description": "Ask the \"qualified\" Big Three how their last term went after the Oosawa Scandal before lecturing us",
+            "_takafujiChoiceIndex": 3,
+            "_takafujiVarChanges": [
+                {
+                    "var": "Poise",
+                    "change": "+1"
+                },
+                {
+                    "var": "Mouri",
+                    "change": "-1"
+                },
+                {
+                    "var": "Satsuki",
+                    "change": "-1"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10096,
+        "fields": {
+            "question": 1032,
             "description": "Cut the Big Three's election subsidies, expand the HR Department, and launch a full FinAid investigation",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -5086,9 +5512,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10094,
+        "pk": 10097,
         "fields": {
-            "question": 1031,
+            "question": 1032,
             "description": "Repeal the mandatory labor requirement and issue standard grants instead",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": []
@@ -5096,9 +5522,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10095,
+        "pk": 10098,
         "fields": {
-            "question": 1031,
+            "question": 1032,
             "description": "Reform the Oversight Committee first",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -5111,9 +5537,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10096,
+        "pk": 10099,
         "fields": {
-            "question": 1031,
+            "question": 1032,
             "description": "Strictly enforce current anti-bullying rules to protect FinAid students and prevent dropouts",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
@@ -5130,9 +5556,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10097,
+        "pk": 10100,
         "fields": {
-            "question": 1032,
+            "question": 1033,
             "description": "Call out his backroom wheeling and dealing at our next rally",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -5145,9 +5571,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10098,
+        "pk": 10101,
         "fields": {
-            "question": 1032,
+            "question": 1033,
             "description": "Meet with Reiji, Ariake, and the other volunteer leaders privately to make sure everyone's still on the same page",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
@@ -5160,9 +5586,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10099,
+        "pk": 10102,
         "fields": {
-            "question": 1032,
+            "question": 1033,
             "description": "Counter his pitch by promising to abolish the 80% Rule so clubs can spend their budgets off-campus freely",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -5183,9 +5609,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10100,
+        "pk": 10103,
         "fields": {
-            "question": 1032,
+            "question": 1033,
             "description": "Ignore the rumors and keep focused on reaching everyday voters across campus",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
@@ -5198,9 +5624,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10101,
+        "pk": 10104,
         "fields": {
-            "question": 1033,
+            "question": 1034,
             "description": "Have Security step in to clear the spot",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -5217,9 +5643,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10102,
+        "pk": 10105,
         "fields": {
-            "question": 1033,
+            "question": 1034,
             "description": "File a complaint with the Election Committee and demand they forfeit the spot",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
@@ -5236,9 +5662,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10103,
+        "pk": 10106,
         "fields": {
-            "question": 1033,
+            "question": 1034,
             "description": "Offer a peaceful compromise",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -5251,9 +5677,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10104,
+        "pk": 10107,
         "fields": {
-            "question": 1033,
+            "question": 1034,
             "description": "Drop the issue and set up elsewhere",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
@@ -5270,9 +5696,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10105,
+        "pk": 10108,
         "fields": {
-            "question": 1034,
+            "question": 1035,
             "description": "Chisato",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": []
@@ -5280,9 +5706,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10106,
+        "pk": 10109,
         "fields": {
-            "question": 1034,
+            "question": 1035,
             "description": "Mifuyu",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
@@ -5299,9 +5725,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10107,
+        "pk": 10110,
         "fields": {
-            "question": 1034,
+            "question": 1035,
             "description": "Michiru",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": []
@@ -5309,9 +5735,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10108,
+        "pk": 10111,
         "fields": {
-            "question": 1034,
+            "question": 1035,
             "description": "Isara",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
@@ -5324,9 +5750,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10109,
+        "pk": 10112,
         "fields": {
-            "question": 1034,
+            "question": 1035,
             "description": "Oboro",
             "_takafujiChoiceIndex": 5,
             "_takafujiVarChanges": [
@@ -5343,9 +5769,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10110,
+        "pk": 10113,
         "fields": {
-            "question": 1035,
+            "question": 1036,
             "description": "Satsuki",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": []
@@ -5353,9 +5779,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10111,
+        "pk": 10114,
         "fields": {
-            "question": 1035,
+            "question": 1036,
             "description": "Moheiji",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": []
@@ -5363,9 +5789,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10112,
+        "pk": 10115,
         "fields": {
-            "question": 1035,
+            "question": 1036,
             "description": "Both",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": []
@@ -5373,9 +5799,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10113,
+        "pk": 10116,
         "fields": {
-            "question": 1036,
+            "question": 1037,
             "description": "What do you see when you look at the clubs that bring life to our school: humans or numbers?",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -5388,9 +5814,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10114,
+        "pk": 10117,
         "fields": {
-            "question": 1036,
+            "question": 1037,
             "description": "How can you talk about fiscal fairness when your Grant Conversion plan traps struggling students in debt?",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
@@ -5403,9 +5829,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10115,
+        "pk": 10118,
         "fields": {
-            "question": 1036,
+            "question": 1037,
             "description": "Why do you insist on enforcing the 80% Rule instead of letting student clubs shop on the open market?",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -5422,9 +5848,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10116,
+        "pk": 10119,
         "fields": {
-            "question": 1037,
+            "question": 1038,
             "description": "Send Chisato to highlight our outsider energy and contrast it against Satsuki's stiff delivery",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -5445,9 +5871,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10117,
+        "pk": 10120,
         "fields": {
-            "question": 1037,
+            "question": 1038,
             "description": "Have Mifuyu talk with broadsheet reporters and show that we're serious on policy",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
@@ -5464,9 +5890,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10118,
+        "pk": 10121,
         "fields": {
-            "question": 1037,
+            "question": 1038,
             "description": "I'm not playing these games. My debate answers speak for themselves, so let's pack up and head home",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -5479,9 +5905,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10119,
+        "pk": 10122,
         "fields": {
-            "question": 1037,
+            "question": 1038,
             "description": "Why send surrogates? I'm the candidate",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
@@ -5494,9 +5920,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10120,
+        "pk": 10123,
         "fields": {
-            "question": 1038,
+            "question": 1039,
             "description": "Launch an all-out flyer blitz across busy hubs like the Metro Station and the Main Canteen",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": []
@@ -5504,9 +5930,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10121,
+        "pk": 10124,
         "fields": {
-            "question": 1038,
+            "question": 1039,
             "description": "Go talk to mid-sized groups like the Debate Club and see if we can win them over",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": []
@@ -5514,9 +5940,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10122,
+        "pk": 10125,
         "fields": {
-            "question": 1038,
+            "question": 1039,
             "description": "Hold an open-mic rally in the Athletic Field to keep the pressure on the Big Three",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": []
@@ -5524,9 +5950,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10123,
+        "pk": 10126,
         "fields": {
-            "question": 1039,
+            "question": 1040,
             "description": "Thank everyone and remind them that whatever happens tomorrow, what we built together was worth it",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -5543,9 +5969,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10124,
+        "pk": 10127,
         "fields": {
-            "question": 1039,
+            "question": 1040,
             "description": "Keep everyone focused and warn them that the Big Three will pull out all the stops in the final hours",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
@@ -5558,9 +5984,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10125,
+        "pk": 10128,
         "fields": {
-            "question": 1039,
+            "question": 1040,
             "description": "Power through the night, going over turnout targets, precinct notes, and poll-watching assignments",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -5573,9 +5999,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10126,
+        "pk": 10129,
         "fields": {
-            "question": 1039,
+            "question": 1040,
             "description": "Just enjoy the Oojima Rolls and let us be a normal club for one night",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
@@ -5588,9 +6014,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10127,
+        "pk": 10130,
         "fields": {
-            "question": 1040,
+            "question": 1041,
             "description": "Call Mouri and ask Security's legal team to step in",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -5607,9 +6033,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10128,
+        "pk": 10131,
         "fields": {
-            "question": 1040,
+            "question": 1041,
             "description": "Hand over our financial ledger right away and let Mifuyu dismantle their claims",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
@@ -5626,9 +6052,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10129,
+        "pk": 10132,
         "fields": {
-            "question": 1040,
+            "question": 1041,
             "description": "Make a public scene and call the audit Moheiji's attempt to rig the race",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -5641,9 +6067,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10130,
+        "pk": 10133,
         "fields": {
-            "question": 1040,
+            "question": 1041,
             "description": "Stay up all night auditing every receipt with the team",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
@@ -6495,7 +6921,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10093,
             "candidate": 1001,
-            "answer_feedback": "The hall cheers in the moment, though your proposal detonated like a bomb. Asougi even prints \"Yuuki proposes draconian speech police\" in the evening runs. At least only half your clubmates are hiding under their desks."
+            "answer_feedback": "Chisato snaps into the mic without missing a beat. The AHW balcony roars, even if a few third-years in the front row exchange skeptical looks."
         }
     },
     {
@@ -6504,7 +6930,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10094,
             "candidate": 1001,
-            "answer_feedback": "FinAid students cheer as if Haru Urara won a race."
+            "answer_feedback": "Chisato reads cleanly off the index card Mifuyu drilled her on. Not the warmest moment of the night, though even Asahara nods once from the press row."
         }
     },
     {
@@ -6513,7 +6939,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10095,
             "candidate": 1001,
-            "answer_feedback": "Mifuyu asks: \"Did you steal Satsuki's notes, Non-chan?\""
+            "answer_feedback": "Mouri's expression goes stone-cold and Satsuki's pen stops moving as the back rows whistle."
         }
     },
     {
@@ -6522,7 +6948,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10096,
             "candidate": 1001,
-            "answer_feedback": "Calling out bullies on stage just makes the hallway teasing nastier by third period."
+            "answer_feedback": "The hall cheers in the moment, though your proposal detonated like a bomb. Asougi even prints \"Yuuki proposes draconian speech police\" in the evening runs. At least only half your clubmates are hiding under their desks."
         }
     },
     {
@@ -6531,7 +6957,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10097,
             "candidate": 1001,
-            "answer_feedback": "Going negative without receipts only lands a scratch on Moheiji and leaves you looking grumpy."
+            "answer_feedback": "FinAid students cheer as if Haru Urara won a race."
         }
     },
     {
@@ -6540,7 +6966,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10098,
             "candidate": 1001,
-            "answer_feedback": "You buy a round of Kopiko and talk it out face-to-face. At least you know they're still in your corner."
+            "answer_feedback": "Mifuyu asks: \"Did you steal Satsuki's notes, Non-chan?\""
         }
     },
     {
@@ -6549,7 +6975,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10099,
             "candidate": 1001,
-            "answer_feedback": "Creative clubs love the idea of open-market shopping. Mouri calls you into his office looking ready to snap a pen in half, though he stops short of pulling his team. \"One more stunt like that and you're on your own, Oojima.\""
+            "answer_feedback": "Calling out bullies on stage just makes the hallway teasing nastier by third period."
         }
     },
     {
@@ -6558,7 +6984,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10100,
             "candidate": 1001,
-            "answer_feedback": "The Origami Club, Radio Archive, and Model Railroading take Moheiji's money and stop showing up to flyer shifts."
+            "answer_feedback": "Going negative without receipts only lands a scratch on Moheiji and leaves you looking grumpy."
         }
     },
     {
@@ -6567,7 +6993,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10101,
             "candidate": 1001,
-            "answer_feedback": "Security officers show up within minutes and march Satsuki's kid off the plaza. Passersby stare at you like you're Alison Ettel."
+            "answer_feedback": "You buy a round of Kopiko and talk it out face-to-face. At least you know they're still in your corner."
         }
     },
     {
@@ -6576,7 +7002,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10102,
             "candidate": 1001,
-            "answer_feedback": "The Committee kicks Satsuki's kid off the plaza, and you hear later that Treasury docked his shift pay over it. Oboro gets the corner, though nobody feels great about how."
+            "answer_feedback": "Creative clubs love the idea of open-market shopping. Mouri calls you into his office looking ready to snap a pen in half, though he stops short of pulling his team. \"One more stunt like that and you're on your own, Oojima.\""
         }
     },
     {
@@ -6585,7 +7011,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10103,
             "candidate": 1001,
-            "answer_feedback": "\"Wait, they dock your pay if you lose the spot?\" You split the sidewalk down the middle and share the outlet. Word gets back to the FinAid Office by dinner."
+            "answer_feedback": "The Origami Club, Radio Archive, and Model Railroading take Moheiji's money and stop showing up to flyer shifts."
         }
     },
     {
@@ -6594,7 +7020,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10104,
             "candidate": 1001,
-            "answer_feedback": "You pack up and haul the table down the walkway. \"Hey Oboro, I keep having this nagging feeling that I've forgotten something.\" \"Hey, if you've forgotten it, then it probably wasn't all that important.\" \"Yeah, I guess...\" [Sometime later] \"Ami, is this our speaker?\""
+            "answer_feedback": "Security officers show up within minutes and march Satsuki's kid off the plaza. Passersby stare at you like you're Alison Ettel."
         }
     },
     {
@@ -6603,7 +7029,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10105,
             "candidate": 1001,
-            "answer_feedback": "You knock on her door. It's not a far walk, since her room is next door."
+            "answer_feedback": "The Committee kicks Satsuki's kid off the plaza, and you hear later that Treasury docked his shift pay over it. Oboro gets the corner, though nobody feels great about how."
         }
     },
     {
@@ -6612,7 +7038,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10106,
             "candidate": 1001,
-            "answer_feedback": "You bring Mifuyu to a corner cafe nearby. Mentioning the mistaken envelope turns her face bright red, then she talks about repeating a year from bad health and how Chisato dragged her into joining the CRC. \"Look out for her, okay?\" she says, stirring her chamomile tea."
+            "answer_feedback": "\"Wait, they dock your pay if you lose the spot?\" You split the sidewalk down the middle and share the outlet. Word gets back to the FinAid Office by dinner."
         }
     },
     {
@@ -6621,7 +7047,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10107,
             "candidate": 1001,
-            "answer_feedback": "She keeps two paces behind you the whole walk, barely touching her lunch. Before sunset, she slips away down a side corridor without a word and stops showing up to the clubroom altogether."
+            "answer_feedback": "You pack up and haul the table down the walkway. \"Hey Oboro, I keep having this nagging feeling that I've forgotten something.\" \"Hey, if you've forgotten it, then it probably wasn't all that important.\" \"Yeah, I guess...\" [Sometime later] \"Ami, is this our speaker?\""
         }
     },
     {
@@ -6630,7 +7056,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10108,
             "candidate": 1001,
-            "answer_feedback": "You and Isara spend all day knocking on doors and eating crow around town. Half your crew is still grumpy about the HR mess, but by sunset most of them show back up at HQ anyway."
+            "answer_feedback": "You knock on her door. It's not a far walk, since her room is next door."
         }
     },
     {
@@ -6639,7 +7065,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10109,
             "candidate": 1001,
-            "answer_feedback": "You and Oboro blow off the entire afternoon at the Ginji-cho arcade, burning through 100-yen coins until your thumbs cramp. \"Bwest chamampaign smtrawtegy yett,\" he declares, munching down kwetiaw."
+            "answer_feedback": "You bring Mifuyu to a corner cafe nearby. Mentioning the mistaken envelope turns her face bright red, then she talks about repeating a year from bad health and how Chisato dragged her into joining the CRC. \"Look out for her, okay?\" she says, stirring her chamomile tea."
         }
     },
     {
@@ -6648,7 +7074,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10110,
             "candidate": 1001,
-            "answer_feedback": "\"She's expecting you to swing at her,\" Mifuyu says, slapping a binder thick enough to dent a desk into your hands. \"Don't miss.\""
+            "answer_feedback": "She keeps two paces behind you the whole walk, barely touching her lunch. Before sunset, she slips away down a side corridor without a word and stops showing up to the clubroom altogether."
         }
     },
     {
@@ -6657,7 +7083,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10111,
             "candidate": 1001,
-            "answer_feedback": "\"Careful with him,\" Mifuyu warns, sliding over her General Affairs folder. \"He'll try to laugh anything off if you let him.\""
+            "answer_feedback": "You and Isara spend all day knocking on doors and eating crow around town. Half your crew is still grumpy about the HR mess, but by sunset most of them show back up at HQ anyway."
         }
     },
     {
@@ -6666,7 +7092,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10112,
             "candidate": 1001,
-            "answer_feedback": "\"Two targets, one clock,\" Mifuyu stresses, handing you a single index card. \"Keep it tight.\""
+            "answer_feedback": "You and Oboro blow off the entire afternoon at the Ginji-cho arcade, burning through 100-yen coins until your thumbs cramp. \"Bwest chamampaign smtrawtegy yett,\" he declares, munching down kwetiaw."
         }
     },
     {
@@ -6675,7 +7101,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10113,
             "candidate": 1001,
-            "answer_feedback": "For some reason, a tomato stand just appeared outside the Main Hall. They say it's free for AHW students."
+            "answer_feedback": "\"She's expecting you to swing at her,\" Mifuyu says, slapping a binder thick enough to dent a desk into your hands. \"Don't miss.\""
         }
     },
     {
@@ -6684,7 +7110,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10114,
             "candidate": 1001,
-            "answer_feedback": "Satsuki repeats her solvency line verbatim. \"Does she work for Sallie Mae?\" you think to yourself."
+            "answer_feedback": "\"Careful with him,\" Mifuyu warns, sliding over her General Affairs folder. \"He'll try to laugh anything off if you let him.\""
         }
     },
     {
@@ -6693,7 +7119,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10115,
             "candidate": 1001,
-            "answer_feedback": "Bad call picking a fight on procurement law. She cites three bylaws off memory and buries you."
+            "answer_feedback": "\"Two targets, one clock,\" Mifuyu stresses, handing you a single index card. \"Keep it tight.\""
         }
     },
     {
@@ -6702,7 +7128,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10116,
             "candidate": 1001,
-            "answer_feedback": "Chisato marches straight to the Annex Hall and shoves two Treasury aides aside."
+            "answer_feedback": "For some reason, a tomato stand just appeared outside the Main Hall. They say it's free for AHW students."
         }
     },
     {
@@ -6711,7 +7137,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10117,
             "candidate": 1001,
-            "answer_feedback": "Mifuyu skips the TV cameras and corners Asahara with her colorful binder. Next morning, Dokkei256 says your plan \"has merits,\" which from them is practically an endorsement."
+            "answer_feedback": "Satsuki repeats her solvency line verbatim. \"Does she work for Sallie Mae?\" you think to yourself."
         }
     },
     {
@@ -6720,7 +7146,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10118,
             "candidate": 1001,
-            "answer_feedback": "\"Are you really, really, really sure about this?\" Mifuyu says, mustering as much power as she can to push you back, failing anyway."
+            "answer_feedback": "Bad call picking a fight on procurement law. She cites three bylaws off memory and buries you."
         }
     },
     {
@@ -6729,7 +7155,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10119,
             "candidate": 1001,
-            "answer_feedback": "Hidaka nearly drops their mic when you walk in without a handler. Somehow you actually field every follow-up without putting your foot in your mouth."
+            "answer_feedback": "Chisato marches straight to the Annex Hall and shoves two Treasury aides aside."
         }
     },
     {
@@ -6738,7 +7164,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10120,
             "candidate": 1001,
-            "answer_feedback": "By fourth period, the Metro stairs are basically yellow wallpaper. You're lucky metro janitors can't vote."
+            "answer_feedback": "Mifuyu skips the TV cameras and corners Asahara with her colorful binder. Next morning, Dokkei256 says your plan \"has merits,\" which from them is practically an endorsement."
         }
     },
     {
@@ -6747,7 +7173,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10121,
             "candidate": 1001,
-            "answer_feedback": "You sit through thirty minutes of policy questions and fifty minutes of them arguing about the ending of Inception. Somehow you walk out with their endorsement anyway."
+            "answer_feedback": "\"Are you really, really, really sure about this?\" Mifuyu says, mustering as much power as she can to push you back, failing anyway."
         }
     },
     {
@@ -6756,7 +7182,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10122,
             "candidate": 1001,
-            "answer_feedback": "Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights. Half the quad lines up to vent-yell about cafeteria prices and the Council until either the bell or your ear rings."
+            "answer_feedback": "Hidaka nearly drops their mic when you walk in without a handler. Somehow you actually field every follow-up without putting your foot in your mouth."
         }
     },
     {
@@ -6765,7 +7191,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10123,
             "candidate": 1001,
-            "answer_feedback": "\"Who put extra chili in this?!\" Oboro yells, wiping his face with a tissue. Nobody's buying it."
+            "answer_feedback": "By fourth period, the Metro stairs are basically yellow wallpaper. You're lucky metro janitors can't vote."
         }
     },
     {
@@ -6774,7 +7200,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10124,
             "candidate": 1001,
-            "answer_feedback": "\"Don't pop the soda yet,\" you warn them. \"They're gonna throw everything and the kitchen sink at us.\""
+            "answer_feedback": "You sit through thirty minutes of policy questions and fifty minutes of them arguing about the ending of Inception. Somehow you walk out with their endorsement anyway."
         }
     },
     {
@@ -6783,7 +7209,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10125,
             "candidate": 1001,
-            "answer_feedback": "Not sentimental, but now everyone knows their morning post by heart."
+            "answer_feedback": "Non-chan wheels out version three of her soapbox, now with a full concert PA stack and blinking hazard lights. Half the quad lines up to vent-yell about cafeteria prices and the Council until either the bell or your ear rings."
         }
     },
     {
@@ -6792,7 +7218,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10126,
             "candidate": 1001,
-            "answer_feedback": "You ban election talk for the night. Five minutes later, Kii and Ai are wrestling over the last slice anyway."
+            "answer_feedback": "\"Who put extra chili in this?!\" Oboro yells, wiping his face with a tissue. Nobody's buying it."
         }
     },
     {
@@ -6801,7 +7227,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10127,
             "candidate": 1001,
-            "answer_feedback": "Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit."
+            "answer_feedback": "\"Don't pop the soda yet,\" you warn them. \"They're gonna throw everything and the kitchen sink at us.\""
         }
     },
     {
@@ -6810,7 +7236,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10128,
             "candidate": 1001,
-            "answer_feedback": "The Committee zooms straight in on Hazuki's 30,000 yen and calls it faculty financing. Mifuyu manages to refile it in time to keep you on the ballot, though word still gets out before homeroom."
+            "answer_feedback": "Not sentimental, but now everyone knows their morning post by heart."
         }
     },
     {
@@ -6819,7 +7245,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10129,
             "candidate": 1001,
-            "answer_feedback": "You call Hidaka at 1AM and march their camera crew straight up to the Election Committee door. Turns out nobody wants to explain a midnight audit on tape, so they kick it to after Election Day."
+            "answer_feedback": "You ban election talk for the night. Five minutes later, Kii and Ai are wrestling over the last slice anyway."
         }
     },
     {
@@ -6827,6 +7253,33 @@ campaignTrail_temp.answer_feedback_json = [
         "pk": 20130,
         "fields": {
             "answer": 10130,
+            "candidate": 1001,
+            "answer_feedback": "Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 20131,
+        "fields": {
+            "answer": 10131,
+            "candidate": 1001,
+            "answer_feedback": "The Committee zooms straight in on Hazuki's 30,000 yen and calls it faculty financing. Mifuyu manages to refile it in time to keep you on the ballot, though word still gets out before homeroom."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 20132,
+        "fields": {
+            "answer": 10132,
+            "candidate": 1001,
+            "answer_feedback": "You call Hidaka at 1AM and march their camera crew straight up to the Election Committee door. Turns out nobody wants to explain a midnight audit on tape, so they kick it to after Election Day."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 20133,
+        "fields": {
+            "answer": 10133,
             "candidate": 1001,
             "answer_feedback": "Six cans of Frenzy MAX later, the Committee still circles Hazuki's 30,000 yen in red. You spend the last twenty minutes begging them to let you refile it before the cutoff."
         }
@@ -7401,14 +7854,14 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10093,
             "candidate": 1001,
             "affected_candidate": 1001,
-            "global_multiplier": -1.5484
+            "global_multiplier": 0.1935
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30058,
         "fields": {
-            "answer": 10095,
+            "answer": 10094,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": 0.0968
@@ -7418,7 +7871,7 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30059,
         "fields": {
-            "answer": 10096,
+            "answer": 10095,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": 0.1935
@@ -7428,27 +7881,17 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30060,
         "fields": {
-            "answer": 10097,
+            "answer": 10096,
             "candidate": 1001,
-            "affected_candidate": 1003,
-            "global_multiplier": -0.0455
+            "affected_candidate": 1001,
+            "global_multiplier": -1.5484
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30061,
         "fields": {
-            "answer": 10100,
-            "candidate": 1001,
-            "affected_candidate": 1001,
-            "global_multiplier": -0.4645
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30062,
-        "fields": {
-            "answer": 10103,
+            "answer": 10098,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": 0.0968
@@ -7456,19 +7899,9 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30063,
+        "pk": 30062,
         "fields": {
-            "answer": 10104,
-            "candidate": 1001,
-            "affected_candidate": 1001,
-            "global_multiplier": -0.1548
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 30064,
-        "fields": {
-            "answer": 10113,
+            "answer": 10099,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": 0.1935
@@ -7476,22 +7909,42 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
+        "pk": 30063,
+        "fields": {
+            "answer": 10100,
+            "candidate": 1001,
+            "affected_candidate": 1003,
+            "global_multiplier": -0.0455
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 30064,
+        "fields": {
+            "answer": 10103,
+            "candidate": 1001,
+            "affected_candidate": 1001,
+            "global_multiplier": -0.4645
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
         "pk": 30065,
         "fields": {
-            "answer": 10113,
+            "answer": 10106,
             "candidate": 1001,
-            "affected_candidate": 1002,
-            "global_multiplier": -0.0221
+            "affected_candidate": 1001,
+            "global_multiplier": 0.0968
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30066,
         "fields": {
-            "answer": 10115,
+            "answer": 10107,
             "candidate": 1001,
             "affected_candidate": 1001,
-            "global_multiplier": -0.3097
+            "global_multiplier": -0.1548
         }
     },
     {
@@ -7508,10 +7961,10 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30068,
         "fields": {
-            "answer": 10117,
+            "answer": 10116,
             "candidate": 1001,
-            "affected_candidate": 1001,
-            "global_multiplier": 0.1935
+            "affected_candidate": 1002,
+            "global_multiplier": -0.0221
         }
     },
     {
@@ -7521,7 +7974,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10118,
             "candidate": 1001,
             "affected_candidate": 1001,
-            "global_multiplier": -0.6194
+            "global_multiplier": -0.3097
         }
     },
     {
@@ -7551,7 +8004,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10121,
             "candidate": 1001,
             "affected_candidate": 1001,
-            "global_multiplier": 0.1935
+            "global_multiplier": -0.6194
         }
     },
     {
@@ -7568,27 +8021,27 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30074,
         "fields": {
-            "answer": 10125,
+            "answer": 10123,
             "candidate": 1001,
             "affected_candidate": 1001,
-            "global_multiplier": 0.0968
+            "global_multiplier": 0.1935
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30075,
         "fields": {
-            "answer": 10128,
+            "answer": 10124,
             "candidate": 1001,
             "affected_candidate": 1001,
-            "global_multiplier": -0.3097
+            "global_multiplier": 0.1935
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30076,
         "fields": {
-            "answer": 10129,
+            "answer": 10125,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": 0.1935
@@ -7598,7 +8051,37 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30077,
         "fields": {
-            "answer": 10130,
+            "answer": 10128,
+            "candidate": 1001,
+            "affected_candidate": 1001,
+            "global_multiplier": 0.0968
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 30078,
+        "fields": {
+            "answer": 10131,
+            "candidate": 1001,
+            "affected_candidate": 1001,
+            "global_multiplier": -0.3097
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 30079,
+        "fields": {
+            "answer": 10132,
+            "candidate": 1001,
+            "affected_candidate": 1001,
+            "global_multiplier": 0.1935
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 30080,
+        "fields": {
+            "answer": 10133,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": -0.3097
@@ -7614,7 +8097,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10001,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7624,7 +8107,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10002,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7634,7 +8117,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10003,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7644,7 +8127,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10005,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7654,7 +8137,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10005,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7664,7 +8147,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10006,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -7674,7 +8157,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10006,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7684,7 +8167,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10007,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7694,7 +8177,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10008,
             "issue": 503,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -7704,7 +8187,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10008,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7714,7 +8197,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10010,
             "issue": 502,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -7724,7 +8207,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10010,
             "issue": 503,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -7734,7 +8217,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10011,
             "issue": 502,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7744,7 +8227,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10011,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7754,7 +8237,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10012,
             "issue": 502,
             "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -7764,7 +8247,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10012,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -7774,7 +8257,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10013,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7784,7 +8267,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10013,
             "issue": 501,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7794,7 +8277,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10014,
             "issue": 503,
             "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -7804,7 +8287,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10015,
             "issue": 504,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7814,7 +8297,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10015,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7824,7 +8307,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10016,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7834,7 +8317,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10017,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7844,7 +8327,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10018,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7854,7 +8337,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10019,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7864,7 +8347,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10020,
             "issue": 501,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -7874,7 +8357,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10020,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7884,7 +8367,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10021,
             "issue": 501,
             "issue_score": -1.0,
-            "issue_importance": 2.4
+            "issue_importance": 1.6
         }
     },
     {
@@ -7894,7 +8377,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10021,
             "issue": 504,
             "issue_score": -1.0,
-            "issue_importance": 2.4
+            "issue_importance": 1.6
         }
     },
     {
@@ -7904,7 +8387,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10022,
             "issue": 502,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -7914,7 +8397,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10022,
             "issue": 504,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7924,7 +8407,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10022,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7934,7 +8417,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10023,
             "issue": 503,
             "issue_score": 1.0,
-            "issue_importance": 3.0
+            "issue_importance": 2.0
         }
     },
     {
@@ -7944,7 +8427,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10024,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7954,7 +8437,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10025,
             "issue": 503,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -7964,7 +8447,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10025,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -7974,7 +8457,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10026,
             "issue": 501,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -7984,7 +8467,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10026,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -7994,7 +8477,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10027,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8004,7 +8487,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10028,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8014,7 +8497,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10029,
             "issue": 501,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8024,7 +8507,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10029,
             "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8034,7 +8517,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10030,
             "issue": 501,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8044,7 +8527,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10031,
             "issue": 501,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8054,7 +8537,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10032,
             "issue": 501,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8064,7 +8547,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10032,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8074,7 +8557,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10035,
             "issue": 501,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8084,7 +8567,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10035,
             "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8094,7 +8577,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10036,
             "issue": 501,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8104,7 +8587,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10036,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8114,7 +8597,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10037,
             "issue": 501,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8124,7 +8607,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10037,
             "issue": 504,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8134,7 +8617,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10038,
             "issue": 501,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8144,7 +8627,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10038,
             "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8154,7 +8637,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10040,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8164,7 +8647,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10041,
             "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8174,7 +8657,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10042,
             "issue": 501,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8184,7 +8667,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10043,
             "issue": 501,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8194,7 +8677,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10044,
             "issue": 501,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8204,7 +8687,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10046,
             "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8214,7 +8697,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10048,
             "issue": 503,
             "issue_score": 1.0,
-            "issue_importance": 3.0
+            "issue_importance": 2.0
         }
     },
     {
@@ -8224,7 +8707,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10049,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8234,7 +8717,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10050,
             "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8244,7 +8727,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10051,
             "issue": 501,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8254,7 +8737,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10051,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8264,7 +8747,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10055,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8274,7 +8757,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10056,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8284,7 +8767,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10059,
             "issue": 503,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8294,7 +8777,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10060,
             "issue": 502,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8304,7 +8787,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10061,
             "issue": 502,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8314,7 +8797,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10062,
             "issue": 502,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8324,7 +8807,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10063,
             "issue": 502,
             "issue_score": -1.0,
-            "issue_importance": 3.0
+            "issue_importance": 2.0
         }
     },
     {
@@ -8334,7 +8817,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10063,
             "issue": 503,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8344,7 +8827,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10064,
             "issue": 502,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8354,7 +8837,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10064,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8364,7 +8847,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10065,
             "issue": 502,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8374,7 +8857,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10065,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8384,7 +8867,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10065,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8394,7 +8877,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10069,
             "issue": 501,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8404,7 +8887,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10069,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8414,7 +8897,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10069,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8424,7 +8907,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10070,
             "issue": 501,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8434,7 +8917,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10070,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8444,7 +8927,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10071,
             "issue": 503,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8454,7 +8937,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10072,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8464,7 +8947,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10077,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8474,7 +8957,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10079,
             "issue": 501,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8484,7 +8967,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10079,
             "issue": 503,
             "issue_score": -1.0,
-            "issue_importance": 2.4
+            "issue_importance": 1.6
         }
     },
     {
@@ -8494,7 +8977,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10080,
             "issue": 501,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8504,7 +8987,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10080,
             "issue": 504,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8514,7 +8997,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10080,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8524,7 +9007,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10081,
             "issue": 501,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8534,7 +9017,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10081,
             "issue": 503,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8544,7 +9027,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10081,
             "issue": 505,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8554,7 +9037,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10082,
             "issue": 501,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8564,7 +9047,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10082,
             "issue": 502,
             "issue_score": -1.0,
-            "issue_importance": 2.4
+            "issue_importance": 1.6
         }
     },
     {
@@ -8574,7 +9057,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10082,
             "issue": 503,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8584,7 +9067,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10082,
             "issue": 504,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8594,7 +9077,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10083,
             "issue": 503,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8604,7 +9087,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10084,
             "issue": 501,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8614,7 +9097,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10084,
             "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8624,7 +9107,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10085,
             "issue": 502,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8634,7 +9117,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10085,
             "issue": 503,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8644,7 +9127,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10086,
             "issue": 501,
             "issue_score": -1.0,
-            "issue_importance": 2.4
+            "issue_importance": 1.6
         }
     },
     {
@@ -8654,7 +9137,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10086,
             "issue": 504,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 1.2
         }
     },
     {
@@ -8664,7 +9147,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10087,
             "issue": 501,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8674,7 +9157,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10087,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8684,7 +9167,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10087,
             "issue": 504,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8694,7 +9177,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10088,
             "issue": 501,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8704,7 +9187,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10088,
             "issue": 504,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8714,7 +9197,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10088,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8724,7 +9207,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10089,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8734,7 +9217,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10090,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8744,7 +9227,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10091,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8754,7 +9237,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10092,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
@@ -8762,9 +9245,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40116,
         "fields": {
             "answer": 10093,
-            "issue": 503,
-            "issue_score": -1.0,
-            "issue_importance": 3.0
+            "issue": 501,
+            "issue_score": -0.5,
+            "issue_importance": 0.8
         }
     },
     {
@@ -8772,9 +9255,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40117,
         "fields": {
             "answer": 10093,
-            "issue": 502,
-            "issue_score": -1.0,
-            "issue_importance": 2.4
+            "issue": 505,
+            "issue_score": -0.5,
+            "issue_importance": 0.8
         }
     },
     {
@@ -8782,9 +9265,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40118,
         "fields": {
             "answer": 10094,
-            "issue": 503,
-            "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue": 504,
+            "issue_score": 0.25,
+            "issue_importance": 0.4
         }
     },
     {
@@ -8792,18 +9275,18 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40119,
         "fields": {
             "answer": 10094,
-            "issue": 502,
-            "issue_score": -1.0,
-            "issue_importance": 2.4
+            "issue": 505,
+            "issue_score": 0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40120,
         "fields": {
-            "answer": 10094,
-            "issue": 504,
-            "issue_score": -0.5,
+            "answer": 10095,
+            "issue": 503,
+            "issue_score": -0.75,
             "issue_importance": 1.2
         }
     },
@@ -8813,78 +9296,78 @@ campaignTrail_temp.answer_score_issue_json = [
         "fields": {
             "answer": 10095,
             "issue": 505,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_score": -0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40122,
         "fields": {
-            "answer": 10095,
-            "issue": 504,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "answer": 10096,
+            "issue": 503,
+            "issue_score": -1.0,
+            "issue_importance": 2.0
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40123,
         "fields": {
-            "answer": 10095,
-            "issue": 503,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "answer": 10096,
+            "issue": 502,
+            "issue_score": -1.0,
+            "issue_importance": 1.6
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40124,
         "fields": {
-            "answer": 10095,
-            "issue": 502,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10097,
+            "issue": 503,
+            "issue_score": -0.75,
+            "issue_importance": 1.2
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40125,
         "fields": {
-            "answer": 10096,
+            "answer": 10097,
             "issue": 502,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_score": -1.0,
+            "issue_importance": 1.6
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40126,
         "fields": {
-            "answer": 10096,
-            "issue": 501,
-            "issue_score": -0.75,
-            "issue_importance": 1.8
+            "answer": 10097,
+            "issue": 504,
+            "issue_score": -0.5,
+            "issue_importance": 0.8
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40127,
         "fields": {
-            "answer": 10096,
-            "issue": 504,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "answer": 10098,
+            "issue": 505,
+            "issue_score": 0.5,
+            "issue_importance": 0.8
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40128,
         "fields": {
-            "answer": 10097,
-            "issue": 503,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "answer": 10098,
+            "issue": 504,
+            "issue_score": 0.25,
+            "issue_importance": 0.4
         }
     },
     {
@@ -8892,19 +9375,19 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40129,
         "fields": {
             "answer": 10098,
-            "issue": 505,
+            "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40130,
         "fields": {
-            "answer": 10099,
-            "issue": 501,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "answer": 10098,
+            "issue": 502,
+            "issue_score": -0.25,
+            "issue_importance": 0.4
         }
     },
     {
@@ -8912,18 +9395,18 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40131,
         "fields": {
             "answer": 10099,
-            "issue": 504,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue": 502,
+            "issue_score": 0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40132,
         "fields": {
-            "answer": 10100,
+            "answer": 10099,
             "issue": 501,
-            "issue_score": 0.5,
+            "issue_score": -0.75,
             "issue_importance": 1.2
         }
     },
@@ -8931,20 +9414,20 @@ campaignTrail_temp.answer_score_issue_json = [
         "model": "campaign_trail.answer_score_issue",
         "pk": 40133,
         "fields": {
-            "answer": 10101,
-            "issue": 503,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "answer": 10099,
+            "issue": 504,
+            "issue_score": 0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40134,
         "fields": {
-            "answer": 10101,
-            "issue": 502,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "answer": 10100,
+            "issue": 503,
+            "issue_score": -0.5,
+            "issue_importance": 0.8
         }
     },
     {
@@ -8952,9 +9435,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40135,
         "fields": {
             "answer": 10101,
-            "issue": 501,
+            "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
@@ -8962,9 +9445,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40136,
         "fields": {
             "answer": 10102,
-            "issue": 502,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue": 501,
+            "issue_score": -0.5,
+            "issue_importance": 0.8
         }
     },
     {
@@ -8972,9 +9455,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40137,
         "fields": {
             "answer": 10102,
-            "issue": 503,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue": 504,
+            "issue_score": -0.5,
+            "issue_importance": 0.8
         }
     },
     {
@@ -8982,9 +9465,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40138,
         "fields": {
             "answer": 10103,
-            "issue": 502,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue": 501,
+            "issue_score": 0.5,
+            "issue_importance": 0.8
         }
     },
     {
@@ -8992,78 +9475,78 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40139,
         "fields": {
             "answer": 10104,
-            "issue": 502,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue": 503,
+            "issue_score": 0.5,
+            "issue_importance": 0.8
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40140,
         "fields": {
-            "answer": 10113,
-            "issue": 501,
-            "issue_score": -0.75,
-            "issue_importance": 1.8
+            "answer": 10104,
+            "issue": 502,
+            "issue_score": 0.5,
+            "issue_importance": 0.8
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40141,
         "fields": {
-            "answer": 10114,
-            "issue": 502,
-            "issue_score": -0.75,
-            "issue_importance": 1.8
+            "answer": 10104,
+            "issue": 501,
+            "issue_score": 0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40142,
         "fields": {
-            "answer": 10114,
-            "issue": 503,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10105,
+            "issue": 502,
+            "issue_score": 0.5,
+            "issue_importance": 0.8
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40143,
         "fields": {
-            "answer": 10114,
-            "issue": 504,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10105,
+            "issue": 503,
+            "issue_score": 0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40144,
         "fields": {
-            "answer": 10115,
-            "issue": 504,
+            "answer": 10106,
+            "issue": 502,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40145,
         "fields": {
-            "answer": 10116,
-            "issue": 505,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10107,
+            "issue": 502,
+            "issue_score": -0.5,
+            "issue_importance": 0.8
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40146,
         "fields": {
-            "answer": 10117,
-            "issue": 505,
-            "issue_score": 0.5,
+            "answer": 10116,
+            "issue": 501,
+            "issue_score": -0.75,
             "issue_importance": 1.2
         }
     },
@@ -9071,60 +9554,60 @@ campaignTrail_temp.answer_score_issue_json = [
         "model": "campaign_trail.answer_score_issue",
         "pk": 40147,
         "fields": {
-            "answer": 10119,
-            "issue": 503,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10117,
+            "issue": 502,
+            "issue_score": -0.75,
+            "issue_importance": 1.2
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40148,
         "fields": {
-            "answer": 10119,
-            "issue": 505,
+            "answer": 10117,
+            "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40149,
         "fields": {
-            "answer": 10120,
-            "issue": 501,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "answer": 10117,
+            "issue": 504,
+            "issue_score": -0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40150,
         "fields": {
-            "answer": 10121,
-            "issue": 501,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10118,
+            "issue": 504,
+            "issue_score": -0.5,
+            "issue_importance": 0.8
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40151,
         "fields": {
-            "answer": 10121,
+            "answer": 10119,
             "issue": 505,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_score": -0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40152,
         "fields": {
-            "answer": 10122,
-            "issue": 503,
-            "issue_score": -0.75,
-            "issue_importance": 1.8
+            "answer": 10120,
+            "issue": 505,
+            "issue_score": 0.5,
+            "issue_importance": 0.8
         }
     },
     {
@@ -9132,99 +9615,159 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40153,
         "fields": {
             "answer": 10122,
-            "issue": 505,
+            "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40154,
         "fields": {
-            "answer": 10123,
+            "answer": 10122,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40155,
         "fields": {
-            "answer": 10124,
-            "issue": 505,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "answer": 10123,
+            "issue": 501,
+            "issue_score": -0.5,
+            "issue_importance": 0.8
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40156,
         "fields": {
-            "answer": 10125,
-            "issue": 505,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "answer": 10124,
+            "issue": 501,
+            "issue_score": -0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40157,
         "fields": {
-            "answer": 10126,
+            "answer": 10124,
             "issue": 505,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_score": 0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40158,
         "fields": {
-            "answer": 10127,
+            "answer": 10125,
             "issue": 503,
-            "issue_score": 1.0,
-            "issue_importance": 2.4
+            "issue_score": -0.75,
+            "issue_importance": 1.2
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40159,
         "fields": {
-            "answer": 10127,
+            "answer": 10125,
             "issue": 505,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_score": -0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40160,
         "fields": {
-            "answer": 10128,
+            "answer": 10126,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40161,
         "fields": {
-            "answer": 10129,
-            "issue": 503,
-            "issue_score": -1.0,
-            "issue_importance": 2.4
+            "answer": 10127,
+            "issue": 505,
+            "issue_score": 0.25,
+            "issue_importance": 0.4
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40162,
         "fields": {
+            "answer": 10128,
+            "issue": 505,
+            "issue_score": 0.5,
+            "issue_importance": 0.8
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40163,
+        "fields": {
             "answer": 10129,
             "issue": 505,
+            "issue_score": -0.25,
+            "issue_importance": 0.4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40164,
+        "fields": {
+            "answer": 10130,
+            "issue": 503,
+            "issue_score": 1.0,
+            "issue_importance": 1.6
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40165,
+        "fields": {
+            "answer": 10130,
+            "issue": 505,
+            "issue_score": 0.25,
+            "issue_importance": 0.4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40166,
+        "fields": {
+            "answer": 10131,
+            "issue": 505,
+            "issue_score": -0.25,
+            "issue_importance": 0.4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40167,
+        "fields": {
+            "answer": 10132,
+            "issue": 503,
+            "issue_score": -1.0,
+            "issue_importance": 1.6
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40168,
+        "fields": {
+            "answer": 10132,
+            "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.8
         }
     }
 ];
@@ -13925,8 +14468,129 @@ const takafujiBank = {
         ],
         "prompt": "Kirsche now has the mic, grinning smugly: \"ACH, enough with the Big Three's bureaucratic whitewashing! Real Takafuji students are rightfully demanding Mouri's long-form birth certificate. Care to comment?\" Satsuki flatly declines, then Moheiji cracks a joke about checking his own ID first. How do you respond?"
     },
-    "Q30": {
-        "id": "Q30",
+    "Q30V": {
+        "id": "Q30V",
+        "tag": "[Town Hall]",
+        "choices": [
+            {
+                "index": 1,
+                "cond": "",
+                "text": "We don't need a Treasury blazer to know when regular students and small clubs are getting pushed around!",
+                "outcomes": [
+                    {
+                        "cond": "",
+                        "effects": [
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Clubs",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Optics",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": 2
+                            }
+                        ],
+                        "feedback": "Chisato snaps into the mic without missing a beat. The AHW balcony roars, even if a few third-years in the front row exchange skeptical looks."
+                    }
+                ]
+            },
+            {
+                "index": 2,
+                "cond": "",
+                "text": "We've already published our audit timetable and oversight plan. Under our administration, every club gets a fair hearing and an open ledger",
+                "outcomes": [
+                    {
+                        "cond": "",
+                        "effects": [
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Econ",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Optics",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": 1
+                            }
+                        ],
+                        "feedback": "Chisato reads cleanly off the index card Mifuyu drilled her on. Not the warmest moment of the night, though even Asahara nods once from the press row."
+                    }
+                ]
+            },
+            {
+                "index": 3,
+                "cond": "",
+                "text": "Ask the \"qualified\" Big Three how their last term went after the Oosawa Scandal before lecturing us",
+                "outcomes": [
+                    {
+                        "cond": "",
+                        "effects": [
+                            {
+                                "var": "Gov",
+                                "op": "add",
+                                "val": -3
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Optics",
+                                "op": "add",
+                                "val": -1
+                            }
+                        ],
+                        "feedback": "Mouri's expression goes stone-cold and Satsuki's pen stops moving as the back rows whistle."
+                    }
+                ]
+            }
+        ],
+        "prompt": "Hidaka now has the mic, turning first to your running mate, Chisato. \"Sumiyoshi-san, a month ago the CRC was a snack club fighting to keep its room. What qualifies you and this ticket to help run a 6,000-student Council budget?\""
+    },
+    "Q30P": {
+        "id": "Q30P",
         "tag": "[Town Hall]",
         "choices": [
             {
@@ -14092,7 +14756,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Hidaka now has the mic, and they ask: \"Tell us what concrete plan you actually have to fix the FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?"
+        "prompt": "Hidaka turns next to you, and they ask: \"Tell us what concrete plan you actually have to fix the FinAid issue.\" Satsuki calmly restates her Grant Conversion program, then Moheiji follows with an upbeat spin: more FinAid students means more helping hands around campus. What is your structural fix?"
     },
     "Q31A": {
         "id": "Q31A",
@@ -19347,8 +20011,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     {
         "id": 44,
         "scope": "yuuki",
-        "trigger": "AYQ30",
-        "gate": "YQ30-1",
+        "trigger": "AYQ30P",
+        "gate": "YQ30P-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Oojima's Town Hall proposal to expand the HR Department draws backlash over \"speech police\" concerns #Takafuji2010",
@@ -19366,8 +20030,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     {
         "id": 45,
         "scope": "satsuki",
-        "trigger": "ASQ15",
-        "gate": "SQ15-3",
+        "trigger": "ASQ15P",
+        "gate": "SQ15P-3",
         "author": "Dokkei256",
         "handle": "@dokkei256",
         "text": "Town Hall note: Shinonome Satsuki signals openness to merit waivers and income-contingent caps on Grant Conversion #Takafuji2010",
@@ -20409,6 +21073,77 @@ const TAKAFUJI_STATS = [
                 "quote": "To the Head Treasurer, you're line one on the Club Reform Plan and a noisy distraction on the ballot."
             }
         ]
+    }
+];
+
+const TAKAFUJI_VP_DATA = [
+    {
+        "pk": 2011,
+        "key": "Chisato",
+        "first_name": "Sumiyoshi",
+        "last_name": "Chisato",
+        "party": "Independent",
+        "state": "CRC",
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Chisato.webp",
+        "has_portrait": true,
+        "description": "Sumiyoshi Chisato is Yuuki's childhood friend and the driving force who dragged him onto the ballot in the first place. Stubborn, fiercely loyal, and impossible to intimidate, she keeps the underdog campaign moving on sheer willpower even when the Big Three close in. Putting her formally on the ticket energizes hobby clubs and dorm voters who want a genuine fighter, though her short temper can ruffle cautious moderates and technocrats.",
+        "state_mults": {
+            "105": 0.08,
+            "106": 0.05,
+            "119": 0.04
+        },
+        "stat_effects": {}
+    },
+    {
+        "pk": 2012,
+        "key": "Mifuyu",
+        "first_name": "Kiba",
+        "last_name": "Mifuyu",
+        "party": "Independent",
+        "state": "CRC",
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Mifuyu.webp",
+        "has_portrait": true,
+        "description": "Kiba Mifuyu is Yuuki's level-headed classmate and the quiet backbone of the CRC's books and speeches. Originally from Hokkaido and a year older than her peers after recurring health trouble, she brings spotless ledgers and calm, policy-minded poise to a chaotic outsider bid. Naming her as running mate reassures upperclassmen, Library regulars, and broadsheet skeptics who doubt the CRC can actually govern, even if she prefers spreadsheets over loud rallies.",
+        "state_mults": {
+            "104": 0.08,
+            "114": 0.06,
+            "103": 0.04
+        },
+        "stat_effects": {}
+    },
+    {
+        "pk": 2013,
+        "key": "Non-chan",
+        "first_name": "Edagawa",
+        "last_name": "Nozomi",
+        "party": "Independent",
+        "state": "CRC",
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Non-chan.webp",
+        "has_portrait": true,
+        "description": "Edagawa Nozomi (known across the clubroom as Non-chan) is a third-year student and the CRC's former President. Eccentric, razor-sharp, and allergic to backroom compromises, she splits her time between creating wacky gadgets and eating Oojima Rolls. Putting her on the ticket boosts your standing with third-years, creative clubs, and anti-establishment voters, though she will not hesitate to walk if you cut shady deals with the Big Three.",
+        "state_mults": {
+            "103": 0.08,
+            "106": 0.06,
+            "105": 0.05
+        },
+        "stat_effects": {}
+    },
+    {
+        "pk": 2014,
+        "key": "Oboro",
+        "first_name": "Yumeshima",
+        "last_name": "Oboro",
+        "party": "Independent",
+        "state": "CRC",
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Oboro.webp",
+        "has_portrait": true,
+        "description": "Yumeshima Oboro is an upbeat first-year, Vice President of the CRC, and Yuuki's endlessly enthusiastic right-hand man. Backed by crates of his family's Yaoi Sticks and an inexhaustible willingness to haul flyers in the rain, he brings natural warmth and comic relief to a bruising Runoff. As your running mate, he connects easily with first-years, commuters, and casual voters, even if policy wonks wonder whether the ticket is taking things seriously.",
+        "state_mults": {
+            "101": 0.08,
+            "108": 0.05,
+            "117": 0.04
+        },
+        "stat_effects": {}
     }
 ];
 
@@ -23467,6 +24202,88 @@ table.takafuji-styled-table .takafuji-table-swatch {
     .tk-mp-vol-wrap {width: 64px}
 }
 
+#takafuji_vp_switcher {padding-bottom: 2px !important}
+
+#takafuji_vp_switcher #takafuji_vp_select {
+    width       : auto          !important;
+    min-width   : max-content   !important;
+}
+
+#takafuji_vp_switcher #takafuji_vp_confirm {
+    text-transform  : none      !important;
+    font-weight     : normal    !important;
+}
+
+#takafuji_vp_desc {
+    height          : auto !important;
+    min-height      : 0 !important;
+    display         : flex !important;
+    align-items     : center !important;
+    gap             : 14px !important;
+    padding         : 12px 14px !important;
+    margin          : 0 14px 14px 14px !important;
+    border          : 1px solid var(--tk-border-subtle) !important;
+    border-radius   : 6px !important;
+    background      : #ffffff !important;
+    box-shadow      : none !important;
+    box-sizing      : border-box !important;
+}
+
+#takafuji_vp_image {
+    flex        : 0 0 auto      !important;
+    width       : 100px         !important;
+    height      : auto          !important;
+    margin      : 0             !important;
+    padding     : 0             !important;
+    border      : none          !important;
+    background  : transparent   !important;
+}
+
+#takafuji_vp_image img {
+    display         : block                     !important;
+    width           : 100%                      !important;
+    height          : auto                      !important;
+    object-fit      : contain                   !important;
+    object-position : center                    !important;
+    border          : 2px solid var(--tk-base)  !important;
+    border-radius   : 5px                       !important;
+    box-shadow      : none                      !important;
+    box-sizing      : border-box                !important;
+}
+
+#takafuji_vp_summary {
+    flex        : 1 1 auto !important;
+    height      : auto !important;
+    margin      : 0 !important;
+    padding     : 0 !important;
+    text-align  : justify !important;
+    line-height : 1.48 !important;
+    color       : var(--tk-ink, #142828) !important;
+}
+
+#takafuji_vp_summary p {margin: 0 !important}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_vp_desc {
+        flex-direction  : column            !important;
+        align-items     : stretch           !important;
+        padding         : 10px              !important;
+        margin          : 0 10px 10px 10px  !important;
+        gap             : 10px              !important;
+    }
+
+    #takafuji_vp_image {
+        width       : 100% !important;
+        max-width   : 100% !important;
+    }
+
+    #takafuji_vp_image img {
+        width       : 100%  !important;
+        max-width   : 100%  !important;
+        object-fit  : cover !important;
+    }
+}
+
 @media only screen and (max-width: 768px) {
     #takafuji_music_player {
         order   : -1            !important;
@@ -24509,6 +25326,18 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
         }
 
+        if (typeof campaignTrail_temp !== "undefined") {
+            const st            = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState : null;
+            const hasFeedback   = Boolean(document.getElementById("feedback_window"));
+            const activeQid     = st ? (hasFeedback && st.lastAnsweredQid ? st.lastAnsweredQid : st.currentQid) : null;
+            const swapVpPhotos  = activeQid === "Q15V" || activeQid === "Q30V";
+            const leftUrl       = swapVpPhotos ? campaignTrail_temp.running_mate_image_url  : campaignTrail_temp.candidate_image_url;
+            const rightUrl      = swapVpPhotos ? campaignTrail_temp.candidate_image_url     : campaignTrail_temp.running_mate_image_url;
+
+            if (candPic && leftUrl  && candPic  .getAttribute("src") !== leftUrl)   candPic .setAttribute("src", leftUrl);
+            if (rmPic   && rightUrl && rmPic    .getAttribute("src") !== rightUrl)  rmPic   .setAttribute("src", rightUrl);
+        }
+
         if (!sign) return;
 
         const isSatsuki = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp.candidate_last_name === "Satsuki");
@@ -24628,8 +25457,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const playerPk      = Number(campaignTrail_temp.candidate_id                || (campaignTrail_temp.candidate_last_name === "Satsuki" ? 1002 : 1001));
         const diffMult      = Number(campaignTrail_temp.difficulty_level_multiplier || 1);
         const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
-        const cands         = [1001, 1002, 1003, 1004, 1005];
-        const cIssMap       = {};
+
+        if (campaignTrail_temp.running_mate_id && (playerPk === 1001 || playerPk === 1002)) rmMap[playerPk] = Number(campaignTrail_temp.running_mate_id);
+
+        const cands     = [1001, 1002, 1003, 1004, 1005];
+        const cIssMap   = {};
 
         for (const c of cands) {
             cIssMap[c] = {};
@@ -25023,10 +25855,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const playerPk      = Number(ct.candidate_id || (ct.candidate_last_name === "Satsuki" ? 1002 : 1001));
         const diffMult      = Math.max(0.1, Number(ct.difficulty_level_multiplier || 1));
         const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
-        const allCands      = [1001, 1002, 1003, 1004, 1005];
-        const nukedMap      = (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) ? takafujiState.nuked : {};
-        const gBoost        = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
-        const sBoost        = {};
+
+        if (ct.running_mate_id && (playerPk === 1001 || playerPk === 1002)) rmMap[playerPk] = Number(ct.running_mate_id);
+
+        const allCands  = [1001, 1002, 1003, 1004, 1005];
+        const nukedMap  = (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) ? takafujiState.nuked : {};
+        const gBoost    = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+        const sBoost    = {};
 
         for (const sg of ct.answer_score_global_json || []) {
             const f = sg && sg.fields;
@@ -28167,7 +29002,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         const stateSelects = Array.from(root.querySelectorAll("select")).filter(function (s) {
-            return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.id !== "takafuji_tr_precinct_select" && s.offsetParent !== null;
+            return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "takafuji_vp_select" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.id !== "takafuji_tr_precinct_select" && s.offsetParent !== null;
         });
 
         if (stateSelects.length === 2 && !stateSelects[0].closest(".takafuji-state-controls")) {
@@ -29253,6 +30088,207 @@ table.takafuji-styled-table .takafuji-table-swatch {
         };
     })();
 
+    function takafujiGetVpCatalog() {return (typeof TAKAFUJI_VP_DATA !== "undefined" && Array.isArray(TAKAFUJI_VP_DATA)) ? TAKAFUJI_VP_DATA : []}
+
+    function takafujiQueueVpPick(opts) {
+        if (typeof takafujiState === "undefined" || !takafujiState || !opts || !Array.isArray(opts.keys) || !opts.keys.length) return;
+
+        takafujiState.pendingVpPick = {
+            keys        : opts.keys.slice(),
+            heading     : opts.heading  || "Please select your running mate:",
+            subtitle    : opts.subtitle || ""
+        };
+    }
+
+    function takafujiHasPendingVpPick() {return Boolean(typeof takafujiState !== "undefined" && takafujiState && takafujiState.pendingVpPick && Array.isArray(takafujiState.pendingVpPick.keys) && takafujiState.pendingVpPick.keys.length)}
+
+    function takafujiApplyVpPick(vp) {
+        if (!vp || typeof campaignTrail_temp === "undefined") return;
+
+        const ct        = campaignTrail_temp;
+        const playerPk  = Number(ct.candidate_id || (typeof TAKAFUJI_MODE !== "undefined" && TAKAFUJI_MODE === "satsuki" ? 1002 : 1001));
+
+        ct.running_mate_id          = vp.pk;
+        ct.running_mate_last_name   = vp.last_name;
+        ct.running_mate_image_url   = vp.image_url;
+
+        const candObj = (ct.candidate_json || []).find(function (c) {return Number(c.pk) === Number(vp.pk)});
+        if (candObj) ct.selected_running_mate = candObj;
+
+        if (typeof takafujiState !== "undefined" && takafujiState) {
+            if (Array.isArray(takafujiState.vpAppliedMults) && takafujiState.vpAppliedMults.length) {
+                for (const prev of takafujiState.vpAppliedMults) {
+                    const row = (ct.candidate_state_multiplier_json || []).find(function (m) {return m && m.fields && Number(m.fields.candidate) === playerPk && Number(m.fields.state) === Number(prev.state)});
+                    if (row) row.fields.state_multiplier = Math.max(0.01, +(Number(row.fields.state_multiplier) - Number(prev.delta)).toFixed(4));
+                }
+            }
+
+            const applied = [];
+            const multMap = vp.state_mults || {};
+
+            for (const stKey in multMap) {
+                if (!Object.prototype.hasOwnProperty.call(multMap, stKey)) continue;
+                const stPk = Number(stKey);
+
+                const delta = Number(multMap[stKey]) || 0;
+                if (!delta) continue;
+
+                const row = (ct.candidate_state_multiplier_json || []).find(function (m) {return m && m.fields && Number(m.fields.candidate) === playerPk && Number(m.fields.state) === stPk});
+
+                if (row) {
+                    row.fields.state_multiplier = Math.max(0.01, +(Number(row.fields.state_multiplier) + delta).toFixed(4));
+                    applied.push({state: stPk, delta: delta});
+                }
+            }
+
+            takafujiState.vpAppliedMults    = applied;
+            const statEffs                  = vp.stat_effects || {};
+
+            for (const statKey in statEffs) {
+                if (!Object.prototype.hasOwnProperty.call(statEffs, statKey)) continue;
+
+                const delta = Number(statEffs[statKey]) || 0;
+                if (!delta) continue;
+
+                let nextVal = (Number(takafujiState[statKey]) || 0) + delta;
+
+                if (statKey === "Clubs" || statKey === "FinAid")    nextVal = Math.max(-4,  nextVal);
+                if (statKey === "Conservatives")                    nextVal = Math.min(6,   nextVal);
+
+                takafujiState[statKey] = nextVal;
+            }
+
+            takafujiState.vp            = vp.key;
+            takafujiState.vpPk          = vp.pk;
+            takafujiState.pendingVpPick = null;
+        }
+
+        const rmPic = document.getElementById("running_mate_pic");
+        if (rmPic) rmPic.src = vp.image_url;
+
+        const sign = document.getElementById("campaign_sign");
+        if (sign && !sign.querySelector("img.takafuji-banner-img")) sign.innerHTML = "<p>" + (ct.candidate_last_name || "") + "</p><p>" + (vp.last_name || "") + "</p>";
+
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache  === "function") window.takafujiInvalidatePollCache  ();
+        if (typeof window !== "undefined" && typeof window.takafujiOnVpSelected         === "function") window.takafujiOnVpSelected         (vp);
+    }
+
+    function takafujiShowVpSwitcher(onDone) {
+        if (typeof document === "undefined" || !takafujiHasPendingVpPick()) {
+            if (typeof onDone === "function") onDone();
+            return;
+        }
+
+        const pending = takafujiState.pendingVpPick;
+        const catalog = takafujiGetVpCatalog();
+        const choices = pending.keys.map(function (k) {return catalog.find(function (v) {return v.key === k})}).filter(Boolean);
+
+        if (!choices.length) {
+            takafujiState.pendingVpPick = null;
+
+            if (typeof onDone === "function") onDone();
+            return;
+        }
+
+        const gw = document.getElementById("game_window");
+
+        if (!gw) {
+            takafujiApplyVpPick(choices[0]);
+
+            if (typeof onDone === "function") onDone();
+            return;
+        }
+
+        const existing = document.getElementById("takafuji_vp_switcher");
+        if (existing) existing.remove();
+
+        gw.innerHTML        = '<div class="game_header">' + (window.corrr || "") + '</div>';
+        const vpScreen      = document.createElement("div");
+        vpScreen.className  = "inner_window_w_desc";
+        vpScreen.id         = "takafuji_vp_switcher";
+
+        const optionsHtml = choices.map(function (vp) {
+            const fullName = vp.first_name ? (vp.first_name + " " + vp.last_name) : vp.last_name;
+            return '<option value="' + vp.pk + '">' + fullName + '</option>';
+        }).join("");
+
+        vpScreen.innerHTML =
+            '<h3>' + pending.heading + '</h3>' +
+            '<div class="takafuji-inline-controls">' +
+                '<select id="takafuji_vp_select">' + optionsHtml + '</select>' +
+                '<button type="button" class="person_button" id="takafuji_vp_confirm">Next</button>' +
+            '</div>' +
+            '<div class="person_description_window" id="takafuji_vp_desc"></div>';
+
+        gw.appendChild(vpScreen);
+
+        const selectEl  = vpScreen.querySelector("#takafuji_vp_select");
+        const descEl    = vpScreen.querySelector("#takafuji_vp_desc");
+        const confirmEl = vpScreen.querySelector("#takafuji_vp_confirm");
+
+        function renderVp(vp) {
+            const fullName      = vp.first_name ? (vp.first_name + " " + vp.last_name)                                                                              : vp.last_name;
+            const imgHtml       = vp.image_url  ? '<div class="person_image" id="takafuji_vp_image"><img src="' + vp.image_url + '" alt="' + fullName + '"></div>'  : '';
+            descEl.innerHTML    = imgHtml + '<div class="person_summary" id="takafuji_vp_summary">' + '<p>' + (vp.description || "") + '</p>' + '</div>';
+        }
+
+        renderVp(choices[0]);
+
+        selectEl.addEventListener("change", function () {
+            const chosen = choices.find(function (v) {return Number(v.pk) === Number(selectEl.value)});
+            if (chosen) renderVp(chosen);
+        });
+
+        function onKeyDown(ev) {
+            if (ev.key !== "ArrowRight" && ev.key !== "ArrowUp" && ev.key !== "ArrowDown") return;
+
+            const tgt = ev.target;
+            if (tgt && (tgt.tagName === "INPUT" || tgt.tagName === "TEXTAREA" || (tgt.closest && tgt.closest("#takafuji_music_player")))) return;
+
+            if (!document.getElementById("takafuji_vp_switcher")) {
+                window.removeEventListener("keydown", onKeyDown, true);
+                return;
+            }
+
+            if (ev.key === "ArrowUp" || ev.key === "ArrowDown") {
+                if (choices.length <= 1) return;
+
+                ev.preventDefault           ();
+                ev.stopImmediatePropagation ();
+
+                const delta             = ev.key === "ArrowUp" ? -1 : 1;
+                const nextIdx           = (selectEl.selectedIndex + delta + choices.length) % choices.length;
+                selectEl.selectedIndex  = nextIdx;
+
+                renderVp(choices[nextIdx]);
+                return;
+            }
+
+            ev.preventDefault           ();
+            ev.stopImmediatePropagation ();
+            confirmEl.click             ();
+        }
+
+        window.addEventListener("keydown", onKeyDown, true);
+
+        confirmEl.addEventListener("click", function () {
+            window.removeEventListener("keydown", onKeyDown, true);
+
+            const chosen = choices.find(function (v) {return Number(v.pk) === Number(selectEl.value)}) || choices[0];
+            takafujiApplyVpPick(chosen);
+            vpScreen.remove();
+
+            if (typeof onDone === "function") onDone();
+        });
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiQueueVpPick      = takafujiQueueVpPick;
+        window.takafujiHasPendingVpPick = takafujiHasPendingVpPick;
+        window.takafujiApplyVpPick      = takafujiApplyVpPick;
+        window.takafujiShowVpSwitcher   = takafujiShowVpSwitcher;
+    }
+
     (function initTakafujiVisitTiming() {
         if (typeof window === "undefined") return;
 
@@ -29306,39 +30342,48 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const nextQid       = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState.currentQid : null;
                 const shouldVisit   = Boolean(electionObj.has_visits) && (typeof window.takafujiShouldVisitBefore === "function" ? window.takafujiShouldVisitBefore(nextQid, prevQid) : (ct.question_number % 2 === 0));
 
-                if (shouldVisit && typeof window.rFunc === "function") {
-                    $("#game_window").html(
-                        '<div class="game_header">' + (window.corrr || "") + '</div>' +
-                        '<div id="main_content_area">' +
-                            '<div id="map_container"></div>' +
-                            '<div id="menu_container">' +
-                                '<div id="overall_result_container">' +
-                                    '<div id="overall_result">' +
-                                        '<h3>ESTIMATED SUPPORT</h3>' +
-                                        '<p>Click on a precinct to view more info.</p>' +
+                function proceedAfterVp(pollData) {
+                    if (shouldVisit && typeof window.rFunc === "function") {
+                        $("#game_window").html(
+                            '<div class="game_header">' + (window.corrr || "") + '</div>' +
+                            '<div id="main_content_area">' +
+                                '<div id="map_container"></div>' +
+                                '<div id="menu_container">' +
+                                    '<div id="overall_result_container">' +
+                                        '<div id="overall_result">' +
+                                            '<h3>ESTIMATED SUPPORT</h3>' +
+                                            '<p>Click on a precinct to view more info.</p>' +
+                                        '</div>' +
                                     '</div>' +
-                                '</div>' +
-                                '<div id="state_result_container">' +
-                                    '<div id="state_info">' +
-                                        '<h3>PRECINCT SUMMARY</h3>' +
-                                        '<p>Click/hover on a precinct to view more info.</p>' +
-                                        '<p>Precise results will be available on election night.</p>' +
+                                    '<div id="state_result_container">' +
+                                        '<div id="state_info">' +
+                                            '<h3>PRECINCT SUMMARY</h3>' +
+                                            '<p>Click/hover on a precinct to view more info.</p>' +
+                                            '<p>Precise results will be available on election night.</p>' +
+                                        '</div>' +
                                     '</div>' +
                                 '</div>' +
                             '</div>' +
-                        '</div>' +
-                        '<p class="visit_text">' +
-                            '<font size="2">Use this map to click on the next precinct you wish to visit. Choose wisely and focus your efforts where they will have the most impact.</font>' +
-                        '</p>'
-                    );
+                            '<p class="visit_text">' +
+                                '<font size="2">Use this map to click on the next precinct you wish to visit. Choose wisely and focus your efforts where they will have the most impact.</font>' +
+                            '</p>'
+                        );
 
-                    const visitMap = window.rFunc(t, 1);
-                    if (visitMap && typeof visitMap === "object") visitMap._takafujiVisitMode = true;
-                    $("#map_container").usmap(visitMap);
-                } else {
-                    if (ct.question_number < qCount - 1 && typeof window.mapCache === "function")   setTimeout(function () {window.mapCache(false)}, 0);
-                    if (typeof window.questionHTML === "function")                                  window.questionHTML(t);
+                        const visitMap = window.rFunc(pollData, 1);
+                        if (visitMap && typeof visitMap === "object") visitMap._takafujiVisitMode = true;
+                        $("#map_container").usmap(visitMap);
+                    } else {
+                        if (ct.question_number < qCount - 1 && typeof window.mapCache === "function")   setTimeout(function () {window.mapCache(false)}, 0);
+                        if (typeof window.questionHTML === "function")                                  window.questionHTML(pollData);
+                    }
                 }
+
+                if (typeof window.takafujiHasPendingVpPick === "function" && window.takafujiHasPendingVpPick() && typeof window.takafujiShowVpSwitcher === "function") {
+                    window.takafujiShowVpSwitcher(function () {
+                        const tAfter = typeof window.A === "function" ? window.A(2) : t;
+                        proceedAfterVp(tAfter);
+                    });
+                } else proceedAfterVp(t);
             }
 
             const imp = $("#importfile")[0];
@@ -30958,7 +32003,12 @@ const takafujiState = {
     answeredChoices     : {},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
+    lastAnsweredQid     : null,
     slot                : 0,
+    vp                  : null,
+    vpPk                : null,
+    pendingVpPick       : null,
+    vpAppliedMults      : [],
     primaryActive       : false,
     primaryResolved     : false,
     primaryPassed       : false,
@@ -31016,7 +32066,7 @@ function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
                     answer              : aPk,
                     issue               : ISSUE_KEY_TO_PK[eff.var],
                     issue_score         : Math.max(-1,  Math.min(1, +(eff.val * 0.25)   .toFixed(3))),
-                    issue_importance    : Math.min( 3,  +(Math.abs(eff.val) * 0.6)      .toFixed(2))
+                    issue_importance    : Math.min(2.0, +(Math.abs(eff.val) * 0.40)     .toFixed(2))
                 }
             });
         }
@@ -31144,8 +32194,8 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
                 }
             } else {
                 if (val > 0) {
-                    const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.90 : 2.00)));
-                    step            = val * 0.015 * routeGain;
+                    const routeGain = R === "A" ? 1.05 : (R === "B" ? 1.00 : (R === "D" ? 0.95 : (R === "C" ? 0.78 : 2.00)));
+                    step            = val * 0.0115 * routeGain;
                 } else step         = val * 0.038;
             }
 
@@ -31243,7 +32293,7 @@ function getCandidatePopularShare(candPk) {
         }
     }
 
-    const rmMap     = {1001: 2001, 1002: 2002, 1003: 2003};
+    const rmMap     = {1001: Number(campaignTrail_temp.running_mate_id) || 2001, 1002: 2002, 1003: 2003};
     const cands     = [1001, 1002, 1003, 1004, 1005];
     const cIssMap   = {};
 
@@ -32039,9 +33089,10 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q26")   return "Q27";
     if (curQid === "Q27")   return "Q28";
     if (curQid === "Q28")   return "Q29";
-    if (curQid === "Q29")   return "Q30";
+    if (curQid === "Q29")   return "Q30V";
+    if (curQid === "Q30V")  return "Q30P";
 
-    if (curQid === "Q30") {
+    if (curQid === "Q30P") {
         if (choiceIdx === 1) {
             F["Q30-1"] = true;
             return "Q30-1";
@@ -32147,6 +33198,16 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
         "Your team wheels out Non-chan's soapbox (now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
     );
+
+    if (qid === "Q30V" && takafujiState.vp && takafujiState.vp !== "Chisato") {
+        if (takafujiState.vp === "Non-chan") {
+            promptText = "Hidaka now has the mic, turning first to your running mate, Non-chan. \"Edagawa-san, a month ago the CRC was a snack club fighting to keep its room. What qualifies you and this ticket to help run a 6,000-student Council budget?\"";
+        } else if (takafujiState.vp === "Oboro") {
+            promptText = "Hidaka now has the mic, turning first to your running mate, Oboro. \"Yumeshima-san, you're a first-year from a snack club that barely existed on paper a month ago. Are students really supposed to trust this ticket with a 6,000-student Council budget?\"";
+        } else if (takafujiState.vp === "Mifuyu") {
+            promptText = "Hidaka now has the mic, turning first to your running mate, Mifuyu. \"Kiba-san, a month ago the CRC was a snack club fighting to keep its room. What qualifies you and this ticket to help run a 6,000-student Council budget?\"";
+        }
+    }
 
     if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -1) promptText = promptText.replace(
         "\"Sometimes it just doesn't work out, huh? I've been there before, fella. Say, care for a little chat inside?\"",
@@ -32286,9 +33347,55 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (qid === "Q26" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.",                                                                                 "Oboro says.");
-        if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
-        if (qid === "Q30" && takafujiState.Mifuyu  <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Mifuyu asks:",                                                                                  "Oboro asks:");
+        if (qid === "Q30V" && takafujiState.vp && takafujiState.vp !== "Chisato") {
+            if (takafujiState.vp === "Non-chan") {
+                if (ch.index === 1) {
+                    chText              = "I ran the CRC before Yuuki ever touched a ballot! We fix campus problems from the ground up instead of hiding behind committees";
+                    previewOut.feedback = "Non-chan leans on the mic with an easy grin, rattling off club turnaround numbers and practical fixes before Hidaka can cut in. Even the third-year rows sit up and listen.";
+                    previewOut.effects  = [{var: "CRC", op: "add", val: 2}, {var: "Clubs", op: "add", val: -2}, {var: "Gov", op: "add", val: -2}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 2) {
+                    chText              = "Strip away the slogans and a budget is just engineering: open every line item, cut departmental bloat, and let students check the math";
+                    previewOut.feedback = "Non-chan breaks down the Council's line items like an engineer debugging a circuit. Asahara scribbles in lightning speed from the front row.";
+                    previewOut.effects  = [{var: "Poise", op: "add", val: 2}, {var: "Econ", op: "add", val: 1}, {var: "Optics", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 3) {
+                    chText              = "Remind me which \"qualified\" department needed an emergency caretaker after last term's Oosawa Scandal?";
+                    previewOut.feedback = "Non-chan delivers the line with a sweet smile. Mouri's jaw tightens as the back rows whistle.";
+                    previewOut.effects  = [{var: "Gov", op: "add", val: -3}, {var: "Poise", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}, {var: "Mouri", op: "add", val: -1}, {var: "Satsuki", op: "add", val: -1}, {var: "Optics", op: "add", val: -1}];
+                }
+            } else if (takafujiState.vp === "Oboro") {
+                if (ch.index === 1) {
+                    chText              = "Maybe I'm just a first-year, but I'm out in the hallways listening to regular students every day. That's more than the Big Three can say!";
+                    previewOut.feedback = "Oboro beams into the mic. The first-year section cheers while upperclassmen trade amused looks.";
+                    previewOut.effects  = [{var: "CRC", op: "add", val: 2}, {var: "Clubs", op: "add", val: -2}, {var: "Optics", op: "add", val: -2}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 2) {
+                    chText              = "We've got our whole oversight plan and budget timetable right here! Every single yen accounted for, and most importantly, no secret deals";
+                    previewOut.feedback = "Oboro clutches his cue card with both hands and gets through every bullet point without a single joke. It's a little stiff, though nobody can say he wasn't prepared.";
+                    previewOut.effects  = [{var: "Poise", op: "add", val: 1}, {var: "Econ", op: "add", val: 1}, {var: "Optics", op: "add", val: 1}, {var: "Poll", op: "add", val: 1}];
+                } else if (ch.index === 3) {
+                    chText              = "Hey, at least our club never got put on probation over a scandal like the \"qualified\" departments did!";
+                    previewOut.feedback = "Oboro says it so cheerfully that half the auditorium bursts out laughing while Satsuki's pen freezes.";
+                    previewOut.effects  = [{var: "Gov", op: "add", val: -3}, {var: "Poise", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}, {var: "Mouri", op: "add", val: -1}, {var: "Satsuki", op: "add", val: -1}, {var: "Optics", op: "add", val: -1}];
+                }
+            } else if (takafujiState.vp === "Mifuyu") {
+                if (ch.index === 1) {
+                    chText              = "Every yen of our campaign is logged to the decimal in this binder. I'd be happy to trade notes with Miss Satsuki if she wishes to";
+                    previewOut.feedback = "Mifuyu holds up her color-coded binder and walks through every receipt without flinching. Even Satsuki's aides blink in reluctant respect.";
+                    previewOut.effects  = [{var: "CRC", op: "add", val: 2}, {var: "Mifuyu", op: "add", val: 2}, {var: "Econ", op: "add", val: 1}, {var: "Optics", op: "add", val: 2}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 2) {
+                    chText              = "We're proposing transparent line-item budgets and an independent oversight panel so no department can bury its mistakes";
+                    previewOut.feedback = "Mifuyu delivers a calm, measured policy answer that sounds right at home on the Main Hall stage. Asahara nods once from the press row.";
+                    previewOut.effects  = [{var: "Poise", op: "add", val: 2}, {var: "Econ", op: "add", val: 1}, {var: "Optics", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}];
+                } else if (ch.index === 3) {
+                    chText              = "Experience only counts if you don't abuse it. After the Oosawa Scandal, students deserve a ticket with clean hands";
+                    previewOut.feedback = "Mifuyu keeps her voice quiet and level, which makes the jab land twice as hard.";
+                    previewOut.effects  = [{var: "Gov", op: "add", val: -3}, {var: "Poise", op: "add", val: 1}, {var: "Poll", op: "add", val: 2}, {var: "Mouri", op: "add", val: -1}, {var: "Satsuki", op: "add", val: -1}];
+                }
+            }
+        }
+
+        if (qid === "Q26"   && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.",                                                                                   "Oboro says.");
+        if (qid === "Q28"   && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder",   "");
+        if (qid === "Q30P"  && takafujiState.Mifuyu  <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Mifuyu asks:",                                                                                    "Oboro asks:");
 
         if (qid === "Q31BCD") {
             if (!F["reijiJoined"] && ch.index === 2) chText = chText.replace("Meet with Reiji, Ariake, and the other volunteer leaders privately", "Meet with your remaining allies privately");
@@ -32612,7 +33719,23 @@ function finalizeTakafujiPrimary() {
     if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
 
+    if (typeof window !== "undefined" && typeof window.takafujiQueueVpPick === "function") window.takafujiQueueVpPick({
+        keys    : ["Chisato"],
+        heading : "Now that you have cleared the Primary, please select your running mate:"
+    });
+
     syncCandidateEndingMessages();
+}
+
+function isYuukiVpAvailable(vpKey) {
+    const F = takafujiState.flags || {};
+
+    if (vpKey === "Chisato")    return (Number(takafujiState.Chisato)   || 0) > -50 && !F["chisatoVpDropped"];
+    if (vpKey === "Mifuyu")     return (Number(takafujiState.Mifuyu)    || 0) > -50 && takafujiState.Route !== "E";
+    if (vpKey === "Non-chan")   return !F["nonchanLeft"];
+    if (vpKey === "Oboro")      return true;
+
+    return false;
 }
 
 if (typeof window !== "undefined") window.takafujiFinalizePrimary = finalizeTakafujiPrimary;
@@ -32654,6 +33777,8 @@ cyoAdventure = function (a) {
     if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
     if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
 
+    takafujiState.lastAnsweredQid = takafujiState.currentQid;
+
     if (takafujiState.currentQid    === "Q08"       && choiceIdx    === 3)                                                                                  takafujiState.flags["mouriRejected"]    = true;
     if (takafujiState.currentQid    === "Q09A"      && choiceIdx    === 3)                                                                                  takafujiState.flags["Q09A-3"]           = true;
     if ((takafujiState.currentQid   === "Q13BCD"    && (choiceIdx   === 1 || choiceIdx === 2)) || (takafujiState.currentQid === "Q13A" && choiceIdx === 3)) takafujiState.flags["reijiJoined"]      = true;
@@ -32665,7 +33790,8 @@ cyoAdventure = function (a) {
     const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch, takafujiState.currentQid);
 
     if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2 && outcome && outcome.cond === "[Mouri >= 1]")   takafujiState.flags["mouriRejected"]        = false;
-    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2)                                                 takafujiState.flags["nonchanLeft"]          = true;
+    if (takafujiState.currentQid === "Q25"          && choiceIdx === 3)                                                 takafujiState.flags["chisatoVpDropped"]     = true;
+    if (takafujiState.currentQid === "Q30-1"        && (choiceIdx === 1 || choiceIdx === 2))                            takafujiState.flags["nonchanLeft"]          = true;
     if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3)                                                 takafujiState.flags["Q33-3BCD-3"]           = true;
     if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4)                                                 takafujiState.flags["Q37BCD-Alt-4"]         = true;
     if (takafujiState.currentQid === "Q37E")                                                                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
@@ -32762,6 +33888,16 @@ cyoAdventure = function (a) {
     takafujiState.currentQid = nextQid;
     if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
 
+    if (takafujiState.primaryPassed && takafujiState.vp && !isYuukiVpAvailable(takafujiState.vp)) {
+        const droppedVp = takafujiState.vp;
+        const remaining = ["Mifuyu", "Non-chan", "Oboro"].filter(isYuukiVpAvailable);
+
+        if (remaining.length && typeof window !== "undefined" && typeof window.takafujiQueueVpPick === "function") window.takafujiQueueVpPick({
+            keys    : remaining,
+            heading : "Now that " + droppedVp + " has left the ticket, please select a replacement running mate:"
+        });
+    }
+
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
     if (typeof window !== "undefined" && typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
 };
@@ -32810,6 +33946,13 @@ if (typeof window !== "undefined") {
     };
 
     window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
+
+    window.takafujiOnVpSelected = function () {
+        if (takafujiState.currentQid === "Q30V") injectQuestionIntoSlot(takafujiState.slot, "Q30V");
+
+        syncCandidateEndingMessages();
+        if (typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
+    };
 }
 
 function resolveYuukiEndingCode(overall_results) {

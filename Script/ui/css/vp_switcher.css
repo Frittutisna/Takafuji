@@ -1,0 +1,81 @@
+#takafuji_vp_switcher {padding-bottom: 2px !important}
+
+#takafuji_vp_switcher #takafuji_vp_select {
+    width       : auto          !important;
+    min-width   : max-content   !important;
+}
+
+#takafuji_vp_switcher #takafuji_vp_confirm {
+    text-transform  : none      !important;
+    font-weight     : normal    !important;
+}
+
+#takafuji_vp_desc {
+    height          : auto !important;
+    min-height      : 0 !important;
+    display         : flex !important;
+    align-items     : center !important;
+    gap             : 14px !important;
+    padding         : 12px 14px !important;
+    margin          : 0 14px 14px 14px !important;
+    border          : 1px solid var(--tk-border-subtle) !important;
+    border-radius   : 6px !important;
+    background      : #ffffff !important;
+    box-shadow      : none !important;
+    box-sizing      : border-box !important;
+}
+
+#takafuji_vp_image {
+    flex        : 0 0 auto      !important;
+    width       : 100px         !important;
+    height      : auto          !important;
+    margin      : 0             !important;
+    padding     : 0             !important;
+    border      : none          !important;
+    background  : transparent   !important;
+}
+
+#takafuji_vp_image img {
+    display         : block                     !important;
+    width           : 100%                      !important;
+    height          : auto                      !important;
+    object-fit      : contain                   !important;
+    object-position : center                    !important;
+    border          : 2px solid var(--tk-base)  !important;
+    border-radius   : 5px                       !important;
+    box-shadow      : none                      !important;
+    box-sizing      : border-box                !important;
+}
+
+#takafuji_vp_summary {
+    flex        : 1 1 auto !important;
+    height      : auto !important;
+    margin      : 0 !important;
+    padding     : 0 !important;
+    text-align  : justify !important;
+    line-height : 1.48 !important;
+    color       : var(--tk-ink, #142828) !important;
+}
+
+#takafuji_vp_summary p {margin: 0 !important}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_vp_desc {
+        flex-direction  : column            !important;
+        align-items     : stretch           !important;
+        padding         : 10px              !important;
+        margin          : 0 10px 10px 10px  !important;
+        gap             : 10px              !important;
+    }
+
+    #takafuji_vp_image {
+        width       : 100% !important;
+        max-width   : 100% !important;
+    }
+
+    #takafuji_vp_image img {
+        width       : 100%  !important;
+        max-width   : 100%  !important;
+        object-fit  : cover !important;
+    }
+}

@@ -3,7 +3,7 @@ campaignTrail_temp.multiple_endings                                 = true;
 campaignTrail_temp.primary                                          = false;
 campaignTrail_temp.primary_code                                     = null;
 campaignTrail_temp.primary_states                                   = null;
-campaignTrail_temp.global_parameter_json[0].fields.question_count   = 24;
+campaignTrail_temp.global_parameter_json[0].fields.question_count   = 25;
 
 if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {campaignTrail_temp.election_json[0].fields.has_visits = 1}
 
@@ -25,7 +25,12 @@ const takafujiState = {
     answeredChoices     : {},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
+    lastAnsweredQid     : null,
     slot                : 0,
+    vp                  : null,
+    vpPk                : null,
+    pendingVpPick       : null,
+    vpAppliedMults      : [],
     forcedEnding        : null,
     nextAnswerPk        : 50000,
     nextFbPk            : 60000,
@@ -35,7 +40,7 @@ const takafujiState = {
 };
 
 const ISSUE_KEY_TO_PK               = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
-const SATSUKI_BASE_MULT             = {1002: 1.52, 1003: 1.06, 1001: 0.68};
+const SATSUKI_BASE_MULT             = {1002: 2.34, 1003: 0.875, 1001: 0.68};
 const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"]);
 const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6};
 const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q17", "Q22"]);
@@ -78,8 +83,8 @@ function pushSatsukiAnswerScores(aPk, qid, choiceIdx, effects) {
                 fields  : {
                     answer              : aPk,
                     issue               : ISSUE_KEY_TO_PK[eff.var],
-                    issue_score         : Math.max(-1, Math.min(1, +(eff.val * 0.25)    .toFixed(3))),
-                    issue_importance    : Math.min( 3, +(Math.abs(eff.val) * 0.6)       .toFixed(2))
+                    issue_score         : Math.max(-1, Math.min(1, +(eff.val * 0.25).toFixed(3))),
+                    issue_importance    : Math.min(0.25, +(Math.abs(eff.val) * 0.04).toFixed(2))
                 }
             });
         }
@@ -135,41 +140,46 @@ function computeSatsukiAnswerScores(qid, choiceIdx, effects) {
         if (op !== "add") continue;
 
         if (v === "Clubs") {
-            pushState(1002, 105, val > 0 ? (-0.18 * val) : (-0.14 * val));
-            pushState(1002, 106, val > 0 ? (-0.09 * val) : (-0.07 * val));
+            const clubMult = takafujiState.vp === "Saki" ? (val > 0 ? 0.85 : 1.15) : 1;
 
-            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.022) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
+            pushState(1002, 105, (val > 0 ? (-0.18 * val) : (-0.05  * val)) * clubMult);
+            pushState(1002, 106, (val > 0 ? (-0.09 * val) : (-0.025 * val)) * clubMult);
+
+            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.022 * clubMult) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "FinAid") {
-            pushState(1002, 115, val > 0 ? (-0.22 * val) : (-0.16 * val));
-            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
+            const finMult = takafujiState.vp === "Kotone" ? (val > 0 ? 0.85 : 1.15) : 1;
+            pushState(1002, 115, (val > 0 ? (-0.22 * val) : (-0.06 * val)) * finMult);
+            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018 * finMult) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "Conservatives") {
-            const d = clampStatDelta(val);
+            const d        = clampStatDelta(val);
+            const consMult = takafujiState.vp === "Temari" ? (d > 0 ? 1.20 : 0.85) : 1;
 
-            pushState(1002, 104, d * 0.08);
-            pushState(1002, 103, d * 0.08);
+            pushState(1002, 104, d * 0.03 * consMult);
+            pushState(1002, 103, d * 0.03 * consMult);
         } else if (v === "Ami") {
             const d = clampStatDelta(val);
 
-            pushGlobal  (1002, d * 0.003);
-            pushState   (1002, 119, d * 0.02);
+            pushGlobal  (1002, d * 0.0005);
+            pushState   (1002, 119, d * 0.006);
         } else if (v === "Hazuki") {
             const d = clampStatDelta(val);
-            pushState(1002, 119, d * 0.08);
+            pushState(1002, 119, d * 0.025);
         } else if (v === "Yuuki") {
             const d = clampStatDelta(val);
-            pushState(1002, 118, d * 0.08);
+            pushState(1002, 118, d * 0.025);
         } else if (v === "Poise") {
             const d = clampStatDelta(val);
-            pushGlobal(1002, d * 0.0025);
+            pushGlobal(1002, d * 0.0005);
         } else if (v === "Poll" && val > -50 && !takafujiState.nuked[1002]) {
-            const amiBonus      = (takafujiState.flags && takafujiState.flags["AmiDismissed"]) ? -2 : ((Number(takafujiState.Ami) || 0) >= 4 ? 1 : ((Number(takafujiState.Ami) || 0) <= -2 ? -1 : 0));
+            const hasRepVp      = Boolean(takafujiState.vp && takafujiState.vp !== "Ami");
+            const amiBonus      = (takafujiState.flags && takafujiState.flags["AmiDismissed"]) ? (hasRepVp ? -1 : -2) : ((Number(takafujiState.Ami) || 0) >= 4 ? 1 : ((Number(takafujiState.Ami) || 0) <= -2 ? -1 : 0));
             const staffClamped  = Math.max(-10, Math.min(10, (Number(takafujiState.Staff) || 0) + amiBonus));
-            const staffMult     = val > 0 ? (1 + staffClamped * 0.02) : (1 - staffClamped * 0.02);
-            const delta         = val * (val > 0 ? 0.0065 : 0.050) * staffMult;
+            const staffMult     = val > 0 ? (1 + staffClamped * 0.008) : (1 - staffClamped * 0.015);
+            const delta         = val * (val > 0 ? 0.0014 : 0.045) * staffMult;
 
             globals.push({cand: 1002, mult: +(delta / SATSUKI_BASE_MULT[1002]).toFixed(4)});
         } else if (v === "MoheijiPoll" && val > -50 && !takafujiState.nuked[1003]) {
-            const delta = val * (val > 0 ? 0.035 : 0.026);
+            const delta = val * (val > 0 ? 0.030 : 0.005);
             globals.push({cand: 1003, mult: +(delta / SATSUKI_BASE_MULT[1003]).toFixed(4)});
         } else if (v === "YuukiPoll" && val > -50 && !takafujiState.nuked[1001]) {
             const delta = val * (val > 0 ? 0.055 : 0.015);
@@ -263,7 +273,7 @@ function getCandidatePopularShare(candPk) {
         }
     }
 
-    const rmMap     = {1001: 2001, 1002: 2002, 1003: 2003};
+    const rmMap     = {1001: 2001, 1002: Number(campaignTrail_temp.running_mate_id) || 2002, 1003: 2003};
     const cands     = [1001, 1002, 1003, 1004, 1005];
     const cIssMap   = {};
 
@@ -610,7 +620,7 @@ function applyEffects(effects) {
             continue;
         }
 
-        if (["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
+        if (["Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
             let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
 
             if (Object.prototype.hasOwnProperty.call(SATSUKI_STAT_CAPS, v)) nextVal = Math.min(SATSUKI_STAT_CAPS[v], nextVal);
@@ -619,20 +629,20 @@ function applyEffects(effects) {
             takafujiState[v] = nextVal;
         }
 
-        else if (v === "Poll"           && val <= -50) zeroCandidate(1002);
-        else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate(1003);
-        else if (v === "YuukiPoll"      && val <= -50) zeroCandidate(1001);
+        else if (v === "Poll"           && val <= -50) zeroCandidate                (1002);
+        else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate                (1003);
+        else if (v === "YuukiPoll"      && val <= -50) transferSatsukiEliminated    ([1001]);
     }
 
     if (takafujiState.Ami <= -50 && takafujiState.flags)    takafujiState.flags["AmiDismissed"] = true;
-    if (takafujiState.Yuuki <= -50)                         zeroCandidate(1001);
+    if (takafujiState.Yuuki <= -50)                         transferSatsukiEliminated([1001]);
 
     syncCandidateEndingMessages();
 }
 
 function transferSatsukiEliminated(elimPks) {
     const anger         = Math.max(0, (Number(takafujiState.Clubs) || 0) + (Number(takafujiState.FinAid) || 0));
-    const satsukiBonus  = Math.max(-0.08, Math.min(0.08, (2 - anger) * 0.02));
+    const satsukiBonus  = Math.max(-0.06, Math.min(0.06, (2 - anger) * 0.015));
 
     const transferMap = {
         1005: {
@@ -648,8 +658,8 @@ function transferSatsukiEliminated(elimPks) {
         },
 
         1001: {
-            1003: Math.max(0.10, +(0.65 - satsukiBonus)         .toFixed(4)),
-            1002: Math.max(0.10, +(0.35 + satsukiBonus)         .toFixed(4))
+            1003: Math.max(0.10, +(0.75 - satsukiBonus)         .toFixed(4)),
+            1002: Math.max(0.10, +(0.25 + satsukiBonus)         .toFixed(4))
         }
     };
 
@@ -671,8 +681,9 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q11-1") return "Q12";
     if (curQid === "Q12")   return "Q13";
     if (curQid === "Q13")   return "Q14";
-    if (curQid === "Q14")   return "Q15";
-    if (curQid === "Q15")   return "Q16";
+    if (curQid === "Q14")   return "Q15V";
+    if (curQid === "Q15V")  return "Q15P";
+    if (curQid === "Q15P")  return "Q16";
     if (curQid === "Q16")   return "Q17";
 
     const yuukiOut = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
@@ -862,7 +873,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             } else if (AC["Q06-1"]) previewOut.feedback = (previewOut.feedback || "").trim() + " Having had a full week to read your manifesto, the AHW balcony comes armed with loud jeers.";
         }
 
-        if (qid === "Q15" && ch.index === 1 && (Number(takafujiState.FinAid) || 0) >= 4) {
+        if (qid === "Q15P" && ch.index === 1 && (Number(takafujiState.FinAid) || 0) >= 4) {
             previewOut.effects.push({var: "Poll", op: "add", val: -1});
 
             previewOut.feedback = previewOut.feedback.replace(
@@ -998,6 +1009,8 @@ cyoAdventure = function (a) {
     if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
     if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
 
+    takafujiState.lastAnsweredQid = takafujiState.currentQid;
+
     if (
         takafujiState.currentQid === "Q20"                              &&
         choiceIdx === 3                                                 &&
@@ -1086,6 +1099,20 @@ cyoAdventure = function (a) {
         return;
     }
 
+    if (wasQ10 && typeof window !== "undefined" && typeof window.takafujiQueueVpPick === "function") {
+        window.takafujiQueueVpPick({
+            keys     : ["Ami"],
+            heading : "Now that the Primary is complete, please select your running mate:"
+        });
+    } else if (takafujiState.vp === "Ami" && (takafujiState.Ami <= -50 || (takafujiState.flags && takafujiState.flags["AmiDismissed"]))) {
+        if (typeof window !== "undefined" && typeof window.takafujiQueueVpPick === "function") {
+            window.takafujiQueueVpPick({
+                keys     : ["Kotone", "Saki", "Temari"],
+                heading  : "Now that Ami has been dismissed, please select a replacement running mate:"
+            });
+        }
+    }
+
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
 
     takafujiState.currentQid = nextQid;
@@ -1095,7 +1122,14 @@ cyoAdventure = function (a) {
     if (typeof window !== "undefined" && typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
 };
 
-if (typeof window !== "undefined") window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
+if (typeof window !== "undefined") {
+    window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
+
+    window.takafujiOnVpSelected = function () {
+        syncCandidateEndingMessages();
+        if (typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
+    };
+}
 
 function resolveSatsukiEndingCode(overall_results) {
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) return takafujiState.forcedEnding;

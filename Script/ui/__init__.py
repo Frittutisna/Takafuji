@@ -12,6 +12,7 @@ _CSS_FILES = [
     "timeline.css",
     "transfer.css",
     "music_player.css",
+    "vp_switcher.css",
     "responsive.css",
 ]
 
@@ -25,6 +26,7 @@ _JS_FILES = [
     "social_media.js",
     "ui_polish.js",
     "election_night.js",
+    "vp_switcher.js",
     "visit_timing.js",
     "console_cheats.js",
     "music_player.js",
