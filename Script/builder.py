@@ -148,7 +148,7 @@ def write_code2(out_path, mode, bank, default_q_ids, endings, glossary, music_tr
 
 def main():
     glossary        = parse_glossary        (os.path.join(TEXT_DIR, "Glossary.txt"))
-    endings         = parse_endings         (os.path.join(TEXT_DIR, "Ending.txt"))
+    endings         = parse_endings         (os.path.join(TEXT_DIR, "Ending", "Route.txt"))
     music_tracks    = parse_music           (os.path.join(TEXT_DIR, "Music.txt"))
     social_media    = parse_social_media    (os.path.join(TEXT_DIR, "SocialMedia.txt"))
     stats           = parse_stats           (os.path.join(TEXT_DIR, "Stats.txt"))

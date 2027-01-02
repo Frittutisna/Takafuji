@@ -431,7 +431,7 @@ def _validate_ending_function(rel_path, tokens, fn_name, endings):
                 stale.append({
                     "file"      : rel_path,
                     "line"      : line_no,
-                    "target"    : f"Ending {code} (missing in Ending.txt)",
+                    "target"    : f"Ending {code} (missing in Ending/Route.txt)",
                     "needle"    : needles[0],
                 })
 
@@ -947,7 +947,7 @@ def _validate_qid_and_ending_refs(endings, y_bank, s_bank, cyoa_sources):
             if code not in endings: stale.append({
                 "file"      : rel_path,
                 "line"      : line_no,
-                "target"    : "Ending code (missing in Text/Ending.txt)",
+                "target"    : "Ending code (missing in Text/Ending/Route.txt)",
                 "needle"    : code,
             })
 
