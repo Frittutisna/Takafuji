@@ -31806,7 +31806,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (typeof startVariableObserver === "function") startVariableObserver();
         }
 
+        let tkRestoringHiddenHints = false;
+
         function syncHiddenAnswerHints() {
+            if (tkRestoringHiddenHints) return;
+
             const qForm = document.getElementById("question_form");
             if (!qForm) return;
 
@@ -31817,7 +31821,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 qForm.dataset.tkHiddenHintObs = "1";
 
                 const hintObs = new MutationObserver(function () {syncHiddenAnswerHints()});
-                hintObs.observe(qForm, {childList: true, subtree: true, attributes: true, attributeFilter: ["style"]});
+                hintObs.observe(qForm, {childList: true, subtree: true, attributes: true, attributeFilter: ["style", "class"]});
             }
 
             const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
@@ -31826,6 +31830,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const labels    = inputs.map    (function (inp) {return qForm.querySelector('label[for="' + CSS.escape(inp.id) + '"]')}).filter(Boolean);
 
             if (!answered) {
+                qForm._tkHiddenOrder = inputs.map(function (inp) {return String(inp.value)});
+
                 for (const lbl of labels) {
                     const st = (lbl.getAttribute("style") || "").trim();
 
@@ -31835,19 +31841,83 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     }
                 }
 
+                for (const inp of inputs) {
+                    const st = (inp.getAttribute("style") || "").trim();
+
+                    if (st) {
+                        qForm.dataset.tkHiddenRadioStyle = st;
+                        break;
+                    }
+                }
+
                 return;
             }
 
-            const savedStyle = qForm.dataset.tkHiddenHintStyle || "";
+            const savedStyle        = qForm.dataset.tkHiddenHintStyle   || "";
+            const savedRadioStyle   = qForm.dataset.tkHiddenRadioStyle  || "";
+            const savedOrder        = Array.isArray(qForm._tkHiddenOrder) ? qForm._tkHiddenOrder : null;
 
-            for (const lbl of labels) {
-                const curStyle = (lbl.getAttribute("style") || "").trim();
-                if (!curStyle) continue;
+            tkRestoringHiddenHints = true;
 
-                if (savedStyle) {
-                    if (curStyle !== savedStyle) lbl.setAttribute("style", savedStyle);
-                } else if (lbl.style.backgroundColor && lbl.style.backgroundColor !== "rgba(255, 255, 0, 0.3)") lbl.style.backgroundColor = "rgba(255, 255, 0, 0.3)";
-            }
+            try {
+                if (savedOrder && savedOrder.length === inputs.length) {
+                    const curOrder = inputs.map     (function (inp)     {return String(inp.value)});
+                    const mismatch = curOrder.some  (function (v, idx)  {return v !== savedOrder[idx]});
+
+                    if (mismatch) {
+                        const form          = inputs[0].parentElement;
+                        const checkedInput  = inputs.find(function (inp) {return inp.checked});
+                        const checkedVal    = checkedInput ? String(checkedInput.value) : null;
+                        const groupByVal    = {};
+                        const managedNodes  = new Set();
+
+                        for (const inp of inputs) {
+                            const lbl   = qForm.querySelector('label[for="' + CSS.escape(inp.id) + '"]');
+                            const br    = (lbl && lbl.nextSibling && lbl.nextSibling.nodeType === 1 && lbl.nextSibling.tagName === "BR") ? lbl.nextSibling : null;
+
+                            groupByVal[String(inp.value)] = {inp: inp, lbl: lbl, br: br};
+                            managedNodes.add(inp);
+
+                            if (lbl)    managedNodes.add(lbl);
+                            if (br)     managedNodes.add(br);
+                        }
+
+                        if (form) {
+                            const anchor = Array.from(form.childNodes).find(function (n) {return n.nodeType === 1 && !managedNodes.has(n)}) || null;
+
+                            for (const val of savedOrder) {
+                                const g = groupByVal[val];
+                                if (!g) continue;
+
+                                form.insertBefore(g.inp, anchor);
+
+                                if (g.lbl)  form.insertBefore(g.lbl,    anchor);
+                                if (g.br)   form.insertBefore(g.br,     anchor);
+                            }
+
+                            if (checkedVal && groupByVal[checkedVal]) groupByVal[checkedVal].inp.checked = true;
+                        }
+                    }
+                }
+
+                for (const lbl of labels) {
+                    const curStyle = (lbl.getAttribute("style") || "").trim();
+                    if (!curStyle) continue;
+
+                    if (savedStyle) {
+                        if (curStyle !== savedStyle) lbl.setAttribute("style", savedStyle);
+                    } else if (lbl.style.backgroundColor && lbl.style.backgroundColor !== "rgba(255, 255, 0, 0.3)") lbl.style.backgroundColor = "rgba(255, 255, 0, 0.3)";
+                }
+
+                for (const inp of inputs) {
+                    const curStyle = (inp.getAttribute("style") || "").trim();
+                    if (!curStyle) continue;
+
+                    if (savedRadioStyle) {
+                        if (curStyle !== savedRadioStyle) inp.setAttribute("style", savedRadioStyle);
+                    } else if (curStyle) inp.removeAttribute("style");
+                }
+            } finally {tkRestoringHiddenHints = false}
         }
 
         const bcEl = document.getElementById("benefitcontent");
