@@ -26920,8 +26920,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                 dots.push({x: x, y: y, val: val});
 
-                if (val > 0.005) curSeg.push(x.toFixed(1) + "," + y.toFixed(1));
-                else {
+                if (val > 0.005) {
+                    if (pt.kind === "transfer" && curSeg.length) {
+                        segments.push(curSeg);
+                        curSeg = [];
+                    }
+
+                    curSeg.push(x.toFixed(1) + "," + y.toFixed(1));
+                } else {
                     if (((pt.before && pt.before[pk]) || 0) > 0.005 && curSeg.length) {
                         const dropY = pt.kind === "transfer" ? yFor(pt.before[pk]) : y;
                         curSeg.push(x.toFixed(1) + "," + dropY.toFixed(1));
