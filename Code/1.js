@@ -560,7 +560,7 @@ campaignTrail_temp.achievements = {
     },
     "Snip-Snap Snip-Snap": {
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp",
-        "description": "Swap your VP twice in one run"
+        "description": "Swap your running mate twice in one run"
     },
     "Sponsored by BetterHelp": {
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp",
