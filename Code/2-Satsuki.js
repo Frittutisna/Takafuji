@@ -19199,8 +19199,18 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         if (typeof campaignTrail_temp !== "undefined") {
-            const st            = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState : null;
-            const hasFeedback   = Boolean(document.getElementById("feedback_window"));
+            const st = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState : null;
+
+            const hasFeedback = Boolean(document.getElementById("feedback_window") || Array.from(document.querySelectorAll(".overlay_window")).some(function (ov) {
+                if (ov.id === "visit_window" || ov.id === "election_night_window" || ov.id === "new_game_window" || ov.id === "confirm_info" || ov.id === "election_winner_window") return false;
+                if (ov.style && ov.style.display === "none")                                                                                                                        return false;
+
+                const h3    = ov.querySelector("h3");
+                const title = h3 ? (h3.textContent || "").trim() : "";
+
+                return /advisor\s+feedback|feedback/i.test(title) || Boolean(ov.querySelector("#ok_button"));
+            }));
+
             const activeQid     = st ? (hasFeedback && st.lastAnsweredQid ? st.lastAnsweredQid : st.currentQid) : null;
             const swapVpPhotos  = activeQid === "Q15V" || activeQid === "Q30V";
             const leftUrl       = swapVpPhotos ? campaignTrail_temp.running_mate_image_url  : campaignTrail_temp.candidate_image_url;
@@ -26928,19 +26938,16 @@ cyoAdventure = function (a) {
     const wasQ10    = takafujiState.currentQid === "Q10";
 
     if (!takafujiState.nuked[1001]) {
-        const isPrePrimary  = /^Q0[1-9]$|^Q10$/.test(takafujiState.currentQid);
-        const yuukiGrowth   = isPrePrimary ? 0.175 : 0.072;
+        if (typeof window !== "undefined" && typeof window.takafujiEnsureTimelineBaseline === "function") window.takafujiEnsureTimelineBaseline();
 
-        campaignTrail_temp.answer_score_global_json.push({
-            model   : "campaign_trail.answer_score_global",
-            pk      : takafujiState.nextSgPk++,
-            fields  : {
-                answer              : ansPk,
-                candidate           : 1002,
-                affected_candidate  : 1001,
-                global_multiplier   : yuukiGrowth
+        const isPrePrimary  = /^Q0[1-9]$|^Q10$/.test(takafujiState.currentQid);
+        const yuukiFactor   = isPrePrimary ? 1.108 : 1.019;
+
+        for (const m of campaignTrail_temp.candidate_state_multiplier_json || []) {
+            if (m && m.fields && m.fields.candidate === 1001 && m.fields.state_multiplier > 0) {
+                m.fields.state_multiplier = +(m.fields.state_multiplier * yuukiFactor).toFixed(4);
             }
-        });
+        }
 
         if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
     }

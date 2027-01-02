@@ -1076,19 +1076,16 @@ cyoAdventure = function (a) {
     const wasQ10    = takafujiState.currentQid === "Q10";
 
     if (!takafujiState.nuked[1001]) {
-        const isPrePrimary  = /^Q0[1-9]$|^Q10$/.test(takafujiState.currentQid);
-        const yuukiGrowth   = isPrePrimary ? 0.175 : 0.072;
+        if (typeof window !== "undefined" && typeof window.takafujiEnsureTimelineBaseline === "function") window.takafujiEnsureTimelineBaseline();
 
-        campaignTrail_temp.answer_score_global_json.push({
-            model   : "campaign_trail.answer_score_global",
-            pk      : takafujiState.nextSgPk++,
-            fields  : {
-                answer              : ansPk,
-                candidate           : 1002,
-                affected_candidate  : 1001,
-                global_multiplier   : yuukiGrowth
+        const isPrePrimary  = /^Q0[1-9]$|^Q10$/.test(takafujiState.currentQid);
+        const yuukiFactor   = isPrePrimary ? 1.108 : 1.019;
+
+        for (const m of campaignTrail_temp.candidate_state_multiplier_json || []) {
+            if (m && m.fields && m.fields.candidate === 1001 && m.fields.state_multiplier > 0) {
+                m.fields.state_multiplier = +(m.fields.state_multiplier * yuukiFactor).toFixed(4);
             }
-        });
+        }
 
         if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
     }
